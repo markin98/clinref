@@ -171,3 +171,14 @@ npm i axe-core                                           # uma vez
 Pedir ao Claude Code: "abra `app/index.html` no Playwright a 390 px, nos temas claro e escuro,
 em cada conduta nova, tire screenshots e rode o axe-core (wcag2a, wcag2aa); corrija o que aparecer".
 O objetivo é zero violações — o app saiu do PR #4 assim.
+
+## 6. Evoluções planejadas do app
+
+Estas ideias ficam para uma etapa própria, depois da mudança global de cores por categoria:
+
+- **Condutas recolhíveis:** cada título de seção agora abre e fecha seu conteúdo em um card; o primeiro
+  começa aberto para mostrar a entrada da conduta.
+- **Estrutura mínima comum:** revisar as condutas migradas e propor uma ordem-base de seções e um
+  conjunto mínimo de títulos reutilizáveis. Na revisão e padronização final, analisar e corrigir
+  duplicidades e redundâncias. Seções específicas continuam opcionais; fechar o padrão antes de
+  reorganizar o conteúdo clínico.

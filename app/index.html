@@ -24,6 +24,18 @@
 --red:light-dark(#A61B1B,#FF9C92);--red-s:light-dark(#FDECEA,#3A1B1B);--amb:light-dark(#7A4300,#FFC46B);--amb-s:light-dark(#FFF2DE,#3A2A10);--ok:light-dark(#1B6B3A,#86DBA4);--ok-s:light-dark(#E5F4EA,#16301F);
 --fab:light-dark(#15171C,#B3B6FF);--fab-i:light-dark(#FFFFFF,#15171C)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Paleta categorial compartilhada; categorias futuras recebem tom por ID. */
+[data-tone="0"]{--cat:light-dark(#C5321F,#F0705C);--cat-s:light-dark(#FBEAE7,#3B1D18)}
+[data-tone="1"]{--cat:light-dark(#A8265C,#EE7BA8);--cat-s:light-dark(#FBE9F0,#3A1526)}
+[data-tone="2"]{--cat:light-dark(#146F35,#57C287);--cat-s:light-dark(#E5F3EA,#12301F)}
+[data-tone="3"]{--cat:light-dark(#A35A08,#E5A048);--cat-s:light-dark(#FCEFE0,#3A2710)}
+[data-tone="4"]{--cat:light-dark(#3B4E8C,#8AA0DC);--cat-s:light-dark(#E7EBF6,#161D33)}
+[data-tone="5"]{--cat:light-dark(#7A3FC4,#B389EA);--cat-s:light-dark(#F1E9FB,#2C1E44)}
+[data-tone="6"]{--cat:light-dark(#0B707A,#4FB9C3);--cat-s:light-dark(#E4F3F4,#0F3236)}
+[data-tone="7"]{--cat:light-dark(#1D5FBF,#6FA2F2);--cat-s:light-dark(#E9F0FC,#182A45)}
+[data-tone="8"]{--cat:light-dark(#626975,#A7B0BC);--cat-s:light-dark(#F1F2F4,#232B33)}
+[data-tone="9"]{--cat:light-dark(#A35A08,#E5A048);--cat-s:light-dark(#FCEFE0,#3A2710)}
+[data-tone="10"]{--cat:light-dark(#B5308C,#EE7BA8);--cat-s:light-dark(#FBE9F0,#3A1526)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 button,input{font:inherit;color:inherit}
@@ -61,14 +73,42 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .hello{margin:0 4px 14px;font-size:14px;color:var(--mut)}
 .sbox{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 18px;border-radius:28px;border:1px solid var(--line);background:var(--card2);color:var(--mut);font-size:15px;cursor:pointer;text-align:left}
 .sh{font-size:17px;font-weight:600;margin:26px 4px 12px}
+.quick-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.quick-head .ib{width:44px;height:44px;color:var(--mut)}
+.quick-head .ib:hover{color:var(--acc)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .tile{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:108px;padding:12px;border-radius:24px;border:1px solid var(--line);background:var(--card2);text-decoration:none;color:var(--ink)}
+.tile[data-tone]{background:var(--cat-s);border-color:var(--cat)}
+.tile[data-tone] .ic{background:var(--cat-s);color:var(--cat);border:1px solid var(--cat)}
+.tile[data-tone]{transition:border-color .15s ease}
+.tile[data-tone]:hover{border-color:var(--mut);background:color-mix(in srgb,var(--cat-s) 82%,var(--cat))}
 .tile .ic{width:36px;height:36px;border-radius:11px;background:var(--line);display:grid;place-items:center;color:var(--ink)}
 .tile .lb{background:var(--card);border-radius:14px;padding:9px 12px;font-weight:500;line-height:1.3;box-shadow:0 1px 2px rgba(0,0,0,.06)}
 .tile:hover{border-color:var(--mut)}
 .tile .ic svg.i{width:20px;height:20px}
+.quick-editor{width:min(560px,calc(100vw - 24px));max-height:min(84vh,760px);padding:0;border:1px solid var(--line);border-radius:24px;background:var(--card);color:var(--ink);box-shadow:0 16px 48px rgba(0,0,0,.28)}
+.quick-editor::backdrop{background:rgba(0,0,0,.48);backdrop-filter:blur(2px)}
+.quick-editor form{display:flex;flex-direction:column;max-height:min(84vh,760px)}
+.quick-editor .qh{display:flex;align-items:center;gap:10px;padding:14px 16px 6px}
+.quick-editor .qh h2{font-size:19px;line-height:1.25;margin:0;flex:1}
+.quick-editor .qhelp{font-size:14px;color:var(--mut);margin:0;padding:0 16px 12px}
+.quick-editor .qsearch{padding:0 16px 8px}
+.quick-editor .qoptions{overflow:auto;overscroll-behavior:contain;padding:0 16px 12px;flex:1;min-height:120px}
+.quick-editor .qgroup h3{font-size:13px;color:var(--mut);font-weight:600;margin:14px 4px 4px}
+.quick-editor .qoption{display:flex;align-items:center;gap:12px;min-height:48px;padding:7px 8px;border-bottom:1px solid var(--line);border-radius:8px;cursor:pointer}
+.quick-editor .qoption:has(input:disabled){opacity:.55;cursor:not-allowed}
+.quick-editor .qoption input{width:22px;height:22px;margin:0;accent-color:var(--acc);flex:none}
+.quick-editor .qoption span{font-size:14px;line-height:1.3}
+.quick-editor .qempty{padding:18px 4px;color:var(--mut);font-size:14px}
+.quick-editor .qfoot{display:flex;align-items:center;gap:8px;padding:12px 16px;border-top:1px solid var(--line)}
+.quick-editor .qcount{font-size:13px;color:var(--mut);margin-right:auto}
+.quick-editor .qaction{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:var(--card2);cursor:pointer}
+.quick-editor .qaction.primary{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}
+.quick-editor .qaction:disabled{opacity:.5;cursor:not-allowed}
 .rows{display:flex;flex-direction:column}
 .row{display:flex;align-items:center;gap:14px;min-height:60px;padding:10px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+#v-inicio .row[data-tone]{border-left:3px solid var(--cat);padding-left:8px}
+#v-ferramentas .row[data-tone]{border-left:3px solid var(--cat);padding-left:8px}
 .row:last-child{border-bottom:0}
 .row .tx{flex:1;display:flex;flex-direction:column}
 .row .tx small{color:var(--mut);font-size:13px}
@@ -80,6 +120,14 @@ details.est>summary{min-height:56px;display:flex;align-items:center;gap:10px;fon
 details.est>summary::-webkit-details-marker{display:none}
 details.est>summary .cv{margin-left:auto;transition:transform .2s}
 details.est[open]>summary .cv{transform:rotate(180deg)}
+details.conduta-section{margin:10px 0;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
+details.conduta-section>summary{min-height:58px;padding:12px 14px;display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none}
+details.conduta-section>summary::-webkit-details-marker{display:none}
+details.conduta-section>summary h2{font-size:17px;line-height:1.3;margin:0;flex:1}
+details.conduta-section>summary .cv{margin-left:auto;color:var(--cat);transition:transform .2s}
+details.conduta-section[open]>summary .cv{transform:rotate(180deg)}
+details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
+.conduta-section-body{padding:4px 14px 14px}
 .mt{border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:10px 0;background:var(--card)}
 .mt table{width:100%;border-collapse:collapse;font-size:14.5px}
 .mt th,.mt td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -94,7 +142,7 @@ details.est[open]>summary .cv{transform:rotate(180deg)}
 <section class="view sheet" id="v-inicio" aria-label="Início">
   <p class="hello" id="hello"></p>
   <button class="sbox" data-go="busca"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar conduta, fármaco, escala…</button>
-  <h2 class="sh">Acesso rápido</h2>
+  <h2 class="sh quick-head">Acesso rápido<button class="ib" id="edit-quick" type="button" aria-label="Editar acesso rápido" title="Editar acesso rápido"><svg class="i" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L8 18l-4 1 1-4z"/></svg></button></h2>
   <div class="grid" id="quick"></div>
   <h2 class="sh">Favoritos</h2>
   <div class="rows" id="favs"></div>
@@ -108,11 +156,15 @@ details.est[open]>summary .cv{transform:rotate(180deg)}
 <style>
 details.ar{border-bottom:1px solid var(--line)}
 details.ar summary{list-style:none;display:flex;align-items:center;gap:14px;min-height:64px;padding:8px 4px;cursor:pointer;font-size:17px;font-weight:500}
+details.ar summary .area-icon{width:36px;height:36px;border-radius:11px;background:var(--cat-s);color:var(--cat);display:grid;place-items:center;flex:none}
+details.ar summary .area-name{color:var(--cat)}
 details.ar summary::-webkit-details-marker{display:none}
 details.ar summary .n{margin-left:auto;font-size:13px;color:var(--mut);font-weight:400}
 details.ar summary .cv{transition:transform .2s}
 details.ar[open] summary .cv{transform:rotate(180deg)}
 details.ar .rows{padding:0 0 10px 38px}
+details.ar .row{border-left:3px solid var(--cat-s);padding-left:8px}
+details.ar .row:hover{border-left-color:var(--cat)}
 .tag{font-size:13px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--card2);color:var(--mut);white-space:nowrap}
 .row.off{color:var(--mut)}
 </style>
@@ -136,6 +188,16 @@ details.ar .rows{padding:0 0 10px 38px}
 <style>
 .doc h2{font-size:18px;font-weight:600;margin:26px 2px 10px;line-height:1.25}
 .doc h2:first-child{margin-top:4px}
+.doc[data-tone] h2{border-left:4px solid var(--cat);padding-left:10px;color:var(--cat)}
+.doc[data-tone] .meta .tag:first-child{background:var(--cat-s);color:var(--cat)}
+.doc[data-tone] .dose,.doc[data-tone] .peso{background:var(--cat-s);color:var(--cat)}
+.doc[data-tone] .steps li::before{background:var(--cat-s);color:var(--cat)}
+.doc[data-tone] a:not(.go):not(.row){color:var(--cat)}
+.doc[data-tone] .item{border-color:var(--cat-s)}
+.doc[data-tone] .step button{border-color:var(--cat)}
+.doc[data-tone] .seg button[aria-pressed=true]{background:var(--cat);border-color:var(--cat);color:var(--bg)}
+.doc[data-tone] .chk input{accent-color:var(--cat)}
+.doc[data-tone] .res{border-left:5px solid var(--cat)}
 .doc p,.doc li{font-size:15px}
 .doc ul{margin:6px 0;padding-left:20px}.doc li{margin:6px 0}
 .doc b{font-weight:600}
@@ -156,11 +218,14 @@ details.ar .rows{padding:0 0 10px 38px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .src{font-size:13px;color:var(--mut);margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
 .dose{font-size:16px;font-weight:500;background:var(--acc-s);border-radius:18px;padding:14px 16px}
-.peso{background:var(--acc-s);border-radius:18px;padding:12px 14px;margin:0 0 14px}
+.tema-head{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tema-head .meta{margin:0}
+.peso{width:148px;flex:0 0 148px;background:var(--acc-s);border-radius:14px;padding:8px 10px;margin:0 0 0 auto}
 .peso label{display:block;font-size:13px;font-weight:600}
-.peso .pr{display:flex;align-items:center;gap:8px;margin-top:6px}
-.peso input{width:8em;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 12px;font-size:18px;font-weight:600}
-.peso p{margin:6px 0 0;font-size:13px;color:var(--mut)}
+.peso .pr{display:flex;align-items:center;gap:4px;margin-top:4px}
+.peso input{width:5em;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 8px;font-size:16px;font-weight:600}
+.peso .ib{width:44px;height:44px}
+.peso p{margin:4px 0 0;font-size:13px;line-height:1.25;color:var(--mut)}
 .tag.kg{background:var(--acc);color:var(--card)}
 .wv{font-variant-numeric:tabular-nums}
 </style>
@@ -197,6 +262,15 @@ details.ar .rows{padding:0 0 10px 38px}
 @media(max-width:360px){.nav a span{font-size:12px}.fab{width:60px;height:60px}}
 </style>
 </main>
+<dialog class="quick-editor" id="quick-editor" aria-labelledby="quick-title">
+  <form method="dialog">
+    <div class="qh"><h2 id="quick-title">Personalizar acesso rápido</h2><button class="ib" id="quick-close" type="button" aria-label="Fechar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <p class="qhelp">A estrela salva Favoritos; aqui você escolhe até 6 atalhos. Para trocar com 6 selecionados, desmarque um antes.</p>
+    <div class="qsearch"><label class="sr" for="quick-search">Filtrar itens</label><input class="fi" id="quick-search" type="search" placeholder="Filtrar itens…" autocomplete="off"></div>
+    <div class="qoptions" id="quick-options"></div>
+    <div class="qfoot"><span class="qcount" id="quick-count" aria-live="polite"></span><button class="qaction" id="quick-cancel" type="button">Cancelar</button><button class="qaction primary" id="quick-save" type="button">Salvar</button></div>
+  </form>
+</dialog>
 <nav class="nav" aria-label="Navegação principal">
   <div class="bar">
     <a href="#inicio" data-tab="inicio"><svg class="i" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9a1 1 0 01-1 1h-4v-6H9v6H5a1 1 0 01-1-1z"/></svg><span>Início</span></a>
@@ -253,8 +327,19 @@ const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const CR=window.CR||{areas:[],T:{},D:[]};
 const T=CR.T,D=CR.D,R=CR.R||{};
 const AREAS=CR.areas.map(a=>[a.id,a.nome,I[a.icone]||I.list,Object.keys(T).filter(k=>T[k].a===a.id).sort((x,y)=>T[x].o-T[y].o||T[x].t.localeCompare(T[y].t,'pt')),a.pendentes||[]]);
+/* Mapeamento das seções antigas para as categorias novas. IDs futuros usam hash estável. */
+const AREA_TONE={emerg:0,cardio:1,resp:2,neuro:3,psiq:5,dep:9,tox:4,infecto:6,gi:7,renal:10,pal:8};
+function paletteForArea(id){if(AREA_TONE[id]!==undefined)return AREA_TONE[id];let hash=0;for(const c of String(id))hash=(hash*31+c.charCodeAt(0))>>>0;return hash%11}
+function areaForTool(id,name='',group=''){
+ if(id==='ciwa'||id==='tus'||/cows|audit|assist/.test(norm(name)))return'dep';
+ if(id==='phq9'||id==='conversor'||group==='Checklists diagnósticos')return'psiq';
+ if(/nihss/.test(norm(name))||id.includes('#ave'))return'neuro';
+ if(/glasgow|escalas do crítico/.test(norm(name))||id.includes('#escalas'))return'emerg';
+}
 const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência'};
 const OLD=[['Paciente crítico','../guias/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../guias/plantao/guia_bolso_plantao.html'],['Psiquiatria','../guias/psiquiatria/guia_bolso_psiquiatria.html']];
+const QUICK_DEFAULTS=['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-opioides','tema-desmame-bzd','tema-fissura'];
+const QUICK_ICON={'tema-agitacao':I.alert,'tema-abstinencia-alcool':I.bottle,'ferramenta-ciwa':I.calc,'tema-opioides':I.list,'tema-desmame-bzd':I.swap,'tema-fissura':I.bolt};
 
 /* ---------- FERRAMENTAS ---------- */
 const CIWA=[['Náusea e vômitos',7],['Tremor',7],['Sudorese paroxística',7],['Ansiedade',7],['Agitação',7],['Distúrbios táteis',7],['Distúrbios auditivos',7],['Distúrbios visuais',7],['Cefaleia, cabeça pesada',7],['Orientação e sensório',4]];
@@ -268,7 +353,8 @@ const TOOLS=[
 
 /* ---------- ESTADO ---------- */
 const LS={get(k,d){try{return JSON.parse(localStorage.getItem('cr-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('cr-'+k,JSON.stringify(v))}catch(e){}}};
-let favs=LS.get('favs',[]),recs=LS.get('recs',[]),fcls='';
+let favs=LS.get('favs',[]),quickSelection=LS.get('quick',QUICK_DEFAULTS),recs=LS.get('recs',[]),fcls='';
+if(!Array.isArray(quickSelection))quickSelection=QUICK_DEFAULTS;
 
 /* ---------- DOSE POR PESO ---------- */
 /* {peso:K1[-K2]:UNIDADE[:CASAS][:MAX]} — ver conteudo/README.md. O peso vale entre telas, mas
@@ -282,12 +368,12 @@ function pesoTxt(a){
  const faixa=(f,c)=>nf(f(k1),c)+(k2===undefined?'':'–'+nf(f(k2),c));
  const ref=faixa(x=>x,4)+' '+porKg(u)+(max===null?'':', máx '+nf(max,4)+' '+u);
  return peso?faixa(x=>max===null?x*peso:Math.min(x*peso,max),casas)+' '+u+' ('+ref+')':ref}
-function pesoCampo(){return`<div class="peso"><label for="pi">Peso do paciente (kg)</label><div class="pr"><input id="pi" type="number" inputmode="decimal" min="${PESO_MIN}" max="${PESO_MAX}" step="0.1" value="${peso??''}" placeholder="—" aria-describedby="ps"><button type="button" class="ib" id="px" aria-label="Limpar peso"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><p id="ps"></p></div>`}
+function pesoCampo(){return`<div class="peso"><label for="pi">Peso (kg)</label><div class="pr"><input id="pi" type="number" inputmode="decimal" min="${PESO_MIN}" max="${PESO_MAX}" step="0.1" value="${peso??''}" placeholder="—" aria-describedby="ps"><button type="button" class="ib" id="px" aria-label="Limpar peso"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><p id="ps"></p></div>`}
 function pesoAplicar(el){
  el.querySelectorAll('.wv').forEach(s=>s.textContent=pesoTxt(s.dataset.p));
- const c=el.querySelector('#pchip');if(c){c.hidden=!peso;c.textContent='Peso '+(peso?nf(peso,1):'')+' kg'}
  const st=el.querySelector('#ps'),v=el.querySelector('#pi');
- if(st)st.textContent=v&&v.value&&!peso?`Peso entre ${PESO_MIN} e ${PESO_MAX} kg.`:peso?`Doses calculadas para ${nf(peso,1)} kg. Vale por 12 h.`:'Sem peso: doses por kg.'}
+ if(st){const invalido=v&&v.value&&!peso;st.hidden=!invalido;st.textContent=invalido?`Use ${PESO_MIN}–${PESO_MAX} kg`:''}
+}
 function pesoLigar(el){
  const v=el.querySelector('#pi');if(!v)return;let t;
  const salvar=()=>{const w=parseFloat(String(v.value).replace(',','.'));peso=w>=PESO_MIN&&w<=PESO_MAX?w:null;LS.set('peso',peso?{kg:peso,t:Date.now()}:null);pesoAplicar(el)};
@@ -303,17 +389,33 @@ const ref=h=>{const[k,...r]=h.split('-');const id=r.join('-');
  if(h==='referencias')return{t:'Referências',s:'Todas as fontes do app',ic:I.book};
  return null};
 const areaName=a=>(AREAS.find(x=>x[0]===a)||[,''])[1];
-const oldrow=(href,t,s)=>`<a class="row" href="${esc(href)}"><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(t)}</span><small>${esc(s)}</small></span><span class="tag">guia anterior</span>${I.chev}</a>`;
-const row=(h,o,extra='')=>`<a class="row" href="#${h}"><span aria-hidden="true">${o.ic}</span><span class="tx"><span>${esc(o.t)}</span>${o.s?`<small>${esc(o.s)}</small>`:''}</span>${extra}${I.chev}</a>`;
+const oldrow=(href,t,s,tone=undefined)=>`<a class="row"${tone===undefined?'':` data-tone="${tone}"`} href="${esc(href)}"><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(t)}</span><small>${esc(s)}</small></span><span class="tag">guia anterior</span>${I.chev}</a>`;
+const row=(h,o,extra='',tone=undefined)=>`<a class="row"${tone===undefined?'':` data-tone="${tone}"`} href="#${h}"><span aria-hidden="true">${o.ic}</span><span class="tx"><span>${esc(o.t)}</span>${o.s?`<small>${esc(o.s)}</small>`:''}</span>${extra}${I.chev}</a>`;
 
 /* ---------- RENDER ---------- */
 const $=id=>document.getElementById(id);
+function areaForTarget(h){const[k,...r]=h.split('-'),id=r.join('-');if(k==='tema')return T[id]?.a;if(k==='ferramenta'&&id==='ciwa')return'dep'}
+function toneForTarget(h){const a=areaForTarget(h);return a===undefined?undefined:paletteForArea(a)}
+function quickOptions(){
+ const o=[];
+ Object.entries(T).forEach(([id,t])=>o.push({h:'tema-'+id,t:t.t,g:'Condutas'}));
+ D.forEach(d=>o.push({h:'farmaco-'+d.id,t:d.n,g:'Fármacos'}));
+ TOOLS.forEach(([g,l])=>l.forEach(([id,n])=>{if(id&&id[0]!=='@'&&TOOL[id])o.push({h:'ferramenta-'+id,t:n,g})}));
+ Object.entries(R).forEach(([id,r])=>o.push({h:'referencia-'+id,t:r.n,g:'Referências'}));
+ o.push({h:'referencias',t:'Todas as referências',g:'Referências'});
+ return o
+}
+function renderQuick(){
+ const valid=new Set(quickOptions().map(o=>o.h)),clean=[...new Set(quickSelection.filter(h=>valid.has(h)))].slice(0,6);
+ if(clean.length!==quickSelection.length||clean.some((h,i)=>h!==quickSelection[i])){quickSelection=clean;LS.set('quick',quickSelection)}
+ $('quick').innerHTML=quickSelection.map(h=>{const o=ref(h),tone=toneForTarget(h);return o?`<a class="tile"${tone===undefined?'':` data-tone="${tone}"`} href="#${esc(h)}"><span class="ic" aria-hidden="true">${QUICK_ICON[h]||o.ic}</span><span class="lb">${esc(o.t)}</span></a>`:''}).join('')||'<p class="empty">Nenhum atalho selecionado. Use o lápis para escolher itens.</p>'
+}
 function inicio(){
  const h=new Date().getHours();$('hello').textContent=(h<12?'Bom dia':h<18?'Boa tarde':'Boa noite')+', Markim';
- const Q=[['tema-agitacao','Agitação aguda',I.alert],['tema-abstinencia-alcool','Abstinência alcoólica',I.bottle],['ferramenta-ciwa','CIWA-Ar',I.calc],['tema-opioides','Opioides',I.list],['tema-desmame-bzd','Desmame de BZD',I.swap],['tema-fissura','Fissura',I.bolt]];
- $('quick').innerHTML=Q.map(([h,t,ic])=>`<a class="tile" href="#${h}"><span class="ic" aria-hidden="true">${ic}</span><span class="lb">${esc(t)}</span></a>`).join('');
- const lst=(a,msg)=>a.map(h=>{const o=ref(h);return o?row(h,o):''}).join('')||`<p class="empty">${msg}</p>`;
- $('favs').innerHTML=lst(favs,'Toque na estrela de uma conduta, fármaco ou ferramenta para fixá-la aqui.');
+ renderQuick();
+ const lst=(a,msg)=>a.map(h=>{const o=ref(h);return o?row(h,o,'',toneForTarget(h)):''}).join('')||`<p class="empty">${msg}</p>`;
+ const quickSet=new Set(quickSelection),otherFavs=favs.filter(h=>!quickSet.has(h));
+ $('favs').innerHTML=lst(otherFavs,favs.length?'Seus favoritos já aparecem no Acesso rápido.':'Toque na estrela de uma conduta, fármaco ou ferramenta para fixá-la aqui.');
  $('recs').innerHTML=lst(recs.slice(0,5),'Nada aberto ainda.');
  $('old').innerHTML=OLD.map(([t,h])=>`<a class="row" href="${h}"><span aria-hidden="true">${I.list}</span><span class="tx"><span>${t}</span></span>${I.chev}</a>`).join('');
 }
@@ -321,7 +423,7 @@ function condutas(){
  const open=LS.get('areas',['psiq','dep']);
  $('areas').innerHTML=AREAS.map(([id,n,ic,ts,pd])=>{
   const live=ts.length;
-  return `<details class="ar" data-a="${id}"${open.includes(id)?' open':''}><summary><span aria-hidden="true">${ic}</span>${esc(n)}<span class="n">${live?live+(live>1?' condutas':' conduta'):'guia anterior'}</span>${I.down}</summary><div class="rows">${ts.map(t=>row('tema-'+t,{t:T[t].t,ic:''})).join('')}${pd.map(([t,h])=>`<a class="row off" href="${esc(h)}"><span class="tx">${esc(t)}</span><span class="tag">guia anterior</span>${I.chev}</a>`).join('')}</div></details>`}).join('');
+  return `<details class="ar" data-a="${id}" data-tone="${paletteForArea(id)}"${open.includes(id)?' open':''}><summary><span class="area-icon" aria-hidden="true">${ic}</span><span class="area-name">${esc(n)}</span><span class="n">${live?live+(live>1?' condutas':' conduta'):'guia anterior'}</span>${I.down}</summary><div class="rows">${ts.map(t=>row('tema-'+t,{t:T[t].t,ic:''})).join('')}${pd.map(([t,h])=>`<a class="row off" href="${esc(h)}"><span class="tx">${esc(t)}</span><span class="tag">guia anterior</span>${I.chev}</a>`).join('')}</div></details>`}).join('');
  $('areas').querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>LS.set('areas',[...$('areas').querySelectorAll('details[open]')].map(x=>x.dataset.a))));
 }
 function farmacos(){
@@ -333,7 +435,7 @@ function farmacos(){
  $('flist').innerHTML=`<div class="rows">${o||'<p class="empty">Nenhum fármaco com esse filtro.</p>'}</div>`;
 }
 function ferramentas(){
- $('tools').innerHTML=TOOLS.map(([g,l])=>`<h2 class="sh">${esc(g)}</h2><div class="rows">${l.map(([id,n,s])=>id.startsWith('@')?oldrow(id.slice(1),n,s):id?row('ferramenta-'+id,{t:n,s,ic:I.calc}):`<div class="row off"><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(n)}</span><small>${esc(s)}</small></span><span class="tag">em migração</span></div>`).join('')}</div>`).join('')
+ $('tools').innerHTML=TOOLS.map(([g,l])=>`<h2 class="sh">${esc(g)}</h2><div class="rows">${l.map(([id,n,s])=>{const area=areaForTool(id,n,g),tone=area===undefined?undefined:paletteForArea(area);return id.startsWith('@')?oldrow(id.slice(1),n,s,tone):id?row('ferramenta-'+id,{t:n,s,ic:I.calc},'',tone):`<div class="row off"${tone===undefined?'':` data-tone="${tone}"`}><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(n)}</span><small>${esc(s)}</small></span><span class="tag">em migração</span></div>`}).join('')}</div>`).join('')
   +`<h2 class="sh">Referências</h2><div class="rows">${row('referencias',{t:'Todas as referências',s:'Link para cada fonte e onde ela é citada',ic:I.book})}</div>`;
 }
 function blocks(b){return b.map(x=>{
@@ -347,7 +449,12 @@ function blocks(b){return b.map(x=>{
  if(x.t==='tbl'&&x.h.length<=3&&x.r.every(r=>r.every(c=>c.length<=42)))return`<div class="mt"><table><thead><tr>${x.h.map(h=>`<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${x.r.map(r=>`<tr>${r.map((c,i)=>i?`<td>${md(c)}</td>`:`<th scope="row">${md(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
  if(x.t==='tbl')return x.r.map(r=>`<div class="tc"><div class="k">${md(r[0])}</div><dl>${r.slice(1).map((c,i)=>`<dt>${esc(x.h[i+1])}</dt><dd>${md(c)}</dd>`).join('')}</dl></div>`).join('');
  return''}).join('')}
-function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,html:`<div class="meta"><span class="tag">${esc(areaName(t.a))}</span>${temPeso?'<span class="tag kg" id="pchip" hidden></span>':''}</div>${temPeso?pesoCampo():''}${blocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
+function condutaBlocks(b){
+ const before=[],sections=[];let current=null;
+ for(const x of b){if(x.t==='h'){current={title:x.x,blocks:[]};sections.push(current)}else if(current)current.blocks.push(x);else before.push(x)}
+ return blocks(before)+sections.map((s,i)=>`<details class="conduta-section"${i===0?' open':''}><summary><h2>${md(s.title)}</h2><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(s.blocks)}</div></details>`).join('')
+}
+function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,tone:paletteForArea(t.a),html:`<div class="tema-head"><div class="meta"><span class="tag">${esc(areaName(t.a))}</span></div>${temPeso?pesoCampo():''}</div>${condutaBlocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
 /* ---------- REFERÊNCIAS (registro central: referencias/fontes.md) ---------- */
 function fontes(f,src,up){f=(f||[]).filter(k=>R[k]);const p=[];
  if(src)p.push(esc(src));else if(!f.length)p.push('Fontes ainda não registradas.');
@@ -375,6 +482,37 @@ conversor:{t:'Conversor de benzodiazepínicos',render(){const o=BZD.map(([n])=>`
  bind(el){const f=el.querySelector('#cf'),d=el.querySelector('#cd'),t=el.querySelector('#ct');f.value='Clonazepam';t.value='Diazepam';const up=()=>{const A=BZD.find(x=>x[0]===f.value),B=BZD.find(x=>x[0]===t.value),v=parseFloat(String(d.value).replace(',','.'))||0;const lo=v/A[2]*B[1],hi=v/A[1]*B[2];const fm=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:2});el.querySelector('#lv').innerHTML=`<span class="big">${fm(lo)} mg</span><br>de ${esc(t.value.toLowerCase())} por dia para começar${hi-lo>.001?' · faixa da literatura '+fm(lo)+'–'+fm(hi)+' mg':''}`};[f,d,t].forEach(x=>x.addEventListener('input',up));up()}}
 };
 
+let quickDraft=new Set();
+$('quick-editor').querySelector('form').addEventListener('submit',e=>e.preventDefault());
+function syncQuickEditor(){
+ const n=quickDraft.size;
+ $('quick-count').textContent=`${n} de 6 selecionados`;
+ $('quick-options').querySelectorAll('input[type=checkbox]').forEach(c=>{c.checked=quickDraft.has(c.value);c.disabled=!c.checked&&n>=6});
+}
+function renderQuickOptions(){
+ const q=norm($('quick-search').value).trim(),groups=new Map();
+ quickOptions().filter(o=>!q||norm(o.t+' '+o.g).includes(q)).forEach(o=>{if(!groups.has(o.g))groups.set(o.g,[]);groups.get(o.g).push(o)});
+ groups.forEach(items=>items.sort((a,b)=>a.t.localeCompare(b.t,'pt')));
+ $('quick-options').innerHTML=groups.size?[...groups].map(([g,items])=>`<section class="qgroup"><h3>${esc(g)}</h3>${items.map(o=>`<label class="qoption"><input type="checkbox" value="${esc(o.h)}" aria-label="${esc(o.t)}"><span>${esc(o.t)}</span></label>`).join('')}</section>`).join(''):'<p class="qempty">Nenhum item encontrado.</p>';
+ syncQuickEditor()
+}
+function editarQuick(){
+ quickDraft=new Set(quickSelection);$('quick-search').value='';renderQuickOptions();$('quick-editor').showModal();$('quick-search').focus()
+}
+$('edit-quick').addEventListener('click',editarQuick);
+$('quick-search').addEventListener('input',renderQuickOptions);
+$('quick-options').addEventListener('change',e=>{
+ const c=e.target.closest('input[type=checkbox]');if(!c)return;
+ if(c.checked)quickDraft.add(c.value);else quickDraft.delete(c.value);
+ syncQuickEditor()
+});
+$('quick-close').addEventListener('click',()=>$('quick-editor').close());
+$('quick-cancel').addEventListener('click',()=>$('quick-editor').close());
+$('quick-save').addEventListener('click',()=>{
+ quickSelection=[...quickDraft];LS.set('quick',quickSelection);$('quick-editor').close();
+ if(location.hash==='#inicio')inicio()
+});
+
 /* ---------- ROTAS ---------- */
 const TABS=['inicio','condutas','farmacos','ferramentas'],TT={inicio:'Início',condutas:'Condutas',farmacos:'Fármacos',ferramentas:'Escalas e cálculos'};
 let last='inicio';
@@ -385,10 +523,10 @@ function route(){
  const top=$('top');let parent=null;
  if(TABS.includes(h)){last=h;$('v-'+h).classList.add('on');$('ttl').textContent=TT[h];top.classList.remove('sub');$('back').hidden=true;$('fav').hidden=true;({inicio,condutas,farmacos,ferramentas})[h]()}
  else{const[k,...r]=h.split('-'),id=r.join('-');let v=null;
-  if(k==='tema'&&T[id]){v=tema(id);parent='condutas'}else if(k==='farmaco'){v=farmaco(id);parent='farmacos'}else if(k==='ferramenta'&&TOOL[id]){v={title:TOOL[id].t,html:TOOL[id].render()};parent='ferramentas'}
+  if(k==='tema'&&T[id]){v=tema(id);parent='condutas'}else if(k==='farmaco'){v=farmaco(id);parent='farmacos'}else if(k==='ferramenta'&&TOOL[id]){v={title:TOOL[id].t,tone:paletteForArea(areaForTool(id)),html:TOOL[id].render()};parent='ferramentas'}
   else if(k==='referencia'){v=referencia(id);parent='ferramentas'}else if(h==='referencias'){v=referencias();parent='ferramentas'}
   if(!v){location.hash='inicio';return}
-  det.innerHTML=v.html;det.classList.add('on');$('ttl').textContent=v.title;top.classList.add('sub');$('back').hidden=false;$('fav').hidden=false;
+  det.innerHTML=v.html;if(v.tone===undefined)delete det.dataset.tone;else det.dataset.tone=v.tone;det.classList.add('on');$('ttl').textContent=v.title;top.classList.add('sub');$('back').hidden=false;$('fav').hidden=false;
   $('fav').setAttribute('aria-pressed',favs.includes(h));$('fav').setAttribute('aria-label',favs.includes(h)?'Remover dos favoritos':'Favoritar');
   if(k==='ferramenta')TOOL[id].bind(det);
   if(k==='tema')pesoLigar(det);

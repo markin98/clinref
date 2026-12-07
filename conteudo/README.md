@@ -44,6 +44,10 @@ atualizado: 2026-12-07
 | `**negrito**` | negrito — reservar ao que muda conduta |
 | `{peso:1-1.5:mg}` | dose por peso — ver abaixo |
 
+Cada `## Título` vira um card recolhível na conduta: o primeiro começa aberto e os demais fechados;
+a pessoa pode abrir vários. Todo conteúdo até o próximo `##` fica dentro do card. Use `### Subtítulo`
+para dividir uma seção sem criar outro card. Condutas novas seguem esse comportamento automaticamente.
+
 Endereços possíveis: `#tema-<arquivo>`, `#farmaco-<arquivo da ficha>`, `#ferramenta-ciwa`,
 `#ferramenta-phq9`, `#ferramenta-tus`, `#ferramenta-conversor`. O build falha se um link apontar
 para algo que não existe.
