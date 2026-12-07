@@ -3,38 +3,13 @@
   "id": "emerg",
   "nome": "Emergência e reanimação",
   "icone": "heart",
-  "pendentes": [
-   [
-    "Parada cardiorrespiratória",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#pcr"
-   ],
-   [
-    "Avaliação inicial — XABCDE",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#xabcde"
-   ],
-   [
-    "Intubação e sequência rápida",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#iot"
-   ],
-   [
-    "Sedoanalgesia pós-IOT",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#sedacao"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "cardio",
   "nome": "Cardiologia",
   "icone": "heart",
   "pendentes": [
-   [
-    "Arritmias e ECG",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#ecg"
-   ],
-   [
-    "Síndrome coronariana aguda",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#sca"
-   ],
    [
     "Prescrições cardiovasculares (plantão)",
     "../guias/plantao/guia_bolso_plantao.html#card"
