@@ -13,7 +13,7 @@ atualizado: 2026-12-07
 1. **Analgesia primeiro** (*analgesia-first*): a analgesia é a base do esquema; associe sedação só conforme a necessidade.
 2. Meta padrão: sedação leve, RASS −2 a 0.
 3. Sedação profunda apenas se SDRA grave, hipertensão intracraniana ou bloqueio neuromuscular concomitante.
-4. Monitore RASS e BPS/CPOT a cada turno.
+4. Monitore RASS e [BPS](#ferramenta-bps)/CPOT a cada turno.
 5. Despertar diário quando possível.
 
 ## Analgesia

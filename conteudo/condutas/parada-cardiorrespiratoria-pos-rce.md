@@ -13,7 +13,7 @@ atualizado: 2026-12-07
 1. **A — Via aérea:** confirmar ou realizar a IOT e fixar o tubo.
 2. **B — Ventilação:** SpO₂ 94–98%, FR 10–12 irpm, VC protetor de 6–8 mL/kg de **peso predito** (~420–560 mL), ETCO₂ 35–40 mmHg.
 3. **C — Circulação:** PAM >65 mmHg com noradrenalina {peso:0.1-1:mcg/min:0} (2 mg/mL, ampola de 4 mL = 8 mg); ECG de 12 derivações imediato.
-4. **D — Neurológico:** Glasgow e pupilas; evitar hipo e hiperglicemia (140–180 mg/dL); se comatoso, controle de temperatura em 32–37,5 °C por ≥24 h — o essencial é prevenir febre.
+4. **D — Neurológico:** [Glasgow](#ferramenta-glasgow) e pupilas; evitar hipo e hiperglicemia (140–180 mg/dL); se comatoso, controle de temperatura em 32–37,5 °C por ≥24 h — o essencial é prevenir febre.
 
 **Exames urgentes:** gasometria, eletrólitos, lactato, troponina, hemograma, coagulograma, função renal, ECG de 12 derivações, ecocardiograma, RX de tórax.
 
