@@ -41,6 +41,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
 
     await page.click('#v-det a.row[href="#referencia-ref-teste"]');
     await page.waitForFunction(() => location.hash === '#referencia-ref-teste');
+    await page.waitForFunction(t => document.getElementById('ttl').textContent === t, 'Diretriz de teste', { timeout: 3000 }).catch(() => {});
     ok(await titulo() === 'Diretriz de teste', 'referência: abre a página dela', await titulo());
     const fora = page.locator('#v-det a.go');
     ok(await fora.getAttribute('href') === 'https://doi.org/10.0/teste' && await fora.getAttribute('target') === '_blank' && /noopener/.test(await fora.getAttribute('rel')),
@@ -64,6 +65,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     ok(await page.locator('#tools a.row[href="#referencias"]').count() === 1, 'Escalas e cálculos: atalho para todas as referências');
     await page.click('#tools a.row[href="#referencias"]');
     await page.waitForFunction(() => location.hash === '#referencias');
+    await page.waitForFunction(t => document.getElementById('ttl').textContent === t, 'Referências', { timeout: 3000 }).catch(() => {});
     const lista = page.locator('#v-det a.row[href="#referencia-ref-teste"]');
     ok(await titulo() === 'Referências' && /1 citação/.test(await lista.textContent()), 'todas as referências: lista com o número de citações', await titulo());
 
