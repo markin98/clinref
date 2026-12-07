@@ -34,3 +34,13 @@ Preparo da nitroglicerina e da dobutamina: [Aminas vasoativas](#tema-aminas-vaso
 
 - **Procurar o gatilho sempre:** má adesão, infecção, fibrilação atrial, isquemia, AINE, anemia, tireoide, sal e álcool.
 - **Alta só com:** peso estável, sem dispneia ao esforço leve, terapia oral otimizada, retorno agendado e **orientação de pesagem diária**.
+
+## Edema agudo de pulmão
+
+Na congestão pulmonar aguda, iniciar precocemente ventilação não invasiva (CPAP ou BiPAP) se não houver contraindicação; o guia de Plantão a aponta como medida que reduz intubação e mortalidade. O perfil hemodinâmico orienta o diurético e o vasodilatador; consulte [Aminas vasoativas](#tema-aminas-vasoativas) para preparo de nitroglicerina e dobutamina.
+
+**Não usar morfina de rotina** no edema agudo de pulmão. O guia antigo recomenda reservá-la para dor ou ansiedade significativa, com cautela.
+
+## Em outras condutas
+
+[Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial) · [Aminas vasoativas](#tema-aminas-vasoativas)
