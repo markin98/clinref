@@ -6,7 +6,11 @@ guias HTML antigos (`guias/`) para um app único (`app/`).
 - **Leia primeiro:** `docs/MIGRACAO.md` (roteiro e decisões já tomadas), `conteudo/README.md`
   (como escrever condutas) e `farmacos/README.md` (fichas de fármaco).
 - Conteúdo é Markdown em `conteudo/condutas/` e `farmacos/`. **`app/dados.js` é gerado** por
-  `python3 scripts/build.py` — nunca editar à mão; rodar o build depois de qualquer mudança.
+  `python3 scripts/build.py` (não é versionado; a publicação gera o seu) — nunca editar à mão;
+  rodar o build depois de qualquer mudança.
+- Offline e atualização: `sw.js` + bloco final de `app/index.html`. Mexeu neles, ou no que o app
+  carrega? Rodar `node testes/offline.js` (também roda no CI). Arquivo novo que o app precisa sem
+  sinal entra em `ARQUIVOS` do `sw.js`.
 - Uma informação, um lugar: não duplicar doses entre condutas; apontar para a ficha do fármaco.
 - Conteúdo clínico: conferir dose e indicação contra a fonte; não inventar referência.
 - Português do Brasil, tom direto. Negrito só no que muda conduta.

@@ -27,7 +27,8 @@ Para ver como no celular: no Chrome, F12 → ícone de dispositivo → 390 px de
 | Áreas e pendências | `conteudo/areas.json` | `pendentes` = links para o guia antigo até migrar |
 | Escalas e calculadoras | objeto `TOOL` em `app/index.html` | são código, não Markdown |
 | Dados do app | `app/dados.js` | **gerado** por `scripts/build.py` — nunca editar à mão |
-| Build automático | `.github/workflows/build.yml` | roda a cada push em `main` que mexe no conteúdo |
+| Publicação | `.github/workflows/publicar.yml` | a cada push em `main`: gera `dados.js`, carimba a versão e publica no Pages |
+| Offline e atualização | `sw.js` + fim de `app/index.html` | teste: `node testes/offline.js` (roda no CI) |
 | Conversor | `scripts/converter_guia.py` | seção ou item de guia antigo → `.md` de conduta |
 
 ## 2. Regras que valem para todas as etapas
@@ -124,9 +125,11 @@ python3 scripts/converter_guia.py plantao "neu:Hipertensão intracraniana" hiper
 - Lista "Formulários DSM": corrigir GAGE → **CAGE** e PANS → **PANSS**; **"SGIT" não foi
   identificado — perguntar ao Markim** antes de incluir.
 
-### Etapa 6 — Offline, ícone e troca da página inicial
+### Etapa 6 — Troca da página inicial
 
-- `sw.js`: incluir `app/index.html`, `app/dados.js` e a fonte no cache; subir a versão do cache.
+Offline, ícone próprio do app (`app/manifest.webmanifest`) e atualização sozinha já foram feitos
+na Etapa 1b (PR #5).
+
 - `manifest-clinref.webmanifest`: `start_url` apontando para `app/`.
 - `index.html` da raiz passa a abrir o app; os guias antigos vão para um link "Versão anterior".
 - Só depois de **todas** as pendências de `areas.json` zeradas: arquivar `guias/` (mover para

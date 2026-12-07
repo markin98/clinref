@@ -117,8 +117,7 @@ nunca um arquivo novo.
 3. Preencher os blocos do molde escolhido. Bloco sem dado confiável fica com `—`, nunca
    com informação estimada.
 4. Acrescentar a linha correspondente na tabela do índice acima.
-5. Rodar `python3 scripts/build.py` (ou só fazer o push: o GitHub Actions roda o build e atualiza
-   `app/dados.js` sozinho).
+5. Rodar `python3 scripts/build.py` (ou só fazer o push: a publicação gera `app/dados.js` sozinha).
 6. Registrar as fontes usadas (por chave — ver `referencias/README.md`) no fim da ficha
    e atualizar `atualizado:` no front matter. Só marcar `status: revisado` depois de
    conferir de fato contra a fonte primária.

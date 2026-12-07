@@ -1,0 +1,62 @@
+name: Publicar
+
+# Em PR: confere o build (campos, links) e testa o app no navegador (sem sinal, atualização).
+# Na main: gera app/dados.js, carimba a versão e publica no GitHub Pages.
+# Requer Settings → Pages → Source: "GitHub Actions".
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Gerar app/dados.js
+        # cp1252 = console do Windows: o build tem que passar nele também
+        run: PYTHONIOENCODING=cp1252 python3 scripts/build.py
+      - name: Carimbar a versão
+        # sw.js e app/index.html usam a versão para renovar a cópia offline e recarregar sozinhos
+        run: |
+          V="${GITHUB_SHA::12}"
+          sed -i "s/__VERSAO__/$V/g" sw.js app/index.html
+          printf '{"v":"%s"}\n' "$V" > versao.json
+          if grep -q __VERSAO__ sw.js app/index.html; then echo "carimbo da versão não pegou"; exit 1; fi
+      - name: Montar o site
+        run: rsync -a --exclude .git --exclude .github --exclude _site ./ _site/
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request'
+        with:
+          path: _site
+
+  testar:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Instalar o Playwright
+        run: npm i --no-save playwright && npx playwright install --with-deps chromium
+      - name: Testar sem sinal e atualização sozinha
+        run: node testes/offline.js
+
+  publicar:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.pub.outputs.page_url }}
+    steps:
+      - id: pub
+        uses: actions/deploy-pages@v5
