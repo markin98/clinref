@@ -185,6 +185,10 @@ details.ar .rows{padding:0 0 10px 38px}
 .fld label{font-size:13px;font-weight:600;color:var(--mut)}
 .fld select,.fld input{min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--card2);padding:0 14px;font-size:16px}
 .big{font-size:28px;font-weight:700;line-height:1.1}
+.seg.v{grid-template-columns:minmax(0,1fr)}
+.seg.v button{display:flex;align-items:center;gap:12px;text-align:left;padding:8px 14px;font-size:15px}
+.seg.v b{min-width:1.1em;font-size:17px;font-variant-numeric:tabular-nums}
+.chk .pt{margin-left:auto;padding-left:8px;min-width:3.4em;text-align:right;color:var(--mut);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
 </style>
 
 <style>
@@ -261,7 +265,7 @@ const PHQ=['Pouco interesse ou prazer em fazer as coisas','Sentir-se para baixo,
 const TUS=['Usa mais ou por mais tempo do que pretendia','Quer ou tenta reduzir, sem conseguir','Gasta muito tempo para obter, usar ou se recuperar','Fissura ou forte desejo de usar','Deixa de cumprir obrigações (trabalho, escola, casa)','Continua apesar de problemas sociais ou interpessoais','Abandonou atividades importantes','Usa em situações de risco físico','Continua apesar de problema físico ou psicológico causado pelo uso','Tolerância','Abstinência (ou usa para aliviá-la)'];
 const BZD=[['Diazepam',10,10],['Alprazolam',.5,1],['Bromazepam',5,6],['Clonazepam',.5,1],['Clordiazepóxido',25,25],['Flunitrazepam',1,1],['Lorazepam',1,1],['Zolpidem',10,20]];
 const TOOLS=[
-['Escalas',[['ciwa','CIWA-Ar','Abstinência alcoólica'],['phq9','PHQ-9','Rastreio e gravidade de depressão'],['','COWS','Abstinência de opioides'],['','AUDIT','Uso de álcool'],['','ASSIST (OMS)','Uso de substâncias'],['@../guias/paciente_critico/guia_bolso_paciente_critico.html#escalas','Glasgow e outras escalas do crítico','No guia anterior'],['@../guias/paciente_critico/guia_bolso_paciente_critico.html#ave','NIHSS','No guia anterior']]],
+['Escalas',[['ciwa','CIWA-Ar','Abstinência alcoólica'],['phq9','PHQ-9','Rastreio e gravidade de depressão'],['','COWS','Abstinência de opioides'],['','AUDIT','Uso de álcool'],['','ASSIST (OMS)','Uso de substâncias'],['glasgow','Glasgow','Nível de consciência e TCE · 3 a 15'],['qsofa','qSOFA','Gravidade em suspeita de sepse'],['wells-tvp','Wells — TVP','Probabilidade de trombose venosa profunda'],['wells-tep','Wells — TEP','Probabilidade de embolia pulmonar'],['has-bled','HAS-BLED','Risco de sangramento em anticoagulação'],['bps','BPS','Dor no paciente sedado ou intubado'],['killip','Killip','Congestão no IAM · tabela'],['atls','Classes de choque hemorrágico','ATLS · perda de sangue estimada · tabela'],['@../guias/paciente_critico/guia_bolso_paciente_critico.html#ave','NIHSS','No guia anterior']]],
 ['Checklists diagnósticos',[['tus','Transtorno por uso de substância','DSM-5-TR · conta critérios e gravidade'],['','Episódio depressivo maior','DSM-5-TR'],['','Mania e hipomania','DSM-5-TR'],['','TAG e pânico','DSM-5-TR']]],
 ['Calculadoras',[['conversor','Conversor de benzodiazepínicos','Equivalência para desmame'],['@../guias/plantao/guia_bolso_plantao.html#calc','Calculadoras do plantão','DHE, dengue, TFG, infusões — no guia anterior']]]];
 
@@ -348,6 +352,31 @@ function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
  const r=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:'';
  return{title:x.n,html:`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span></div><p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:15px">${esc(x.b)}</p><h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}`}}
 
+/* Escalas do paciente crítico: itens, pontos e cortes idênticos ao guia anterior (seção escalas).
+   Mudou um ponto ou um corte? testes/ferramentas.js tem que mudar junto.
+   marcar: itens sim/não que somam pontos · dominios: escolher uma opção por domínio.
+   faixa(total) devolve [interpretação, detalhe]. */
+const pts=v=>(v<0?'−':'+')+nf(Math.abs(v),1),num=v=>nf(v,1).replace('-','−');
+/* fontes: mesmas chaves e links de referencias/fontes.md */
+const lnk=(t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const resBox='<div class="res" aria-live="polite"><span class="sc" id="sc"></span><span class="lv" id="lv"></span></div>';
+function marcar(o){return{t:o.t,
+ render(){return`<p>${o.intro}</p><div>${o.it.map(([q,p],i)=>`<label class="chk"><input type="checkbox" data-i="${i}"><span>${esc(q)}</span><span class="pt">${pts(p)}</span></label>`).join('')}</div>${resBox}${o.depois||''}<p class="src">Fonte: ${o.fonte}</p>`},
+ bind(el){const up=()=>{const t=[...el.querySelectorAll('input:checked')].reduce((a,c)=>a+o.it[+c.dataset.i][1],0),[n,d]=o.faixa(t);el.querySelector('#sc').textContent=num(t);el.querySelector('#lv').innerHTML=`<b>${n}</b>${d?'<br>'+d:''}`};el.addEventListener('change',up);up()}}}
+function dominios(o){return{t:o.t,
+ render(){return`<p>${o.intro}</p>${o.d.map(([n,,ops],i)=>`<div class="item"><div class="q" id="q${i}">${esc(n)}</div><div class="seg v" role="group" aria-labelledby="q${i}">${ops.map(([p,x])=>`<button type="button" data-q="${i}" data-v="${p}" aria-pressed="false"><b>${p}</b><span>${esc(x)}</span></button>`).join('')}</div></div>`).join('')}${resBox}${o.depois||''}<p class="src">Fonte: ${o.fonte}</p>`},
+ bind(el){const s=o.d.map(()=>null);const up=()=>{el.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',s[+b.dataset.q]===+b.dataset.v));
+  const falta=o.d.filter((_,i)=>s[i]===null).map(x=>x[0].toLowerCase());
+  if(falta.length){el.querySelector('#sc').textContent='—';el.querySelector('#lv').innerHTML=`<b>Incompleta</b><br>Falta: ${esc(falta.join(', '))}`;return}
+  const t=s.reduce((a,b)=>a+b,0),[n,d]=o.faixa(t);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=`<b>${n}</b><br>${d}<br>${o.d.map((x,i)=>x[1]+s[i]).join('')} = ${t}`};
+  el.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b){s[+b.dataset.q]=+b.dataset.v;up()}});up()}}}
+function consulta(t,html){return{t,render:()=>html,bind(){}}}
+const tabela=(h,r)=>`<div class="mt"><table><thead><tr>${h.map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${r.map(l=>`<tr>${l.map((c,i)=>i?`<td>${c}</td>`:`<th scope="row">${c}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const ATLS=[['Classe I','&lt; 15% (&lt; 750 mL)','Normal','Normal','14–20','&gt; 30 mL/h','Pouco ansioso','Cristaloide'],
+ ['Classe II','15–30% (750–1.500 mL)','↑ (100–120)','Normal (↑ diastólica)','20–30','20–30 mL/h','Ansioso','Cristaloide'],
+ ['Classe III','31–40% (1.500–2.000 mL)','↑↑ (120–140)','↓','30–40','5–15 mL/h','Confuso','<b>Cristaloide + sangue</b>'],
+ ['Classe IV','&gt; 40% (&gt; 2.000 mL)','↑↑↑ (&gt; 140)','↓↓','&gt; 35','Desprezível','Confuso ou letárgico','<b>Sangue + hemostasia urgente</b>']];
+
 function stepper(i,n,max,v){return`<div class="item"><div class="q">${esc(n)}</div><div class="step"><button type="button" data-d="-1" data-i="${i}" aria-label="Diminuir ${esc(n)}">−</button><output id="o${i}" aria-live="polite">${v}</output><button type="button" data-d="1" data-i="${i}" aria-label="Aumentar ${esc(n)}">+</button><small>0 a ${max}</small></div></div>`}
 const TOOL={
 ciwa:{t:'CIWA-Ar',render(){const s=LS.get('ciwa',CIWA.map(()=>0));return`<p>Pontue cada item conforme a observação. Meta: manter abaixo de 8.</p>${CIWA.map(([n,m],i)=>stepper(i,n,m,s[i])).join('')}<div class="res" aria-live="polite"><span class="sc" id="sc"></span><span class="lv" id="lv"></span></div><button class="sbox" type="button" id="zero" style="justify-content:center">Zerar</button><p class="src">Fonte: Sullivan et al., 1989. Escore máximo 67.</p>`},
@@ -359,7 +388,42 @@ phq9:{t:'PHQ-9',render(){const O=['Nenhuma vez','Vários dias','Mais da metade',
 tus:{t:'Transtorno por uso de substância',render(){return`<p>Padrão problemático de uso nos últimos 12 meses. Marque os critérios presentes.</p><div>${TUS.map((q,i)=>`<label class="chk"><input type="checkbox" data-i="${i}"><span>${i+1}. ${esc(q)}</span></label>`).join('')}</div><div class="res" aria-live="polite"><span class="sc" id="sc">0</span><span class="lv" id="lv"></span></div><div class="cl info">Tolerância e abstinência <b>não contam</b> quando o uso é de medicação prescrita sob supervisão. Especificar: em remissão inicial (3–12 meses), sustentada (&gt; 12 meses), em ambiente protegido, em terapia de manutenção.</div><a class="go" href="#tema-diagnostico-dual">Diagnóstico dual${I.chev}</a><p class="src">Critérios parafraseados do DSM-5-TR · material do CERSAM AD.</p>`},
  bind(el){const up=()=>{const t=el.querySelectorAll('input:checked').length;el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=t<2?'<b>Não preenche</b><br>Necessário ≥ 2 critérios':t<4?'<b>Leve</b><br>2–3 critérios':t<6?'<b>Moderado</b><br>4–5 critérios':'<b>Grave</b><br>6 ou mais critérios'};el.addEventListener('change',up);up()}},
 conversor:{t:'Conversor de benzodiazepínicos',render(){const o=BZD.map(([n])=>`<option>${n}</option>`).join('');return`<div class="fld"><label for="cf">De</label><select id="cf">${o}</select></div><div class="fld"><label for="cd">Dose diária (mg)</label><input id="cd" type="number" inputmode="decimal" min="0" step="0.25" value="2"></div><div class="fld"><label for="ct">Para</label><select id="ct">${o}</select></div><div class="res" aria-live="polite"><span class="lv" id="lv"></span></div><div class="cl warn">As tabelas divergem em até 2×. <b>Converta para menos e ajuste pela clínica</b> — idosos e hepatopatas, menos ainda. O valor de início já é o menor da faixa.</div><a class="go" href="#tema-desmame-bzd">Protocolo de desmame${I.chev}</a>`},
- bind(el){const f=el.querySelector('#cf'),d=el.querySelector('#cd'),t=el.querySelector('#ct');f.value='Clonazepam';t.value='Diazepam';const up=()=>{const A=BZD.find(x=>x[0]===f.value),B=BZD.find(x=>x[0]===t.value),v=parseFloat(String(d.value).replace(',','.'))||0;const lo=v/A[2]*B[1],hi=v/A[1]*B[2];const fm=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:2});el.querySelector('#lv').innerHTML=`<span class="big">${fm(lo)} mg</span><br>de ${esc(t.value.toLowerCase())} por dia para começar${hi-lo>.001?' · faixa da literatura '+fm(lo)+'–'+fm(hi)+' mg':''}`};[f,d,t].forEach(x=>x.addEventListener('input',up));up()}}
+ bind(el){const f=el.querySelector('#cf'),d=el.querySelector('#cd'),t=el.querySelector('#ct');f.value='Clonazepam';t.value='Diazepam';const up=()=>{const A=BZD.find(x=>x[0]===f.value),B=BZD.find(x=>x[0]===t.value),v=parseFloat(String(d.value).replace(',','.'))||0;const lo=v/A[2]*B[1],hi=v/A[1]*B[2];const fm=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:2});el.querySelector('#lv').innerHTML=`<span class="big">${fm(lo)} mg</span><br>de ${esc(t.value.toLowerCase())} por dia para começar${hi-lo>.001?' · faixa da literatura '+fm(lo)+'–'+fm(hi)+' mg':''}`};[f,d,t].forEach(x=>x.addEventListener('input',up));up()}},
+glasgow:dominios({t:'Escala de coma de Glasgow',intro:'Melhor resposta em cada domínio. Escore de 3 a 15.',
+ d:[['Abertura ocular','O',[[4,'Espontânea'],[3,'Ao comando verbal'],[2,'À dor'],[1,'Nenhuma']]],
+  ['Resposta verbal','V',[[5,'Orientado'],[4,'Confuso'],[3,'Palavras inapropriadas'],[2,'Sons incompreensíveis'],[1,'Nenhuma']]],
+  ['Resposta motora','M',[[6,'Obedece a comandos'],[5,'Localiza a dor'],[4,'Retirada à dor (flexão normal)'],[3,'Flexão anormal (decorticação)'],[2,'Extensão anormal (descerebração)'],[1,'Nenhuma']]]],
+ faixa:t=>t>=13?['13–15 · TCE leve','Observação; TC conforme critérios de risco']:t>=9?['9–12 · TCE moderado','TC de crânio, monitorização, reavaliação frequente']:['≤ 8 · TCE grave','<b>Via aérea definitiva (IOT)</b> + TC de crânio + suporte neurointensivo'],
+ depois:`<div class="cl info">Registrar sempre discriminado (ex.: O3V4M5 = 12) — a tendência ao longo do tempo vale mais que o número isolado. Se intubado, o V não é avaliável: anotar "V1t" ou usar a ECG-P (pupilar). Fatores que confundem: sedação, álcool ou drogas, hipoglicemia, hipóxia — corrigir antes de atribuir o rebaixamento à lesão.</div><a class="go" href="#tema-avaliacao-inicial-xabcde">Avaliação inicial — XABCDE${I.chev}</a>`,
+ fonte:lnk('Teasdale e Jennett, 1974','https://doi.org/10.1016/S0140-6736(74)91639-0')+' · '+lnk('ATLS','https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/')+'.'}),
+qsofa:marcar({t:'qSOFA',intro:'Sinal de gravidade em paciente com suspeita de infecção. Marque os critérios presentes.',
+ it:[['Frequência respiratória ≥ 22 irpm',1],['Alteração do nível de consciência (Glasgow < 15)',1],['PAS ≤ 100 mmHg',1]],
+ faixa:t=>t>=2?['≥ 2 · alto risco','Desfecho desfavorável provável — acionar investigação e tratamento de sepse. É gatilho de alerta, não critério diagnóstico.']:['Abaixo de 2','Não descarta sepse: o qSOFA é pouco sensível para rastrear.'],
+ depois:`<div class="cl warn"><b>Mudou:</b> a diretriz vigente de sepse recomenda <b>NEWS, NEWS2, MEWS ou SIRS em vez do qSOFA</b> como ferramenta isolada de rastreio hospitalar. O qSOFA continua útil como marcador de gravidade já instalada.</div><a class="go" href="#tema-choque">Choque: ressuscitação e alvos${I.chev}</a>`,
+ fonte:lnk('Seymour et al., 2016 (Sepsis-3)','https://doi.org/10.1001/jama.2016.0288')+' · Surviving Sepsis Campaign.'}),
+'wells-tvp':marcar({t:'Escore de Wells — TVP',intro:'Marque os critérios presentes.',
+ it:[['Câncer ativo',1],['Paralisia ou imobilização de membro inferior',1],['Acamado > 3 dias ou cirurgia maior < 12 semanas',1],['Dor à palpação do trajeto venoso profundo',1],['Edema de todo o membro',1],['Panturrilha > 3 cm maior que a contralateral',1],['Edema depressível no membro sintomático',1],['Veias colaterais superficiais (não varicosas)',1],['TVP prévia documentada',1],['Diagnóstico alternativo tão ou mais provável',-2]],
+ faixa:t=>t<=0?['≤ 0 · baixa probabilidade','D-dímero negativo exclui']:t<=2?['1–2 · probabilidade intermediária','']:['≥ 3 · alta probabilidade','Partir para Doppler; considerar anticoagulação empírica'],
+ fonte:lnk('Wells et al., 2003','https://doi.org/10.1056/NEJMoa023153')+'.'}),
+'wells-tep':marcar({t:'Escore de Wells — TEP',intro:'Marque os critérios presentes.',
+ it:[['Sinais clínicos de TVP',3],['TEP é o diagnóstico mais provável',3],['Frequência cardíaca > 100 bpm',1.5],['Imobilização > 3 dias ou cirurgia < 4 semanas',1.5],['TVP ou TEP prévios',1.5],['Hemoptise',1],['Câncer ativo (tratado nos últimos 6 meses)',1]],
+ faixa:t=>t<=4?['≤ 4 · TEP improvável','D-dímero; se negativo, exclui']:['> 4 · TEP provável','Angio-TC de tórax direto'],
+ depois:'<div class="cl warn"><b>Instabilidade hemodinâmica:</b> não esperar exame, considerar trombólise.</div>',
+ fonte:lnk('Wells et al., 2000','https://doi.org/10.1055/s-0037-1613830')+'.'}),
+'has-bled':marcar({t:'HAS-BLED',intro:'Risco de sangramento em anticoagulação. Marque os critérios presentes.',
+ it:[['H — Hipertensão não controlada (PAS > 160)',1],['A — Função renal alterada',1],['A — Função hepática alterada',1],['S — AVC prévio',1],['B — Sangramento prévio ou predisposição',1],['L — INR lábil (se em varfarina)',1],['E — Idade > 65 anos',1],['D — Drogas (AINE ou antiagregante)',1],['D — Álcool',1]],
+ faixa:t=>t>=3?['≥ 3 · alto risco de sangramento','Corrigir fatores modificáveis e intensificar o seguimento']:['Abaixo de 3','Abaixo do corte de alto risco'],
+ depois:'<div class="cl">≥ 3 <b>não é contraindicação a anticoagular</b> — serve para identificar e corrigir fatores modificáveis (controlar PA, suspender AINE, reduzir álcool) e intensificar o seguimento.</div>',
+ fonte:lnk('Pisters et al., 2010','https://doi.org/10.1378/chest.10-0134')+'.'}),
+bps:dominios({t:'BPS — dor no paciente sedado',intro:'Behavioral Pain Scale, para paciente sedado ou intubado. Escore de 3 a 12.',
+ d:[['Expressão facial','F',[[1,'Relaxada'],[2,'Parcialmente tensa'],[3,'Totalmente tensa'],[4,'Careta']]],
+  ['Membros superiores','MS',[[1,'Sem movimento'],[2,'Parcialmente fletidos'],[3,'Muito fletidos, com flexão de dedos'],[4,'Permanentemente retraídos']]],
+  ['Adaptação à ventilação','V',[[1,'Tolera bem'],[2,'Tosse, mas tolera'],[3,'Briga com o ventilador'],[4,'Impossível ventilar']]]],
+ faixa:t=>t<=5?['≤ 5 · no alvo','Alvo: ≤ 5']:['&gt; 5 · dor não controlada','Ajustar a analgesia antes de aprofundar a sedação (<i>analgesia-first</i>)'],
+ depois:`<a class="go" href="#tema-sedoanalgesia-pos-iot">Sedoanalgesia pós-IOT${I.chev}</a>`,
+ fonte:lnk('Payen et al., 2001','https://doi.org/10.1097/00003246-200112000-00004')+'.'}),
+killip:consulta('Classificação de Killip',`<p>Gravidade do IAM pela congestão à admissão.</p>${tabela(['Classe','Achado','Mortalidade aproximada'],[['I','Sem sinais de congestão','~5%'],['II','Estertores em bases, B3, turgência jugular','~10%'],['III','Edema agudo de pulmão','~40%'],['IV','Choque cardiogênico','~80%']])}<a class="go" href="#tema-sindrome-coronariana-aguda">Síndrome coronariana aguda${I.chev}</a><a class="go" href="#tema-choque-cardiogenico">Choque cardiogênico${I.chev}</a><p class="src">Fonte: ${lnk('Killip e Kimball, 1967','https://doi.org/10.1016/0002-9149(67)90023-9')}.</p>`),
+atls:consulta('Classes de choque hemorrágico',`<p>Perda de sangue estimada no trauma (adulto).</p>${ATLS.map(([c,...v])=>`<div class="tc"><div class="k">${c}</div><dl>${['Perda de sangue','Frequência cardíaca','Pressão arterial','Frequência respiratória','Diurese','Nível de consciência','Conduta'].map((n,i)=>`<dt>${n}</dt><dd>${v[i]}</dd>`).join('')}</dl></div>`).join('')}<div class="cl warn">Jovens compensam bem e podem manter a PA normal até perdas grandes — <b>taquicardia e queda da pressão de pulso aparecem antes da hipotensão</b>. Betabloqueado, idoso e gestante mascaram os sinais.</div><a class="go" href="#tema-avaliacao-inicial-xabcde">Avaliação inicial — XABCDE${I.chev}</a><p class="src">Fonte: ${lnk('American College of Surgeons, ATLS','https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/')}.</p>`)
 };
 
 /* ---------- ROTAS ---------- */
