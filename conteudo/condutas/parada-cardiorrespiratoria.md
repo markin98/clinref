@@ -2,66 +2,138 @@
 titulo: Parada cardiorrespiratória
 area: emerg
 ordem: 1
-tags: PCR · RCP · FV · TV sem pulso · AESP · assistolia
-fontes: AHA Guidelines for CPR and ECC (2025), partes 7, 9 e 10 · Resuscitation Council UK, Adult Advanced Life Support, Special Circumstances e Ethics Guidelines (2025)
+tags: PCR · RCP · FV · TV sem pulso · AESP · assistolia · ACLS
+fontes: American Heart Association, Guidelines for CPR and Emergency Cardiovascular Care · Sociedade Brasileira de Cardiologia, Diretriz de Ressuscitação Cardiopulmonar e Cuidados de Emergência
 status: migrado
 atualizado: 2026-12-07
 ---
 
-## Reconheça e comece em até 10 s
+## Reconhecimento — até 10 s
 
-1. Confirme irresponsividade e respiração ausente ou agônica (gasping). Cheque o pulso carotídeo por no máximo 10 s. Sem pulso definido, **inicie RCP imediatamente**.
-2. Acione a equipe e peça o desfibrilador. Comprima a metade inferior do esterno a 100–120/min, profundidade de 5–6 cm no adulto, com reexpansão completa. Troque o compressor a cada 2 min ou se fadiga.
-3. Ventile com bolsa-válvula-máscara, 30:2 sem via aérea avançada. Use O₂ a 100% durante a RCP; dê cada ventilação em 1 s, só até o tórax se elevar.
-4. Conecte o monitor/desfibrilador. O líder distribui compressão, via aérea, acesso/medicações, desfibrilação e registro; verbalize condutas, tempos e doses.
+- Inconsciência (chamar e estimular).
+- Ausência de pulso carotídeo (máx. 10 s).
+- Respiração anormal (ausente ou gasping) → **iniciar RCP imediatamente**.
 
-## FV ou TV sem pulso — choque
+| Compressões | Especificação |
+|---|---|
+| Frequência | 100–120/min |
+| Profundidade | 5–6 cm (adulto) |
+| Posição | Metade inferior do esterno |
+| Relação C:V | 30:2 sem via aérea avançada; contínua após IOT (100–120/min + 10 ventilações/min) |
+| Troca de compressor | A cada 2 min |
 
-1. **1º choque:** bifásico conforme o fabricante (120–200 J; se desconhecido, use a energia máxima disponível); monofásico 360 J. Retome RCP por 2 min e obtenha acesso IV/IO.
-2. **2º choque**, se persistir: retome RCP por 2 min e dê **adrenalina 1 mg IV/IO**, repetir a cada 3–5 min. Use 1 mL da apresentação de 1 mg/mL para preparar a dose conforme o protocolo local.
-3. **3º choque**, se persistir: retome RCP por 2 min e dê **amiodarona 300 mg IV/IO** (2 ampolas de 150 mg/3 mL) **ou** lidocaína {peso:1-1.5:mg:1} IV/IO (a 2%: {peso:0.05-0.075:mL:1}). Trate as causas reversíveis.
-4. Nos ciclos seguintes, mantenha a adrenalina no intervalo e trate as causas. Se o ritmo seguir chocável e houver indicação de segunda dose do antiarrítmico: amiodarona 150 mg (1 ampola; total 450 mg) **ou**, se a escolha foi lidocaína, {peso:0.5-0.75:mg:1} (limite acumulado: {peso:3:mg:1}).
+## Organização da equipe
 
-> [!aviso] Retome as compressões imediatamente depois do choque, sem checar pulso nesse momento. Reavalie o ritmo a cada 2 min; se o ritmo ficar organizado, cheque o pulso rapidamente.
+| Função | Responsabilidade |
+|---|---|
+| Líder | Coordena, decide e comunica — **verbaliza todas as ações em voz alta** |
+| Compressores 1 e 2 | Compressões de alta qualidade, revezando a cada 2 min |
+| Via aérea | Ventilação com BVM, preparo e realização da IOT |
+| Acesso e drogas | Acesso IV/IO, preparo e administração das medicações |
+| Monitor e tempo | Cronometra os ciclos de 2 min, registra eventos e doses |
+| Desfibrilador | Prepara as pás, carrega e aplica os choques |
 
-- Posicione as pás em anterolateral: infraclavicular direita e linha axilar média esquerda no 5º espaço intercostal. Anteroposterior é alternativa se a posição padrão não for viável (por exemplo, dispositivo implantado sob a pá).
-- FV/TV sem pulso persistente após 3 choques corretos: confira a posição das pás e considere trocar o vetor para anteroposterior. Não use desfibrilação sequencial dupla de rotina.
+## Ritmo chocável — FV ou TV sem pulso
 
-## Assistolia ou AESP — não choque
+1. **1º choque:** 200 J bifásico / 360 J monofásico → RCP 2 min → **adrenalina 1 mg** = 1 ampola (1 mg/mL), sem diluir.
+2. **2º choque:** RCP 2 min → **amiodarona 300 mg** = 2 ampolas (150 mg/3 mL) em 20 mL de SG 5%. Alternativa: **lidocaína** {peso:1-1.5:mg:0} (a 2%: {peso:0.05-0.075:mL:1}).
+3. **3º choque:** RCP 2 min → **adrenalina 1 mg** (1 ampola); manter a cada 3–5 min.
+4. **4º choque em diante:** **amiodarona 150 mg** = 1 ampola (2ª e última dose; total 450 mg) + **adrenalina 1 mg** a cada 3–5 min.
 
-1. Continue RCP e dê **adrenalina 1 mg IV/IO assim que possível**, repetindo no mesmo intervalo de 3–5 min.
-2. Procure e trate causas reversíveis. Reavalie o ritmo a cada 2 min. Não use atropina de rotina na PCR.
+> [!aviso] Verificar o ritmo a cada 2 min. Depois do choque, retomar a RCP **imediatamente** — não checar pulso.
 
-## Via aérea, acesso e monitorização
+> [!nota] **Pás ou eletrodos:** anterolateral é o padrão — uma infraclavicular direita (paraesternal) e outra no ápice (linha axilar média, 5º espaço intercostal esquerdo). Anteroposterior se mama volumosa, marca-passo ou CDI no local padrão, ou pás muito próximas.
 
-- Prefira acesso IV; tente IO se não obtiver IV rapidamente (por exemplo, após 2 tentativas). Escolha o sítio IO conforme dispositivo e protocolo.
-- Considere via aérea avançada na RCP prolongada, se a ventilação com máscara for inadequada ou se houver alto risco de aspiração, sem atrasar compressões nem desfibrilação. Se a intubação não for viável, use dispositivo supraglótico.
-- Com via aérea avançada, faça compressões contínuas e 1 ventilação a cada 6 s (10/min). **Evite hiperventilar.** Confirme o tubo com capnografia de onda contínua. Aumento abrupto do ETCO₂ sugere RCE, mas não confirma sozinho.
+> [!nota] **Acesso IV/IO:** sem IV periférico em 2 tentativas ou 90 s, partir para IO. Sítio padrão: tíbia proximal, 2 cm abaixo e medial à tuberosidade tibial, agulha perpendicular ao osso.
 
-## Trate as causas reversíveis — 5 H e 5 T
+> [!nota] **FV/TV refratária (≥3 choques sem sucesso):** considerar desfibrilação sequencial dupla — dois desfibriladores, pás em posições diferentes, choques quase simultâneos. Evidência emergente (DOSE-VF, 2022) de melhor sobrevida; exige 2 aparelhos e equipe treinada — usar se disponível na instituição.
+
+## Ritmo não chocável — assistolia ou AESP
+
+1. **Não chocar.**
+2. RCP contínua de alta qualidade.
+3. **Adrenalina 1 mg** (1 mg/mL, ampola de 1 mL) imediatamente; repetir a cada 3–5 min.
+4. Investigar e tratar as causas reversíveis — é a prioridade.
+5. Verificar o ritmo a cada 2 min.
+
+## Medicações na PCR
+
+| Droga | Dose | Limite |
+|---|---|---|
+| Adrenalina | 1 mg IV/IO = 1 ampola (1 mg/mL), a cada 3–5 min — dose fixa, não é por kg | Sem limite — **nunca aumentar a dose** |
+| Amiodarona | 300 mg → 150 mg = 2 ampolas → 1 ampola (150 mg/3 mL) — dose fixa | Máximo 2 doses (450 mg) |
+| Lidocaína (alternativa) | {peso:1-1.5:mg:0} → {peso:0.5-0.75:mg:1} | Máximo {peso:3:mg:0} |
+| Bicarbonato 8,4% | {peso:1:mEq:0} (mL = mEq) | Só se hipercalemia, acidose grave ou intoxicação por tricíclico |
+| Sulfato de magnésio 50% | 1–2 g (ampola de 10 mL = 5 g: fazer 2–4 mL) | Torsades ou hipomagnesemia |
+| Atropina | — | Removida das diretrizes de PCR |
+
+## Via aérea na PCR
+
+| Situação | Conduta |
+|---|---|
+| Antes da via aérea avançada | BVM 30:2, 1 s por ventilação, elevando o tórax visivelmente |
+| Indicações de IOT | RCP prolongada, ventilação inadequada com BVM, alto risco de aspiração |
+| Após IOT | 10 ventilações/min; compressões contínuas, sem pausa |
+| Confirmação | Capnografia; ETCO₂ de 10–20 mmHg durante a RCP; >40 mmHg sugere RCE |
+| IOT impossível ou falha | Dispositivo supraglótico — máscara laríngea (inserção rápida, sem laringoscopia) ou tubo esofágico-traqueal (Combitube). Aceitável como via aérea definitiva durante a RCP |
+| FiO₂ | 100% durante toda a RCP |
+
+> [!aviso] Evitar hiperventilação — piora o prognóstico.
+
+## Causas reversíveis — 5 H e 5 T
 
 ### 5 H
 
-- Hipóxia: confira via aérea e ventilação; O₂ a 100% durante RCP.
-- Hipovolemia: controle a fonte e use hemoderivados se houver hemorragia; se perda não hemorrágica, SF 0,9% rápido (1–2 L), reavaliando.
-- Hidrogênio (acidose): priorize RCP eficaz, ventilação adequada e tratamento da causa. Não use bicarbonato de rotina nem só pelo pH.
-- Hipo/hipercalemia: na hipocalemia, reponha potássio conforme protocolo. Na PCR por hipercalemia, siga o protocolo específico (cálcio, bicarbonato e medidas para reduzir o potássio); não trate hipocalemia e hipercalemia da mesma forma.
-- Hipotermia: reaquecimento ativo, fluidos aquecidos e manta térmica. Considere ressuscitação prolongada.
+| Causa | Tratamento |
+|---|---|
+| Hipóxia | Ventilar, IOT, FiO₂ 100% |
+| Hipovolemia | SF 0,9% rápido (1–2 L), hemoderivados, controlar a fonte de sangramento |
+| Hidrogênio (acidose) | Bicarbonato {peso:1:mEq:0} (8,4%: 1 mL = 1 mEq) se pH <7,1, com ventilação adequada |
+| Hipo/hipercalemia | Cálcio 10% 10 mL, insulina + glicose / reposição de K⁺ |
+| Hipotermia | Reaquecimento ativo, SF aquecido, manta térmica |
 
 ### 5 T
 
-- Tensão no tórax (pneumotórax hipertensivo): descompressão imediata seguida de dreno.
-- Tamponamento cardíaco: pericardiocentese ou toracotomia, conforme a causa e os recursos.
-- Toxinas: trate conforme o agente; naloxona em intoxicação por opioides, sem atrasar RCP; bicarbonato 8,4% {peso:1:mEq:1} na intoxicação por tricíclicos (1 mL = 1 mEq), conforme protocolo toxicológico. Não use flumazenil na PCR.
-- Trombose coronariana: acione a hemodinâmica se houver suspeita de oclusão coronariana; reavalie a estratégia de reperfusão após RCE.
-- Trombose pulmonar: considere fibrinólise se TEP for a causa provável (alteplase 50 mg IV em bolus é o esquema do guia anterior; confirme protocolo local). Em casos selecionados, considere manter RCP por 60–90 min após a fibrinólise.
+| Causa | Tratamento |
+|---|---|
+| Tensão (pneumotórax) | Descompressão com agulha — **2º EIC na linha hemiclavicular** (ou 5º EIC na linha axilar média) + dreno torácico |
+| Tamponamento cardíaco | Pericardiocentese; preparar toracotomia se trauma |
+| Toxinas | Naloxona (opioides) · bicarbonato (tricíclicos) · flumazenil (benzodiazepínico — cautela: pode precipitar convulsão) |
+| Trombose coronariana (IAM) | Angioplastia primária; fibrinolítico se indisponível |
+| Trombose pulmonar (TEP) | Alteplase 50 mg (frasco-ampola de 50 mg) IV em bolus; manter RCP prolongada (pode passar de 60 min) |
 
-Para torsades de pointes ou hipomagnesemia: sulfato de magnésio 1–2 g (se solução a 50%, 2–4 mL). Não use magnésio de rotina na PCR.
+## Quando interromper a RCP
 
-## Decisão de encerrar a RCP
+- **RCE:** pulso palpável, PA mensurável, ETCO₂ >40 mmHg sustentado, movimento ou respiração espontânea.
+- Assistolia/AESP refratária por ≥20–30 min, com RCP de qualidade, causas reversíveis tratadas e sem RCE em nenhum momento.
+- ETCO₂ persistentemente <10 mmHg após 20 min de RCP no paciente intubado — preditor forte de futilidade; a decisão é sempre multifatorial.
+- Morte óbvia: rigidez, livores, decomposição, lesões incompatíveis com a vida.
+- Contexto irreversível: doença terminal documentada, diretivas antecipadas de vontade.
 
-- Se houver pulso palpável, PA mensurável ou outros sinais de RCE, confirme circulação e inicie os cuidados pós-parada.
-- **Não encerre apenas pelo tempo de RCP, ritmo ou ETCO₂.** ETCO₂ persistentemente <10 mmHg após 20 min em paciente intubado é apenas um dado. Considere qualidade da RCP, eventos de RCE, causas reversíveis e contexto clínico; siga protocolo e documente a decisão.
-- Hipotermia, intoxicação, afogamento, TEP trombolisado e gestação podem exigir estratégia e duração específicas. Respeite diretivas antecipadas aplicáveis e verifique critérios locais para não iniciar em caso de morte evidente.
+| Duração da RCP | Referência |
+|---|---|
+| Padrão | 20 min de RCP de alta qualidade |
+| Ideal (se houver recursos) | 30 min |
+| **Exceções — prolongar** | Hipotermia, intoxicação, afogamento, TEP trombolisado, gestante — podem exigir **>60 min** ("não está morto até estar aquecido e morto") |
+
+| Sugere futilidade (considerar parar) | Sugere bom prognóstico (continuar) |
+|---|---|
+| ETCO₂ <10 mmHg persistente após 20 min | ETCO₂ >10–15 mmHg |
+| FV de amplitude progressivamente menor ("FV fina") | FV/TV como ritmo inicial |
+| PCR não presenciada, >15 min sem RCP | PCR presenciada com RCP imediata |
+| Sem RCE em nenhum momento após 30 min | RCE transitório durante as manobras |
+| Tempo de baixo débito >60 min | Causa reversível identificada e tratável |
+
+## Checklist do líder — a cada checagem de ritmo (2 min)
+
+- RCP de qualidade? (profundidade 5–6 cm, 100–120/min, reexpansão completa)
+- Compressor cansado? Trocar.
+- Ritmo avaliado em <10 s? Choque aplicado se indicado?
+- RCP retomada imediatamente após o choque?
+- Adrenalina no ciclo certo (a cada 3–5 min)?
+- Amiodarona feita (após o 2º choque)?
+- Via aérea adequada? Acesso IV/IO funcionando?
+- 5 H e 5 T revisados?
+- Tempo total de RCP registrado e comunicado à equipe?
 
 [→ Cuidados pós-RCE](#tema-parada-cardiorrespiratoria-pos-rce)
