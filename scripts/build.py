@@ -95,7 +95,10 @@ def farmacos():
     return D
 
 def main():
-    areas = json.loads((RAIZ / 'conteudo/areas.json').read_text(encoding='utf-8'))
+    # O console do Windows (cp1252) não tem "→" nem tudo o que as mensagens usam: sem isto o
+    # print quebra depois de gravar o arquivo e o build sai com erro.
+    sys.stdout.reconfigure(errors='replace')
+    areas =json.loads((RAIZ / 'conteudo/areas.json').read_text(encoding='utf-8'))
     T, D = condutas(), farmacos()
     ids_area = {a['id'] for a in areas}
     for k, t in T.items():

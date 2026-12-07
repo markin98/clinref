@@ -6,9 +6,12 @@
 <meta name="theme-color" content="#F3F4F7">
 <title>ClinRef</title>
 <link rel="icon" href="../icones/clinref.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../icones/clinref-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fontes/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+/* Figtree servida daqui (não do Google) para funcionar sem sinal. Licença: fontes/OFL.txt */
+@font-face{font-family:Figtree;font-style:normal;font-weight:400 700;font-display:swap;src:url(fontes/figtree.woff2) format('woff2')}
 /* VOICE: app clínico calmo, direto, legível com sono às 4h da manhã
    IDEA: app de bolso estilo Android moderno — barra inferior, busca sempre à mão, atalhos em blocos
    PICTURE: a própria interface: grade de atalhos no início, listas que se abrem, fichas de fármaco
@@ -208,7 +211,7 @@ details.ar .rows{padding:0 0 10px 38px}
   <div class="bd" id="sr"></div>
 </div>
 
-<script src="dados.js"></script>
+<script src="dados.js?v=__VERSAO__"></script>
 <script>
 {
 const I={
@@ -371,6 +374,25 @@ function applyTheme(){if(mode)document.documentElement.dataset.theme=mode;else d
 $('thm').addEventListener('click',()=>{const i=MODES.findIndex(x=>x[0]===mode);mode=MODES[(i+1)%3][0];LS.set('theme',mode);applyTheme()});
 applyTheme();
 addEventListener('hashchange',route);route();
+}
+</script>
+<script>
+/* Funciona sem sinal e se atualiza sozinho (ver ../sw.js). A publicação troca __VERSAO__ pelo
+   commit e grava ../versao.json. Ao voltar do segundo plano com versão nova, recarrega — exceto
+   no meio de uma escala: aí espera a próxima troca de tela. */
+{
+const VERSAO='__VERSAO__';
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){
+ addEventListener('load',()=>navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(()=>{}));
+ let nova=false;
+ const recarregar=()=>{if(nova&&!location.hash.startsWith('#ferramenta-'))location.reload()};
+ document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState!=='visible'||VERSAO.startsWith('__'))return;
+  fetch('../versao.json',{cache:'no-store'}).then(r=>r.ok?r.json():null)
+   .then(j=>{if(j&&j.v&&j.v!==VERSAO){nova=true;recarregar()}}).catch(()=>{});
+ });
+ addEventListener('hashchange',recarregar);
+}
 }
 </script>
 </body>
