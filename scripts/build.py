@@ -22,6 +22,11 @@ def frente(texto, arq):
         meta[k.strip()] = v.strip()
     return meta, corpo
 
+# Ferramentas de TOOLS em app/index.html que condutas podem linkar (#ferramenta-<id>).
+# testes/test_build.py confere que esta lista é a mesma do app.
+FERRAMENTAS = ('ciwa', 'phq9', 'tus', 'conversor', 'glasgow', 'qsofa', 'wells-tvp', 'wells-tep', 'has-bled', 'bps',
+               'killip', 'atls')
+
 TIPOS = {'aviso': 'warn', 'info': 'info', 'nota': 'cl', 'ok': 'ok'}
 
 def blocos(md, arq):
@@ -123,7 +128,7 @@ def main():
     for k, t in T.items():
         if t['a'] not in ids_area: ERROS.append(f'condutas/{k}.md: área "{t["a"]}" não existe em areas.json')
     alvos = {'tema-' + k for k in T} | {'farmaco-' + d['id'] for d in D} | \
-            {'ferramenta-' + x for x in ('ciwa', 'phq9', 'tus', 'conversor')}
+            {'ferramenta-' + x for x in FERRAMENTAS}
     def links(bs, onde):
         for b in bs:
             txts = [b.get('x')] if isinstance(b.get('x'), str) else (b.get('x') or [])
