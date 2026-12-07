@@ -2,36 +2,56 @@
 titulo: Parada cardiorrespiratória — cuidados pós-RCE
 area: emerg
 ordem: 1
-tags: PCR · RCP · retorno da circulação espontânea · pós-parada
-fontes: AHA Guidelines for CPR and ECC (2025), parte 11 · Resuscitation Council UK, Post-resuscitation Care Guidelines (2025) · ACC/AHA, Acute Coronary Syndromes Guideline (2025)
+tags: PCR · RCP · retorno da circulação espontânea · pós-parada · controle de temperatura
+fontes: American Heart Association, Guidelines for CPR and Emergency Cardiovascular Care · Sociedade Brasileira de Cardiologia, Diretriz de Ressuscitação Cardiopulmonar e Cuidados de Emergência
 status: migrado
 atualizado: 2026-12-07
 ---
 
-## Estabilize após o retorno da circulação espontânea
+## Estabilização — A, B, C, D
 
-1. Via aérea: confirme a posição do tubo por capnografia e fixe-o; intube se necessário.
-2. Ventilação: titule O₂ para SpO₂ de 94–98% assim que a leitura for confiável. Use VC de 6–8 mL/kg de **peso predito**. FR inicial de 10–12 irpm; ajuste pela gasometria para PaCO₂ de 35–45 mmHg.
-3. Circulação: evite hipotensão; alvo inicial de PAM ≥65 mmHg. Faça ECG de 12 derivações imediatamente.
-4. Neurológico: avalie Glasgow e pupilas; monitore a glicemia (alvo de 140–180 mg/dL no guia anterior). Se persistir coma, inicie protocolo de controle de temperatura.
+1. **A — Via aérea:** confirmar ou realizar a IOT e fixar o tubo.
+2. **B — Ventilação:** SpO₂ 94–98%, FR 10–12 irpm, VC protetor de 6–8 mL/kg de **peso predito** (~420–560 mL), ETCO₂ 35–40 mmHg.
+3. **C — Circulação:** PAM >65 mmHg com noradrenalina {peso:0.1-1:mcg/min:0} (2 mg/mL, ampola de 4 mL = 8 mg); ECG de 12 derivações imediato.
+4. **D — Neurológico:** Glasgow e pupilas; evitar hipo e hiperglicemia (140–180 mg/dL); se comatoso, controle de temperatura em 32–37,5 °C por ≥24 h — o essencial é prevenir febre.
 
-## Suporte hemodinâmico e arritmia
+**Exames urgentes:** gasometria, eletrólitos, lactato, troponina, hemograma, coagulograma, função renal, ECG de 12 derivações, ecocardiograma, RX de tórax.
 
-- Hipotensão: titular noradrenalina {peso:0.1-1:mcg/min:1} conforme perfusão (apresentação do guia: 2 mg/mL, ampola de 4 mL = 8 mg; confira o rótulo).
-- Disfunção de VE com hipoperfusão: considerar dobutamina {peso:2-20:mcg/min:0} (12,5 mg/mL, ampola de 20 mL = 250 mg).
-- Vasopressina adjuvante: dose do guia anterior de 0,03 U/min (20 U/mL, ampola de 1 mL); indicação conforme causa e protocolo local.
-- FV/TV recorrente após RCE: se selecionada amiodarona em infusão, 1 mg/min por 6 h, depois 0,5 mg/min (900 mg nas primeiras 24 h; 50 mg/mL, ampola de 3 mL = 150 mg). Se perder o pulso, retome o protocolo de PCR.
+## Medicações pós-RCE
 
-## Investigue e trate a causa
+| Indicação | Droga e dose |
+|---|---|
+| Suporte hemodinâmico (1ª escolha) | Noradrenalina {peso:0.1-1:mcg/min:0} (2 mg/mL, ampola de 4 mL = 8 mg) |
+| Disfunção de VE | Dobutamina {peso:2-20:mcg/min:0} (12,5 mg/mL, ampola de 20 mL = 250 mg) |
+| Vasopressor adjuvante | Vasopressina 0,03 U/min (20 U/mL, ampola de 1 mL) |
+| FV/TV recorrente pós-RCE | Amiodarona em infusão (50 mg/mL, ampola de 3 mL = 150 mg): 900 mg/24 h — 1 mg/min por 6 h, depois 0,5 mg/min |
+| SCA como causa (IAM com supra) | AAS 300 mg VO/SNG + clopidogrel 300–600 mg + heparina se indicada |
+| Convulsão pós-RCE | 1ª linha: midazolam {peso:0.1-0.2:mg:1} IV (5 mg/mL, ampola de 3 mL = 15 mg) → 2ª linha: fenitoína {peso:15-20:mg:0} IV (50 mg/mL, ampola de 5 mL = 250 mg) |
 
-- Supra de ST persistente ou forte suspeita de oclusão coronariana com instabilidade: acione a hemodinâmica. Se IAM com supra, defina AAS, inibidor P2Y₁₂ e anticoagulação conforme a estratégia de reperfusão, o risco hemorrágico e o protocolo de SCA.
-- Ecocardiograma: função de VE, tamponamento, valvopatia e sinais de TEP. RX de tórax: posição do tubo, pneumotórax e congestão.
-- Conforme suspeita: TC de crânio se trauma ou déficit focal; angio-TC de tórax se suspeita de TEP ou dissecção; FAST se suspeita de sangramento intra-abdominal no trauma.
-- Colha gasometria, eletrólitos, lactato, troponina, hemograma, coagulograma e função renal.
+## Investigação da causa da PCR
 
-## Proteção neurológica e destino
+| Exame | Objetivo |
+|---|---|
+| ECG de 12 derivações | Supra de ST → cateterismo urgente |
+| Ecocardiograma | Função de VE, tamponamento, valvopatia, sinais de TEP |
+| RX de tórax | Pneumotórax, posição do tubo, congestão |
+| TC de crânio | Se trauma ou déficit neurológico focal |
+| Angio-TC de tórax | Suspeita de TEP ou dissecção de aorta |
+| USG FAST | Sangramento intra-abdominal (trauma) |
 
-- Se persistir coma após RCE, **previna febre ativamente**: alvo ≤37,5 °C por 36–72 h. Se for necessário resfriar, use técnica de superfície ou endovascular, conforme o protocolo e os recursos disponíveis. Não use rotineiramente infusão rápida de grandes volumes de soro gelado no pré-hospitalar.
-- Não aqueça ativamente só para normalizar a temperatura se o paciente estiver comatoso e já estiver entre 32–36 °C. Individualize alvo e reaquecimento pelo protocolo local, sobretudo se houver instabilidade, sangramento ou infecção grave.
-- Trate convulsões; use EEG quando disponível. Considerar levetiracetam ou [valproato](#farmaco-valproato-divalproato) como primeira linha de antiepiléptico, além de sedativos sob monitorização, conforme o protocolo hospitalar.
-- Se intubado, ajuste a sedoanalgesia conforme o protocolo de pós-IOT. Encaminhe à UTI se houver VM, infusão vasoativa ou coma; transfira se o recurso necessário não estiver disponível.
+## Controle de temperatura
+
+| Fase | Meta e método |
+|---|---|
+| Controle de temperatura | 32–37,5 °C por ≥24 h — prevenir e tratar febre ativamente; hipotermia de 32–34 °C é opção, não exigência. Manta térmica, bolsas de gelo em axilas e virilhas, ou SF 0,9% gelado EV |
+| Reaquecimento | Gradual, 0,25–0,5 °C/h |
+| Normotermia | 36–37,5 °C — evitar febre ativamente por 72 h |
+| **Indicação** | Comatoso (Glasgow ≤8) após RCE — benefício maior se o ritmo inicial era chocável |
+| **Cautela** | Instabilidade hemodinâmica grave, sangramento ativo, infecção grave |
+
+## Sedação e destino
+
+- **Sedação:** mesmo esquema da sedoanalgesia pós-IOT.
+- **Destino:** UTI se precisar de VM, droga vasoativa ou estiver em coma; hemodinâmica urgente se IAM com supra; transferir para centro terciário se faltar recurso.
+
+[→ Algoritmo da PCR](#tema-parada-cardiorrespiratoria)
