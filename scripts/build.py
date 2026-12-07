@@ -80,22 +80,60 @@ def pesos(corpo, arq):
         elif p.group(5) and float(p.group(5)) <= 0:
             ERROS.append(f'{arq}: dose por peso com máximo zero: {m.group(0)}')
 
-def condutas():
+# Referências: registro central em referencias/fontes.md (uma linha por fonte, com link). Condutas
+# citam por chave em `fontes:`; fichas, na linha `**Fontes:**`. O app mostra as fontes de cada
+# página, a página de cada referência (link externo + onde é citada) e a lista de todas.
+CHAVE = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
+
+def registro():
+    R, sec, cols = {}, '', None
+    for linha in (RAIZ / 'referencias/fontes.md').read_text(encoding='utf-8').splitlines():
+        if linha.startswith('## '): sec, cols = linha[3:].strip(), None; continue
+        if not linha.startswith('|'): cols = None; continue
+        cel = [c.strip() for c in linha.strip().strip('|').split('|')]
+        if cols is None: cols = [c.lower() for c in cel]; continue
+        if re.fullmatch(r'[-: ]+', cel[0]) or 'chave' not in cols: continue
+        d = dict(zip(cols, cel)); k = d['chave']
+        if not CHAVE.fullmatch(k): ERROS.append(f'referencias/fontes.md: chave inválida: {k!r} (minúsculas, números e hífen)'); continue
+        if k in R: ERROS.append(f'referencias/fontes.md: chave repetida: {k}')
+        link = d.get('link', '')
+        if link in ('', '—', '-'): link = ''
+        elif not re.fullmatch(r'https?://\S+', link): ERROS.append(f'referencias/fontes.md: link inválido em {k}: {link}')
+        R[k] = {'n': d.get('fonte', k), 'v': d.get('versão/ano', ''), 's': d.get('situação', d.get('observação', '')),
+                'u': link, 'g': sec, 'c': []}
+    return R
+
+def citar(txt, onde, R):
+    """Fontes de uma página → (chaves do registro, texto livre). Só chaves: "a, b". Texto antigo
+    (sem chave) continua aceito, separado por " · ", e pode misturar chaves."""
+    partes = [p for p in re.split(r'\s*[,·]\s*', txt.strip()) if p]
+    if partes and all(CHAVE.fullmatch(p) for p in partes):
+        for p in partes:
+            if p not in R: ERROS.append(f'{onde}: fonte "{p}" não está em referencias/fontes.md')
+        return [p for p in partes if p in R], ''
+    chaves, livre = [], []
+    for p in (x.strip() for x in txt.split('·')):
+        if p in R: chaves.append(p)
+        elif p: livre.append(p)
+    return chaves, ' · '.join(livre)
+
+def condutas(R):
     T = {}
     for f in sorted((RAIZ / 'conteudo/condutas').glob('*.md')):
         meta, corpo = frente(f.read_text(encoding='utf-8'), f.name)
         pesos(corpo, f'condutas/{f.name}')
         for k in ('titulo', 'area', 'ordem'):
             if k not in meta: ERROS.append(f'condutas/{f.name}: falta "{k}"')
+        chaves, livre = citar(meta.get('fontes', ''), f'condutas/{f.name}', R)
         T[f.stem] = {'t': meta.get('titulo', f.stem), 'a': meta.get('area', ''), 'o': int(meta.get('ordem', 99) or 99),
-                     'tags': meta.get('tags', ''), 'src': meta.get('fontes', ''), 'st': meta.get('status', ''),
+                     'tags': meta.get('tags', ''), 'f': chaves, 'src': livre, 'st': meta.get('status', ''),
                      'up': meta.get('atualizado', ''), 'b': blocos(corpo, f.name)}
     return T
 
 USO = [('uso', 'u'), ('dose', 'd'), ('apresentacoes', 'a'), ('farmacocinetica', 'p'), ('alertas', 'al'),
        ('interacoes', 'ix'), ('gestacao', 'g'), ('desmame', 'w')]
 
-def farmacos():
+def farmacos(R):
     D = []
     for f in sorted((RAIZ / 'farmacos').glob('*.md')):
         if f.name == 'README.md' or f.name.startswith('TEMPLATE'): continue
@@ -103,10 +141,13 @@ def farmacos():
         if '{peso' in texto:
             ERROS.append(f'farmacos/{f.name}: {{peso…}} só funciona em condutas — na ficha, escreva a dose por kg')
         meta, corpo = frente(texto, f.name)
+        m = re.search(r'^\*\*Fontes:\*\*[ \t]*(.*)$', corpo, re.M)
+        chaves, livre = citar(m.group(1), f'farmacos/{f.name}', R) if m else ([], '')
+        if m: corpo = corpo[:m.start()] + corpo[m.end():]
         for k in ('farmaco', 'classe_app', 'subclasse', 'uso', 'dose', 'alertas'):
             if not meta.get(k): ERROS.append(f'farmacos/{f.name}: falta "{k}" (camada de uso)')
         d = {'id': f.stem, 'n': meta.get('farmaco', f.stem), 'k': meta.get('classe_app', ''), 's': meta.get('subclasse', ''),
-             'b': meta.get('marcas', ''), 'st': meta.get('status', ''), 'up': meta.get('atualizado', '')}
+             'b': meta.get('marcas', ''), 'st': meta.get('status', ''), 'up': meta.get('atualizado', ''), 'f': chaves, 'src': livre}
         for k, v in USO: d[v] = meta.get(k, '')
         est = blocos(corpo, f.name) if corpo.strip() else []
         if est: d['est'] = est
@@ -118,7 +159,12 @@ def main():
     # print quebra depois de gravar o arquivo e o build sai com erro.
     sys.stdout.reconfigure(errors='replace')
     areas =json.loads((RAIZ / 'conteudo/areas.json').read_text(encoding='utf-8'))
-    T, D = condutas(), farmacos()
+    R = registro()
+    T, D = condutas(R), farmacos(R)
+    for k, t in T.items():
+        for c in t['f']: R[c]['c'].append('tema-' + k)
+    for d in D:
+        for c in d['f']: R[c]['c'].append('farmaco-' + d['id'])
     ids_area = {a['id'] for a in areas}
     for k, t in T.items():
         if t['a'] not in ids_area: ERROS.append(f'condutas/{k}.md: área "{t["a"]}" não existe em areas.json')
@@ -132,15 +178,19 @@ def main():
                 for h in re.findall(r'\]\(#([\w-]+)\)', t):
                     if h not in alvos: ERROS.append(f'{onde}: link para #{h} não existe')
             if b['t'] == 'go' and b['to'] not in alvos: ERROS.append(f'{onde}: link para #{b["to"]} não existe')
+    alvos |= {'referencia-' + k for k in R} | {'referencias'}
     for k, t in T.items(): links(t['b'], f'condutas/{k}.md')
     for d in D: links(d.get('est', []), f'farmacos/{d["id"]}.md')
     if ERROS:
         print('Build falhou:\n- ' + '\n- '.join(ERROS)); sys.exit(1)
     js = '/* Gerado por scripts/build.py — não editar à mão. Edite conteudo/ e farmacos/. */\nwindow.CR=' + \
-         json.dumps({'areas': areas, 'T': T, 'D': D}, ensure_ascii=False, separators=(',', ':')) + ';\n'
+         json.dumps({'areas': areas, 'T': T, 'D': D, 'R': R}, ensure_ascii=False, separators=(',', ':')) + ';\n'
     (RAIZ / 'app').mkdir(exist_ok=True)
     (RAIZ / 'app/dados.js').write_text(js, encoding='utf-8')
     print(f'ok: {len(T)} condutas, {len(D)} fármacos ({sum(1 for d in D if "est" in d)} com Aprofundar) → app/dados.js ({len(js)//1024} KB)')
+    citadas = [r for r in R.values() if r['c']]
+    print(f'   referências: {len(R)} no registro, {len(citadas)} citadas ({sum(1 for r in citadas if not r["u"])} delas sem link); '
+          f'sem fonte do registro: {sum(1 for t in T.values() if not t["f"])} condutas, {sum(1 for d in D if not d["f"])} fichas')
 
 if __name__ == '__main__':
     main()
