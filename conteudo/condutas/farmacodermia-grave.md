@@ -29,4 +29,4 @@ Use diante de exantema associado a medicamento com sinais de gravidade ou suspei
 > [!aviso] **Cruzada com o guia de psicofarmacologia:** a titulação lenta da lamotrigina existe por causa disso, e a associação com valproato dobra o risco. **Rash nas primeiras 8 semanas de lamotrigina: suspender e não reintroduzir.** Registrar a alergia em prontuário e orientar o paciente a nunca mais usar a classe.
 ## Em outras condutas
 
-[Anafilaxia e alergias](#tema-anafilaxia-alergia)
+[Choque — manejo da anafilaxia](#tema-choque)

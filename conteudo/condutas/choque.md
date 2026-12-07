@@ -48,7 +48,9 @@ atualizado: 2026-12-07
 - **Séptico com noradrenalina em dose crescente — associar vasopressina** 0,03 U/min (dose fixa). Sugerida quando a noradrenalina passa de ~{peso:0.25-0.5:mcg/min:1}; poupa catecolamina.
 - **PA inadequada com noradrenalina + vasopressina — acrescentar adrenalina** {peso:0.01-0.5:mcg/min:1}. Onde não há vasopressina, a adrenalina pode ser a associada à noradrenalina.
 - **Disfunção cardíaca com hipoperfusão persistente apesar de volume e PA adequados — dobutamina** (12,5 mg/mL, ampola de 20 mL = 250 mg) {peso:2.5-20:mcg/min:0}, associada à noradrenalina; ou adrenalina isolada. Não há dado suficiente para preferir dobutamina ou milrinona; **levosimendana não é recomendada** nesse cenário.
-- **Anafilaxia — adrenalina IM 0,3–0,5 mg** (1 mg/mL, ampola de 1 mL = 1 mg) na face lateral da coxa. Primeira droga, antes de qualquer outra; repetir a cada 5–15 min.
+- **Anafilaxia — adrenalina IM 0,3–0,5 mg no adulto ou 0,01 mL/kg na criança (máx. 0,3 mL)** (1 mg/mL, ampola de 1 mL = 1 mg) na face lateral da coxa. Primeira droga, antes de qualquer outra; repetir a cada 5–15 min.
+
+**Complementos do Guia de Plantão para anafilaxia:** nos casos graves/PCR, adrenalina IV diluída (1 ampola em 9 mL de SF 0,9%; administrar 0,1–0,3 mL em 5 min); metilprednisolona 125 mg ou hidrocortisona 500 mg EV; difenidramina ou prometazina IM; famotidina 20 mg EV como adjuvante (o guia registra que ranitidina foi retirada do mercado); O₂ 8–10 L/min sob máscara. Após resolução completa, observar por no mínimo 4–6 h; estender se reação grave/refratária, broncoespasmo importante, múltiplas doses de adrenalina ou reação bifásica prévia.
 - **Bradicardia como mecanismo:** atropina, depois marca-passo. **Dopamina caiu em desuso:** mais taquiarritmia e sinal de maior mortalidade.
 
 > [!nota] **Acesso periférico não é motivo para atrasar.** A diretriz vigente de sepse sugere **iniciar o vasopressor em veia periférica** para restaurar a PAM, em vez de esperar o acesso central. Use a veia mais calibrosa e proximal possível, vigie o sítio de perto e providencie o acesso central em seguida. Diluições: [Aminas vasoativas](#tema-aminas-vasoativas).
@@ -86,6 +88,5 @@ atualizado: 2026-12-07
 
 [→ Choque cardiogênico: SCAI e suporte mecânico](#tema-choque-cardiogenico)
 
-- **Anafilaxia e alergias:** [tratamento e observação](#tema-anafilaxia-alergia).
 - **Choque hemorrágico:** [classes do ATLS](#ferramenta-atls); ácido tranexâmico e protocolo de transfusão maciça em [Avaliação inicial — XABCDE](#tema-avaliacao-inicial-xabcde).
 - **Ritmo de parada e causas reversíveis:** [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria).
