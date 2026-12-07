@@ -3,8 +3,8 @@ titulo: Abstinência alcoólica
 area: dep
 ordem: 1
 tags: CIWA delirium tremens convulsão tiamina wernicke diazepam lorazepam
-fontes: CIWA-Ar (Sullivan, 1989) · Guia de psiquiatria ClinRef
-status: revisado
+fontes: CIWA-Ar (Sullivan, 1989) · Guia de psiquiatria ClinRef · guia-plantao
+status: migrado
 atualizado: 2026-12-07
 ---
 
@@ -22,6 +22,7 @@ atualizado: 2026-12-07
 ## Tratamento
 
 - **Diazepam 10–20 mg VO** guiado por sintomas (CIWA-Ar), reavaliando a cada 1–2 h — menos dose total que horário fixo
+- **Delirium tremens** (48–96 h, com confusão, tremor e disautonomia ± febre): benzodiazepínico EV em doses altas + suporte intensivo; se refratário, associar fenobarbital e manejar em urgência/CTI, conforme o Guia de Plantão.
 - **Hepatopatia grave ou idoso:** lorazepam 1–4 mg
 - **Tiamina antes de qualquer glicose:** profilaxia 250–300 mg/dia; suspeita de Wernicke 500 mg EV 8/8 h por 2–3 dias
 - Repor K⁺, Mg²⁺ e fósforo; hidratação cuidadosa

@@ -3,7 +3,7 @@ titulo: AVE — complicações da trombólise e primeiras 48 h
 area: neuro
 ordem: 2
 tags: AVC acidente vascular encefálico pós-trombólise sangramento angioedema disfagia deglutição glicemia antiagregação AAS profilaxia TEV transformação hemorrágica edema maligno
-fontes: aha-asa-ave-isquemico, ms-avc
+fontes: aha-asa-ave-isquemico, ms-avc, guia-plantao
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -31,5 +31,7 @@ atualizado: 2026-12-07
 | Deterioração | Piora do nível de consciência → TC imediata: transformação hemorrágica, edema maligno de ACM, hidrocefalia |
 
 > [!nota] Doses e apresentações completas (nimodipina, anti-hipertensivos EV, reversão de anticoagulação): Guia de Plantão, seção Neurologia.
+
+Na manutenção do AVE isquêmico, o Guia de Plantão lista AAS 100 mg (2 comprimidos), atorvastatina 20–80 mg e enoxaparina 40 mg SC/dia.
 
 [→ AVE isquêmico — reconhecimento e reperfusão](#tema-ave-isquemico)

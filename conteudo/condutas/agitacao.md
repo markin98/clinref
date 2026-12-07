@@ -3,8 +3,8 @@ titulo: Agitação aguda
 area: psiq
 ordem: 6
 tags: contenção química HF haldol fenergan midazolam olanzapina contenção mecânica
-fontes: Guia de psiquiatria ClinRef · ABP — Emergências psiquiátricas
-status: revisado
+fontes: Guia de psiquiatria ClinRef · ABP — Emergências psiquiátricas · guia-plantao
+status: migrado
 atualizado: 2026-12-07
 ---
 
@@ -37,6 +37,7 @@ atualizado: 2026-12-07
 |---|---|---|---|
 | HF | Haloperidol 5 mg IM + prometazina 50 mg IM | Agitação psicótica ou maníaca grave — referência | Prometazina reduz a distonia e soma sedação |
 | HF oral | Haloperidol 25–50 gotas + prometazina 25–50 mg VO | Mesma indicação, se aceitar | Preferir sempre que possível |
+| Associação VO com clonazepam descrita no Guia de Plantão | Clonazepam 10–20 gotas (1–2 mg) associado ao haloperidol VO já listado | Se aceita medicação oral | Reavaliar em 30–60 min; repetir uma vez se necessário. Ver [ficha de clonazepam](#farmaco-clonazepam) |
 | Haloperidol + midazolam | Haloperidol 5 mg IM + midazolam 7,5–15 mg IM | Agitação intensa | Maior risco respiratório; sinais vitais a cada 15 min |
 
 > [!aviso] **Flumazenil não é o plano.** Na depressão respiratória por midazolam a conduta é suporte ventilatório: o flumazenil pode precipitar convulsão refratária em usuário crônico de BZD. O antídoto de verdade é a bolsa-válvula-máscara.

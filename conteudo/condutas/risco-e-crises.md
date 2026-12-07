@@ -3,12 +3,14 @@ titulo: Risco suicida e crises
 area: psiq
 ordem: 8
 tags: suicídio · psicose · personalidade
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · guia-plantao
 status: migrado
 atualizado: 2026-12-07
 ---
 
 ## Avaliação de risco suicida
+
+> [!aviso] **O risco clínico precede o psiquiátrico:** intoxicação medicamentosa, rebaixamento, lesões ou instabilidade exigem estabilização/encaminhamento à urgência clínica antes da conduta psiquiátrica.
 
 > [!nota] **Perguntar sobre suicídio não induz suicídio.** Perguntar diretamente alivia e é a única forma de avaliar. A sequência é: ideação → planejamento → método → acesso ao meio → intenção → preparativos. Cada degrau aumenta o risco.
 
