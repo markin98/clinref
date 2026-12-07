@@ -56,12 +56,7 @@
   "id": "infecto",
   "nome": "Infectologia",
   "icone": "bug",
-  "pendentes": [
-   [
-    "Infectologia (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#inf"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "gi",
