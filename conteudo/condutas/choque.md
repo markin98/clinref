@@ -86,5 +86,6 @@ atualizado: 2026-12-07
 
 [→ Choque cardiogênico: SCAI e suporte mecânico](#tema-choque-cardiogenico)
 
+- **Anafilaxia e alergias:** [tratamento e observação](#tema-anafilaxia-alergia).
 - **Choque hemorrágico:** [classes do ATLS](#ferramenta-atls); ácido tranexâmico e protocolo de transfusão maciça em [Avaliação inicial — XABCDE](#tema-avaliacao-inicial-xabcde).
 - **Ritmo de parada e causas reversíveis:** [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria).

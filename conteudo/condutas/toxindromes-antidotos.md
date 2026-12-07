@@ -67,6 +67,19 @@ atualizado: 2026-12-07
 | Bradicardia + hipotensão refratária | Betabloqueador, bloqueador de canal de cálcio, digoxina, clonidina, organofosforado |
 | Hipoglicemia persistente | Insulina, sulfonilureia (usar octreotida), álcool, betabloqueador |
 
+## Esquemas do Guia de Plantão
+
+O guia antigo traz também estas apresentações e esquemas. Na intoxicação por paracetamol, descreve N-acetilcisteína por via oral: ataque de 140 mg/kg, seguido de 17 doses de 70 mg/kg a cada 4 h.
+
+| Situação | Esquema do guia antigo |
+|---|---|
+| Intoxicação por organofosforado ou carbamato (“chumbinho”) | Atropina 0,5 mg/mL: 1–2 ampolas em bolus, repetir até controle dos sintomas muscarínicos; o guia não estabelece dose máxima |
+| Intoxicação por cocaína com sintomas adrenérgicos | Midazolam: diluir 1 ampola em 9 mL de água destilada e administrar 5 mL. Como alternativa, diazepam conforme intensidade |
+| Intoxicação por opioide | Naloxona 0,4 mg EV a cada 2–3 min até FR >12, máximo aproximado de 10 mg; sem acesso, 0,8 mg IM. Manter suporte ventilatório e vigiar re-sedação |
+| Intoxicação por benzodiazepínico | Flumazenil 0,2 mg EV em 30 s; repetir a cada minuto até 1 mg. Evitar em uso crônico de BZD ou coingestão de tricíclico; suporte ventilatório costuma bastar |
+
+Na intoxicação grave por cocaína com taquicardia ventricular ou QRS largo, o guia orienta bicarbonato de sódio e desaconselha betabloqueador.
+
 ## Em outras condutas
 
 - **Rebaixamento — abordagem inicial:** [Avaliação inicial — XABCDE](#tema-avaliacao-inicial-xabcde).
