@@ -73,12 +73,7 @@
   "id": "renal",
   "nome": "Renal, metabólico e endócrino",
   "icone": "drop",
-  "pendentes": [
-   [
-    "Renal, metabólico e endócrino (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#ren"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "pal",
