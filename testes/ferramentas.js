@@ -1,0 +1,122 @@
+// Teste das escalas do paciente crítico (Glasgow, qSOFA, Wells TVP e TEP, HAS-BLED, BPS) e das tabelas
+// de consulta (Killip, classes de choque do ATLS): pontos de cada item, cortes de cada faixa e a
+// interpretação. Os valores esperados aqui foram copiados do guia anterior (seção escalas): se um
+// ponto ou um corte mudar no app, este teste falha.
+//
+// Uso:  npm i --no-save playwright && npx playwright install chromium
+//       node testes/ferramentas.js
+// CHROME=<caminho do chrome.exe> usa um Chromium já instalado.
+const { chromium } = require('playwright');
+const { spawn, execFileSync } = require('child_process');
+const path = require('path');
+
+const REPO = path.resolve(__dirname, '..'), PORTA = 8131, BASE = `http://localhost:${PORTA}`;
+const PY = process.platform === 'win32' ? 'python' : 'python3';
+let falhas = 0;
+const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c || visto === undefined ? '' : ` — veio: ${JSON.stringify(visto)}`)); if (!c) falhas++; };
+const fmt = v => String(v).replace('.', ',').replace('-', '−');
+
+// itens sim/não: pontos de cada item, na ordem da tela; casos: [itens marcados, escore, trecho da interpretação]
+const MARCAR = {
+  qsofa: { pts: [1, 1, 1], casos: [
+    [[], '0', 'Abaixo de 2'], [[0], '1', 'Abaixo de 2'], [[0, 1], '2', '≥ 2 · alto risco'], [[0, 1, 2], '3', '≥ 2 · alto risco']] },
+  'wells-tvp': { pts: [1, 1, 1, 1, 1, 1, 1, 1, 1, -2], casos: [
+    [[9], '−2', '≤ 0 · baixa probabilidade'], [[], '0', '≤ 0 · baixa probabilidade'], [[0, 9], '−1', '≤ 0 · baixa probabilidade'],
+    [[0], '1', '1–2 · probabilidade intermediária'], [[0, 1], '2', '1–2 · probabilidade intermediária'],
+    [[0, 1, 2], '3', '≥ 3 · alta probabilidade'], [[0, 1, 2, 3, 4, 5, 6, 7, 8], '9', '≥ 3 · alta probabilidade']] },
+  'wells-tep': { pts: [3, 3, 1.5, 1.5, 1.5, 1, 1], casos: [
+    [[], '0', '≤ 4 · TEP improvável'], [[0, 5], '4', '≤ 4 · TEP improvável'], [[2, 3, 5], '4', '≤ 4 · TEP improvável'],
+    [[0, 2], '4,5', '> 4 · TEP provável'], [[0, 1, 2, 3, 4, 5, 6], '12,5', '> 4 · TEP provável']] },
+  'has-bled': { pts: [1, 1, 1, 1, 1, 1, 1, 1, 1], casos: [
+    [[], '0', 'Abaixo de 3'], [[0, 1], '2', 'Abaixo de 3'], [[1, 2, 8], '3', '≥ 3 · alto risco de sangramento'],
+    [[0, 1, 2, 3, 4, 5, 6, 7, 8], '9', '≥ 3 · alto risco de sangramento']] },
+};
+// um valor por domínio: pontos das opções, na ordem da tela; casos: [escolhas, escore, interpretação, discriminado]
+const DOMINIOS = {
+  glasgow: { ops: [[4, 3, 2, 1], [5, 4, 3, 2, 1], [6, 5, 4, 3, 2, 1]], casos: [
+    [[4, 5, 6], '15', '13–15 · TCE leve', 'O4V5M6 = 15'], [[3, 4, 6], '13', '13–15 · TCE leve', 'O3V4M6 = 13'],
+    [[2, 4, 6], '12', '9–12 · TCE moderado', 'O2V4M6 = 12'], [[1, 2, 6], '9', '9–12 · TCE moderado', 'O1V2M6 = 9'],
+    [[1, 2, 5], '8', '≤ 8 · TCE grave', 'O1V2M5 = 8'], [[1, 1, 1], '3', '≤ 8 · TCE grave', 'O1V1M1 = 3']],
+    falta: 'Falta: resposta verbal, resposta motora' },
+  bps: { ops: [[1, 2, 3, 4], [1, 2, 3, 4], [1, 2, 3, 4]], casos: [
+    [[1, 1, 1], '3', '≤ 5 · no alvo'], [[2, 2, 1], '5', '≤ 5 · no alvo'], [[2, 2, 2], '6', '> 5 · dor não controlada'],
+    [[4, 4, 4], '12', '> 5 · dor não controlada']],
+    falta: 'Falta: membros superiores, adaptação à ventilação' },
+};
+
+(async () => {
+  execFileSync(PY, [path.join(REPO, 'scripts/build.py')], { env: { ...process.env, PYTHONIOENCODING: 'utf-8' } });
+  const srv = spawn(PY, [path.join(__dirname, 'servidor.py'), REPO, String(PORTA)], { stdio: 'inherit' });
+  for (let i = 0; i < 100; i++) { try { const r = await fetch(BASE + '/app/'); await r.text(); if (r.ok) break; } catch (e) {} await new Promise(r => setTimeout(r, 100)); }
+  const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 800 } })).newPage();
+    const abrir = async id => { await page.goto(BASE + '/app/#ferramentas'); await page.goto(BASE + '/app/#ferramenta-' + id); await page.waitForSelector('#v-det.on'); };
+    const res = async () => ({ sc: (await page.textContent('#sc')).trim(), lv: (await page.innerText('#lv')).trim() });
+    // alvos de toque da ferramenta aberta: nenhum menor que 44 px de altura
+    const alvosPequenos = () => page.$$eval('#v-det button, #v-det label.chk, #v-det a.go', l => l.filter(e => e.getBoundingClientRect().height < 44).map(e => e.textContent.trim()));
+
+    await page.goto(BASE + '/app/#ferramentas');
+    const lista = await page.$$eval('#tools a.row', l => l.map(a => a.getAttribute('href')));
+    for (const id of [...Object.keys(MARCAR), ...Object.keys(DOMINIOS), 'killip', 'atls'])
+      ok(lista.includes('#ferramenta-' + id), `lista de escalas tem ${id}`);
+    ok(!lista.some(h => /#escalas$/.test(h)), 'lista de escalas não aponta mais para o guia anterior (#escalas)');
+    ok(lista.some(h => /guia_bolso_plantao\.html#calc$/.test(h)), 'calculadoras do Plantão continuam (parte 2 da etapa 5)');
+
+    for (const [id, { pts, casos }] of Object.entries(MARCAR)) {
+      await abrir(id);
+      const n = await page.locator('#v-det input[type=checkbox]').count();
+      ok(n === pts.length, `${id}: ${pts.length} itens`, n);
+      ok((await alvosPequenos()).length === 0, `${id}: alvos de toque ≥ 44 px`, await alvosPequenos());
+      for (let i = 0; i < pts.length; i++) {
+        await page.check(`#v-det input[data-i="${i}"]`);
+        const r = await res();
+        ok(r.sc === fmt(pts[i]), `${id}: item ${i + 1} vale ${fmt(pts[i])}`, r.sc);
+        await page.uncheck(`#v-det input[data-i="${i}"]`);
+      }
+      for (const [marcados, sc, lv] of casos) {
+        await abrir(id);
+        for (const i of marcados) await page.check(`#v-det input[data-i="${i}"]`);
+        const r = await res();
+        ok(r.sc === sc && r.lv.startsWith(lv), `${id}: itens [${marcados}] → ${sc}, "${lv}"`, r);
+      }
+    }
+
+    for (const [id, { ops, casos, falta }] of Object.entries(DOMINIOS)) {
+      await abrir(id);
+      const vistos = await page.$$eval('#v-det .seg', gs => gs.map(g => [...g.querySelectorAll('button')].map(b => +b.dataset.v)));
+      ok(JSON.stringify(vistos) === JSON.stringify(ops), `${id}: opções e pontos de cada domínio`, vistos);
+      ok((await alvosPequenos()).length === 0, `${id}: alvos de toque ≥ 44 px`, await alvosPequenos());
+      let r = await res();
+      ok(r.sc === '—' && r.lv.startsWith('Incompleta'), `${id}: sem resposta, sem escore`, r);
+      await page.click(`#v-det button[data-q="0"][data-v="${ops[0][0]}"]`);
+      r = await res();
+      ok(r.sc === '—' && r.lv.includes(falta), `${id}: incompleta diz o que falta`, r);
+      ok(await page.getAttribute(`#v-det button[data-q="0"][data-v="${ops[0][0]}"]`, 'aria-pressed') === 'true', `${id}: opção escolhida fica marcada (aria-pressed)`);
+      for (const [esc, sc, lv, disc] of casos) {
+        for (let q = 0; q < esc.length; q++) await page.click(`#v-det button[data-q="${q}"][data-v="${esc[q]}"]`);
+        r = await res();
+        ok(r.sc === sc && r.lv.startsWith(lv) && (!disc || r.lv.includes(disc)), `${id}: [${esc}] → ${sc}, "${lv}"${disc ? ', ' + disc : ''}`, r);
+      }
+    }
+
+    await abrir('killip');
+    const killip = await page.$$eval('#v-det tbody tr', l => l.map(tr => [...tr.children].map(c => c.textContent.trim())));
+    ok(JSON.stringify(killip.map(l => [l[0], l[2]])) === JSON.stringify([['I', '~5%'], ['II', '~10%'], ['III', '~40%'], ['IV', '~80%']]), 'killip: 4 classes e mortalidade', killip);
+    await abrir('atls');
+    const atls = await page.$$eval('#v-det .tc', l => l.map(c => [c.querySelector('.k').textContent, c.querySelector('dd').textContent]));
+    ok(JSON.stringify(atls) === JSON.stringify([['Classe I', '< 15% (< 750 mL)'], ['Classe II', '15–30% (750–1.500 mL)'], ['Classe III', '31–40% (1.500–2.000 mL)'], ['Classe IV', '> 40% (> 2.000 mL)']]), 'atls: 4 classes e perda de sangue', atls);
+
+    // condutas que citam a escala levam até ela
+    for (const [tema, alvo] of [['avaliacao-inicial-xabcde', 'glasgow'], ['choque', 'qsofa'], ['choque', 'atls'], ['sindrome-coronariana-aguda', 'killip'], ['sedoanalgesia-pos-iot', 'bps']]) {
+      await page.goto(BASE + '/app/#tema-' + tema);
+      ok(await page.locator(`#v-det a[href="#ferramenta-${alvo}"]`).count() > 0, `conduta ${tema} linka #ferramenta-${alvo}`);
+    }
+  } catch (e) {
+    console.log('ERRO ' + e.message); falhas++;
+  }
+  await browser.close();
+  srv.kill();
+  console.log(falhas ? `\n${falhas} falha(s)` : '\nTudo certo');
+  process.exit(falhas ? 1 : 0);
+})();
