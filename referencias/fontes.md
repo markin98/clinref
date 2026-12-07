@@ -108,16 +108,21 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 ## Clínica geral, infectologia e demais condutas
 
-| Chave | Fonte | Versão/Ano | Situação |
-|---|---|---|---|
-| diretrizes-infecto-gerais | Diretrizes BR/internacionais por síndrome — PAC, PAH, ITU, celulite, meningite | vigente | vigente |
-| tev-wells-perc | Diretrizes de TEV e reversão de anticoagulação; escores Wells e PERC | vigente | vigente |
-| cad-eher-hidroeletrolitico | Diretrizes de CAD/EHH e distúrbios hidroeletrolíticos/ácido-base | vigente | vigente |
-| formulas-uso-corrente | Cockcroft-Gault, CKD-EPI, peso predito, correção de sódio e cálcio, déficit hídrico | — | vigente |
-| bulas-anvisa | Bulas e rótulos ANVISA — apresentações e concentrações | vigente | conferir por fármaco — varia por fabricante/hospital |
-| febrasgo-ms-pre-eclampsia | FEBRASGO e Ministério da Saúde — pré-eclâmpsia e eclâmpsia | vigente | vigente |
-| ms-dengue | Ministério da Saúde — Manejo Clínico da Dengue | vigente | vigente |
-| ancp-paliativos | Academia Nacional de Cuidados Paliativos (ANCP) — controle de sintomas e sedação paliativa | vigente | vigente |
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| diretrizes-infecto-gerais | Diretrizes BR/internacionais por síndrome — PAC, PAH, ITU, celulite, meningite | vigente | vigente | — |
+| tev-wells-perc | Diretrizes de TEV e reversão de anticoagulação; escores Wells e PERC | vigente | vigente | — |
+| cad-eher-hidroeletrolitico | Diretrizes de CAD/EHH e distúrbios hidroeletrolíticos/ácido-base | vigente | vigente | — |
+| formulas-uso-corrente | Cockcroft-Gault, CKD-EPI, peso predito, correção de sódio e cálcio, déficit hídrico | — | vigente | — |
+| bulas-anvisa | Bulas e rótulos ANVISA — apresentações e concentrações | vigente | conferir por fármaco — varia por fabricante/hospital | — |
+| febrasgo-ms-pre-eclampsia | FEBRASGO e Ministério da Saúde — pré-eclâmpsia e eclâmpsia | vigente | vigente | — |
+| ms-dengue | Ministério da Saúde — Manejo Clínico da Dengue | vigente | vigente | — |
+| ancp-paliativos | Academia Nacional de Cuidados Paliativos (ANCP) — controle de sintomas e sedação paliativa | vigente | vigente | — |
+| incor-norepinefrina | InCor-HCFMUSP — Alerta de Farmacovigilância nº 1: norepinefrina ampola, concentração de uso (hemitartarato 2 mg/mL = 1 mg/mL de base) | 2020 | vigente | https://www.incor.usp.br/onadocs/SFARM/SFARM-AFV-001-V00.pdf |
+| guia-plantao | Guia de bolso de Plantão ClinRef (guia anterior, em migração) — conduta sem diretriz própria na lista de referências do guia | v2.17, 2026 | ⚠ material de estudo próprio, não é fonte primária | https://github.com/markin98/clinref/blob/main/guias/plantao/guia_bolso_plantao.html |
+| esc-endocardite | ESC — Guidelines for the management of endocarditis | 2023 | vigente | https://academic.oup.com/eurheartj/article/44/39/3948/7243107 |
+| diretrizes-ic | Diretrizes de insuficiência cardíaca (SBC, AHA/ACC, ESC) — perfis clínico-hemodinâmicos de Stevenson; link: ESC 2021 | ESC 2021 | vigente | https://doi.org/10.1093/eurheartj/ehab368 |
+| diretrizes-sincope | Diretrizes de síncope (ESC, ACC/AHA) — estratificação de risco e critérios de internação; link: ESC 2018 | ESC 2018 | vigente | https://doi.org/10.1093/eurheartj/ehy037 |
 
 ## Bases de dados / consulta viva
 

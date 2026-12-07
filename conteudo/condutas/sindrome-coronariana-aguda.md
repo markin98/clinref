@@ -35,6 +35,7 @@ Clínica típica refratária com ECG normal: repetir ECG seriado, acrescentar V3
 | Choque cardiogênico ou IC aguda grave | ICP (ou cirurgia) **independente do tempo** de evolução | Imediato |
 | Após trombólise (qualquer resultado) | Cateterismo: resgate imediato se falha; rotina se sucesso | 2–24 h |
 | Sintomas >12 h, estável e sem dor | Não trombolisar; estratificar e cateterizar eletivamente | — |
+| **Sem supra** com IC, choque, TV/FV ou angina refratária | Cateterismo imediato | <2 h |
 
 **Reperfusão bem-sucedida** (avaliar 60–90 min após o trombolítico): alívio da dor + **redução ≥50% do supra** na derivação de maior elevação + arritmia de reperfusão (RIVA, ritmo idioventricular acelerado — benigno, não se trata). Faltando esses critérios: **angioplastia de resgate imediata**.
 
@@ -59,14 +60,15 @@ Relativas (pesar risco × benefício, não proibitivas): PA >180×110 mmHg na ap
 | Clopidogrel | 300 mg (ataque; 600 mg se ICP) → 75 mg/dia. **Trombolisado:** 300 mg se <75 anos; **75 mg sem ataque se ≥75 anos** | Antiagregante de escolha junto com trombolítico |
 | Enoxaparina | {peso:1:mg:0} SC 12/12 h | ≥75 anos: {peso:0.75:mg:1} SC 12/12 h · ClCr <30 mL/min: {peso:1:mg:0} SC 1×/dia |
 | Atorvastatina | 40–80 mg VO, ainda na fase aguda | Independe do LDL inicial; colher perfil lipídico em 24 h |
-| Dinitrato de isossorbida (Isordil SL) | 5 mg SL a cada 5 min, até 3 doses, se dor | **Proibido** em IAM de VD, PAS <90 mmHg ou sildenafila/tadalafila nas últimas 24–48 h |
+| Dinitrato de isossorbida (Isordil SL) | 5 mg SL a cada 5 min, até 3 doses, se dor | **Proibido** em IAM de VD, PAS <90 mmHg ou sildenafila/tadalafila nas últimas 24–48 h. Dor que não cede: nitroglicerina EV ([Aminas vasoativas](#tema-aminas-vasoativas)) |
 | Metoprolol VO | 25–50 mg VO nas primeiras 24 h, se estável | **Contraindicado** se sinal de IC, BAV, broncoespasmo, PAS <120 mmHg, FC >110 bpm, idade >70 anos ou cocaína |
+| Atenolol (alternativa VO ao metoprolol) | 25–100 mg VO | Mesmas contraindicações do metoprolol |
 | Captopril | 6,25–12,5 mg VO, titular | Maior benefício em IAM anterior, FEVE reduzida, diabetes; cautela se hipotensão ou IRA |
-| Morfina | 2–4 mg EV, só se dor refratária | Reduz a absorção dos antiagregantes orais; não usar em IAM de VD |
+| Morfina | 2–4 mg EV, só se dor refratária | Reduz a absorção dos antiagregantes orais; não usar em IAM de VD ou inferior, nem em DPOC |
 
 > [!aviso] **Betabloqueador EV na fase aguda não é rotina** — reservar para hipertensão ou taquiarritmia persistentes em paciente sem sinal de disfunção ventricular. Em Killip ≥II aumenta o risco de choque cardiogênico.
 
-Gravidade pela congestão à admissão: classificação de Killip (escalas do guia anterior). Prescrições completas (apresentações comerciais, aminas, alternativas): Guia de Plantão, seção Cardiovascular.
+Gravidade pela congestão à admissão: classificação de Killip (escalas do guia anterior).
 
 ## IAM de ventrículo direito
 

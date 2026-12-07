@@ -61,6 +61,8 @@ FA instável: heparina não fracionada em bolus {peso:60-80:UI:0} (5.000 UI/mL; 
 2. **Adenosina 6 mg** (2 mL da ampola de 6 mg/2 mL) em bolus EV rápido, com flush de 20 mL de SF 0,9% e braço elevado.
 3. Sem resposta em 1–2 min: **12 mg** (4 mL); repetir 12 mg se preciso.
 
+Adenosina: **metade da dose** em transplantado cardíaco ou por acesso central; evitar na asma descompensada.
+
 ### Fibrilação atrial e flutter
 
 - **Controle de FC:** metoprolol 5 mg (1 ampola de 5 mg/5 mL) EV em 5 min, repetir a cada 5 min até **máx. 15 mg**. Alternativa: deslanosídeo 0,4 mg (1 ampola de 0,4 mg/2 mL) EV lento. Flutter: mesmas drogas e doses.
@@ -71,14 +73,14 @@ FA instável: heparina não fracionada em bolus {peso:60-80:UI:0} (5.000 UI/mL; 
 
 ECG de 12 derivações e avaliação especializada.
 
-- **Amiodarona 150–300 mg** (1–2 ampolas de 150 mg/3 mL) EV em 10 min, depois 900 mg/24 h. Preparo de 300 mg: + 250 mL de SG 5%, EV lento em >10 min.
+- **Amiodarona 150–300 mg** (1–2 ampolas de 150 mg/3 mL) EV em 10 min, depois 900 mg/24 h. Preparo de 300 mg: + 250 mL de SG 5%, EV lento em >10 min. Preparo da impregnação: 6 ampolas (900 mg) em 230 mL, a 10 mL/h.
 - Alternativas: sotalol {peso:1-1.5:mg:1} EV em 5 min · lidocaína {peso:1-1.5:mg:1} EV em bolus (também em TV/FV) · procainamida 20–50 mg/min EV até resposta, arritmia suprimida, hipotensão ou QRS alargar >50%, **máx. {peso:17:mg:0}**.
 
 > [!aviso] **TV monomórfica por cocaína: não usar betabloqueador.** Bicarbonato de sódio {peso:1-2:mEq:0} (8,4%: 1 mL = 1 mEq).
 
 ### Torsades de pointes (TV polimórfica)
 
-**Sulfato de magnésio 1–2 g** EV em 5–20 min = 2–4 mL da ampola a 50% (10 mL = 5 g). Corrigir K⁺ e suspender drogas que alargam o QT. Instável: desfibrilação não sincronizada (tabela acima).
+**Sulfato de magnésio 1–2 g** EV em 5–20 min = 2–4 mL da ampola a 50% (10 mL = 5 g). Corrigir K⁺ (alvo 4,5–5,5 mEq/L) e Mg²⁺ e suspender drogas que alargam o QT. QT longo congênito: betabloqueador. Instável: desfibrilação não sincronizada (tabela acima).
 
 Causas: QT longo congênito ou adquirido ([haloperidol](#farmaco-haloperidol), tricíclicos, cloroquina, cocaína), hipocalemia, hipomagnesemia, hipocalcemia, bradiarritmias malignas.
 

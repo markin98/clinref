@@ -94,8 +94,8 @@ Reavaliar o Glasgow em série — a tendência (melhora ou piora) importa mais q
 | Tipo | Pistas | Conduta |
 |---|---|---|
 | **Hipovolêmico ou hemorrágico** | Contexto (perda, trauma), jugulares colabadas; USG: VCI colabada | Volume e hemocomponentes; vasopressor só como ponte |
-| **Cardiogênico** | Congestão, B3; eco: disfunção de VE | Noradrenalina (2 mg/mL, ampola de 4 mL = 8 mg) para PAM ≥65 + dobutamina {peso:2-20:mcg/min:0} (12,5 mg/mL, ampola de 20 mL = 250 mg); tratar a causa (IAM → cateterismo) |
+| **Cardiogênico** | Congestão, B3; eco: disfunção de VE | Noradrenalina (ampola de 4 mL = 4 mg de base; o rótulo "2 mg/mL" é do sal) para PAM ≥65 + dobutamina {peso:2-20:mcg/min:0} (12,5 mg/mL, ampola de 20 mL = 250 mg); tratar a causa (IAM → cateterismo) |
 | **Obstrutivo** | TEP maciço, tamponamento, pneumotórax hipertensivo | Tratar o mecanismo: trombólise, pericardiocentese ou descompressão |
-| **Distributivo** | Extremidades quentes, vasodilatação | Séptico: {peso:30:mL:0} + noradrenalina (2 mg/mL, ampola de 4 mL = 8 mg) em 1ª linha ± vasopressina 0,03 U/min (20 U/mL, ampola de 1 mL) · Anafilático: adrenalina IM · Neurogênico: volume + noradrenalina |
+| **Distributivo** | Extremidades quentes, vasodilatação | Séptico: {peso:30:mL:0} + noradrenalina (ampola de 4 mL = 4 mg de base; o rótulo "2 mg/mL" é do sal) em 1ª linha ± vasopressina 0,03 U/min (20 U/mL, ampola de 1 mL) · Anafilático: adrenalina IM · Neurogênico: volume + noradrenalina |
 
-> [!nota] **Noradrenalina é a 1ª escolha no choque indiferenciado** — iniciar {peso:0.05-0.1:mcg/min:1} e titular (diluições em Aminas vasoativas, no guia de Plantão). USG à beira-leito (protocolo RUSH) diferencia rápido. Refratário: pensar em insuficiência adrenal (hidrocortisona 50 mg 6/6 h), acidose e hipocalcemia.
+> [!nota] **Noradrenalina é a 1ª escolha no choque indiferenciado** — iniciar {peso:0.05-0.1:mcg/min:1} e titular (diluições em [Aminas vasoativas](#tema-aminas-vasoativas)). USG à beira-leito (protocolo RUSH) diferencia rápido. Refratário: pensar em insuficiência adrenal (hidrocortisona 50 mg 6/6 h), acidose e hipocalcemia.
