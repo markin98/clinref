@@ -44,9 +44,9 @@ atualizado: 2026-12-07
 | `**negrito**` | negrito — reservar ao que muda conduta |
 | `{peso:1-1.5:mg}` | dose por peso — ver abaixo |
 
-Endereços possíveis: `#tema-<arquivo>`, `#farmaco-<arquivo da ficha>`, `#ferramenta-ciwa`,
-`#ferramenta-phq9`, `#ferramenta-tus`, `#ferramenta-conversor`. O build falha se um link apontar
-para algo que não existe.
+Endereços possíveis: `#tema-<arquivo>`, `#farmaco-<arquivo da ficha>` e `#ferramenta-<id>`, com
+`<id>` da lista `FERRAMENTAS` de `scripts/build.py` (`ciwa`, `phq9`, `glasgow`, `qsofa`, `wells-tep`,
+`killip`, `atls`…). O build falha se um link apontar para algo que não existe.
 
 ### Dose por peso — `{peso:K1[-K2]:UNIDADE[:CASAS][:MAX]}`
 

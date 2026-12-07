@@ -19,9 +19,9 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
   // site com uma referência de teste (com link) citada pela conduta de exemplo
   fs.cpSync(REPO, SITE, { recursive: true, filter: s => !/[\\/](\.git|node_modules)$/.test(s) });
   const reg = path.join(SITE, 'referencias/fontes.md');
-  fs.appendFileSync(reg, '\n## Teste\n\n| Chave | Fonte | Versão/Ano | Situação | Link |\n|---|---|---|---|---|\n| ref-teste | Diretriz de teste | 2026 | vigente | https://doi.org/10.0/teste |\n');
+  fs.appendFileSync(reg, '\n## Teste\n\n| Chave | Fonte | Versão/Ano | Situação | Link |\n|---|---|---|---|---|\n| ref-teste | Diretriz de teste | 2026 | vigente | https://doi.org/10.0/teste |\n| ref-sem-link | Diretriz sem link de teste | 2026 | vigente | |\n');
   const ex = fs.readFileSync(path.join(__dirname, 'exemplos/peso-teste.md'), 'utf8')
-    .replace('fontes: testes/peso.js', 'fontes: ref-teste, atls') + '\nVer a [diretriz original](https://example.org/diretriz).\n';
+    .replace('fontes: testes/peso.js', 'fontes: ref-teste, ref-sem-link') + '\nVer a [diretriz original](https://example.org/diretriz).\n';
   fs.writeFileSync(path.join(SITE, 'conteudo/condutas/peso-teste.md'), ex);
   execFileSync(PY, [path.join(SITE, 'scripts/build.py')], { env: { ...process.env, PYTHONIOENCODING: 'utf-8' } });
   srv = spawn(PY, [path.join(__dirname, 'servidor.py'), SITE, String(PORTA)], { stdio: 'inherit' });
@@ -35,7 +35,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
 
     await page.goto(BASE + '/app/#tema-peso-teste');
     let h = await hrefs('#v-det .rows a.row');
-    ok(JSON.stringify(h.slice(-2)) === '["#referencia-ref-teste","#referencia-atls"]', 'conduta: fontes do registro viram links para a página de cada referência', h);
+    ok(JSON.stringify(h.slice(-2)) === '["#referencia-ref-teste","#referencia-ref-sem-link"]', 'conduta: fontes do registro viram links para a página de cada referência', h);
     const ext = page.locator('#v-det p a[href="https://example.org/diretriz"]');
     ok(await ext.getAttribute('target') === '_blank' && /noopener/.test(await ext.getAttribute('rel')), 'conduta: link externo no corpo abre fora do app');
 
@@ -49,7 +49,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     h = await hrefs('#v-det .rows a.row');
     ok(JSON.stringify(h) === '["#tema-peso-teste"]', 'referência: "Citada em" leva à conduta que a cita', h);
 
-    await page.goto(BASE + '/app/#referencia-atls');
+    await page.goto(BASE + '/app/#referencia-ref-sem-link');
     ok(/Link ainda não registrado/.test(await page.locator('#v-det').textContent()), 'referência sem link: avisa que falta o link');
 
     await page.goto(BASE + '/app/#farmaco-fluoxetina');

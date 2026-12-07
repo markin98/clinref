@@ -1,7 +1,7 @@
 name: Publicar
 
 # Em PR: confere e testa o build (campos, links, dose por peso) e testa o app no navegador
-# (sem sinal, atualização, dose por peso).
+# (sem sinal, atualização, dose por peso, tema, pontos e cortes das escalas).
 # Na main: gera app/dados.js, carimba a versão e publica no GitHub Pages.
 # Requer Settings → Pages → Source: "GitHub Actions".
 on:
@@ -50,6 +50,8 @@ jobs:
         run: node testes/peso.js
       - name: Testar tema claro/escuro
         run: node testes/tema.js
+      - name: Testar escalas (pontos e cortes)
+        run: node testes/ferramentas.js
       - name: Testar referências
         run: node testes/referencias.js
 

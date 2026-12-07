@@ -10,7 +10,7 @@ atualizado: 2026-12-07
 
 ## Quando intubar
 
-- Falência de via aérea: incapacidade de proteger a via aérea, Glasgow ≤ 8.
+- Falência de via aérea: incapacidade de proteger a via aérea, [Glasgow](#ferramenta-glasgow) ≤ 8.
 - Falência ventilatória: insuficiência respiratória hipercápnica refratária, fadiga muscular.
 - Falência de oxigenação: hipoxemia refratária a O₂/VNI.
 - Instabilidade prevista: choque grave, transporte instável, procedimento.

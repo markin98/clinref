@@ -68,7 +68,7 @@ Relativas (pesar risco × benefício, não proibitivas): PA >180×110 mmHg na ap
 
 > [!aviso] **Betabloqueador EV na fase aguda não é rotina** — reservar para hipertensão ou taquiarritmia persistentes em paciente sem sinal de disfunção ventricular. Em Killip ≥II aumenta o risco de choque cardiogênico.
 
-Gravidade pela congestão à admissão: classificação de Killip (escalas do guia anterior).
+Gravidade pela congestão à admissão: [classificação de Killip](#ferramenta-killip).
 
 ## IAM de ventrículo direito
 

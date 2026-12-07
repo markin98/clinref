@@ -10,34 +10,37 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 ## Ressuscitação, parada e via aérea
 
-| Chave | Fonte | Versão/Ano | Situação |
-|---|---|---|---|
-| aha-acls | American Heart Association — Guidelines for CPR and Emergency Cardiovascular Care | vigente | vigente |
-| atls | American College of Surgeons — ATLS: Advanced Trauma Life Support | vigente | vigente |
-| crash-2-3 | CRASH-2 e CRASH-3 — ácido tranexâmico no trauma | — | vigente |
-| sbc-rcp | Sociedade Brasileira de Cardiologia — Diretriz de Ressuscitação Cardiopulmonar e Cuidados de Emergência | vigente | vigente |
-| via-aerea-dificil | Difficult Airway Society — algoritmos de via aérea difícil/não intubável; literatura de 7 P's, LEMON, SOAP-ME | vigente | vigente |
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| aha-acls | American Heart Association — Guidelines for CPR and Emergency Cardiovascular Care | vigente | vigente | — |
+| atls | American College of Surgeons — ATLS: Advanced Trauma Life Support | vigente | vigente | https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/ |
+| crash-2-3 | CRASH-2 e CRASH-3 — ácido tranexâmico no trauma | — | vigente | — |
+| sbc-rcp | Sociedade Brasileira de Cardiologia — Diretriz de Ressuscitação Cardiopulmonar e Cuidados de Emergência | vigente | vigente | — |
+| via-aerea-dificil | Difficult Airway Society — algoritmos de via aérea difícil/não intubável; literatura de 7 P's, LEMON, SOAP-ME | vigente | vigente | — |
+| glasgow | Teasdale e Jennett — Assessment of coma and impaired consciousness (Escala de coma de Glasgow), Lancet | 1974 | vigente | https://doi.org/10.1016/S0140-6736(74)91639-0 |
 
 ## Choque e sepse
 
-| Chave | Fonte | Versão/Ano | Situação |
-|---|---|---|---|
-| surviving-sepsis | Surviving Sepsis Campaign | edição 2026 | vigente |
-| andromeda-shock | ANDROMEDA-SHOCK e ANDROMEDA-SHOCK-2 | — | vigente |
-| acc-choque-cardiogenico | American College of Cardiology — Consenso de choque cardiogênico + classificação SCAI SHOCK | 2025 | vigente |
-| ecls-shock | ECLS-SHOCK, IABP-SHOCK II, DanGer Shock | — | vigente |
-| rush-pocus | Protocolo RUSH (POCUS no choque indiferenciado) + literatura de fluidorresponsividade | — | vigente |
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| surviving-sepsis | Surviving Sepsis Campaign | edição 2026 | vigente | — |
+| andromeda-shock | ANDROMEDA-SHOCK e ANDROMEDA-SHOCK-2 | — | vigente | — |
+| acc-choque-cardiogenico | American College of Cardiology — Consenso de choque cardiogênico + classificação SCAI SHOCK | 2025 | vigente | — |
+| ecls-shock | ECLS-SHOCK, IABP-SHOCK II, DanGer Shock | — | vigente | — |
+| rush-pocus | Protocolo RUSH (POCUS no choque indiferenciado) + literatura de fluidorresponsividade | — | vigente | — |
+| qsofa-sepsis3 | Seymour et al. — Assessment of Clinical Criteria for Sepsis (qSOFA, Sepsis-3), JAMA | 2016 | ⚠ rastreio isolado por qSOFA desaconselhado pela Surviving Sepsis — usar como marcador de gravidade | https://doi.org/10.1001/jama.2016.0288 |
 
 ## Síndrome coronariana aguda e arritmias
 
-| Chave | Fonte | Versão/Ano | Situação |
-|---|---|---|---|
-| acc-aha-sca | ACC/AHA — Guideline for the Management of Acute Coronary Syndromes | 2025 | vigente |
-| definicao-universal-iam | Quarta Definição Universal de Infarto do Miocárdio | — | vigente |
-| sbc-iam-fa | Sociedade Brasileira de Cardiologia — Diretrizes de IAM com/sem supra de ST e de Fibrilação Atrial | vigente | vigente |
-| sgarbossa | Critérios de Sgarbossa e Sgarbossa modificado por Smith | — | vigente |
-| padroes-oclusao-sem-supra | de Winter, Wellens, T hiperaguda, supra em aVR, critérios de Brugada | — | vigente |
-| killip-grace-chadsvasc | Classificação de Killip-Kimball; escores GRACE e CHA₂DS₂-VA | — | vigente |
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| acc-aha-sca | ACC/AHA — Guideline for the Management of Acute Coronary Syndromes | 2025 | vigente | — |
+| definicao-universal-iam | Quarta Definição Universal de Infarto do Miocárdio | — | vigente | — |
+| sbc-iam-fa | Sociedade Brasileira de Cardiologia — Diretrizes de IAM com/sem supra de ST e de Fibrilação Atrial | vigente | vigente | — |
+| sgarbossa | Critérios de Sgarbossa e Sgarbossa modificado por Smith | — | vigente | — |
+| padroes-oclusao-sem-supra | de Winter, Wellens, T hiperaguda, supra em aVR, critérios de Brugada | — | vigente | — |
+| killip-grace-chadsvasc | Classificação de Killip-Kimball; escores GRACE e CHA₂DS₂-VA | — | vigente | — |
+| killip-kimball | Killip e Kimball — Treatment of myocardial infarction in a coronary care unit (classificação de Killip), Am J Cardiol | 1967 | vigente | https://doi.org/10.1016/0002-9149(67)90023-9 |
 
 ## Neurologia vascular
 
@@ -50,11 +53,12 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 ## Ventilação mecânica e sedoanalgesia
 
-| Chave | Fonte | Versão/Ano | Situação |
-|---|---|---|---|
-| ardsnet | ARDSnet e diretrizes de ventilação protetora | — | vigente |
-| amib-sbpt-vm | Diretrizes brasileiras de ventilação mecânica (AMIB/SBPT) | vigente | vigente |
-| padis | Society of Critical Care Medicine — PADIS Guidelines; escalas RASS e CAM-ICU | vigente | vigente |
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| ardsnet | ARDSnet e diretrizes de ventilação protetora | — | vigente | — |
+| amib-sbpt-vm | Diretrizes brasileiras de ventilação mecânica (AMIB/SBPT) | vigente | vigente | — |
+| padis | Society of Critical Care Medicine — PADIS Guidelines; escalas RASS e CAM-ICU | vigente | vigente | — |
+| bps-payen | Payen et al. — Behavioral Pain Scale (BPS), Crit Care Med | 2001 | vigente | https://doi.org/10.1097/00003246-200112000-00004 |
 
 ## Toxicologia
 
@@ -118,6 +122,9 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | febrasgo-ms-pre-eclampsia | FEBRASGO e Ministério da Saúde — pré-eclâmpsia e eclâmpsia | vigente | vigente | — |
 | ms-dengue | Ministério da Saúde — Manejo Clínico da Dengue | vigente | vigente | — |
 | ancp-paliativos | Academia Nacional de Cuidados Paliativos (ANCP) — controle de sintomas e sedação paliativa | vigente | vigente | — |
+| wells-tvp | Wells et al. — Evaluation of D-Dimer in the Diagnosis of Suspected Deep-Vein Thrombosis (Wells TVP modificado), NEJM | 2003 | vigente | https://doi.org/10.1056/NEJMoa023153 |
+| wells-tep | Wells et al. — Derivation of a simple clinical model to categorize patients probability of pulmonary embolism, Thromb Haemost | 2000 | vigente | https://doi.org/10.1055/s-0037-1613830 |
+| has-bled | Pisters et al. — A Novel User-Friendly Score (HAS-BLED) to Assess 1-Year Risk of Major Bleeding, Chest | 2010 | vigente | https://doi.org/10.1378/chest.10-0134 |
 | incor-norepinefrina | InCor-HCFMUSP — Alerta de Farmacovigilância nº 1: norepinefrina ampola, concentração de uso (hemitartarato 2 mg/mL = 1 mg/mL de base) | 2020 | vigente | https://www.incor.usp.br/onadocs/SFARM/SFARM-AFV-001-V00.pdf |
 | guia-plantao | Guia de bolso de Plantão ClinRef (guia anterior, em migração) — conduta sem diretriz própria na lista de referências do guia | v2.17, 2026 | ⚠ material de estudo próprio, não é fonte primária | https://github.com/markin98/clinref/blob/main/guias/plantao/guia_bolso_plantao.html |
 | esc-endocardite | ESC — Guidelines for the management of endocarditis | 2023 | vigente | https://academic.oup.com/eurheartj/article/44/39/3948/7243107 |
