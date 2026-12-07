@@ -26,12 +26,7 @@
   "id": "neuro",
   "nome": "Neurologia",
   "icone": "brain",
-  "pendentes": [
-   [
-    "Neurologia (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#neu"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "psiq",
