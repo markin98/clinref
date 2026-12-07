@@ -12,7 +12,7 @@ atualizado: 2026-12-07
 
 - **Noradrenalina é o vasopressor de 1ª linha**; dopamina não deve ser usada, salvo indisponibilidade absoluta.
 - **Inotrópico** (dobutamina) quando persiste hipoperfusão com a PA já corrigida — não antes. Doses de noradrenalina e dobutamina na conduta Choque.
-- **Revascularização precoce** é o pilar quando a causa é isquêmica: ver Síndrome coronariana aguda.
+- **Revascularização precoce** é o pilar quando a causa é isquêmica: ver [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 - Classificar pelo **SCAI SHOCK (A a E)** e reclassificar de forma seriada: choque cardiogênico é diagnóstico dinâmico, não estático.
 - Transferência precoce para centro de referência nos casos refratários.
 

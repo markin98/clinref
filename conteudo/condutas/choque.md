@@ -86,5 +86,5 @@ atualizado: 2026-12-07
 
 [→ Choque cardiogênico: SCAI e suporte mecânico](#tema-choque-cardiogenico)
 
-- **Choque hemorrágico** (classes do ATLS, ácido tranexâmico, protocolo de transfusão maciça): Avaliação inicial — XABCDE.
-- **Ritmo de parada e causas reversíveis:** Parada cardiorrespiratória.
+- **Choque hemorrágico** (classes do ATLS, ácido tranexâmico, protocolo de transfusão maciça): [Avaliação inicial — XABCDE](#tema-avaliacao-inicial-xabcde).
+- **Ritmo de parada e causas reversíveis:** [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria).
