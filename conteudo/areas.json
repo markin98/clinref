@@ -9,12 +9,7 @@
   "id": "cardio",
   "nome": "Cardiologia",
   "icone": "heart",
-  "pendentes": [
-   [
-    "Prescrições cardiovasculares (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#card"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "resp",
@@ -24,10 +19,6 @@
    [
     "Respiratório (plantão)",
     "../guias/plantao/guia_bolso_plantao.html#res"
-   ],
-   [
-    "Via aérea e sedação (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#air"
    ]
   ]
  },
