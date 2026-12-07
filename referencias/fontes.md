@@ -58,12 +58,15 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 ## Toxicologia
 
-| Chave | Fonte | Versão/Ano | Situação |
-|---|---|---|---|
-| extrip | EXTRIP Workgroup — terapia extracorpórea nas intoxicações | vigente | vigente |
-| nac-paracetamol | Regimes de N-acetilcisteína (21h clássico, 12h encurtado); nomograma de Rumack-Matthew | — | vigente |
-| organofosforado | Manejo de organofosforado — atropinização titulada, pralidoxima | — | vigente |
-| ciatox | CIATox — Centros de Informação e Assistência Toxicológica, 0800 722 6001 | — | vigente |
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| extrip | EXTRIP Workgroup — terapia extracorpórea nas intoxicações | vigente | vigente | — |
+| nac-paracetamol | Regimes de N-acetilcisteína (21h clássico, 12h encurtado); nomograma de Rumack-Matthew | — | vigente | — |
+| organofosforado | Manejo de organofosforado — atropinização titulada, pralidoxima | — | vigente | — |
+| ciatox | CIATox — Centros de Informação e Assistência Toxicológica, 0800 722 6001 | — | vigente | — |
+| extrip-litio | Decker BS et al. (EXTRIP Workgroup) — Extracorporeal Treatment for Lithium Poisoning, Clin J Am Soc Nephrol | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246/ |
+| dart-paracetamol | Dart RC et al. — Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement, JAMA Netw Open | 2023 | vigente | https://doi.org/10.1001/jamanetworkopen.2023.27739 |
+| eddleston-organofosforado | Eddleston M et al. — Management of acute organophosphorus pesticide poisoning, Lancet | 2008 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC2493390/ |
 
 ## Psicofarmacologia e psiquiatria
 

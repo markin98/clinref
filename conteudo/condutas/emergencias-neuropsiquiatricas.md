@@ -71,4 +71,4 @@ atualizado: 2026-12-07
 | Hiponatremia por carbamazepina/oxcarbazepina | Confusão, cefaleia, convulsão; mais comum no idoso | Dosar sódio, suspender, corrigir com cautela |
 | Priapismo por trazodona | Ereção dolorosa e prolongada | Urgência urológica — risco de disfunção permanente |
 
-Intoxicações exógenas em geral, toxíndromes e antídotos → Guia de Paciente Crítico, seção 10 — Toxicologia →
+[→ Intoxicações exógenas: toxíndromes e antídotos](#tema-toxindromes-antidotos)
