@@ -57,18 +57,18 @@ Para ver como no celular: no Chrome, F12 → ícone de dispositivo → 390 px de
 
 ## 3. Etapas
 
-### Etapa 2 — Dose por peso no app (fazer ANTES de migrar o Crítico)
+### Etapa 2 — Dose por peso no app ✔ (PR #7)
 
-O Crítico tem ~50 doses que se recalculam pelo peso (`span.wv` no HTML antigo); o conversor marca
-cada uma com ⚖ e lista os atributos no terminal. O app ainda não tem esse recurso.
+Feita. Sintaxe e exemplos em `conteudo/README.md` (`{peso:K1[-K2]:UNIDADE[:CASAS][:MAX]}`).
 
-Especificação proposta:
-- Sintaxe no Markdown: `{peso:K1[-K2]:UNIDADE[:CASAS][:MAX]}` — ex.: `{peso:1-1.5:mg}`,
-  `{peso:0.06:g:1:4.5}` (levetiracetam 60 mg/kg, máx 4,5 g).
-- Sem peso informado, mostra `1–1,5 mg/kg`; com peso, mostra `70–105 mg (1–1,5 mg/kg)`.
-- Campo "Peso (kg)" no topo de qualquer conduta que tenha `{peso…}`, lembrado entre telas
-  (localStorage) e com botão para limpar. O valor aparece como chip no cabeçalho.
-- `scripts/build.py` valida a sintaxe; a função `md()` de `app/index.html` faz a troca.
+- Sem peso, a conduta mostra a dose por kg; com peso, a conta e a dose por kg entre parênteses.
+- Campo "Peso do paciente" no topo de toda conduta com `{peso…}`; chip "Peso N kg" no cabeçalho.
+- **O peso vale entre telas, mas expira em 12 h** — o peso do paciente de ontem não vira a conta de
+  hoje sem ninguém ver. Fora de 30–250 kg, avisa e não calcula.
+- `{peso…}` só funciona em condutas; o build recusa em ficha e recusa sintaxe errada.
+- O conversor já transforma cada `span.wv` do guia antigo em `{peso…}` (os 51 do Crítico passam
+  na validação). Na migração, conferir a unidade e o texto em volta.
+- Testes: `testes/test_build.py` (validação) e `testes/peso.js` (navegador); rodam no CI.
 
 ### Etapa 3 — Emergência e reanimação, cardio, neuro e tox (guia Paciente Crítico)
 
@@ -138,10 +138,6 @@ na Etapa 1b (PR #6).
 ## 4. Prompts prontos para o Claude Code
 
 Colar um por vez, na pasta do repositório:
-
-> **Etapa 2:** Leia `docs/MIGRACAO.md` e `conteudo/README.md`. Implemente a dose por peso da
-> Etapa 2 em `app/index.html` e `scripts/build.py`, com uma conduta de teste. Rode o build e a
-> auditoria da seção 5 e abra um PR.
 
 > **Etapa 3:** Leia `docs/MIGRACAO.md`. Migre a seção `pcr` do guia Paciente Crítico seguindo a
 > tabela da Etapa 3 e as regras da seção 2: converta, revise doses e fontes, converta as doses

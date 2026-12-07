@@ -1,6 +1,7 @@
 name: Publicar
 
-# Em PR: confere o build (campos, links) e testa o app no navegador (sem sinal, atualização).
+# Em PR: confere e testa o build (campos, links, dose por peso) e testa o app no navegador
+# (sem sinal, atualização, dose por peso).
 # Na main: gera app/dados.js, carimba a versão e publica no GitHub Pages.
 # Requer Settings → Pages → Source: "GitHub Actions".
 on:
@@ -20,6 +21,8 @@ jobs:
       - name: Gerar app/dados.js
         # cp1252 = console do Windows: o build tem que passar nele também
         run: PYTHONIOENCODING=cp1252 python3 scripts/build.py
+      - name: Testar o build
+        run: python3 -m unittest discover -s testes -v
       - name: Carimbar a versão
         # sw.js e app/index.html usam a versão para renovar a cópia offline e recarregar sozinhos
         run: |
@@ -43,6 +46,8 @@ jobs:
         run: npm i --no-save playwright && npx playwright install --with-deps chromium
       - name: Testar sem sinal e atualização sozinha
         run: node testes/offline.js
+      - name: Testar dose por peso
+        run: node testes/peso.js
 
   publicar:
     if: github.event_name != 'pull_request'
