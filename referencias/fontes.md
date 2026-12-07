@@ -80,6 +80,9 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | catatonia-bush-francis | Literatura de catatonia — escala de Bush-Francis, teste do lorazepam, ECT | vigente | vigente |
 | primeiro-episodio-psicotico | Diretrizes de primeiro episódio psicótico e intervenção precoce | vigente | vigente |
 | contencao-mecanica | Recomendações sobre contenção mecânica em saúde mental (CFM, ABP) | vigente | vigente |
+| asam-bzd-tapering | Joint Clinical Practice Guideline on Benzodiazepine Tapering (ASAM + 9 sociedades), J Gen Intern Med | 2025 | vigente |
+| asam-bupre-hpso | ASAM — Buprenorphine Treatment of OUD for Individuals Using High-potency Synthetic Opioids | 2024 | vigente |
+| asam-oud | ASAM — National Practice Guideline for the Treatment of Opioid Use Disorder (Focused Update) | 2020 | vigente |
 | ashton-manual | The Ashton Manual — Benzodiazepines: How They Work and How to Withdraw | vigente | vigente |
 | nhs-equivalencia-bzd | NHS Specialist Pharmacy Service — equivalências de benzodiazepínicos orais e conversão de drogas Z | vigente | ⚠ fontes de conversão divergem entre si — conferir por classe ao citar |
 | tdah-diretrizes | NICE, CADDRA, ABDA — diretrizes de TDAH no adulto e adolescente | vigente | vigente |
