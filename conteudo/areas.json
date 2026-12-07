@@ -1,0 +1,153 @@
+[
+ {
+  "id": "emerg",
+  "nome": "Emergência e reanimação",
+  "icone": "heart",
+  "pendentes": [
+   [
+    "Parada cardiorrespiratória",
+    "../guias/paciente_critico/guia_bolso_paciente_critico.html#pcr"
+   ],
+   [
+    "Avaliação inicial — XABCDE",
+    "../guias/paciente_critico/guia_bolso_paciente_critico.html#xabcde"
+   ],
+   [
+    "Choque",
+    "../guias/paciente_critico/guia_bolso_paciente_critico.html#choque"
+   ],
+   [
+    "Intubação e sequência rápida",
+    "../guias/paciente_critico/guia_bolso_paciente_critico.html#iot"
+   ],
+   [
+    "Sedoanalgesia pós-IOT",
+    "../guias/paciente_critico/guia_bolso_paciente_critico.html#sedacao"
+   ],
+   [
+    "Ventilação mecânica inicial",
+    "../guias/paciente_critico/guia_bolso_paciente_critico.html#vm"
+   ]
+  ]
+ },
+ {
+  "id": "cardio",
+  "nome": "Cardiologia",
+  "icone": "heart",
+  "pendentes": [
+   [
+    "Arritmias e ECG",
+    "../guias/paciente_critico/guia_bolso_paciente_critico.html#ecg"
+   ],
+   [
+    "Síndrome coronariana aguda",
+    "../guias/paciente_critico/guia_bolso_paciente_critico.html#sca"
+   ],
+   [
+    "Prescrições cardiovasculares (plantão)",
+    "../guias/plantao/guia_bolso_plantao.html#card"
+   ]
+  ]
+ },
+ {
+  "id": "resp",
+  "nome": "Respiratório e via aérea",
+  "icone": "lungs",
+  "pendentes": [
+   [
+    "Respiratório (plantão)",
+    "../guias/plantao/guia_bolso_plantao.html#res"
+   ],
+   [
+    "Via aérea e sedação (plantão)",
+    "../guias/plantao/guia_bolso_plantao.html#air"
+   ]
+  ]
+ },
+ {
+  "id": "neuro",
+  "nome": "Neurologia",
+  "icone": "brain",
+  "pendentes": [
+   [
+    "Acidente vascular encefálico",
+    "../guias/paciente_critico/guia_bolso_paciente_critico.html#ave"
+   ],
+   [
+    "Neurologia (plantão)",
+    "../guias/plantao/guia_bolso_plantao.html#neu"
+   ]
+  ]
+ },
+ {
+  "id": "psiq",
+  "nome": "Psiquiatria",
+  "icone": "brain",
+  "pendentes": []
+ },
+ {
+  "id": "dep",
+  "nome": "Dependências",
+  "icone": "bottle",
+  "pendentes": []
+ },
+ {
+  "id": "tox",
+  "nome": "Toxicologia",
+  "icone": "flask",
+  "pendentes": [
+   [
+    "Toxicologia — toxíndromes e antídotos",
+    "../guias/paciente_critico/guia_bolso_paciente_critico.html#tox"
+   ]
+  ]
+ },
+ {
+  "id": "infecto",
+  "nome": "Infectologia",
+  "icone": "bug",
+  "pendentes": [
+   [
+    "Infectologia (plantão)",
+    "../guias/plantao/guia_bolso_plantao.html#inf"
+   ]
+  ]
+ },
+ {
+  "id": "gi",
+  "nome": "Gastro, hepato e cirurgia",
+  "icone": "stom",
+  "pendentes": [
+   [
+    "Gastro, hepato e cirurgia (plantão)",
+    "../guias/plantao/guia_bolso_plantao.html#gas"
+   ]
+  ]
+ },
+ {
+  "id": "renal",
+  "nome": "Renal, metabólico e endócrino",
+  "icone": "drop",
+  "pendentes": [
+   [
+    "Renal, metabólico e endócrino (plantão)",
+    "../guias/plantao/guia_bolso_plantao.html#ren"
+   ]
+  ]
+ },
+ {
+  "id": "pal",
+  "nome": "Dor, paliativos e diversos",
+  "icone": "leaf",
+  "pendentes": [
+   [
+    "Dor, alergia e diversos (plantão)",
+    "../guias/plantao/guia_bolso_plantao.html#div"
+   ],
+   [
+    "Cuidados paliativos (plantão)",
+    "../guias/plantao/guia_bolso_plantao.html#pal"
+   ]
+  ]
+ }
+]

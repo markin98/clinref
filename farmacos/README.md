@@ -1,6 +1,24 @@
 # Fármacos — fichas estruturadas
 
-Fichas de fármacos em formato padronizado, da molécula ao desfecho clínico. Pasta
+Fichas de fármacos em formato padronizado — **a fonte única de tudo que o app mostra sobre cada fármaco**.
+O script `scripts/build.py` lê estas fichas e gera `app/dados.js`.
+
+**Duas camadas em cada ficha:**
+
+- **Camada de uso (obrigatória):** os campos do cabeçalho entre `---` — `classe_app`, `subclasse`,
+  `marcas`, `uso`, `dose`, `apresentacoes`, `farmacocinetica`, `alertas`, `interacoes`, `gestacao`,
+  `desmame`. Uma linha cada. É o que aparece na ficha do app e na busca. O build falha se faltar
+  `farmaco`, `classe_app`, `subclasse`, `uso`, `dose` ou `alertas`.
+- **Camada de estudo (opcional):** o texto abaixo do cabeçalho, no molde do tipo da ficha (alvos,
+  mecanismo, circuitos, cinética...). No app aparece recolhida em **"Aprofundar"**. No momento, é
+  preenchida só para psicofármacos — a fluoxetina é o exemplo. Ficha sem texto abaixo do cabeçalho
+  simplesmente não mostra o "Aprofundar".
+
+`classe_app` usa os códigos do filtro do app: `AD` antidepressivos, `AN` ansiolíticos e hipnóticos,
+`EH` estabilizadores, `AP` antipsicóticos, `TD` TDAH, `DQ` dependência. Para outras áreas, acrescentar
+o código no objeto `C` de `app/index.html`.
+
+Origem: da molécula ao desfecho clínico. Pasta
 compartilhada entre todos os guias em `guias/` — presentes (paciente crítico, plantão,
 psiquiatria) e futuros (cardiologia, gastro etc.) — um fármaco citado em mais de um guia
 tem uma única ficha aqui, nunca uma cópia por guia.
@@ -27,9 +45,58 @@ nunca um arquivo novo.
 
 ## Índice
 
-| Fármaco | Tipo | Classe | Guias | Ficha |
+| Fármaco | Tipo | Classe | Aprofundar | Ficha |
 |---|---|---|---|---|
-| Fluoxetina | psicofarmaco | ISRS | psiquiatria | [fluoxetina.md](fluoxetina.md) |
+| Alprazolam | psicofarmaco | BZD | — | [alprazolam.md](alprazolam.md) |
+| Amitriptilina | psicofarmaco | Tricíclico | — | [amitriptilina.md](amitriptilina.md) |
+| Aripiprazol | psicofarmaco | Atípico (agonista parcial) | — | [aripiprazol.md](aripiprazol.md) |
+| Atomoxetina | psicofarmaco | Não estimulante | — | [atomoxetina.md](atomoxetina.md) |
+| Bromazepam | psicofarmaco | BZD | — | [bromazepam.md](bromazepam.md) |
+| Buprenorfina | psicofarmaco | Agonista parcial µ | — | [buprenorfina.md](buprenorfina.md) |
+| Bupropiona | psicofarmaco | IRDN | — | [bupropiona.md](bupropiona.md) |
+| Buspirona | psicofarmaco | Azapirona | — | [buspirona.md](buspirona.md) |
+| Carbamazepina | psicofarmaco | Estabilizador | — | [carbamazepina.md](carbamazepina.md) |
+| Clomipramina | psicofarmaco | Tricíclico | — | [clomipramina.md](clomipramina.md) |
+| Clonazepam | psicofarmaco | BZD | — | [clonazepam.md](clonazepam.md) |
+| Clonidina | cronico | Agonista α2 | — | [clonidina.md](clonidina.md) |
+| Clorpromazina | psicofarmaco | Típico | — | [clorpromazina.md](clorpromazina.md) |
+| Clozapina | psicofarmaco | Atípico | — | [clozapina.md](clozapina.md) |
+| Desvenlafaxina | psicofarmaco | IRSN | — | [desvenlafaxina.md](desvenlafaxina.md) |
+| Diazepam | psicofarmaco | BZD | — | [diazepam.md](diazepam.md) |
+| Dissulfiram | psicofarmaco | Aversivo | — | [dissulfiram.md](dissulfiram.md) |
+| Duloxetina | psicofarmaco | IRSN | — | [duloxetina.md](duloxetina.md) |
+| Escitalopram | psicofarmaco | ISRS | — | [escitalopram.md](escitalopram.md) |
+| Fluoxetina | psicofarmaco | ISRS | sim | [fluoxetina.md](fluoxetina.md) |
+| Fluvoxamina | psicofarmaco | ISRS | — | [fluvoxamina.md](fluvoxamina.md) |
+| Gabapentina | cronico | Gabapentinoide | — | [gabapentina.md](gabapentina.md) |
+| Haloperidol | psicofarmaco | Típico | — | [haloperidol.md](haloperidol.md) |
+| Imipramina | psicofarmaco | Tricíclico | — | [imipramina.md](imipramina.md) |
+| Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
+| Levomepromazina | psicofarmaco | Típico | — | [levomepromazina.md](levomepromazina.md) |
+| Lisdexanfetamina | psicofarmaco | Estimulante (pró-fármaco) | — | [lisdexanfetamina.md](lisdexanfetamina.md) |
+| Lorazepam | psicofarmaco | BZD | — | [lorazepam.md](lorazepam.md) |
+| Lurasidona | psicofarmaco | Atípico | — | [lurasidona.md](lurasidona.md) |
+| Lítio | psicofarmaco | Estabilizador | — | [litio.md](litio.md) |
+| Metadona | psicofarmaco | Agonista µ total | — | [metadona.md](metadona.md) |
+| Metilfenidato | psicofarmaco | Estimulante | — | [metilfenidato.md](metilfenidato.md) |
+| Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
+| Mirtazapina | psicofarmaco | NaSSA | — | [mirtazapina.md](mirtazapina.md) |
+| Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
+| Nortriptilina | psicofarmaco | Tricíclico | — | [nortriptilina.md](nortriptilina.md) |
+| Olanzapina | psicofarmaco | Atípico | — | [olanzapina.md](olanzapina.md) |
+| Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
+| Paroxetina | psicofarmaco | ISRS | — | [paroxetina.md](paroxetina.md) |
+| Quetiapina | psicofarmaco | Atípico | — | [quetiapina.md](quetiapina.md) |
+| Risperidona | psicofarmaco | Atípico | — | [risperidona.md](risperidona.md) |
+| Sertralina | psicofarmaco | ISRS | — | [sertralina.md](sertralina.md) |
+| Topiramato | psicofarmaco | Anticonvulsivante | — | [topiramato.md](topiramato.md) |
+| Trazodona | psicofarmaco | SARI | — | [trazodona.md](trazodona.md) |
+| Trifluoperazina | psicofarmaco | Típico | — | [trifluoperazina.md](trifluoperazina.md) |
+| Valproato / divalproato | psicofarmaco | Estabilizador | — | [valproato-divalproato.md](valproato-divalproato.md) |
+| Venlafaxina | psicofarmaco | IRSN | — | [venlafaxina.md](venlafaxina.md) |
+| Vortioxetina | psicofarmaco | Multimodal | — | [vortioxetina.md](vortioxetina.md) |
+| Zolpidem | psicofarmaco | Hipnótico Z | — | [zolpidem.md](zolpidem.md) |
+| Zuclopentixol | psicofarmaco | Típico (tioxanteno) | — | [zuclopentixol.md](zuclopentixol.md) |
 
 ## Estrutura
 
@@ -39,7 +106,7 @@ nunca um arquivo novo.
 ├── TEMPLATE-psicofarmaco.md
 ├── TEMPLATE-cronico.md
 ├── TEMPLATE-emergencia.md
-└── fluoxetina.md
+└── <nome-generico>.md     # uma por fármaco (50 hoje)
 ```
 
 ## Como adicionar um fármaco
@@ -50,10 +117,12 @@ nunca um arquivo novo.
 3. Preencher os blocos do molde escolhido. Bloco sem dado confiável fica com `—`, nunca
    com informação estimada.
 4. Acrescentar a linha correspondente na tabela do índice acima.
-5. Registrar as fontes usadas (por chave — ver `referencias/README.md`) no fim da ficha
+5. Rodar `python3 scripts/build.py` (ou só fazer o push: o GitHub Actions roda o build e atualiza
+   `app/dados.js` sozinho).
+6. Registrar as fontes usadas (por chave — ver `referencias/README.md`) no fim da ficha
    e atualizar `atualizado:` no front matter. Só marcar `status: revisado` depois de
    conferir de fato contra a fonte primária.
-6. Conferir as tabelas do(s) guia(s) relevante(s) (`guias_relacionados:`) que citam o
+7. Conferir as tabelas do(s) guia(s) relevante(s) (`guias_relacionados:`) que citam o
    fármaco — a ficha nova não fica numa seção única lá, o conteúdo costuma estar
    espalhado por tabela clínica — e atualizar o que a ficha mudar. A ficha é a fonte
    revisada; o guia é o resumo compilado que fica em cache no celular.

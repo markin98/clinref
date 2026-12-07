@@ -1,6 +1,9 @@
 ---
 tipo_ficha: psicofarmaco
 farmaco: Fluoxetina
+classe_app: AD
+subclasse: ISRS
+marcas: Prozac, Daforin, Verotina
 classe: ISRS
 guias_relacionados: [psiquiatria]
 alvo_primario: SERT
@@ -8,8 +11,16 @@ meia_vida: 4–6 d (fluoxetina) / 4–16 d (norfluoxetina)
 metabolito_ativo: norfluoxetina
 cyp_principal: CYP2D6
 inibidor_de: CYP2D6 (potente), CYP2C19 (moderado)
+uso: Depressão, bulimia (60 mg), TOC, TDPM. Boa para baixa adesão e como ponte no desmame de outros ISRS.
+dose: 10–20 mg → 20–60 mg · máx 80 mg
+apresentacoes: Cáps 10, 20 mg · comp 20 mg · solução oral (gotas)
+farmacocinetica: t½ 4–6 d (norfluoxetina até 16 d) · inibidor forte de 2D6
+alertas: Ativação, insônia, disfunção sexual, sangramento, hiponatremia (idosos). Após suspender, esperar 5 sem antes de iniciar IMAO.
+interacoes: Tamoxifeno (↓ eficácia) · tricíclicos, aripiprazol, risperidona ↑ nível · tramadol/triptanos · AINE/anticoagulantes
+gestacao: ISRS em geral aceitáveis; pequeno risco de HPPN e adaptação neonatal.
+desmame: Costuma dispensar desmame; de 20 mg pode suspender
 status: revisado
-atualizado: 2026-09-15
+atualizado: 2026-12-07
 ---
 
 # Fluoxetina

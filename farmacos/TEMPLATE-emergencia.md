@@ -7,9 +7,25 @@ via_principal:
 inicio_acao: 
 duracao_efeito: 
 antidoto_ou_reversor: 
+# --- camada de uso (obrigatória: aparece no app) ---
+classe_app: 
+subclasse: 
+marcas: 
+uso: 
+dose: 
+apresentacoes: 
+farmacocinetica: 
+alertas: 
+interacoes: 
+gestacao: 
+desmame: 
+# --- fim da camada de uso ---
 status: rascunho
 atualizado: AAAA-MM-DD
 ---
+
+<!-- Tudo abaixo é a camada de ESTUDO (opcional). No app aparece recolhida em "Aprofundar".
+     Para uma ficha só com a camada de uso, apague daqui até o fim. -->
 
 # <Fármaco>
 

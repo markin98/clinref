@@ -1,4 +1,22 @@
-# ClinRef — como publicar no GitHub Pages
+# ClinRef
+
+## App novo (em construção) — `app/`
+
+Um app único, organizado por assunto, com busca, favoritos, escalas que calculam e tema que segue
+o celular. Fica em `https://SEU-USUARIO.github.io/clinref/app/`. Os três guias antigos continuam no
+ar até o fim da migração; os temas ainda não migrados aparecem no app com a etiqueta
+"guia anterior" e abrem o guia antigo.
+
+- **Conteúdo:** `conteudo/condutas/*.md` (uma conduta por arquivo) e `farmacos/*.md` (uma ficha por
+  fármaco). Como escrever: `conteudo/README.md` e `farmacos/README.md`.
+- **Build:** `python3 scripts/build.py` gera `app/dados.js`. No GitHub isso roda sozinho a cada push
+  que mexe no conteúdo (`.github/workflows/build.yml`) — dá para editar um `.md` pelo celular, no
+  próprio site do GitHub, e o app se atualiza.
+- **Migrado até agora:** Psiquiatria (13 condutas), Dependências (6) e 50 fichas de fármaco.
+
+---
+
+# Como publicar no GitHub Pages
 
 ## Passo a passo
 
