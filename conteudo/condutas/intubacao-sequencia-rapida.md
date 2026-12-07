@@ -56,7 +56,7 @@ Meta antes da indução: SpO₂ ≥ 94–95%.
 ## Indução
 
 - Etomidato (2 mg/mL): 0,3 mg/kg EV = {peso:0.15:mL:1}. Estabilidade hemodinâmica; supressão adrenal — evitar em sepse se possível.
-- Cetamina (50 mg/mL): 1–1,5 mg/kg EV = {peso:0.02-0.03:mL:1}. Preserva PA, broncodilatadora; cautela em cardiopatia isquêmica grave.
+- Cetamina (50 mg/mL): 1–1,5 mg/kg EV = {peso:0.02-0.03:mL:1}. Preserva PA, broncodilatadora (boa escolha no asmático); cautela em cardiopatia isquêmica grave.
 - Propofol: {peso:1-2:mg:0}. Ação rápida, reduz PIC; hipotensão significativa.
 - [Midazolam](#farmaco-midazolam): {peso:0.1-0.3:mg:1}. Alternativa se os outros estiverem indisponíveis; início mais lento.
 - Fentanil (50 mcg/mL), analgesia pré-indução: 2–3 mcg/kg EV lento = {peso:0.04-0.06:mL:1}.
@@ -66,7 +66,7 @@ Meta antes da indução: SpO₂ ≥ 94–95%.
 - Succinilcolina (suxametônio — mesmo fármaco): 1–2 mg/kg. Diluir 1 frasco de 100 mg em 10 mL de água destilada (10 mg/mL) e aspirar {peso:0.1-0.2:mL:1}. Início em 45–60 s; duração de 6–10 min.
 - Rocurônio (10 mg/mL): 1–1,2 mg/kg EV puro = {peso:0.1-0.12:mL:1}. Início em 60 s; duração de 30–60 min; reversível com sugamadex.
 
-> [!aviso] Succinilcolina: evitar em hipercalemia, imobilização > 72 h e insuficiência renal grave.
+> [!aviso] Succinilcolina: evitar em hipercalemia (ou suspeita), doença neuromuscular, queimado ou imobilizado há mais de 48–72 h e insuficiência renal grave.
 
 ## Material por porte (adulto)
 
@@ -105,6 +105,8 @@ Meta antes da indução: SpO₂ ≥ 94–95%.
 > [!aviso] Intubação esofágica: reconheça pela **ausência de ETCO₂**, retire o tubo e reventile.
 
 - Hipotensão pós-indução: fluido ou vasopressor em bolus; reduzir a dose de indução.
+
+> [!nota] **Adrenalina em bolus para a hipotensão peri-IOT:** 1 mL de adrenalina (1 mg/mL) + 19 mL de SF 0,9% = 50 mcg/mL → 0,5–1 mL EV a cada 5 min.
 - Hipoxemia durante a tentativa: interromper, ventilar com BVM, otimizar e tentar de novo.
 - Intubação seletiva: recuar o tubo guiado por ausculta e RX.
 - Laringo ou broncoespasmo: aprofundar a sedação; broncodilatador se necessário.

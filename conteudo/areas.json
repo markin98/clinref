@@ -9,12 +9,7 @@
   "id": "cardio",
   "nome": "Cardiologia",
   "icone": "heart",
-  "pendentes": [
-   [
-    "Prescrições cardiovasculares (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#card"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "resp",
@@ -24,10 +19,6 @@
    [
     "Respiratório (plantão)",
     "../guias/plantao/guia_bolso_plantao.html#res"
-   ],
-   [
-    "Via aérea e sedação (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#air"
    ]
   ]
  },
@@ -36,10 +27,6 @@
   "nome": "Neurologia",
   "icone": "brain",
   "pendentes": [
-   [
-    "Acidente vascular encefálico",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#ave"
-   ],
    [
     "Neurologia (plantão)",
     "../guias/plantao/guia_bolso_plantao.html#neu"
@@ -63,10 +50,6 @@
   "nome": "Toxicologia",
   "icone": "flask",
   "pendentes": [
-   [
-    "Toxicologia — toxíndromes e antídotos",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#tox"
-   ]
   ]
  },
  {

@@ -8,7 +8,7 @@ EXEMPLO = (pathlib.Path(__file__).parent / 'exemplos/peso-teste.md').read_text(e
 class Build(unittest.TestCase):
     def setUp(self):
         self.tmp = pathlib.Path(tempfile.mkdtemp())
-        for d in ('scripts', 'conteudo', 'farmacos'):
+        for d in ('scripts', 'conteudo', 'farmacos', 'referencias'):
             shutil.copytree(RAIZ / d, self.tmp / d, ignore=shutil.ignore_patterns('__pycache__'))
 
     def tearDown(self):
@@ -52,6 +52,60 @@ class Build(unittest.TestCase):
         codigo, saida = self.build()
         self.assertEqual(codigo, 1, saida)
         self.assertIn('só funciona em condutas', saida)
+
+
+    def dados(self):
+        import json
+        js = (self.tmp / 'app/dados.js').read_text(encoding='utf-8')
+        return json.loads(js[js.index('=') + 1:js.rstrip().rindex(';')])
+
+    def registro(self, linha):
+        f = self.tmp / 'referencias/fontes.md'
+        f.write_text(f.read_text(encoding='utf-8') + '\n## Teste\n\n| Chave | Fonte | Versão/Ano | Situação | Link |\n'
+                     '|---|---|---|---|---|\n' + linha + '\n', encoding='utf-8')
+
+    def test_fontes_por_chave_viram_links_e_citacoes(self):
+        self.registro('| ref-teste | Diretriz de teste | 2026 | vigente | https://doi.org/10.0/teste |')
+        self.conduta(EXEMPLO.replace('fontes: testes/peso.js', 'fontes: ref-teste, atls'))
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 0, saida)
+        d = self.dados()
+        self.assertEqual(d['T']['peso-teste']['f'], ['ref-teste', 'atls'])
+        self.assertEqual(d['R']['ref-teste']['u'], 'https://doi.org/10.0/teste')
+        self.assertEqual(d['R']['ref-teste']['c'], ['tema-peso-teste'])
+        self.assertIn('tema-peso-teste', d['R']['atls']['c'])
+
+    def test_fonte_fora_do_registro_para_o_build(self):
+        self.conduta(EXEMPLO.replace('fontes: testes/peso.js', 'fontes: atls, diretriz-inventada'))
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 1, saida)
+        self.assertIn('"diretriz-inventada" não está em referencias/fontes.md', saida)
+
+    def test_link_invalido_no_registro_para_o_build(self):
+        self.registro('| ref-teste | Diretriz de teste | 2026 | vigente | doi.org/sem-protocolo |')
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 1, saida)
+        self.assertIn('link inválido em ref-teste', saida)
+
+    def test_chave_repetida_no_registro_para_o_build(self):
+        self.registro('| atls | ATLS de novo | 2026 | vigente | — |')
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 1, saida)
+        self.assertIn('chave repetida: atls', saida)
+
+    def test_fontes_da_ficha_saem_do_corpo(self):
+        d = self.dados() if self.build()[0] == 0 else self.fail('build falhou')
+        fl = next(x for x in d['D'] if x['id'] == 'fluoxetina')
+        self.assertEqual(fl['f'], ['stahl', 'bulas-anvisa', 'bula-fda', 'pdsp-ki', 'uptodate'])
+        self.assertNotIn('Fontes:', str(fl.get('est', '')))
+        self.assertIn('farmaco-fluoxetina', d['R']['stahl']['c'])
+
+    def test_fontes_em_texto_livre_continuam_aceitas(self):
+        self.conduta(EXEMPLO.replace('fontes: testes/peso.js', 'fontes: Rossaint R et al., 2023 · atls'))
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 0, saida)
+        t = self.dados()['T']['peso-teste']
+        self.assertEqual((t['f'], t['src']), (['atls'], 'Rossaint R et al., 2023'))
 
 
 if __name__ == '__main__':

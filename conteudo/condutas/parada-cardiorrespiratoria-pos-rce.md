@@ -12,7 +12,7 @@ atualizado: 2026-12-07
 
 1. **A — Via aérea:** confirmar ou realizar a IOT e fixar o tubo.
 2. **B — Ventilação:** SpO₂ 94–98%, FR 10–12 irpm, VC protetor de 6–8 mL/kg de **peso predito** (~420–560 mL), ETCO₂ 35–40 mmHg.
-3. **C — Circulação:** PAM >65 mmHg com noradrenalina {peso:0.1-1:mcg/min:0} (2 mg/mL, ampola de 4 mL = 8 mg); ECG de 12 derivações imediato.
+3. **C — Circulação:** PAS ≥90 mmHg e PAM >65 mmHg, com cristaloide (1–2 L) e noradrenalina {peso:0.1-1:mcg/min:0} (ampola de 4 mL = 4 mg de base; o rótulo "2 mg/mL" é do sal); ECG de 12 derivações imediato.
 4. **D — Neurológico:** [Glasgow](#ferramenta-glasgow) e pupilas; evitar hipo e hiperglicemia (140–180 mg/dL); se comatoso, controle de temperatura em 32–37,5 °C por ≥24 h — o essencial é prevenir febre.
 
 **Exames urgentes:** gasometria, eletrólitos, lactato, troponina, hemograma, coagulograma, função renal, ECG de 12 derivações, ecocardiograma, RX de tórax.
@@ -21,7 +21,7 @@ atualizado: 2026-12-07
 
 | Indicação | Droga e dose |
 |---|---|
-| Suporte hemodinâmico (1ª escolha) | Noradrenalina {peso:0.1-1:mcg/min:0} (2 mg/mL, ampola de 4 mL = 8 mg) |
+| Suporte hemodinâmico (1ª escolha) | Noradrenalina {peso:0.1-1:mcg/min:0} (ampola de 4 mL = 4 mg de base; o rótulo "2 mg/mL" é do sal) |
 | Disfunção de VE | Dobutamina {peso:2-20:mcg/min:0} (12,5 mg/mL, ampola de 20 mL = 250 mg) |
 | Vasopressor adjuvante | Vasopressina 0,03 U/min (20 U/mL, ampola de 1 mL) |
 | FV/TV recorrente pós-RCE | Amiodarona em infusão (50 mg/mL, ampola de 3 mL = 150 mg): 900 mg/24 h — 1 mg/min por 6 h, depois 0,5 mg/min |

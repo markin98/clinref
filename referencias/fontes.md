@@ -62,12 +62,15 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 ## Toxicologia
 
-| Chave | Fonte | Versão/Ano | Situação |
-|---|---|---|---|
-| extrip | EXTRIP Workgroup — terapia extracorpórea nas intoxicações | vigente | vigente |
-| nac-paracetamol | Regimes de N-acetilcisteína (21h clássico, 12h encurtado); nomograma de Rumack-Matthew | — | vigente |
-| organofosforado | Manejo de organofosforado — atropinização titulada, pralidoxima | — | vigente |
-| ciatox | CIATox — Centros de Informação e Assistência Toxicológica, 0800 722 6001 | — | vigente |
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| extrip | EXTRIP Workgroup — terapia extracorpórea nas intoxicações | vigente | vigente | — |
+| nac-paracetamol | Regimes de N-acetilcisteína (21h clássico, 12h encurtado); nomograma de Rumack-Matthew | — | vigente | — |
+| organofosforado | Manejo de organofosforado — atropinização titulada, pralidoxima | — | vigente | — |
+| ciatox | CIATox — Centros de Informação e Assistência Toxicológica, 0800 722 6001 | — | vigente | — |
+| extrip-litio | Decker BS et al. (EXTRIP Workgroup) — Extracorporeal Treatment for Lithium Poisoning, Clin J Am Soc Nephrol | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246/ |
+| dart-paracetamol | Dart RC et al. — Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement, JAMA Netw Open | 2023 | vigente | https://doi.org/10.1001/jamanetworkopen.2023.27739 |
+| eddleston-organofosforado | Eddleston M et al. — Management of acute organophosphorus pesticide poisoning, Lancet | 2008 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC2493390/ |
 
 ## Psicofarmacologia e psiquiatria
 
@@ -122,6 +125,11 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | wells-tvp | Wells et al. — Evaluation of D-Dimer in the Diagnosis of Suspected Deep-Vein Thrombosis (Wells TVP modificado), NEJM | 2003 | vigente | https://doi.org/10.1056/NEJMoa023153 |
 | wells-tep | Wells et al. — Derivation of a simple clinical model to categorize patients probability of pulmonary embolism, Thromb Haemost | 2000 | vigente | https://doi.org/10.1055/s-0037-1613830 |
 | has-bled | Pisters et al. — A Novel User-Friendly Score (HAS-BLED) to Assess 1-Year Risk of Major Bleeding, Chest | 2010 | vigente | https://doi.org/10.1378/chest.10-0134 |
+| incor-norepinefrina | InCor-HCFMUSP — Alerta de Farmacovigilância nº 1: norepinefrina ampola, concentração de uso (hemitartarato 2 mg/mL = 1 mg/mL de base) | 2020 | vigente | https://www.incor.usp.br/onadocs/SFARM/SFARM-AFV-001-V00.pdf |
+| guia-plantao | Guia de bolso de Plantão ClinRef (guia anterior, em migração) — conduta sem diretriz própria na lista de referências do guia | v2.17, 2026 | ⚠ material de estudo próprio, não é fonte primária | https://github.com/markin98/clinref/blob/main/guias/plantao/guia_bolso_plantao.html |
+| esc-endocardite | ESC — Guidelines for the management of endocarditis | 2023 | vigente | https://academic.oup.com/eurheartj/article/44/39/3948/7243107 |
+| diretrizes-ic | Diretrizes de insuficiência cardíaca (SBC, AHA/ACC, ESC) — perfis clínico-hemodinâmicos de Stevenson; link: ESC 2021 | ESC 2021 | vigente | https://doi.org/10.1093/eurheartj/ehab368 |
+| diretrizes-sincope | Diretrizes de síncope (ESC, ACC/AHA) — estratificação de risco e critérios de internação; link: ESC 2018 | ESC 2018 | vigente | https://doi.org/10.1093/eurheartj/ehy037 |
 
 ## Bases de dados / consulta viva
 

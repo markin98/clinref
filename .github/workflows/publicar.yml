@@ -52,6 +52,8 @@ jobs:
         run: node testes/tema.js
       - name: Testar escalas (pontos e cortes)
         run: node testes/ferramentas.js
+      - name: Testar referências
+        run: node testes/referencias.js
 
   publicar:
     if: github.event_name != 'pull_request'

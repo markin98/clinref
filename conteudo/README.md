@@ -20,7 +20,7 @@ titulo: Agitação aguda
 area: psiq            # id de uma área de areas.json
 ordem: 6              # posição dentro da área
 tags: contenção química HF midazolam   # palavras extras para a busca
-fontes: Guia de psiquiatria ClinRef · ABP
+fontes: abp-emergencias, maudsley   # chaves de referencias/fontes.md (ver referencias/README.md)
 status: revisado      # rascunho · migrado · revisado · desatualizado
 atualizado: 2026-12-07
 ---

@@ -40,11 +40,18 @@ Para ver como no celular: no Chrome, F12 → ícone de dispositivo → 390 px de
    SNM, risco suicida): já estão migrados em Psiquiatria/Dependências. Ao migrar Plantão e
    Crítico, **não converter de novo** — comparar com o guia antigo, levar para a conduta existente
    só o que faltar e remover a pendência.
-3. **Migração fiel; atualização é decisão do Markim.** O conversor é mecânico. Em cada conduta:
-   conferir doses e recomendações contra o guia antigo (têm de ser idênticas) e melhorar só a forma.
-   O que parecer desatualizado frente à diretriz vigente **não entra no texto**: vai no PR como
-   sugestão (trecho atual → proposta, fonte com link conferido), e o Markim decide. `fontes:` com a
-   referência real; `status: migrado` até a revisão clínica dele; `atualizado:` com a data.
+3. **Atualizar pela diretriz vigente, sempre com a fonte.** O conversor é mecânico. Em cada
+   conduta: conferir doses e recomendações contra o guia antigo e contra a diretriz vigente; onde
+   ela mudou, atualizar o texto, **desde que a fonte tenha sido aberta e o trecho conferido**. Cada
+   mudança vai listada no PR (antes → depois, fonte com link). O que não der para conferir (página
+   fechada, sem texto aberto) fica como no guia antigo e vai no PR como "não conferido".
+   `fontes:` cita pelas **chaves** do registro central `referencias/fontes.md`, que guarda o link de
+   cada fonte (ver `referencias/README.md`); `status: revisado` só com todas as doses conferidas em
+   fonte aberta, senão `migrado`; `atualizado:` com a data.
+   *Decisão do Markim (2026-12-07).* Antes disso a regra era migração fiel; as sugestões listadas
+   nos PRs #12–#15 entram num lote próprio de atualização.
+   **Noradrenalina:** manter as duas apresentações como opção (2 mg/mL em ampola de 4 mL e
+   4 mg/4 mL), com a diluição de cada uma.
 4. **Acessibilidade:** não introduzir cor nova sem contraste ≥ 4,5:1 nos dois temas; texto ≥ 13 px;
    alvos de toque ≥ 44 px. Rodar a auditoria (seção 5) antes do PR.
 5. **Ao migrar um tema:** apagar a linha dele em `pendentes` de `conteudo/areas.json`.
@@ -128,8 +135,8 @@ python3 scripts/converter_guia.py plantao "neu:Hipertensão intracraniana" hiper
 - Checklists DSM (material do CERSAM): episódio depressivo, mania/hipomania, TAG, pânico, TEPT,
   insônia — no molde do checklist de transtorno por uso (`TOOL.tus`), critérios **parafraseados**
   (o repositório é público).
-- Lista "Formulários DSM": corrigir GAGE → **CAGE** e PANS → **PANSS**; **"SGIT" não foi
-  identificado — perguntar ao Markim** antes de incluir.
+- Lista "Formulários DSM": corrigir GAGE → **CAGE** e PANS → **PANSS**; **"SGIT" sai da lista**
+  (o Markim não identificou o que era).
 
 ### Etapa 6 — Troca da página inicial
 

@@ -31,6 +31,8 @@ Associar conforme a meta de RASS.
 - Dexmedetomidina (100 mcg/mL, ampola de 2 mL): 0,2–0,7 mcg/kg/h (até 1,4 na prática). 2 mL + 48 mL de SF 0,9% (4 mcg/mL) → {peso:0.05-0.175:mL/h:1} para 0,2–0,7. Menos delirium; não serve como sedação profunda isolada.
 - Cetamina (50 mg/mL), adjuvante na sedação difícil: 10 mL + 240 mL de SF 0,9% (2 mg/mL); iniciar a ~26 mL/h e titular pela resposta.
 
+> [!nota] **Esquema simples, sem cálculo por peso:** fentanil 4 ampolas + 160 mL de SF 0,9% e midazolam 4 ampolas + 160 mL de SF 0,9%, cada um iniciando a 5–8 mL/h.
+
 ## Situações especiais
 
 - Instabilidade hemodinâmica: midazolam ainda é comum na prática; cautela com propofol (hipotensão).
@@ -68,3 +70,5 @@ Doses fixas, em bolus:
 - Etomidato (2 mg/mL): 20 mg (10 mL), 2 min depois de pré-medicar com fentanil 2 mL (50 mcg/mL).
 - Propofol: 30–50 mg.
 - [Midazolam](#farmaco-midazolam): 3–5 mg; repetir até sedação adequada.
+
+Etomidato: sem broncoespasmo nem depressão cardiovascular. Midazolam: efeito prolongado, revertido em parte pelo flumazenil.

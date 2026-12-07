@@ -245,16 +245,17 @@ leaf:'<svg class="i" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15
 stom:'<svg class="i" viewBox="0 0 24 24"><path d="M10 3v5c0 2-4 2-4 6a6 6 0 0012 0c0-3-3-3-3-6V3"/></svg>',
 list:'<svg class="i" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h0M4 12h0M4 18h0"/></svg>',
 star:'<svg class="i" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>',
+book:'<svg class="i" viewBox="0 0 24 24"><path d="M6 4h11a1 1 0 011 1v15H8a2 2 0 01-2-2z"/><path d="M6 18a2 2 0 012-2h10"/></svg>',
 clock:'<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>'
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const md=s=>esc(s).replace(/\{peso:([^{}]+)\}/g,(m,a)=>`<span class="wv" data-p="${a}">${pesoTxt(a)}</span>`).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*/g,'$1<i>$2</i>').replace(/\[([^\]]+)\]\(#([\w-]+)\)/g,'<a href="#$2">$1</a>').replace(/\n/g,'<br>');
+const md=s=>esc(s).replace(/\{peso:([^{}]+)\}/g,(m,a)=>`<span class="wv" data-p="${a}">${pesoTxt(a)}</span>`).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*/g,'$1<i>$2</i>').replace(/\[([^\]]+)\]\(#([\w-]+)\)/g,'<a href="#$2">$1</a>').replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1 ↗</a>').replace(/\n/g,'<br>');
 const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 
 /* ---------- DADOS (gerados por scripts/build.py) ---------- */
 const CR=window.CR||{areas:[],T:{},D:[]};
-const T=CR.T,D=CR.D;
+const T=CR.T,D=CR.D,R=CR.R||{};
 const AREAS=CR.areas.map(a=>[a.id,a.nome,I[a.icone]||I.list,Object.keys(T).filter(k=>T[k].a===a.id).sort((x,y)=>T[x].o-T[y].o||T[x].t.localeCompare(T[y].t,'pt')),a.pendentes||[]]);
 const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência'};
 const OLD=[['Paciente crítico','../guias/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../guias/plantao/guia_bolso_plantao.html'],['Psiquiatria','../guias/psiquiatria/guia_bolso_psiquiatria.html']];
@@ -302,6 +303,8 @@ const ref=h=>{const[k,...r]=h.split('-');const id=r.join('-');
  if(k==='tema'&&T[id])return{t:T[id].t,s:areaName(T[id].a),ic:I.list};
  if(k==='farmaco'){const d=D.find(x=>x.id===id);if(d)return{t:d.n,s:d.s,ic:'<svg class="i" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="7" rx="3.5" transform="rotate(-40 12 12.5)"/><path d="M9.5 8.5l5 5"/></svg>'}}
  if(k==='ferramenta'){for(const[,l]of TOOLS)for(const[i,n,s]of l)if(i&&i===id)return{t:n,s,ic:I.calc}}
+ if(k==='referencia'&&R[id])return{t:R[id].n,s:'Referência',ic:I.book};
+ if(h==='referencias')return{t:'Referências',s:'Todas as fontes do app',ic:I.book};
  return null};
 const areaName=a=>(AREAS.find(x=>x[0]===a)||[,''])[1];
 const oldrow=(href,t,s)=>`<a class="row" href="${esc(href)}"><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(t)}</span><small>${esc(s)}</small></span><span class="tag">guia anterior</span>${I.chev}</a>`;
@@ -334,7 +337,8 @@ function farmacos(){
  $('flist').innerHTML=`<div class="rows">${o||'<p class="empty">Nenhum fármaco com esse filtro.</p>'}</div>`;
 }
 function ferramentas(){
- $('tools').innerHTML=TOOLS.map(([g,l])=>`<h2 class="sh">${esc(g)}</h2><div class="rows">${l.map(([id,n,s])=>id.startsWith('@')?oldrow(id.slice(1),n,s):id?row('ferramenta-'+id,{t:n,s,ic:I.calc}):`<div class="row off"><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(n)}</span><small>${esc(s)}</small></span><span class="tag">em migração</span></div>`).join('')}</div>`).join('');
+ $('tools').innerHTML=TOOLS.map(([g,l])=>`<h2 class="sh">${esc(g)}</h2><div class="rows">${l.map(([id,n,s])=>id.startsWith('@')?oldrow(id.slice(1),n,s):id?row('ferramenta-'+id,{t:n,s,ic:I.calc}):`<div class="row off"><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(n)}</span><small>${esc(s)}</small></span><span class="tag">em migração</span></div>`).join('')}</div>`).join('')
+  +`<h2 class="sh">Referências</h2><div class="rows">${row('referencias',{t:'Todas as referências',s:'Link para cada fonte e onde ela é citada',ic:I.book})}</div>`;
 }
 function blocks(b){return b.map(x=>{
  if(x.t==='h')return`<h2>${md(x.x)}</h2>`;
@@ -347,10 +351,19 @@ function blocks(b){return b.map(x=>{
  if(x.t==='tbl'&&x.h.length<=3&&x.r.every(r=>r.every(c=>c.length<=42)))return`<div class="mt"><table><thead><tr>${x.h.map(h=>`<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${x.r.map(r=>`<tr>${r.map((c,i)=>i?`<td>${md(c)}</td>`:`<th scope="row">${md(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
  if(x.t==='tbl')return x.r.map(r=>`<div class="tc"><div class="k">${md(r[0])}</div><dl>${r.slice(1).map((c,i)=>`<dt>${esc(x.h[i+1])}</dt><dd>${md(c)}</dd>`).join('')}</dl></div>`).join('');
  return''}).join('')}
-function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,html:`<div class="meta"><span class="tag">${esc(areaName(t.a))}</span>${temPeso?'<span class="tag kg" id="pchip" hidden></span>':''}</div>${temPeso?pesoCampo():''}${blocks(t.b)}<p class="src">Fontes: ${esc(t.src)}${t.up?' · atualizado em '+esc(t.up.split('-').reverse().join('/')):''}</p>`}}
+function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,html:`<div class="meta"><span class="tag">${esc(areaName(t.a))}</span>${temPeso?'<span class="tag kg" id="pchip" hidden></span>':''}</div>${temPeso?pesoCampo():''}${blocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
+/* ---------- REFERÊNCIAS (registro central: referencias/fontes.md) ---------- */
+function fontes(f,src,up){f=(f||[]).filter(k=>R[k]);const p=[];
+ if(src)p.push(esc(src));else if(!f.length)p.push('Fontes ainda não registradas.');
+ if(up)p.push('Atualizado em '+esc(up.split('-').reverse().join('/'))+'.');
+ return`<h2>Fontes</h2>${f.length?`<div class="rows">${f.map(k=>row('referencia-'+k,{t:R[k].n,s:R[k].v&&R[k].v!=='—'?R[k].v:R[k].g,ic:I.book})).join('')}</div>`:''}<p class="src">${p.join(' ')}</p>`}
+function referencia(k){const r=R[k];if(!r)return null;const d=(l,v)=>v&&v!=='—'?`<dt>${l}</dt><dd>${esc(v)}</dd>`:'';
+ return{title:r.n,html:`<div class="meta"><span class="tag">${esc(r.g)}</span></div><div class="tc"><dl>${d('Fonte',r.n)}${d('Versão',r.v)}${d('Situação',r.s)}</dl></div>${r.u?`<a class="go" href="${esc(r.u)}" target="_blank" rel="noopener">Abrir a fonte original ↗${I.chev}</a>`:'<p class="src">Link ainda não registrado.</p>'}<h2>Citada em</h2>${r.c.length?`<div class="rows">${r.c.map(h=>{const o=ref(h);return o?row(h,o):''}).join('')}</div>`:'<p class="src">Ainda não citada em nenhuma conduta ou ficha.</p>'}`}}
+function referencias(){const G={};Object.entries(R).forEach(([k,r])=>(G[r.g]=G[r.g]||[]).push([k,r]));
+ return{title:'Referências',html:`<p>Todas as fontes do app: cada uma leva ao link original e às condutas e fichas que a citam.</p>${Object.entries(G).map(([g,l])=>`<h2>${esc(g)}</h2><div class="rows">${l.map(([k,r])=>row('referencia-'+k,{t:r.n,s:(r.c.length?r.c.length+(r.c.length>1?' citações':' citação'):'Sem citação ainda')+(r.u?'':' · sem link'),ic:I.book})).join('')}</div>`).join('')}`}}
 function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
  const r=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:'';
- return{title:x.n,html:`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span></div><p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:15px">${esc(x.b)}</p><h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}`}}
+ return{title:x.n,html:`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span></div><p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:15px">${esc(x.b)}</p><h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}${fontes(x.f,x.src,x.up)}`}}
 
 /* Escalas do paciente crítico: itens, pontos e cortes idênticos ao guia anterior (seção escalas).
    Mudou um ponto ou um corte? testes/ferramentas.js tem que mudar junto.
@@ -437,6 +450,7 @@ function route(){
  if(TABS.includes(h)){last=h;$('v-'+h).classList.add('on');$('ttl').textContent=TT[h];top.classList.remove('sub');$('back').hidden=true;$('fav').hidden=true;({inicio,condutas,farmacos,ferramentas})[h]()}
  else{const[k,...r]=h.split('-'),id=r.join('-');let v=null;
   if(k==='tema'&&T[id]){v=tema(id);parent='condutas'}else if(k==='farmaco'){v=farmaco(id);parent='farmacos'}else if(k==='ferramenta'&&TOOL[id]){v={title:TOOL[id].t,html:TOOL[id].render()};parent='ferramentas'}
+  else if(k==='referencia'){v=referencia(id);parent='ferramentas'}else if(h==='referencias'){v=referencias();parent='ferramentas'}
   if(!v){location.hash='inicio';return}
   det.innerHTML=v.html;det.classList.add('on');$('ttl').textContent=v.title;top.classList.add('sub');$('back').hidden=false;$('fav').hidden=false;
   $('fav').setAttribute('aria-pressed',favs.includes(h));$('fav').setAttribute('aria-label',favs.includes(h)?'Remover dos favoritos':'Favoritar');
@@ -455,7 +469,8 @@ $('fq').addEventListener('input',farmacos);
 /* ---------- BUSCA ---------- */
 const IDX=[...Object.entries(T).map(([id,t])=>({h:'tema-'+id,t:t.t,s:areaName(t.a),g:'Condutas',x:norm(t.t+' '+t.tags+' '+JSON.stringify(t.b))})),
  ...D.map(d=>({h:'farmaco-'+d.id,t:d.n,s:d.s+' · '+d.b,g:'Fármacos',x:norm([d.n,d.b,d.s,d.u,d.d,d.al,d.ix,d.g,d.w,d.a,d.p].join(' ')+' '+(d.est?JSON.stringify(d.est):''))})),
- ...TOOLS.flatMap(([g,l])=>l.filter(x=>x[0]&&x[0][0]!=='@').map(([id,n,s])=>({h:'ferramenta-'+id,t:n,s,g:'Ferramentas',x:norm(n+' '+s)})))];
+ ...TOOLS.flatMap(([g,l])=>l.filter(x=>x[0]&&x[0][0]!=='@').map(([id,n,s])=>({h:'ferramenta-'+id,t:n,s,g:'Ferramentas',x:norm(n+' '+s)}))),
+ ...Object.entries(R).map(([k,r])=>({h:'referencia-'+k,t:r.n,s:r.v&&r.v!=='—'?r.v:r.g,g:'Referências',x:norm([k,r.n,r.v,r.g].join(' '))}))];
 function openS(){$('srch').classList.add('on');document.body.style.overflow='hidden';$('sq').focus();search()}
 function closeS(silent){if(!$('srch').classList.contains('on'))return;$('srch').classList.remove('on');document.body.style.overflow='';if(!silent&&location.hash==='#busca')history.back()}
 function search(){const q=norm($('sq').value).trim().split(/\s+/).filter(Boolean);

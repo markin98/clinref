@@ -7,16 +7,37 @@ a mesma bibliografia por extenso em cada arquivo.
 
 ## Como citar
 
-No final de cada ficha, a linha `**Fontes:**` lista chaves separadas por vírgula, nunca
-a referência completa:
+Condutas citam no cabeçalho, em `fontes:`; fichas de fármaco, na linha `**Fontes:**` do fim.
+Nos dois casos, só chaves separadas por vírgula, nunca a referência completa:
 
 ```
-**Fontes:** surviving-sepsis, stahl, pdsp-ki
+fontes: surviving-sepsis, esicm-sdra          (conduta, no cabeçalho)
+**Fontes:** surviving-sepsis, stahl, pdsp-ki   (ficha, no fim)
 ```
 
-A chave e o que ela representa vivem só em `fontes.md`. Se uma fonte que uma ficha
+A chave e o que ela representa vivem só em `fontes.md`. Se uma fonte que uma página
 precisa ainda não está lá, adicione a linha em `fontes.md` antes de citar — nunca cite
-uma fonte que não está no registro.
+uma fonte que não está no registro. O build para com erro se uma chave citada não existir.
+
+## Link de cada fonte
+
+Cada tabela de `fontes.md` pode ter a coluna **Link** no fim: o endereço da fonte original,
+de preferência o DOI (`https://doi.org/...`) ou a página oficial, e só um link que alguém abriu
+e conferiu. Seção sem a coluna, ou linha com `—`, ainda não tem link. O build recusa link que
+não comece com `http://` ou `https://` e chave repetida.
+
+## No app
+
+O build resolve as chaves em `app/dados.js`. No app:
+- cada conduta e cada ficha mostram, no fim, as suas fontes, cada uma levando à página da
+  referência;
+- a página da referência (`#referencia-<chave>`) tem o link para a fonte original e a lista de
+  condutas e fichas que a citam;
+- "Escalas e cálculos" → **Todas as referências** (`#referencias`) lista o registro inteiro;
+- a busca acha referências pelo nome.
+
+Fontes antigas em texto livre (`fontes: Guia de psiquiatria ClinRef · ABP`) continuam
+aparecendo como texto até a conduta ser revisada e passar a citar por chave.
 
 ## O que significa "revisado"
 
