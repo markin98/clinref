@@ -181,4 +181,4 @@ Estas ideias ficam para uma etapa própria, depois da mudança global de cores p
 - **Estrutura mínima comum:** revisar as condutas migradas e propor uma ordem-base de seções e um
   conjunto mínimo de títulos reutilizáveis. Na revisão e padronização final, analisar e corrigir
   duplicidades e redundâncias. Seções específicas continuam opcionais; fechar o padrão antes de
-  reorganizar o conteúdo clínico.
+  reorganizar o conteúdo clínico. Proposta em [`ESTRUTURA-CONDUTAS.md`](ESTRUTURA-CONDUTAS.md), aguardando aprovação.
