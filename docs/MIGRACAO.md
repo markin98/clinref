@@ -128,7 +128,7 @@ python3 scripts/converter_guia.py plantao "neu:Hipertensão intracraniana" hiper
 ### Etapa 6 — Troca da página inicial
 
 Offline, ícone próprio do app (`app/manifest.webmanifest`) e atualização sozinha já foram feitos
-na Etapa 1b (PR #5).
+na Etapa 1b (PR #6).
 
 - `manifest-clinref.webmanifest`: `start_url` apontando para `app/`.
 - `index.html` da raiz passa a abrir o app; os guias antigos vão para um link "Versão anterior".
