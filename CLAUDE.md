@@ -12,6 +12,7 @@ guias HTML antigos (`guias/`) para um app único (`app/`).
   carrega? Rodar `node testes/offline.js` (também roda no CI). Arquivo novo que o app precisa sem
   sinal entra em `ARQUIVOS` do `sw.js`.
 - Uma informação, um lugar: não duplicar doses entre condutas; apontar para a ficha do fármaco.
+- Fontes: só pelas chaves de `referencias/fontes.md` (com link); ver `referencias/README.md`.
 - Conteúdo clínico: conferir dose e indicação contra a fonte; não inventar referência.
 - Português do Brasil, tom direto. Negrito só no que muda conduta.
 - Acessibilidade: contraste ≥ 4,5:1 (claro e escuro), texto ≥ 13 px, alvos ≥ 44 px.

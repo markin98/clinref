@@ -50,6 +50,8 @@ jobs:
         run: node testes/peso.js
       - name: Testar tema claro/escuro
         run: node testes/tema.js
+      - name: Testar referências
+        run: node testes/referencias.js
 
   publicar:
     if: github.event_name != 'pull_request'
