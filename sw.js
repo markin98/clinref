@@ -1,5 +1,5 @@
 /* Service worker — guarda os guias no aparelho para funcionar sem sinal */
-const CACHE = 'clinref-v3';
+const CACHE = 'clinref-v4';
 const ARQUIVOS = [
   './', './index.html',
   './manifest-clinref.webmanifest','./icones/clinref-192.png','./icones/clinref-512.png',
