@@ -48,9 +48,9 @@ Cada `## Título` vira um card recolhível na conduta: o primeiro começa aberto
 a pessoa pode abrir vários. Todo conteúdo até o próximo `##` fica dentro do card. Use `### Subtítulo`
 para dividir uma seção sem criar outro card. Condutas novas seguem esse comportamento automaticamente.
 
-Endereços possíveis: `#tema-<arquivo>`, `#farmaco-<arquivo da ficha>`, `#ferramenta-ciwa`,
-`#ferramenta-phq9`, `#ferramenta-tus`, `#ferramenta-conversor`. O build falha se um link apontar
-para algo que não existe.
+Endereços possíveis: `#tema-<arquivo>`, `#farmaco-<arquivo da ficha>` e `#ferramenta-<id>`, com
+`<id>` da lista `FERRAMENTAS` de `scripts/build.py` (`ciwa`, `phq9`, `glasgow`, `qsofa`, `wells-tep`,
+`killip`, `atls`…). O build falha se um link apontar para algo que não existe.
 
 ### Dose por peso — `{peso:K1[-K2]:UNIDADE[:CASAS][:MAX]}`
 

@@ -110,3 +110,21 @@ class Build(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class Ferramentas(unittest.TestCase):
+    def test_lista_do_build_e_a_do_app(self):
+        """Ferramenta nova no app tem que entrar em FERRAMENTAS do build, senão conduta não consegue linkar."""
+        import re
+        sys.path.insert(0, str(RAIZ / 'scripts'))
+        try:
+            import build
+        finally:
+            sys.path.pop(0)
+        app = (RAIZ / 'app/index.html').read_text(encoding='utf-8')
+        tools = app[app.index('const TOOLS=['):]
+        tools = tools[:tools.index(']]];')]
+        no_app = set(re.findall(r"\['([a-z0-9-]+)','", tools))
+        self.assertEqual(set(build.FERRAMENTAS), no_app)
+        for x in no_app:
+            self.assertRegex(app, rf"\n'?{x}'?:", f'TOOLS lista {x}, mas TOOL não tem a ferramenta')

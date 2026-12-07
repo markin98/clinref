@@ -13,7 +13,7 @@ atualizado: 2026-12-07
 1. **Analgesia primeiro** (*analgesia-first*): a analgesia é a base do esquema; associe sedação só conforme a necessidade.
 2. Meta padrão: sedação leve, RASS −2 a 0.
 3. Sedação profunda apenas se SDRA grave, hipertensão intracraniana ou bloqueio neuromuscular concomitante.
-4. Monitore RASS e BPS/CPOT a cada turno.
+4. Monitore RASS e [BPS](#ferramenta-bps)/CPOT a cada turno.
 5. Despertar diário quando possível.
 
 ## Analgesia
@@ -30,6 +30,8 @@ Associar conforme a meta de RASS.
 - [Midazolam](#farmaco-midazolam) (5 mg/mL): 0,02–0,2 mg/kg/h. 20 mL + 80 mL de SF 0,9% (1 mg/mL) → {peso:0.02-0.2:mL/h:1}. Acumula na disfunção hepática ou renal; maior risco de delirium.
 - Dexmedetomidina (100 mcg/mL, ampola de 2 mL): 0,2–0,7 mcg/kg/h (até 1,4 na prática). 2 mL + 48 mL de SF 0,9% (4 mcg/mL) → {peso:0.05-0.175:mL/h:1} para 0,2–0,7. Menos delirium; não serve como sedação profunda isolada.
 - Cetamina (50 mg/mL), adjuvante na sedação difícil: 10 mL + 240 mL de SF 0,9% (2 mg/mL); iniciar a ~26 mL/h e titular pela resposta.
+
+> [!nota] **Esquema simples, sem cálculo por peso:** fentanil 4 ampolas + 160 mL de SF 0,9% e midazolam 4 ampolas + 160 mL de SF 0,9%, cada um iniciando a 5–8 mL/h.
 
 ## Situações especiais
 
@@ -68,3 +70,5 @@ Doses fixas, em bolus:
 - Etomidato (2 mg/mL): 20 mg (10 mL), 2 min depois de pré-medicar com fentanil 2 mL (50 mcg/mL).
 - Propofol: 30–50 mg.
 - [Midazolam](#farmaco-midazolam): 3–5 mg; repetir até sedação adequada.
+
+Etomidato: sem broncoespasmo nem depressão cardiovascular. Midazolam: efeito prolongado, revertido em parte pelo flumazenil.
