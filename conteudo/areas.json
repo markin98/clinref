@@ -3,16 +3,7 @@
   "id": "emerg",
   "nome": "Emergência e reanimação",
   "icone": "heart",
-  "pendentes": [
-   [
-    "Choque",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#choque"
-   ],
-   [
-    "Ventilação mecânica inicial",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#vm"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "cardio",
