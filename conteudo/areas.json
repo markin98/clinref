@@ -28,14 +28,6 @@
   "icone": "heart",
   "pendentes": [
    [
-    "Arritmias e ECG",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#ecg"
-   ],
-   [
-    "Síndrome coronariana aguda",
-    "../guias/paciente_critico/guia_bolso_paciente_critico.html#sca"
-   ],
-   [
     "Prescrições cardiovasculares (plantão)",
     "../guias/plantao/guia_bolso_plantao.html#card"
    ]
