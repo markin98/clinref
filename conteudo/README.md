@@ -42,10 +42,27 @@ atualizado: 2026-12-07
 | `[→ Texto](#tema-opioides)` sozinho na linha | botão para outra tela |
 | `[texto](#farmaco-haloperidol)` no meio da frase | link |
 | `**negrito**` | negrito — reservar ao que muda conduta |
+| `{peso:1-1.5:mg}` | dose por peso — ver abaixo |
 
 Endereços possíveis: `#tema-<arquivo>`, `#farmaco-<arquivo da ficha>`, `#ferramenta-ciwa`,
 `#ferramenta-phq9`, `#ferramenta-tus`, `#ferramenta-conversor`. O build falha se um link apontar
 para algo que não existe.
+
+### Dose por peso — `{peso:K1[-K2]:UNIDADE[:CASAS][:MAX]}`
+
+`K` é a dose **por kg**, com ponto decimal; `UNIDADE` é a da dose final; `CASAS` (padrão 1) são as
+casas decimais do resultado; `MAX` é o teto, na unidade final. Para usar `MAX`, informe `CASAS`.
+
+| Escreva | Sem peso | Com 70 kg |
+|---|---|---|
+| `{peso:1-1.5:mg}` | 1–1,5 mg/kg | 70–105 mg (1–1,5 mg/kg) |
+| `{peso:0.05-1:mcg/min:0}` | 0,05–1 mcg/kg/min | 4–70 mcg/min (0,05–1 mcg/kg/min) |
+| `{peso:0.75:mg:1:50}` | 0,75 mg/kg, máx 50 mg | 50 mg (0,75 mg/kg, máx 50 mg) |
+
+A conduta que tiver `{peso…}` ganha no topo o campo "Peso do paciente" (30–250 kg). O peso vale
+entre telas, mas expira em 12 h, e aparece no cabeçalho enquanto estiver valendo. Funciona em
+condutas, não nas fichas de fármaco. O build recusa sintaxe errada (vírgula no número, faixa
+invertida, chave sem fechar). O conversor dos guias antigos já gera esta sintaxe.
 
 **Uma informação, um lugar.** Se a dose de um fármaco já está na ficha dele, a conduta aponta
 para a ficha em vez de repetir o número.
