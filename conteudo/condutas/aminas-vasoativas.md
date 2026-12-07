@@ -36,6 +36,6 @@ atualizado: 2026-12-07
 | Nitroglicerina (Tridil) 50 mg/5 mL | 1 ampola em 245 mL de SG 5% | Iniciar com dose baixa (ex.: 5 mL/h) |
 | Nitroprussiato de sódio (Nipride) 50 mg/2 mL | 1 ampola em 248 mL de SG 5% (200 mcg/mL) | Iniciar {peso:0.3-0.5:mcg/min:0} ({peso:0.09-0.15:mL/h:1}) e titular; **máx. {peso:10:mcg/min:0}** |
 
-Uso dos vasodilatadores: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda) (dor que não cede com nitrato SL).
+Uso dos vasodilatadores: [Crise e emergência hipertensiva](#tema-crise-hipertensiva) e [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda) (dor que não cede com nitrato SL).
 
 > [!nota] **Difícil desmame de noradrenalina:** varrer o checklist de choque refratário (insuficiência adrenal, hipocalcemia, hipofosfatemia, acidose, hipovolemia) na conduta [Choque](#tema-choque).
