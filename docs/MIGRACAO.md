@@ -40,9 +40,11 @@ Para ver como no celular: no Chrome, F12 → ícone de dispositivo → 390 px de
    SNM, risco suicida): já estão migrados em Psiquiatria/Dependências. Ao migrar Plantão e
    Crítico, **não converter de novo** — comparar com o guia antigo, levar para a conduta existente
    só o que faltar e remover a pendência.
-3. **Conferir conteúdo, não só formato.** O conversor é mecânico. Em cada conduta: conferir doses
-   contra o guia antigo e contra a diretriz da fonte; corrigir o que estiver desatualizado; trocar
-   `fontes:` pela referência real; `status: revisado` só depois disso; `atualizado:` com a data.
+3. **Migração fiel; atualização é decisão do Markim.** O conversor é mecânico. Em cada conduta:
+   conferir doses e recomendações contra o guia antigo (têm de ser idênticas) e melhorar só a forma.
+   O que parecer desatualizado frente à diretriz vigente **não entra no texto**: vai no PR como
+   sugestão (trecho atual → proposta, fonte com link conferido), e o Markim decide. `fontes:` com a
+   referência real; `status: migrado` até a revisão clínica dele; `atualizado:` com a data.
 4. **Acessibilidade:** não introduzir cor nova sem contraste ≥ 4,5:1 nos dois temas; texto ≥ 13 px;
    alvos de toque ≥ 44 px. Rodar a auditoria (seção 5) antes do PR.
 5. **Ao migrar um tema:** apagar a linha dele em `pendentes` de `conteudo/areas.json`.
@@ -71,6 +73,10 @@ Feita. Sintaxe e exemplos em `conteudo/README.md` (`{peso:K1[-K2]:UNIDADE[:CASAS
 - Testes: `testes/test_build.py` (validação) e `testes/peso.js` (navegador); rodam no CI.
 
 ### Etapa 3 — Emergência e reanimação, cardio, neuro e tox (guia Paciente Crítico)
+
+Primeira onda ✔ (PRs #12–#15): XABCDE, PCR (+ pós-RCE), choque (+ perfusão, cardiogênico), IOT,
+sedoanalgesia, VM, arritmias/ECG (+ referência), SCA (+ ECG). As sugestões de atualização por
+diretriz ficaram listadas nesses PRs, para decisão.
 
 | Seção antiga (`#id`) | Conduta nova (slug) | Área |
 |---|---|---|
