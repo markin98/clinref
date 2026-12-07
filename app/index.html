@@ -99,6 +99,8 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .quick-editor .qoption:has(input:disabled){opacity:.55;cursor:not-allowed}
 .quick-editor .qoption input{width:22px;height:22px;margin:0;accent-color:var(--acc);flex:none}
 .quick-editor .qoption span{font-size:14px;line-height:1.3}
+.quick-editor .qauto{padding:0 16px 8px}
+.quick-editor .qlink{min-height:44px;padding:0 4px;border:0;background:none;color:var(--acc);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer}
 .quick-editor .qempty{padding:18px 4px;color:var(--mut);font-size:14px}
 .quick-editor .qfoot{display:flex;align-items:center;gap:8px;padding:12px 16px;border-top:1px solid var(--line)}
 .quick-editor .qcount{font-size:13px;color:var(--mut);margin-right:auto}
@@ -269,7 +271,8 @@ details.ar .row:hover{border-left-color:var(--cat)}
 <dialog class="quick-editor" id="quick-editor" aria-labelledby="quick-title">
   <form method="dialog">
     <div class="qh"><h2 id="quick-title">Personalizar acesso rápido</h2><button class="ib" id="quick-close" type="button" aria-label="Fechar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-    <p class="qhelp">A estrela salva Favoritos; aqui você escolhe até 6 atalhos. Para trocar com 6 selecionados, desmarque um antes.</p>
+    <p class="qhelp">A estrela salva Favoritos; aqui você escolhe até 6 atalhos. Para trocar com 6 selecionados, desmarque um antes. Enquanto você não escolher, aparecem os itens que você mais abre.</p>
+    <div class="qauto" id="quick-auto-wrap" hidden><button class="qlink" id="quick-auto" type="button">Voltar aos mais acessados</button></div>
     <div class="qsearch"><label class="sr" for="quick-search">Filtrar itens</label><input class="fi" id="quick-search" type="search" placeholder="Filtrar itens…" autocomplete="off"></div>
     <div class="qoptions" id="quick-options"></div>
     <div class="qfoot"><span class="qcount" id="quick-count" aria-live="polite"></span><button class="qaction" id="quick-cancel" type="button">Cancelar</button><button class="qaction primary" id="quick-save" type="button">Salvar</button></div>
@@ -357,8 +360,10 @@ const TOOLS=[
 
 /* ---------- ESTADO ---------- */
 const LS={get(k,d){try{return JSON.parse(localStorage.getItem('cr-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('cr-'+k,JSON.stringify(v))}catch(e){}}};
-let favs=LS.get('favs',[]),quickSelection=LS.get('quick',QUICK_DEFAULTS),recs=LS.get('recs',[]),fcls='';
-if(!Array.isArray(quickSelection))quickSelection=QUICK_DEFAULTS;
+let favs=LS.get('favs',[]),quickManual=LS.get('quick',null),usos=LS.get('usos',{}),recs=LS.get('recs',[]),fcls='';
+if(!Array.isArray(quickManual))quickManual=null;
+if(!usos||typeof usos!=='object'||Array.isArray(usos))usos={};
+let quickSelection=quickManual||QUICK_DEFAULTS;
 
 /* ---------- DOSE POR PESO ---------- */
 /* {peso:K1[-K2]:UNIDADE[:CASAS][:MAX]} — ver conteudo/README.md. O peso vale entre telas, mas
@@ -409,9 +414,19 @@ function quickOptions(){
  o.push({h:'referencias',t:'Todas as referências',g:'Referências'});
  return o
 }
+// Sem escolha da pessoa: os 6 mais abertos (empate: o mais recente), completando com os atalhos iniciais.
+function quickAuto(valid){
+ const rec=new Map(recs.map((h,i)=>[h,i]));
+ const top=Object.keys(usos).filter(h=>valid.has(h)&&usos[h]>0).sort((a,b)=>usos[b]-usos[a]||(rec.get(a)??99)-(rec.get(b)??99));
+ return[...new Set([...top,...QUICK_DEFAULTS.filter(h=>valid.has(h))])].slice(0,6)
+}
 function renderQuick(){
- const valid=new Set(quickOptions().map(o=>o.h)),clean=[...new Set(quickSelection.filter(h=>valid.has(h)))].slice(0,6);
- if(clean.length!==quickSelection.length||clean.some((h,i)=>h!==quickSelection[i])){quickSelection=clean;LS.set('quick',quickSelection)}
+ const valid=new Set(quickOptions().map(o=>o.h));
+ if(quickManual){
+  const clean=[...new Set(quickManual.filter(h=>valid.has(h)))].slice(0,6);
+  if(clean.length!==quickManual.length||clean.some((h,i)=>h!==quickManual[i])){quickManual=clean;LS.set('quick',quickManual)}
+  quickSelection=quickManual
+ }else quickSelection=quickAuto(valid);
  $('quick').innerHTML=quickSelection.map(h=>{const o=ref(h),tone=toneForTarget(h);return o?`<a class="tile"${tone===undefined?'':` data-tone="${tone}"`} href="#${esc(h)}"><span class="ic" aria-hidden="true">${QUICK_ICON[h]||o.ic}</span><span class="lb">${esc(o.t)}</span></a>`:''}).join('')||'<p class="empty">Nenhum atalho selecionado. Use o lápis para escolher itens.</p>'
 }
 function inicio(){
@@ -561,7 +576,7 @@ function renderQuickOptions(){
  syncQuickEditor()
 }
 function editarQuick(){
- quickDraft=new Set(quickSelection);$('quick-search').value='';renderQuickOptions();$('quick-editor').showModal();$('quick-search').focus()
+ quickDraft=new Set(quickSelection);$('quick-auto-wrap').hidden=!quickManual;$('quick-search').value='';renderQuickOptions();$('quick-editor').showModal();$('quick-search').focus()
 }
 $('edit-quick').addEventListener('click',editarQuick);
 $('quick-search').addEventListener('input',renderQuickOptions);
@@ -573,14 +588,20 @@ $('quick-options').addEventListener('change',e=>{
 $('quick-close').addEventListener('click',()=>$('quick-editor').close());
 $('quick-cancel').addEventListener('click',()=>$('quick-editor').close());
 $('quick-save').addEventListener('click',()=>{
- quickSelection=[...quickDraft];LS.set('quick',quickSelection);$('quick-editor').close();
+ quickManual=[...quickDraft];LS.set('quick',quickManual);$('quick-editor').close();
+ if(location.hash==='#inicio')inicio()
+});
+$('quick-auto').addEventListener('click',()=>{
+ quickManual=null;LS.set('quick',null);$('quick-editor').close();
  if(location.hash==='#inicio')inicio()
 });
 
 /* ---------- ROTAS ---------- */
 const TABS=['inicio','condutas','farmacos','ferramentas'],TT={inicio:'Início',condutas:'Condutas',farmacos:'Fármacos',ferramentas:'Escalas e cálculos'};
 let last='inicio';
+let rotaFeita=false;
 function route(){
+ const inicial=!rotaFeita;rotaFeita=true;
  let h=location.hash.slice(1)||'inicio';
  if(h==='busca'){openS();return}closeS(true);
  const det=$('v-det');document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
@@ -594,6 +615,7 @@ function route(){
   $('fav').setAttribute('aria-pressed',favs.includes(h));$('fav').setAttribute('aria-label',favs.includes(h)?'Remover dos favoritos':'Favoritar');
   if(k==='ferramenta')TOOL[id].bind(det);
   if(k==='tema')pesoLigar(det);
+  if(!(inicial&&recs[0]===h)){usos[h]=(usos[h]||0)+1;LS.set('usos',usos)}  // recarregar no mesmo item não conta
   recs=[h,...recs.filter(x=>x!==h)].slice(0,8);LS.set('recs',recs);}
  document.querySelectorAll('.nav a').forEach(a=>{const on=a.dataset.tab===(parent||h);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
  window.scrollTo(0,0);document.title=$('ttl').textContent+' · ClinRef';
