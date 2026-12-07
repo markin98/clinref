@@ -36,7 +36,7 @@ function publicar(origem, versao, titulo) {
 }
 async function ligar() {
   srv = spawn(PY, [path.join(__dirname, 'servidor.py'), SITE, String(PORTA)], { stdio: 'inherit' });
-  for (let i = 0; i < 100; i++) { try { if ((await fetch(BASE + '/sw.js')).ok) return; } catch (e) {} await pausa(100); }
+  for (let i = 0; i < 100; i++) { try { const r = await fetch(BASE + '/sw.js'); await r.text(); if (r.ok) return; } catch (e) {} await pausa(100); }
   throw new Error('o servidor de teste não subiu');
 }
 const desligar = () => new Promise(r => { srv.on('exit', r); srv.kill(); });

@@ -65,10 +65,26 @@ def blocos(md, arq):
         out.append({'t': 'p', 'x': '\n'.join(g)})
     return out
 
+# Dose por peso: {peso:K1[-K2]:UNIDADE[:CASAS][:MAX]} — K em unidade/kg, MAX na unidade final.
+NUM = r'\d+(?:\.\d+)?'
+PESO = re.compile(rf'\{{peso:({NUM})(?:-({NUM}))?:([^:{{}}\s]+)(?::(\d))?(?::({NUM}))?\}}')
+
+def pesos(corpo, arq):
+    for m in re.finditer(r'\{peso\b[^}\n]*\}?', corpo):
+        p = PESO.fullmatch(m.group(0))
+        if not p:
+            ERROS.append(f'{arq}: dose por peso mal escrita: {m.group(0)} — formato '
+                         '{peso:K1[-K2]:UNIDADE[:CASAS][:MAX]}, número com ponto (ex.: {peso:1-1.5:mg})')
+        elif p.group(2) and float(p.group(2)) <= float(p.group(1)):
+            ERROS.append(f'{arq}: dose por peso com faixa invertida: {m.group(0)}')
+        elif p.group(5) and float(p.group(5)) <= 0:
+            ERROS.append(f'{arq}: dose por peso com máximo zero: {m.group(0)}')
+
 def condutas():
     T = {}
     for f in sorted((RAIZ / 'conteudo/condutas').glob('*.md')):
         meta, corpo = frente(f.read_text(encoding='utf-8'), f.name)
+        pesos(corpo, f'condutas/{f.name}')
         for k in ('titulo', 'area', 'ordem'):
             if k not in meta: ERROS.append(f'condutas/{f.name}: falta "{k}"')
         T[f.stem] = {'t': meta.get('titulo', f.stem), 'a': meta.get('area', ''), 'o': int(meta.get('ordem', 99) or 99),
@@ -83,7 +99,10 @@ def farmacos():
     D = []
     for f in sorted((RAIZ / 'farmacos').glob('*.md')):
         if f.name == 'README.md' or f.name.startswith('TEMPLATE'): continue
-        meta, corpo = frente(f.read_text(encoding='utf-8'), f.name)
+        texto = f.read_text(encoding='utf-8')
+        if '{peso' in texto:
+            ERROS.append(f'farmacos/{f.name}: {{peso…}} só funciona em condutas — na ficha, escreva a dose por kg')
+        meta, corpo = frente(texto, f.name)
         for k in ('farmaco', 'classe_app', 'subclasse', 'uso', 'dose', 'alertas'):
             if not meta.get(k): ERROS.append(f'farmacos/{f.name}: falta "{k}" (camada de uso)')
         d = {'id': f.stem, 'n': meta.get('farmaco', f.stem), 'k': meta.get('classe_app', ''), 's': meta.get('subclasse', ''),

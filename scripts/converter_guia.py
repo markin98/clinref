@@ -36,8 +36,16 @@ def inl(el):
             t = inl(c).strip(); out += f'*{t}*' if t else ''
         elif c.name == 'br': out += ' '
         elif c.name == 'span' and 'wv' in (c.get('class') or []):
-            AVISOS.append(f'dose por peso: {c.get_text(strip=True)} {dict((k, v) for k, v in c.attrs.items() if k.startswith("data-"))}')
-            out += f'{c.get_text()} ⚖'
+            # span.wv do guia antigo → {peso:K1[-K2]:UNIDADE:CASAS[:MAX]} (ver conteudo/README.md)
+            k1, k2, u = c.get('data-k1'), c.get('data-k2'), c.get('data-u')
+            if k1 and u:
+                d, mx = c.get('data-d') or '1', c.get('data-max')
+                sint = f'{{peso:{k1}{"-" + k2 if k2 else ""}:{u}:{d}{":" + mx if mx else ""}}}'
+                AVISOS.append(f'dose por peso: {c.get_text(strip=True)} (70 kg) → {sint} — conferir a unidade e o texto em volta')
+                out += sint
+            else:
+                AVISOS.append(f'dose por peso sem data-k1/data-u: "{c.get_text(strip=True)}" — escrever o {{peso…}} à mão')
+                out += f'{c.get_text()} ⚖'
         else: out += inl(c)
     return re.sub(r'\s+', ' ', out).replace('****', '')
 
