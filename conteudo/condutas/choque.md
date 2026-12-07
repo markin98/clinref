@@ -51,7 +51,7 @@ atualizado: 2026-12-07
 - **Anafilaxia — adrenalina IM 0,3–0,5 mg** (1 mg/mL, ampola de 1 mL = 1 mg) na face lateral da coxa. Primeira droga, antes de qualquer outra; repetir a cada 5–15 min.
 - **Bradicardia como mecanismo:** atropina, depois marca-passo. **Dopamina caiu em desuso:** mais taquiarritmia e sinal de maior mortalidade.
 
-> [!nota] **Acesso periférico não é motivo para atrasar.** A diretriz vigente de sepse sugere **iniciar o vasopressor em veia periférica** para restaurar a PAM, em vez de esperar o acesso central. Use a veia mais calibrosa e proximal possível, vigie o sítio de perto e providencie o acesso central em seguida. Diluições: Guia de Plantão → Aminas vasoativas.
+> [!nota] **Acesso periférico não é motivo para atrasar.** A diretriz vigente de sepse sugere **iniciar o vasopressor em veia periférica** para restaurar a PAM, em vez de esperar o acesso central. Use a veia mais calibrosa e proximal possível, vigie o sítio de perto e providencie o acesso central em seguida. Diluições: [Aminas vasoativas](#tema-aminas-vasoativas).
 
 ## Choque séptico — o que diz a diretriz vigente
 
