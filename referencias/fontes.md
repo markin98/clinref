@@ -131,6 +131,18 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | diretrizes-ic | Diretrizes de insuficiência cardíaca (SBC, AHA/ACC, ESC) — perfis clínico-hemodinâmicos de Stevenson; link: ESC 2021 | ESC 2021 | vigente | https://doi.org/10.1093/eurheartj/ehab368 |
 | diretrizes-sincope | Diretrizes de síncope (ESC, ACC/AHA) — estratificação de risco e critérios de internação; link: ESC 2018 | ESC 2018 | vigente | https://doi.org/10.1093/eurheartj/ehy037 |
 
+## Bulas e consensos abertos (conferência de dose)
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| abp-agitacao-2019 | Baldaçara et al. — Brazilian guidelines for the management of psychomotor agitation. Part 2. Pharmacological approach (ABP), Braz J Psychiatry | 2019 | vigente | https://doi.org/10.1590/1516-4446-2018-0177 |
+| fda-desvenlafaxina | Desvenlafaxine extended-release tablets — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bd203d2-477e-4d12-a875-cb8009f42410 |
+| fda-trazodona | Trazodone hydrochloride tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed3039d8-3d27-4b71-a4b0-812943c9457f |
+| fda-olanzapina | Olanzapine tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8626e68-088d-47ff-bf06-489a778815aa |
+| fda-clonazepam | Clonazepam tablets — prescribing information (DailyMed) | 2008 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acbce0e8-5098-4785-943b-8bdb5ff17fab |
+| fda-imipramina | Imipramine hydrochloride tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5f60cf1-6f14-40a3-a794-9d69b28088d8 |
+| fda-amitriptilina | Amitriptyline hydrochloride tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33807ee6-8443-4613-8bbe-d66f6010fc60 |
+
 ## Bases de dados / consulta viva
 
 | Chave | Fonte | Observação |

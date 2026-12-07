@@ -3,7 +3,7 @@ titulo: Benzodiazepínicos e drogas Z
 area: psiq
 ordem: 4
 tags: meia-vida · dependência
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · fda-clonazepam
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -32,7 +32,7 @@ atualizado: 2026-12-07
 | Fármaco | Dose | Melhor escolha quando | Cuidados |
 |---|---|---|---|
 | **Diazepam** | VO 5–10mg 2–4×/dia · EV 5–10mg lento | **Abstinência alcoólica** (droga de escolha) e convulsão | Acúmulo em idoso e hepatopata. **Não fazer IM** — absorção errática |
-| **Clonazepam** | 0,25–2mg 1–3×/dia | Ponte ansiolítica enquanto o antidepressivo não age; pânico | Alta dependência; rebaixamento em etilista; queda no idoso |
+| **Clonazepam** | 0,25mg 2×/dia → 0,5–2mg/dia (máx 4) | Ponte ansiolítica enquanto o antidepressivo não age; pânico | Alta dependência; rebaixamento em etilista; queda no idoso |
 | **Midazolam** | IM 5–15mg · EV 2,5–5mg lento | **Sedação rápida** na agitação grave; início em 15–30min IM | O de maior risco de **depressão respiratória**. Amnésia. Perigoso em etilista |
 | **Alprazolam** | 0,25–0,5mg 2–3×/dia | Pânico com necessidade de alívio muito rápido | **Maior potencial de dependência da classe**; abstinência entre doses. Evitar iniciar |
 | **Lorazepam / oxazepam** | Lorazepam 1–2mg | **Idoso e hepatopata** | Nem sempre disponíveis na rede |
