@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F3F4F7">
+<meta name="theme-color" content="#F3F4F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1014" media="(prefers-color-scheme: dark)">
 <title>ClinRef</title>
 <link rel="icon" href="../icones/clinref.svg">
 <link rel="apple-touch-icon" href="../icones/clinref-192.png">
@@ -404,7 +405,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeS()});
 
 /* ---------- TEMA ---------- */
 const MODES=[['','segue o celular'],['light','claro'],['dark','escuro']];let mode=LS.get('theme','');
-function applyTheme(){if(mode)document.documentElement.dataset.theme=mode;else delete document.documentElement.dataset.theme;const m=MODES.find(x=>x[0]===mode);$('thm').setAttribute('aria-label','Tema: '+m[1]+'. Toque para trocar');$('thm').innerHTML=mode==='dark'?'<svg class="i" viewBox="0 0 24 24"><path d="M20 14A8 8 0 1110 4a6 6 0 0010 10z"/></svg>':mode==='light'?'<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>':'<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 010 16z" fill="currentColor"/></svg>'}
+/* barra do sistema: com a escolha manual, as duas metas levam a cor escolhida; senão, cada uma a do seu tema */
+function applyTheme(){document.querySelectorAll('meta[name=theme-color]').forEach(m=>m.content=(mode||(m.media.includes('dark')?'dark':'light'))==='dark'?'#0E1014':'#F3F4F7');if(mode)document.documentElement.dataset.theme=mode;else delete document.documentElement.dataset.theme;const m=MODES.find(x=>x[0]===mode);$('thm').setAttribute('aria-label','Tema: '+m[1]+'. Toque para trocar');$('thm').innerHTML=mode==='dark'?'<svg class="i" viewBox="0 0 24 24"><path d="M20 14A8 8 0 1110 4a6 6 0 0010 10z"/></svg>':mode==='light'?'<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>':'<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 010 16z" fill="currentColor"/></svg>'}
 $('thm').addEventListener('click',()=>{const i=MODES.findIndex(x=>x[0]===mode);mode=MODES[(i+1)%3][0];LS.set('theme',mode);applyTheme()});
 applyTheme();
 addEventListener('hashchange',route);route();
