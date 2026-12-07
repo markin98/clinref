@@ -1,0 +1,45 @@
+---
+titulo: Abstinência alcoólica
+area: dep
+ordem: 1
+tags: CIWA delirium tremens convulsão tiamina wernicke diazepam lorazepam
+fontes: CIWA-Ar (Sullivan, 1989) · Guia de psiquiatria ClinRef
+status: revisado
+atualizado: 2026-12-07
+---
+
+## Linha do tempo
+
+| Tempo | Quadro | Risco |
+|---|---|---|
+| 6–12 h | Tremor, sudorese, ansiedade, náusea, taquicardia | Baixo |
+| 12–24 h | **Alucinose** com sensório preservado | Sinal de gravidade |
+| 24–48 h | **Convulsão** tônico-clônica | Anuncia risco de DT |
+| 48–96 h | **Delirium tremens**: confusão, febre, disautonomia | Mortalidade 5–15% sem tratamento |
+
+[→ Calcular CIWA-Ar](#ferramenta-ciwa)
+
+## Tratamento
+
+- **Diazepam 10–20 mg VO** guiado por sintomas (CIWA-Ar), reavaliando a cada 1–2 h — menos dose total que horário fixo
+- **Hepatopatia grave ou idoso:** lorazepam 1–4 mg
+- **Tiamina antes de qualquer glicose:** profilaxia 250–300 mg/dia; suspeita de Wernicke 500 mg EV 8/8 h por 2–3 dias
+- Repor K⁺, Mg²⁺ e fósforo; hidratação cuidadosa
+- Leve e sem risco: carbamazepina ou gabapentina são alternativas sem BZD
+
+> [!aviso] **Fenitoína não trata convulsão de abstinência.** Conduta: BZD (diazepam 10 mg EV ou midazolam 10 mg IM) e aumentar o BZD profilático depois da crise.
+
+| CIWA-Ar | Gravidade | Conduta |
+|---|---|---|
+| < 8 | Leve | Suporte e observação |
+| 8–15 | Moderada | Diazepam 10 mg a cada 1–2 h enquanto ≥ 8 |
+| > 15 | Grave | BZD agressivo, vigiar DT, considerar internação |
+
+## Quando internar
+
+- CIWA-Ar > 15 ou subindo
+- Convulsão ou DT prévios
+- FC > 120, PA > 180/110, T > 38,5 °C
+- Alucinações ativas, confusão, sinal focal
+- Comorbidade descompensada, gestação, idoso frágil
+- Sem suporte social; co-ingestão de outras substâncias

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F3F4F7">
+<title>ClinRef</title>
+<link rel="icon" href="../icones/clinref.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: app clínico calmo, direto, legível com sono às 4h da manhã
+   IDEA: app de bolso estilo Android moderno — barra inferior, busca sempre à mão, atalhos em blocos
+   PICTURE: a própria interface: grade de atalhos no início, listas que se abrem, fichas de fármaco
+   COLOUR and TYPE: cinza-claro + cartões brancos, índigo como acento, vermelho só para alerta; Figtree
+   LAYOUT: coluna única até 640px, barra inferior fixa com área segura, cabeçalho grande que encolhe */
+:root{color-scheme:light dark;
+--bg:light-dark(#F3F4F7,#0E1014);--card:light-dark(#FFFFFF,#181B21);--card2:light-dark(#F7F7FA,#20242B);--line:light-dark(#E2E4EA,#2C313A);
+--ink:light-dark(#15171C,#ECEEF2);--mut:light-dark(#555B66,#A6ACB7);--acc:light-dark(#3D3FA0,#B3B6FF);--acc-s:light-dark(#E6E7F7,#272B57);
+--red:light-dark(#A61B1B,#FF9C92);--red-s:light-dark(#FDECEA,#3A1B1B);--amb:light-dark(#7A4300,#FFC46B);--amb-s:light-dark(#FFF2DE,#3A2A10);--ok:light-dark(#1B6B3A,#86DBA4);--ok-s:light-dark(#E5F4EA,#16301F);
+--fab:light-dark(#15171C,#B3B6FF);--fab-i:light-dark(#FFFFFF,#15171C)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(env(safe-area-inset-top) + 14px) 20px 10px;display:flex;align-items:center;gap:8px}
+.top h1{font-size:30px;font-weight:600;letter-spacing:-.01em;margin:0;flex:1;line-height:1.15}
+.top.sub h1{font-size:20px}
+.ib{width:44px;height:44px;border-radius:50%;border:0;background:transparent;display:grid;place-items:center;cursor:pointer}
+.ib:hover{background:var(--card2)}
+.ib[hidden]{display:none}
+.ib[aria-pressed=true]{color:var(--acc)}
+.ib[aria-pressed=true] svg{fill:currentColor}
+.av{width:44px;height:44px;border-radius:50%;background:var(--acc-s);color:var(--acc);display:grid;place-items:center;font-weight:600;border:0;cursor:pointer}
+main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-bottom))}
+.sheet{background:var(--card);border-radius:28px 28px 0 0;min-height:70vh;padding:22px 16px 30px}
+.view{display:none}.view.on{display:block}
+.proto{margin:0 20px 10px;font-size:13px;color:var(--mut)}
+</style>
+<header class="top" id="top">
+  <button class="ib" id="back" aria-label="Voltar" hidden><svg class="i" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <h1 id="ttl">Início</h1>
+  <button class="ib" id="fav" aria-label="Favoritar" aria-pressed="false" hidden><svg class="i" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></button>
+  <button class="av" id="thm" aria-label="Tema: segue o celular">◐</button>
+</header>
+
+<style>
+.hello{margin:0 4px 14px;font-size:15px;color:var(--mut)}
+.sbox{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 18px;border-radius:28px;border:1px solid var(--line);background:var(--card2);color:var(--mut);font-size:16px;cursor:pointer;text-align:left}
+.sh{font-size:18px;font-weight:600;margin:26px 4px 12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tile{display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:150px;padding:16px;border-radius:24px;border:1px solid var(--line);background:var(--card2);text-decoration:none;color:var(--ink)}
+.tile .ic{width:48px;height:48px;border-radius:14px;background:var(--line);display:grid;place-items:center;color:var(--ink)}
+.tile .lb{background:var(--card);border-radius:16px;padding:12px 14px;font-weight:500;line-height:1.3;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.tile:hover{border-color:var(--mut)}
+.rows{display:flex;flex-direction:column}
+.row{display:flex;align-items:center;gap:14px;min-height:60px;padding:10px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.row:last-child{border-bottom:0}
+.row .tx{flex:1;display:flex;flex-direction:column}
+.row .tx small{color:var(--mut);font-size:14px}
+.row .ch{color:var(--mut)}
+.empty{color:var(--mut);font-size:15px;padding:6px 4px}
+.doc a:not(.go):not(.row){color:var(--acc);font-weight:500}
+details.est{margin-top:22px;border:1px solid var(--line);border-radius:18px;padding:0 14px}
+details.est>summary{min-height:56px;display:flex;align-items:center;gap:10px;font-weight:600;cursor:pointer;list-style:none}
+details.est>summary::-webkit-details-marker{display:none}
+details.est>summary .cv{margin-left:auto;transition:transform .2s}
+details.est[open]>summary .cv{transform:rotate(180deg)}
+.mt{border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:10px 0;background:var(--card)}
+.mt table{width:100%;border-collapse:collapse;font-size:15.5px}
+.mt th,.mt td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.mt thead th{font-size:13px;color:var(--mut);font-weight:600;background:var(--card2)}
+.mt tbody th{font-weight:600}
+.mt tr:last-child>*{border-bottom:0}
+.top.sub h1{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.doc h3{font-size:17px;font-weight:600;margin:20px 2px 8px}
+</style>
+<main id="main">
+
+<section class="view sheet" id="v-inicio" aria-label="Início">
+  <p class="hello" id="hello"></p>
+  <button class="sbox" data-go="busca"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar conduta, fármaco, escala…</button>
+  <h2 class="sh">Acesso rápido</h2>
+  <div class="grid" id="quick"></div>
+  <h2 class="sh">Favoritos</h2>
+  <div class="rows" id="favs"></div>
+  <h2 class="sh">Vistos recentemente</h2>
+  <div class="rows" id="recs"></div>
+  <h2 class="sh">Guias anteriores</h2>
+  <p class="hello">Ficam no ar até o fim da migração.</p>
+  <div class="rows" id="old"></div>
+</section>
+
+<style>
+details.ar{border-bottom:1px solid var(--line)}
+details.ar summary{list-style:none;display:flex;align-items:center;gap:14px;min-height:64px;padding:8px 4px;cursor:pointer;font-size:18px;font-weight:500}
+details.ar summary::-webkit-details-marker{display:none}
+details.ar summary .n{margin-left:auto;font-size:14px;color:var(--mut);font-weight:400}
+details.ar summary .cv{transition:transform .2s}
+details.ar[open] summary .cv{transform:rotate(180deg)}
+details.ar .rows{padding:0 0 10px 38px}
+.tag{font-size:13px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--card2);color:var(--mut);white-space:nowrap}
+.row.off{color:var(--mut)}
+</style>
+<section class="view sheet" id="v-condutas" aria-label="Condutas"><div id="areas"></div></section>
+
+<style>
+.fi{width:100%;min-height:52px;padding:0 18px;border-radius:26px;border:1px solid var(--line);background:var(--card2);font-size:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 6px;scrollbar-width:none}
+.chips button{flex:none;min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:var(--card);font-weight:500;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--acc-s);border-color:var(--acc-s);color:var(--acc)}
+.letter{font-size:14px;font-weight:600;color:var(--acc);margin:16px 4px 2px}
+</style>
+<section class="view sheet" id="v-farmacos" aria-label="Fármacos">
+  <input class="fi" id="fq" type="search" placeholder="Filtrar fármacos" aria-label="Filtrar fármacos">
+  <div class="chips" id="fchips"></div>
+  <div id="flist"></div>
+</section>
+
+<section class="view sheet" id="v-ferramentas" aria-label="Escalas e cálculos"><div id="tools"></div></section>
+
+<style>
+.doc h2{font-size:20px;font-weight:600;margin:26px 2px 10px;line-height:1.25}
+.doc h2:first-child{margin-top:4px}
+.doc p,.doc li{font-size:16px}
+.doc ul{margin:6px 0;padding-left:20px}.doc li{margin:6px 0}
+.doc b{font-weight:600}
+.cl{border-radius:18px;padding:14px 16px;margin:12px 0;background:var(--card2);font-size:15.5px}
+.cl.warn{background:var(--red-s);color:var(--ink);border-left:5px solid var(--red)}
+.cl.info{background:var(--acc-s)}
+.cl.ok{background:var(--ok-s)}
+.tc{border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 0;background:var(--card)}
+.tc .k{font-weight:600;font-size:16.5px;margin-bottom:4px}
+.tc dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
+.tc dt{font-size:13px;color:var(--mut);font-weight:600;margin-top:6px}
+.tc dd{margin:0;font-size:15.5px}
+.steps{counter-reset:s;list-style:none;padding:0!important}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;margin:10px 0!important}
+.steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--acc-s);color:var(--acc);display:grid;place-items:center;font-weight:600;font-size:15px}
+.go{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 18px;margin:12px 0;border-radius:18px;background:var(--acc);color:var(--card);text-decoration:none;font-weight:600}
+.go svg{margin-left:auto}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.src{font-size:13.5px;color:var(--mut);margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.dose{font-size:17px;font-weight:500;background:var(--acc-s);border-radius:18px;padding:14px 16px}
+</style>
+<section class="view sheet doc" id="v-det" aria-live="polite"></section>
+
+<style>
+.item{border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 0;background:var(--card)}
+.item .q{font-weight:500;margin-bottom:8px}
+.step{display:flex;align-items:center;gap:10px}
+.step button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card2);font-size:22px;cursor:pointer}
+.step output{min-width:2.2em;text-align:center;font-size:22px;font-weight:600}
+.step small{color:var(--mut);font-size:14px;margin-left:auto;text-align:right}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.seg button{min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card2);font-size:14px;line-height:1.2;padding:4px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--card);border-color:var(--acc)}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer;font-size:16px}
+.chk input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--acc);flex:none}
+.res{position:sticky;bottom:calc(96px + env(safe-area-inset-bottom));z-index:3;margin:16px 0;border-radius:22px;padding:14px 18px;background:var(--ink);color:var(--bg);display:flex;align-items:center;gap:14px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.res .sc{font-size:34px;font-weight:700;line-height:1}
+.res .lv{font-size:15px;line-height:1.35}
+.fld{display:flex;flex-direction:column;gap:6px;margin:12px 0}
+.fld label{font-size:14px;font-weight:600;color:var(--mut)}
+.fld select,.fld input{min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--card2);padding:0 14px;font-size:17px}
+.big{font-size:30px;font-weight:700;line-height:1.1}
+</style>
+
+<style>
+.nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:9;display:flex;align-items:center;gap:10px;max-width:640px;margin:0 auto}
+.nav .bar{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:34px;padding:6px;box-shadow:0 6px 24px rgba(0,0,0,.10)}
+.nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;border-radius:28px;color:var(--mut);text-decoration:none;font-size:13px;font-weight:500;white-space:nowrap}
+.nav a[aria-current=page]{background:var(--acc-s);color:var(--acc)}
+.fab{width:68px;height:68px;border-radius:50%;border:0;background:var(--fab);color:var(--fab-i);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer;flex:none}
+.fab svg{width:28px;height:28px}
+@media(max-width:360px){.nav a span{font-size:12px}.fab{width:60px;height:60px}}
+</style>
+</main>
+<nav class="nav" aria-label="Navegação principal">
+  <div class="bar">
+    <a href="#inicio" data-tab="inicio"><svg class="i" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9a1 1 0 01-1 1h-4v-6H9v6H5a1 1 0 01-1-1z"/></svg><span>Início</span></a>
+    <a href="#condutas" data-tab="condutas"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>Condutas</span></a>
+    <a href="#farmacos" data-tab="farmacos"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="7" rx="3.5" transform="rotate(-40 12 12.5)"/><path d="M9.5 8.5l5 5"/></svg><span>Fármacos</span></a>
+    <a href="#ferramentas" data-tab="ferramentas"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h2M16 15v3"/></svg><span>Escalas</span></a>
+  </div>
+  <button class="fab" data-go="busca" aria-label="Buscar"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+</nav>
+
+<style>
+.srch{position:fixed;inset:0;z-index:20;background:var(--bg);display:none;flex-direction:column}
+.srch.on{display:flex}
+.srch .hd{display:flex;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top) + 12px) 12px 10px}
+.srch input{flex:1;min-height:52px;border-radius:26px;border:1px solid var(--line);background:var(--card);padding:0 18px;font-size:17px}
+.srch .bd{flex:1;overflow-y:auto;padding:0 16px 40px;max-width:640px;width:100%;margin:0 auto}
+.srch h3{font-size:14px;color:var(--mut);font-weight:600;margin:18px 4px 4px}
+</style>
+<div class="srch" id="srch" role="dialog" aria-modal="true" aria-label="Busca">
+  <div class="hd"><button class="ib" id="sx" aria-label="Fechar busca"><svg class="i" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button><input id="sq" type="search" placeholder="Conduta, fármaco, escala, sintoma…" aria-label="Buscar" autocomplete="off"></div>
+  <div class="bd" id="sr"></div>
+</div>
+
+<script src="dados.js"></script>
+<script>
+{
+const I={
+chev:'<svg class="i ch" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>',
+down:'<svg class="i cv" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>',
+heart:'<svg class="i" viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg>',
+alert:'<svg class="i" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h0"/></svg>',
+bottle:'<svg class="i" viewBox="0 0 24 24"><path d="M9 3h6M10 3v4l-3 4v9a1 1 0 001 1h8a1 1 0 001-1v-9l-3-4V3"/><path d="M7 14h10"/></svg>',
+calc:'<svg class="i" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h0M12 11h0M16 11h0M8 15h0M12 15h0M16 15h0"/></svg>',
+swap:'<svg class="i" viewBox="0 0 24 24"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg>',
+brain:'<svg class="i" viewBox="0 0 24 24"><path d="M9 4a3 3 0 00-3 3 3 3 0 00-2 5 3 3 0 002 5 3 3 0 006 1V5a2 2 0 00-3-1zM15 4a3 3 0 013 3 3 3 0 012 5 3 3 0 01-2 5 3 3 0 01-6 1"/></svg>',
+lungs:'<svg class="i" viewBox="0 0 24 24"><path d="M12 4v8M12 12l-3 2M12 12l3 2M8 7c-3 1-4 6-4 10 0 2 2 3 4 2s2-3 2-6V8M16 7c3 1 4 6 4 10 0 2-2 3-4 2s-2-3-2-6V8"/></svg>',
+bolt:'<svg class="i" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg>',
+flask:'<svg class="i" viewBox="0 0 24 24"><path d="M10 3h4M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3M7 15h10"/></svg>',
+bug:'<svg class="i" viewBox="0 0 24 24"><rect x="8" y="7" width="8" height="12" rx="4"/><path d="M12 7V4M4 12h4M16 12h4M5 7l3 2M19 7l-3 2M5 18l3-2M19 18l-3-2"/></svg>',
+drop:'<svg class="i" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/></svg>',
+leaf:'<svg class="i" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19l7-7"/></svg>',
+stom:'<svg class="i" viewBox="0 0 24 24"><path d="M10 3v5c0 2-4 2-4 6a6 6 0 0012 0c0-3-3-3-3-6V3"/></svg>',
+list:'<svg class="i" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h0M4 12h0M4 18h0"/></svg>',
+star:'<svg class="i" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>',
+clock:'<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>'
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*/g,'$1<i>$2</i>').replace(/\[([^\]]+)\]\(#([\w-]+)\)/g,'<a href="#$2">$1</a>').replace(/\n/g,'<br>');
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+
+/* ---------- DADOS (gerados por scripts/build.py) ---------- */
+const CR=window.CR||{areas:[],T:{},D:[]};
+const T=CR.T,D=CR.D;
+const AREAS=CR.areas.map(a=>[a.id,a.nome,I[a.icone]||I.list,Object.keys(T).filter(k=>T[k].a===a.id).sort((x,y)=>T[x].o-T[y].o||T[x].t.localeCompare(T[y].t,'pt')),a.pendentes||[]]);
+const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência'};
+const OLD=[['Paciente crítico','../guias/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../guias/plantao/guia_bolso_plantao.html'],['Psiquiatria','../guias/psiquiatria/guia_bolso_psiquiatria.html']];
+
+/* ---------- FERRAMENTAS ---------- */
+const CIWA=[['Náusea e vômitos',7],['Tremor',7],['Sudorese paroxística',7],['Ansiedade',7],['Agitação',7],['Distúrbios táteis',7],['Distúrbios auditivos',7],['Distúrbios visuais',7],['Cefaleia, cabeça pesada',7],['Orientação e sensório',4]];
+const PHQ=['Pouco interesse ou prazer em fazer as coisas','Sentir-se para baixo, deprimido ou sem esperança','Dificuldade para dormir, ou dormir demais','Cansaço ou pouca energia','Pouco apetite ou comer demais','Sentir-se mal consigo mesmo, um fracasso','Dificuldade de concentração','Lentidão ou agitação percebida por outros','Pensamentos de que seria melhor estar morto ou de se ferir'];
+const TUS=['Usa mais ou por mais tempo do que pretendia','Quer ou tenta reduzir, sem conseguir','Gasta muito tempo para obter, usar ou se recuperar','Fissura ou forte desejo de usar','Deixa de cumprir obrigações (trabalho, escola, casa)','Continua apesar de problemas sociais ou interpessoais','Abandonou atividades importantes','Usa em situações de risco físico','Continua apesar de problema físico ou psicológico causado pelo uso','Tolerância','Abstinência (ou usa para aliviá-la)'];
+const BZD=[['Diazepam',10,10],['Alprazolam',.5,1],['Bromazepam',5,6],['Clonazepam',.5,1],['Clordiazepóxido',25,25],['Flunitrazepam',1,1],['Lorazepam',1,1],['Zolpidem',10,20]];
+const TOOLS=[
+['Escalas',[['ciwa','CIWA-Ar','Abstinência alcoólica'],['phq9','PHQ-9','Rastreio e gravidade de depressão'],['','COWS','Abstinência de opioides'],['','AUDIT','Uso de álcool'],['','ASSIST (OMS)','Uso de substâncias'],['@../guias/paciente_critico/guia_bolso_paciente_critico.html#escalas','Glasgow e outras escalas do crítico','No guia anterior'],['@../guias/paciente_critico/guia_bolso_paciente_critico.html#ave','NIHSS','No guia anterior']]],
+['Checklists diagnósticos',[['tus','Transtorno por uso de substância','DSM-5-TR · conta critérios e gravidade'],['','Episódio depressivo maior','DSM-5-TR'],['','Mania e hipomania','DSM-5-TR'],['','TAG e pânico','DSM-5-TR']]],
+['Calculadoras',[['conversor','Conversor de benzodiazepínicos','Equivalência para desmame'],['@../guias/plantao/guia_bolso_plantao.html#calc','Calculadoras do plantão','DHE, dengue, TFG, infusões — no guia anterior']]]];
+
+/* ---------- ESTADO ---------- */
+const LS={get(k,d){try{return JSON.parse(localStorage.getItem('cr-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('cr-'+k,JSON.stringify(v))}catch(e){}}};
+let favs=LS.get('favs',[]),recs=LS.get('recs',[]),fcls='';
+const ref=h=>{const[k,...r]=h.split('-');const id=r.join('-');
+ if(k==='tema'&&T[id])return{t:T[id].t,s:areaName(T[id].a),ic:I.list};
+ if(k==='farmaco'){const d=D.find(x=>x.id===id);if(d)return{t:d.n,s:d.s,ic:'<svg class="i" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="7" rx="3.5" transform="rotate(-40 12 12.5)"/><path d="M9.5 8.5l5 5"/></svg>'}}
+ if(k==='ferramenta'){for(const[,l]of TOOLS)for(const[i,n,s]of l)if(i&&i===id)return{t:n,s,ic:I.calc}}
+ return null};
+const areaName=a=>(AREAS.find(x=>x[0]===a)||[,''])[1];
+const oldrow=(href,t,s)=>`<a class="row" href="${esc(href)}"><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(t)}</span><small>${esc(s)}</small></span><span class="tag">guia anterior</span>${I.chev}</a>`;
+const row=(h,o,extra='')=>`<a class="row" href="#${h}"><span aria-hidden="true">${o.ic}</span><span class="tx"><span>${esc(o.t)}</span>${o.s?`<small>${esc(o.s)}</small>`:''}</span>${extra}${I.chev}</a>`;
+
+/* ---------- RENDER ---------- */
+const $=id=>document.getElementById(id);
+function inicio(){
+ const h=new Date().getHours();$('hello').textContent=(h<12?'Bom dia':h<18?'Boa tarde':'Boa noite')+', Markim';
+ const Q=[['tema-agitacao','Agitação aguda',I.alert],['tema-abstinencia-alcool','Abstinência alcoólica',I.bottle],['ferramenta-ciwa','CIWA-Ar',I.calc],['tema-opioides','Opioides',I.list],['tema-desmame-bzd','Desmame de BZD',I.swap],['tema-fissura','Fissura',I.bolt]];
+ $('quick').innerHTML=Q.map(([h,t,ic])=>`<a class="tile" href="#${h}"><span class="ic" aria-hidden="true">${ic}</span><span class="lb">${esc(t)}</span></a>`).join('');
+ const lst=(a,msg)=>a.map(h=>{const o=ref(h);return o?row(h,o):''}).join('')||`<p class="empty">${msg}</p>`;
+ $('favs').innerHTML=lst(favs,'Toque na estrela de uma conduta, fármaco ou ferramenta para fixá-la aqui.');
+ $('recs').innerHTML=lst(recs.slice(0,5),'Nada aberto ainda.');
+ $('old').innerHTML=OLD.map(([t,h])=>`<a class="row" href="${h}"><span aria-hidden="true">${I.list}</span><span class="tx"><span>${t}</span></span>${I.chev}</a>`).join('');
+}
+function condutas(){
+ const open=LS.get('areas',['psiq','dep']);
+ $('areas').innerHTML=AREAS.map(([id,n,ic,ts,pd])=>{
+  const live=ts.length;
+  return `<details class="ar" data-a="${id}"${open.includes(id)?' open':''}><summary><span aria-hidden="true">${ic}</span>${esc(n)}<span class="n">${live?live+(live>1?' condutas':' conduta'):'guia anterior'}</span>${I.down}</summary><div class="rows">${ts.map(t=>row('tema-'+t,{t:T[t].t,ic:''})).join('')}${pd.map(([t,h])=>`<a class="row off" href="${esc(h)}"><span class="tx">${esc(t)}</span><span class="tag">guia anterior</span>${I.chev}</a>`).join('')}</div></details>`}).join('');
+ $('areas').querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>LS.set('areas',[...$('areas').querySelectorAll('details[open]')].map(x=>x.dataset.a))));
+}
+function farmacos(){
+ $('fchips').innerHTML=[['','Todos'],...Object.entries(C)].map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k===fcls}">${v}</button>`).join('');
+ const q=norm($('fq').value).trim();
+ const r=D.filter(x=>(!fcls||x.k===fcls)&&(!q||norm(x.n+' '+x.b+' '+x.s+' '+x.u).includes(q))).sort((a,b)=>a.n.localeCompare(b.n,'pt'));
+ let L='',o='';
+ for(const x of r){const l=norm(x.n)[0].toUpperCase();if(l!==L){L=l;o+=`<p class="letter">${l}</p>`}o+=row('farmaco-'+x.id,{t:x.n,s:x.s+' · '+x.b,ic:''})}
+ $('flist').innerHTML=`<div class="rows">${o||'<p class="empty">Nenhum fármaco com esse filtro.</p>'}</div>`;
+}
+function ferramentas(){
+ $('tools').innerHTML=TOOLS.map(([g,l])=>`<h2 class="sh">${esc(g)}</h2><div class="rows">${l.map(([id,n,s])=>id.startsWith('@')?oldrow(id.slice(1),n,s):id?row('ferramenta-'+id,{t:n,s,ic:I.calc}):`<div class="row off"><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(n)}</span><small>${esc(s)}</small></span><span class="tag">em migração</span></div>`).join('')}</div>`).join('');
+}
+function blocks(b){return b.map(x=>{
+ if(x.t==='h')return`<h2>${md(x.x)}</h2>`;
+ if(x.t==='h3')return`<h3>${md(x.x)}</h3>`;
+ if(x.t==='p')return`<p>${md(x.x)}</p>`;
+ if(x.t==='ul')return`<ul>${x.x.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`;
+ if(x.t==='steps')return`<ol class="steps">${x.x.map(i=>`<li><span>${md(i)}</span></li>`).join('')}</ol>`;
+ if(x.t==='warn'||x.t==='info'||x.t==='cl'||x.t==='ok')return`<div class="cl ${x.t}">${md(x.x)}</div>`;
+ if(x.t==='go')return`<a class="go" href="#${x.to}">${esc(x.x)}${I.chev}</a>`;
+ if(x.t==='tbl'&&x.h.length<=3&&x.r.every(r=>r.every(c=>c.length<=42)))return`<div class="mt"><table><thead><tr>${x.h.map(h=>`<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${x.r.map(r=>`<tr>${r.map((c,i)=>i?`<td>${md(c)}</td>`:`<th scope="row">${md(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+ if(x.t==='tbl')return x.r.map(r=>`<div class="tc"><div class="k">${md(r[0])}</div><dl>${r.slice(1).map((c,i)=>`<dt>${esc(x.h[i+1])}</dt><dd>${md(c)}</dd>`).join('')}</dl></div>`).join('');
+ return''}).join('')}
+function tema(id){const t=T[id];return{title:t.t,html:`<div class="meta"><span class="tag">${esc(areaName(t.a))}</span></div>${blocks(t.b)}<p class="src">Fontes: ${esc(t.src)}${t.up?' · atualizado em '+esc(t.up.split('-').reverse().join('/')):''}</p>`}}
+function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
+ const r=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:'';
+ return{title:x.n,html:`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span></div><p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:15px">${esc(x.b)}</p><h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}`}}
+
+function stepper(i,n,max,v){return`<div class="item"><div class="q">${esc(n)}</div><div class="step"><button type="button" data-d="-1" data-i="${i}" aria-label="Diminuir ${esc(n)}">−</button><output id="o${i}" aria-live="polite">${v}</output><button type="button" data-d="1" data-i="${i}" aria-label="Aumentar ${esc(n)}">+</button><small>0 a ${max}</small></div></div>`}
+const TOOL={
+ciwa:{t:'CIWA-Ar',render(){const s=LS.get('ciwa',CIWA.map(()=>0));return`<p>Pontue cada item conforme a observação. Meta: manter abaixo de 8.</p>${CIWA.map(([n,m],i)=>stepper(i,n,m,s[i])).join('')}<div class="res" aria-live="polite"><span class="sc" id="sc"></span><span class="lv" id="lv"></span></div><button class="sbox" type="button" id="zero" style="justify-content:center">Zerar</button><p class="src">Fonte: Sullivan et al., 1989. Escore máximo 67.</p>`},
+ bind(el){const s=LS.get('ciwa',CIWA.map(()=>0));const up=()=>{CIWA.forEach((_,i)=>el.querySelector('#o'+i).textContent=s[i]);const t=s.reduce((a,b)=>a+b,0);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=t<8?'<b>Leve</b><br>Suporte e observação':t<=15?'<b>Moderada</b><br>Diazepam 10 mg a cada 1–2 h enquanto ≥ 8':'<b>Grave</b><br>BZD agressivo, vigiar DT, considerar internação';LS.set('ciwa',s)};
+  el.addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(b){const i=+b.dataset.i;s[i]=Math.max(0,Math.min(CIWA[i][1],s[i]+ +b.dataset.d));up()}if(e.target.closest('#zero')){s.fill(0);up()}});up()}},
+phq9:{t:'PHQ-9',render(){const O=['Nenhuma vez','Vários dias','Mais da metade','Quase todos'];return`<p>Nas últimas 2 semanas, com que frequência:</p>${PHQ.map((q,i)=>`<div class="item"><div class="q">${i+1}. ${esc(q)}</div><div class="seg" role="group" aria-label="${esc(q)}">${O.map((o,v)=>`<button type="button" data-q="${i}" data-v="${v}" aria-pressed="false">${o}</button>`).join('')}</div></div>`).join('')}<div class="res" aria-live="polite"><span class="sc" id="sc">0</span><span class="lv" id="lv"></span></div><p class="src">Fonte: Kroenke, Spitzer e Williams, 2001. Uso livre.</p>`},
+ bind(el){const s=PHQ.map(()=>null);const up=()=>{el.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',s[+b.dataset.q]===+b.dataset.v));const t=s.reduce((a,b)=>a+(b||0),0),n=s.filter(v=>v!==null).length;el.querySelector('#sc').textContent=t;let l=t<5?'Mínima':t<10?'Leve':t<15?'Moderada':t<20?'Moderadamente grave':'Grave';el.querySelector('#lv').innerHTML=`<b>${l}</b><br>${n}/9 respondidos${s[8]>0?'<br><b>Item 9 positivo: avaliar risco suicida agora</b>':''}`};
+  el.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b){s[+b.dataset.q]=+b.dataset.v;up()}});up()}},
+tus:{t:'Transtorno por uso de substância',render(){return`<p>Padrão problemático de uso nos últimos 12 meses. Marque os critérios presentes.</p><div>${TUS.map((q,i)=>`<label class="chk"><input type="checkbox" data-i="${i}"><span>${i+1}. ${esc(q)}</span></label>`).join('')}</div><div class="res" aria-live="polite"><span class="sc" id="sc">0</span><span class="lv" id="lv"></span></div><div class="cl info">Tolerância e abstinência <b>não contam</b> quando o uso é de medicação prescrita sob supervisão. Especificar: em remissão inicial (3–12 meses), sustentada (&gt; 12 meses), em ambiente protegido, em terapia de manutenção.</div><a class="go" href="#tema-diagnostico-dual">Diagnóstico dual${I.chev}</a><p class="src">Critérios parafraseados do DSM-5-TR · material do CERSAM AD.</p>`},
+ bind(el){const up=()=>{const t=el.querySelectorAll('input:checked').length;el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=t<2?'<b>Não preenche</b><br>Necessário ≥ 2 critérios':t<4?'<b>Leve</b><br>2–3 critérios':t<6?'<b>Moderado</b><br>4–5 critérios':'<b>Grave</b><br>6 ou mais critérios'};el.addEventListener('change',up);up()}},
+conversor:{t:'Conversor de benzodiazepínicos',render(){const o=BZD.map(([n])=>`<option>${n}</option>`).join('');return`<div class="fld"><label for="cf">De</label><select id="cf">${o}</select></div><div class="fld"><label for="cd">Dose diária (mg)</label><input id="cd" type="number" inputmode="decimal" min="0" step="0.25" value="2"></div><div class="fld"><label for="ct">Para</label><select id="ct">${o}</select></div><div class="res" aria-live="polite"><span class="lv" id="lv"></span></div><div class="cl warn">As tabelas divergem em até 2×. <b>Converta para menos e ajuste pela clínica</b> — idosos e hepatopatas, menos ainda. O valor de início já é o menor da faixa.</div><a class="go" href="#tema-desmame-bzd">Protocolo de desmame${I.chev}</a>`},
+ bind(el){const f=el.querySelector('#cf'),d=el.querySelector('#cd'),t=el.querySelector('#ct');f.value='Clonazepam';t.value='Diazepam';const up=()=>{const A=BZD.find(x=>x[0]===f.value),B=BZD.find(x=>x[0]===t.value),v=parseFloat(String(d.value).replace(',','.'))||0;const lo=v/A[2]*B[1],hi=v/A[1]*B[2];const fm=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:2});el.querySelector('#lv').innerHTML=`<span class="big">${fm(lo)} mg</span><br>de ${esc(t.value.toLowerCase())} por dia para começar${hi-lo>.001?' · faixa da literatura '+fm(lo)+'–'+fm(hi)+' mg':''}`};[f,d,t].forEach(x=>x.addEventListener('input',up));up()}}
+};
+
+/* ---------- ROTAS ---------- */
+const TABS=['inicio','condutas','farmacos','ferramentas'],TT={inicio:'Início',condutas:'Condutas',farmacos:'Fármacos',ferramentas:'Escalas e cálculos'};
+let last='inicio';
+function route(){
+ let h=location.hash.slice(1)||'inicio';
+ if(h==='busca'){openS();return}closeS(true);
+ const det=$('v-det');document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
+ const top=$('top');let parent=null;
+ if(TABS.includes(h)){last=h;$('v-'+h).classList.add('on');$('ttl').textContent=TT[h];top.classList.remove('sub');$('back').hidden=true;$('fav').hidden=true;({inicio,condutas,farmacos,ferramentas})[h]()}
+ else{const[k,...r]=h.split('-'),id=r.join('-');let v=null;
+  if(k==='tema'&&T[id]){v=tema(id);parent='condutas'}else if(k==='farmaco'){v=farmaco(id);parent='farmacos'}else if(k==='ferramenta'&&TOOL[id]){v={title:TOOL[id].t,html:TOOL[id].render()};parent='ferramentas'}
+  if(!v){location.hash='inicio';return}
+  det.innerHTML=v.html;det.classList.add('on');$('ttl').textContent=v.title;top.classList.add('sub');$('back').hidden=false;$('fav').hidden=false;
+  $('fav').setAttribute('aria-pressed',favs.includes(h));$('fav').setAttribute('aria-label',favs.includes(h)?'Remover dos favoritos':'Favoritar');
+  if(k==='ferramenta')TOOL[id].bind(det);
+  recs=[h,...recs.filter(x=>x!==h)].slice(0,8);LS.set('recs',recs);}
+ document.querySelectorAll('.nav a').forEach(a=>{const on=a.dataset.tab===(parent||h);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ window.scrollTo(0,0);document.title=$('ttl').textContent+' · ClinRef';
+}
+$('back').addEventListener('click',()=>{history.length>1?history.back():location.hash=last});
+$('fav').addEventListener('click',()=>{const h=location.hash.slice(1);favs=favs.includes(h)?favs.filter(x=>x!==h):[h,...favs];LS.set('favs',favs);route()});
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go=busca]');if(g){e.preventDefault();openS()}
+ const c=e.target.closest('#fchips button');if(c){fcls=c.dataset.k;farmacos()}});
+$('fq').addEventListener('input',farmacos);
+
+/* ---------- BUSCA ---------- */
+const IDX=[...Object.entries(T).map(([id,t])=>({h:'tema-'+id,t:t.t,s:areaName(t.a),g:'Condutas',x:norm(t.t+' '+t.tags+' '+JSON.stringify(t.b))})),
+ ...D.map(d=>({h:'farmaco-'+d.id,t:d.n,s:d.s+' · '+d.b,g:'Fármacos',x:norm([d.n,d.b,d.s,d.u,d.d,d.al,d.ix,d.g,d.w,d.a,d.p].join(' ')+' '+(d.est?JSON.stringify(d.est):''))})),
+ ...TOOLS.flatMap(([g,l])=>l.filter(x=>x[0]&&x[0][0]!=='@').map(([id,n,s])=>({h:'ferramenta-'+id,t:n,s,g:'Ferramentas',x:norm(n+' '+s)})))];
+function openS(){$('srch').classList.add('on');document.body.style.overflow='hidden';$('sq').focus();search()}
+function closeS(silent){if(!$('srch').classList.contains('on'))return;$('srch').classList.remove('on');document.body.style.overflow='';if(!silent&&location.hash==='#busca')history.back()}
+function search(){const q=norm($('sq').value).trim().split(/\s+/).filter(Boolean);
+ if(!q.length){$('sr').innerHTML='<h3>Sugestões</h3><div class="rows">'+['tema-agitacao','ferramenta-ciwa','tema-fissura','farmaco-haloperidol'].map(h=>{const o=ref(h);return o?row(h,o):''}).join('')+'</div>';return}
+ const r=IDX.map(o=>({o,s:q.every(w=>o.x.includes(w))?(q.every(w=>norm(o.t).includes(w))?2:1):0})).filter(z=>z.s).sort((a,b)=>b.s-a.s);
+ const G={};r.forEach(({o})=>(G[o.g]=G[o.g]||[]).push(o));
+ $('sr').innerHTML=Object.keys(G).length?Object.entries(G).map(([g,l])=>`<h3>${g}</h3><div class="rows">${l.slice(0,12).map(o=>row(o.h,{t:o.t,s:o.s,ic:''})).join('')}</div>`).join(''):'<p class="empty">Nada encontrado. Tente o nome genérico, a marca ou um sintoma.</p>'}
+$('sq').addEventListener('input',search);
+$('sx').addEventListener('click',()=>closeS());
+$('sr').addEventListener('click',e=>{if(e.target.closest('a.row')){$('srch').classList.remove('on');document.body.style.overflow=''}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeS()});
+
+/* ---------- TEMA ---------- */
+const MODES=[['','segue o celular'],['light','claro'],['dark','escuro']];let mode=LS.get('theme','');
+function applyTheme(){if(mode)document.documentElement.dataset.theme=mode;else delete document.documentElement.dataset.theme;const m=MODES.find(x=>x[0]===mode);$('thm').setAttribute('aria-label','Tema: '+m[1]+'. Toque para trocar');$('thm').innerHTML=mode==='dark'?'<svg class="i" viewBox="0 0 24 24"><path d="M20 14A8 8 0 1110 4a6 6 0 0010 10z"/></svg>':mode==='light'?'<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>':'<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 010 16z" fill="currentColor"/></svg>'}
+$('thm').addEventListener('click',()=>{const i=MODES.findIndex(x=>x[0]===mode);mode=MODES[(i+1)%3][0];LS.set('theme',mode);applyTheme()});
+applyTheme();
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
