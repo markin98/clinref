@@ -37,7 +37,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     ok(d[1] === '0,05–1 mcg/kg/min', 'sem peso: /kg entra antes do /min', d[1]);
     ok(d[2] === '0,75 mg/kg, máx 50 mg', 'sem peso: mostra o teto', d[2]);
     ok(d[3] === '0,3 mg/kg', 'sem peso: dose dentro de tabela', d[3]);
-    ok(await chip() === null && /Sem peso/.test(await status()), 'sem peso: sem chip no cabeçalho e aviso "Sem peso"');
+    ok(await chip() === null && await page.locator('#ps').isHidden(), 'sem peso: campo compacto, sem chip e sem aviso');
 
     await digitar('70');
     d = await doses();
@@ -45,7 +45,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     ok(d[1] === '4–70 mcg/min (0,05–1 mcg/kg/min)', 'com 70 kg: casas zero arredonda', d[1]);
     ok(d[2] === '50 mg (0,75 mg/kg, máx 50 mg)', 'com 70 kg: 52,5 mg vira o teto de 50 mg', d[2]);
     ok(d[3] === '21 mg (0,3 mg/kg)', 'com 70 kg: dose dentro de tabela', d[3]);
-    ok(await chip() === 'Peso 70 kg', 'com peso: chip no cabeçalho', await chip());
+    ok(await chip() === null && await page.locator('#ps').isHidden(), 'com peso: o próprio campo mostra o peso, sem chip nem aviso', await chip());
 
     await page.evaluate(() => { location.hash = 'tema-agitacao'; });
     ok(await page.locator('#pi').count() === 0, 'conduta sem {peso}: sem campo de peso');
@@ -59,7 +59,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     ok(await page.inputValue('#pi') === '' && (await doses())[0] === '1–1,5 mg/kg', 'peso de mais de 12 h atrás não vale mais');
 
     await digitar('500');
-    ok(/entre 30 e 250/.test(await status()) && (await doses())[0] === '1–1,5 mg/kg', 'peso 500: avisa a faixa e não calcula', await status());
+    ok(await page.locator('#ps').isVisible() && /30–250 kg/.test(await status()) && (await doses())[0] === '1–1,5 mg/kg', 'peso 500: avisa a faixa e não calcula', await status());
     await digitar('82.5');
     ok((await doses())[0] === '82,5–123,8 mg (1–1,5 mg/kg)', 'peso com decimal', (await doses())[0]);
     await page.click('#px');
