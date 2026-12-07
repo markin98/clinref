@@ -44,7 +44,7 @@ atualizado: 2026-12-07
 
 ## Vasopressor e inotrópico
 
-- **1ª linha em praticamente todo choque — noradrenalina** (2 mg/mL, ampola de 4 mL = 8 mg): iniciar {peso:0.05-0.1:mcg/min:1} e titular. Faixa usual: {peso:0.05-1:mcg/min:1}. Primeira escolha no séptico, no cardiogênico e no obstrutivo.
+- **1ª linha em praticamente todo choque — noradrenalina** (ampola de 4 mL = 4 mg de base; o rótulo "2 mg/mL" é do sal): iniciar {peso:0.05-0.1:mcg/min:1} e titular. Faixa usual: {peso:0.05-1:mcg/min:1}. Primeira escolha no séptico, no cardiogênico e no obstrutivo.
 - **Séptico com noradrenalina em dose crescente — associar vasopressina** 0,03 U/min (dose fixa). Sugerida quando a noradrenalina passa de ~{peso:0.25-0.5:mcg/min:1}; poupa catecolamina.
 - **PA inadequada com noradrenalina + vasopressina — acrescentar adrenalina** {peso:0.01-0.5:mcg/min:1}. Onde não há vasopressina, a adrenalina pode ser a associada à noradrenalina.
 - **Disfunção cardíaca com hipoperfusão persistente apesar de volume e PA adequados — dobutamina** (12,5 mg/mL, ampola de 20 mL = 250 mg) {peso:2.5-20:mcg/min:0}, associada à noradrenalina; ou adrenalina isolada. Não há dado suficiente para preferir dobutamina ou milrinona; **levosimendana não é recomendada** nesse cenário.
