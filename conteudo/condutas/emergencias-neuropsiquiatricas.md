@@ -3,7 +3,7 @@ titulo: Emergências neuropsiquiátricas
 area: psiq
 ordem: 9
 tags: SNM · EPS · Wernicke
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · msd-wernicke · aus-alcool-2021 · sa-neml-tiamina
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -42,7 +42,10 @@ Gatilho: serotoninérgico associado a outro (ISRS + tramadol, triptano, IMAO, li
 
 - Deficiência de tiamina no etilista e no desnutrido. **Emergência** e subdiagnosticada
 - Tríade clássica (confusão + ataxia + oftalmoplegia/nistagmo) presente em **menos de 20%** — não esperar por ela
-- [Tiamina](#farmaco-tiamina) no tratamento da encefalopatia de Wernicke: **500mg EV 8/8h por 2–3 dias** (diluída em 100–250mL de SF 0,9%, correr em 30min) → **250mg/dia EV/IM por mais 3–5 dias** → manutenção **100mg/dia VO**. **Profilaxia** no etilista sem sinais de Wernicke: **250–300mg/dia**. Em ambos os casos, **antes de qualquer carga de glicose**
+- Qualquer sinal de Wernicke: tratar como Wernicke estabelecido
+- [Tiamina](#farmaco-tiamina) no tratamento: **500 mg EV de 8/8 h por 2 dias** (diluída em SF 0,9%, correr em 30 min) → **250 mg/dia EV ou IM por mais 5 dias** (MSD) → manutenção **100 mg/dia VO** enquanto não houver abstinência mantida. A diretriz australiana pede **≥ 500 mg/dia por 3–5 dias**, depois ≥ 300 mg/dia. São doses de consenso: não há ensaio clínico que as compare
+- **Profilaxia** no etilista sem sinais de Wernicke: desnutrido, **300 mg/dia EV ou IM por 3–5 dias** e depois 300 mg/dia VO; bem nutrido, 300 mg/dia VO (diretriz australiana)
+- **IM não** no paciente com coagulopatia
 - **Sempre antes ou junto da glicose** — carga glicídica sem tiamina precipita o quadro
 - Não tratada evolui para **síndrome de Korsakoff**: amnésia anterógrada irreversível com confabulação
 

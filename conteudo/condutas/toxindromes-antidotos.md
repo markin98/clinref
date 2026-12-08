@@ -90,7 +90,7 @@ Metanol e etilenoglicol: suspeitar de **acidose metabólica com ânion-gap alto*
 
 ## Intoxicação por etanol
 
-Suporte — **não há antídoto**. Proteção de via aérea, glicemia, **tiamina 250–300 mg EV antes de glicose** em desnutrido ou etilista crônico (se houver sinal de Wernicke: 500 mg EV de 8/8 h). **Etanol EV não trata intoxicação alcoólica** — é antídoto de metanol/etilenoglicol. Rebaixamento desproporcional ao nível: investigar TCE, hipoglicemia, co-ingestão, infecção.
+Suporte — **não há antídoto**. Proteção de via aérea, glicemia, **[tiamina](#farmaco-tiamina) antes de glicose** em desnutrido ou etilista crônico (sinal de Wernicke: [Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas)). **Etanol EV não trata intoxicação alcoólica** — é antídoto de metanol/etilenoglicol. Rebaixamento desproporcional ao nível: investigar TCE, hipoglicemia, co-ingestão, infecção.
 
 ## Intoxicação por betabloqueadores
 
