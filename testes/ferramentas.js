@@ -18,6 +18,16 @@ const fmt = v => String(v).replace('.', ',').replace('-', '−');
 
 // itens sim/não: pontos de cada item, na ordem da tela; casos: [itens marcados, escore, trecho da interpretação]
 const MARCAR = {
+  depressao: { pts: [1, 1, 1, 1, 1, 1, 1, 1, 1], casos: [
+    [[0, 2, 3, 4], '4', 'Critério A não preenchido'], [[0, 2, 3, 4, 5], '5', 'Critério A preenchido'],
+    [[2, 3, 4, 5, 6], '5', 'Critério A não preenchido'], [[1, 2, 3, 4, 5], '5', 'Critério A preenchido']] },
+  mania: { pts: [1, 1, 1, 1, 1, 1, 1, 1, 1], casos: [
+    [[2, 3, 4], '3', 'Critério A não marcado'], [[0, 2, 3, 4], '4', 'Critérios A e B preenchidos'],
+    [[1, 2, 3, 4], '4', 'Critério B não preenchido'], [[1, 2, 3, 4, 5], '5', 'Critérios A e B preenchidos']] },
+  tag: { pts: [1, 1, 1, 1, 1, 1, 1, 1], casos: [
+    [[0, 2, 3, 4], '4', 'Critérios não preenchidos'], [[0, 1, 2, 3], '4', 'Critérios não preenchidos'], [[0, 1, 2, 3, 4], '5', 'Critérios A, B e C preenchidos']] },
+  panico: { pts: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], casos: [
+    [[0, 1, 2], '3', 'Menos de 4 sintomas'], [[0, 1, 2, 3], '4', 'Ataque de pânico (4 ou mais sintomas)']] },
   sirs: { pts: [1, 1, 1, 1], casos: [
     [[], '0', 'Abaixo de 2'], [[0], '1', 'Abaixo de 2'], [[0, 1], '2', '≥ 2 · SIRS presente'], [[0, 1, 2, 3], '4', '≥ 2 · SIRS presente']] },
   qsofa: { pts: [1, 1, 1], casos: [
@@ -35,6 +45,25 @@ const MARCAR = {
 };
 // um valor por domínio: pontos das opções, na ordem da tela; casos: [escolhas, escore, interpretação, discriminado]
 const DOMINIOS = {
+  nihss: { ops: [[0, 1, 2, 3], [0, 1, 2], [0, 1, 2], [0, 1, 2], [0, 1, 2, 3], [0, 1, 2, 3], [0, 1, 2, 3, 4, 0], [0, 1, 2, 3, 4, 0], [0, 1, 2, 3, 4, 0], [0, 1, 2, 3, 4, 0], [0, 1, 2, 0], [0, 1, 2], [0, 1, 2, 3], [0, 1, 2, 0], [0, 1, 2]], casos: [
+    [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], '0', 'Total de 0 a 42'],
+    [[3, 2, 2, 2, 3, 3, 4, 4, 4, 4, 0, 2, 3, 2, 2], '40', 'Total de 0 a 42']],
+    falta: 'Faltam 14 de 15 itens' },
+  'cha2ds2-va': { ops: [[0, 1], [0, 1], [0, 1, 2], [0, 1], [0, 2], [0, 1]], casos: [
+    [[0, 0, 0, 0, 0, 0], '0', '0 · sem indicação pelo escore', 'C 0 + H 0 + A 0 + D 0 + S 0 + V 0 = 0'],
+    [[0, 1, 0, 0, 0, 0], '1', '1 · considerar anticoagulação'], [[0, 0, 1, 1, 0, 0], '2', '≥ 2 · anticoagular'],
+    [[0, 0, 2, 0, 0, 0], '2', '≥ 2 · anticoagular'], [[1, 1, 2, 1, 2, 1], '8', '≥ 2 · anticoagular']],
+    falta: 'Faltam 5 de 6 itens' },
+  cows: { ops: [[0, 1, 2, 4], [0, 1, 2, 3, 5], [0, 1, 2, 3, 4], [0, 1, 2, 4], [0, 1, 3, 5], [0, 1, 2, 4], [0, 1, 2, 5], [0, 1, 2, 4], [0, 1, 2, 4], [0, 3, 5], [0, 1, 2, 4]], casos: [
+    [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], '0', 'Abaixo de 5'], [[1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], '5', '5–12 · leve'],
+    [[2, 2, 2, 2, 1, 1, 1, 1, 1, 0, 0], '13', '13–24 · moderada'], [[4, 5, 4, 4, 5, 2, 2, 0, 0, 0, 0], '26', '25–36 · moderadamente grave'],
+    [[4, 5, 4, 4, 5, 4, 5, 4, 4, 5, 4], '48', '> 36 · abstinência grave']],
+    falta: 'Faltam 10 de 11 itens' },
+  audit: { ops: [[0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 2, 4], [0, 2, 4]], casos: [
+    [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], '0', '0–7 · baixo risco'], [[1, 1, 1, 1, 1, 1, 1, 0, 0, 0], '7', '0–7 · baixo risco'],
+    [[1, 1, 1, 1, 1, 1, 1, 1, 0, 0], '8', '8–14 · consumo de risco ou nocivo'], [[2, 2, 2, 2, 2, 2, 0, 0, 2, 0], '14', '8–14 · consumo de risco ou nocivo'],
+    [[2, 2, 2, 2, 2, 2, 1, 0, 2, 0], '15', '≥ 15 · provável dependência'], [[4, 4, 4, 4, 4, 4, 4, 4, 4, 4], '40', '≥ 15 · provável dependência']],
+    falta: 'Faltam 9 de 10 itens' },
   // NEWS2: duas faixas valem o mesmo (≤ 8 e ≥ 25 irpm valem 3); o clique por data-v pega a primeira
   news2: { ops: [[3, 1, 0, 2, 3], [3, 2, 1, 0], [0, 2], [3, 2, 1, 0, 3], [3, 1, 0, 1, 2, 3], [0, 3], [3, 1, 0, 1, 2]], casos: [
     [[0, 0, 0, 0, 0, 0, 0], '0', '0–4 · risco baixo', 'FR 0 + SpO₂ 0 + O₂ 0 + PAS 0 + FC 0 + Consc 0 + T 0 = 0'],
@@ -42,14 +71,14 @@ const DOMINIOS = {
     [[0, 0, 0, 0, 0, 3, 0], '3', '3 em um parâmetro · risco baixo a médio'],
     [[2, 1, 0, 0, 1, 0, 1], '5', '5–6 · risco médio'],
     [[3, 2, 2, 0, 0, 0, 0], '7', '≥ 7 · risco alto']],
-    falta: 'Falta: spo₂ — escala 1, ar ambiente ou oxigênio' },
+    falta: 'Faltam 6 de 7 itens' },
   'news2-escala2': { ops: [[3, 1, 0, 2, 3], [3, 2, 1, 0, 1, 2, 3], [0, 2], [3, 2, 1, 0, 3], [3, 1, 0, 1, 2, 3], [0, 3], [3, 1, 0, 1, 2]], casos: [
     [[0, 0, 0, 0, 0, 0, 0], '0', '0–4 · risco baixo'], [[0, 3, 2, 0, 0, 0, 0], '5', '5–6 · risco médio']],
-    falta: 'Falta: spo₂ — escala 2' },
+    falta: 'Faltam 6 de 7 itens' },
   sofa: { ops: [[0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4]], casos: [
     [[0, 0, 0, 0, 0, 0], '0', 'Abaixo de 2', 'Resp 0 + Coag 0 + Fíg 0 + CV 0 + SNC 0 + Renal 0 = 0'],
     [[1, 0, 0, 0, 0, 0], '1', 'Abaixo de 2'], [[1, 1, 0, 0, 0, 0], '2', '≥ 2 pontos'], [[4, 4, 4, 4, 4, 4], '24', '≥ 2 pontos']],
-    falta: 'Falta: coagulação — plaquetas (/mm³)' },
+    falta: 'Faltam 5 de 6 itens' },
   glasgow: { ops: [[4, 3, 2, 1], [5, 4, 3, 2, 1], [6, 5, 4, 3, 2, 1]], casos: [
     [[4, 5, 6], '15', '13–15 · TCE leve', 'O4V5M6 = 15'], [[3, 4, 6], '13', '13–15 · TCE leve', 'O3V4M6 = 13'],
     [[2, 4, 6], '12', '9–12 · TCE moderado', 'O2V4M6 = 12'], [[1, 2, 6], '9', '9–12 · TCE moderado', 'O1V2M6 = 9'],
@@ -111,7 +140,12 @@ const DOMINIOS = {
       ok(r.sc === '—' && r.lv.includes(falta), `${id}: incompleta diz o que falta`, r);
       ok(await page.getAttribute(`#v-det button[data-q="0"][data-v="${ops[0][0]}"]`, 'aria-pressed') === 'true', `${id}: opção escolhida fica marcada (aria-pressed)`);
       for (const [esc, sc, lv, disc] of casos) {
-        for (let q = 0; q < esc.length; q++) await page.click(`#v-det button[data-q="${q}"][data-v="${esc[q]}"]`);
+        for (let q = 0; q < esc.length; q++) {
+          // escala longa: centraliza o botão para a barra de resultado fixa não ficar por cima
+          const sel = `#v-det button[data-q="${q}"][data-v="${esc[q]}"]`;
+          await page.$eval(sel, b => b.scrollIntoView({ block: 'center' }));
+          await page.click(sel);
+        }
         r = await res();
         ok(r.sc === sc && r.lv.startsWith(lv) && (!disc || r.lv.includes(disc)), `${id}: [${esc}] → ${sc}, "${lv}"${disc ? ', ' + disc : ''}`, r);
       }
@@ -122,6 +156,31 @@ const DOMINIOS = {
     await page.click('#v-det button[data-q="0"][data-o="4"]');
     const marcadas = await page.$$eval('#v-det button[data-q="0"][aria-pressed="true"]', l => l.map(b => b.textContent.trim()));
     ok(JSON.stringify(marcadas) === JSON.stringify(['3≥ 25']), 'news2: ≥ 25 irpm marca só essa opção, não a de ≤ 8', marcadas);
+
+    // CIWA-Ar: cada degrau mostra o texto do formulário; degrau sem texto, os vizinhos
+    await abrir('ciwa');
+    await page.click('#zero');
+    ok((await page.textContent('#a0')).trim() === '0: sem náusea e sem vômitos', 'ciwa: degrau 0 descrito', await page.textContent('#a0'));
+    await page.click('#v-det button[data-d="1"][data-i="0"]');
+    ok((await page.textContent('#a0')).trim() === '1: náusea leve, sem vômitos', 'ciwa: degrau 1 descrito', await page.textContent('#a0'));
+    await page.click('#v-det button[data-d="1"][data-i="0"]');
+    ok((await page.textContent('#a0')).startsWith('2: entre 1 (náusea leve, sem vômitos) e 4 ('), 'ciwa: degrau 2 fica entre 1 e 4', await page.textContent('#a0'));
+    ok((await page.textContent('#a9')).trim() === '0: orientado e faz adições seriadas', 'ciwa: orientação descrita', await page.textContent('#a9'));
+    await page.click('#zero');
+
+    // ASSIST: soma das perguntas 2 a 7 (tabaco sem a 5); faixas do álcool diferem das outras substâncias
+    for (const [campos, sc, lv] of [
+      [{ sub: 'alc', q2: 2 }, '2', 'Risco baixo (0–10)'],
+      [{ sub: 'alc', q2: 6, q3: 5, q6: 3 }, '14', 'Risco moderado (11–26)'],
+      [{ sub: 'can', q2: 2, q3: 3 }, '5', 'Risco moderado (4–26)'],
+      [{ sub: 'tab', q2: 2, q5: 8 }, '2', 'Risco baixo (0–3)'],
+      [{ sub: 'tab', q2: 6, q3: 6, q4: 7, q5: 8, q6: 6, q7: 6 }, '31', 'Risco alto'],
+    ]) {
+      await abrir('assist');
+      for (const [k, v] of Object.entries(campos)) await page.selectOption(`#v-det #k-${k}`, String(v));
+      const r = await res();
+      ok(r.sc === sc && r.lv.startsWith(lv), `assist ${JSON.stringify(campos)} → ${sc}, "${lv}"`, r);
+    }
 
     await abrir('killip');
     const killip = await page.$$eval('#v-det tbody tr', l => l.map(tr => [...tr.children].map(c => c.textContent.trim())));

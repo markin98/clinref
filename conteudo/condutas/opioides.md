@@ -12,7 +12,7 @@ atualizado: 2026-12-07
 
 ## Abstinência
 
-Midríase, lacrimejamento, rinorreia, piloereção, bocejos, mialgia, diarreia. Desconfortável, raramente fatal. Quantificar pela COWS.
+Midríase, lacrimejamento, rinorreia, piloereção, bocejos, mialgia, diarreia. Desconfortável, raramente fatal. Quantificar pela [COWS](#ferramenta-cows).
 
 | Sintoma | Fármaco | Dose |
 |---|---|---|

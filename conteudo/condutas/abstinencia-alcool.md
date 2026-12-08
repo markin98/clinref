@@ -45,3 +45,5 @@ atualizado: 2026-12-07
 - Alucinações ativas, confusão, sinal focal
 - Comorbidade descompensada, gestação, idoso frágil
 - Sem suporte social; co-ingestão de outras substâncias
+
+> [!info] **Rastrear o uso de álcool:** [AUDIT](#ferramenta-audit) — 10 perguntas, baixo risco, consumo de risco ou provável dependência.
