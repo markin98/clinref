@@ -48,8 +48,9 @@ Para ver como no celular: no Chrome, F12 → ícone de dispositivo → 390 px de
    `fontes:` cita pelas **chaves** do registro central `referencias/fontes.md`, que guarda o link de
    cada fonte (ver `referencias/README.md`); `status: revisado` só com todas as doses conferidas em
    fonte aberta, senão `migrado`; `atualizado:` com a data.
-   *Decisão do Markim (2026-12-07).* Antes disso a regra era migração fiel; as sugestões listadas
-   nos PRs #12–#15 entram num lote próprio de atualização.
+   *Decisão do Markim (2026-12-07), reafirmada em 2026-12-08: "atualizar pela diretriz sempre".* Antes
+   disso a regra era migração fiel; as sugestões listadas nos PRs #12–#15, #24 e #27–#30 (migrados
+   ainda pela regra antiga) entram num lote próprio de atualização.
    **Noradrenalina:** manter as duas apresentações como opção (2 mg/mL em ampola de 4 mL e
    4 mg/4 mL), com a diluição de cada uma.
 4. **Acessibilidade:** não introduzir cor nova sem contraste ≥ 4,5:1 nos dois temas; texto ≥ 13 px;
@@ -123,7 +124,7 @@ python3 scripts/converter_guia.py plantao "neu:Hipertensão intracraniana" hiper
 | `ren` | renal | DHE: as contas vão para calculadoras (etapa 5) |
 | `inf` | infecto | |
 | `div`, `pal` | pal | |
-| `apresentacoes` | fichas | criar ficha (só camada de uso) para fármaco citado em ≥ 2 condutas; o resto pode ficar numa conduta "Apresentações disponíveis" |
+| `apresentacoes` | `apresentacoes-ampolas` (emerg) → fichas | *Decisão do Markim (2026-12-08):* a tabela entra já como conduta; depois, fichas de emergência (só camada de uso) em lotes por grupo para os fármacos citados em ≥ 2 condutas, e cada lote tira suas linhas da conduta |
 | `calc` | ferramentas | etapa 5 |
 
 ### Etapa 5 — Escalas e calculadoras
