@@ -3,9 +3,9 @@ titulo: Arritmias e ECG
 area: cardio
 ordem: 1
 tags: taquicardia bradicardia FA flutter TSV TV torsades cardioversão desfibrilação OSACO adenosina amiodarona atropina
-fontes: AHA, Guidelines for CPR and Emergency Cardiovascular Care · SBC, Diretriz de Fibrilação Atrial · Bulas registradas na ANVISA (apresentações)
+fontes: aha-acls · fda-amiodarona · SBC, Diretriz de Fibrilação Atrial · Bulas registradas na ANVISA (apresentações)
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 ## Taquicardia instável — sequência OSACO
@@ -65,7 +65,7 @@ Adenosina: **metade da dose** em transplantado cardíaco ou por acesso central; 
 
 ### Fibrilação atrial e flutter
 
-- **Controle de FC:** metoprolol 5 mg (1 ampola de 5 mg/5 mL) EV em 5 min, repetir a cada 5 min até **máx. 15 mg**. Alternativa: deslanosídeo 0,4 mg (1 ampola de 0,4 mg/2 mL) EV lento. Flutter: mesmas drogas e doses.
+- **Controle de FC:** [metoprolol](#farmaco-metoprolol) 5 mg (1 ampola de 5 mg/5 mL) EV em 5 min, repetir a cada 5 min até **máx. 15 mg**. Alternativa: deslanosídeo 0,4 mg (1 ampola de 0,4 mg/2 mL) EV lento. Flutter: mesmas drogas e doses.
 - **Controle de ritmo (FA):** amiodarona 150–300 mg (1–2 ampolas de 150 mg/3 mL) EV em 10 min; impregnação 900 mg/24 h.
 - Anticoagulação pelo [CHA₂DS₂-VA](#tema-arritmias-ecg-referencia).
 
@@ -73,8 +73,8 @@ Adenosina: **metade da dose** em transplantado cardíaco ou por acesso central; 
 
 ECG de 12 derivações e avaliação especializada.
 
-- **Amiodarona 150–300 mg** (1–2 ampolas de 150 mg/3 mL) EV em 10 min, depois 900 mg/24 h. Preparo de 300 mg: + 250 mL de SG 5%, EV lento em >10 min. Preparo da impregnação: 6 ampolas (900 mg) em 230 mL, a 10 mL/h.
-- Alternativas: sotalol {peso:1-1.5:mg:1} EV em 5 min · lidocaína {peso:1-1.5:mg:1} EV em bolus (também em TV/FV) · procainamida 20–50 mg/min EV até resposta, arritmia suprimida, hipotensão ou QRS alargar >50%, **máx. {peso:17:mg:0}**.
+- **[Amiodarona](#farmaco-amiodarona) 150 mg** (1 ampola de 150 mg/3 mL em 100 mL de SG 5%) EV em 10 min; repetir se a TV voltar. Depois, 1 mg/min por 6 h e 0,5 mg/min nas 18 h seguintes: 6 ampolas (900 mg) em 500 mL de SG 5% (1,8 mg/mL) a 33 mL/h por 6 h, depois 17 mL/h. Em veia periférica, no máximo 2 mg/mL.
+- Alternativas: sotalol {peso:1-1.5:mg:1} EV em 5 min · [lidocaína](#farmaco-lidocaina) {peso:1-1.5:mg:1} EV em bolus (também em TV/FV) · procainamida 20–50 mg/min EV até resposta, arritmia suprimida, hipotensão ou QRS alargar >50%, **máx. {peso:17:mg:0}**.
 
 > [!aviso] **TV monomórfica por cocaína: não usar betabloqueador.** Bicarbonato de sódio {peso:1-2:mEq:0} (8,4%: 1 mL = 1 mEq).
 
@@ -88,7 +88,7 @@ Causas: QT longo congênito ou adquirido ([haloperidol](#farmaco-haloperidol), t
 
 Sinais de instabilidade: rebaixamento de consciência, hipotensão, hipoperfusão, dor torácica, dispneia.
 
-1. **Atropina 1 mg** EV a cada 3–5 min (ampola de 0,5 mg/mL: 2 mL), **máx. 3 mg**.
+1. **[Atropina](#farmaco-atropina) 1 mg** EV a cada 3–5 min (ampola de 0,5 mg/mL: 2 mL), **máx. 3 mg**.
 2. **BAV 2º grau Mobitz II ou BAV total:** a atropina não tem efeito — o marca-passo transcutâneo vem junto, não depois.
 3. Segunda linha: dopamina {peso:5-20:mcg/min:0} ou adrenalina 2–10 mcg/min em BIC; marca-passo transvenoso se refratário.
 

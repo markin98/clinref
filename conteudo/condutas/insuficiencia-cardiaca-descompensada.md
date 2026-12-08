@@ -14,7 +14,7 @@ Duas perguntas à beira do leito definem o tratamento: **está congesto?** (úmi
 
 | Perfil | Como reconhecer | Conduta |
 |---|---|---|
-| **B — quente e úmido** (o mais comum) | Congesto e bem perfundido: dispneia, ortopneia, turgência jugular, estertores, edema, B3; extremidades quentes, PA normal ou alta | **Diurético** — furosemida EV, dose ≥ 2× a domiciliar, em bolus ou infusão · **vasodilatador** se PA alta (nitroglicerina) · restringir sódio e água · pesar diariamente |
+| **B — quente e úmido** (o mais comum) | Congesto e bem perfundido: dispneia, ortopneia, turgência jugular, estertores, edema, B3; extremidades quentes, PA normal ou alta | **Diurético** — [furosemida](#farmaco-furosemida) EV, dose ≥ 2× a domiciliar, em bolus ou infusão · **vasodilatador** se PA alta (nitroglicerina) · restringir sódio e água · pesar diariamente |
 | **A — quente e seco** | Compensado: o sintoma provavelmente não é IC | Revisar o diagnóstico e a adesão; ajustar a terapia oral |
 | **C — frio e úmido** (o mais grave) | Congesto e hipoperfundido: extremidades frias, TEC lento, pressão de pulso estreita, sonolência, oligúria, hiponatremia, lactato alto | **Inotrópico** (dobutamina) para restaurar a perfusão **antes** de diurético pleno · vasopressor se PAS baixa · suspender betabloqueador · avaliar suporte avançado |
 | **L — frio e seco** | Hipoperfundido sem congestão: hipovolêmico | Prova de volume cautelosa, depois reavaliar; inotrópico se persistir |
