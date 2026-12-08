@@ -23,13 +23,13 @@ atualizado: 2026-12-07
 
 - **Diazepam 10–20 mg VO** guiado por sintomas (CIWA-Ar), reavaliando a cada 1–2 h — menos dose total que horário fixo. Se for usar horário fixo: 10 mg VO 6/6–8/8 h
 - **Grave ou sem via oral:** diazepam 10 mg EV lento, repetir a cada 15–60 min conforme CIWA-Ar até controle
-- **Delirium tremens** (48–96 h, com confusão, tremor e disautonomia ± febre): benzodiazepínico EV em doses altas + suporte intensivo; se refratário, associar fenobarbital e manejar em urgência/CTI, conforme o Guia de Plantão.
+- **Delirium tremens** (48–96 h, com confusão, tremor e disautonomia ± febre): benzodiazepínico EV em doses altas + suporte intensivo; se refratário, associar [fenobarbital](#farmaco-fenobarbital) e manejar em urgência/CTI, conforme o Guia de Plantão.
 - **Hepatopatia grave ou idoso:** lorazepam 1–4 mg
-- **Tiamina antes de qualquer glicose:** profilaxia 250–300 mg/dia; suspeita de Wernicke 500 mg EV 8/8 h por 2–3 dias
+- **[Tiamina](#farmaco-tiamina) antes de qualquer glicose:** profilaxia 300 mg/dia; suspeita de Wernicke, dose alta EV — esquema em [Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas)
 - Repor K⁺, Mg²⁺ e fósforo; hidratação cuidadosa
 - Leve e sem risco: carbamazepina ou gabapentina são alternativas sem BZD
 
-> [!aviso] **Fenitoína não trata convulsão de abstinência.** Conduta: BZD (diazepam 10 mg EV ou midazolam 10 mg IM) e aumentar o BZD profilático depois da crise.
+> [!aviso] **[Fenitoína](#farmaco-fenitoina) não trata convulsão de abstinência.** Conduta: BZD (diazepam 10 mg EV ou midazolam 10 mg IM) e aumentar o BZD profilático depois da crise.
 
 | CIWA-Ar | Gravidade | Conduta |
 |---|---|---|

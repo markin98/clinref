@@ -52,14 +52,14 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 | Droga | Concentração | 1 ampola ou frasco = |
 |---|---|---|
 | [Haloperidol](#farmaco-haloperidol) | 5 mg/mL | 1 mL = 5 mg |
-| Prometazina | 25 mg/mL | 2 mL = 50 mg |
+| [Prometazina](#farmaco-prometazina) | 25 mg/mL | 2 mL = 50 mg |
 | [Diazepam](#farmaco-diazepam) | 5 mg/mL | 2 mL = 10 mg |
-| Fenitoína | 50 mg/mL | 5 mL = 250 mg |
-| Fenobarbital | 100 mg/mL | 2 mL = 200 mg |
+| [Fenitoína](#farmaco-fenitoina) | 50 mg/mL | 5 mL = 250 mg |
+| [Fenobarbital](#farmaco-fenobarbital) | 100 mg/mL | 2 mL = 200 mg |
 | Biperideno | 5 mg/mL | 1 mL = 5 mg |
-| Tiamina (B1) | 100 mg/mL | 1 mL = 100 mg |
-| Naloxona | 0,4 mg/mL | 1 mL = 0,4 mg |
-| Flumazenil | 0,1 mg/mL | 5 mL = 0,5 mg |
+| [Tiamina (B1)](#farmaco-tiamina) | 100 mg/mL | 1 mL = 100 mg |
+| [Naloxona](#farmaco-naloxona) | 0,4 mg/mL | 1 mL = 0,4 mg |
+| [Flumazenil](#farmaco-flumazenil) | 0,1 mg/mL | 5 mL = 0,5 mg |
 
 ## Eletrólitos, soluções e diversos
 

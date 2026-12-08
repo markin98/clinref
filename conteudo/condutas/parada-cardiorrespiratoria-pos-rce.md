@@ -26,7 +26,7 @@ atualizado: 2026-12-07
 | Vasopressor adjuvante | Vasopressina 0,03 U/min (20 U/mL, ampola de 1 mL) |
 | FV/TV recorrente pós-RCE | Amiodarona em infusão (50 mg/mL, ampola de 3 mL = 150 mg): 900 mg/24 h — 1 mg/min por 6 h, depois 0,5 mg/min |
 | SCA como causa (IAM com supra) | AAS 300 mg VO/SNG + clopidogrel 300–600 mg + heparina se indicada |
-| Convulsão pós-RCE | 1ª linha: midazolam {peso:0.1-0.2:mg:1} IV (5 mg/mL, ampola de 3 mL = 15 mg) → 2ª linha: fenitoína {peso:15-20:mg:0} IV (50 mg/mL, ampola de 5 mL = 250 mg) |
+| Convulsão pós-RCE | 1ª linha: midazolam {peso:0.1-0.2:mg:1} IV (5 mg/mL, ampola de 3 mL = 15 mg) → 2ª linha: [fenitoína](#farmaco-fenitoina) {peso:15-20:mg:0} IV (50 mg/mL, ampola de 5 mL = 250 mg) |
 
 ## Investigação da causa da PCR
 

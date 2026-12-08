@@ -25,7 +25,7 @@ atualizado: 2026-12-07
 | Medicação | Dose | Melhor para | Atenção |
 |---|---|---|---|
 | Haloperidol | IM 5 mg (amp 5 mg/mL) · VO 25–50 gotas (2 mg/mL) | Agitação psicótica | Distonia; repetir em 30–60 min. Não fazer EV |
-| Prometazina | IM 25–50 mg (amp 50 mg/2 mL) · VO 25–50 mg | Sedação; prevenir distonia | Anticolinérgico, hipotensão |
+| [Prometazina](#farmaco-prometazina) | IM 25–50 mg (amp 50 mg/2 mL) · VO 25–50 mg | Sedação; prevenir distonia | Anticolinérgico, hipotensão |
 | Midazolam | IM 7,5–15 mg (amp 15 mg/3 mL) | Intoxicação por estimulante | **Depressão respiratória:** oximetria obrigatória; risco alto em etilista |
 | Olanzapina | IM 10 mg | Mania e psicose | **Nunca com BZD parenteral** |
 | Clorpromazina | VO 25–50 gotas (40 mg/mL) | Agitação | Hipotensão; baixa o limiar convulsivo |
@@ -39,7 +39,7 @@ atualizado: 2026-12-07
 | HF oral | Haloperidol 25–50 gotas + prometazina 25–50 mg VO — ou haloperidol + [clonazepam](#farmaco-clonazepam) 10–20 gotas no lugar da prometazina | Mesma indicação, se aceitar | Preferir sempre que possível. Reavaliar em 30–60 min; repetir uma vez se necessário |
 | Haloperidol + midazolam | Haloperidol 5 mg IM + midazolam 7,5–15 mg IM | Agitação intensa | Maior risco respiratório; sinais vitais a cada 15 min |
 
-> [!aviso] **Flumazenil não é o plano.** Na depressão respiratória por midazolam a conduta é suporte ventilatório: o flumazenil pode precipitar convulsão refratária em usuário crônico de BZD. O antídoto de verdade é a bolsa-válvula-máscara.
+> [!aviso] **[Flumazenil](#farmaco-flumazenil) não é o plano.** Na depressão respiratória por midazolam a conduta é suporte ventilatório: o flumazenil pode precipitar convulsão refratária em usuário crônico de BZD. O antídoto de verdade é a bolsa-válvula-máscara.
 
 ## Situações que mudam a escolha
 
