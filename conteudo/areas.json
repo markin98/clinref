@@ -15,12 +15,7 @@
   "id": "resp",
   "nome": "Respiratório e via aérea",
   "icone": "lungs",
-  "pendentes": [
-   [
-    "Respiratório (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#res"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "neuro",
@@ -62,12 +57,7 @@
   "id": "gi",
   "nome": "Gastro, hepato e cirurgia",
   "icone": "stom",
-  "pendentes": [
-   [
-    "Gastro, hepato e cirurgia (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#gas"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "renal",

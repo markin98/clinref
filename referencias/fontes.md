@@ -123,6 +123,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | ms-dengue | Ministério da Saúde — Manejo Clínico da Dengue | vigente | vigente | — |
 | ancp-paliativos | Academia Nacional de Cuidados Paliativos (ANCP) — controle de sintomas e sedação paliativa | vigente | vigente | — |
 | wells-tvp | Wells et al. — Evaluation of D-Dimer in the Diagnosis of Suspected Deep-Vein Thrombosis (Wells TVP modificado), NEJM | 2003 | vigente | https://doi.org/10.1056/NEJMoa023153 |
+| fda-enoxaparina | Lovenox (enoxaparin sodium) injection — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de6fb917-a94a-41ea-9d7d-937d4080ffcd |
 | wells-tep | Wells et al. — Derivation of a simple clinical model to categorize patients probability of pulmonary embolism, Thromb Haemost | 2000 | vigente | https://doi.org/10.1055/s-0037-1613830 |
 | has-bled | Pisters et al. — A Novel User-Friendly Score (HAS-BLED) to Assess 1-Year Risk of Major Bleeding, Chest | 2010 | vigente | https://doi.org/10.1378/chest.10-0134 |
 | incor-norepinefrina | InCor-HCFMUSP — Alerta de Farmacovigilância nº 1: norepinefrina ampola, concentração de uso (hemitartarato 2 mg/mL = 1 mg/mL de base) | 2020 | vigente | https://www.incor.usp.br/onadocs/SFARM/SFARM-AFV-001-V00.pdf |
