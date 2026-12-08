@@ -18,4 +18,4 @@ Use na abordagem de encefalopatia hepática, com lactulose por via oral ou retal
 | Retal | Lactulose 130mL+370mL glicerina |
 
 ## Em outras condutas
-[Ascite, PBE e sindrome hepatorrenal](#tema-ascite-pbe-shr)
+[Ascite, PBE e síndrome hepatorrenal](#tema-ascite-pbe-shr)

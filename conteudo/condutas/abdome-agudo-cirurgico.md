@@ -19,10 +19,6 @@ Use diante de suspeita de abdome agudo com possível necessidade de avaliação 
 | Apendicite (abscesso) | Drenagem + ATB + colonoscopia em 4–6 semanas ± apendicectomia tardia |
 | Diverticulite (abscesso ≥4cm) | Drenagem + cirurgia eletiva |
 
-## Conduta inicial
-
-Os quadros e a necessidade de intervencao estao resumidos abaixo.
-
 ## Antibioticoterapia por quadro
 
 | Quadro | Esquema | Duração |

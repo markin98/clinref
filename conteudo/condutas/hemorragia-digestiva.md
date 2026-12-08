@@ -24,9 +24,9 @@ Use na abordagem inicial de hemorragia digestiva, distinguindo sangramento varic
 
 **Tratamento definitivo (varizes):** EDA com escleroterapia ou ligadura elástica — a farmacoterapia (Terlipressina/Octreotide, ou Somatostatina como alternativa) é ponte até o procedimento.
 
-## Profilaxia de novo sangramento
+## Profilaxia de sangramento (varizes que ainda não sangraram)
 
 Varizes sem sangramento: profilaxia se calibre médio/grande, Child B/C, ou pontos avermelhados — Carvedilol 3,125–6,25mg 12/12h (máx 6,25) ou Propranolol 20mg 12/12h (betabloqueadores), ou ligadura elástica.
 
 ## Em outras condutas
-[Ascite, PBE e sindrome hepatorrenal](#tema-ascite-pbe-shr) | [Antimicrobianos EV](#tema-antimicrobianos-ev)
+[Ascite, PBE e síndrome hepatorrenal](#tema-ascite-pbe-shr) | [Antimicrobianos EV](#tema-antimicrobianos-ev)

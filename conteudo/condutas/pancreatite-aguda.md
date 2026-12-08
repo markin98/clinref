@@ -35,4 +35,4 @@ Use na avaliação e no cuidado inicial de pancreatite aguda.
 > [!aviso] O marcador mais útil nas primeiras 48h é a **ureia em ascensão** — sinaliza reposição insuficiente e prediz mortalidade melhor que os escores clássicos. **O valor da lipase não indica gravidade**: não repetir para acompanhar.
 
 ## Em outras condutas
-[Abdome agudo cirurgico](#tema-abdome-agudo-cirurgico) | [Antimicrobianos EV](#tema-antimicrobianos-ev)
+[Abdome agudo cirúrgico](#tema-abdome-agudo-cirurgico) | [Antimicrobianos EV](#tema-antimicrobianos-ev)

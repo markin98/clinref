@@ -37,9 +37,9 @@ Preparo da nitroglicerina e da dobutamina: [Aminas vasoativas](#tema-aminas-vaso
 
 ## Edema agudo de pulmão
 
-Na congestão pulmonar aguda, iniciar precocemente ventilação não invasiva (CPAP ou BiPAP) se não houver contraindicação; o guia de Plantão a aponta como medida que reduz intubação e mortalidade. O perfil hemodinâmico orienta o diurético e o vasodilatador; consulte [Aminas vasoativas](#tema-aminas-vasoativas) para preparo de nitroglicerina e dobutamina.
+Na congestão pulmonar aguda, iniciar precocemente ventilação não invasiva (CPAP ou BiPAP) se não houver contraindicação: reduz intubação e mortalidade. O perfil hemodinâmico orienta o diurético e o vasodilatador; consulte [Aminas vasoativas](#tema-aminas-vasoativas) para preparo de nitroglicerina e dobutamina.
 
-**Não usar morfina de rotina** no edema agudo de pulmão. O guia antigo recomenda reservá-la para dor ou ansiedade significativa, com cautela.
+**Não usar morfina de rotina** no edema agudo de pulmão: o uso rotineiro se associou a mais intubação e mortalidade (registro ADHERE). Reservar para dor ou ansiedade significativa, com cautela: morfina 10 mg/mL, 1 ampola + 9 mL de água destilada (1 mg/mL), 3–5 mL EV lento a cada 5–30 min.
 
 ## Em outras condutas
 

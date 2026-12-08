@@ -24,4 +24,4 @@ Use para decidir se há indicação de profilaxia farmacológica de úlcera de e
 | Nutrição enteral | Dieta enteral em curso reduz o risco e, em paciente sem outro fator, pode dispensar a profilaxia farmacológica |
 
 ## Em outras condutas
-[Ventilacao mecanica inicial](#tema-ventilacao-mecanica-inicial)
+[Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial)

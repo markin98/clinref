@@ -8,7 +8,7 @@ status: migrado
 atualizado: 2026-12-07
 ---
 
-Use como referencia inicial para os quadros descritos; priorize hidratação nos quadros diarreicos e cólera.
+Use como referência inicial para os quadros descritos; priorize hidratação nos quadros diarreicos e cólera.
 
 ## Conduta
 
@@ -21,4 +21,4 @@ Use como referencia inicial para os quadros descritos; priorize hidratação nos
 | Rabdomiólise | Hidratação vigorosa; se CPK>5000 e pH<7,5/HCO3<30: Bicarbonato 8,4% 150mL+SG5% 850mL, 200mL/h (alvo diurese 200mL/h) |
 
 ## Em outras condutas
-[Encefalopatia hepatica](#tema-encefalopatia-hepatica)
+[Encefalopatia hepática](#tema-encefalopatia-hepatica)

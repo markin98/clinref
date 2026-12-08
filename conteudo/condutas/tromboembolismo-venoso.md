@@ -3,7 +3,7 @@ titulo: TVP e TEP
 area: resp
 ordem: 2
 tags: TVP TEP anticoagulação embolia pulmonar
-fontes: Guia de Plantão ClinRef (seção migrada)
+fontes: Guia de Plantão ClinRef (seção migrada) · fda-enoxaparina
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -12,7 +12,7 @@ Use diante de suspeita de trombose venosa profunda (TVP) ou tromboembolismo pulm
 
 ## Conduta
 
-Calcule a probabilidade pre-teste com [Wells para TVP](#ferramenta-wells-tvp) ou [Wells para TEP](#ferramenta-wells-tep), conforme a apresentacao.
+Calcule a probabilidade pré-teste com [Wells para TVP](#ferramenta-wells-tvp) ou [Wells para TEP](#ferramenta-wells-tep), conforme a apresentação.
 
 > [!nota] **Suspeita clínica:** iniciar anticoagulação terapêutica empírica + solicitar Doppler venoso para confirmação — não atrasar a anticoagulação aguardando o exame se a suspeita for alta.
 
@@ -33,14 +33,16 @@ Duração mínima 3 meses (provocado) — considerar indefinida se não provocad
 
 PTTa 6/6h, alvo 1,5–2,5x controle.
 
-### Enoxaparina — referência rápida (todos os contextos)
+### Enoxaparina
 
 | Contexto | Dose |
 |---|---|
-| Profilático | 1mg/kg SC 1x/dia (MID) — ou dose fixa 40mg SC 1x/dia (padrão em peso médio, ex: profilaxia pós-AVE) |
-| Terapêutico (TVP/TEP, SCA) | 1mg/kg SC 12/12h (BID) — em TVP/TEP, alternativa: 1,5mg/kg SC 1x/dia |
-| Terapêutico, >75 anos | 0,75mg/kg SC 12/12h |
-| DRC / ClCr<30 | 1mg/kg SC 1x/dia (mesma dose do profilático, independente do contexto) |
+| Profilaxia (clínico internado, cirurgia abdominal) | **40 mg SC 1x/dia — dose fixa, não por peso** |
+| Profilaxia com ClCr < 30 mL/min | 30 mg SC 1x/dia |
+| Tratamento de TVP/TEP | {peso:1:mg:0} SC 12/12h — ou {peso:1.5:mg:0} SC 1x/dia |
+| Tratamento com ClCr < 30 mL/min | {peso:1:mg:0} SC 1x/dia |
+
+Na TVP/TEP a idade não muda a dose. A redução para 0,75 mg/kg em ≥ 75 anos é do IAM com supra: ver [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 
 ## Em outras condutas
-[Wells TVP](#ferramenta-wells-tvp) | [Wells TEP](#ferramenta-wells-tep) | [Insuficiencia cardiaca descompensada](#tema-insuficiencia-cardiaca-descompensada)
+[Wells TVP](#ferramenta-wells-tvp) | [Wells TEP](#ferramenta-wells-tep) | [Insuficiência cardíaca descompensada](#tema-insuficiencia-cardiaca-descompensada)

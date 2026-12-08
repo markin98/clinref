@@ -8,7 +8,7 @@ status: migrado
 atualizado: 2026-12-07
 ---
 
-Use como referência rápida diante de achados sugestivos das sindromes toracicas listadas.
+Use como referência rápida diante de achados sugestivos das síndromes torácicas listadas.
 
 ## Reconhecer
 
@@ -20,7 +20,7 @@ Use como referência rápida diante de achados sugestivos das sindromes toracica
 
 ## Conduta
 
-Na suspeita de sindrome da veia cava superior, elevar a cabeceira. A furosemida tem beneficio controverso.
+Na suspeita de síndrome da veia cava superior, elevar a cabeceira. A furosemida tem benefício controverso.
 
 ## Em outras condutas
 [Pneumonia comunitaria](#tema-pneumonia-comunitaria)

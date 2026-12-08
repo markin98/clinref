@@ -28,4 +28,4 @@ Use na avaliação inicial de adulto com suspeita de pneumonia adquirida na comu
 > [!nota] Derrame parapneumônico complicado: pH<7,2, LDH>1000, glicose<40-60, pus/bactérias → drenagem em selo d'água.
 
 ## Em outras condutas
-[Antimicrobianos EV](#tema-antimicrobianos-ev) | [Ventilacao mecanica inicial](#tema-ventilacao-mecanica-inicial)
+[Antimicrobianos EV](#tema-antimicrobianos-ev) | [Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial)

@@ -25,4 +25,4 @@ Use na crise de asma ou exacerbação de DPOC para iniciar o tratamento e reaval
 DPOC manutenção: Salmeterol+Fluticasona (Seretide) 25/50mcg 2 jatos 12/12h + Tiotrópio (Spiriva) 2,5mcg 2 jatos/manhã. O₂ domiciliar se PaO₂≤55mmHg ou Sat≤88%, ou PaO₂ 56–59 + policitemia/cor pulmonale.
 
 ## Em outras condutas
-[Ventilacao mecanica inicial](#tema-ventilacao-mecanica-inicial) | [Intubacao em sequencia rapida](#tema-intubacao-sequencia-rapida)
+[Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial) | [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida) | [Edema agudo de pulmão (IC descompensada)](#tema-insuficiencia-cardiaca-descompensada)
