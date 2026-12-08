@@ -12,7 +12,7 @@ Use esta conduta para os esquemas do guia de Plantão em acidose metabólica, in
 
 ## Reconhecer gravidade e tratar
 
-Na acidose grave (pH ≤7,2, HCO3 <10), o guia indica bicarbonato 8,4% 150 mL + SG 5% 850 mL, administrar 1–2 mL/kg lentamente.
+Na acidose grave (pH ≤7,2, HCO3 <10), o guia indica [bicarbonato](#farmaco-bicarbonato-sodio) 8,4% 150 mL + SG 5% 850 mL, administrar 1–2 mL/kg lentamente.
 
 Na IRA, o esquema de manutenção volêmica é SF 0,9% 30 mL/kg/dia; ajustar conforme volemia, débito urinário e resposta, evitando sobrecarga em paciente oligúrico.
 

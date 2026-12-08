@@ -55,6 +55,7 @@ nunca um arquivo novo.
 | Aripiprazol | psicofarmaco | Atípico (agonista parcial) | — | [aripiprazol.md](aripiprazol.md) |
 | Atomoxetina | psicofarmaco | Não estimulante | — | [atomoxetina.md](atomoxetina.md) |
 | Atropina | emergencia | Anticolinérgico | — | [atropina.md](atropina.md) |
+| Bicarbonato de sódio 8,4% | emergencia | Alcalinizante | — | [bicarbonato-sodio.md](bicarbonato-sodio.md) |
 | Bromazepam | psicofarmaco | BZD | — | [bromazepam.md](bromazepam.md) |
 | Buprenorfina | psicofarmaco | Agonista parcial µ | — | [buprenorfina.md](buprenorfina.md) |
 | Bupropiona | psicofarmaco | IRDN | — | [bupropiona.md](bupropiona.md) |
@@ -64,6 +65,8 @@ nunca um arquivo novo.
 | Clomipramina | psicofarmaco | Tricíclico | — | [clomipramina.md](clomipramina.md) |
 | Clonazepam | psicofarmaco | BZD | — | [clonazepam.md](clonazepam.md) |
 | Clonidina | cronico | Agonista α2 | — | [clonidina.md](clonidina.md) |
+| Cloreto de potássio (KCl) | emergencia | Repositor de potássio | — | [cloreto-potassio.md](cloreto-potassio.md) |
+| Cloreto de sódio hipertônico | emergencia | Salina hipertônica | — | [cloreto-sodio-hipertonico.md](cloreto-sodio-hipertonico.md) |
 | Clorpromazina | psicofarmaco | Típico | — | [clorpromazina.md](clorpromazina.md) |
 | Clozapina | psicofarmaco | Atípico | — | [clozapina.md](clozapina.md) |
 | Desvenlafaxina | psicofarmaco | IRSN | — | [desvenlafaxina.md](desvenlafaxina.md) |
@@ -82,6 +85,8 @@ nunca um arquivo novo.
 | Fluvoxamina | psicofarmaco | ISRS | — | [fluvoxamina.md](fluvoxamina.md) |
 | Furosemida EV | emergencia | Diurético de alça | — | [furosemida.md](furosemida.md) |
 | Gabapentina | cronico | Gabapentinoide | — | [gabapentina.md](gabapentina.md) |
+| Glicose 50% | emergencia | Glicose hipertônica | — | [glicose-50.md](glicose-50.md) |
+| Gluconato de cálcio 10% | emergencia | Sal de cálcio | — | [gluconato-calcio.md](gluconato-calcio.md) |
 | Haloperidol | psicofarmaco | Típico | — | [haloperidol.md](haloperidol.md) |
 | Hidralazina EV | emergencia | Vasodilatador | — | [hidralazina.md](hidralazina.md) |
 | Imipramina | psicofarmaco | Tricíclico | — | [imipramina.md](imipramina.md) |
@@ -113,6 +118,7 @@ nunca um arquivo novo.
 | Risperidona | psicofarmaco | Atípico | — | [risperidona.md](risperidona.md) |
 | Rocurônio | emergencia | Bloqueador neuromuscular | — | [rocuronio.md](rocuronio.md) |
 | Sertralina | psicofarmaco | ISRS | — | [sertralina.md](sertralina.md) |
+| Sulfato de magnésio | emergencia | Sal de magnésio | — | [sulfato-magnesio.md](sulfato-magnesio.md) |
 | Tiamina (vitamina B1) | emergencia | Vitamina | — | [tiamina.md](tiamina.md) |
 | Topiramato | psicofarmaco | Anticonvulsivante | — | [topiramato.md](topiramato.md) |
 | Trazodona | psicofarmaco | SARI | — | [trazodona.md](trazodona.md) |

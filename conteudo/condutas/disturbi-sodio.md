@@ -3,7 +3,7 @@ titulo: Distúrbios do sódio
 area: renal
 ordem: 2
 tags: hiponatremia hipernatremia eletrólitos
-fontes: guia-plantao
+fontes: guia-plantao, ese-hiponatremia
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -12,11 +12,12 @@ Use esta conduta para apoiar o manejo inicial dos distúrbios de sódio, com ate
 
 ## Escolha a conduta pelo quadro
 
-| Situação | Esquema do guia |
+| Situação | Esquema |
 |---|---|
 | Hiponatremia crônica assintomática (120–129) | Considerar furosemida 40 mg (ampola de 2 mL = 20 mg) 2 vezes ao dia se não houver hipovolemia |
-| Hiponatremia aguda sintomática | NaCl 3% (30 ampolas de NaCl 10% em 700 mL de ABD, ou 75 mL de NaCl 20% em 425 mL de ABD) EV em BIC; correção máxima de 10 mEq/24 h |
-| Protocolo alternativo em bolus | NaCl 10% 100 mL + SF 0,9% 400 mL; infundir 100 mL em 60 min e reavaliar Na sérico antes de repetir |
+| Hiponatremia com sintomas graves (vômito, convulsão, rebaixamento) | [NaCl 3%](#farmaco-cloreto-sodio-hipertonico) 150 mL EV em 20 min; dosar Na e repetir 150 mL em 20 min — até 3 vezes, até subir 5 mmol/L; então parar a salina (ESE) |
+| Hiponatremia com sintomas moderadamente graves (náusea, confusão, cefaleia) | NaCl 3% 150 mL EV em 20 min, uma vez; alvo de +5 mmol/L em 24 h (ESE) |
+| Preparo do NaCl 3% | 75 mL de NaCl 20% + 425 mL de água destilada (ou 30 ampolas de NaCl 10% em 700 mL de AD) |
 | Hipernatremia | Água filtrada por SNE 200 mL a cada 6 h, ou NaCl 0,45%, ou SGI 5% a 60 mL/h; correção máxima de 10 mEq/L em 24 h |
 
 ## Monitorização e segurança da correção
@@ -27,7 +28,7 @@ O limite de 8–10 mEq/L em 24 h é de segurança. Corrigir hiponatremia crônic
 
 Use limite mais rígido (máximo 8 mEq/24 h) se Na <105, etilismo, desnutrição, hepatopatia ou hipocalemia. Durante correção ativa, dosar sódio a cada 2–4 h.
 
-Se o limite for ultrapassado, interromper a solução hipertônica e rebaixar o sódio com SG 5% e, se necessário, desmopressina 2 mcg EV; o resgate nas primeiras horas ainda pode evitar a lesão.
+Teto da ESE: no máximo 10 mmol/L nas primeiras 24 h e 8 mmol/L a cada 24 h seguintes, até 130 mmol/L. Se passar, parar o tratamento ativo e discutir com especialista água livre (SG 5%) 10 mL/kg em 1 h e desmopressina 2 mcg EV (não repetir antes de 8 h); o resgate nas primeiras horas ainda pode evitar a lesão.
 
 A correção rápida demais da hipernatremia pode causar edema cerebral.
 

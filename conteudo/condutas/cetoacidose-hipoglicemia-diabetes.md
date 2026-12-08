@@ -20,7 +20,7 @@ Use esta conduta para os esquemas de glicemia e diabetes descritos no guia de Pl
 
 ## Hipoglicemia e controle glicêmico na UTI
 
-- **Hipoglicemia (<60–70 mg/dL):** glicose 50%, 4 ampolas EV.
+- **Hipoglicemia (<60–70 mg/dL):** [glicose 50%](#farmaco-glicose-50), 4 ampolas EV.
 - **Infusão de insulina na UTI:** iniciar após 2 glicemias >180. Diluir 100 UI em 100 mL de SF 0,9%; início: >180 → 2 mL/h; >220 → 4 mL/h. Se glicemia <60, desligar a bomba e administrar 40 mL de SG 50%.
 
 ## Insulinoterapia no diabetes

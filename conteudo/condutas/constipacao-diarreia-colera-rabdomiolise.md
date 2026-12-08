@@ -26,7 +26,7 @@ Hidratação agressiva (esquema A–D) — prioridade absoluta. ATB adjuvante (r
 
 ## Rabdomiólise
 
-Hidratação vigorosa; se CPK>5000 e pH<7,5/HCO3<30: Bicarbonato 8,4% 150mL+SG5% 850mL, 200mL/h (alvo diurese 200mL/h).
+Hidratação vigorosa; se CPK>5000 e pH<7,5/HCO3<30: [Bicarbonato](#farmaco-bicarbonato-sodio) 8,4% 150mL+SG5% 850mL, 200mL/h (alvo diurese 200mL/h).
 
 ## Em outras condutas
 [Encefalopatia hepática](#tema-encefalopatia-hepatica)
