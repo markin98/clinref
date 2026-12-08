@@ -39,4 +39,4 @@ Use para orientar a constatação do óbito e o preenchimento da declaração co
 - Paciente em cuidados paliativos com morte esperada: a declaração é do médico assistente e a causa básica é a doença de base
 ## Em outras condutas
 
-[Cuidados paliativos no Guia de Plantão](../guias/plantao/guia_bolso_plantao.html#pal)
+[Sedação paliativa e últimos dias de vida](#tema-sedacao-paliativa-fim-de-vida)

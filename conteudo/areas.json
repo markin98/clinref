@@ -64,11 +64,6 @@
   "id": "pal",
   "nome": "Dor, paliativos e diversos",
   "icone": "leaf",
-  "pendentes": [
-   [
-    "Cuidados paliativos (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#pal"
-   ]
-  ]
+  "pendentes": []
  }
 ]
