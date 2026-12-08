@@ -3,7 +3,7 @@ titulo: Agitação aguda
 area: psiq
 ordem: 6
 tags: contenção química HF haldol fenergan midazolam olanzapina contenção mecânica
-fontes: Guia de psiquiatria ClinRef · ABP — Emergências psiquiátricas · guia-plantao
+fontes: Guia de psiquiatria ClinRef · ABP — Emergências psiquiátricas · abp-agitacao-2019 · guia-plantao
 status: revisado
 atualizado: 2026-12-07
 ---

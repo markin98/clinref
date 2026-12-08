@@ -54,6 +54,8 @@ jobs:
         run: node testes/ferramentas.js
       - name: Testar referências
         run: node testes/referencias.js
+      - name: Testar acesso rápido
+        run: node testes/acesso-rapido.js
 
   publicar:
     if: github.event_name != 'pull_request'

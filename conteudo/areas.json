@@ -15,12 +15,7 @@
   "id": "resp",
   "nome": "Respiratório e via aérea",
   "icone": "lungs",
-  "pendentes": [
-   [
-    "Respiratório (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#res"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "neuro",
@@ -57,33 +52,19 @@
   "id": "gi",
   "nome": "Gastro, hepato e cirurgia",
   "icone": "stom",
-  "pendentes": [
-   [
-    "Gastro, hepato e cirurgia (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#gas"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "renal",
   "nome": "Renal, metabólico e endócrino",
   "icone": "drop",
-  "pendentes": [
-   [
-    "Renal, metabólico e endócrino (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#ren"
-   ]
-  ]
+  "pendentes": []
  },
  {
   "id": "pal",
   "nome": "Dor, paliativos e diversos",
   "icone": "leaf",
   "pendentes": [
-   [
-    "Dor, alergia e diversos (plantão)",
-    "../guias/plantao/guia_bolso_plantao.html#div"
-   ],
    [
     "Cuidados paliativos (plantão)",
     "../guias/plantao/guia_bolso_plantao.html#pal"

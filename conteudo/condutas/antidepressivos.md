@@ -3,7 +3,7 @@ titulo: Antidepressivos
 area: psiq
 ordem: 1
 tags: escolha por perfil
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · fda-desvenlafaxina · fda-trazodona · fda-amitriptilina · fda-imipramina
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -32,7 +32,7 @@ Mecanismo: bloqueio de SERT e NET. O componente noradrenérgico é o que trata *
 | Fármaco | Faixa | Quando é a melhor escolha | Cuidados |
 |---|---|---|---|
 | **Venlafaxina** | 75–225mg/dia | Depressão refratária, TAG, dor neuropática. Ação noradrenérgica só **a partir de 150mg** — abaixo disso comporta-se como ISRS | **Eleva PA** em dose alta — medir a cada consulta. Descontinuação difícil |
-| **Desvenlafaxina** | 50–100mg/dia | Metabólito ativo da venlafaxina; menos interação e sem necessidade de titulação | Mesmo cuidado com PA |
+| **Desvenlafaxina** | 50mg/dia | Metabólito ativo da venlafaxina; menos interação e sem necessidade de titulação | Mesmo cuidado com PA |
 | **Duloxetina** | 30–120mg/dia | **Depressão com dor crônica**, fibromialgia, neuropatia diabética — dual desde doses baixas | Náusea inicial; evitar em hepatopatia e etilismo ativo |
 
 ## Atípicos — mecanismos distintos, um a um
@@ -41,7 +41,7 @@ Mecanismo: bloqueio de SERT e NET. O componente noradrenérgico é o que trata *
 |---|---|---|---|
 | **Mirtazapina** | **NaSSA** — antagonista α₂ + 5HT2/5HT3, agonista H1 | 15–45mg à noite | **Insônia + baixo peso + náusea**. Sem disfunção sexual. Sedação e apetite são **maiores em doses baixas** |
 | **Bupropiona** | **IRDN** — inibe recaptação de dopamina e noradrenalina; sem ação serotoninérgica | 150–300mg/dia (XR) | **Fadiga, apatia, disfunção sexual** e tabagismo. **Contraindicada** em risco convulsivo, abstinência alcoólica e transtorno alimentar |
-| **Trazodona** | **SARI** — antagonista 5HT2A com inibição fraca de recaptação; forte bloqueio H1 e α₁ | 50–100mg (sono) · 300–600mg (antidepressiva) | **Insônia**, como alternativa ao benzodiazepínico — uso principal hoje. Hipotensão postural; **priapismo** é urgência |
+| **Trazodona** | **SARI** — antagonista 5HT2A com inibição fraca de recaptação; forte bloqueio H1 e α₁ | 50–100mg (sono) · 300–400mg (antidepressiva; internado até 600) | **Insônia**, como alternativa ao benzodiazepínico — uso principal hoje. Hipotensão postural; **priapismo** é urgência |
 | **Vortioxetina** | **Multimodal** — inibe SERT e modula vários receptores 5HT | 5–20mg/dia | Queixa **cognitiva** proeminente na depressão; baixa disfunção sexual |
 | **Agomelatina** | **Melatoninérgico** — agonista MT1/MT2 + antagonista 5HT2C | 25–50mg à noite | Depressão com **ritmo circadiano desorganizado**; sem disfunção sexual nem ganho de peso. **Monitorar transaminases** |
 
@@ -53,7 +53,7 @@ Mecanismo dual (SERT + NET) somado a bloqueio H1, muscarínico e α₁ — daí 
 
 | Fármaco | Faixa | Melhor escolha quando | Cuidados |
 |---|---|---|---|
-| **Amitriptilina** | 25–150mg à noite | Dor neuropática, enxaqueca, insônia — em **dose baixa** | A mais anticolinérgica e sedativa da classe; ganho de peso |
+| **Amitriptilina** | Dor 25–75mg à noite · depressão 75–150mg/dia | Dor neuropática, enxaqueca, insônia — em **dose baixa** | A mais anticolinérgica e sedativa da classe; ganho de peso |
 | **Nortriptilina** | 25–150mg/dia | Quando se quer tricíclico com **menos anticolinérgico e menos hipotensão** — preferida no idoso, se for inevitável usar ADT | Permite dosagem sérica |
 | **Clomipramina** | 75–250mg/dia | **TOC refratário** — o tricíclico mais serotoninérgico | Anticolinérgico proeminente, convulsão em dose alta, disfunção sexual |
 | **Imipramina** | 75–200mg/dia | Pânico, enurese | Ansiedade paradoxal inicial — começar baixo |

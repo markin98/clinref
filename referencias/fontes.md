@@ -123,6 +123,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | ms-dengue | Ministério da Saúde — Manejo Clínico da Dengue | vigente | vigente | — |
 | ancp-paliativos | Academia Nacional de Cuidados Paliativos (ANCP) — controle de sintomas e sedação paliativa | vigente | vigente | — |
 | wells-tvp | Wells et al. — Evaluation of D-Dimer in the Diagnosis of Suspected Deep-Vein Thrombosis (Wells TVP modificado), NEJM | 2003 | vigente | https://doi.org/10.1056/NEJMoa023153 |
+| fda-enoxaparina | Lovenox (enoxaparin sodium) injection — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de6fb917-a94a-41ea-9d7d-937d4080ffcd |
 | wells-tep | Wells et al. — Derivation of a simple clinical model to categorize patients probability of pulmonary embolism, Thromb Haemost | 2000 | vigente | https://doi.org/10.1055/s-0037-1613830 |
 | has-bled | Pisters et al. — A Novel User-Friendly Score (HAS-BLED) to Assess 1-Year Risk of Major Bleeding, Chest | 2010 | vigente | https://doi.org/10.1378/chest.10-0134 |
 | incor-norepinefrina | InCor-HCFMUSP — Alerta de Farmacovigilância nº 1: norepinefrina ampola, concentração de uso (hemitartarato 2 mg/mL = 1 mg/mL de base) | 2020 | vigente | https://www.incor.usp.br/onadocs/SFARM/SFARM-AFV-001-V00.pdf |
@@ -130,6 +131,18 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | esc-endocardite | ESC — Guidelines for the management of endocarditis | 2023 | vigente | https://academic.oup.com/eurheartj/article/44/39/3948/7243107 |
 | diretrizes-ic | Diretrizes de insuficiência cardíaca (SBC, AHA/ACC, ESC) — perfis clínico-hemodinâmicos de Stevenson; link: ESC 2021 | ESC 2021 | vigente | https://doi.org/10.1093/eurheartj/ehab368 |
 | diretrizes-sincope | Diretrizes de síncope (ESC, ACC/AHA) — estratificação de risco e critérios de internação; link: ESC 2018 | ESC 2018 | vigente | https://doi.org/10.1093/eurheartj/ehy037 |
+
+## Bulas e consensos abertos (conferência de dose)
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| abp-agitacao-2019 | Baldaçara et al. — Brazilian guidelines for the management of psychomotor agitation. Part 2. Pharmacological approach (ABP), Braz J Psychiatry | 2019 | vigente | https://doi.org/10.1590/1516-4446-2018-0177 |
+| fda-desvenlafaxina | Desvenlafaxine extended-release tablets — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bd203d2-477e-4d12-a875-cb8009f42410 |
+| fda-trazodona | Trazodone hydrochloride tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed3039d8-3d27-4b71-a4b0-812943c9457f |
+| fda-olanzapina | Olanzapine tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8626e68-088d-47ff-bf06-489a778815aa |
+| fda-clonazepam | Clonazepam tablets — prescribing information (DailyMed) | 2008 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acbce0e8-5098-4785-943b-8bdb5ff17fab |
+| fda-imipramina | Imipramine hydrochloride tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5f60cf1-6f14-40a3-a794-9d69b28088d8 |
+| fda-amitriptilina | Amitriptyline hydrochloride tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33807ee6-8443-4613-8bbe-d66f6010fc60 |
 
 ## Bases de dados / consulta viva
 
