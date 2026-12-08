@@ -39,3 +39,5 @@ atualizado: 2026-12-07
 Uso dos vasodilatadores: [Crise e emergência hipertensiva](#tema-crise-hipertensiva) e [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda) (dor que não cede com nitrato SL).
 
 > [!nota] **Difícil desmame de noradrenalina:** varrer o checklist de choque refratário (insuficiência adrenal, hipocalcemia, hipofosfatemia, acidose, hipovolemia) na conduta [Choque](#tema-choque).
+
+> [!info] **Calcular:** [Infusão contínua — dose e mL/h](#ferramenta-infusao).

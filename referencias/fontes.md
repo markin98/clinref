@@ -120,7 +120,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | formulas-uso-corrente | Cockcroft-Gault, CKD-EPI, peso predito, correção de sódio e cálcio, déficit hídrico | — | vigente | — |
 | bulas-anvisa | Bulas e rótulos ANVISA — apresentações e concentrações | vigente | conferir por fármaco — varia por fabricante/hospital | — |
 | febrasgo-ms-pre-eclampsia | FEBRASGO e Ministério da Saúde — pré-eclâmpsia e eclâmpsia | vigente | vigente | — |
-| ms-dengue | Ministério da Saúde — Manejo Clínico da Dengue | vigente | vigente | — |
+| ms-dengue | Ministério da Saúde — Dengue: diagnóstico e manejo clínico, adulto e criança, 6ª edição | 2024 | vigente | https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view |
 | ancp-paliativos | Academia Nacional de Cuidados Paliativos (ANCP) — controle de sintomas e sedação paliativa | vigente | vigente | — |
 | wells-tvp | Wells et al. — Evaluation of D-Dimer in the Diagnosis of Suspected Deep-Vein Thrombosis (Wells TVP modificado), NEJM | 2003 | vigente | https://doi.org/10.1056/NEJMoa023153 |
 | fda-enoxaparina | Lovenox (enoxaparin sodium) injection — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de6fb917-a94a-41ea-9d7d-937d4080ffcd |
@@ -189,6 +189,10 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | statpearls-osmolalidade | Serum Osmolality — StatPearls (NCBI Bookshelf) | consultada em 2026 | vigente | https://www.ncbi.nlm.nih.gov/books/NBK567764/ |
 | payne-calcio | Payne et al. — Interpretation of serum calcium in patients with abnormal serum proteins, BMJ | 1973 | vigente | https://doi.org/10.1136/bmj.4.5893.643 |
 | figge-anion-gap | Figge et al. — Anion gap and hypoalbuminemia, Crit Care Med | 1998 | vigente | https://doi.org/10.1097/00003246-199811000-00019 |
+| niddk-tfg | NIDDK — Glomerular filtration rate equations, adults (CKD-EPI 2021; Inker et al., NEJM 2021) | revisada em 2025 | vigente | https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults |
+| nkf-estagios-drc | National Kidney Foundation — Stages of chronic kidney disease (G1–G5) | consultada em 2026 | vigente | https://www.kidney.org/kidney-topics/stages-chronic-kidney-disease-ckd |
+| cockcroft-gault | Cockcroft e Gault — Prediction of creatinine clearance from serum creatinine, Nephron | 1976 | vigente | https://pubmed.ncbi.nlm.nih.gov/1244564/ |
+| statpearls-qt | QT Prolonging Drugs — StatPearls (NCBI Bookshelf) | consultada em 2026 | vigente | https://www.ncbi.nlm.nih.gov/books/NBK534864/ |
 
 ## Escalas
 

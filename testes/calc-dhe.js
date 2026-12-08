@@ -59,7 +59,7 @@ const CASOS = [
       for (const [k, v] of Object.entries(campos)) {
         const sel = `#v-det #k-${k}`;
         if (await page.locator(`#v-det select#k-${k}`).count()) await page.selectOption(sel, String(v));
-        else await page.fill(sel, String(v).replace('.', ','));
+        else await page.fill(sel, String(v));
       }
       const r = await res();
       const nome = `${id} ${JSON.stringify(campos)}`;

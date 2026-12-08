@@ -91,3 +91,5 @@ Sinais de instabilidade: rebaixamento de consciência, hipotensão, hipoperfusã
 1. **Atropina 1 mg** EV a cada 3–5 min (ampola de 0,5 mg/mL: 2 mL), **máx. 3 mg**.
 2. **BAV 2º grau Mobitz II ou BAV total:** a atropina não tem efeito — o marca-passo transcutâneo vem junto, não depois.
 3. Segunda linha: dopamina {peso:5-20:mcg/min:0} ou adrenalina 2–10 mcg/min em BIC; marca-passo transvenoso se refratário.
+
+> [!info] **Calcular:** [QT corrigido](#ferramenta-qtc) — Bazett e Fridericia.

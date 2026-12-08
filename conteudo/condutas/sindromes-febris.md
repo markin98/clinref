@@ -38,3 +38,5 @@ atualizado: 2026-12-07
 
 - **Marca:** hepatoesplenomegalia, pancitopenia.
 - **Tratamento:** antimonial pentavalente ou anfotericina B lipossomal.
+
+> [!info] **Calcular:** [Hidratação na dengue](#ferramenta-dengue) — volumes por grupo para o adulto.

@@ -342,7 +342,10 @@ function areaForTool(id,name='',group=''){
  if(id==='phq9'||id==='conversor'||group==='Checklists diagnósticos')return'psiq';
  if(/nihss/.test(norm(name))||id.includes('#ave'))return'neuro';
  if(/glasgow|escalas do crítico/.test(norm(name))||id.includes('#escalas'))return'emerg';
- if(/^(sodio|potassio|calcio-corrigido|bicarbonato|osmolaridade|anion-gap)$/.test(id))return'renal';
+ if(/^(sodio|potassio|calcio-corrigido|bicarbonato|osmolaridade|anion-gap|tfg)$/.test(id))return'renal';
+ if(id==='dengue')return'infecto';
+ if(/^(infusao|qtc|pam)$/.test(id))return'cardio';
+ if(id==='gotejamento')return'emerg';
 }
 const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',ED:'Eletrólitos e diversos'};
 const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
@@ -385,7 +388,12 @@ const TOOLS=[
  ['bicarbonato','Bicarbonato — déficit','Reposição parcial e reavaliação'],
  ['osmolaridade','Osmolaridade sérica','Calculada, efetiva e gap osmolar'],
  ['anion-gap','Ânion gap','Com correção pela albumina'],
- ['@../arquivo/plantao/guia_bolso_plantao.html#calc','Calculadoras do plantão','Dengue, TFG, infusões, gotejamento e QTc — no guia anterior']
+ ['dengue','Dengue — hidratação do adulto','Grupos A a D, Ministério da Saúde 2024'],
+ ['tfg','TFG — CKD-EPI 2021 e Cockcroft-Gault','Com categoria G1–G5'],
+ ['infusao','Infusão contínua — dose e mL/h','mcg/kg/min ⇄ mL/h'],
+ ['gotejamento','Gotejamento','mL/h e gotas/min'],
+ ['qtc','QT corrigido','Bazett e Fridericia'],
+ ['pam','Pressão arterial média','PAS e PAD']
 ]]];
 
 /* ---------- ESTADO ---------- */
@@ -632,6 +640,42 @@ osmolaridade:calcular({t:'Osmolaridade sérica',intro:'Osmolaridade calculada, e
  depois:`<div class="cl info">AG = Na − (Cl + HCO₃). Corrigido = AG + 2,5 × (4 − albumina em g/dL). A faixa normal depende do laboratório.</div><a class="go" href="#tema-leitura-gasometria-anion-gap">Gasometria e ânion gap${I.chev}</a>`,
  fonte:lnk('Figge et al., 1998','https://doi.org/10.1097/00003246-199811000-00019')+'.'}),
 
+dengue:calcular({t:'Dengue — hidratação do adulto',intro:'Volumes por grupo de risco para o adulto, pelo manual do Ministério da Saúde.',
+ campos:[['peso','Peso (kg)',{peso:true}]],
+ conta(v){if(v.peso==null)return null;const w=v.peso,f=n=>nf(n,0);return[f(60*w)+' mL/dia','<b>Grupos A e B</b> (oral): ⅓ em sais de reidratação oral ('+f(20*w)+' mL), mais no início; o resto em líquidos caseiros<br><b>Grupo C</b>: SF 0,9% '+f(10*w)+' mL na 1ª hora; manter '+f(10*w)+' mL/h na 2ª hora até o hematócrito · manutenção: '+f(25*w)+' mL em 6 h ('+f(25*w/6)+' mL/h), depois '+f(25*w)+' mL em 8 h ('+f(25*w/8)+' mL/h)<br><b>Grupo D</b>: SF 0,9% '+f(20*w)+' mL em até 20 min']},
+ depois:`<div class="cl info"><b>Grupo C</b> (sinal de alarme): reavaliar em 1 h e o hematócrito em 2 h; sem melhora, repetir a expansão até 3 vezes; seguir sem melhora, conduzir como grupo D. <b>Grupo D</b> (choque, sangramento grave, disfunção de órgão): repetir até 3 vezes conforme a resposta; respondeu, conduzir como C. Choque persistente com hematócrito subindo: albumina 0,5–1 g/kg.</div><div class="cl warn"><b>Idoso, cardiopata e renal crônico:</b> maior risco de sobrecarga; ajustar o volume caso a caso.</div><a class="go" href="#tema-sindromes-febris">Síndromes febris${I.chev}</a>`,
+ fonte:lnk('Ministério da Saúde — Dengue: diagnóstico e manejo clínico, 6ª ed., 2024','https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view')+'.'}),
+tfg:calcular({t:'TFG — CKD-EPI 2021 e Cockcroft-Gault',intro:'Taxa de filtração estimada (CKD-EPI 2021, sem raça) e depuração de creatinina para ajuste de dose.',
+ campos:[['cr','Creatinina (mg/dL)'],['idade','Idade (anos)'],['sexo','Sexo',SEXO],['peso','Peso (kg) — para Cockcroft-Gault',{peso:true}]],
+ conta(v){if(v.cr==null||v.idade==null||v.cr<=0)return null;const fem=v.sexo==='f',k=fem?.7:.9,a=fem?-.241:-.302,r=v.cr/k;
+  const g=142*Math.min(r,1)**a*Math.max(r,1)**-1.2*.9938**v.idade*(fem?1.012:1),st=g>=90?'G1':g>=60?'G2':g>=45?'G3a':g>=30?'G3b':g>=15?'G4':'G5';
+  const cg=v.peso!=null?(140-v.idade)*v.peso/(72*v.cr)*(fem?.85:1):null;
+  return[nf(g,0),`mL/min/1,73 m² · <b>${st}</b> (CKD-EPI 2021)${cg!=null?`<br>Cockcroft-Gault: ${nf(cg,0)} mL/min`:'<br>informe o peso para Cockcroft-Gault'}`]},
+ depois:`<div class="cl info">Categorias: G1 ≥ 90 · G2 60–89 · G3a 45–59 · G3b 30–44 · G4 15–29 · G5 &lt; 15. Doença renal crônica pede alteração por 3 meses ou mais; na lesão renal aguda a creatinina não está estável e a estimativa não vale. Cockcroft-Gault = (140 − idade) × peso ÷ (72 × creatinina), × 0,85 na mulher.</div><a class="go" href="#tema-acidose-ira-dialise">Acidose, lesão renal e diálise${I.chev}</a>`,
+ fonte:lnk('NIDDK — equações de TFG no adulto (Inker et al., NEJM 2021)','https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults')+' · '+lnk('NKF — estágios da DRC','https://www.kidney.org/kidney-topics/stages-chronic-kidney-disease-ckd')+' · '+lnk('Cockcroft e Gault, 1976','https://pubmed.ncbi.nlm.nih.gov/1244564/')+'.'}),
+infusao:calcular({t:'Infusão contínua — dose e mL/h',intro:'Converte dose em mcg/kg/min para mL/h e de volta, pela concentração da solução.',
+ campos:[['peso','Peso (kg)',{peso:true}],['conc','Concentração (mcg/mL)'],['dose','Dose (mcg/kg/min) — ou'],['taxa','Vazão (mL/h)']],
+ conta(v){if(v.peso==null||v.conc==null||v.peso<=0||v.conc<=0)return null;
+  if(v.dose!=null){const t=v.dose*v.peso*60/v.conc;return[nf(t,1)+' mL/h',`para ${nf(v.dose,2)} mcg/kg/min · ${nf(v.dose*v.peso,1)} mcg/min`]}
+  if(v.taxa!=null){const d=v.taxa*v.conc/60/v.peso;return[nf(d,2),`mcg/kg/min a ${nf(v.taxa,1)} mL/h · ${nf(v.taxa*v.conc/60,1)} mcg/min`]}
+  return['—','Informe a dose ou a vazão']},
+ depois:`<div class="cl info">mL/h = dose × peso × 60 ÷ concentração. Concentração = mg da droga × 1000 ÷ mL da solução (ex.: 4 mg em 250 mL = 16 mcg/mL). Preenchida a dose, a vazão é ignorada.</div><a class="go" href="#tema-aminas-vasoativas">Aminas vasoativas${I.chev}</a>`,
+ fonte:'conversão de unidades.'}),
+gotejamento:calcular({t:'Gotejamento',intro:'Vazão em mL/h e gotas por minuto para um volume num tempo.',
+ campos:[['vol','Volume (mL)'],['h','Tempo (horas)']],
+ conta(v){if(v.vol==null||v.h==null||v.h<=0)return null;const m=v.vol/v.h;return[nf(m,0)+' mL/h',`${nf(m/3,0)} gotas/min (macrogotas) · ${nf(m,0)} microgotas/min`]},
+ depois:`<div class="cl info">Equipo de macrogotas: 20 gotas = 1 mL (gotas/min = mL/h ÷ 3). Microgotas: 60 = 1 mL (microgotas/min = mL/h).</div>`,
+ fonte:'conversão de unidades.'}),
+qtc:calcular({t:'QT corrigido',intro:'QT corrigido pela frequência cardíaca (Bazett e Fridericia).',
+ campos:[['qt','QT medido (ms)'],['fc','Frequência cardíaca (bpm)']],
+ conta(v){if(v.qt==null||v.fc==null||v.fc<=0)return null;const rr=60/v.fc,b=v.qt/Math.sqrt(rr),fr=v.qt/Math.cbrt(rr);return[nf(b,0)+' ms',`Bazett · Fridericia ${nf(fr,0)} ms${Math.max(b,fr)>500?'<br><b>Acima de 500 ms: risco maior de torsades de pointes</b>':''}`]},
+ depois:`<div class="cl info">Bazett = QT ÷ √RR; Fridericia = QT ÷ ∛RR (RR em segundos). Bazett superestima na taquicardia e subestima na bradicardia; é mais preciso entre 60 e 100 bpm. Fora dessa faixa, prefira Fridericia.</div><a class="go" href="#tema-arritmias-ecg">Arritmias e ECG${I.chev}</a>`,
+ fonte:lnk('StatPearls — QT Prolonging Drugs','https://www.ncbi.nlm.nih.gov/books/NBK534864/')+'.'}),
+pam:calcular({t:'Pressão arterial média',intro:'PAM a partir da sistólica e da diastólica.',
+ campos:[['pas','PAS (mmHg)'],['pad','PAD (mmHg)']],
+ conta(v){if(v.pas==null||v.pad==null)return null;const m=(v.pas+2*v.pad)/3;return[nf(m,0)+' mmHg',m<65?'<b>abaixo de 65 mmHg</b>':'PAM = (PAS + 2 × PAD) ÷ 3']},
+ depois:`<a class="go" href="#tema-choque">Choque${I.chev}</a>`,
+ fonte:'fórmula clássica (estimativa; a PAM medida pelo monitor é preferível).'}),
 };
 
 let quickDraft=new Set();

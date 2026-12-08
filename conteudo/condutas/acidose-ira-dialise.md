@@ -28,3 +28,5 @@ Déficit de HCO3 (mEq) = (HCO3 desejado − HCO3 atual) × 0,5 × peso.
 
 [→ Distúrbios do sódio](#tema-disturbi-sodio)
 [→ Gasometria arterial e ânion gap](#tema-leitura-gasometria-anion-gap)
+
+> [!info] **Calcular:** [TFG — CKD-EPI 2021 e Cockcroft-Gault](#ferramenta-tfg).
