@@ -2,7 +2,7 @@
 titulo: Acidose metabólica, IRA e diálise
 area: renal
 ordem: 5
-tags: acidose bicarbonato insuficiência renal aguda diálise
+tags: acidose bicarbonato insuficiência renal aguda diálise Cushing cortisol dexametasona
 fontes: guia-plantao
 status: migrado
 atualizado: 2026-12-07
