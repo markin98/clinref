@@ -35,3 +35,5 @@ A correção rápida demais da hipernatremia pode causar edema cerebral.
 
 [→ Distúrbios do potássio](#tema-disturbi-potasio)
 [→ Acidose metabólica, IRA e diálise](#tema-acidose-ira-dialise)
+
+> [!info] **Calcular:** [Calculadora de sódio](#ferramenta-sodio) — Adrogué–Madias e déficit de água livre · [osmolaridade](#ferramenta-osmolaridade).

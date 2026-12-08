@@ -37,6 +37,12 @@ FERRAMENTAS = (
     'bps',
     'killip',
     'atls',
+    'sodio',
+    'potassio',
+    'calcio-corrigido',
+    'bicarbonato',
+    'osmolaridade',
+    'anion-gap',
 )
 
 TIPOS = {'aviso': 'warn', 'info': 'info', 'nota': 'cl', 'ok': 'ok'}

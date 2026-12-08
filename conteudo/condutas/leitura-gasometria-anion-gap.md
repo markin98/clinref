@@ -34,3 +34,5 @@ Distúrbio misto é comum no paciente grave: confira a compensação esperada an
 
 [→ Acidose metabólica, IRA e diálise](#tema-acidose-ira-dialise)
 [→ Cetoacidose, hipoglicemia e controle glicêmico](#tema-cetoacidose-hipoglicemia-diabetes)
+
+> [!info] **Calcular:** [Ânion gap com correção pela albumina](#ferramenta-anion-gap) · [déficit de bicarbonato](#ferramenta-bicarbonato) · [osmolaridade e gap osmolar](#ferramenta-osmolaridade).
