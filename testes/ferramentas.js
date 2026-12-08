@@ -18,6 +18,8 @@ const fmt = v => String(v).replace('.', ',').replace('-', '−');
 
 // itens sim/não: pontos de cada item, na ordem da tela; casos: [itens marcados, escore, trecho da interpretação]
 const MARCAR = {
+  sirs: { pts: [1, 1, 1, 1], casos: [
+    [[], '0', 'Abaixo de 2'], [[0], '1', 'Abaixo de 2'], [[0, 1], '2', '≥ 2 · SIRS presente'], [[0, 1, 2, 3], '4', '≥ 2 · SIRS presente']] },
   qsofa: { pts: [1, 1, 1], casos: [
     [[], '0', 'Abaixo de 2'], [[0], '1', 'Abaixo de 2'], [[0, 1], '2', '≥ 2 · alto risco'], [[0, 1, 2], '3', '≥ 2 · alto risco']] },
   'wells-tvp': { pts: [1, 1, 1, 1, 1, 1, 1, 1, 1, -2], casos: [
@@ -33,6 +35,21 @@ const MARCAR = {
 };
 // um valor por domínio: pontos das opções, na ordem da tela; casos: [escolhas, escore, interpretação, discriminado]
 const DOMINIOS = {
+  // NEWS2: duas faixas valem o mesmo (≤ 8 e ≥ 25 irpm valem 3); o clique por data-v pega a primeira
+  news2: { ops: [[3, 1, 0, 2, 3], [3, 2, 1, 0], [0, 2], [3, 2, 1, 0, 3], [3, 1, 0, 1, 2, 3], [0, 3], [3, 1, 0, 1, 2]], casos: [
+    [[0, 0, 0, 0, 0, 0, 0], '0', '0–4 · risco baixo', 'FR 0 + SpO₂ 0 + O₂ 0 + PAS 0 + FC 0 + Consc 0 + T 0 = 0'],
+    [[1, 1, 2, 0, 0, 0, 0], '4', '0–4 · risco baixo'],
+    [[0, 0, 0, 0, 0, 3, 0], '3', '3 em um parâmetro · risco baixo a médio'],
+    [[2, 1, 0, 0, 1, 0, 1], '5', '5–6 · risco médio'],
+    [[3, 2, 2, 0, 0, 0, 0], '7', '≥ 7 · risco alto']],
+    falta: 'Falta: spo₂ — escala 1, ar ambiente ou oxigênio' },
+  'news2-escala2': { ops: [[3, 1, 0, 2, 3], [3, 2, 1, 0, 1, 2, 3], [0, 2], [3, 2, 1, 0, 3], [3, 1, 0, 1, 2, 3], [0, 3], [3, 1, 0, 1, 2]], casos: [
+    [[0, 0, 0, 0, 0, 0, 0], '0', '0–4 · risco baixo'], [[0, 3, 2, 0, 0, 0, 0], '5', '5–6 · risco médio']],
+    falta: 'Falta: spo₂ — escala 2' },
+  sofa: { ops: [[0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4]], casos: [
+    [[0, 0, 0, 0, 0, 0], '0', 'Abaixo de 2', 'Resp 0 + Coag 0 + Fíg 0 + CV 0 + SNC 0 + Renal 0 = 0'],
+    [[1, 0, 0, 0, 0, 0], '1', 'Abaixo de 2'], [[1, 1, 0, 0, 0, 0], '2', '≥ 2 pontos'], [[4, 4, 4, 4, 4, 4], '24', '≥ 2 pontos']],
+    falta: 'Falta: coagulação — plaquetas (/mm³)' },
   glasgow: { ops: [[4, 3, 2, 1], [5, 4, 3, 2, 1], [6, 5, 4, 3, 2, 1]], casos: [
     [[4, 5, 6], '15', '13–15 · TCE leve', 'O4V5M6 = 15'], [[3, 4, 6], '13', '13–15 · TCE leve', 'O3V4M6 = 13'],
     [[2, 4, 6], '12', '9–12 · TCE moderado', 'O2V4M6 = 12'], [[1, 2, 6], '9', '9–12 · TCE moderado', 'O1V2M6 = 9'],
@@ -99,6 +116,12 @@ const DOMINIOS = {
         ok(r.sc === sc && r.lv.startsWith(lv) && (!disc || r.lv.includes(disc)), `${id}: [${esc}] → ${sc}, "${lv}"${disc ? ', ' + disc : ''}`, r);
       }
     }
+
+    // opções com o mesmo ponto (≤ 8 e ≥ 25 irpm valem 3): marca só a escolhida
+    await abrir('news2');
+    await page.click('#v-det button[data-q="0"][data-o="4"]');
+    const marcadas = await page.$$eval('#v-det button[data-q="0"][aria-pressed="true"]', l => l.map(b => b.textContent.trim()));
+    ok(JSON.stringify(marcadas) === JSON.stringify(['3≥ 25']), 'news2: ≥ 25 irpm marca só essa opção, não a de ≤ 8', marcadas);
 
     await abrir('killip');
     const killip = await page.$$eval('#v-det tbody tr', l => l.map(tr => [...tr.children].map(c => c.textContent.trim())));
