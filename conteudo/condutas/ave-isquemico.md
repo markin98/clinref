@@ -26,7 +26,7 @@ atualizado: 2026-12-07
 
 1. **Glicemia:** se < 60 mg/dL, glicose 50% 40–60 mL EV (4–6 ampolas de 10 mL) + tiamina 250–300 mg EV se etilista.
 2. **Horário-zero:** último momento visto bem.
-3. **NIHSS:** quantificar o déficit.
+3. **[NIHSS](#ferramenta-nihss):** quantificar o déficit.
 4. **TC de crânio:** sem contraste, urgente.
 5. **Exames e PA:** hemograma, coagulograma, ECG.
 6. **Decidir:** trombólise ± trombectomia.

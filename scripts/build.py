@@ -38,6 +38,7 @@ FERRAMENTAS = (
     'cows',
     'audit',
     'assist',
+    'nihss',
     'wells-tvp',
     'wells-tep',
     'cha2ds2-va',

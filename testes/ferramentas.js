@@ -35,6 +35,10 @@ const MARCAR = {
 };
 // um valor por domínio: pontos das opções, na ordem da tela; casos: [escolhas, escore, interpretação, discriminado]
 const DOMINIOS = {
+  nihss: { ops: [[0, 1, 2, 3], [0, 1, 2], [0, 1, 2], [0, 1, 2], [0, 1, 2, 3], [0, 1, 2, 3], [0, 1, 2, 3, 4, 0], [0, 1, 2, 3, 4, 0], [0, 1, 2, 3, 4, 0], [0, 1, 2, 3, 4, 0], [0, 1, 2, 0], [0, 1, 2], [0, 1, 2, 3], [0, 1, 2, 0], [0, 1, 2]], casos: [
+    [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], '0', 'Total de 0 a 42'],
+    [[3, 2, 2, 2, 3, 3, 4, 4, 4, 4, 0, 2, 3, 2, 2], '40', 'Total de 0 a 42']],
+    falta: 'Faltam 14 de 15 itens' },
   'cha2ds2-va': { ops: [[0, 1], [0, 1], [0, 1, 2], [0, 1], [0, 2], [0, 1]], casos: [
     [[0, 0, 0, 0, 0, 0], '0', '0 · sem indicação pelo escore', 'C 0 + H 0 + A 0 + D 0 + S 0 + V 0 = 0'],
     [[0, 1, 0, 0, 0, 0], '1', '1 · considerar anticoagulação'], [[0, 0, 1, 1, 0, 0], '2', '≥ 2 · anticoagular'],
