@@ -386,9 +386,10 @@ const TOOLS=[
 ]],
 ['Checklists diagnósticos',[
  ['tus','Transtorno por uso de substância','DSM-5-TR · conta critérios e gravidade'],
- ['','Episódio depressivo maior','DSM-5-TR'],
- ['','Mania e hipomania','DSM-5-TR'],
- ['','TAG e pânico','DSM-5-TR']
+ ['depressao','Episódio depressivo maior','DSM-5 · critério A'],
+ ['mania','Episódio maníaco','DSM-5 · critérios A e B'],
+ ['tag','Transtorno de ansiedade generalizada','DSM-5'],
+ ['panico','Ataque de pânico','DSM-5 · 4 ou mais sintomas']
 ]],
 ['Calculadoras',[
  ['conversor','Conversor de benzodiazepínicos','Equivalência para desmame'],
@@ -544,8 +545,8 @@ const pts=v=>(v<0?'−':'+')+nf(Math.abs(v),1),num=v=>nf(v,1).replace('-','−')
 const lnk=(t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
 const resBox='<div class="res" aria-live="polite"><span class="sc" id="sc"></span><span class="lv" id="lv"></span></div>';
 function marcar(o){return{t:o.t,
- render(){return`<p>${o.intro}</p><div>${o.it.map(([q,p],i)=>`<label class="chk"><input type="checkbox" data-i="${i}"><span>${esc(q)}</span><span class="pt">${pts(p)}</span></label>`).join('')}</div>${resBox}${o.depois||''}<p class="src">Fonte: ${o.fonte}</p>`},
- bind(el){const up=()=>{const t=[...el.querySelectorAll('input:checked')].reduce((a,c)=>a+o.it[+c.dataset.i][1],0),[n,d]=o.faixa(t);el.querySelector('#sc').textContent=num(t);el.querySelector('#lv').innerHTML=`<b>${n}</b>${d?'<br>'+d:''}`};el.addEventListener('change',up);up()}}}
+ render(){return`<p>${o.intro}</p><div>${o.it.map(([q,p],i)=>`<label class="chk"><input type="checkbox" data-i="${i}"><span>${esc(q)}</span>${o.semPontos?'':`<span class="pt">${pts(p)}</span>`}</label>`).join('')}</div>${resBox}${o.depois||''}<p class="src">Fonte: ${o.fonte}</p>`},
+ bind(el){const up=()=>{const ck=[...el.querySelectorAll('input:checked')],t=ck.reduce((a,c)=>a+o.it[+c.dataset.i][1],0),[n,d]=o.faixa(t,ck.map(c=>+c.dataset.i));el.querySelector('#sc').textContent=num(t);el.querySelector('#lv').innerHTML=`<b>${n}</b>${d?'<br>'+d:''}`};el.addEventListener('change',up);up()}}}
 function dominios(o){return{t:o.t,
  render(){return`<p>${o.intro}</p>${o.d.map(([n,,ops],i)=>`<div class="item"><div class="q" id="q${i}">${esc(n)}</div><div class="seg v" role="group" aria-labelledby="q${i}">${ops.map(([p,x],j)=>`<button type="button" data-q="${i}" data-o="${j}" data-v="${p}" aria-pressed="false"><b>${p}</b><span>${esc(x)}</span></button>`).join('')}</div></div>`).join('')}${resBox}${o.depois||''}<p class="src">Fonte: ${o.fonte}</p>`},
  bind(el){const s=o.d.map(()=>null);const up=()=>{el.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',s[+b.dataset.q]===+b.dataset.o));
@@ -759,6 +760,22 @@ nihss:dominios({t:'NIHSS',intro:'Escala de AVC do NIH: pontue o que o paciente f
  faixa:t=>['Total de 0 a 42','O formulário do NINDS não define faixas de gravidade; a decisão de reperfusão está na conduta de AVC.'],
  depois:`<a class="go" href="#tema-ave-isquemico">AVC isquêmico${I.chev}</a>`,
  fonte:lnk('NINDS — NIH Stroke Scale, 2025','https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale')+'.'}),
+depressao:marcar({t:'Episódio depressivo maior',semPontos:true,intro:'DSM-5, critério A: sintomas novos ou claramente piores, quase todo dia, na maior parte do dia, por pelo menos 2 semanas seguidas (peso e ideação de morte não precisam ser diários). Marque os presentes.',
+ it:[['Humor deprimido (relato ou observação; em criança e adolescente, pode ser irritável)',1],['Perda de interesse ou prazer em quase todas as atividades',1],['Perda ou ganho de peso importante sem intenção (mais de 5% em um mês), ou apetite diminuído ou aumentado',1],['Insônia ou hipersonia',1],['Agitação ou lentificação psicomotora visível por outros',1],['Fadiga ou falta de energia',1],['Sentimento de inutilidade ou culpa excessiva, inadequada ou delirante',1],['Dificuldade de pensar, concentrar-se ou decidir',1],['Pensamentos recorrentes de morte, ideação suicida ou tentativa',1]],
+ faixa:(t,m)=>t>=5&&(m.includes(0)||m.includes(1))?['Critério A preenchido','5 ou mais sintomas, com humor deprimido ou perda de interesse. Confirmar: sofrimento ou prejuízo; não atribuível a substância ou doença clínica; nunca houve mania ou hipomania; não mais bem explicado por transtorno psicótico.']:['Critério A não preenchido',t>=5?'Falta humor deprimido ou perda de interesse entre os sintomas.':'São precisos 5 ou mais sintomas.'],
+ depois:`<div class="cl warn"><b>Ideação suicida:</b> avaliar risco e conduzir.</div><a class="go" href="#ferramenta-phq9">PHQ-9 para gravidade${I.chev}</a>`,fonte:lnk('SAMHSA — critérios do DSM-5 (tabelas 3.4, 3.6, 3.10 e 3.15), 2016','https://www.ncbi.nlm.nih.gov/books/NBK519704/')+'.'}),
+mania:marcar({t:'Episódio maníaco',semPontos:true,intro:'DSM-5. Critério A: período distinto de humor anormal e persistente, com energia ou atividade dirigida aumentada, por pelo menos 1 semana, quase todo dia (ou qualquer duração se precisou internar). Marque o humor e os sintomas do critério B.',
+ it:[['A — humor elevado ou expansivo, com energia ou atividade aumentada',1],['A — humor só irritável, com energia ou atividade aumentada',1],['Autoestima inflada ou grandiosidade',1],['Menor necessidade de sono (descansado com 3 horas)',1],['Mais falante que o habitual ou pressão para falar',1],['Fuga de ideias ou pensamentos acelerados',1],['Distraibilidade, relatada ou observada',1],['Aumento de atividade dirigida (social, trabalho, escola, sexual) ou agitação psicomotora',1],['Envolvimento excessivo em atividades de risco (compras desenfreadas, indiscrições sexuais, negócios insensatos)',1]],
+ faixa:(t,m)=>{const el=m.includes(0),ir=m.includes(1)&&!el,b=m.filter(i=>i>=2).length,need=ir?4:3;return!(el||m.includes(1))?['Critério A não marcado','Sem humor anormal com energia aumentada, não há episódio maníaco.']:b>=need?['Critérios A e B preenchidos',`${b} sintomas do critério B (mínimo ${need}${ir?', humor só irritável':''}). Confirmar C (prejuízo marcado, internação ou sintomas psicóticos) e D (não atribuível a substância ou doença clínica).`]:['Critério B não preenchido',`${b} de ${need} sintomas necessários${ir?' (humor só irritável pede 4)':''}.`]},
+ depois:`<div class="cl info">Os critérios de hipomania não estão na fonte aberta conferida: consulte o DSM-5-TR.</div>`,fonte:lnk('SAMHSA — critérios do DSM-5 (tabelas 3.4, 3.6, 3.10 e 3.15), 2016','https://www.ncbi.nlm.nih.gov/books/NBK519704/')+'.'}),
+tag:marcar({t:'Transtorno de ansiedade generalizada',semPontos:true,intro:'DSM-5. Marque os critérios presentes nos últimos 6 meses.',
+ it:[['A — ansiedade e preocupação excessivas, na maioria dos dias, por pelo menos 6 meses, sobre vários assuntos',1],['B — dificuldade de controlar a preocupação',1],['Inquietação ou sensação de estar no limite',1],['Cansa-se com facilidade',1],['Dificuldade de concentração ou "branco"',1],['Irritabilidade',1],['Tensão muscular',1],['Alteração do sono (dificuldade de iniciar ou manter, ou sono insatisfatório)',1]],
+ faixa:(t,m)=>{const c=m.filter(i=>i>=2).length;return m.includes(0)&&m.includes(1)&&c>=3?['Critérios A, B e C preenchidos',`${c} sintomas do critério C (mínimo 3). Confirmar: sofrimento ou prejuízo; não atribuível a substância ou doença clínica; não mais bem explicado por outro transtorno mental.`]:['Critérios não preenchidos',!(m.includes(0)&&m.includes(1))?'São precisos A e B.':`${c} de 3 sintomas do critério C.`]},
+ fonte:lnk('SAMHSA — critérios do DSM-5 (tabelas 3.4, 3.6, 3.10 e 3.15), 2016','https://www.ncbi.nlm.nih.gov/books/NBK519704/')+'.'}),
+panico:marcar({t:'Ataque de pânico',semPontos:true,intro:'DSM-5: surto abrupto de medo ou desconforto intenso, com pico em minutos. Marque os sintomas que ocorreram.',
+ it:[['Palpitações ou taquicardia',1],['Sudorese',1],['Tremores',1],['Falta de ar ou sufocação',1],['Sensação de engasgo',1],['Dor ou desconforto no peito',1],['Náusea ou desconforto abdominal',1],['Tontura, instabilidade ou sensação de desmaio',1],['Calafrios ou sensação de calor',1],['Parestesias (dormência ou formigamento)',1],['Desrealização ou despersonalização',1],['Medo de perder o controle ou de enlouquecer',1],['Medo de morrer',1]],
+ faixa:t=>t>=4?['Ataque de pânico (4 ou mais sintomas)','Ataque de pânico não é diagnóstico por si: pode ocorrer em vários transtornos e em doença clínica.']:['Menos de 4 sintomas','Não preenche ataque de pânico completo.'],
+ depois:`<div class="cl info">Os critérios do transtorno de pânico não estão na fonte aberta conferida: consulte o DSM-5-TR.</div>`,fonte:lnk('SAMHSA — critérios do DSM-5 (tabelas 3.4, 3.6, 3.10 e 3.15), 2016','https://www.ncbi.nlm.nih.gov/books/NBK519704/')+'.'}),
 };
 
 let quickDraft=new Set();

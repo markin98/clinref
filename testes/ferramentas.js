@@ -18,6 +18,16 @@ const fmt = v => String(v).replace('.', ',').replace('-', '−');
 
 // itens sim/não: pontos de cada item, na ordem da tela; casos: [itens marcados, escore, trecho da interpretação]
 const MARCAR = {
+  depressao: { pts: [1, 1, 1, 1, 1, 1, 1, 1, 1], casos: [
+    [[0, 2, 3, 4], '4', 'Critério A não preenchido'], [[0, 2, 3, 4, 5], '5', 'Critério A preenchido'],
+    [[2, 3, 4, 5, 6], '5', 'Critério A não preenchido'], [[1, 2, 3, 4, 5], '5', 'Critério A preenchido']] },
+  mania: { pts: [1, 1, 1, 1, 1, 1, 1, 1, 1], casos: [
+    [[2, 3, 4], '3', 'Critério A não marcado'], [[0, 2, 3, 4], '4', 'Critérios A e B preenchidos'],
+    [[1, 2, 3, 4], '4', 'Critério B não preenchido'], [[1, 2, 3, 4, 5], '5', 'Critérios A e B preenchidos']] },
+  tag: { pts: [1, 1, 1, 1, 1, 1, 1, 1], casos: [
+    [[0, 2, 3, 4], '4', 'Critérios não preenchidos'], [[0, 1, 2, 3], '4', 'Critérios não preenchidos'], [[0, 1, 2, 3, 4], '5', 'Critérios A, B e C preenchidos']] },
+  panico: { pts: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], casos: [
+    [[0, 1, 2], '3', 'Menos de 4 sintomas'], [[0, 1, 2, 3], '4', 'Ataque de pânico (4 ou mais sintomas)']] },
   sirs: { pts: [1, 1, 1, 1], casos: [
     [[], '0', 'Abaixo de 2'], [[0], '1', 'Abaixo de 2'], [[0, 1], '2', '≥ 2 · SIRS presente'], [[0, 1, 2, 3], '4', '≥ 2 · SIRS presente']] },
   qsofa: { pts: [1, 1, 1], casos: [

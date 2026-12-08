@@ -197,6 +197,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | assist-oms | OMS — The Alcohol, Smoking and Substance Involvement Screening Test (ASSIST): manual for use in primary care (questionário v3.1 no apêndice A) | 2010 | vigente | https://www.afro.who.int/sites/default/files/2017-06/9789241599382_eng.pdf |
 | ciwa-ar | Sullivan et al. — CIWA-Ar, Br J Addict 1989 (formulário reproduzido pelo VA) | 1989 | vigente | https://www.ci2i.research.va.gov/paws/pdfs/CIWA-Ar.pdf |
 | ninds-nihss | NINDS — NIH Stroke Scale (Know Stroke, março de 2025) | 2025 | vigente | https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale |
+| samhsa-dsm5 | SAMHSA — Impact of the DSM-IV to DSM-5 Changes on the National Survey on Drug Use and Health, cap. 3 (critérios do DSM-5: tabelas 3.4, 3.6, 3.10 e 3.15) | 2016 | vigente | https://www.ncbi.nlm.nih.gov/books/NBK519704/ |
 | niddk-tfg | NIDDK — Glomerular filtration rate equations, adults (CKD-EPI 2021; Inker et al., NEJM 2021) | revisada em 2025 | vigente | https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults |
 | nkf-estagios-drc | National Kidney Foundation — Stages of chronic kidney disease (G1–G5) | consultada em 2026 | vigente | https://www.kidney.org/kidney-topics/stages-chronic-kidney-disease-ckd |
 | cockcroft-gault | Cockcroft e Gault — Prediction of creatinine clearance from serum creatinine, Nephron | 1976 | vigente | https://pubmed.ncbi.nlm.nih.gov/1244564/ |
