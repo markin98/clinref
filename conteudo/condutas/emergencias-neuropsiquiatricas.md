@@ -29,6 +29,8 @@ atualizado: 2026-12-07
 | Outros | Febre alta, disautonomia, **CPK muito elevada**, leucocitose | Midríase, diarreia, hiperatividade autonômica |
 | Conduta | Suspender antipsicótico, resfriar, hidratar (risco de rabdomiólise e IRA); dantroleno, bromocriptina; UTI | Suspender o agente, benzodiazepínico, resfriar; ciproeptadina 12mg de ataque, depois 2mg 2/2h |
 
+> [!aviso] **Na SNM, antitérmico comum não resolve a hipertermia** (a origem é muscular): resfriamento físico + benzodiazepínico. **Não reintroduzir antipsicótico precocemente** — aguardar ≥ 2 semanas da resolução.
+
 > [!aviso] **O clônus é o sinal que separa as duas** e deve ser procurado ativamente na dorsiflexão do pé. Rigidez lenta e rígida com CPK alta é SNM; clônus rápido com hiperreflexia é serotoninérgica.
 
 ## Encefalopatia de Wernicke

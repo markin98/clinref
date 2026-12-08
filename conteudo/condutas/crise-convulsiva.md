@@ -16,7 +16,7 @@ Use esta conduta para escalonar o tratamento da crise convulsiva persistente con
 |---|---|---|
 | 1 | [Diazepam](#farmaco-diazepam) 10 mg/2 mL (ou [midazolam](#farmaco-midazolam) IM) | 1 ampola EV lenta |
 | 2 — persistência após 10 min | Fenitoína 250 mg/5 mL | 4 ampolas + 250 mL de SF 0,9%, em 30–60 min. Não exceder 50 mg/min nem diluir em SG. Ataque pleno: {peso:18-20:mg:0}; completar se a crise persistir. |
-| 2 — alternativa | Levetiracetam | 60 mg/kg EV em 15 min, máximo 4,5 g; o guia descreve eficácia equivalente à fenitoína e sem necessidade de monitorização cardíaca. |
+| 2 — alternativa | Levetiracetam | {peso:60:mg:0:4500} EV em 15 min (máximo 4,5 g); eficácia equivalente à fenitoína, sem necessidade de monitorização cardíaca. |
 | 3 — persistência após 20 min | Fenitoína + diazepam | Fenitoína 500 mg + SF 0,9% até 100 mL (evitar concentração >10 mg/mL) + diazepam 1–2 mg/min EV lento (máximo 10–20 mg). |
 | 4 — refratário | IOT + fenobarbital 200 mg/2 mL | 10 mL + 90 mL de SF 0,9%. |
 

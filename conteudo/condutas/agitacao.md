@@ -4,7 +4,7 @@ area: psiq
 ordem: 6
 tags: contenção química HF haldol fenergan midazolam olanzapina contenção mecânica
 fontes: Guia de psiquiatria ClinRef · ABP — Emergências psiquiátricas · guia-plantao
-status: migrado
+status: revisado
 atualizado: 2026-12-07
 ---
 
@@ -36,8 +36,7 @@ atualizado: 2026-12-07
 | Esquema | Composição | Indicação | Atenção |
 |---|---|---|---|
 | HF | Haloperidol 5 mg IM + prometazina 50 mg IM | Agitação psicótica ou maníaca grave — referência | Prometazina reduz a distonia e soma sedação |
-| HF oral | Haloperidol 25–50 gotas + prometazina 25–50 mg VO | Mesma indicação, se aceitar | Preferir sempre que possível |
-| Associação VO com clonazepam descrita no Guia de Plantão | Clonazepam 10–20 gotas (1–2 mg) associado ao haloperidol VO já listado | Se aceita medicação oral | Reavaliar em 30–60 min; repetir uma vez se necessário. Ver [ficha de clonazepam](#farmaco-clonazepam) |
+| HF oral | Haloperidol 25–50 gotas + prometazina 25–50 mg VO — ou haloperidol + [clonazepam](#farmaco-clonazepam) 10–20 gotas no lugar da prometazina | Mesma indicação, se aceitar | Preferir sempre que possível. Reavaliar em 30–60 min; repetir uma vez se necessário |
 | Haloperidol + midazolam | Haloperidol 5 mg IM + midazolam 7,5–15 mg IM | Agitação intensa | Maior risco respiratório; sinais vitais a cada 15 min |
 
 > [!aviso] **Flumazenil não é o plano.** Na depressão respiratória por midazolam a conduta é suporte ventilatório: o flumazenil pode precipitar convulsão refratária em usuário crônico de BZD. O antídoto de verdade é a bolsa-válvula-máscara.
@@ -48,7 +47,8 @@ atualizado: 2026-12-07
 |---|---|---|
 | Abstinência alcoólica | BZD como base | Antipsicótico isolado (baixa o limiar convulsivo) |
 | Intoxicação alcoólica | Haloperidol em dose baixa; contenção verbal | BZD adicional |
-| Cocaína/crack | BZD | Betabloqueador; haloperidol se hipertermia |
+| Cocaína/crack | BZD; TV ou QRS largo: bicarbonato | Betabloqueador; haloperidol se hipertermia |
+| Psicose primária/mania | Antipsicótico VO se aceitar; HF IM se recusar | Investigar o 1º episódio: excluir causa orgânica |
 | Delirium | Tratar a causa; haloperidol dose baixa | BZD, salvo abstinência |
 | Idoso | Metade da dose | BZD e anticolinérgicos |
 | Gestante | Haloperidol ± prometazina | Valproato |

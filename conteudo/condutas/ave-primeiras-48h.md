@@ -26,12 +26,11 @@ atualizado: 2026-12-07
 | Glicemia | Alvo 140–180 mg/dL; tratar hipoglicemia agressivamente e hiperglicemia com insulina, evitando oscilação |
 | Temperatura | Manter normotermia; investigar e tratar febre — hipertermia piora o desfecho neurológico |
 | Antiagregação | AAS 100–300 mg iniciado em 24–48 h; se trombolisado, só **após** TC de controle em 24 h |
-| Profilaxia de TEV | Compressão pneumática desde a admissão; heparina profilática após 24 h no isquêmico, conforme risco no hemorrágico |
+| Profilaxia de TEV | Compressão pneumática desde a admissão; heparina profilática (ex.: enoxaparina 40 mg SC 1x/dia) após 24 h no isquêmico, conforme risco no hemorrágico |
+| Estatina | Atorvastatina 20–80 mg/dia no isquêmico |
 | Investigação da etiologia | ECG e monitorização para FA, ecocardiograma, Doppler de carótidas, perfil lipídico e HbA1c |
 | Deterioração | Piora do nível de consciência → TC imediata: transformação hemorrágica, edema maligno de ACM, hidrocefalia |
 
-> [!nota] Doses e apresentações completas (nimodipina, anti-hipertensivos EV, reversão de anticoagulação): Guia de Plantão, seção Neurologia.
-
-Na manutenção do AVE isquêmico, o Guia de Plantão lista AAS 100 mg (2 comprimidos), atorvastatina 20–80 mg e enoxaparina 40 mg SC/dia.
+> [!nota] Nimodipina: [Hemorragia subaracnoidea](#tema-hemorragia-subaracnoidea). Anti-hipertensivo EV: [Crise hipertensiva](#tema-crise-hipertensiva). Reversão da anticoagulação: [Hemorragia intracraniana](#tema-hemorragia-intracraniana).
 
 [→ AVE isquêmico — reconhecimento e reperfusão](#tema-ave-isquemico)

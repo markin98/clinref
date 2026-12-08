@@ -14,7 +14,7 @@ Use esta conduta para consultar as medidas osmóticas listadas no Guia de Plant�
 
 | Agente | Esquema do guia |
 |---|---|
-| NaCl 20% | 0,7 mL/kg EV lentamente. |
+| NaCl 20% | {peso:0.7:mL:0} EV lentamente. |
 | Manitol 20% | 0,25–1,0 g/kg EV, até a cada 6 h. |
 
 ## Reconhecer
