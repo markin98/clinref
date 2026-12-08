@@ -77,7 +77,7 @@ ECG de 12 derivações e avaliação especializada.
 
 ### Torsades de pointes (TV polimórfica)
 
-**Sulfato de magnésio 1–2 g** EV em 5–20 min = 2–4 mL da ampola a 50% (10 mL = 5 g). Corrigir K⁺ (alvo 4,5–5,5 mEq/L) e Mg²⁺ e suspender drogas que alargam o QT. QT longo congênito: betabloqueador. Instável: desfibrilação não sincronizada (tabela acima).
+**[Sulfato de magnésio](#farmaco-sulfato-magnesio) 1–2 g** EV em 5–20 min = 2–4 mL da ampola a 50% (10 mL = 5 g). Corrigir K⁺ (alvo 4,5–5,5 mEq/L) e Mg²⁺ e suspender drogas que alargam o QT. QT longo congênito: betabloqueador. Instável: desfibrilação não sincronizada (tabela acima).
 
 Causas: QT longo congênito ou adquirido ([haloperidol](#farmaco-haloperidol), tricíclicos, cloroquina, cocaína), hipocalemia, hipomagnesemia, hipocalcemia, bradiarritmias malignas.
 

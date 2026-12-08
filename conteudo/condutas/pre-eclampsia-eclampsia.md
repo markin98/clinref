@@ -17,7 +17,7 @@ Use esta conduta na pré-eclâmpsia grave ou diante de convulsão durante a gest
 - Decúbito lateral esquerdo, O₂ e acionamento precoce da obstetrícia.
 - Tratamento definitivo: parto.
 
-## Sulfato de magnésio
+## [Sulfato de magnésio](#farmaco-sulfato-magnesio)
 
 MgSO₄ 50% (ampola de 10 mL = 5 g):
 
@@ -32,7 +32,7 @@ MgSO₄ 50% (ampola de 10 mL = 5 g):
 
 - Para PA ≥160×110, [hidralazina](#farmaco-hidralazina) 20 mg/1 mL: 1 ampola + 19 mL de água destilada (1 mg/mL); 5 mg (5 mL) EV e repetir 5 mg a cada 20 min se preciso (**máximo 30 mg**). Meta: reduzir a PA em 15–25% na primeira hora, sem queda abrupta; depois manter entre 140×90 e 150×100 mmHg.
 - Alternativa: nifedipino 10 mg VO, repetir a cada 20–30 min (máximo 30 mg).
-- Vigiar reflexo patelar presente, FR ≥12 irpm e diurese ≥25 mL/h. Antídoto: gluconato de cálcio 10%, 10 mL (1 g) EV lentamente.
+- Vigiar reflexo patelar presente, FR ≥12 irpm e diurese ≥25 mL/h. Antídoto: [gluconato de cálcio](#farmaco-gluconato-calcio) 10%, 10 mL (1 g) EV lentamente.
 - **IECA e BRA são contraindicados na gestação.** O nitroprussiato também está entre as opções para a crise hipertensiva na gestante: dose e limite de tempo na ficha do [nitroprussiato](#farmaco-nitroprussiato); preparo em [Crise hipertensiva](#tema-crise-hipertensiva).
 
 ## Em outras condutas

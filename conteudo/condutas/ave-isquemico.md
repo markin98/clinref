@@ -24,7 +24,7 @@ atualizado: 2026-12-07
 
 ## Primeiros 20 minutos
 
-1. **Glicemia:** se < 60 mg/dL, glicose 50% 40–60 mL EV (4–6 ampolas de 10 mL) + [tiamina](#farmaco-tiamina) EV antes, se etilista ou desnutrido.
+1. **Glicemia:** se < 60 mg/dL, [glicose 50%](#farmaco-glicose-50) 40–60 mL EV (4–6 ampolas de 10 mL) + [tiamina](#farmaco-tiamina) EV antes, se etilista ou desnutrido.
 2. **Horário-zero:** último momento visto bem.
 3. **[NIHSS](#ferramenta-nihss):** quantificar o déficit.
 4. **TC de crânio:** sem contraste, urgente.

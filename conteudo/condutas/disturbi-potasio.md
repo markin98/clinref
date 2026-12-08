@@ -3,7 +3,7 @@ titulo: Distúrbios do potássio
 area: renal
 ordem: 1
 tags: hiperpotassemia hipopotassemia eletrólitos
-fontes: guia-plantao
+fontes: guia-plantao, ukka-hipercalemia, fda-kcl
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -14,20 +14,20 @@ Use esta conduta para orientar o manejo inicial de hiperpotassemia e hipopotasse
 
 Na hiperpotassemia com K >6,5 ou ECG alterado, estabilize a membrana e inicie as medidas para reduzir o potássio:
 
-| Medida | Esquema do guia |
+| Medida | Esquema |
 |---|---|
-| Estabilizar membrana | Gluconato de cálcio 10%, 1 ampola + 50 mL de SF 0,9%, em 3 min; não reduz o K |
-| Solução polarizante | Insulina regular 10 UI + SG 50% 100 mL, ou 10 UI em SG 10% 500 mL |
+| Estabilizar membrana (só com ECG alterado) | [Gluconato de cálcio](#farmaco-gluconato-calcio) 10%, 30 mL EV em 10 min (UKKA); na PCR, cloreto de cálcio 10% 10 mL em 5 min. Efeito de 30–60 min: repetir se o ECG não melhorar. Não reduz o K |
+| Solução polarizante | Insulina regular 10 UI + 25 g de glicose ([SG 50%](#farmaco-glicose-50) 50 mL) EV (UKKA). Glicemia antes < 126 mg/dL: SG 10% a 50 mL/h por 5 h depois. Glicemia frequente (hipoglicemia) |
 | Beta-agonista | Salbutamol 4 jatos (spray) a cada 4 h, ou fenoterol 10–15 gotas por nebulização a cada 4 h |
 | Remoção de potássio | Poliestirenosulfonato de cálcio (Sorcal) 30 g VO a cada 4 h; manutenção a cada 12 h; furosemida EV |
 
 ## Hipopotassemia
 
-| Situação | Esquema do guia |
+| Situação | Esquema |
 |---|---|
-| Leve (K 3,0–3,5) | KCl xarope 6%, 10–30 mL VO a cada 6 h, ou comprimido de KCl 6 mEq, 1 comprimido a cada 6 h |
-| K <3,0 | KCl 10%, 2 ampolas + 500 mL de SF 0,9%, correr em 2–3 h por acesso periférico; evitar soro glicosado |
-| Protocolo alternativo (BIC) | KCl 30 mL + SF 0,9% 500 mL a 50 mL/h; referência usual: 20 mL de KCl a cada 12 h, ajustar à concentração disponível na instituição |
+| Leve (K 3,0–3,5) | KCl xarope 6%, 10–30 mL VO a cada 6 h, ou drágea de KCl 600 mg (8 mEq), 1 a cada 6 h |
+| K <3,0 | [KCl](#farmaco-cloreto-potassio) 10%, 2 ampolas (≈ 27 mEq) + 1.000 mL de SF 0,9%, em ≥ 3 h por acesso periférico; evitar soro glicosado |
+| Limites (bula) | K > 2,5: até 10 mEq/h e até 40 mEq/L. K < 2,0 com alteração no ECG ou paralisia: até 40 mEq/h com monitor contínuo. Nunca KCl sem diluir |
 
 ## Em outras condutas
 

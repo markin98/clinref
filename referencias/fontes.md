@@ -205,6 +205,13 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
+| fda-bicarbonato | Sodium bicarbonate injection (Hospira, reembalado por Henry Schein) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da484a2f-154f-48b4-8467-7a86729204c3 |
+| fda-gluconato-calcio | Calcium gluconate injection (Fresenius Kabi) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8b77c3d2-992d-4261-8421-9cfd07328fbf |
+| fda-magnesio | Magnesium sulfate injection 50% (Fresenius Kabi) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a5d362b-7aa7-40d3-898d-09407cce0713 |
+| fda-glicose-50 | 50% Dextrose injection (HealthFirst) — prescribing information (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=763b1cb8-1151-5f59-e053-2991aa0a4e01 |
+| fda-kcl | Potassium chloride for injection concentrate (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=559a0a8c-a8fe-40a5-b196-21f9308780ab |
+| fda-nacl-23 | Sodium chloride injection 23,4% (concentrado; reembalado por Henry Schein) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e81ffca-05c6-4fa0-8911-4b3cbfa71351 |
+| ukka-hipercalemia | UK Kidney Association — Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults (atualizada em jul. 2026) | 2026 | vigente | https://guidelines.ukkidney.org/hyperkalaemia/ |
 
 ## Atualização por diretriz — emergência, cardio e respiratório
 

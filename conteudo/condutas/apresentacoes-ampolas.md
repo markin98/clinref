@@ -3,7 +3,7 @@ titulo: Apresentações — o que vem em 1 ampola
 area: emerg
 ordem: 7
 tags: apresentação ampola frasco concentração mg/mL diluição converter dose em volume rótulo
-fontes: guia-plantao · bulas-anvisa · incor-norepinefrina · cristalia-tridil · cristalia-nitroprus · cristalia-dopacris
+fontes: guia-plantao · bulas-anvisa · rename-2024 · fda-gluconato-calcio · incor-norepinefrina · cristalia-tridil · cristalia-nitroprus · cristalia-dopacris
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -65,12 +65,13 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 
 | Solução | Concentração | 1 ampola ou frasco = |
 |---|---|---|
-| Bicarbonato de sódio 8,4% | 1 mEq/mL | 10 mL = 10 mEq · 250 mL = 250 mEq |
-| Gluconato de cálcio 10% | 100 mg/mL | 10 mL = 1 g (≈ 4,5 mEq de Ca²⁺) |
-| Sulfato de magnésio 50% | 500 mg/mL | 10 mL = 5 g |
-| Glicose 50% | 500 mg/mL | 10 mL = 5 g |
-| Cloreto de potássio 19,1% | 2,56 mEq/mL | 10 mL = 25,6 mEq |
-| Cloreto de sódio 20% | 3,4 mEq/mL | 10 mL = 34 mEq |
+| [Bicarbonato de sódio 8,4%](#farmaco-bicarbonato-sodio) | 1 mEq/mL | 10 mL = 10 mEq · 250 mL = 250 mEq |
+| [Gluconato de cálcio 10%](#farmaco-gluconato-calcio) | 100 mg/mL | 10 mL = 1 g (4,65 mEq de Ca²⁺) |
+| [Sulfato de magnésio 50%](#farmaco-sulfato-magnesio) | 500 mg/mL | 10 mL = 5 g |
+| [Glicose 50%](#farmaco-glicose-50) | 500 mg/mL | 10 mL = 5 g |
+| [Cloreto de potássio 19,1%](#farmaco-cloreto-potassio) | 2,56 mEq/mL | 10 mL = 25,6 mEq |
+| Cloreto de potássio 10% | 1,34 mEq/mL | 10 mL = 13,4 mEq |
+| [Cloreto de sódio 20%](#farmaco-cloreto-sodio-hipertonico) | 3,4 mEq/mL | 10 mL = 34 mEq |
 | Dipirona | 500 mg/mL | 2 mL = 1 g |
 | Ondansetrona | 2 mg/mL | 4 mL = 8 mg |
 | Metoclopramida | 5 mg/mL | 2 mL = 10 mg |

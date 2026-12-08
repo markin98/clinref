@@ -17,8 +17,8 @@ Cálcio corrigido = Ca medido + 0,8 × (4 − albumina).
 | Situação | Esquema do guia |
 |---|---|
 | Hipercalcemia | Hidratação 200–300 mL/h (diurese 100–150 mL/h) + pamidronato 60–90 mg EV em 4 h |
-| Hipocalcemia | Gluconato de cálcio 10%, 1 ampola + 50 mL de SF 0,9% ou SGI 5%, em 1 h |
-| Hipomagnesemia | Sulfato de magnésio 50%, 4–5 mL + 500 mL de SF 0,9%, correr em 4–5 h |
+| Hipocalcemia | [Gluconato de cálcio](#farmaco-gluconato-calcio) 10%, 1 ampola + 50 mL de SF 0,9% ou SGI 5%, em 1 h |
+| Hipomagnesemia | [Sulfato de magnésio](#farmaco-sulfato-magnesio) 50%, 4–5 mL + 500 mL de SF 0,9%, correr em 4–5 h |
 
 ## Hiperparatireoidismo e doença óssea na DRC
 

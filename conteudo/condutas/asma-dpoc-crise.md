@@ -18,7 +18,7 @@ Use na crise de asma ou exacerbação de DPOC para iniciar o tratamento e reaval
 | Fenoterol + Ipratrópio (nebulização) | Fenoterol 10–20 gotas (crianças: peso/3) + Ipratrópio 0,25mg/mL 30 gotas + 5mL SF0,9% |
 | Hidrocortisona | 100mg EV 24/24h |
 | Prednisona | 20mg VO 2cp (manutenção: 40mg/dia por 5–7 dias) |
-| Sulfato de Magnésio 10% (refratário) | 20mL+80mL SF0,9%, correr 20–30min |
+| [Sulfato de magnésio](#farmaco-sulfato-magnesio) 10% (refratário) | 20mL+80mL SF0,9%, correr 20–30min |
 | Adrenalina (refratariedade mantida) | 0,01mg/kg SC/IM (0,3–0,5mg a cada 20min) |
 | Terbutalina (alternativa) | 0,25mg SC 20/20min |
 

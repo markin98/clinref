@@ -62,7 +62,7 @@ Regime clássico de 21 h: {peso:150:mg:0:15000} em 1 h → {peso:50:mg:0:5000} e
 
 ## Intoxicação por tricíclicos
 
-**Antídoto:** bicarbonato de sódio. Indicado se **QRS > 100 ms**, arritmia ventricular ou hipotensão: {peso:1-2:mEq:0} em bolus, repetir até estreitar o QRS; alvo de pH 7,45–7,55. **Evitar fenitoína e antiarrítmicos IA/IC.** Convulsão → benzodiazepínico.
+**Antídoto:** [bicarbonato de sódio](#farmaco-bicarbonato-sodio). Indicado se **QRS > 100 ms**, arritmia ventricular ou hipotensão: {peso:1-2:mEq:0} em bolus, repetir até estreitar o QRS; alvo de pH 7,45–7,55. **Evitar fenitoína e antiarrítmicos IA/IC.** Convulsão → benzodiazepínico.
 
 ## Intoxicação anticolinérgica
 
@@ -98,7 +98,7 @@ Glucagon 3–5 mg EV (frasco-ampola de 1 mg; pode repetir); cálcio; **insulina 
 
 ## Intoxicação por bloqueadores de canal de cálcio
 
-Gluconato de cálcio 10% 30–60 mL EV (ampola de 10 mL = 1 g), ou cloreto em acesso central; insulina em alta dose, no mesmo esquema do betabloqueador (card acima) — é o pilar do suporte inotrópico aqui; noradrenalina; considerar ECMO no refratário.
+[Gluconato de cálcio](#farmaco-gluconato-calcio) 10% 30–60 mL EV (ampola de 10 mL = 1 g), ou cloreto em acesso central; insulina em alta dose, no mesmo esquema do betabloqueador (card acima) — é o pilar do suporte inotrópico aqui; noradrenalina; considerar ECMO no refratário.
 
 ## Intoxicação por monóxido de carbono
 
