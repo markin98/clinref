@@ -11,7 +11,7 @@ atualizado: 2026-12-08
 ## Taquicardia instável — sequência OSACO
 
 1. **Orientar** o paciente.
-2. **Sedoanalgesiar:** etomidato {peso:0.1-0.15:mg:1} EV lento (a 2 mg/mL, {peso:0.05-0.075:mL:1}) ± fentanil {peso:1-2:mcg:0} (a 50 mcg/mL, {peso:0.02-0.04:mL:1}). Outras opções na tabela abaixo.
+2. **Sedoanalgesiar:** com uma das opções da tabela de sedação abaixo.
 3. **Ambuzar:** bolsa-válvula-máscara pronta.
 4. **Sincronizar:** apertar **SYNC** e conferir a marcação sobre cada R antes de carregar.
 5. **Cardioverter** com a energia da tabela de choque.
@@ -35,13 +35,10 @@ FA instável: heparina não fracionada em bolus {peso:60-80:UI:0} (5.000 UI/mL; 
 
 | Fármaco | Dose |
 |---|---|
-| Etomidato | {peso:0.1-0.15:mg:1} EV lento |
 | [Diazepam](#farmaco-diazepam) | 5 mg + 10 mL de SF 0,9% EV lento |
 | [Midazolam](#farmaco-midazolam) | 3–5 mg + 10 mL de SF 0,9% EV lento |
 | Fentanil 50 mcg/mL | {peso:1-2:mcg:0} ({peso:0.02-0.04:mL:1}) |
 | Morfina | 2,5–10 mg + 5 mL de água destilada |
-
-> [!nota] Etomidato: aqui por peso (0,1–0,15 mg/kg); a tabela de sedação para cardioversão da seção de sedoanalgesia do guia antigo usa dose fixa de 20 mg. As duas convenções são usadas — confirme o protocolo local.
 
 ## Taquicardia estável — árvore diagnóstica
 
@@ -65,7 +62,7 @@ Adenosina: **metade da dose** em transplantado cardíaco ou por acesso central; 
 
 ### Fibrilação atrial e flutter
 
-- **Controle de FC:** [metoprolol](#farmaco-metoprolol) 2,5–5 mg EV em bolus de 2 min (ampola de 5 mg/5 mL), **até 3 doses**. Alternativa: deslanosídeo 0,4 mg (1 ampola de 0,4 mg/2 mL) EV lento. Flutter: mesmas drogas e doses.
+- **Controle de FC:** [metoprolol](#farmaco-metoprolol) 2,5–5 mg EV em bolus de 2 min (ampola de 5 mg/5 mL), **até 3 doses**. Flutter: mesmas drogas e doses.
 - **Controle de ritmo (FA):** [amiodarona](#farmaco-amiodarona) 300 mg (2 ampolas de 150 mg/3 mL) ou 5–7 mg/kg EV de ataque, sem passar de 30 mg/min; depois 1.200–3.000 mg em infusão contínua nas 24 h. A reversão costuma vir em 8–12 h. Acima de 2.100 mg/dia, mais hipotensão. Diluir em SG 5%; em veia periférica, no máximo 2 mg/mL.
 - Anticoagulação pelo [CHA₂DS₂-VA](#tema-arritmias-ecg-referencia).
 

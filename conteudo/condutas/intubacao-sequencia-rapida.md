@@ -56,8 +56,8 @@ Meta antes da indução: SpO₂ ≥ 94–95%.
 ## Indução
 
 - [Etomidato](#farmaco-etomidato) (2 mg/mL): 0,3 mg/kg EV = {peso:0.15:mL:1}. Estabilidade hemodinâmica; supressão adrenal — evitar em sepse se possível.
-- [Cetamina](#farmaco-cetamina) (50 mg/mL): 1–1,5 mg/kg EV = {peso:0.02-0.03:mL:1}. Preserva PA, broncodilatadora (boa escolha no asmático); cautela em cardiopatia isquêmica grave.
-- [Propofol](#farmaco-propofol): {peso:1-2:mg:0}. Ação rápida, reduz PIC; hipotensão significativa.
+- [Cetamina](#farmaco-cetamina) (50 mg/mL): 1–1,5 mg/kg EV = {peso:0.02-0.03:mL:1}. Preserva PA; cautela em cardiopatia isquêmica grave.
+- [Propofol](#farmaco-propofol): {peso:1-2:mg:0}. Ação rápida; hipotensão significativa.
 - [Midazolam](#farmaco-midazolam): {peso:0.1-0.3:mg:1}. Alternativa se os outros estiverem indisponíveis; início mais lento.
 - [Fentanil](#farmaco-fentanil) (50 mcg/mL), analgesia pré-indução: 2–3 mcg/kg EV lento = {peso:0.04-0.06:mL:1}.
 
