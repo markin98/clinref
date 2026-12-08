@@ -194,6 +194,8 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | figge-anion-gap | Figge et al. — Anion gap and hypoalbuminemia, Crit Care Med | 1998 | vigente | https://doi.org/10.1097/00003246-199811000-00019 |
 | cows-nida | Wesson e Ling — The Clinical Opiate Withdrawal Scale (COWS), J Psychoactive Drugs 2003 (versão do NIDA) | 2003 | vigente | https://nida.nih.gov/sites/default/files/ClinicalOpiateWithdrawalScale.pdf |
 | audit | AUDIT — site oficial do instrumento (Babor e OMS): perguntas e pontuação | consultado em 2026 | vigente | https://auditscreen.org/about/scoring-audit/ |
+| assist-oms | OMS — The Alcohol, Smoking and Substance Involvement Screening Test (ASSIST): manual for use in primary care (questionário v3.1 no apêndice A) | 2010 | vigente | https://www.afro.who.int/sites/default/files/2017-06/9789241599382_eng.pdf |
+| ciwa-ar | Sullivan et al. — CIWA-Ar, Br J Addict 1989 (formulário reproduzido pelo VA) | 1989 | vigente | https://www.ci2i.research.va.gov/paws/pdfs/CIWA-Ar.pdf |
 | niddk-tfg | NIDDK — Glomerular filtration rate equations, adults (CKD-EPI 2021; Inker et al., NEJM 2021) | revisada em 2025 | vigente | https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults |
 | nkf-estagios-drc | National Kidney Foundation — Stages of chronic kidney disease (G1–G5) | consultada em 2026 | vigente | https://www.kidney.org/kidney-topics/stages-chronic-kidney-disease-ckd |
 | cockcroft-gault | Cockcroft e Gault — Prediction of creatinine clearance from serum creatinine, Nephron | 1976 | vigente | https://pubmed.ncbi.nlm.nih.gov/1244564/ |

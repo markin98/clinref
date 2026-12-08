@@ -37,6 +37,7 @@ FERRAMENTAS = (
     'sofa',
     'cows',
     'audit',
+    'assist',
     'wells-tvp',
     'wells-tep',
     'cha2ds2-va',

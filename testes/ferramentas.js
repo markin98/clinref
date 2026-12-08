@@ -143,6 +143,31 @@ const DOMINIOS = {
     const marcadas = await page.$$eval('#v-det button[data-q="0"][aria-pressed="true"]', l => l.map(b => b.textContent.trim()));
     ok(JSON.stringify(marcadas) === JSON.stringify(['3≥ 25']), 'news2: ≥ 25 irpm marca só essa opção, não a de ≤ 8', marcadas);
 
+    // CIWA-Ar: cada degrau mostra o texto do formulário; degrau sem texto, os vizinhos
+    await abrir('ciwa');
+    await page.click('#zero');
+    ok((await page.textContent('#a0')).trim() === '0: sem náusea e sem vômitos', 'ciwa: degrau 0 descrito', await page.textContent('#a0'));
+    await page.click('#v-det button[data-d="1"][data-i="0"]');
+    ok((await page.textContent('#a0')).trim() === '1: náusea leve, sem vômitos', 'ciwa: degrau 1 descrito', await page.textContent('#a0'));
+    await page.click('#v-det button[data-d="1"][data-i="0"]');
+    ok((await page.textContent('#a0')).startsWith('2: entre 1 (náusea leve, sem vômitos) e 4 ('), 'ciwa: degrau 2 fica entre 1 e 4', await page.textContent('#a0'));
+    ok((await page.textContent('#a9')).trim() === '0: orientado e faz adições seriadas', 'ciwa: orientação descrita', await page.textContent('#a9'));
+    await page.click('#zero');
+
+    // ASSIST: soma das perguntas 2 a 7 (tabaco sem a 5); faixas do álcool diferem das outras substâncias
+    for (const [campos, sc, lv] of [
+      [{ sub: 'alc', q2: 2 }, '2', 'Risco baixo (0–10)'],
+      [{ sub: 'alc', q2: 6, q3: 5, q6: 3 }, '14', 'Risco moderado (11–26)'],
+      [{ sub: 'can', q2: 2, q3: 3 }, '5', 'Risco moderado (4–26)'],
+      [{ sub: 'tab', q2: 2, q5: 8 }, '2', 'Risco baixo (0–3)'],
+      [{ sub: 'tab', q2: 6, q3: 6, q4: 7, q5: 8, q6: 6, q7: 6 }, '31', 'Risco alto'],
+    ]) {
+      await abrir('assist');
+      for (const [k, v] of Object.entries(campos)) await page.selectOption(`#v-det #k-${k}`, String(v));
+      const r = await res();
+      ok(r.sc === sc && r.lv.startsWith(lv), `assist ${JSON.stringify(campos)} → ${sc}, "${lv}"`, r);
+    }
+
     await abrir('killip');
     const killip = await page.$$eval('#v-det tbody tr', l => l.map(tr => [...tr.children].map(c => c.textContent.trim())));
     ok(JSON.stringify(killip.map(l => [l[0], l[2]])) === JSON.stringify([['I', '~5%'], ['II', '~10%'], ['III', '~40%'], ['IV', '~80%']]), 'killip: 4 classes e mortalidade', killip);
