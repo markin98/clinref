@@ -24,8 +24,20 @@ def frente(texto, arq):
 
 # Ferramentas de TOOLS em app/index.html que condutas podem linkar (#ferramenta-<id>).
 # testes/test_build.py confere que esta lista é a mesma do app.
-FERRAMENTAS = ('ciwa', 'phq9', 'tus', 'conversor', 'glasgow', 'qsofa', 'wells-tvp', 'wells-tep', 'has-bled', 'bps',
-               'killip', 'atls')
+FERRAMENTAS = (
+    'ciwa',
+    'phq9',
+    'tus',
+    'conversor',
+    'glasgow',
+    'qsofa',
+    'wells-tvp',
+    'wells-tep',
+    'has-bled',
+    'bps',
+    'killip',
+    'atls',
+)
 
 TIPOS = {'aviso': 'warn', 'info': 'info', 'nota': 'cl', 'ok': 'ok'}
 
