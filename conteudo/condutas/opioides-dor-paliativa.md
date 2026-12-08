@@ -16,7 +16,7 @@ Use ao iniciar, titular ou trocar opioide para dor em cuidados paliativos. Absti
 |---|---|---|
 | Morfina VO (solução 10 mg/mL ou comprimido) | 5 mg (idoso/frágil: 2,5 mg) | 4/4 h fixo + resgate |
 | Morfina SC | 2,5 mg | 4/4 h fixo + resgate |
-| Morfina EV | 1–2 mg lento, titular a cada 10–15 min até analgesia | 4/4 h ou infusão contínua |
+| [Morfina](#farmaco-morfina) EV | 1–2 mg lento, titular a cada 10–15 min até analgesia | 4/4 h ou infusão contínua |
 | Codeína (dor leve a moderada) | 30 mg VO | 4/4 h (máx 360 mg/dia) |
 | Tramadol (dor moderada) | 50 mg VO/EV | 6/6 h (máx 400 mg/dia) |
 

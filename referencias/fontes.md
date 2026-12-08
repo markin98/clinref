@@ -123,6 +123,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | formulas-uso-corrente | Cockcroft-Gault, CKD-EPI, peso predito, correção de sódio e cálcio, déficit hídrico | — | vigente | — |
 | bulas-anvisa | Bulas e rótulos ANVISA — apresentações e concentrações | vigente | conferir por fármaco — varia por fabricante/hospital | — |
 | febrasgo-ms-pre-eclampsia | FEBRASGO e Ministério da Saúde — pré-eclâmpsia e eclâmpsia | vigente | vigente | — |
+| ms-gestacao-alto-risco | Ministério da Saúde — Manual de gestação de alto risco (Quadro 2: crise hipertensiva na gestante; eclâmpsia) | 2022 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf |
 | ms-dengue | Ministério da Saúde — Dengue: diagnóstico e manejo clínico, adulto e criança, 6ª edição | 2024 | vigente | https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view |
 | ancp-paliativos | Academia Nacional de Cuidados Paliativos (ANCP) — controle de sintomas e sedação paliativa | vigente | vigente | — |
 | wells-tvp | Wells et al. — Evaluation of D-Dimer in the Diagnosis of Suspected Deep-Vein Thrombosis (Wells TVP modificado), NEJM | 2003 | vigente | https://doi.org/10.1056/NEJMoa023153 |
@@ -167,11 +168,21 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-metoprolol | Metoprolol tartrate injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c1f998a-233d-4feb-6ea2-457702abd0d2 |
 | fda-hidralazina | Hydralazine hydrochloride injection (Fresenius Kabi) — prescribing information (DailyMed) | 2022 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8223c44a-73a9-4da5-a468-d1d8bdb0bbd6 |
 | fda-furosemida | Furosemide injection (Baxter) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c71371a7-75c5-45b8-b762-8d782d4c71bc |
+| acc-aha-fa-2023 | Joglar et al. — 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation, Circulation 2024;149:e1–e156 (tabelas de controle de FC e de cardioversão farmacológica) | 2023 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/ |
+| cmaj-last | Antel e Ingelmo — Local anesthetic systemic toxicity, CMAJ 2022;194:E1288 | 2022 | vigente | https://doi.org/10.1503/cmaj.220835 |
 
 ## Fichas de emergência — sedação, analgesia e bloqueio
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
+| fda-etomidato | Etomidate injection (Mylan) — prescribing information (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=461e34d1-b862-4a02-9727-548c907aac48 |
+| fda-cetamina | Ketamine hydrochloride injection (Amneal) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64a483f2-eb08-4993-84ce-9d8ddc757f2c |
+| cristalia-ketamin | Ketamin (cloridrato de escetamina) 50 mg/mL — bula para o profissional de saúde, Cristália | consultada em 2026 | vigente | https://cristalia.com.br/produto/341/bula-profissional |
+| fda-propofol | Diprivan (propofol) injectable emulsion (Fresenius Kabi) — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e3105799-a4b6-f3f4-e6e2-b2b29bbdb538 |
+| fda-fentanil | Fentanyl citrate injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bfa8018a-4cbc-434b-e09e-782872b0340a |
+| fda-morfina | Morphine sulfate injection (Hospira) — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809 |
+| fda-rocuronio | Rocuronium bromide injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c |
+| fda-sugamadex | Bridion (sugammadex) injection — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5171d883-fe8f-482c-97ab-40b00975b64a |
 
 ## Fichas de emergência — neurológicos e antídotos
 

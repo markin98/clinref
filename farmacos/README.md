@@ -60,6 +60,7 @@ nunca um arquivo novo.
 | Bupropiona | psicofarmaco | IRDN | — | [bupropiona.md](bupropiona.md) |
 | Buspirona | psicofarmaco | Azapirona | — | [buspirona.md](buspirona.md) |
 | Carbamazepina | psicofarmaco | Estabilizador | — | [carbamazepina.md](carbamazepina.md) |
+| Cetamina | emergencia | Anestésico dissociativo | — | [cetamina.md](cetamina.md) |
 | Clomipramina | psicofarmaco | Tricíclico | — | [clomipramina.md](clomipramina.md) |
 | Clonazepam | psicofarmaco | BZD | — | [clonazepam.md](clonazepam.md) |
 | Clonidina | cronico | Agonista α2 | — | [clonidina.md](clonidina.md) |
@@ -72,6 +73,8 @@ nunca um arquivo novo.
 | Dopamina | emergencia | Catecolamina | — | [dopamina.md](dopamina.md) |
 | Duloxetina | psicofarmaco | IRSN | — | [duloxetina.md](duloxetina.md) |
 | Escitalopram | psicofarmaco | ISRS | — | [escitalopram.md](escitalopram.md) |
+| Etomidato | emergencia | Hipnótico | — | [etomidato.md](etomidato.md) |
+| Fentanil | emergencia | Opioide | — | [fentanil.md](fentanil.md) |
 | Fluoxetina | psicofarmaco | ISRS | sim | [fluoxetina.md](fluoxetina.md) |
 | Fluvoxamina | psicofarmaco | ISRS | — | [fluvoxamina.md](fluvoxamina.md) |
 | Furosemida EV | emergencia | Diurético de alça | — | [furosemida.md](furosemida.md) |
@@ -91,6 +94,7 @@ nunca um arquivo novo.
 | Metoprolol EV | emergencia | Betabloqueador | — | [metoprolol.md](metoprolol.md) |
 | Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
 | Mirtazapina | psicofarmaco | NaSSA | — | [mirtazapina.md](mirtazapina.md) |
+| Morfina | emergencia | Opioide | — | [morfina.md](morfina.md) |
 | Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
 | Nitroglicerina EV | emergencia | Nitrato | — | [nitroglicerina.md](nitroglicerina.md) |
 | Nitroprussiato de sódio | emergencia | Vasodilatador | — | [nitroprussiato.md](nitroprussiato.md) |
@@ -99,8 +103,10 @@ nunca um arquivo novo.
 | Olanzapina | psicofarmaco | Atípico | — | [olanzapina.md](olanzapina.md) |
 | Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
 | Paroxetina | psicofarmaco | ISRS | — | [paroxetina.md](paroxetina.md) |
+| Propofol | emergencia | Hipnótico | — | [propofol.md](propofol.md) |
 | Quetiapina | psicofarmaco | Atípico | — | [quetiapina.md](quetiapina.md) |
 | Risperidona | psicofarmaco | Atípico | — | [risperidona.md](risperidona.md) |
+| Rocurônio | emergencia | Bloqueador neuromuscular | — | [rocuronio.md](rocuronio.md) |
 | Sertralina | psicofarmaco | ISRS | — | [sertralina.md](sertralina.md) |
 | Topiramato | psicofarmaco | Anticonvulsivante | — | [topiramato.md](topiramato.md) |
 | Trazodona | psicofarmaco | SARI | — | [trazodona.md](trazodona.md) |
@@ -119,7 +125,7 @@ nunca um arquivo novo.
 ├── TEMPLATE-psicofarmaco.md
 ├── TEMPLATE-cronico.md
 ├── TEMPLATE-emergencia.md
-└── <nome-generico>.md     # uma por fármaco (62 hoje)
+└── <nome-generico>.md     # uma por fármaco (68 hoje)
 ```
 
 ## Como adicionar um fármaco
