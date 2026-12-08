@@ -188,6 +188,15 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
+| fda-prometazina | Promethazine hydrochloride injection (Cardinal Health) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ce351d8-47be-4937-aad2-153208c93b53 |
+| fda-fenitoina | Phenytoin sodium injection (Henry Schein) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a52cf1bd-dc1f-47be-aba8-29066d9a50fb |
+| fda-fenobarbital | Phenobarbital sodium injection (Nexus) — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472da201-698e-4d2b-8c53-595461d85bb6 |
+| fda-tiamina | Thiamine hydrochloride injection (Meitheal) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3bfe8ac7-9294-4980-9635-90f8e6f6dd8e |
+| fda-naloxona | Naloxone hydrochloride injection (Baxter) — prescribing information (DailyMed) | 2020 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d8813be-6d22-46f1-ac25-0d8a817a521c |
+| fda-flumazenil | Flumazenil injection (Baxter) — prescribing information (DailyMed) | 2020 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8175c1eb-80af-48f1-813c-c8f0e736d894 |
+| aes-estado-de-mal | Glauser et al. — Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults (American Epilepsy Society), Epilepsy Curr 2016;16(1):48–61 — doses na figura 1 | 2016 | vigente | https://doi.org/10.5698/1535-7597-16.1.48 |
+| efns-wernicke | Galvin et al. — EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy, Eur J Neurol 2010;17:1408–1418 — recomendações lidas no resumo (texto completo fechado) | 2010 | vigente | https://doi.org/10.1111/j.1468-1331.2010.03153.x |
+| rename-2024 | Ministério da Saúde — Relação Nacional de Medicamentos Essenciais (RENAME) 2024, 2ª edição — apresentações disponíveis no SUS | 2024 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/relacao_nacional_medicamentos_2024_2ed.pdf |
 
 ## Fichas de emergência — eletrólitos e diversos
 

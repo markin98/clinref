@@ -27,7 +27,7 @@ Use no paciente em fim de vida: para ajustar a prescrição dos últimos dias e,
 |---|---|
 | [Midazolam](#farmaco-midazolam) (1ª linha) | Indução 2,5–5 mg SC/EV; manutenção 0,5–1 mg/h (10–60 mg/24 h), titular até o alívio do sintoma |
 | [Levomepromazina](#farmaco-levomepromazina) | 12,5–25 mg SC; manutenção 50–100 mg/24 h |
-| Fenobarbital (refratário) | 100–200 mg SC/EV; manutenção 600–1200 mg/24 h |
+| [Fenobarbital](#farmaco-fenobarbital) (refratário) | 100–200 mg SC/EV; manutenção 600–1200 mg/24 h |
 
 > [!nota] **Manter a analgesia em paralelo** — sedativo não é analgésico. Titular pela **ausência de desconforto**, não por um nível de consciência alvo. Sedação paliativa proporcional e bem indicada não abrevia a vida e é distinta de eutanásia.
 

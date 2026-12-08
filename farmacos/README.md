@@ -74,7 +74,10 @@ nunca um arquivo novo.
 | Duloxetina | psicofarmaco | IRSN | — | [duloxetina.md](duloxetina.md) |
 | Escitalopram | psicofarmaco | ISRS | — | [escitalopram.md](escitalopram.md) |
 | Etomidato | emergencia | Hipnótico | — | [etomidato.md](etomidato.md) |
+| Fenitoína | emergencia | Anticonvulsivante | — | [fenitoina.md](fenitoina.md) |
+| Fenobarbital | emergencia | Barbitúrico | — | [fenobarbital.md](fenobarbital.md) |
 | Fentanil | emergencia | Opioide | — | [fentanil.md](fentanil.md) |
+| Flumazenil | emergencia | Antagonista benzodiazepínico | — | [flumazenil.md](flumazenil.md) |
 | Fluoxetina | psicofarmaco | ISRS | sim | [fluoxetina.md](fluoxetina.md) |
 | Fluvoxamina | psicofarmaco | ISRS | — | [fluvoxamina.md](fluvoxamina.md) |
 | Furosemida EV | emergencia | Diurético de alça | — | [furosemida.md](furosemida.md) |
@@ -95,6 +98,7 @@ nunca um arquivo novo.
 | Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
 | Mirtazapina | psicofarmaco | NaSSA | — | [mirtazapina.md](mirtazapina.md) |
 | Morfina | emergencia | Opioide | — | [morfina.md](morfina.md) |
+| Naloxona | emergencia | Antagonista opioide | — | [naloxona.md](naloxona.md) |
 | Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
 | Nitroglicerina EV | emergencia | Nitrato | — | [nitroglicerina.md](nitroglicerina.md) |
 | Nitroprussiato de sódio | emergencia | Vasodilatador | — | [nitroprussiato.md](nitroprussiato.md) |
@@ -103,11 +107,13 @@ nunca um arquivo novo.
 | Olanzapina | psicofarmaco | Atípico | — | [olanzapina.md](olanzapina.md) |
 | Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
 | Paroxetina | psicofarmaco | ISRS | — | [paroxetina.md](paroxetina.md) |
+| Prometazina | emergencia | Anti-histamínico fenotiazínico | — | [prometazina.md](prometazina.md) |
 | Propofol | emergencia | Hipnótico | — | [propofol.md](propofol.md) |
 | Quetiapina | psicofarmaco | Atípico | — | [quetiapina.md](quetiapina.md) |
 | Risperidona | psicofarmaco | Atípico | — | [risperidona.md](risperidona.md) |
 | Rocurônio | emergencia | Bloqueador neuromuscular | — | [rocuronio.md](rocuronio.md) |
 | Sertralina | psicofarmaco | ISRS | — | [sertralina.md](sertralina.md) |
+| Tiamina (vitamina B1) | emergencia | Vitamina | — | [tiamina.md](tiamina.md) |
 | Topiramato | psicofarmaco | Anticonvulsivante | — | [topiramato.md](topiramato.md) |
 | Trazodona | psicofarmaco | SARI | — | [trazodona.md](trazodona.md) |
 | Trifluoperazina | psicofarmaco | Típico | — | [trifluoperazina.md](trifluoperazina.md) |

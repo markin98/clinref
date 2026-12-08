@@ -42,7 +42,7 @@ Gatilho: serotoninérgico associado a outro (ISRS + tramadol, triptano, IMAO, li
 
 - Deficiência de tiamina no etilista e no desnutrido. **Emergência** e subdiagnosticada
 - Tríade clássica (confusão + ataxia + oftalmoplegia/nistagmo) presente em **menos de 20%** — não esperar por ela
-- Tiamina no tratamento da encefalopatia de Wernicke: **500mg EV 8/8h por 2–3 dias** (diluída em 100–250mL de SF 0,9%, correr em 30min) → **250mg/dia EV/IM por mais 3–5 dias** → manutenção **100mg/dia VO**. **Profilaxia** no etilista sem sinais de Wernicke: **250–300mg/dia**. Em ambos os casos, **antes de qualquer carga de glicose**
+- [Tiamina](#farmaco-tiamina) no tratamento da encefalopatia de Wernicke: **500mg EV 8/8h por 2–3 dias** (diluída em 100–250mL de SF 0,9%, correr em 30min) → **250mg/dia EV/IM por mais 3–5 dias** → manutenção **100mg/dia VO**. **Profilaxia** no etilista sem sinais de Wernicke: **250–300mg/dia**. Em ambos os casos, **antes de qualquer carga de glicose**
 - **Sempre antes ou junto da glicose** — carga glicídica sem tiamina precipita o quadro
 - Não tratada evolui para **síndrome de Korsakoff**: amnésia anterógrada irreversível com confabulação
 

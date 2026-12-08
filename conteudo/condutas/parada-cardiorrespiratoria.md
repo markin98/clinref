@@ -98,7 +98,7 @@ atualizado: 2026-12-07
 |---|---|
 | Tensão (pneumotórax) | Descompressão com agulha — **2º EIC na linha hemiclavicular** (ou 5º EIC na linha axilar média) + dreno torácico |
 | Tamponamento cardíaco | Pericardiocentese; preparar toracotomia se trauma |
-| Toxinas | Naloxona (opioides) · bicarbonato (tricíclicos) · flumazenil (benzodiazepínico — cautela: pode precipitar convulsão) |
+| Toxinas | [Naloxona](#farmaco-naloxona) (opioides) · bicarbonato (tricíclicos) · [flumazenil](#farmaco-flumazenil) (benzodiazepínico — cautela: pode precipitar convulsão) |
 | Trombose coronariana (IAM) | Angioplastia primária; fibrinolítico se indisponível |
 | Trombose pulmonar (TEP) | Alteplase 50 mg (frasco-ampola de 50 mg) IV em bolus; manter RCP prolongada (pode passar de 60 min) |
 

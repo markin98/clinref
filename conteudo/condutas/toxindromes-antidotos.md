@@ -3,7 +3,7 @@ titulo: Toxíndromes e antídotos
 area: tox
 ordem: 1
 tags: intoxicação exógena envenenamento overdose toxíndrome antídoto opioide naloxona flumazenil paracetamol N-acetilcisteína tricíclico bicarbonato anticolinérgico simpatomimético cocaína colinérgico organofosforado carbamato chumbinho atropina pralidoxima lítio metanol etilenoglicol fomepizol betabloqueador bloqueador de canal de cálcio insulina alta dose monóxido de carbono metemoglobinemia azul de metileno serotoninérgica carvão ativado CIATox
-fontes: extrip, extrip-litio, nac-paracetamol, dart-paracetamol, organofosforado, eddleston-organofosforado, ciatox
+fontes: extrip, extrip-litio, nac-paracetamol, dart-paracetamol, organofosforado, eddleston-organofosforado, ciatox, fda-naloxona, fda-flumazenil
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -46,13 +46,13 @@ Miose, sudorese e **DUMBELS**: diarreia, poliúria, miose, broncorreia, êmese, 
 
 ## Intoxicação por opioides
 
-**Antídoto:** naloxona.
+**Antídoto:** [naloxona](#farmaco-naloxona).
 
-0,4 mg EV a cada 2–3 min até FR > 12 (não até acordar); sem acesso, 0,8 mg IM. Meia-vida **menor** que a do opioide — vigiar re-sedação e considerar infusão contínua. Em dependente crônico, começar com 0,04–0,1 mg para evitar abstinência aguda. Sem resposta após ~10 mg, rever o diagnóstico.
+0,4–2 mg EV a cada 2–3 min até a respiração melhorar (não até acordar); sem acesso venoso, IM ou SC. Em dependente crônico, doses de 0,1–0,2 mg tituladas, para não precipitar abstinência aguda. Efeito **mais curto** que o de muitos opioides — vigiar re-sedação; repetir ou fazer infusão. Sem resposta após 10 mg, rever o diagnóstico.
 
 ## Intoxicação por benzodiazepínicos
 
-**Flumazenil — raramente indicado.** 0,2 mg EV em 30 s, repetir a cada 1 min até 1 mg. **Contraindicado** em uso crônico de BZD, co-ingestão de tricíclico ou proconvulsivante, e epilepsia — risco de convulsão refratária, já que se retira o freio GABA. Suporte ventilatório resolve a maioria.
+**[Flumazenil](#farmaco-flumazenil) — raramente indicado.** Suporte ventilatório resolve a maioria. Se usar: 0,2 mg EV em 30 s → 0,3 mg → 0,5 mg a cada 1 min até 3 mg. **Não usar** em uso crônico de BZD, co-ingestão de tricíclico ou proconvulsivante, convulsão prévia ou BZD dado para estado de mal — risco de convulsão refratária, já que se retira o freio GABA.
 
 ## Intoxicação por paracetamol
 

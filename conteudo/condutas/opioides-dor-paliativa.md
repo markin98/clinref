@@ -51,7 +51,7 @@ Use ao iniciar, titular ou trocar opioide para dor em cuidados paliativos. Absti
 | Sonolência excessiva | Comum nos primeiros dias; se persistir, reduzir a dose em 25% ou rotacionar o opioide |
 | Prurido | Anti-histamínico; se refratário, considerar rotação do opioide |
 | Delirium/mioclonia (neurotoxicidade) | Hidratar, reduzir dose, rotacionar o opioide; avaliar função renal (acúmulo de metabólitos da morfina) |
-| Depressão respiratória | Rara se a titulação for adequada. FR < 8 + rebaixamento: **naloxona diluída** — 1 ampola (0,4 mg) em 9 mL SF, fazer 1 mL (0,04 mg) a cada 1–2 min até reverter |
+| Depressão respiratória | Rara se a titulação for adequada. FR < 8 + rebaixamento: **[naloxona](#farmaco-naloxona) diluída** — 1 ampola (0,4 mg) em 9 mL SF, fazer 1 mL (0,04 mg) a cada 1–2 min até reverter |
 
 > [!aviso] **Naloxona em dose plena no paciente paliativo precipita crise de dor e abstinência** — sempre diluir e titular. Sonolência isolada, sem bradipneia, **não** é indicação de naloxona.
 
