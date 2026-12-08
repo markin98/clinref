@@ -47,7 +47,7 @@ Use ao iniciar, titular ou trocar opioide para dor em cuidados paliativos. Absti
 | Efeito | Conduta |
 |---|---|
 | Constipação | **Profilaxia obrigatória desde a 1ª dose** (não desenvolve tolerância): bisacodil 5–10 mg à noite, ou lactulose 15–30 mL 12/12 h, ou polietilenoglicol 1 sachê/dia; associar sene se necessário |
-| Náusea/vômito | Geralmente transitória (3–5 dias): metoclopramida 10 mg 8/8 h, ou [haloperidol](#farmaco-haloperidol) 1–2 mg/dia |
+| Náusea/vômito | Geralmente transitória (3–5 dias): [metoclopramida](#farmaco-metoclopramida) 10 mg 8/8 h, ou [haloperidol](#farmaco-haloperidol) 1–2 mg/dia |
 | Sonolência excessiva | Comum nos primeiros dias; se persistir, reduzir a dose em 25% ou rotacionar o opioide |
 | Prurido | Anti-histamínico; se refratário, considerar rotação do opioide |
 | Delirium/mioclonia (neurotoxicidade) | Hidratar, reduzir dose, rotacionar o opioide; avaliar função renal (acúmulo de metabólitos da morfina) |

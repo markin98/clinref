@@ -16,7 +16,7 @@ Use diante de anafilaxia ou reação alérgica que exija tratamento e observaç�
 |---|---|
 | Adrenalina IM 1:1000 (1ª opção) | 0,3–0,5mg adulto / 0,01mL/kg criança (máx 0,3mL); repetir em 5–15min se necessário |
 | Adrenalina IV (casos graves/PCR) | Diluir 1amp em 9mL SF0,9%, fazer 0,1–0,3mL em 5min |
-| Metilprednisolona ou Hidrocortisona | 125mg ou 500mg EV |
+| Metilprednisolona ou [hidrocortisona](#farmaco-hidrocortisona) | 125mg ou 500mg EV |
 | Difenidramina ou [Prometazina](#farmaco-prometazina) (Fenergan) | IM |
 | Famotidina (anti-H2 adjuvante) | 20mg EV — a ranitidina foi retirada do mercado |
 

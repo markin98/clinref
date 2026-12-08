@@ -72,10 +72,10 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 | [Cloreto de potássio 19,1%](#farmaco-cloreto-potassio) | 2,56 mEq/mL | 10 mL = 25,6 mEq |
 | Cloreto de potássio 10% | 1,34 mEq/mL | 10 mL = 13,4 mEq |
 | [Cloreto de sódio 20%](#farmaco-cloreto-sodio-hipertonico) | 3,4 mEq/mL | 10 mL = 34 mEq |
-| Dipirona | 500 mg/mL | 2 mL = 1 g |
-| Ondansetrona | 2 mg/mL | 4 mL = 8 mg |
-| Metoclopramida | 5 mg/mL | 2 mL = 10 mg |
-| Hidrocortisona | Pó liofilizado | 1 frasco = 100 mg ou 500 mg |
+| [Dipirona](#farmaco-dipirona) | 500 mg/mL | 2 mL = 1 g |
+| [Ondansetrona](#farmaco-ondansetrona) | 2 mg/mL | 4 mL = 8 mg |
+| [Metoclopramida](#farmaco-metoclopramida) | 5 mg/mL | 2 mL = 10 mg |
+| [Hidrocortisona](#farmaco-hidrocortisona) | Pó liofilizado | 1 frasco = 100 mg ou 500 mg |
 
 ## Em outras condutas
 
