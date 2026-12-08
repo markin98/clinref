@@ -18,18 +18,18 @@ atualizado: 2026-12-07
 
 ## Analgesia
 
-- Fentanil (50 mcg/mL), 1ª linha: 1–2 mcg/kg/h. 50 mL + 50 mL de SF 0,9% (25 mcg/mL) → {peso:0.04-0.08:mL/h:1}. Ajustar pela BPS/CPOT.
+- [Fentanil](#farmaco-fentanil) (50 mcg/mL), 1ª linha: 1–2 mcg/kg/h. 50 mL + 50 mL de SF 0,9% (25 mcg/mL) → {peso:0.04-0.08:mL/h:1}. Ajustar pela BPS/CPOT.
 - Remifentanil: {peso:0.05-0.2:mcg/min:1}. Meia-vida curta; ideal se extubação precoce prevista.
-- Morfina (10 mg/mL), alternativa: 2 ampolas + 98 mL de SF 0,9%; iniciar a 5 mL/h e titular pela resposta.
+- [Morfina](#farmaco-morfina) (10 mg/mL), alternativa: 2 ampolas + 98 mL de SF 0,9%; iniciar a 5 mL/h e titular pela resposta.
 
 ## Sedação
 
 Associar conforme a meta de RASS.
 
-- Propofol 1% (10 mg/mL): 5–50 mcg/kg/min = {peso:0.03-0.3:mL/h:1}. Despertar rápido e previsível; hipotensão e síndrome da infusão em doses altas ou prolongadas.
+- [Propofol](#farmaco-propofol) 1% (10 mg/mL): 5–50 mcg/kg/min = {peso:0.03-0.3:mL/h:1}. Despertar rápido e previsível; hipotensão e síndrome da infusão em doses altas ou prolongadas.
 - [Midazolam](#farmaco-midazolam) (5 mg/mL): 0,02–0,2 mg/kg/h. 20 mL + 80 mL de SF 0,9% (1 mg/mL) → {peso:0.02-0.2:mL/h:1}. Acumula na disfunção hepática ou renal; maior risco de delirium.
 - Dexmedetomidina (100 mcg/mL, ampola de 2 mL): 0,2–0,7 mcg/kg/h (até 1,4 na prática). 2 mL + 48 mL de SF 0,9% (4 mcg/mL) → {peso:0.05-0.175:mL/h:1} para 0,2–0,7. Menos delirium; não serve como sedação profunda isolada.
-- Cetamina (50 mg/mL), adjuvante na sedação difícil: 10 mL + 240 mL de SF 0,9% (2 mg/mL); iniciar a ~26 mL/h e titular pela resposta.
+- [Cetamina](#farmaco-cetamina) (50 mg/mL), adjuvante na sedação difícil: 10 mL + 240 mL de SF 0,9% (2 mg/mL); iniciar a ~26 mL/h e titular pela resposta.
 
 > [!nota] **Esquema simples, sem cálculo por peso:** fentanil 4 ampolas + 160 mL de SF 0,9% e midazolam 4 ampolas + 160 mL de SF 0,9%, cada um iniciando a 5–8 mL/h.
 
@@ -46,7 +46,7 @@ Pós-IOT, por 24–48 h.
 > [!aviso] **Sedação profunda obrigatória antes de bloquear** e durante o bloqueio: o bloqueador não seda nem tira a dor.
 
 - Cisatracúrio (2 mg/mL), opção no nefro ou hepatopata: 50 mL + 50 mL de SF 0,9% (1 mg/mL) → {peso:0.12:mL/h:1}.
-- Rocurônio (10 mg/mL): 10 mL + 90 mL de SF 0,9% (1 mg/mL) → {peso:0.48-0.72:mL/h:1}.
+- [Rocurônio](#farmaco-rocuronio) (10 mg/mL): 10 mL + 90 mL de SF 0,9% (1 mg/mL) → {peso:0.48-0.72:mL/h:1}.
 
 ## RASS — Richmond Agitation-Sedation Scale
 

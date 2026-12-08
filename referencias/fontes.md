@@ -175,6 +175,14 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
+| fda-etomidato | Etomidate injection (Mylan) — prescribing information (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=461e34d1-b862-4a02-9727-548c907aac48 |
+| fda-cetamina | Ketamine hydrochloride injection (Amneal) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64a483f2-eb08-4993-84ce-9d8ddc757f2c |
+| cristalia-ketamin | Ketamin (cloridrato de escetamina) 50 mg/mL — bula para o profissional de saúde, Cristália | consultada em 2026 | vigente | https://cristalia.com.br/produto/341/bula-profissional |
+| fda-propofol | Diprivan (propofol) injectable emulsion (Fresenius Kabi) — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e3105799-a4b6-f3f4-e6e2-b2b29bbdb538 |
+| fda-fentanil | Fentanyl citrate injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bfa8018a-4cbc-434b-e09e-782872b0340a |
+| fda-morfina | Morphine sulfate injection (Hospira) — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809 |
+| fda-rocuronio | Rocuronium bromide injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c |
+| fda-sugamadex | Bridion (sugammadex) injection — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5171d883-fe8f-482c-97ab-40b00975b64a |
 
 ## Fichas de emergência — neurológicos e antídotos
 

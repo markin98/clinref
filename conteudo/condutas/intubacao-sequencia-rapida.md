@@ -3,9 +3,9 @@ titulo: Intubação em sequência rápida
 area: emerg
 ordem: 4
 tags: IOT intubação orotraqueal via aérea difícil 7 P LEMON SOAP-ME Cormack capnografia
-fontes: Literatura de via aérea difícil e sequência rápida de intubação (7 P's, LEMON, SOAP-ME) · Difficult Airway Society — algoritmos de via aérea não intubável
+fontes: Literatura de via aérea difícil e sequência rápida de intubação (7 P's, LEMON, SOAP-ME) · Difficult Airway Society — algoritmos de via aérea não intubável · fda-rocuronio
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 ## Quando intubar
@@ -55,16 +55,16 @@ Meta antes da indução: SpO₂ ≥ 94–95%.
 
 ## Indução
 
-- Etomidato (2 mg/mL): 0,3 mg/kg EV = {peso:0.15:mL:1}. Estabilidade hemodinâmica; supressão adrenal — evitar em sepse se possível.
-- Cetamina (50 mg/mL): 1–1,5 mg/kg EV = {peso:0.02-0.03:mL:1}. Preserva PA, broncodilatadora (boa escolha no asmático); cautela em cardiopatia isquêmica grave.
-- Propofol: {peso:1-2:mg:0}. Ação rápida, reduz PIC; hipotensão significativa.
+- [Etomidato](#farmaco-etomidato) (2 mg/mL): 0,3 mg/kg EV = {peso:0.15:mL:1}. Estabilidade hemodinâmica; supressão adrenal — evitar em sepse se possível.
+- [Cetamina](#farmaco-cetamina) (50 mg/mL): 1–1,5 mg/kg EV = {peso:0.02-0.03:mL:1}. Preserva PA, broncodilatadora (boa escolha no asmático); cautela em cardiopatia isquêmica grave.
+- [Propofol](#farmaco-propofol): {peso:1-2:mg:0}. Ação rápida, reduz PIC; hipotensão significativa.
 - [Midazolam](#farmaco-midazolam): {peso:0.1-0.3:mg:1}. Alternativa se os outros estiverem indisponíveis; início mais lento.
-- Fentanil (50 mcg/mL), analgesia pré-indução: 2–3 mcg/kg EV lento = {peso:0.04-0.06:mL:1}.
+- [Fentanil](#farmaco-fentanil) (50 mcg/mL), analgesia pré-indução: 2–3 mcg/kg EV lento = {peso:0.04-0.06:mL:1}.
 
 ## Bloqueio neuromuscular
 
 - Succinilcolina (suxametônio — mesmo fármaco): 1–2 mg/kg. Diluir 1 frasco de 100 mg em 10 mL de água destilada (10 mg/mL) e aspirar {peso:0.1-0.2:mL:1}. Início em 45–60 s; duração de 6–10 min.
-- Rocurônio (10 mg/mL): 1–1,2 mg/kg EV puro = {peso:0.1-0.12:mL:1}. Início em 60 s; duração de 30–60 min; reversível com sugamadex.
+- [Rocurônio](#farmaco-rocuronio) (10 mg/mL): 1–1,2 mg/kg EV puro = {peso:0.1-0.12:mL:1}. Início em cerca de 1 min; com 0,6 mg/kg o relaxamento dura ~30 min, e doses maiores duram mais (no idoso, 1,2 mg/kg durou em mediana 94 min); reversível com sugamadex.
 
 > [!aviso] Succinilcolina: evitar em hipercalemia (ou suspeita), doença neuromuscular, queimado ou imobilizado há mais de 48–72 h e insuficiência renal grave.
 

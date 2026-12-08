@@ -36,14 +36,14 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 
 | Droga | Concentração | 1 ampola ou frasco = |
 |---|---|---|
-| Etomidato | 2 mg/mL | 10 mL = 20 mg |
-| Cetamina | 50 mg/mL | 10 mL = 500 mg · 2 mL = 100 mg |
-| Propofol 1% | 10 mg/mL | 20 mL = 200 mg |
+| [Etomidato](#farmaco-etomidato) | 2 mg/mL | 10 mL = 20 mg |
+| [Cetamina](#farmaco-cetamina) | 50 mg/mL | 10 mL = 500 mg · 2 mL = 100 mg |
+| [Propofol 1%](#farmaco-propofol) | 10 mg/mL | 20 mL = 200 mg |
 | [Midazolam](#farmaco-midazolam) | 5 mg/mL ou 1 mg/mL | 3 mL = 15 mg · 5 mL = 5 mg |
-| Fentanil | 50 mcg/mL | 10 mL = 500 mcg · 2 mL = 100 mcg |
-| Morfina | 10 mg/mL | 1 mL = 10 mg |
+| [Fentanil](#farmaco-fentanil) | 50 mcg/mL | 10 mL = 500 mcg · 2 mL = 100 mcg |
+| [Morfina](#farmaco-morfina) | 10 mg/mL | 1 mL = 10 mg |
 | Succinilcolina | Pó; + 10 mL de AD = 10 mg/mL | 1 frasco = 100 mg |
-| Rocurônio | 10 mg/mL | 5 mL = 50 mg |
+| [Rocurônio](#farmaco-rocuronio) | 10 mg/mL | 5 mL = 50 mg |
 | Cisatracúrio | 2 mg/mL | 5 mL = 10 mg |
 | Dexmedetomidina | 100 mcg/mL | 2 mL = 200 mcg |
 
