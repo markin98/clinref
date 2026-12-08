@@ -123,6 +123,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | formulas-uso-corrente | Cockcroft-Gault, CKD-EPI, peso predito, correção de sódio e cálcio, déficit hídrico | — | vigente | — |
 | bulas-anvisa | Bulas e rótulos ANVISA — apresentações e concentrações | vigente | conferir por fármaco — varia por fabricante/hospital | — |
 | febrasgo-ms-pre-eclampsia | FEBRASGO e Ministério da Saúde — pré-eclâmpsia e eclâmpsia | vigente | vigente | — |
+| ms-gestacao-alto-risco | Ministério da Saúde — Manual de gestação de alto risco (Quadro 2: crise hipertensiva na gestante; eclâmpsia) | 2022 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf |
 | ms-dengue | Ministério da Saúde — Dengue: diagnóstico e manejo clínico, adulto e criança, 6ª edição | 2024 | vigente | https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view |
 | ancp-paliativos | Academia Nacional de Cuidados Paliativos (ANCP) — controle de sintomas e sedação paliativa | vigente | vigente | — |
 | wells-tvp | Wells et al. — Evaluation of D-Dimer in the Diagnosis of Suspected Deep-Vein Thrombosis (Wells TVP modificado), NEJM | 2003 | vigente | https://doi.org/10.1056/NEJMoa023153 |
@@ -167,6 +168,8 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-metoprolol | Metoprolol tartrate injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c1f998a-233d-4feb-6ea2-457702abd0d2 |
 | fda-hidralazina | Hydralazine hydrochloride injection (Fresenius Kabi) — prescribing information (DailyMed) | 2022 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8223c44a-73a9-4da5-a468-d1d8bdb0bbd6 |
 | fda-furosemida | Furosemide injection (Baxter) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c71371a7-75c5-45b8-b762-8d782d4c71bc |
+| acc-aha-fa-2023 | Joglar et al. — 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation, Circulation 2024;149:e1–e156 (tabelas de controle de FC e de cardioversão farmacológica) | 2023 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/ |
+| cmaj-last | Antel e Ingelmo — Local anesthetic systemic toxicity, CMAJ 2022;194:E1288 | 2022 | vigente | https://doi.org/10.1503/cmaj.220835 |
 
 ## Fichas de emergência — sedação, analgesia e bloqueio
 

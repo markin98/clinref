@@ -3,7 +3,7 @@ titulo: Arritmias e ECG
 area: cardio
 ordem: 1
 tags: taquicardia bradicardia FA flutter TSV TV torsades cardioversão desfibrilação OSACO adenosina amiodarona atropina
-fontes: aha-acls · fda-amiodarona · SBC, Diretriz de Fibrilação Atrial · Bulas registradas na ANVISA (apresentações)
+fontes: aha-acls · acc-aha-fa-2023 · fda-amiodarona · SBC, Diretriz de Fibrilação Atrial · Bulas registradas na ANVISA (apresentações)
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -65,8 +65,8 @@ Adenosina: **metade da dose** em transplantado cardíaco ou por acesso central; 
 
 ### Fibrilação atrial e flutter
 
-- **Controle de FC:** [metoprolol](#farmaco-metoprolol) 5 mg (1 ampola de 5 mg/5 mL) EV em 5 min, repetir a cada 5 min até **máx. 15 mg**. Alternativa: deslanosídeo 0,4 mg (1 ampola de 0,4 mg/2 mL) EV lento. Flutter: mesmas drogas e doses.
-- **Controle de ritmo (FA):** amiodarona 150–300 mg (1–2 ampolas de 150 mg/3 mL) EV em 10 min; impregnação 900 mg/24 h.
+- **Controle de FC:** [metoprolol](#farmaco-metoprolol) 2,5–5 mg EV em bolus de 2 min (ampola de 5 mg/5 mL), **até 3 doses**. Alternativa: deslanosídeo 0,4 mg (1 ampola de 0,4 mg/2 mL) EV lento. Flutter: mesmas drogas e doses.
+- **Controle de ritmo (FA):** [amiodarona](#farmaco-amiodarona) 300 mg (2 ampolas de 150 mg/3 mL) ou 5–7 mg/kg EV de ataque, sem passar de 30 mg/min; depois 1.200–3.000 mg em infusão contínua nas 24 h. A reversão costuma vir em 8–12 h. Acima de 2.100 mg/dia, mais hipotensão. Diluir em SG 5%; em veia periférica, no máximo 2 mg/mL.
 - Anticoagulação pelo [CHA₂DS₂-VA](#tema-arritmias-ecg-referencia).
 
 ### TV monomórfica sustentada (QRS largo)
