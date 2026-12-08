@@ -191,6 +191,8 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | statpearls-osmolalidade | Serum Osmolality — StatPearls (NCBI Bookshelf) | consultada em 2026 | vigente | https://www.ncbi.nlm.nih.gov/books/NBK567764/ |
 | payne-calcio | Payne et al. — Interpretation of serum calcium in patients with abnormal serum proteins, BMJ | 1973 | vigente | https://doi.org/10.1136/bmj.4.5893.643 |
 | figge-anion-gap | Figge et al. — Anion gap and hypoalbuminemia, Crit Care Med | 1998 | vigente | https://doi.org/10.1097/00003246-199811000-00019 |
+| cows-nida | Wesson e Ling — The Clinical Opiate Withdrawal Scale (COWS), J Psychoactive Drugs 2003 (versão do NIDA) | 2003 | vigente | https://nida.nih.gov/sites/default/files/ClinicalOpiateWithdrawalScale.pdf |
+| audit | AUDIT — site oficial do instrumento (Babor e OMS): perguntas e pontuação | consultado em 2026 | vigente | https://auditscreen.org/about/scoring-audit/ |
 | niddk-tfg | NIDDK — Glomerular filtration rate equations, adults (CKD-EPI 2021; Inker et al., NEJM 2021) | revisada em 2025 | vigente | https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults |
 | nkf-estagios-drc | National Kidney Foundation — Stages of chronic kidney disease (G1–G5) | consultada em 2026 | vigente | https://www.kidney.org/kidney-topics/stages-chronic-kidney-disease-ckd |
 | cockcroft-gault | Cockcroft e Gault — Prediction of creatinine clearance from serum creatinine, Nephron | 1976 | vigente | https://pubmed.ncbi.nlm.nih.gov/1244564/ |

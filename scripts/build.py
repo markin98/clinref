@@ -35,6 +35,8 @@ FERRAMENTAS = (
     'news2-escala2',
     'sirs',
     'sofa',
+    'cows',
+    'audit',
     'wells-tvp',
     'wells-tep',
     'has-bled',

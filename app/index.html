@@ -361,8 +361,8 @@ const TOOLS=[
 ['Escalas',[
  ['ciwa','CIWA-Ar','Abstinência alcoólica'],
  ['phq9','PHQ-9','Rastreio e gravidade de depressão'],
- ['','COWS','Abstinência de opioides'],
- ['','AUDIT','Uso de álcool'],
+ ['cows','COWS','Abstinência de opioides'],
+ ['audit','AUDIT','Uso de álcool'],
  ['','ASSIST (OMS)','Uso de substâncias'],
  ['glasgow','Glasgow','Nível de consciência e TCE · 3 a 15'],
  ['qsofa','qSOFA','Gravidade em suspeita de sepse'],
@@ -544,8 +544,8 @@ function dominios(o){return{t:o.t,
  render(){return`<p>${o.intro}</p>${o.d.map(([n,,ops],i)=>`<div class="item"><div class="q" id="q${i}">${esc(n)}</div><div class="seg v" role="group" aria-labelledby="q${i}">${ops.map(([p,x],j)=>`<button type="button" data-q="${i}" data-o="${j}" data-v="${p}" aria-pressed="false"><b>${p}</b><span>${esc(x)}</span></button>`).join('')}</div></div>`).join('')}${resBox}${o.depois||''}<p class="src">Fonte: ${o.fonte}</p>`},
  bind(el){const s=o.d.map(()=>null);const up=()=>{el.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',s[+b.dataset.q]===+b.dataset.o));
   const falta=o.d.filter((_,i)=>s[i]===null).map(x=>x[0].toLowerCase());
-  if(falta.length){el.querySelector('#sc').textContent='—';el.querySelector('#lv').innerHTML=`<b>Incompleta</b><br>Falta: ${esc(falta.join(', '))}`;return}
-  const p=o.d.map((x,i)=>x[2][s[i]][0]),t=p.reduce((a,b)=>a+b,0),[n,d]=o.faixa(t,p);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=`<b>${n}</b><br>${d}<br>${o.d.map((x,i)=>x[1]+p[i]).join(o.sep||'')} = ${t}`};
+  if(falta.length){el.querySelector('#sc').textContent='—';const f=falta.join(', ');el.querySelector('#lv').innerHTML=`<b>Incompleta</b><br>${f.length<=60?'Falta: '+esc(f):`Faltam ${falta.length} de ${o.d.length} itens`}`;return}
+  const p=o.d.map((x,i)=>x[2][s[i]][0]),t=p.reduce((a,b)=>a+b,0),[n,d]=o.faixa(t,p);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=`<b>${n}</b><br>${d}${o.d.length>8?'':`<br>${o.d.map((x,i)=>x[1]+p[i]).join(o.sep||'')} = ${t}`}`};
   el.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b){s[+b.dataset.q]=+b.dataset.o;up()}});up()}}}
 /* NEWS2 (RCP 2017). A escala 2 de SpO₂ é só para insuficiência respiratória hipercápnica confirmada por gasometria. */
 function NEWS2(e){const sat=e===1?['SpO₂ — escala 1','SpO₂ ',[[3,'≤ 91%'],[2,'92–93%'],[1,'94–95%'],[0,'≥ 96%']]]
@@ -711,6 +711,26 @@ sofa:dominios({t:'SOFA',intro:'Disfunção orgânica na sepse: o pior valor de c
  faixa:t=>t>=2?['≥ 2 pontos','Aumento de 2 ou mais em relação ao basal, por infecção, define <b>sepse</b> (mortalidade em torno de 10%). Sem disfunção prévia conhecida, o basal é 0.']:['Abaixo de 2','Sem disfunção orgânica pelo critério de sepse, se o basal era 0.'],
  depois:`<a class="go" href="#tema-choque">Choque: ressuscitação e alvos${I.chev}</a>`,
  fonte:lnk('Sepsis-3 (Singer et al., JAMA 2016), tabela 1, adaptada de Vincent et al.','https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/')+'.'}),
+cows:dominios({t:'COWS',intro:'Escala clínica de abstinência de opioides (11 itens). Pontue só o que se deve à abstinência: taquicardia logo após esforço, por exemplo, não conta.',sep:' + ',
+ d:[['Pulso em repouso (bpm), após 1 min sentado ou deitado','FC ',[[0,'≤ 80'],[1,'81–100'],[2,'101–120'],[4,'> 120']]],
+  ['Gastrintestinal (última meia hora)','GI ',[[0,'Sem sintomas'],[1,'Cólica abdominal'],[2,'Náusea ou fezes amolecidas'],[3,'Vômito ou diarreia'],[5,'Vários episódios de diarreia ou vômito']]],
+  ['Sudorese (última meia hora, sem explicação pela temperatura ou atividade)','Sud ',[[0,'Sem calafrio ou rubor'],[1,'Relata calafrio ou rubor'],[2,'Rubor ou umidade visível no rosto'],[3,'Gotas de suor na testa ou no rosto'],[4,'Suor escorrendo pelo rosto']]],
+  ['Tremor (mãos estendidas)','Tremor ',[[0,'Sem tremor'],[1,'Sentido ao toque, não visível'],[2,'Tremor leve visível'],[4,'Tremor grosseiro ou abalos musculares']]],
+  ['Inquietação (durante a avaliação)','Inq ',[[0,'Consegue ficar parado'],[1,'Relata dificuldade, mas consegue ficar parado'],[3,'Mexe pernas e braços com frequência'],[5,'Não fica parado mais que alguns segundos']]],
+  ['Bocejos (durante a avaliação)','Boc ',[[0,'Nenhum'],[1,'1 ou 2 vezes'],[2,'3 ou mais vezes'],[4,'Várias vezes por minuto']]],
+  ['Pupilas','Pup ',[[0,'Mióticas ou normais para a luz do ambiente'],[1,'Possivelmente maiores que o normal'],[2,'Moderadamente dilatadas'],[5,'Tão dilatadas que só se vê a borda da íris']]],
+  ['Ansiedade ou irritabilidade','Ans ',[[0,'Nenhuma'],[1,'Relata irritabilidade ou ansiedade crescente'],[2,'Claramente irritado ou ansioso'],[4,'Tão irritado ou ansioso que mal participa da avaliação']]],
+  ['Dor óssea ou articular (com dor prévia, só o que a abstinência acrescenta)','Dor ',[[0,'Ausente'],[1,'Desconforto difuso leve'],[2,'Relata dor difusa intensa em articulações ou músculos'],[4,'Esfrega articulações ou músculos e não para quieto de desconforto']]],
+  ['Piloereção','Pilo ',[[0,'Pele lisa'],[3,'Piloereção palpável ou pelos eriçados nos braços'],[5,'Piloereção evidente']]],
+  ['Coriza ou lacrimejamento (sem explicação por resfriado ou alergia)','Cor ',[[0,'Ausente'],[1,'Congestão nasal ou olhos úmidos'],[2,'Coriza ou lacrimejamento'],[4,'Coriza constante ou lágrimas escorrendo']]]],
+ faixa:t=>t>36?['> 36 · abstinência grave','']:t>=25?['25–36 · moderadamente grave','']:t>=13?['13–24 · moderada','']:t>=5?['5–12 · leve','']:['Abaixo de 5','Abaixo da faixa de abstinência leve.'],
+ depois:`<div class="cl info">Repetir a escala ao longo do tempo para acompanhar. A conduta usa a COWS para decidir quando iniciar a buprenorfina.</div><a class="go" href="#tema-opioides">Opioides: abstinência e tratamento${I.chev}</a>`,
+ fonte:lnk('Wesson e Ling, 2003 — versão do NIDA','https://nida.nih.gov/sites/default/files/ClinicalOpiateWithdrawalScale.pdf')+'.'}),
+audit:dominios({t:'AUDIT',intro:'Teste de identificação de problemas relacionados ao uso de álcool (OMS), 10 perguntas sobre o último ano. "Dose" é a dose padrão de bebida.',sep:' + ',
+ d:[['Com que frequência você toma bebida alcoólica?', '1 ', [[0, 'Nunca'], [1, '1 vez por mês ou menos'], [2, '2 a 4 vezes por mês'], [3, '2 a 3 vezes por semana'], [4, '4 ou mais vezes por semana']]], ['Num dia em que bebe, quantas doses toma?', '2 ', [[0, '1 ou 2'], [1, '3 ou 4'], [2, '5 ou 6'], [3, '7 a 9'], [4, '10 ou mais']]], ['Com que frequência toma 6 ou mais doses numa ocasião?', '3 ', [[0, 'Nunca'], [1, 'Menos de 1 vez por mês'], [2, 'Mensalmente'], [3, 'Semanalmente'], [4, 'Diariamente ou quase']]], ['No último ano, com que frequência não conseguiu parar de beber depois de começar?', '4 ', [[0, 'Nunca'], [1, 'Menos de 1 vez por mês'], [2, 'Mensalmente'], [3, 'Semanalmente'], [4, 'Diariamente ou quase']]], ['No último ano, com que frequência deixou de fazer o que se esperava de você por causa da bebida?', '5 ', [[0, 'Nunca'], [1, 'Menos de 1 vez por mês'], [2, 'Mensalmente'], [3, 'Semanalmente'], [4, 'Diariamente ou quase']]], ['No último ano, com que frequência precisou beber pela manhã para se recuperar de uma bebedeira?', '6 ', [[0, 'Nunca'], [1, 'Menos de 1 vez por mês'], [2, 'Mensalmente'], [3, 'Semanalmente'], [4, 'Diariamente ou quase']]], ['No último ano, com que frequência sentiu culpa ou remorso depois de beber?', '7 ', [[0, 'Nunca'], [1, 'Menos de 1 vez por mês'], [2, 'Mensalmente'], [3, 'Semanalmente'], [4, 'Diariamente ou quase']]], ['No último ano, com que frequência não lembrou o que aconteceu na noite anterior por causa da bebida?', '8 ', [[0, 'Nunca'], [1, 'Menos de 1 vez por mês'], [2, 'Mensalmente'], [3, 'Semanalmente'], [4, 'Diariamente ou quase']]], ['Você ou outra pessoa já se machucou por causa da sua bebida?', '9 ', [[0, 'Não'], [2, 'Sim, mas não no último ano'], [4, 'Sim, no último ano']]], ['Algum parente, amigo, médico ou outro profissional já se preocupou com sua bebida ou sugeriu que você diminuísse?', '10 ', [[0, 'Não'], [2, 'Sim, mas não no último ano'], [4, 'Sim, no último ano']]]],
+ faixa:t=>t>=15?['≥ 15 · provável dependência','Sugere transtorno por uso de álcool moderado a grave.']:t>=8?['8–14 · consumo de risco ou nocivo','']:['0–7 · baixo risco',''],
+ depois:`<a class="go" href="#tema-abstinencia-alcool">Abstinência alcoólica${I.chev}</a>`,
+ fonte:lnk('AUDIT — site oficial (Babor e OMS): perguntas e pontuação','https://auditscreen.org/about/scoring-audit/')+'.'}),
 };
 
 let quickDraft=new Set();
