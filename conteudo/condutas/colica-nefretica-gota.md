@@ -22,7 +22,7 @@ Use para consultar os esquemas do guia para cólica nefrética e crise de gota.
 
 Gota: evitar AAS/alopurinol na crise.
 
-> [!nota] Cuidados paliativos (opioides, dispneia, sororoca, sedação paliativa) → ver seção **09 · Paliativos**.
+> [!nota] Cuidados paliativos (opioides, dispneia, sororoca, sedação paliativa) → ainda no [Guia de Plantão](../guias/plantao/guia_bolso_plantao.html#pal), até a migração dos paliativos.
 ## Em outras condutas
 
 [Analgésicos e AINEs](#tema-analgesicos-aine)

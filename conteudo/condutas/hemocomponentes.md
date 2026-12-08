@@ -18,8 +18,8 @@ Use para consultar indicações, limiares e cuidados na transfusão de hemocompo
 | Plaquetas | 1 unidade/7–10kg; transfundir se <10.000, ou <20.000 com febre/mucosite/anticoagulante, ou <50.000 com sangramento GI/genitourinário ou procedimento; >100.000 se sangramento em SNC/oftálmico ou cirurgia neuro/oftalmológica. Incremento <5.000 = refratário |
 | Plasma fresco congelado | Deficiência de fatores + sangramento ativo, ou RNI>1,5/TTPa>1,5x antes de procedimento invasivo |
 | Crioprecipitado | Hipofibrinogenemia — 1 unidade/10kg |
-| Ácido Tranexâmico 250mg/5mL | 1amp+50–100mL SF0,9% EV, ou 2–3amp+250mL 8/8h |
-| Vitamina K | 1amp IM (coagulopatia/sangramento associado a varfarina ou colestase) |
+| Ácido Tranexâmico 250mg/5mL | Sangramento clínico: 1amp+50–100mL SF0,9% EV, ou 2–3amp+250mL 8/8h. No trauma o esquema é outro: ver [Avaliação inicial — XABCDE](#tema-avaliacao-inicial-xabcde) |
+| Vitamina K | Coagulopatia/sangramento associado a varfarina ou colestase. Dose, via e apresentação em [Coagulograma alterado e vitamina K](#tema-coagulograma-vitamina-k) |
 
 > [!nota] **TRALI:** anticorpos do plasma do doador reagem contra leucócitos do receptor; ocorre até 6h da transfusão. Tratamento é suporte (não é reação alérgica clássica).
 

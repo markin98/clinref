@@ -38,9 +38,9 @@ atualizado: 2026-12-07
 
 | Agente | Antídoto / conduta | Dose e cuidados |
 |---|---|---|
-| **Opioide** | Naloxona | 0,4 mg EV a cada 2–3 min até FR > 12 (não até acordar); sem acesso, 0,8 mg IM. Meia-vida **menor** que a do opioide — vigiar re-sedação e considerar infusão contínua. Em dependente crônico, começar com 0,04–0,1 mg para evitar abstinência aguda |
+| **Opioide** | Naloxona | 0,4 mg EV a cada 2–3 min até FR > 12 (não até acordar); sem acesso, 0,8 mg IM. Meia-vida **menor** que a do opioide — vigiar re-sedação e considerar infusão contínua. Em dependente crônico, começar com 0,04–0,1 mg para evitar abstinência aguda. Sem resposta após ~10 mg, rever o diagnóstico |
 | **Benzodiazepínico** | Flumazenil — **raramente indicado** | 0,2 mg EV em 30 s, repetir a cada 1 min até 1 mg. **Contraindicado** em uso crônico de BZD, co-ingestão de tricíclico ou proconvulsivante, e epilepsia — risco de convulsão refratária, já que se retira o freio GABA. Suporte ventilatório resolve a maioria |
-| **Paracetamol** | N-acetilcisteína | Regime clássico de 21 h: {peso:150:mg:0:15000} em 1 h → {peso:50:mg:0:5000} em 4 h → {peso:100:mg:0:10000} em 16 h. Regime encurtado de 12 h (mesma dose total, menos reação anafilactoide): {peso:100:mg:0:10000} em 2 h → {peso:200:mg:0:20000} em 10 h. **Calcular com no máximo 100 kg de peso.** Iniciar em < 8 h da ingestão dá proteção quase completa; **não atrasar esperando nível sérico** se a apresentação for tardia ou a dose alta |
+| **Paracetamol** | N-acetilcisteína | Regime clássico de 21 h: {peso:150:mg:0:15000} em 1 h → {peso:50:mg:0:5000} em 4 h → {peso:100:mg:0:10000} em 16 h. Regime encurtado de 12 h (mesma dose total, menos reação anafilactoide): {peso:100:mg:0:10000} em 2 h → {peso:200:mg:0:20000} em 10 h. **Calcular com no máximo 100 kg de peso.** Iniciar em < 8 h da ingestão dá proteção quase completa; **não atrasar esperando nível sérico** se a apresentação for tardia ou a dose alta. Sem N-acetilcisteína EV: VO {peso:140:mg:0:14000} de ataque, depois {peso:70:mg:0:7000} de 4/4 h, 17 doses |
 | **Tricíclico** | Bicarbonato de sódio | Indicado se **QRS > 100 ms**, arritmia ventricular ou hipotensão: {peso:1-2:mEq:0} em bolus, repetir até estreitar o QRS; alvo de pH 7,45–7,55. **Evitar fenitoína e antiarrítmicos IA/IC.** Convulsão → benzodiazepínico |
 | **Anticolinérgico** | Benzodiazepínico + resfriamento | A base do tratamento é sintomática. Fisostigmina apenas em delírio anticolinérgico puro e grave, com **ECG sem alargamento de QRS** — contraindicada se houver suspeita de tricíclico (risco de assistolia). **Bicarbonato não é antídoto de anticolinérgico**, e sim do bloqueio de canal de sódio |
 | **Simpatomimético / cocaína** | Benzodiazepínico | [Diazepam](#farmaco-diazepam) 5–10 mg EV (ampola de 2 mL = 10 mg) ou [midazolam](#farmaco-midazolam) 2,5–5 mg EV, **repetidos e titulados** até sedação leve — controlam agitação, HAS, taquicardia e hipertermia de uma vez. **Não usar betabloqueador** (estímulo alfa sem oposição). Dor torácica: nitrato e benzodiazepínico; se QRS largo, bicarbonato |
@@ -66,19 +66,6 @@ atualizado: 2026-12-07
 | Alcalose respiratória seguida de acidose metabólica | Salicilato — alcalinizar a urina; diálise se grave |
 | Bradicardia + hipotensão refratária | Betabloqueador, bloqueador de canal de cálcio, digoxina, clonidina, organofosforado |
 | Hipoglicemia persistente | Insulina, sulfonilureia (usar octreotida), álcool, betabloqueador |
-
-## Esquemas do Guia de Plantão
-
-O guia antigo traz também estas apresentações e esquemas. Na intoxicação por paracetamol, descreve N-acetilcisteína por via oral: ataque de 140 mg/kg, seguido de 17 doses de 70 mg/kg a cada 4 h.
-
-| Situação | Esquema do guia antigo |
-|---|---|
-| Intoxicação por organofosforado ou carbamato (“chumbinho”) | Atropina 0,5 mg/mL: 1–2 ampolas em bolus, repetir até controle dos sintomas muscarínicos; o guia não estabelece dose máxima |
-| Intoxicação por cocaína com sintomas adrenérgicos | Midazolam: diluir 1 ampola em 9 mL de água destilada e administrar 5 mL. Como alternativa, diazepam conforme intensidade |
-| Intoxicação por opioide | Naloxona 0,4 mg EV a cada 2–3 min até FR >12, máximo aproximado de 10 mg; sem acesso, 0,8 mg IM. Manter suporte ventilatório e vigiar re-sedação |
-| Intoxicação por benzodiazepínico | Flumazenil 0,2 mg EV em 30 s; repetir a cada minuto até 1 mg. Evitar em uso crônico de BZD ou coingestão de tricíclico; suporte ventilatório costuma bastar |
-
-Na intoxicação grave por cocaína com taquicardia ventricular ou QRS largo, o guia orienta bicarbonato de sódio e desaconselha betabloqueador.
 
 ## Em outras condutas
 

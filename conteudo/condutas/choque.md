@@ -48,7 +48,7 @@ atualizado: 2026-12-07
 - **Séptico com noradrenalina em dose crescente — associar vasopressina** 0,03 U/min (dose fixa). Sugerida quando a noradrenalina passa de ~{peso:0.25-0.5:mcg/min:1}; poupa catecolamina.
 - **PA inadequada com noradrenalina + vasopressina — acrescentar adrenalina** {peso:0.01-0.5:mcg/min:1}. Onde não há vasopressina, a adrenalina pode ser a associada à noradrenalina.
 - **Disfunção cardíaca com hipoperfusão persistente apesar de volume e PA adequados — dobutamina** (12,5 mg/mL, ampola de 20 mL = 250 mg) {peso:2.5-20:mcg/min:0}, associada à noradrenalina; ou adrenalina isolada. Não há dado suficiente para preferir dobutamina ou milrinona; **levosimendana não é recomendada** nesse cenário.
-- **Anafilaxia — adrenalina IM 0,3–0,5 mg** (1 mg/mL, ampola de 1 mL = 1 mg) na face lateral da coxa. Primeira droga, antes de qualquer outra; repetir a cada 5–15 min.
+- **Anafilaxia — adrenalina IM primeiro**, na face lateral da coxa, antes de qualquer outra droga. Dose e repetição em [Anafilaxia e alergias](#tema-anafilaxia-alergia).
 - **Bradicardia como mecanismo:** atropina, depois marca-passo. **Dopamina caiu em desuso:** mais taquiarritmia e sinal de maior mortalidade.
 
 > [!nota] **Acesso periférico não é motivo para atrasar.** A diretriz vigente de sepse sugere **iniciar o vasopressor em veia periférica** para restaurar a PAM, em vez de esperar o acesso central. Use a veia mais calibrosa e proximal possível, vigie o sítio de perto e providencie o acesso central em seguida. Diluições: [Aminas vasoativas](#tema-aminas-vasoativas).
