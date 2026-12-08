@@ -5,7 +5,7 @@ classe_app: AD
 subclasse: Tricíclico
 marcas: Tofranil
 uso: Enurese (≥ 6 anos), pânico, depressão.
-dose: 25 mg → 75–150 mg · máx 300 mg (internação)
+dose: 25 mg → 75–150 mg · ambulatório até 200 mg · internação até 300 mg
 apresentacoes: Drágeas 10, 25 mg · pamoato cáps 75, 150 mg
 farmacocinetica: t½ 8–20 h (→ desipramina) · CYP2D6, 1A2, 2C19
 alertas: Anticolinérgico, ortostática, QTc, ↓ limiar convulsivo.

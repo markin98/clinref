@@ -5,7 +5,7 @@ classe_app: AN
 subclasse: BZD
 marcas: Dormonid
 uso: Agitação grave (IM), sedação para procedimento.
-dose: Agitação 5–10 mg IM (idoso 2,5 mg) · IV 1–2,5 mg titulado
+dose: Agitação até 15 mg IM; com haloperidol 7,5–15 mg (idoso 2,5 mg) · IV 1–2,5 mg titulado
 apresentacoes: Amp 5 mg/mL e 1 mg/mL · comp 7,5, 15 mg
 farmacocinetica: t½ 1,5–3 h · CYP3A4
 alertas: Depressão respiratória: monitorar SpO2, sobretudo com álcool ou opioides.

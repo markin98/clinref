@@ -3,7 +3,7 @@ titulo: Antipsicóticos
 area: psiq
 ordem: 2
 tags: metabólico · EPS
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · fda-olanzapina
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -29,7 +29,7 @@ Antagonismo D2 associado a bloqueio 5HT2A — menos extrapiramidal, mais custo m
 |---|---|---|---|
 | **Risperidona** | 1–6mg/dia | Sintomas positivos; **impulsividade e agressividade** (TEA, TPB) em dose baixa; tiques | A partir de **4mg**: EPS e a **maior hiperprolactinemia** entre os atípicos |
 | **Paliperidona** | 3–12mg/dia · depot mensal a semestral | Metabólito ativo da risperidona; **má adesão** — a melhor opção depot | Mesmo perfil de prolactina |
-| **Olanzapina** | 5–20mg/dia (até 30 em mania) · IM 10mg | Mania e agitação aguda; paciente que **precisa ganhar peso** | **Risco metabólico alto.** Nunca IM junto de BZD parenteral |
+| **Olanzapina** | 5–20mg/dia · IM 10mg | Mania e agitação aguda; paciente que **precisa ganhar peso** | **Risco metabólico alto.** Nunca IM junto de BZD parenteral |
 | **Quetiapina** | 25–800mg/dia | **Depressão bipolar** (300mg XR), sintomas negativos. Dose sedativa (25–100mg) ≠ dose antipsicótica (400–800mg); **não usar dose baixa só para insônia** (risco metabólico sem benefício demonstrado) | Sedação intensa, hipotensão, peso, QTc |
 | **Ziprasidona** | 80–160mg/dia | Neutralidade metabólica | **QTc**; exige **tomar com refeição** — em jejum a absorção cai pela metade |
 | **Lurasidona** | 40–160mg/dia | Depressão bipolar com neutralidade metabólica | Acatisia; exige refeição de ≥350 kcal |
