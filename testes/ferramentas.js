@@ -61,7 +61,7 @@ const DOMINIOS = {
     for (const id of [...Object.keys(MARCAR), ...Object.keys(DOMINIOS), 'killip', 'atls'])
       ok(lista.includes('#ferramenta-' + id), `lista de escalas tem ${id}`);
     ok(!lista.some(h => /#escalas$/.test(h)), 'lista de escalas não aponta mais para o guia anterior (#escalas)');
-    ok(lista.some(h => /guia_bolso_plantao\.html#calc$/.test(h)), 'calculadoras do Plantão continuam (parte 2 da etapa 5)');
+    ok(!lista.some(h => /guia_bolso_plantao\.html#calc$/.test(h)), 'calculadoras do Plantão não apontam mais para o guia anterior');
 
     for (const [id, { pts, casos }] of Object.entries(MARCAR)) {
       await abrir(id);

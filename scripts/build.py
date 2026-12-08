@@ -43,6 +43,12 @@ FERRAMENTAS = (
     'bicarbonato',
     'osmolaridade',
     'anion-gap',
+    'dengue',
+    'tfg',
+    'infusao',
+    'gotejamento',
+    'qtc',
+    'pam',
 )
 
 TIPOS = {'aviso': 'warn', 'info': 'info', 'nota': 'cl', 'ok': 'ok'}
