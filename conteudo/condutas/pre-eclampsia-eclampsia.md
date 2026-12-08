@@ -30,7 +30,7 @@ MgSO₄ 50% (ampola de 10 mL = 5 g):
 
 ## Hipertensão e vigilância
 
-- Para PA ≥160×110, hidralazina 20 mg/1 mL: 1 ampola + 19 mL de SF (1 mg/mL); administrar 5 mL EV lentamente e repetir 5–10 mg a cada 20 min (máximo 20–30 mg). Alvo: PAS 140–155 × PAD 90–105, com queda gradual.
+- Para PA ≥160×110, [hidralazina](#farmaco-hidralazina) 20 mg/1 mL: 1 ampola + 19 mL de SF (1 mg/mL); administrar 5 mL EV lentamente e repetir 5–10 mg a cada 20 min (máximo 20–30 mg). Alvo: PAS 140–155 × PAD 90–105, com queda gradual.
 - Alternativa: nifedipino 10 mg VO, repetir a cada 20–30 min (máximo 30 mg).
 - Vigiar reflexo patelar presente, FR ≥12 irpm e diurese ≥25 mL/h. Antídoto: gluconato de cálcio 10%, 10 mL (1 g) EV lentamente.
 - Não usar IECA/BRA nem nitroprussiato.

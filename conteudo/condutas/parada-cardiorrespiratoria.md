@@ -61,11 +61,11 @@ atualizado: 2026-12-07
 | Droga | Dose | Limite |
 |---|---|---|
 | Adrenalina | 1 mg IV/IO = 1 ampola (1 mg/mL), a cada 3–5 min — dose fixa, não é por kg | Sem limite — **nunca aumentar a dose** |
-| Amiodarona | 300 mg → 150 mg = 2 ampolas → 1 ampola (150 mg/3 mL) — dose fixa | Máximo 2 doses (450 mg) |
-| Lidocaína (alternativa) | {peso:1-1.5:mg:0} → {peso:0.5-0.75:mg:1} | Máximo {peso:3:mg:0} |
+| [Amiodarona](#farmaco-amiodarona) | 300 mg → 150 mg = 2 ampolas → 1 ampola (150 mg/3 mL) — dose fixa | Máximo 2 doses (450 mg) |
+| [Lidocaína](#farmaco-lidocaina) (alternativa) | {peso:1-1.5:mg:0} → {peso:0.5-0.75:mg:1} | Máximo {peso:3:mg:0} |
 | Bicarbonato 8,4% | {peso:1:mEq:0} (mL = mEq) | Só se hipercalemia, acidose grave ou intoxicação por tricíclico |
 | Sulfato de magnésio 50% | 1–2 g (ampola de 10 mL = 5 g: fazer 2–4 mL) | Torsades ou hipomagnesemia |
-| Atropina | — | Removida das diretrizes de PCR |
+| [Atropina](#farmaco-atropina) | — | Removida das diretrizes de PCR |
 
 ## Via aérea na PCR
 

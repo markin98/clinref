@@ -18,7 +18,7 @@ Medicação via oral, uma destas:
 |---|---|
 | Captopril | 25–50 mg VO |
 | [Clonidina](#farmaco-clonidina) | 0,1–0,2 mg VO |
-| Hidralazina | 25–50 mg VO |
+| [Hidralazina](#farmaco-hidralazina) | 25–50 mg VO |
 
 ## Emergência (com lesão aguda de órgão-alvo)
 

@@ -161,6 +161,12 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | cristalia-tridil | Tridil (nitroglicerina) 5 mg/mL — bula para o profissional de saúde, Cristália | consultada em 2026 | vigente | https://www.cristalia.com.br/produto/177/bula-profissional |
 | cristalia-nitroprus | Nitroprus (nitroprusseto de sódio) 50 mg — bula para o profissional de saúde, Cristália | consultada em 2026 | vigente | https://www.cristalia.com.br/produto/138/bula-profissional |
 | cristalia-dopacris | Dopacris (cloridrato de dopamina) 5 mg/mL — página do produto, Cristália | consultada em 2026 | vigente | https://www.cristalia.com.br/produto/solucao-injetavel-5-mgml-2 |
+| fda-amiodarona | Amiodarone hydrochloride injection (Fresenius Kabi) — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9772ab48-2ef1-4b9f-9a27-794f3e7e5c7a |
+| fda-lidocaina | Lidocaine hydrochloride and 5% dextrose injection (Baxter) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0 |
+| fda-atropina | Atropine sulfate injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ad8916e7-206e-409e-2582-30d072845dd4 |
+| fda-metoprolol | Metoprolol tartrate injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c1f998a-233d-4feb-6ea2-457702abd0d2 |
+| fda-hidralazina | Hydralazine hydrochloride injection (Fresenius Kabi) — prescribing information (DailyMed) | 2022 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8223c44a-73a9-4da5-a468-d1d8bdb0bbd6 |
+| fda-furosemida | Furosemide injection (Baxter) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c71371a7-75c5-45b8-b762-8d782d4c71bc |
 
 ## Fichas de emergência — sedação, analgesia e bloqueio
 

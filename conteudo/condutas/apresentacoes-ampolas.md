@@ -19,16 +19,16 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 | Noradrenalina, rótulo "4 mg/4 mL" | 1 mg/mL de base | 4 mL = 4 mg de base |
 | [Dobutamina](#farmaco-dobutamina) | 12,5 mg/mL | 20 mL = 250 mg |
 | [Dopamina](#farmaco-dopamina) | 5 mg/mL | 10 mL = 50 mg |
-| Amiodarona | 50 mg/mL | 3 mL = 150 mg |
-| Lidocaína 2% sem vasoconstritor | 20 mg/mL | 20 mL = 400 mg |
-| Atropina | 0,25 mg/mL ou 0,5 mg/mL | 1 mL = 0,25 mg · 1 mL = 0,5 mg |
+| [Amiodarona](#farmaco-amiodarona) | 50 mg/mL | 3 mL = 150 mg |
+| [Lidocaína 2% sem vasoconstritor](#farmaco-lidocaina) | 20 mg/mL | 20 mL = 400 mg |
+| [Atropina](#farmaco-atropina) | 0,25 mg/mL ou 0,5 mg/mL | 1 mL = 0,25 mg · 1 mL = 0,5 mg |
 | Deslanosídeo | 0,2 mg/mL | 2 mL = 0,4 mg |
-| Metoprolol | 1 mg/mL | 5 mL = 5 mg |
+| [Metoprolol](#farmaco-metoprolol) | 1 mg/mL | 5 mL = 5 mg |
 | Adenosina | 3 mg/mL | 2 mL = 6 mg |
 | [Nitroglicerina](#farmaco-nitroglicerina) | 5 mg/mL | 10 mL = 50 mg · 5 mL = 25 mg |
 | [Nitroprussiato](#farmaco-nitroprussiato) | Pó + diluente de 2 mL (reconstituído: 25 mg/mL) | 1 frasco-ampola = 50 mg |
-| Hidralazina | 20 mg/mL | 1 mL = 20 mg |
-| Furosemida | 10 mg/mL | 2 mL = 20 mg |
+| [Hidralazina](#farmaco-hidralazina) | 20 mg/mL | 1 mL = 20 mg |
+| [Furosemida](#farmaco-furosemida) | 10 mg/mL | 2 mL = 20 mg |
 
 > [!aviso] **Noradrenalina: conte pela base.** As duas ampolas de 4 mL têm 4 mg de noradrenalina base — o "2 mg/mL" do rótulo é do sal (hemitartarato): 8 mg do sal = 4 mg de base. Diluições em [Aminas vasoativas](#tema-aminas-vasoativas).
 

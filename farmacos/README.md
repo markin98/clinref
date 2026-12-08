@@ -50,9 +50,11 @@ nunca um arquivo novo.
 |---|---|---|---|---|
 | Adrenalina (epinefrina) | emergencia | Catecolamina | — | [adrenalina.md](adrenalina.md) |
 | Alprazolam | psicofarmaco | BZD | — | [alprazolam.md](alprazolam.md) |
+| Amiodarona | emergencia | Antiarrítmico | — | [amiodarona.md](amiodarona.md) |
 | Amitriptilina | psicofarmaco | Tricíclico | — | [amitriptilina.md](amitriptilina.md) |
 | Aripiprazol | psicofarmaco | Atípico (agonista parcial) | — | [aripiprazol.md](aripiprazol.md) |
 | Atomoxetina | psicofarmaco | Não estimulante | — | [atomoxetina.md](atomoxetina.md) |
+| Atropina | emergencia | Anticolinérgico | — | [atropina.md](atropina.md) |
 | Bromazepam | psicofarmaco | BZD | — | [bromazepam.md](bromazepam.md) |
 | Buprenorfina | psicofarmaco | Agonista parcial µ | — | [buprenorfina.md](buprenorfina.md) |
 | Bupropiona | psicofarmaco | IRDN | — | [bupropiona.md](bupropiona.md) |
@@ -72,17 +74,21 @@ nunca um arquivo novo.
 | Escitalopram | psicofarmaco | ISRS | — | [escitalopram.md](escitalopram.md) |
 | Fluoxetina | psicofarmaco | ISRS | sim | [fluoxetina.md](fluoxetina.md) |
 | Fluvoxamina | psicofarmaco | ISRS | — | [fluvoxamina.md](fluvoxamina.md) |
+| Furosemida EV | emergencia | Diurético de alça | — | [furosemida.md](furosemida.md) |
 | Gabapentina | cronico | Gabapentinoide | — | [gabapentina.md](gabapentina.md) |
 | Haloperidol | psicofarmaco | Típico | — | [haloperidol.md](haloperidol.md) |
+| Hidralazina EV | emergencia | Vasodilatador | — | [hidralazina.md](hidralazina.md) |
 | Imipramina | psicofarmaco | Tricíclico | — | [imipramina.md](imipramina.md) |
 | Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
 | Levomepromazina | psicofarmaco | Típico | — | [levomepromazina.md](levomepromazina.md) |
+| Lidocaína (antiarrítmico) | emergencia | Antiarrítmico | — | [lidocaina.md](lidocaina.md) |
 | Lisdexanfetamina | psicofarmaco | Estimulante (pró-fármaco) | — | [lisdexanfetamina.md](lisdexanfetamina.md) |
 | Lítio | psicofarmaco | Estabilizador | — | [litio.md](litio.md) |
 | Lorazepam | psicofarmaco | BZD | — | [lorazepam.md](lorazepam.md) |
 | Lurasidona | psicofarmaco | Atípico | — | [lurasidona.md](lurasidona.md) |
 | Metadona | psicofarmaco | Agonista µ total | — | [metadona.md](metadona.md) |
 | Metilfenidato | psicofarmaco | Estimulante | — | [metilfenidato.md](metilfenidato.md) |
+| Metoprolol EV | emergencia | Betabloqueador | — | [metoprolol.md](metoprolol.md) |
 | Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
 | Mirtazapina | psicofarmaco | NaSSA | — | [mirtazapina.md](mirtazapina.md) |
 | Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
@@ -113,7 +119,7 @@ nunca um arquivo novo.
 ├── TEMPLATE-psicofarmaco.md
 ├── TEMPLATE-cronico.md
 ├── TEMPLATE-emergencia.md
-└── <nome-generico>.md     # uma por fármaco (56 hoje)
+└── <nome-generico>.md     # uma por fármaco (62 hoje)
 ```
 
 ## Como adicionar um fármaco
