@@ -1,7 +1,7 @@
 {
  "name": "ClinRef · Guias de Bolso",
  "short_name": "ClinRef",
- "start_url": "./index.html",
+ "start_url": "./app/index.html",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",

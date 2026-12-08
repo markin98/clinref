@@ -344,7 +344,7 @@ function areaForTool(id,name='',group=''){
  if(/glasgow|escalas do crítico/.test(norm(name))||id.includes('#escalas'))return'emerg';
 }
 const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',ED:'Eletrólitos e diversos'};
-const OLD=[['Paciente crítico','../guias/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../guias/plantao/guia_bolso_plantao.html'],['Psiquiatria','../guias/psiquiatria/guia_bolso_psiquiatria.html']];
+const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
 const QUICK_DEFAULTS=['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-opioides','tema-desmame-bzd','tema-fissura'];
 const QUICK_ICON={'tema-agitacao':I.alert,'tema-abstinencia-alcool':I.bottle,'ferramenta-ciwa':I.calc,'tema-opioides':I.list,'tema-desmame-bzd':I.swap,'tema-fissura':I.bolt};
 
@@ -368,7 +368,7 @@ const TOOLS=[
  ['bps','BPS','Dor no paciente sedado ou intubado'],
  ['killip','Killip','Congestão no IAM · tabela'],
  ['atls','Classes de choque hemorrágico','ATLS · perda de sangue estimada · tabela'],
- ['@../guias/paciente_critico/guia_bolso_paciente_critico.html#ave','NIHSS','No guia anterior']
+ ['@../arquivo/paciente_critico/guia_bolso_paciente_critico.html#ave','NIHSS','No guia anterior']
 ]],
 ['Checklists diagnósticos',[
  ['tus','Transtorno por uso de substância','DSM-5-TR · conta critérios e gravidade'],
@@ -378,7 +378,7 @@ const TOOLS=[
 ]],
 ['Calculadoras',[
  ['conversor','Conversor de benzodiazepínicos','Equivalência para desmame'],
- ['@../guias/plantao/guia_bolso_plantao.html#calc','Calculadoras do plantão','DHE, dengue, TFG, infusões — no guia anterior']
+ ['@../arquivo/plantao/guia_bolso_plantao.html#calc','Calculadoras do plantão','DHE, dengue, TFG, infusões — no guia anterior']
 ]]];
 
 /* ---------- ESTADO ---------- */
