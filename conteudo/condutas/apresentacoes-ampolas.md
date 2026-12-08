@@ -3,7 +3,7 @@ titulo: Apresentações — o que vem em 1 ampola
 area: emerg
 ordem: 7
 tags: apresentação ampola frasco concentração mg/mL diluição converter dose em volume rótulo
-fontes: guia-plantao · bulas-anvisa · incor-norepinefrina
+fontes: guia-plantao · bulas-anvisa · incor-norepinefrina · cristalia-tridil · cristalia-nitroprus · cristalia-dopacris
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -14,19 +14,19 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 
 | Droga | Concentração | 1 ampola = |
 |---|---|---|
-| Adrenalina | 1 mg/mL | 1 mL = 1 mg |
-| Noradrenalina, rótulo "2 mg/mL" | Sal: **1 mg/mL de base** | 4 mL = **4 mg de base** |
+| [Adrenalina](#farmaco-adrenalina) | 1 mg/mL | 1 mL = 1 mg |
+| [Noradrenalina](#farmaco-noradrenalina), rótulo "2 mg/mL" | Sal: **1 mg/mL de base** | 4 mL = **4 mg de base** |
 | Noradrenalina, rótulo "4 mg/4 mL" | 1 mg/mL de base | 4 mL = 4 mg de base |
-| Dobutamina | 12,5 mg/mL | 20 mL = 250 mg |
-| Dopamina | 5 mg/mL | 10 mL = 50 mg |
+| [Dobutamina](#farmaco-dobutamina) | 12,5 mg/mL | 20 mL = 250 mg |
+| [Dopamina](#farmaco-dopamina) | 5 mg/mL | 10 mL = 50 mg |
 | Amiodarona | 50 mg/mL | 3 mL = 150 mg |
 | Lidocaína 2% sem vasoconstritor | 20 mg/mL | 20 mL = 400 mg |
 | Atropina | 0,25 mg/mL ou 0,5 mg/mL | 1 mL = 0,25 mg · 1 mL = 0,5 mg |
 | Deslanosídeo | 0,2 mg/mL | 2 mL = 0,4 mg |
 | Metoprolol | 1 mg/mL | 5 mL = 5 mg |
 | Adenosina | 3 mg/mL | 2 mL = 6 mg |
-| Nitroglicerina | 5 mg/mL | 10 mL = 50 mg |
-| Nitroprussiato | 25 mg/mL | 2 mL = 50 mg |
+| [Nitroglicerina](#farmaco-nitroglicerina) | 5 mg/mL | 10 mL = 50 mg · 5 mL = 25 mg |
+| [Nitroprussiato](#farmaco-nitroprussiato) | Pó + diluente de 2 mL (reconstituído: 25 mg/mL) | 1 frasco-ampola = 50 mg |
 | Hidralazina | 20 mg/mL | 1 mL = 20 mg |
 | Furosemida | 10 mg/mL | 2 mL = 20 mg |
 

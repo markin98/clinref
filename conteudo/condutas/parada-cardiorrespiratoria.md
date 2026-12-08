@@ -3,7 +3,7 @@ titulo: Parada cardiorrespiratória
 area: emerg
 ordem: 1
 tags: PCR · RCP · FV · TV sem pulso · AESP · assistolia · ACLS
-fontes: American Heart Association, Guidelines for CPR and Emergency Cardiovascular Care · Sociedade Brasileira de Cardiologia, Diretriz de Ressuscitação Cardiopulmonar e Cuidados de Emergência
+fontes: aha-acls · Sociedade Brasileira de Cardiologia, Diretriz de Ressuscitação Cardiopulmonar e Cuidados de Emergência
 status: migrado
 atualizado: 2026-12-07
 ---

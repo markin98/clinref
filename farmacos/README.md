@@ -20,7 +20,7 @@ analgesia e bloqueio, `NA` neurológicos e antídotos, `ED` eletrólitos e diver
 o código no objeto `C` de `app/index.html`.
 
 Origem: da molécula ao desfecho clínico. Pasta
-compartilhada entre todos os guias em `guias/` — presentes (paciente crítico, plantão,
+compartilhada entre todos os guias em `arquivo/` — presentes (paciente crítico, plantão,
 psiquiatria) e futuros (cardiologia, gastro etc.) — um fármaco citado em mais de um guia
 tem uma única ficha aqui, nunca uma cópia por guia.
 
@@ -48,6 +48,7 @@ nunca um arquivo novo.
 
 | Fármaco | Tipo | Classe | Aprofundar | Ficha |
 |---|---|---|---|---|
+| Adrenalina (epinefrina) | emergencia | Catecolamina | — | [adrenalina.md](adrenalina.md) |
 | Alprazolam | psicofarmaco | BZD | — | [alprazolam.md](alprazolam.md) |
 | Amitriptilina | psicofarmaco | Tricíclico | — | [amitriptilina.md](amitriptilina.md) |
 | Aripiprazol | psicofarmaco | Atípico (agonista parcial) | — | [aripiprazol.md](aripiprazol.md) |
@@ -65,6 +66,8 @@ nunca um arquivo novo.
 | Desvenlafaxina | psicofarmaco | IRSN | — | [desvenlafaxina.md](desvenlafaxina.md) |
 | Diazepam | psicofarmaco | BZD | — | [diazepam.md](diazepam.md) |
 | Dissulfiram | psicofarmaco | Aversivo | — | [dissulfiram.md](dissulfiram.md) |
+| Dobutamina | emergencia | Inotrópico β1 | — | [dobutamina.md](dobutamina.md) |
+| Dopamina | emergencia | Catecolamina | — | [dopamina.md](dopamina.md) |
 | Duloxetina | psicofarmaco | IRSN | — | [duloxetina.md](duloxetina.md) |
 | Escitalopram | psicofarmaco | ISRS | — | [escitalopram.md](escitalopram.md) |
 | Fluoxetina | psicofarmaco | ISRS | sim | [fluoxetina.md](fluoxetina.md) |
@@ -75,14 +78,17 @@ nunca um arquivo novo.
 | Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
 | Levomepromazina | psicofarmaco | Típico | — | [levomepromazina.md](levomepromazina.md) |
 | Lisdexanfetamina | psicofarmaco | Estimulante (pró-fármaco) | — | [lisdexanfetamina.md](lisdexanfetamina.md) |
+| Lítio | psicofarmaco | Estabilizador | — | [litio.md](litio.md) |
 | Lorazepam | psicofarmaco | BZD | — | [lorazepam.md](lorazepam.md) |
 | Lurasidona | psicofarmaco | Atípico | — | [lurasidona.md](lurasidona.md) |
-| Lítio | psicofarmaco | Estabilizador | — | [litio.md](litio.md) |
 | Metadona | psicofarmaco | Agonista µ total | — | [metadona.md](metadona.md) |
 | Metilfenidato | psicofarmaco | Estimulante | — | [metilfenidato.md](metilfenidato.md) |
 | Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
 | Mirtazapina | psicofarmaco | NaSSA | — | [mirtazapina.md](mirtazapina.md) |
 | Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
+| Nitroglicerina EV | emergencia | Nitrato | — | [nitroglicerina.md](nitroglicerina.md) |
+| Nitroprussiato de sódio | emergencia | Vasodilatador | — | [nitroprussiato.md](nitroprussiato.md) |
+| Noradrenalina (norepinefrina) | emergencia | Vasopressor | — | [noradrenalina.md](noradrenalina.md) |
 | Nortriptilina | psicofarmaco | Tricíclico | — | [nortriptilina.md](nortriptilina.md) |
 | Olanzapina | psicofarmaco | Atípico | — | [olanzapina.md](olanzapina.md) |
 | Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
@@ -107,7 +113,7 @@ nunca um arquivo novo.
 ├── TEMPLATE-psicofarmaco.md
 ├── TEMPLATE-cronico.md
 ├── TEMPLATE-emergencia.md
-└── <nome-generico>.md     # uma por fármaco (50 hoje)
+└── <nome-generico>.md     # uma por fármaco (56 hoje)
 ```
 
 ## Como adicionar um fármaco
