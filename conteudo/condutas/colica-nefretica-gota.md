@@ -10,17 +10,22 @@ atualizado: 2026-12-07
 
 Use para consultar os esquemas do guia para cólica nefrética e crise de gota.
 
-## Conduta
+## Cólica nefrética
 
-| Quadro | Droga | Dose |
-|---|---|---|
-| Cólica nefrética | Cetoprofeno 100mg/2mL + Dipirona 1g/2mL EV | Cetoprofeno: 1amp+100mL SF0,9%, 20min. Dipirona: 1amp+8mL AD |
-|  | Morfina 10mg/mL (refratária) | 1amp+9mL AD, 3–5mL EV lento |
-|  | Tansulosina (expulsivo) | 0,4mg/noite×10d |
-| Gota (crise) | Cetoprofeno ou Naproxeno | 50mg 8/8h ou 550mg 12/12h×5–7d |
-|  | Colchicina (2ª linha) | 0,5–1mg ataque + 0,5mg 1h depois (máx 1,5–2mg/dia) |
+| Droga | Dose |
+|---|---|
+| Cetoprofeno 100mg/2mL + Dipirona 1g/2mL EV | Cetoprofeno: 1amp+100mL SF0,9%, 20min. Dipirona: 1amp+8mL AD |
+| Morfina 10mg/mL (refratária) | 1amp+9mL AD, 3–5mL EV lento |
+| Tansulosina (expulsivo) | 0,4mg/noite×10d |
 
-Gota: evitar AAS/alopurinol na crise.
+## Gota
+
+| Droga | Dose |
+|---|---|
+| Cetoprofeno ou Naproxeno | 50mg 8/8h ou 550mg 12/12h×5–7d |
+| Colchicina (2ª linha) | 0,5–1mg ataque + 0,5mg 1h depois (máx 1,5–2mg/dia) |
+
+Evitar AAS/alopurinol na crise.
 
 > [!nota] Opioide na dor em cuidados paliativos: [Opioides na dor — início, resgate e rotação](#tema-opioides-dor-paliativa).
 ## Em outras condutas

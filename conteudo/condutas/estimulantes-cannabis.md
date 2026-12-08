@@ -11,7 +11,7 @@ atualizado: 2026-12-07
 ## Cocaína e crack
 
 - **Nenhum fármaco aprovado.** Melhor evidência: manejo de contingência, com TCC e redução de danos
-- **Intoxicação/agitação:** BZD é 1ª linha; antipsicótico só para psicose persistente. Atenção a hipertermia, dor torácica e rabdomiólise
+- **Intoxicação aguda:** ver card [Intoxicação por cocaína](#tema-toxindromes-antidotos). Antipsicótico só para psicose persistente; atenção a hipertermia, dor torácica e rabdomiólise.
 - **Crash:** disforia, hipersonia e fissura — o risco é comportamental (suicídio, recaída)
 
 ## Cannabis

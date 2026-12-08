@@ -8,30 +8,35 @@ status: migrado
 atualizado: 2026-12-07
 ---
 
-## Espectro dos efeitos extrapiramidais
+## Distonia aguda
 
-| Quadro | Quando aparece | Como se apresenta | Tratamento |
-|---|---|---|---|
-| **Distonia aguda** | Horas a dias | Torcicolo, crise oculógira, trismo, protrusão de língua; **laringoespasmo é emergência** | **Biperideno 5mg IM/EV** (1 amp), repetir em 30min se necessário — resposta em 15–30min. Formas leves: 2mg VO 2–3×/dia. Sem biperideno: prometazina 25–50mg IM |
-| **Acatisia** | Dias a semanas | Inquietação interna insuportável, incapacidade de ficar parado. **Confundida com piora da agitação** — e aí se aumenta o antipsicótico, piorando tudo | Reduzir a dose; propranolol 20–40mg 12/12h; benzodiazepínico; mirtazapina. **Anticolinérgico não resolve** |
-| **Parkinsonismo** | Semanas a meses | Tremor, rigidez, bradicinesia, fácies em máscara | Reduzir dose, trocar por atípico, anticolinérgico |
-| **Discinesia tardia** | Meses a anos | Movimentos involuntários orofaciais e de tronco | Suspender ou trocar (clozapina); valbenazina/tetrabenazina. **Anticolinérgico piora** |
+Horas a dias: torcicolo, crise oculógira, trismo, protrusão de língua; **laringoespasmo é emergência**. **Biperideno 5mg IM/EV** (1 amp), repetir em 30min se necessário — resposta em 15–30min. Formas leves: 2mg VO 2–3×/dia. Sem biperideno: prometazina 25–50mg IM.
+
+## Acatisia
+
+Dias a semanas: inquietação interna insuportável, incapacidade de ficar parado. **Confundida com piora da agitação** — e aí se aumenta o antipsicótico, piorando tudo. Reduzir a dose; propranolol 20–40mg 12/12h; benzodiazepínico; mirtazapina. **Anticolinérgico não resolve**.
+
+## Parkinsonismo induzido por antipsicótico
+
+Semanas a meses: tremor, rigidez, bradicinesia, fácies em máscara. Reduzir dose, trocar por atípico, anticolinérgico.
+
+## Discinesia tardia
+
+Meses a anos: movimentos involuntários orofaciais e de tronco. Suspender ou trocar (clozapina); valbenazina/tetrabenazina. **Anticolinérgico piora**.
 
 > [!nota] **A distinção que muda a conduta:** acatisia e agitação psicótica parecem iguais à distância. Pergunte se a inquietação é **interna** ("não consigo ficar parado, é uma aflição nas pernas") — se for, aumentar o antipsicótico piora. Anticolinérgico resolve distonia e parkinsonismo, não resolve acatisia e agrava discinesia tardia.
 
-## Síndrome neuroléptica maligna × serotoninérgica
+## Síndrome neuroléptica maligna
 
-|  | Neuroléptica maligna | Serotoninérgica |
-|---|---|---|
-| Gatilho | Antipsicótico (início ou aumento); retirada de dopaminérgico | Serotoninérgico associado a outro (ISRS + tramadol, triptano, IMAO, linezolida) |
-| Instalação | **Dias** — lenta | **Horas** — rápida |
-| Neuromuscular | **Rigidez "em cano de chumbo"**, generalizada, com hiporreflexia | **Hiperreflexia e clônus**, predomínio em membros inferiores; tremor |
-| Outros | Febre alta, disautonomia, **CPK muito elevada**, leucocitose | Midríase, diarreia, hiperatividade autonômica |
-| Conduta | Suspender antipsicótico, resfriar, hidratar (risco de rabdomiólise e IRA); dantroleno, bromocriptina; UTI | Suspender o agente, benzodiazepínico, resfriar; ciproeptadina 12mg de ataque, depois 2mg 2/2h |
+Gatilho: antipsicótico (início ou aumento) ou retirada de dopaminérgico. Instalação em **dias**, com **rigidez "em cano de chumbo"**, generalizada e com hiporreflexia, febre alta, disautonomia, **CPK muito elevada** e leucocitose. Suspender antipsicótico, resfriar, hidratar (risco de rabdomiólise e IRA); dantroleno, bromocriptina; UTI.
 
 > [!aviso] **Na SNM, antitérmico comum não resolve a hipertermia** (a origem é muscular): resfriamento físico + benzodiazepínico. **Não reintroduzir antipsicótico precocemente** — aguardar ≥ 2 semanas da resolução.
 
-> [!aviso] **O clônus é o sinal que separa as duas** e deve ser procurado ativamente na dorsiflexão do pé. Rigidez lenta e rígida com CPK alta é SNM; clônus rápido com hiperreflexia é serotoninérgica.
+## Síndrome serotoninérgica
+
+Gatilho: serotoninérgico associado a outro (ISRS + tramadol, triptano, IMAO, linezolida). Instalação em **horas**, com **hiperreflexia e clônus**, predomínio em membros inferiores, tremor, midríase, diarreia e hiperatividade autonômica. Suspender o agente, benzodiazepínico, resfriar; ciproeptadina 12mg de ataque, depois 2mg 2/2h.
+
+> [!aviso] **O clônus deve ser procurado ativamente** na dorsiflexão do pé. Clônus rápido com hiperreflexia sugere síndrome serotoninérgica; rigidez lenta e CPK alta sugerem SNM.
 
 ## Encefalopatia de Wernicke
 
@@ -62,15 +67,28 @@ atualizado: 2026-12-07
 
 > [!aviso] **Catatonia maligna × síndrome neuroléptica maligna.** A forma maligna cursa com febre, disautonomia, rigidez e CPK alta — quadro praticamente idêntico ao da SNM. O que orienta é a história: sinais catatônicos **antes** do antipsicótico apontam catatonia maligna, e aí a conduta é benzodiazepínico e eletroconvulsoterapia, não apenas retirar a droga. Nos dois casos, suspender o antipsicótico e tratar em terapia intensiva.
 
-## Outras urgências
+## Intoxicação por lítio
 
-| Quadro | Reconhecimento | Conduta |
-|---|---|---|
-| Intoxicação por lítio | Tremor grosseiro, ataxia, confusão em paciente estável que iniciou AINE ou desidratou | Ver seção 03 |
-| Agranulocitose por clozapina | Febre, odinofagia, infecção em usuário de clozapina | Hemograma urgente, suspender, não reintroduzir |
-| Íleo por clozapina | Constipação progressiva, distensão, parada de eliminação | Avaliação cirúrgica — complicação fatal mais frequente da droga |
-| Rash por lamotrigina | Qualquer exantema nas primeiras 8 semanas, sobretudo com acometimento de mucosa | **Suspender imediatamente**; avaliar Stevens-Johnson |
-| Hiponatremia por carbamazepina/oxcarbazepina | Confusão, cefaleia, convulsão; mais comum no idoso | Dosar sódio, suspender, corrigir com cautela |
-| Priapismo por trazodona | Ereção dolorosa e prolongada | Urgência urológica — risco de disfunção permanente |
+Tremor grosseiro, ataxia, confusão em paciente estável que iniciou AINE ou desidratou. Ver [Estabilizadores de humor](#tema-estabilizadores-humor).
+
+## Agranulocitose por clozapina
+
+Febre, odinofagia, infecção em usuário de clozapina: hemograma urgente, suspender, não reintroduzir.
+
+## Íleo por clozapina
+
+Constipação progressiva, distensão, parada de eliminação: avaliação cirúrgica — complicação fatal mais frequente da droga.
+
+## Rash por lamotrigina
+
+Qualquer exantema nas primeiras 8 semanas, sobretudo com acometimento de mucosa: **suspender imediatamente**; avaliar Stevens-Johnson.
+
+## Hiponatremia por carbamazepina ou oxcarbazepina
+
+Confusão, cefaleia, convulsão; mais comum no idoso. Dosar sódio, suspender, corrigir com cautela.
+
+## Priapismo por trazodona
+
+Ereção dolorosa e prolongada: urgência urológica — risco de disfunção permanente.
 
 [→ Intoxicações exógenas: toxíndromes e antídotos](#tema-toxindromes-antidotos)
