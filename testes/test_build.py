@@ -107,6 +107,21 @@ class Build(unittest.TestCase):
         t = self.dados()['T']['peso-teste']
         self.assertEqual((t['f'], t['src']), (['atls'], 'Rossaint R et al., 2023'))
 
+    def test_ficha_copiada_do_molde_le_o_cabecalho_inteiro(self):
+        # Linha de comentário terminada em "---" no molde cortava o cabeçalho ao meio.
+        for molde in sorted((self.tmp / 'farmacos').glob('TEMPLATE-*.md')):
+            with self.subTest(molde=molde.name):
+                t = molde.read_text(encoding='utf-8')
+                for k in ('farmaco', 'classe_app', 'subclasse', 'uso', 'dose', 'alertas'):
+                    t = t.replace(f'\n{k}: \n', f'\n{k}: teste\n')
+                ficha = self.tmp / 'farmacos/molde-teste.md'
+                ficha.write_text(t, encoding='utf-8')
+                codigo, saida = self.build()
+                ficha.unlink()
+                self.assertEqual(codigo, 0, saida)
+                f = next(x for x in self.dados()['D'] if x['id'] == 'molde-teste')
+                self.assertEqual((f['k'], f['st']), ('teste', 'rascunho'))
+
 
 if __name__ == '__main__':
     unittest.main()

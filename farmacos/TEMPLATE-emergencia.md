@@ -7,7 +7,7 @@ via_principal:
 inicio_acao: 
 duracao_efeito: 
 antidoto_ou_reversor: 
-# --- camada de uso (obrigatória: aparece no app) ---
+# camada de uso (obrigatória: aparece no app)
 classe_app: 
 subclasse: 
 marcas: 
@@ -19,7 +19,7 @@ alertas:
 interacoes: 
 gestacao: 
 desmame: 
-# --- fim da camada de uso ---
+# fim da camada de uso
 status: rascunho
 atualizado: AAAA-MM-DD
 ---

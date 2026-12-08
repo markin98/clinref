@@ -148,6 +148,15 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
+| fda-norepinefrina | Levophed (norepinephrine bitartrate) injection — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c7dd2b0-cc10-4db6-bf56-6eb154ebeb10 |
+| fda-adrenalina | Adrenalin (epinephrine) injection — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b7a4364-668d-4eb2-a20c-04adc35aabe4 |
+| fda-dobutamina | Dobutamine injection (Hospira) — prescribing information (DailyMed) | 2020 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89becb0c-da60-4f43-0a98-29ff7a9eca58 |
+| fda-dopamina | Dopamine hydrochloride injection (Hospira) — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f306ad2-3606-4525-5a8a-ce78f426c1a2 |
+| fda-nitroglicerina | Nitroglycerin in 5% dextrose injection (Baxter) — prescribing information (DailyMed) | 2016 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=457a026c-ebce-4701-9deb-2d7652759a99 |
+| fda-nitroprussiato | Sodium nitroprusside injection — prescribing information (DailyMed) | 2021 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90f4f18f-eb6a-d700-6ec4-c4961f6ab49c |
+| cristalia-tridil | Tridil (nitroglicerina) 5 mg/mL — bula para o profissional de saúde, Cristália | consultada em 2026 | vigente | https://www.cristalia.com.br/produto/177/bula-profissional |
+| cristalia-nitroprus | Nitroprus (nitroprusseto de sódio) 50 mg — bula para o profissional de saúde, Cristália | consultada em 2026 | vigente | https://www.cristalia.com.br/produto/138/bula-profissional |
+| cristalia-dopacris | Dopacris (cloridrato de dopamina) 5 mg/mL — página do produto, Cristália | consultada em 2026 | vigente | https://www.cristalia.com.br/produto/solucao-injetavel-5-mgml-2 |
 
 ## Fichas de emergência — sedação, analgesia e bloqueio
 
