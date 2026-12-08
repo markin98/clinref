@@ -366,6 +366,10 @@ const TOOLS=[
  ['','ASSIST (OMS)','Uso de substâncias'],
  ['glasgow','Glasgow','Nível de consciência e TCE · 3 a 15'],
  ['qsofa','qSOFA','Gravidade em suspeita de sepse'],
+ ['news2','NEWS2','Alerta precoce de deterioração'],
+ ['news2-escala2','NEWS2 — escala 2 de SpO₂','Hipercapnia confirmada'],
+ ['sirs','SIRS','Rastreio de sepse'],
+ ['sofa','SOFA','Disfunção orgânica na sepse'],
  ['wells-tvp','Wells — TVP','Probabilidade de trombose venosa profunda'],
  ['wells-tep','Wells — TEP','Probabilidade de embolia pulmonar'],
  ['has-bled','HAS-BLED','Risco de sangramento em anticoagulação'],
@@ -537,12 +541,26 @@ function marcar(o){return{t:o.t,
  render(){return`<p>${o.intro}</p><div>${o.it.map(([q,p],i)=>`<label class="chk"><input type="checkbox" data-i="${i}"><span>${esc(q)}</span><span class="pt">${pts(p)}</span></label>`).join('')}</div>${resBox}${o.depois||''}<p class="src">Fonte: ${o.fonte}</p>`},
  bind(el){const up=()=>{const t=[...el.querySelectorAll('input:checked')].reduce((a,c)=>a+o.it[+c.dataset.i][1],0),[n,d]=o.faixa(t);el.querySelector('#sc').textContent=num(t);el.querySelector('#lv').innerHTML=`<b>${n}</b>${d?'<br>'+d:''}`};el.addEventListener('change',up);up()}}}
 function dominios(o){return{t:o.t,
- render(){return`<p>${o.intro}</p>${o.d.map(([n,,ops],i)=>`<div class="item"><div class="q" id="q${i}">${esc(n)}</div><div class="seg v" role="group" aria-labelledby="q${i}">${ops.map(([p,x])=>`<button type="button" data-q="${i}" data-v="${p}" aria-pressed="false"><b>${p}</b><span>${esc(x)}</span></button>`).join('')}</div></div>`).join('')}${resBox}${o.depois||''}<p class="src">Fonte: ${o.fonte}</p>`},
- bind(el){const s=o.d.map(()=>null);const up=()=>{el.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',s[+b.dataset.q]===+b.dataset.v));
+ render(){return`<p>${o.intro}</p>${o.d.map(([n,,ops],i)=>`<div class="item"><div class="q" id="q${i}">${esc(n)}</div><div class="seg v" role="group" aria-labelledby="q${i}">${ops.map(([p,x],j)=>`<button type="button" data-q="${i}" data-o="${j}" data-v="${p}" aria-pressed="false"><b>${p}</b><span>${esc(x)}</span></button>`).join('')}</div></div>`).join('')}${resBox}${o.depois||''}<p class="src">Fonte: ${o.fonte}</p>`},
+ bind(el){const s=o.d.map(()=>null);const up=()=>{el.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',s[+b.dataset.q]===+b.dataset.o));
   const falta=o.d.filter((_,i)=>s[i]===null).map(x=>x[0].toLowerCase());
   if(falta.length){el.querySelector('#sc').textContent='—';el.querySelector('#lv').innerHTML=`<b>Incompleta</b><br>Falta: ${esc(falta.join(', '))}`;return}
-  const t=s.reduce((a,b)=>a+b,0),[n,d]=o.faixa(t);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=`<b>${n}</b><br>${d}<br>${o.d.map((x,i)=>x[1]+s[i]).join('')} = ${t}`};
-  el.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b){s[+b.dataset.q]=+b.dataset.v;up()}});up()}}}
+  const p=o.d.map((x,i)=>x[2][s[i]][0]),t=p.reduce((a,b)=>a+b,0),[n,d]=o.faixa(t,p);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=`<b>${n}</b><br>${d}<br>${o.d.map((x,i)=>x[1]+p[i]).join(o.sep||'')} = ${t}`};
+  el.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b){s[+b.dataset.q]=+b.dataset.o;up()}});up()}}}
+/* NEWS2 (RCP 2017). A escala 2 de SpO₂ é só para insuficiência respiratória hipercápnica confirmada por gasometria. */
+function NEWS2(e){const sat=e===1?['SpO₂ — escala 1','SpO₂ ',[[3,'≤ 91%'],[2,'92–93%'],[1,'94–95%'],[0,'≥ 96%']]]
+  :['SpO₂ — escala 2','SpO₂ ',[[3,'≤ 83%'],[2,'84–85%'],[1,'86–87%'],[0,'88–92%, ou ≥ 93% em ar ambiente'],[1,'93–94% com O₂'],[2,'95–96% com O₂'],[3,'≥ 97% com O₂']]];
+ return dominios({t:e===1?'NEWS2':'NEWS2 — escala 2 de SpO₂',sep:' + ',
+ intro:e===1?'Escore de alerta precoce para deterioração clínica. Paciente com alvo de SpO₂ 88–92% por insuficiência respiratória hipercápnica confirmada: use a <a href="#ferramenta-news2-escala2">escala 2</a>.':'Só para alvo de SpO₂ 88–92% em <b>insuficiência respiratória hipercápnica confirmada por gasometria</b> (nesta ou em internação anterior), decidida e registrada por quem conduz o caso. Nos demais, use a <a href="#ferramenta-news2">escala 1</a>.',
+ d:[['Frequência respiratória (irpm)','FR ',[[3,'≤ 8'],[1,'9–11'],[0,'12–20'],[2,'21–24'],[3,'≥ 25']]],sat,
+  ['Ar ambiente ou oxigênio','O₂ ',[[0,'Ar ambiente'],[2,'Oxigênio suplementar']]],
+  ['PA sistólica (mmHg)','PAS ',[[3,'≤ 90'],[2,'91–100'],[1,'101–110'],[0,'111–219'],[3,'≥ 220']]],
+  ['Frequência cardíaca (bpm)','FC ',[[3,'≤ 40'],[1,'41–50'],[0,'51–90'],[1,'91–110'],[2,'111–130'],[3,'≥ 131']]],
+  ['Consciência','Consc ',[[0,'Alerta'],[3,'Confusão nova, responde à voz ou à dor, ou não responde']]],
+  ['Temperatura (°C)','T ',[[3,'≤ 35,0'],[1,'35,1–36,0'],[0,'36,1–38,0'],[1,'38,1–39,0'],[2,'≥ 39,1']]]],
+ faixa:(t,p)=>t>=7?['≥ 7 · risco alto','Resposta de urgência ou emergência, com equipe que tenha habilidade de terapia intensiva, inclusive via aérea.']:t>=5?['5–6 · risco médio','Limiar para resposta urgente por quem tem competência no paciente agudo e em indicar terapia intensiva.']:p.includes(3)?['3 em um parâmetro · risco baixo a médio','Resposta urgente na enfermaria.']:['0–4 · risco baixo','Resposta na enfermaria; seguir monitorando.'],
+ depois:`<div class="cl info">Confusão nova vale 3: na dúvida se é nova, considerar nova. O limiar de acionamento pode ser adaptado a cada paciente após avaliação clínica.</div><a class="go" href="#tema-choque">Choque: ressuscitação e alvos${I.chev}</a>`,
+ fonte:lnk('Royal College of Physicians — NEWS2, 2017 (quadros 1 e 2) e orientação complementar de 2020','https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/')+'.'})}
 function consulta(t,html){return{t,render:()=>html,bind(){}}}
 /* Calculadora com campos numéricos (e escolhas). campos: [id,rótulo,{peso:true}] ou [id,rótulo,[[valor,texto],...]].
    conta(v) devolve [resultado em destaque, explicação em HTML] ou null quando falta campo. */
@@ -581,7 +599,7 @@ glasgow:dominios({t:'Escala de coma de Glasgow',intro:'Melhor resposta em cada d
 qsofa:marcar({t:'qSOFA',intro:'Sinal de gravidade em paciente com suspeita de infecção. Marque os critérios presentes.',
  it:[['Frequência respiratória ≥ 22 irpm',1],['Alteração do nível de consciência (Glasgow < 15)',1],['PAS ≤ 100 mmHg',1]],
  faixa:t=>t>=2?['≥ 2 · alto risco','Desfecho desfavorável provável — acionar investigação e tratamento de sepse. É gatilho de alerta, não critério diagnóstico.']:['Abaixo de 2','Não descarta sepse: o qSOFA é pouco sensível para rastrear.'],
- depois:`<div class="cl warn"><b>Mudou:</b> a diretriz vigente de sepse recomenda <b>NEWS, NEWS2, MEWS ou SIRS em vez do qSOFA</b> como ferramenta isolada de rastreio hospitalar. O qSOFA continua útil como marcador de gravidade já instalada.</div><a class="go" href="#tema-choque">Choque: ressuscitação e alvos${I.chev}</a>`,
+ depois:`<div class="cl warn"><b>Mudou:</b> a diretriz vigente de sepse recomenda <b>NEWS, NEWS2, MEWS ou SIRS em vez do qSOFA</b> (<a href="#ferramenta-news2">NEWS2</a>, <a href="#ferramenta-sirs">SIRS</a>; disfunção orgânica pelo <a href="#ferramenta-sofa">SOFA</a>) como ferramenta isolada de rastreio hospitalar. O qSOFA continua útil como marcador de gravidade já instalada.</div><a class="go" href="#tema-choque">Choque: ressuscitação e alvos${I.chev}</a>`,
  fonte:lnk('Seymour et al., 2016 (Sepsis-3)','https://doi.org/10.1001/jama.2016.0288')+' · Surviving Sepsis Campaign.'}),
 'wells-tvp':marcar({t:'Escore de Wells — TVP',intro:'Marque os critérios presentes.',
  it:[['Câncer ativo',1],['Paralisia ou imobilização de membro inferior',1],['Acamado > 3 dias ou cirurgia maior < 12 semanas',1],['Dor à palpação do trajeto venoso profundo',1],['Edema de todo o membro',1],['Panturrilha > 3 cm maior que a contralateral',1],['Edema depressível no membro sintomático',1],['Veias colaterais superficiais (não varicosas)',1],['TVP prévia documentada',1],['Diagnóstico alternativo tão ou mais provável',-2]],
@@ -676,6 +694,23 @@ pam:calcular({t:'Pressão arterial média',intro:'PAM a partir da sistólica e d
  conta(v){if(v.pas==null||v.pad==null)return null;const m=(v.pas+2*v.pad)/3;return[nf(m,0)+' mmHg',m<65?'<b>abaixo de 65 mmHg</b>':'PAM = (PAS + 2 × PAD) ÷ 3']},
  depois:`<a class="go" href="#tema-choque">Choque${I.chev}</a>`,
  fonte:'fórmula clássica (estimativa; a PAM medida pelo monitor é preferível).'}),
+news2:NEWS2(1),
+'news2-escala2':NEWS2(2),
+sirs:marcar({t:'SIRS',intro:'Critérios de resposta inflamatória sistêmica. Marque os presentes.',
+ it:[['Temperatura > 38 °C ou < 36 °C',1],['Frequência cardíaca > 90 bpm',1],['Frequência respiratória > 20 irpm ou PaCO₂ < 32 mmHg',1],['Leucócitos > 12.000 ou < 4.000/mm³, ou > 10% de bastões',1]],
+ faixa:t=>t>=2?['≥ 2 · SIRS presente','Com suspeita de infecção, é gatilho de rastreio para sepse. Não define sepse: pode ser resposta adaptativa.']:['Abaixo de 2','Não descarta sepse: cerca de 1 em 8 infectados com disfunção orgânica nova não tem 2 critérios.'],
+ depois:`<div class="cl info">A diretriz de sepse prefere NEWS, NEWS2, MEWS ou SIRS ao qSOFA para rastrear; o diagnóstico de sepse é pelo <a href="#ferramenta-sofa">SOFA</a>.</div><a class="go" href="#tema-choque">Choque: ressuscitação e alvos${I.chev}</a>`,
+ fonte:lnk('Sepsis-3 (Singer et al., JAMA 2016), quadro 1, de Bone et al.','https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/')+'.'}),
+sofa:dominios({t:'SOFA',intro:'Disfunção orgânica na sepse: o pior valor de cada sistema nas últimas 24 h. Escore de 0 a 24.',sep:' + ',
+ d:[['Respiratório — PaO₂/FiO₂ (mmHg)','Resp ',[[0,'≥ 400'],[1,'< 400'],[2,'< 300'],[3,'< 200 com suporte ventilatório'],[4,'< 100 com suporte ventilatório']]],
+  ['Coagulação — plaquetas (/mm³)','Coag ',[[0,'≥ 150 mil'],[1,'< 150 mil'],[2,'< 100 mil'],[3,'< 50 mil'],[4,'< 20 mil']]],
+  ['Fígado — bilirrubina (mg/dL)','Fíg ',[[0,'< 1,2'],[1,'1,2–1,9'],[2,'2,0–5,9'],[3,'6,0–11,9'],[4,'> 12,0']]],
+  ['Cardiovascular (doses em mcg/kg/min, por ≥ 1 h)','CV ',[[0,'PAM ≥ 70 mmHg'],[1,'PAM < 70 mmHg'],[2,'Dopamina < 5 ou dobutamina (qualquer dose)'],[3,'Dopamina 5,1–15, adrenalina ≤ 0,1 ou noradrenalina ≤ 0,1'],[4,'Dopamina > 15, adrenalina > 0,1 ou noradrenalina > 0,1']]],
+  ['Neurológico — Glasgow','SNC ',[[0,'15'],[1,'13–14'],[2,'10–12'],[3,'6–9'],[4,'< 6']]],
+  ['Renal — creatinina (mg/dL) ou diurese','Renal ',[[0,'< 1,2'],[1,'1,2–1,9'],[2,'2,0–3,4'],[3,'3,5–4,9 ou diurese < 500 mL/dia'],[4,'> 5,0 ou diurese < 200 mL/dia']]]],
+ faixa:t=>t>=2?['≥ 2 pontos','Aumento de 2 ou mais em relação ao basal, por infecção, define <b>sepse</b> (mortalidade em torno de 10%). Sem disfunção prévia conhecida, o basal é 0.']:['Abaixo de 2','Sem disfunção orgânica pelo critério de sepse, se o basal era 0.'],
+ depois:`<a class="go" href="#tema-choque">Choque: ressuscitação e alvos${I.chev}</a>`,
+ fonte:lnk('Sepsis-3 (Singer et al., JAMA 2016), tabela 1, adaptada de Vincent et al.','https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/')+'.'}),
 };
 
 let quickDraft=new Set();

@@ -29,6 +29,8 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | ecls-shock | ECLS-SHOCK, IABP-SHOCK II, DanGer Shock | — | vigente | — |
 | rush-pocus | Protocolo RUSH (POCUS no choque indiferenciado) + literatura de fluidorresponsividade | — | vigente | — |
 | qsofa-sepsis3 | Seymour et al. — Assessment of Clinical Criteria for Sepsis (qSOFA, Sepsis-3), JAMA | 2016 | ⚠ rastreio isolado por qSOFA desaconselhado pela Surviving Sepsis — usar como marcador de gravidade | https://doi.org/10.1001/jama.2016.0288 |
+| sepsis3 | Singer et al. — The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA (tabela 1: SOFA; quadro 1: SIRS) | 2016 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/ |
+| rcp-news2 | Royal College of Physicians — National Early Warning Score (NEWS) 2 (quadros 1 e 2) e orientação complementar | 2017; 2020 | vigente | https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/ |
 
 ## Síndrome coronariana aguda e arritmias
 

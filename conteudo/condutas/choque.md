@@ -57,7 +57,7 @@ atualizado: 2026-12-07
 
 | Item | Recomendação atual |
 |---|---|
-| Rastreio | **NEWS, NEWS2, MEWS ou SIRS — e não o [qSOFA](#ferramenta-qsofa)** como ferramenta isolada de triagem hospitalar. É uma reversão explícita da orientação anterior |
+| Rastreio | **NEWS, [NEWS2](#ferramenta-news2), MEWS ou [SIRS](#ferramenta-sirs) — e não o [qSOFA](#ferramenta-qsofa)** como ferramenta isolada de triagem hospitalar. É uma reversão explícita da orientação anterior |
 | Volume inicial | Pelo menos **30 mL/kg** de cristaloide nas primeiras 3 h: {peso:30:mL:0}. Usar o peso real; peso ajustado ou ideal se IMC > 30. Reavaliar continuamente para não sub nem hiper-ressuscitar |
 | Tipo de fluido | **Cristaloide balanceado** (Ringer lactato, Plasma-Lyte) em vez de SF 0,9%. **Exceção: TCE — usar SF 0,9%.** Cristaloide isolado, sem albumina de rotina |
 | Vasopressor | Bolus inicial seguido de vasopressor se a hipotensão persistir; no **choque instável**, vasopressor **junto** com o volume desde o início |
@@ -90,4 +90,4 @@ atualizado: 2026-12-07
 - **Ritmo de parada e causas reversíveis:** [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria).
 - **Anafilaxia e alergias:** [tratamento e observação](#tema-anafilaxia-alergia).
 
-> [!info] **Calcular:** [Pressão arterial média](#ferramenta-pam) · [infusão contínua](#ferramenta-infusao).
+> [!info] **Calcular:** [Pressão arterial média](#ferramenta-pam) · [infusão contínua](#ferramenta-infusao) · [SOFA](#ferramenta-sofa) · [NEWS2](#ferramenta-news2).
