@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#10161C" media="(prefers-color-scheme: dark)"/>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzE2MjAyQiIvPjxwYXRoIGQ9Ik03NiAyNjIgSDE2MCBMMTk2IDE2OCBMMjQyIDM0OCBMMjg4IDIzNiBMMzE4IDI2MiBINDM2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMzAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjExMiIgeT0iMzc4IiB3aWR0aD0iOTYiIGhlaWdodD0iMjAiIHJ4PSIxMCIgZmlsbD0iI0U0NTc0QSIvPjxyZWN0IHg9IjIwOCIgeT0iMzc4IiB3aWR0aD0iOTYiIGhlaWdodD0iMjAiIHJ4PSIxMCIgZmlsbD0iIzVCOTNFOCIvPjxyZWN0IHg9IjMwNCIgeT0iMzc4IiB3aWR0aD0iOTYiIGhlaWdodD0iMjAiIHJ4PSIxMCIgZmlsbD0iI0E5OEJFOCIvPjwvc3ZnPg=="/>
 <link rel="manifest" href="manifest-clinref.webmanifest"/>
+<script>if(!/[?&]anterior\b/.test(location.search))location.replace('app/'+location.hash);</script>
 <link rel="apple-touch-icon" href="icones/clinref-512.png"/>
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="apple-mobile-web-app-title" content="ClinRef"/>
@@ -31,6 +32,7 @@
   a.card > span{min-width:0;}
   .t{display:block;font-weight:600;font-size:15.5px;letter-spacing:-.01em;}
   .d{display:block;color:var(--soft);font-size:13px;margin-top:4px;line-height:1.45;}
+  h2.ant{font-size:15px;margin:30px 0 4px;color:var(--soft);font-weight:600;}
   .nota{margin-top:26px;color:var(--soft);font-size:12.5px;line-height:1.6;
     border-top:1px solid var(--line);padding-top:16px;}
 </style>
@@ -38,21 +40,24 @@
 <body>
 <main>
 <h1>ClinRef</h1>
-<p class="sub">Referência clínica rápida — hospital, plantão e ambulatório. Abra um guia e use o menu do navegador em <b>Adicionar à tela inicial</b> para deixá-lo como atalho com ícone próprio.</p>
+<p class="sub">Referência clínica rápida — hospital, plantão e ambulatório. Use o menu do navegador em <b>Adicionar à tela inicial</b> para ter o app como atalho com ícone próprio.</p>
 
 <a class="card" href="app/index.html" style="border-color:#3D3FA0">
 <img src="icones/clinref-192.png" alt=""/>
-<span><span class="t">ClinRef (novo)</span><span class="d">App único em construção — psiquiatria e dependências já migradas; o resto abre nos guias abaixo</span></span></a>
+<span><span class="t">Abrir o ClinRef</span><span class="d">Condutas, fármacos, escalas e calculadoras num app só</span></span></a>
 
-<a class="card" href="guias/paciente_critico/guia_bolso_paciente_critico.html">
+<h2 class="ant">Versão anterior</h2>
+<p class="sub">Os três guias de bolso que deram origem ao app, mantidos para consulta.</p>
+
+<a class="card" href="arquivo/paciente_critico/guia_bolso_paciente_critico.html">
 <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iI0M1MzIxRiIvPjxwYXRoIGQ9Ik02NCAyODggSDE1MCBMMTg0IDE5NiBMMjI2IDM1NiBMMjY4IDI0NiBMMjk2IDI4OCBINDQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMzAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==" alt=""/>
 <span><span class="t">Paciente Crítico</span><span class="d">XABCDE, choque, IOT, ventilação, PCR, arritmias, SCA, AVE, toxicologia, escalas</span></span></a>
 
-<a class="card" href="guias/plantao/guia_bolso_plantao.html">
+<a class="card" href="arquivo/plantao/guia_bolso_plantao.html">
 <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzFENUZCRiIvPjxwYXRoIGQ9Ik0yMTIgOTYgaDg4IHYxMTYgaDExNiB2ODggSDMwMCB2MTE2IGgtODggVjMwMCBIOTYgdi04OCBoMTE2IHoiIGZpbGw9IiNmZmYiLz48L3N2Zz4=" alt=""/>
 <span><span class="t">Plantão</span><span class="d">Condutas e prescrições por sistema, calculadoras e apresentações</span></span></a>
 
-<a class="card" href="guias/psiquiatria/guia_bolso_psiquiatria.html">
+<a class="card" href="arquivo/psiquiatria/guia_bolso_psiquiatria.html">
 <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzdBM0ZDNCIvPjxwYXRoIGQ9Ik0zMzYgMTIwYy01OC0zNC0xMzQtMjItMTc2IDMwLTMwIDM3LTMyIDc0LTE4IDEwNCA4IDE3IDYgMjgtNiA0Mi04IDktNiAyMCA2IDI0bDI2IDljMCAwLTQgMzQgNCA0OCA5IDE1IDI2IDE5IDQ0IDE1bDQwLTl2NDVoMzR2LTcwYzAtMTQgOC0yMiAyMi0zMCA0Ni0yNiA2OC03MCA2Mi0xMTgtNS00Mi0zMC03MC0zOC05MHoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTk2IDIzMiBoMzAgbDE4LTM0IDI0IDY2IDIwLTQwIDE2IDI0IGgzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN0EzRkM0IiBzdHJva2Utd2lkdGg9IjE3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""/>
 <span><span class="t">Psicofarmacologia</span><span class="d">Classes, uso agudo, abstinências e dependências, troca e desmame, gestação, monitorização</span></span></a>
 

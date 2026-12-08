@@ -85,7 +85,7 @@ const voltarDoSegundoPlano = page => page.evaluate(() => {
       'sem sinal: fonte Figtree carrega');
     await abrir(page, '/app/#farmacos');
     ok(await page.locator('#flist a.row').count() >= 50, 'sem sinal: lista de fármacos completa');
-    await abrir(page, '/guias/plantao/guia_bolso_plantao.html');
+    await abrir(page, '/arquivo/plantao/guia_bolso_plantao.html');
     ok((await page.content()).length > 10000, 'sem sinal: guia antigo abre');
 
     // 2. publicação nova aparece na próxima abertura (o Pages manda max-age=600)

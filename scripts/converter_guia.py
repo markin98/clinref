@@ -21,9 +21,9 @@ import re, sys, pathlib
 from bs4 import BeautifulSoup, NavigableString, Tag
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
-GUIAS = {'critico': 'guias/paciente_critico/guia_bolso_paciente_critico.html',
-         'plantao': 'guias/plantao/guia_bolso_plantao.html',
-         'psiquiatria': 'guias/psiquiatria/guia_bolso_psiquiatria.html'}
+GUIAS = {'critico': 'arquivo/paciente_critico/guia_bolso_paciente_critico.html',
+         'plantao': 'arquivo/plantao/guia_bolso_plantao.html',
+         'psiquiatria': 'arquivo/psiquiatria/guia_bolso_psiquiatria.html'}
 AVISOS = []
 
 def inl(el):

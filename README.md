@@ -1,11 +1,9 @@
 # ClinRef
 
-## App novo (em construção) — `app/`
+## App ClinRef — `app/`
 
 Um app único, organizado por assunto, com busca, favoritos, escalas que calculam e tema que segue
-o celular. Fica em `https://SEU-USUARIO.github.io/clinref/app/`. Os três guias antigos continuam no
-ar até o fim da migração; os temas ainda não migrados aparecem no app com a etiqueta
-"guia anterior" e abrem o guia antigo.
+o celular. Fica em `https://SEU-USUARIO.github.io/clinref/`. Os guias antigos estão preservados em `arquivo/`; links históricos ainda disponíveis no app apontam para lá.
 
 - **Conteúdo:** `conteudo/condutas/*.md` (uma conduta por arquivo) e `farmacos/*.md` (uma ficha por
   fármaco). Como escrever: `conteudo/README.md` e `farmacos/README.md`.
@@ -60,10 +58,9 @@ Netlify (com proteção por senha) ou manter os arquivos apenas no aparelho.
 - `index.html` — página inicial ClinRef, com os guias disponíveis
 - `sw.js` — faz funcionar sem internet
 - `manifest-clinref.webmanifest` e `icones/` (raiz) — atalho da página inicial
-- `guias/` — um guia por especialidade ou cenário de atendimento, cada um com seu
-  próprio HTML, manifest e ícones (`guias/paciente_critico/`, `guias/plantao/`,
-  `guias/psiquiatria/`; novas áreas — cardiologia, gastro etc. — entram aqui do
-  mesmo jeito, sem mudar a estrutura)
+- `arquivo/` — um guia por especialidade ou cenário de atendimento, cada um com seu
+  próprio HTML, manifest e ícones (`arquivo/paciente_critico/`, `arquivo/plantao/`,
+  `arquivo/psiquiatria/`; diretório de consulta histórica, sem receber áreas novas.)
 - `farmacos/`, `procedimentos/`, `escalas/` — fichas estruturadas (fármaco, conduta/
   procedimento, escala clínica), compartilhadas entre todos os guias — um item citado
   em mais de um guia tem uma única ficha, nunca uma cópia por guia
@@ -73,7 +70,7 @@ Netlify (com proteção por senha) ou manter os arquivos apenas no aparelho.
 ## Se os ícones não aparecerem
 
 Significa que alguma pasta `icones/` não subiu junto — cada guia tem a sua, dentro
-de `guias/<nome-do-guia>/icones/`, além da da raiz. O upload pela web do GitHub
+de `arquivo/<nome-do-guia>/icones/`, além da da raiz. O upload pela web do GitHub
 às vezes ignora subpastas quando se arrasta o conteúdo solto. Duas saídas:
 
 - Arraste **cada pasta `icones/` inteira** numa operação de *Add file → Upload files*, ou

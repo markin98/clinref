@@ -141,14 +141,9 @@ python3 scripts/converter_guia.py plantao "neu:Hipertensão intracraniana" hiper
 
 ### Etapa 6 — Troca da página inicial
 
-Offline, ícone próprio do app (`app/manifest.webmanifest`) e atualização sozinha já foram feitos
-na Etapa 1b (PR #6).
-
-- `manifest-clinref.webmanifest`: `start_url` apontando para `app/`.
-- `index.html` da raiz passa a abrir o app; os guias antigos vão para um link "Versão anterior".
-- Só depois de **todas** as pendências de `areas.json` zeradas: arquivar `guias/` (mover para
-  `arquivo/`) e remover as linhas "guia anterior".
-
+Concluída nesta etapa: a raiz abre o app, o atalho instalado inicia em `app/`, e os guias antigos
+foram movidos para `arquivo/`. Os links históricos e o cache offline apontam para o novo local.
+As áreas de `conteudo/areas.json` não têm pendências.
 ## 4. Prompts prontos para o Claude Code
 
 Colar um por vez, na pasta do repositório:

@@ -7,7 +7,7 @@ Nunca edite `app/dados.js` à mão.
 ## `areas.json`
 
 Lista as áreas da aba Condutas, na ordem em que aparecem. `pendentes` são os itens que ainda
-estão só nos guias antigos: aparecem com a etiqueta "guia anterior" e abrem o guia antigo.
+estão só no arquivo de guias antigos: aparecem com a etiqueta "guia anterior" e abrem a cópia em `arquivo/`.
 Ao migrar um tema, apague a linha correspondente de `pendentes`.
 
 ## `condutas/<id>.md` — uma conduta por arquivo
