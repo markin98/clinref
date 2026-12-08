@@ -183,6 +183,12 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
+| ese-hiponatremia | Spasovski et al. — Clinical practice guideline on diagnosis and treatment of hyponatraemia (ESE, ESICM, ERA-EDTA), Eur J Endocrinol | 2014 | vigente | https://doi.org/10.1530/EJE-13-1020 |
+| statpearls-hipernatremia | Hypernatremia — StatPearls (NCBI Bookshelf) | consultada em 2026 | vigente | https://www.ncbi.nlm.nih.gov/books/NBK441960/ |
+| statpearls-hipocalemia | Hypokalemia — StatPearls (NCBI Bookshelf) | consultada em 2026 | vigente | https://www.ncbi.nlm.nih.gov/books/NBK482465/ |
+| statpearls-osmolalidade | Serum Osmolality — StatPearls (NCBI Bookshelf) | consultada em 2026 | vigente | https://www.ncbi.nlm.nih.gov/books/NBK567764/ |
+| payne-calcio | Payne et al. — Interpretation of serum calcium in patients with abnormal serum proteins, BMJ | 1973 | vigente | https://doi.org/10.1136/bmj.4.5893.643 |
+| figge-anion-gap | Figge et al. — Anion gap and hypoalbuminemia, Crit Care Med | 1998 | vigente | https://doi.org/10.1097/00003246-199811000-00019 |
 
 ## Escalas
 

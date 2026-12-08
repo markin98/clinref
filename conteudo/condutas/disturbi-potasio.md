@@ -33,3 +33,5 @@ Na hiperpotassemia com K >6,5 ou ECG alterado, estabilize a membrana e inicie as
 
 [→ Cetoacidose, hipoglicemia e controle glicêmico](#tema-cetoacidose-hipoglicemia-diabetes)
 [→ Cetoacidose euglicêmica por iSGLT2](#tema-cetoacidose-euglicemica-isglt2)
+
+> [!info] **Calcular:** [Calculadora de potássio](#ferramenta-potassio) — mEq em volume de cada apresentação de KCl.

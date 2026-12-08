@@ -31,3 +31,5 @@ Cálcio corrigido = Ca medido + 0,8 × (4 − albumina).
 
 [→ Distúrbios do sódio](#tema-disturbi-sodio)
 [→ Distúrbios do potássio](#tema-disturbi-potasio)
+
+> [!info] **Calcular:** [Cálcio corrigido pela albumina](#ferramenta-calcio-corrigido).

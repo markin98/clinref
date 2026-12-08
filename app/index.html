@@ -342,6 +342,7 @@ function areaForTool(id,name='',group=''){
  if(id==='phq9'||id==='conversor'||group==='Checklists diagnósticos')return'psiq';
  if(/nihss/.test(norm(name))||id.includes('#ave'))return'neuro';
  if(/glasgow|escalas do crítico/.test(norm(name))||id.includes('#escalas'))return'emerg';
+ if(/^(sodio|potassio|calcio-corrigido|bicarbonato|osmolaridade|anion-gap)$/.test(id))return'renal';
 }
 const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',ED:'Eletrólitos e diversos'};
 const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
@@ -378,7 +379,13 @@ const TOOLS=[
 ]],
 ['Calculadoras',[
  ['conversor','Conversor de benzodiazepínicos','Equivalência para desmame'],
- ['@../arquivo/plantao/guia_bolso_plantao.html#calc','Calculadoras do plantão','DHE, dengue, TFG, infusões — no guia anterior']
+ ['sodio','Sódio — hipo e hipernatremia','Adrogué–Madias e déficit de água livre'],
+ ['potassio','Potássio — mEq em volume','KCl 19,1%, 10%, xarope e comprimido'],
+ ['calcio-corrigido','Cálcio corrigido pela albumina','Payne'],
+ ['bicarbonato','Bicarbonato — déficit','Reposição parcial e reavaliação'],
+ ['osmolaridade','Osmolaridade sérica','Calculada, efetiva e gap osmolar'],
+ ['anion-gap','Ânion gap','Com correção pela albumina'],
+ ['@../arquivo/plantao/guia_bolso_plantao.html#calc','Calculadoras do plantão','Dengue, TFG, infusões, gotejamento e QTc — no guia anterior']
 ]]];
 
 /* ---------- ESTADO ---------- */
@@ -529,6 +536,15 @@ function dominios(o){return{t:o.t,
   const t=s.reduce((a,b)=>a+b,0),[n,d]=o.faixa(t);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=`<b>${n}</b><br>${d}<br>${o.d.map((x,i)=>x[1]+s[i]).join('')} = ${t}`};
   el.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b){s[+b.dataset.q]=+b.dataset.v;up()}});up()}}}
 function consulta(t,html){return{t,render:()=>html,bind(){}}}
+/* Calculadora com campos numéricos (e escolhas). campos: [id,rótulo,{peso:true}] ou [id,rótulo,[[valor,texto],...]].
+   conta(v) devolve [resultado em destaque, explicação em HTML] ou null quando falta campo. */
+function calcular(o){return{t:o.t,
+ render(){return`<p>${o.intro}</p>${o.campos.map(([id,r,x])=>Array.isArray(x)?`<div class="fld"><label for="k-${id}">${r}</label><select id="k-${id}">${x.map(([v,n])=>`<option value="${v}">${esc(n)}</option>`).join('')}</select></div>`:`<div class="fld"><label for="k-${id}">${r}</label><input id="k-${id}" type="number" inputmode="decimal" step="any" min="0"${x&&x.peso&&peso?` value="${peso}"`:''}></div>`).join('')}${resBox}${o.depois||''}<p class="src">Fonte: ${o.fonte}</p>`},
+ bind(el){const up=()=>{const v={};o.campos.forEach(([id,,x])=>{const c=el.querySelector('#k-'+id),n=parseFloat(String(c.value).replace(',','.'));v[id]=Array.isArray(x)?c.value:(c.value===''||!isFinite(n)?null:n)});
+  const r=o.conta(v);el.querySelector('#sc').textContent=r?r[0]:'—';el.querySelector('#lv').innerHTML=r?r[1]:'Preencha os campos.'};
+  el.addEventListener('input',up);el.addEventListener('change',up);up()}}}
+const SEXO=[['m','Masculino'],['f','Feminino']],IDADE=[['a','Menos de 65 anos'],['i','65 anos ou mais']];
+const ACT=v=>v.peso*({ma:.6,fa:.5,mi:.5,fi:.45})[v.sexo+v.idade];
 const tabela=(h,r)=>`<div class="mt"><table><thead><tr>${h.map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${r.map(l=>`<tr>${l.map((c,i)=>i?`<td>${c}</td>`:`<th scope="row">${c}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 const ATLS=[['Classe I','&lt; 15% (&lt; 750 mL)','Normal','Normal','14–20','&gt; 30 mL/h','Pouco ansioso','Cristaloide'],
  ['Classe II','15–30% (750–1.500 mL)','↑ (100–120)','Normal (↑ diastólica)','20–30','20–30 mL/h','Ansioso','Cristaloide'],
@@ -581,7 +597,41 @@ bps:dominios({t:'BPS — dor no paciente sedado',intro:'Behavioral Pain Scale, p
  depois:`<a class="go" href="#tema-sedoanalgesia-pos-iot">Sedoanalgesia pós-IOT${I.chev}</a>`,
  fonte:lnk('Payen et al., 2001','https://doi.org/10.1097/00003246-200112000-00004')+'.'}),
 killip:consulta('Classificação de Killip',`<p>Gravidade do IAM pela congestão à admissão.</p>${tabela(['Classe','Achado','Mortalidade aproximada'],[['I','Sem sinais de congestão','~5%'],['II','Estertores em bases, B3, turgência jugular','~10%'],['III','Edema agudo de pulmão','~40%'],['IV','Choque cardiogênico','~80%']])}<a class="go" href="#tema-sindrome-coronariana-aguda">Síndrome coronariana aguda${I.chev}</a><a class="go" href="#tema-choque-cardiogenico">Choque cardiogênico${I.chev}</a><p class="src">Fonte: ${lnk('Killip e Kimball, 1967','https://doi.org/10.1016/0002-9149(67)90023-9')}.</p>`),
-atls:consulta('Classes de choque hemorrágico',`<p>Perda de sangue estimada no trauma (adulto).</p>${ATLS.map(([c,...v])=>`<div class="tc"><div class="k">${c}</div><dl>${['Perda de sangue','Frequência cardíaca','Pressão arterial','Frequência respiratória','Diurese','Nível de consciência','Conduta'].map((n,i)=>`<dt>${n}</dt><dd>${v[i]}</dd>`).join('')}</dl></div>`).join('')}<div class="cl warn">Jovens compensam bem e podem manter a PA normal até perdas grandes — <b>taquicardia e queda da pressão de pulso aparecem antes da hipotensão</b>. Betabloqueado, idoso e gestante mascaram os sinais.</div><a class="go" href="#tema-avaliacao-inicial-xabcde">Avaliação inicial — XABCDE${I.chev}</a><p class="src">Fonte: ${lnk('American College of Surgeons, ATLS','https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/')}.</p>`)
+atls:consulta('Classes de choque hemorrágico',`<p>Perda de sangue estimada no trauma (adulto).</p>${ATLS.map(([c,...v])=>`<div class="tc"><div class="k">${c}</div><dl>${['Perda de sangue','Frequência cardíaca','Pressão arterial','Frequência respiratória','Diurese','Nível de consciência','Conduta'].map((n,i)=>`<dt>${n}</dt><dd>${v[i]}</dd>`).join('')}</dl></div>`).join('')}<div class="cl warn">Jovens compensam bem e podem manter a PA normal até perdas grandes — <b>taquicardia e queda da pressão de pulso aparecem antes da hipotensão</b>. Betabloqueado, idoso e gestante mascaram os sinais.</div><a class="go" href="#tema-avaliacao-inicial-xabcde">Avaliação inicial — XABCDE${I.chev}</a><p class="src">Fonte: ${lnk('American College of Surgeons, ATLS','https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/')}.</p>`),
+sodio:calcular({t:'Sódio — hipo e hipernatremia',intro:'Quanto cada solução muda o sódio (fórmula de Adrogué–Madias) e o déficit de água livre.',
+ campos:[['peso','Peso (kg)',{peso:true}],['sexo','Sexo',SEXO],['idade','Idade',IDADE],['na','Na⁺ atual (mEq/L)']],
+ conta(v){if(v.peso==null||v.na==null)return null;const a=ACT(v),d=s=>(s-v.na)/(a+1),f=n=>nf(n,1);
+  if(v.na<135)return[f(d(513)/10)+' mEq/L',`a cada <b>100 mL de NaCl 3%</b> · água corporal ${f(a)} L<br>150 mL de NaCl 3%: +${f(d(513)*.15)} · 1 L de SF 0,9%: ${d(154)>=0?'+':''}${f(d(154))} mEq/L`];
+  if(v.na>145){const def=a*(v.na/140-1);return[f(def)+' L',`de déficit de água livre · repor em 48–72 h (${nf(def*1000/72,0)}–${nf(def*1000/48,0)} mL/h, mais as perdas)<br>1 L de SG 5%: ${f(d(0))} mEq/L`]}
+  return['Normal','Na⁺ entre 135 e 145 mEq/L']},
+ depois:`<div class="cl warn"><b>Hiponatremia — limite de correção:</b> até 10 mEq/L nas primeiras 24 h e 8 mEq/L a cada 24 h depois; passou do limite, baixar de novo o sódio. O aumento real pode superar o calculado: dosar o sódio com frequência.</div><div class="cl info"><b>Sintoma grave</b> (vômitos, convulsão, Glasgow ≤ 8): NaCl 3% 150 mL em 20 min, dosar o sódio e repetir até 2 vezes, ou até subir 5 mEq/L.</div><div class="cl warn"><b>Hipernatremia:</b> baixar no máximo 12 mEq/L em 24 h (até 0,5 mEq/L por hora). Hipovolemia ou choque: cristaloide isotônico antes de repor água livre.</div><a class="go" href="#tema-disturbi-sodio">Distúrbios do sódio${I.chev}</a>`,
+ fonte:lnk('Diretriz europeia de hiponatremia, 2014','https://doi.org/10.1530/EJE-13-1020')+' · '+lnk('StatPearls — Hypernatremia','https://www.ncbi.nlm.nih.gov/books/NBK441960/')+'. Água corporal: 0,6 (homem), 0,5 (mulher), 0,5 e 0,45 a partir dos 65 anos.'}),
+potassio:calcular({t:'Potássio — mEq em volume',intro:'Converte a dose de K⁺ em volume de cada apresentação de cloreto de potássio.',
+ campos:[['meq','K⁺ desejado (mEq)']],
+ conta(v){if(v.meq==null)return null;const m=v.meq,f=(n,d)=>nf(n,d);return[f(m,0)+' mEq',`${f(m/2.56,1)} mL de KCl 19,1% (ampola de 10 mL = 25,6 mEq)<br>${f(m/1.34,1)} mL de KCl 10%<br>${f(m/.805,0)} mL de xarope de KCl 6%<br>${f(m/8,1)} comprimido(s) de 600 mg (8 mEq)`]},
+ depois:`<div class="cl warn"><b>EV:</b> acima de 10 mEq/h em veia periférica, dor e flebite; acima de 20 mEq/h, risco de hipercalemia. Em geral, 20 mEq/h sobe o K⁺ cerca de 0,25 mEq/L por hora. <b>Não diluir em soro glicosado</b> (a glicose estimula insulina e piora a hipocalemia).</div><a class="go" href="#tema-disturbi-potasio">Distúrbios do potássio${I.chev}</a>`,
+ fonte:lnk('StatPearls — Hypokalemia','https://www.ncbi.nlm.nih.gov/books/NBK482465/')+'. Volumes calculados pela concentração de cada apresentação (KCl: 74,55 mg = 1 mEq).'}),
+'calcio-corrigido':calcular({t:'Cálcio corrigido pela albumina',intro:'Cálcio total ajustado para a albumina (fórmula de Payne).',
+ campos:[['ca','Cálcio total (mg/dL)'],['alb','Albumina (g/dL)']],
+ conta(v){if(v.ca==null||v.alb==null)return null;const c=v.ca-v.alb+4;return[nf(c,1),`mg/dL de cálcio corrigido<br>= cálcio − albumina + 4`]},
+ depois:`<div class="cl info">O ajuste é uma estimativa. Na hipoalbuminemia grave, na doença renal e no paciente crítico, prefira dosar o <b>cálcio iônico</b>.</div><a class="go" href="#tema-disturbi-calcio-magnesio">Distúrbios de cálcio e magnésio${I.chev}</a>`,
+ fonte:lnk('Payne et al., 1973','https://doi.org/10.1136/bmj.4.5893.643')+'.'}),
+bicarbonato:calcular({t:'Bicarbonato — déficit',intro:'Estimativa do déficit de bicarbonato para repor em parte e reavaliar.',
+ campos:[['peso','Peso (kg)',{peso:true}],['hco3','HCO₃⁻ atual (mEq/L)'],['alvo','HCO₃⁻ alvo (mEq/L)']],
+ conta(v){if(v.peso==null||v.hco3==null||v.alvo==null)return null;if(v.hco3>=v.alvo)return['0','HCO₃⁻ já no alvo: sem déficit a repor'];const d=.3*v.peso*(v.alvo-v.hco3);return[nf(d,0)+' mEq',`= ${nf(d,0)} mL de NaHCO₃ 8,4% (1 mL = 1 mEq)<br>repor de ⅓ a ½ (${nf(d/3,0)}–${nf(d/2,0)} mL) e repetir a gasometria`]},
+ depois:`<div class="cl warn"><b>Tratar a causa primeiro.</b> No choque séptico com acidose lática, a diretriz de sepse sugere <b>não</b> usar bicarbonato para melhorar a hemodinâmica; sugere usar se pH ≤ 7,2 com lesão renal aguda (AKIN 2 ou 3).</div><a class="go" href="#tema-leitura-gasometria-anion-gap">Gasometria e ânion gap${I.chev}</a>`,
+ fonte:'Déficit = 0,3 × peso × (alvo − atual), como no guia anterior · '+lnk('Surviving Sepsis Campaign, 2021','https://doi.org/10.1007/s00134-021-06506-y')+'.'}),
+osmolaridade:calcular({t:'Osmolaridade sérica',intro:'Osmolaridade calculada, efetiva (tonicidade) e gap osmolar.',
+ campos:[['na','Na⁺ (mEq/L)'],['gli','Glicose (mg/dL)'],['ur','Ureia (mg/dL)'],['med','Osmolalidade medida (mOsm/kg) — opcional']],
+ conta(v){if(v.na==null||v.gli==null||v.ur==null)return null;const t=2*v.na+v.gli/18+v.ur/6,e=2*v.na+v.gli/18;return[nf(t,0),`mOsm/kg calculada · efetiva ${nf(e,0)}${v.med!=null?`<br>gap osmolar ${nf(v.med-t,0)} (medida − calculada)`:''}`]},
+ depois:`<div class="cl info">Calculada = 2 × Na + glicose ÷ 18 + ureia ÷ 6 · efetiva = 2 × Na + glicose ÷ 18. Referência: 275–295 mOsm/kg. Gap osmolar alto aponta substância osmótica exógena, em geral álcool (metanol, etilenoglicol).</div><a class="go" href="#tema-toxindromes-antidotos">Toxíndromes e antídotos${I.chev}</a>`,
+ fonte:lnk('StatPearls — Serum Osmolality','https://www.ncbi.nlm.nih.gov/books/NBK567764/')+'.'}),
+'anion-gap':calcular({t:'Ânion gap',intro:'Ânion gap e correção pela albumina, que esconde acidose de gap quando está baixa.',
+ campos:[['na','Na⁺ (mEq/L)'],['cl','Cl⁻ (mEq/L)'],['hco3','HCO₃⁻ (mEq/L)'],['alb','Albumina (g/dL) — opcional']],
+ conta(v){if(v.na==null||v.cl==null||v.hco3==null)return null;const g=v.na-(v.cl+v.hco3);return[nf(g,1),v.alb!=null?`mEq/L · corrigido pela albumina: <b>${nf(g+2.5*(4-v.alb),1)}</b>`:'mEq/L · informe a albumina para corrigir']},
+ depois:`<div class="cl info">AG = Na − (Cl + HCO₃). Corrigido = AG + 2,5 × (4 − albumina em g/dL). A faixa normal depende do laboratório.</div><a class="go" href="#tema-leitura-gasometria-anion-gap">Gasometria e ânion gap${I.chev}</a>`,
+ fonte:lnk('Figge et al., 1998','https://doi.org/10.1097/00003246-199811000-00019')+'.'}),
+
 };
 
 let quickDraft=new Set();
