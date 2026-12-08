@@ -15,8 +15,8 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 | Droga | Concentração | 1 ampola = |
 |---|---|---|
 | Adrenalina | 1 mg/mL | 1 mL = 1 mg |
-| Noradrenalina — rótulo "2 mg/mL" (hemitartarato) | 2 mg/mL do sal = **1 mg/mL de base** | 4 mL = 8 mg do sal = **4 mg de base** |
-| Noradrenalina — rótulo "4 mg/4 mL" | 1 mg/mL de base | 4 mL = 4 mg de base |
+| Noradrenalina, rótulo "2 mg/mL" | Sal: **1 mg/mL de base** | 4 mL = **4 mg de base** |
+| Noradrenalina, rótulo "4 mg/4 mL" | 1 mg/mL de base | 4 mL = 4 mg de base |
 | Dobutamina | 12,5 mg/mL | 20 mL = 250 mg |
 | Dopamina | 5 mg/mL | 10 mL = 50 mg |
 | Amiodarona | 50 mg/mL | 3 mL = 150 mg |
@@ -30,19 +30,19 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 | Hidralazina | 20 mg/mL | 1 mL = 20 mg |
 | Furosemida | 10 mg/mL | 2 mL = 20 mg |
 
-> [!aviso] **Noradrenalina: conte pela base.** As duas ampolas de 4 mL têm 4 mg de noradrenalina base — o "2 mg/mL" do rótulo é do sal. Diluições em [Aminas vasoativas](#tema-aminas-vasoativas).
+> [!aviso] **Noradrenalina: conte pela base.** As duas ampolas de 4 mL têm 4 mg de noradrenalina base — o "2 mg/mL" do rótulo é do sal (hemitartarato): 8 mg do sal = 4 mg de base. Diluições em [Aminas vasoativas](#tema-aminas-vasoativas).
 
 ## Sedoanalgesia, indução e bloqueio
 
 | Droga | Concentração | 1 ampola ou frasco = |
 |---|---|---|
 | Etomidato | 2 mg/mL | 10 mL = 20 mg |
-| Cetamina | 50 mg/mL | 10 mL = 500 mg (há ampola de 2 mL = 100 mg) |
+| Cetamina | 50 mg/mL | 10 mL = 500 mg · 2 mL = 100 mg |
 | Propofol 1% | 10 mg/mL | 20 mL = 200 mg |
 | [Midazolam](#farmaco-midazolam) | 5 mg/mL ou 1 mg/mL | 3 mL = 15 mg · 5 mL = 5 mg |
-| Fentanil | 50 mcg/mL | 10 mL = 500 mcg (há ampola de 2 mL = 100 mcg) |
+| Fentanil | 50 mcg/mL | 10 mL = 500 mcg · 2 mL = 100 mcg |
 | Morfina | 10 mg/mL | 1 mL = 10 mg |
-| Succinilcolina | Pó liofilizado | 1 frasco = 100 mg → + 10 mL de água destilada = 10 mg/mL |
+| Succinilcolina | Pó; + 10 mL de AD = 10 mg/mL | 1 frasco = 100 mg |
 | Rocurônio | 10 mg/mL | 5 mL = 50 mg |
 | Cisatracúrio | 2 mg/mL | 5 mL = 10 mg |
 | Dexmedetomidina | 100 mcg/mL | 2 mL = 200 mcg |
@@ -65,7 +65,7 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 
 | Solução | Concentração | 1 ampola ou frasco = |
 |---|---|---|
-| Bicarbonato de sódio 8,4% | 1 mEq/mL | 10 mL = 10 mEq · frasco de 250 mL = 250 mEq |
+| Bicarbonato de sódio 8,4% | 1 mEq/mL | 10 mL = 10 mEq · 250 mL = 250 mEq |
 | Gluconato de cálcio 10% | 100 mg/mL | 10 mL = 1 g (≈ 4,5 mEq de Ca²⁺) |
 | Sulfato de magnésio 50% | 500 mg/mL | 10 mL = 5 g |
 | Glicose 50% | 500 mg/mL | 10 mL = 5 g |
