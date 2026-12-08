@@ -41,6 +41,8 @@ Causas de bradiarritmia "benigna": drogas bradicardizantes (verapamil, digital, 
 
 ## CHA₂DS₂-VA — risco de AVC na fibrilação atrial (FA)
 
+[Calcular o CHA₂DS₂-VA](#ferramenta-cha2ds2-va)
+
 | Critério | Pontos |
 |---|---|
 | C — insuficiência cardíaca/disfunção de VE | 1 |

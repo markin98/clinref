@@ -39,6 +39,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | acc-aha-sca | ACC/AHA — Guideline for the Management of Acute Coronary Syndromes | 2025 | vigente | — |
 | definicao-universal-iam | Quarta Definição Universal de Infarto do Miocárdio | — | vigente | — |
 | sbc-iam-fa | Sociedade Brasileira de Cardiologia — Diretrizes de IAM com/sem supra de ST e de Fibrilação Atrial | vigente | vigente | — |
+| esc-fa-2024 | Van Gelder et al. — 2024 ESC Guidelines for the management of atrial fibrillation (Eur Heart J 2024), conferida pela revisão "Spotlight on the 2024 ESC/EACTS AF guidelines: 10 novel key aspects" (Europace 2024) | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11666470/ |
 | sgarbossa | Critérios de Sgarbossa e Sgarbossa modificado por Smith | — | vigente | — |
 | padroes-oclusao-sem-supra | de Winter, Wellens, T hiperaguda, supra em aVR, critérios de Brugada | — | vigente | — |
 | killip-grace-chadsvasc | Classificação de Killip-Kimball; escores GRACE e CHA₂DS₂-VA | — | vigente | — |

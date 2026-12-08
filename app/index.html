@@ -344,6 +344,7 @@ function areaForTool(id,name='',group=''){
  if(/glasgow|escalas do crítico/.test(norm(name))||id.includes('#escalas'))return'emerg';
  if(/^(sodio|potassio|calcio-corrigido|bicarbonato|osmolaridade|anion-gap|tfg)$/.test(id))return'renal';
  if(id==='dengue')return'infecto';
+ if(id==='cha2ds2-va')return'cardio';
  if(/^(infusao|qtc|pam)$/.test(id))return'cardio';
  if(id==='gotejamento')return'emerg';
 }
@@ -372,6 +373,7 @@ const TOOLS=[
  ['sofa','SOFA','Disfunção orgânica na sepse'],
  ['wells-tvp','Wells — TVP','Probabilidade de trombose venosa profunda'],
  ['wells-tep','Wells — TEP','Probabilidade de embolia pulmonar'],
+ ['cha2ds2-va','CHA₂DS₂-VA','Risco de AVC na fibrilação atrial'],
  ['has-bled','HAS-BLED','Risco de sangramento em anticoagulação'],
  ['bps','BPS','Dor no paciente sedado ou intubado'],
  ['killip','Killip','Congestão no IAM · tabela'],
@@ -731,6 +733,12 @@ audit:dominios({t:'AUDIT',intro:'Teste de identificação de problemas relaciona
  faixa:t=>t>=15?['≥ 15 · provável dependência','Sugere transtorno por uso de álcool moderado a grave.']:t>=8?['8–14 · consumo de risco ou nocivo','']:['0–7 · baixo risco',''],
  depois:`<a class="go" href="#tema-abstinencia-alcool">Abstinência alcoólica${I.chev}</a>`,
  fonte:lnk('AUDIT — site oficial (Babor e OMS): perguntas e pontuação','https://auditscreen.org/about/scoring-audit/')+'.'}),
+'cha2ds2-va':dominios({t:'CHA₂DS₂-VA',intro:'Risco de AVC e tromboembolismo na fibrilação atrial (diretriz europeia de 2024). Substitui o CHA₂DS₂-VASc: o sexo feminino não pontua mais.',sep:' + ',
+ d:[['Insuficiência cardíaca','C ',[[0,'Não'],[1,'Sim']]],['Hipertensão','H ',[[0,'Não'],[1,'Sim']]],['Idade','A ',[[0,'Menos de 65 anos'],[1,'65 a 74 anos'],[2,'75 anos ou mais']]],['Diabetes','D ',[[0,'Não'],[1,'Sim']]],
+  ['AVC, AIT ou tromboembolismo arterial prévio','S ',[[0,'Não'],[2,'Sim']]],['Doença vascular (IAM, doença arterial periférica, placa aórtica)','V ',[[0,'Não'],[1,'Sim']]]],
+ faixa:t=>t>=2?['≥ 2 · anticoagular','Anticoagulação oral, de preferência com anticoagulante oral direto (DOAC), salvo valva mecânica ou estenose mitral moderada a grave.']:t===1?['1 · considerar anticoagulação','Decisão compartilhada com o paciente.']:['0 · sem indicação pelo escore','Reavaliar o risco periodicamente.'],
+ depois:`<div class="cl info">A decisão depende dos fatores de risco, não do tipo de FA nem do controle de ritmo: manter a anticoagulação mesmo em ritmo sinusal. Amiloidose, cardiomiopatia hipertrófica e estenose mitral pedem anticoagulação independentemente do escore. Pelo CHA₂DS₂-VASc antigo, o equivalente era ≥ 2 no homem e ≥ 3 na mulher.</div><a class="go" href="#tema-arritmias-ecg-referencia">ECG e arritmias: referência${I.chev}</a>`,
+ fonte:lnk('Diretriz europeia de FA, 2024, pela revisão de 10 pontos novos (Europace, 2024)','https://pmc.ncbi.nlm.nih.gov/articles/PMC11666470/')+'.'}),
 };
 
 let quickDraft=new Set();

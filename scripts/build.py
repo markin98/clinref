@@ -39,6 +39,7 @@ FERRAMENTAS = (
     'audit',
     'wells-tvp',
     'wells-tep',
+    'cha2ds2-va',
     'has-bled',
     'bps',
     'killip',

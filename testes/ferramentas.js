@@ -35,6 +35,11 @@ const MARCAR = {
 };
 // um valor por domínio: pontos das opções, na ordem da tela; casos: [escolhas, escore, interpretação, discriminado]
 const DOMINIOS = {
+  'cha2ds2-va': { ops: [[0, 1], [0, 1], [0, 1, 2], [0, 1], [0, 2], [0, 1]], casos: [
+    [[0, 0, 0, 0, 0, 0], '0', '0 · sem indicação pelo escore', 'C 0 + H 0 + A 0 + D 0 + S 0 + V 0 = 0'],
+    [[0, 1, 0, 0, 0, 0], '1', '1 · considerar anticoagulação'], [[0, 0, 1, 1, 0, 0], '2', '≥ 2 · anticoagular'],
+    [[0, 0, 2, 0, 0, 0], '2', '≥ 2 · anticoagular'], [[1, 1, 2, 1, 2, 1], '8', '≥ 2 · anticoagular']],
+    falta: 'Faltam 5 de 6 itens' },
   cows: { ops: [[0, 1, 2, 4], [0, 1, 2, 3, 5], [0, 1, 2, 3, 4], [0, 1, 2, 4], [0, 1, 3, 5], [0, 1, 2, 4], [0, 1, 2, 5], [0, 1, 2, 4], [0, 1, 2, 4], [0, 3, 5], [0, 1, 2, 4]], casos: [
     [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], '0', 'Abaixo de 5'], [[1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], '5', '5–12 · leve'],
     [[2, 2, 2, 2, 1, 1, 1, 1, 1, 0, 0], '13', '13–24 · moderada'], [[4, 5, 4, 4, 5, 2, 2, 0, 0, 0, 0], '26', '25–36 · moderadamente grave'],
