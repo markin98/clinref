@@ -48,12 +48,12 @@ Use ao iniciar, titular ou trocar opioide para dor em cuidados paliativos. Absti
 |---|---|
 | Constipação | **Profilaxia obrigatória desde a 1ª dose** (não desenvolve tolerância): bisacodil 5–10 mg à noite, ou lactulose 15–30 mL 12/12 h, ou polietilenoglicol 1 sachê/dia; associar sene se necessário |
 | Náusea/vômito | Geralmente transitória (3–5 dias): metoclopramida 10 mg 8/8 h, ou [haloperidol](#farmaco-haloperidol) 1–2 mg/dia |
-| Sonolência excessiva | Comum nos primeiros dias; se persistir, reduzir a dose em 25% ou rotacionar |
-| Prurido | Anti-histamínico; se refratário, considerar rotação |
-| Delirium/mioclonia (neurotoxicidade) | Hidratar, reduzir dose, rotacionar; avaliar função renal (acúmulo de metabólitos da morfina) |
+| Sonolência excessiva | Comum nos primeiros dias; se persistir, reduzir a dose em 25% ou rotacionar o opioide |
+| Prurido | Anti-histamínico; se refratário, considerar rotação do opioide |
+| Delirium/mioclonia (neurotoxicidade) | Hidratar, reduzir dose, rotacionar o opioide; avaliar função renal (acúmulo de metabólitos da morfina) |
 | Depressão respiratória | Rara se a titulação for adequada. FR < 8 + rebaixamento: **naloxona diluída** — 1 ampola (0,4 mg) em 9 mL SF, fazer 1 mL (0,04 mg) a cada 1–2 min até reverter |
 
-> [!aviso] **Naloxona em dose plena no paciente paliativo precipita crise de dor e abstinência** — sempre diluir e titular. Sonolência isolada, sem bradipneia, não é indicação de naloxona.
+> [!aviso] **Naloxona em dose plena no paciente paliativo precipita crise de dor e abstinência** — sempre diluir e titular. Sonolência isolada, sem bradipneia, **não** é indicação de naloxona.
 
 ## Em outras condutas
 

@@ -46,7 +46,8 @@ Medidas não farmacológicas: cabeceira elevada, ambiente ventilado, técnicas d
 
 | Sintoma | Droga e dose |
 |---|---|
-| Sororoca (*death rattle*) | Butilbrometo de escopolamina (Buscopan) 20 mg SC/EV 6/6 h, ou 60–120 mg/24 h em infusão; ou ipratrópio inalatório 40 gotas 4/4 h |
+| Sororoca (*death rattle*) | Butilbrometo de escopolamina (Buscopan) 20 mg SC/EV 6/6 h, ou 60–120 mg/24 h em infusão |
+| Sororoca (*death rattle*) | Ipratrópio inalatório 40 gotas 4/4 h |
 | Tosse | Codeína 10–20 mg VO 4/4 h; se já usa morfina, aumentar a dose basal |
 
 Na sororoca, **iniciar o antimuscarínico cedo**: reduz a produção de secreção nova, mas não elimina a já acumulada. Reduzir a hidratação parenteral e posicionar em decúbito lateral. Explicar à família que o ruído em geral não causa sofrimento ao paciente — o desconforto é sobretudo de quem assiste.
