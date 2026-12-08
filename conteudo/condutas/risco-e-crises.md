@@ -3,12 +3,14 @@ titulo: Risco suicida e crises
 area: psiq
 ordem: 8
 tags: suicídio · psicose · personalidade
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · guia-plantao
 status: migrado
 atualizado: 2026-12-07
 ---
 
 ## Avaliação de risco suicida
+
+> [!aviso] **O risco clínico precede o psiquiátrico:** intoxicação medicamentosa, rebaixamento, lesões ou instabilidade exigem estabilização/encaminhamento à urgência clínica antes da conduta psiquiátrica.
 
 > [!nota] **Perguntar sobre suicídio não induz suicídio.** Perguntar diretamente alivia e é a única forma de avaliar. A sequência é: ideação → planejamento → método → acesso ao meio → intenção → preparativos. Cada degrau aumenta o risco.
 
@@ -27,7 +29,7 @@ atualizado: 2026-12-07
 | **Moderado** | Ideação ativa sem plano estruturado, com fatores de proteção | Retorno em 24–72h, plano de segurança escrito, **restrição de acesso ao meio**, acionar a rede, não sair sozinho |
 | **Alto** | Ideação ativa com plano e meio disponíveis, tentativa recente, desesperança intensa, sem rede | **Não deixar sozinho.** Hospitalidade noturna ou internação; vigilância; retirar meios; comunicar a família ainda que sem consentimento — risco de morte autoriza a quebra de sigilo |
 
-- **Plano de segurança** — construir com o paciente, não para ele: sinais de alerta que ele reconhece, o que já funcionou antes, quem ele pode chamar, como restringir o acesso ao meio, para onde ir na crise
+- **Plano de segurança** — construir com o paciente, não para ele: sinais de alerta que ele reconhece, o que já funcionou antes, quem ele pode chamar, como restringir o acesso ao meio, para onde ir na crise (rede local — em BH, CERSAM/SUP — e **CVV 188**)
 - **Restrição de meios é a intervenção com maior efeito**: guardar medicação com terceiro, retirar arma da casa, reduzir estoque de comprimidos na receita
 - Tratar o que é tratável e agrava: insônia, dor, agitação, uso de substância, e o transtorno de base
 - **Período de maior risco:** as primeiras semanas após alta hospitalar e o início do tratamento antidepressivo em jovem — encurtar intervalos de retorno

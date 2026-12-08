@@ -68,7 +68,7 @@ O X vem antes do A porque hemorragia exsanguinante mata em minutos — precede a
 | [Escala de coma de Glasgow](#ferramenta-glasgow) (ocular 4 + verbal 5 + motor 6) | Glasgow ≤8 → via aérea definitiva |
 | Pupilas (tamanho, simetria, fotorreação) | Anisocoria ou midríase fixa → suspeitar de herniação; TC de crânio urgente |
 | **Glicemia capilar — sempre** | Hipoglicemia é causa reversível de rebaixamento: glicose 50% 4 ampolas EV |
-| Déficit focal, sinais de hipertensão intracraniana | Cabeceira a 30°, normocapnia, evitar hipotensão e hipóxia; NaCl 20% ou manitol (ver Hipertensão intracraniana no guia de Plantão) |
+| Déficit focal, sinais de hipertensão intracraniana | Cabeceira a 30°, normocapnia, evitar hipotensão e hipóxia; NaCl 20% ou manitol (ver [Hipertensão intracraniana](#tema-hipertensao-intracraniana)) |
 
 Reavaliar o Glasgow em série — a tendência (melhora ou piora) importa mais que o valor isolado.
 
