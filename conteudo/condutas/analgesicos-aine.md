@@ -28,4 +28,4 @@ Use estas apresentações do guia para escolher analgésicos e anti-inflamatóri
 | Ibuprofeno | 600mg VO 8/8h |
 ## Em outras condutas
 
-[Lombalgia](#tema-lombalgia) · [Cólica nefrética e gota](#tema-colica-nefretica-gota)
+[Lombalgia](#tema-lombalgia) · [Cólica nefrética e gota](#tema-colica-nefretica-gota) · [Opioides na dor](#tema-opioides-dor-paliativa)
