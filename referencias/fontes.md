@@ -144,6 +144,56 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-imipramina | Imipramine hydrochloride tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5f60cf1-6f14-40a3-a794-9d69b28088d8 |
 | fda-amitriptilina | Amitriptyline hydrochloride tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33807ee6-8443-4613-8bbe-d66f6010fc60 |
 
+## Fichas de emergência — cardiovasculares
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Fichas de emergência — sedação, analgesia e bloqueio
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Fichas de emergência — neurológicos e antídotos
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Fichas de emergência — eletrólitos e diversos
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Atualização por diretriz — emergência, cardio e respiratório
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Atualização por diretriz — neuro, toxicologia, psiquiatria e dependências
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Atualização por diretriz — infecto, gastro, renal e paliativos
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Calculadoras
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Escalas
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Checklists diagnósticos
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
 ## Bases de dados / consulta viva
 
 | Chave | Fonte | Observação |

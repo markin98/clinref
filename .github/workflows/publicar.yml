@@ -56,6 +56,12 @@ jobs:
         run: node testes/referencias.js
       - name: Testar acesso rápido
         run: node testes/acesso-rapido.js
+      - name: Outros testes de navegador (qualquer testes/*.js novo)
+        run: |
+          for t in testes/*.js; do
+            case "$(basename "$t")" in offline.js|peso.js|tema.js|ferramentas.js|referencias.js|acesso-rapido.js) continue ;; esac
+            echo "== $t"; node "$t" || exit 1
+          done
 
   publicar:
     if: github.event_name != 'pull_request'

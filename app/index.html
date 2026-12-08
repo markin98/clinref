@@ -343,7 +343,7 @@ function areaForTool(id,name='',group=''){
  if(/nihss/.test(norm(name))||id.includes('#ave'))return'neuro';
  if(/glasgow|escalas do crítico/.test(norm(name))||id.includes('#escalas'))return'emerg';
 }
-const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência'};
+const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',ED:'Eletrólitos e diversos'};
 const OLD=[['Paciente crítico','../guias/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../guias/plantao/guia_bolso_plantao.html'],['Psiquiatria','../guias/psiquiatria/guia_bolso_psiquiatria.html']];
 const QUICK_DEFAULTS=['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-opioides','tema-desmame-bzd','tema-fissura'];
 const QUICK_ICON={'tema-agitacao':I.alert,'tema-abstinencia-alcool':I.bottle,'ferramenta-ciwa':I.calc,'tema-opioides':I.list,'tema-desmame-bzd':I.swap,'tema-fissura':I.bolt};
@@ -354,9 +354,32 @@ const PHQ=['Pouco interesse ou prazer em fazer as coisas','Sentir-se para baixo,
 const TUS=['Usa mais ou por mais tempo do que pretendia','Quer ou tenta reduzir, sem conseguir','Gasta muito tempo para obter, usar ou se recuperar','Fissura ou forte desejo de usar','Deixa de cumprir obrigações (trabalho, escola, casa)','Continua apesar de problemas sociais ou interpessoais','Abandonou atividades importantes','Usa em situações de risco físico','Continua apesar de problema físico ou psicológico causado pelo uso','Tolerância','Abstinência (ou usa para aliviá-la)'];
 const BZD=[['Diazepam',10,10],['Alprazolam',.5,1],['Bromazepam',5,6],['Clonazepam',.5,1],['Clordiazepóxido',25,25],['Flunitrazepam',1,1],['Lorazepam',1,1],['Zolpidem',10,20]];
 const TOOLS=[
-['Escalas',[['ciwa','CIWA-Ar','Abstinência alcoólica'],['phq9','PHQ-9','Rastreio e gravidade de depressão'],['','COWS','Abstinência de opioides'],['','AUDIT','Uso de álcool'],['','ASSIST (OMS)','Uso de substâncias'],['glasgow','Glasgow','Nível de consciência e TCE · 3 a 15'],['qsofa','qSOFA','Gravidade em suspeita de sepse'],['wells-tvp','Wells — TVP','Probabilidade de trombose venosa profunda'],['wells-tep','Wells — TEP','Probabilidade de embolia pulmonar'],['has-bled','HAS-BLED','Risco de sangramento em anticoagulação'],['bps','BPS','Dor no paciente sedado ou intubado'],['killip','Killip','Congestão no IAM · tabela'],['atls','Classes de choque hemorrágico','ATLS · perda de sangue estimada · tabela'],['@../guias/paciente_critico/guia_bolso_paciente_critico.html#ave','NIHSS','No guia anterior']]],
-['Checklists diagnósticos',[['tus','Transtorno por uso de substância','DSM-5-TR · conta critérios e gravidade'],['','Episódio depressivo maior','DSM-5-TR'],['','Mania e hipomania','DSM-5-TR'],['','TAG e pânico','DSM-5-TR']]],
-['Calculadoras',[['conversor','Conversor de benzodiazepínicos','Equivalência para desmame'],['@../guias/plantao/guia_bolso_plantao.html#calc','Calculadoras do plantão','DHE, dengue, TFG, infusões — no guia anterior']]]];
+['Escalas',[
+ ['ciwa','CIWA-Ar','Abstinência alcoólica'],
+ ['phq9','PHQ-9','Rastreio e gravidade de depressão'],
+ ['','COWS','Abstinência de opioides'],
+ ['','AUDIT','Uso de álcool'],
+ ['','ASSIST (OMS)','Uso de substâncias'],
+ ['glasgow','Glasgow','Nível de consciência e TCE · 3 a 15'],
+ ['qsofa','qSOFA','Gravidade em suspeita de sepse'],
+ ['wells-tvp','Wells — TVP','Probabilidade de trombose venosa profunda'],
+ ['wells-tep','Wells — TEP','Probabilidade de embolia pulmonar'],
+ ['has-bled','HAS-BLED','Risco de sangramento em anticoagulação'],
+ ['bps','BPS','Dor no paciente sedado ou intubado'],
+ ['killip','Killip','Congestão no IAM · tabela'],
+ ['atls','Classes de choque hemorrágico','ATLS · perda de sangue estimada · tabela'],
+ ['@../guias/paciente_critico/guia_bolso_paciente_critico.html#ave','NIHSS','No guia anterior']
+]],
+['Checklists diagnósticos',[
+ ['tus','Transtorno por uso de substância','DSM-5-TR · conta critérios e gravidade'],
+ ['','Episódio depressivo maior','DSM-5-TR'],
+ ['','Mania e hipomania','DSM-5-TR'],
+ ['','TAG e pânico','DSM-5-TR']
+]],
+['Calculadoras',[
+ ['conversor','Conversor de benzodiazepínicos','Equivalência para desmame'],
+ ['@../guias/plantao/guia_bolso_plantao.html#calc','Calculadoras do plantão','DHE, dengue, TFG, infusões — no guia anterior']
+]]];
 
 /* ---------- ESTADO ---------- */
 const LS={get(k,d){try{return JSON.parse(localStorage.getItem('cr-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('cr-'+k,JSON.stringify(v))}catch(e){}}};
@@ -446,7 +469,7 @@ function condutas(){
  $('areas').querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>LS.set('areas',[...$('areas').querySelectorAll('details[open]')].map(x=>x.dataset.a))));
 }
 function farmacos(){
- $('fchips').innerHTML=[['','Todos'],...Object.entries(C)].map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k===fcls}">${v}</button>`).join('');
+ $('fchips').innerHTML=[['','Todos'],...Object.entries(C).filter(([k])=>D.some(x=>x.k===k))].map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k===fcls}">${v}</button>`).join('');
  const q=norm($('fq').value).trim();
  const r=D.filter(x=>(!fcls||x.k===fcls)&&(!q||norm(x.n+' '+x.b+' '+x.s+' '+x.u).includes(q))).sort((a,b)=>a.n.localeCompare(b.n,'pt'));
  let L='',o='';

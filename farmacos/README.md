@@ -15,7 +15,8 @@ O script `scripts/build.py` lê estas fichas e gera `app/dados.js`.
   simplesmente não mostra o "Aprofundar".
 
 `classe_app` usa os códigos do filtro do app: `AD` antidepressivos, `AN` ansiolíticos e hipnóticos,
-`EH` estabilizadores, `AP` antipsicóticos, `TD` TDAH, `DQ` dependência. Para outras áreas, acrescentar
+`EH` estabilizadores, `AP` antipsicóticos, `TD` TDAH, `DQ` dependência; e, para as fichas de emergência, `CV` cardiovasculares, `SB` sedação,
+analgesia e bloqueio, `NA` neurológicos e antídotos, `ED` eletrólitos e diversos. Para outras áreas, acrescentar
 o código no objeto `C` de `app/index.html`.
 
 Origem: da molécula ao desfecho clínico. Pasta
