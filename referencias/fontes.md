@@ -149,6 +149,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
 | fda-norepinefrina | Levophed (norepinephrine bitartrate) injection — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c7dd2b0-cc10-4db6-bf56-6eb154ebeb10 |
+| walker-norepinefrina | Walker et al. — Stability of norepinephrine solutions in normal saline and 5% dextrose in water, Can J Hosp Pharm 2010;63:113 | 2010 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC2858500/ |
 | fda-adrenalina | Adrenalin (epinephrine) injection — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b7a4364-668d-4eb2-a20c-04adc35aabe4 |
 | fda-dobutamina | Dobutamine injection (Hospira) — prescribing information (DailyMed) | 2020 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89becb0c-da60-4f43-0a98-29ff7a9eca58 |
 | fda-dopamina | Dopamine hydrochloride injection (Hospira) — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f306ad2-3606-4525-5a8a-ce78f426c1a2 |

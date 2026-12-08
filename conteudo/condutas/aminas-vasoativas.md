@@ -3,7 +3,7 @@ titulo: Aminas vasoativas — diluições
 area: cardio
 ordem: 5
 tags: drogas vasoativas DVA noradrenalina norepinefrina dobutamina dopamina vasopressina nitroglicerina Tridil nitroprussiato Nipride diluição bomba de infusão BIC
-fontes: guia-plantao, bulas-anvisa, incor-norepinefrina, cristalia-tridil, cristalia-nitroprus, fda-nitroprussiato
+fontes: guia-plantao, bulas-anvisa, incor-norepinefrina, fda-norepinefrina, walker-norepinefrina, cristalia-tridil, cristalia-nitroprus, fda-nitroprussiato
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -20,12 +20,14 @@ atualizado: 2026-12-08
 
 | Droga | Diluição | Referência |
 |---|---|---|
-| [Noradrenalina](#farmaco-noradrenalina) rotulada 4 mg/4 mL (base) | 5 ampolas (20 mL) em 180 mL de SF 0,9% (100 mcg/mL) | Iniciar a 10 mL/h |
-| Noradrenalina rotulada 2 mg/mL, ampola de 4 mL (hemitartarato: 8 mg do sal = 4 mg de base) | 5 ampolas (20 mL) em 180 mL de SF 0,9% (100 mcg/mL de base) | Iniciar a 10 mL/h |
-| Noradrenalina concentrada (restrição de volume) | 8 ampolas de 4 mL (qualquer dos dois rótulos) + 218 mL de SF 0,9% = 250 mL (~128 mcg/mL de base) | Reduz o volume infundido; útil se restrição hídrica |
+| [Noradrenalina](#farmaco-noradrenalina) rotulada 4 mg/4 mL (base) | 5 ampolas (20 mL) em 180 mL de SG 5% ou SF 0,9% (100 mcg/mL) | Iniciar a 10 mL/h |
+| Noradrenalina rotulada 2 mg/mL, ampola de 4 mL (hemitartarato: 8 mg do sal = 4 mg de base) | 5 ampolas (20 mL) em 180 mL de SG 5% ou SF 0,9% (100 mcg/mL de base) | Iniciar a 10 mL/h |
+| Noradrenalina concentrada (restrição de volume) | 8 ampolas de 4 mL (qualquer dos dois rótulos) + 218 mL de SG 5% ou SF 0,9% = 250 mL (~128 mcg/mL de base) | Reduz o volume infundido; útil se restrição hídrica |
 | [Dobutamina](#farmaco-dobutamina) 250 mg/20 mL | 1 ampola em 230 mL de SF 0,9% | mcg/kg/min = mL/h × 1000 ÷ 60 ÷ peso |
 | [Dopamina](#farmaco-dopamina) 50 mg/10 mL | 5 ampolas em 200 mL de SF 0,9% ou SG 5% | Dose-dependente: 3–5 mcg/kg/min ("renal", ver abaixo) · 5–10 (inotrópico) · 10–20 (vasopressor) |
 | Vasopressina | 1 mL em 200 mL de SG 5% ou SF 0,9% | 0,1 U/mL |
+
+> [!info] **Noradrenalina — diluente:** SG 5% ou SF 0,9%. A bula americana indica glicosado, que protege contra a oxidação, e não recomenda SF 0,9% puro. Em estudo de estabilidade (64 mg/L), SF 0,9% e SG 5% não diferiram; o que degradou foi a exposição à luz. **Proteger a bolsa da luz.**
 
 "Dose renal" de dopamina é conceito sem sustentação em evidência atual (não é comprovadamente nefroprotetora); fica aqui só como referência histórica de faixa de dose.
 
