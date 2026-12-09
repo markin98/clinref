@@ -3,7 +3,7 @@ titulo: Constipação, diarreia, cólera e rabdomiólise
 area: gi
 ordem: 5
 tags: diarreia cólera constipação rabdomiólise
-fontes: Guia de Plantão ClinRef (seção migrada)
+fontes: guia-plantao, east-rabdomiolise, dasaim-rabdomiolise
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -26,7 +26,7 @@ Hidratação agressiva (esquema A–D) — prioridade absoluta. ATB adjuvante (r
 
 ## Rabdomiólise
 
-Hidratação vigorosa; se CPK>5000 e pH<7,5/HCO3<30: [Bicarbonato](#farmaco-bicarbonato-sodio) 8,4% 150mL+SG5% 850mL, 200mL/h (alvo diurese 200mL/h).
+**Hidratação precoce e vigorosa com cristaloide** (EAST 2022; DASAIM/DSIT 2019). **Bicarbonato (alcalinizar a urina) e manitol não são rotina:** não reduziram IRA nem diálise (EAST 2022; DASAIM/DSIT 2019). Diurético de alça e diálise preventiva também não são rotina (DASAIM/DSIT 2019).
 
 ## Em outras condutas
 [Encefalopatia hepática](#tema-encefalopatia-hepatica)

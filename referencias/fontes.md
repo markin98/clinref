@@ -23,7 +23,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
-| surviving-sepsis | Surviving Sepsis Campaign | edição 2026 | vigente | — |
+| surviving-sepsis | Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026, Intensive Care Med | edição 2026 | vigente | https://doi.org/10.1007/s00134-026-08361-1 |
 | andromeda-shock | ANDROMEDA-SHOCK e ANDROMEDA-SHOCK-2 | — | vigente | — |
 | acc-choque-cardiogenico | American College of Cardiology — Consenso de choque cardiogênico + classificação SCAI SHOCK | 2025 | vigente | — |
 | ecls-shock | ECLS-SHOCK, IABP-SHOCK II, DanGer Shock | — | vigente | — |
@@ -224,16 +224,22 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
+| gina-2024 | Global Initiative for Asthma (GINA) — Global Strategy for Asthma Management and Prevention (crise: corticoide sistêmico, sulfato de magnésio) | 2024 | vigente | https://ginasthma.org/wp-content/uploads/2024/05/GINA-2024-Strategy-Report-24_05_22_WMS.pdf |
 
 ## Atualização por diretriz — neuro, toxicologia, psiquiatria e dependências
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
+| ncs-edema-cerebral | Cook et al. — Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients (Neurocritical Care Society), Neurocrit Care | 2020 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7272487/ |
 
 ## Atualização por diretriz — infecto, gastro, renal e paliativos
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
+| east-rabdomiolise | Sawhney et al. — Management of rhabdomyolysis: a practice management guideline from the Eastern Association for the Surgery of Trauma, Am J Surg (resumo aberto) | 2022 | vigente | https://doi.org/10.1016/j.amjsurg.2021.11.022 |
+| dasaim-rabdomiolise | Michelsen et al. — Prevention of rhabdomyolysis-induced acute kidney injury: a DASAIM/DSIT clinical practice guideline, Acta Anaesthesiol Scand (resumo aberto) | 2019 | vigente | https://doi.org/10.1111/aas.13308 |
+| eta-crise-tireotoxica | European Thyroid Association, British Thyroid Association e outros — Management of thyroid emergencies: joint consensus statement on management of thyroid storm, Eur Thyroid J | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13506520/ |
+| ata-hipotireoidismo | Jonklaas et al. — Guidelines for the Treatment of Hypothyroidism (American Thyroid Association; rec. 21a–21b: coma mixedematoso), Thyroid | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409/ |
 
 ## Calculadoras
 
