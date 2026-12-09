@@ -43,8 +43,10 @@ Para ver como no celular: no Chrome, F12 → ícone de dispositivo → 390 px de
 3. **Atualizar pela diretriz vigente, sempre com a fonte.** O conversor é mecânico. Em cada
    conduta: conferir doses e recomendações contra o guia antigo e contra a diretriz vigente; onde
    ela mudou, atualizar o texto, **desde que a fonte tenha sido aberta e o trecho conferido**. Cada
-   mudança vai listada no PR (antes → depois, fonte com link). O que não der para conferir (página
-   fechada, sem texto aberto) fica como no guia antigo e vai no PR como "não conferido".
+   mudança vai listada no PR (antes → depois, fonte com link). *Decisão do Markim (2026-12-08):*
+   **sem fonte, sai** — antes de tirar, sempre procurar outra fonte aberta (bula FDA, ficha técnica
+   europeia, NICE, PMC/Europe PMC, consenso aberto); só se nenhuma confirmar, o trecho sai do texto e
+   vai no PR como "removido sem fonte".
    `fontes:` cita pelas **chaves** do registro central `referencias/fontes.md`, que guarda o link de
    cada fonte (ver `referencias/README.md`); `status: revisado` só com todas as doses conferidas em
    fonte aberta, senão `migrado`; `atualizado:` com a data.
