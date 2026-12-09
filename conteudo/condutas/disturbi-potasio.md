@@ -3,7 +3,7 @@ titulo: Distúrbios do potássio
 area: renal
 ordem: 1
 tags: hiperpotassemia hipopotassemia eletrólitos
-fontes: guia-plantao, ukka-hipercalemia, fda-kcl
+fontes: guia-plantao, ukka-hipercalemia, fda-kcl, rename-2024
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -18,8 +18,8 @@ Na hiperpotassemia com K >6,5 ou ECG alterado, estabilize a membrana e inicie as
 |---|---|
 | Estabilizar membrana (só com ECG alterado) | [Gluconato de cálcio](#farmaco-gluconato-calcio) 10%, 30 mL EV em 10 min (UKKA); na PCR, cloreto de cálcio 10% 10 mL em 5 min. Efeito de 30–60 min: repetir se o ECG não melhorar. Não reduz o K |
 | Solução polarizante | Insulina regular 10 UI + 25 g de glicose ([SG 50%](#farmaco-glicose-50) 50 mL) EV (UKKA). Glicemia antes < 126 mg/dL: SG 10% a 50 mL/h por 5 h depois. Glicemia frequente (hipoglicemia) |
-| Beta-agonista | Salbutamol 4 jatos (spray) a cada 4 h, ou fenoterol 10–15 gotas por nebulização a cada 4 h |
-| Remoção de potássio | Poliestirenosulfonato de cálcio (Sorcal) 30 g VO a cada 4 h; manutenção a cada 12 h; furosemida EV |
+| Beta-agonista | Salbutamol **nebulizado 10–20 mg** (solução para inalação 5 mg/mL: 2–4 mL), como adjuvante da insulina-glicose; **nunca sozinho** (UKKA) |
+| Remoção de potássio | Quelante: ciclossilicato de zircônio sódico na hipercalemia grave (K ≥ 6,5) ou patirômer, onde houver. A resina de cálcio (poliestirenossulfonato, Sorcal) **não é mais rotina** na hipercalemia aguda (UKKA). Furosemida EV. Bicarbonato EV não é rotina (UKKA) |
 
 ## Hipopotassemia
 
