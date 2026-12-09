@@ -107,6 +107,13 @@ Base: [`INVENTARIO-DUPLICIDADES.md`](INVENTARIO-DUPLICIDADES.md) (do #23; linhas
   (as de uso só hospitalar podem não ter outra forma; dizer isso quando for o caso).
 - Conferir se a ficha e `apresentacoes-ampolas` dizem o mesmo; se a ficha tiver a apresentação, a
   tabela pode virar só o link.
+- **Dose por apresentação** (Markim, 2026-12-08): cada dose dita também na forma que se tem na mão
+  ("300 mg = 6 mL = 2 ampolas"; "1 g = 2 comprimidos de 500 mg ou 40 gotas").
+- **Campo `dose:` organizado** (Markim, 2026-12-08): um item por indicação, na ordem
+  "Indicação — via: dose e velocidade · repetir/máximo (fonte)", e o app mostrando uma linha por item
+  (hoje `dose` sai num bloco só em `app/index.html`). As fichas ED diversos (dipirona, ondansetrona,
+  metoclopramida, hidrocortisona) já foram escritas nessa ordem, ainda em texto corrido; as demais
+  ficam para esta etapa.
 
 ## 5. Pendências de conteúdo deixadas para depois
 

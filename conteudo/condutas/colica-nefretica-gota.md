@@ -14,7 +14,7 @@ Use para consultar os esquemas do guia para cólica nefrética e crise de gota.
 
 | Droga | Dose |
 |---|---|
-| Cetoprofeno 100mg/2mL + Dipirona 1g/2mL EV | Cetoprofeno: 1amp+100mL SF0,9%, 20min. Dipirona: 1amp+8mL AD |
+| Cetoprofeno 100mg/2mL + [Dipirona](#farmaco-dipirona) 1g/2mL EV | Cetoprofeno: 1amp+100mL SF0,9%, 20min. Dipirona: 1amp+8mL AD |
 | Morfina 10mg/mL (refratária) | 1amp+9mL AD, 3–5mL EV lento |
 | Tansulosina (expulsivo) | 0,4mg/noite×10d |
 

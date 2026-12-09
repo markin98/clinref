@@ -18,7 +18,7 @@ Midríase, lacrimejamento, rinorreia, piloereção, bocejos, mialgia, diarreia. 
 |---|---|---|
 | Autonômicos | Clonidina | 0,1 mg a cada 6–8 h; não dar se PAS < 90 ou FC < 55; retirar em 3–5 dias |
 | Diarreia | Loperamida | 4 mg, depois 2 mg por evacuação (máx 16 mg/dia) |
-| Náusea | Ondansetrona | 4–8 mg a cada 8 h |
+| Náusea | [Ondansetrona](#farmaco-ondansetrona) | 4–8 mg a cada 8 h |
 | Dor | Ibuprofeno | 400–600 mg a cada 6–8 h |
 | Ansiedade, insônia | Hidroxizina | 25–50 mg a cada 6–8 h |
 

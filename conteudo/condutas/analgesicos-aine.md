@@ -14,7 +14,7 @@ Use estas apresentações do guia para escolher analgésicos e anti-inflamatóri
 
 | Droga | Dose |
 |---|---|
-| Dipirona 1g/2mL | 1amp+8mL AD EV (ou 2amp+16mL para dor mais intensa) |
+| [Dipirona](#farmaco-dipirona) 1g/2mL | 1amp+8mL AD EV (ou 2amp+16mL para dor mais intensa) |
 | Tramadol 100mg/2mL | 1amp+100mL SF0,9% EV 30min |
 | Morfina 10mg/mL | 1amp+9mL AD, 3–5mL/dose EV lento (equivalência EV:oral = 1:3) |
 | Cetoprofeno 100mg/2mL | 1amp+100mL SF0,9%, correr 20min |

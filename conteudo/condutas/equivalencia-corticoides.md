@@ -14,7 +14,7 @@ Use para comparar doses equivalentes e duração de ação dos corticoides lista
 
 | Corticoide | Dose equivalente | Mineralocorticoide | Duração |
 |---|---|---|---|
-| Hidrocortisona | 20mg | ++ | Curta (8–12h) |
+| [Hidrocortisona](#farmaco-hidrocortisona) | 20mg | ++ | Curta (8–12h) |
 | Prednisona / Prednisolona | 5mg | + | Intermediária (12–36h) |
 | Metilprednisolona | 4mg | ~0 | Intermediária (12–36h) |
 | Dexametasona | 0,75mg | 0 | Longa (36–72h) |

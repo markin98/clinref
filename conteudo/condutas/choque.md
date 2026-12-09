@@ -63,7 +63,7 @@ atualizado: 2026-12-07
 | Vasopressor | Bolus inicial seguido de vasopressor se a hipotensão persistir; no **choque instável**, vasopressor **junto** com o volume desde o início |
 | Alvo de PAM | **65 mmHg** (recomendação forte). Em **≥ 65 anos**, sugere-se faixa inicial de **60–65 mmHg** em vez de alvos mais altos |
 | Antimicrobiano | Imediato no choque séptico, idealmente **em até 1 h**; hemoculturas antes, sem atrasar a droga |
-| Corticoide | Sugerido no choque séptico: **hidrocortisona 200 mg/dia EV** (50 mg de 6/6 h ou infusão contínua). Indicação levemente ampliada, com certeza de evidência agora baixa |
+| Corticoide | Sugerido no choque séptico: **[hidrocortisona](#farmaco-hidrocortisona) 200 mg/dia EV** (50 mg de 6/6 h ou infusão contínua). Indicação levemente ampliada, com certeza de evidência agora baixa |
 | Perfusão | Lactato seriado para guiar; **TEC** como alvo de perfusão |
 | Não usar | Betabloqueador como tratamento do choque séptico · levosimendana · antipirético de rotina para desfecho · probiótico. Azul de metileno e midodrina sem evidência definida |
 | UTI | Admissão em até 6 h, quando indicada |

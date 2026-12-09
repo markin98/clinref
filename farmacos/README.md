@@ -71,6 +71,7 @@ nunca um arquivo novo.
 | Clozapina | psicofarmaco | Atípico | — | [clozapina.md](clozapina.md) |
 | Desvenlafaxina | psicofarmaco | IRSN | — | [desvenlafaxina.md](desvenlafaxina.md) |
 | Diazepam | psicofarmaco | BZD | — | [diazepam.md](diazepam.md) |
+| Dipirona (metamizol) | emergencia | Analgésico e antitérmico | — | [dipirona.md](dipirona.md) |
 | Dissulfiram | psicofarmaco | Aversivo | — | [dissulfiram.md](dissulfiram.md) |
 | Dobutamina | emergencia | Inotrópico β1 | — | [dobutamina.md](dobutamina.md) |
 | Dopamina | emergencia | Catecolamina | — | [dopamina.md](dopamina.md) |
@@ -89,6 +90,7 @@ nunca um arquivo novo.
 | Gluconato de cálcio 10% | emergencia | Sal de cálcio | — | [gluconato-calcio.md](gluconato-calcio.md) |
 | Haloperidol | psicofarmaco | Típico | — | [haloperidol.md](haloperidol.md) |
 | Hidralazina EV | emergencia | Vasodilatador | — | [hidralazina.md](hidralazina.md) |
+| Hidrocortisona | emergencia | Corticoide | — | [hidrocortisona.md](hidrocortisona.md) |
 | Imipramina | psicofarmaco | Tricíclico | — | [imipramina.md](imipramina.md) |
 | Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
 | Levomepromazina | psicofarmaco | Típico | — | [levomepromazina.md](levomepromazina.md) |
@@ -99,6 +101,7 @@ nunca um arquivo novo.
 | Lurasidona | psicofarmaco | Atípico | — | [lurasidona.md](lurasidona.md) |
 | Metadona | psicofarmaco | Agonista µ total | — | [metadona.md](metadona.md) |
 | Metilfenidato | psicofarmaco | Estimulante | — | [metilfenidato.md](metilfenidato.md) |
+| Metoclopramida | emergencia | Antiemético D2 | — | [metoclopramida.md](metoclopramida.md) |
 | Metoprolol EV | emergencia | Betabloqueador | — | [metoprolol.md](metoprolol.md) |
 | Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
 | Mirtazapina | psicofarmaco | NaSSA | — | [mirtazapina.md](mirtazapina.md) |
@@ -110,6 +113,7 @@ nunca um arquivo novo.
 | Noradrenalina (norepinefrina) | emergencia | Vasopressor | — | [noradrenalina.md](noradrenalina.md) |
 | Nortriptilina | psicofarmaco | Tricíclico | — | [nortriptilina.md](nortriptilina.md) |
 | Olanzapina | psicofarmaco | Atípico | — | [olanzapina.md](olanzapina.md) |
+| Ondansetrona | emergencia | Antiemético 5-HT3 | — | [ondansetrona.md](ondansetrona.md) |
 | Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
 | Paroxetina | psicofarmaco | ISRS | — | [paroxetina.md](paroxetina.md) |
 | Prometazina | emergencia | Anti-histamínico fenotiazínico | — | [prometazina.md](prometazina.md) |

@@ -212,6 +212,13 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-kcl | Potassium chloride for injection concentrate (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=559a0a8c-a8fe-40a5-b196-21f9308780ab |
 | fda-nacl-23 | Sodium chloride injection 23,4% (concentrado; reembalado por Henry Schein) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e81ffca-05c6-4fa0-8911-4b3cbfa71351 |
 | ukka-hipercalemia | UK Kidney Association — Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults (atualizada em jul. 2026) | 2026 | vigente | https://guidelines.ukkidney.org/hyperkalaemia/ |
+| ema-dipirona-2018 | EMA — Metamizole-containing medicinal products, Article 31 referral: dose máxima e uso na gestação e amamentação (Anexo III: posologia por apresentação) | 2018 (decisão da CE em mar. 2019) | vigente | https://www.ema.europa.eu/en/medicines/human/referrals/metamizole-containing-medicinal-products |
+| ema-dipirona-2024 | EMA/PRAC — Metamizole-containing medicinal products, Article 107i: agranulocitose (sinais, hemograma, contraindicações) | 2024 | vigente | https://www.ema.europa.eu/en/medicines/human/referrals/metamizole-containing-medicinal-products-0 |
+| fda-ondansetrona | Ondansetron injection 2 mg/mL (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a11f61b-2318-4382-2b91-4366e4bb53fa |
+| fda-metoclopramida | Metoclopramide injection 5 mg/mL (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=146803a1-199d-4789-b128-e974bdd03322 |
+| ema-metoclopramida-2013 | EMA — Metoclopramide-containing medicines, Article 31 referral: dose máxima, duração de até 5 dias e uso em criança | 2013 | vigente | https://www.ema.europa.eu/en/medicines/human/referrals/metoclopramide-containing-medicines |
+| fda-hidrocortisona | Solu-Cortef (hydrocortisone sodium succinate) — prescribing information (Pfizer, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65eefd58-b166-4d71-ade6-45c8fdf86922 |
+| es-insuficiencia-adrenal | Bornstein et al. — Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline, J Clin Endocrinol Metab (rec. 4.1: crise adrenal) | 2016 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/ |
 
 ## Atualização por diretriz — emergência, cardio e respiratório
 

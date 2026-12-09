@@ -25,7 +25,7 @@ Use esta conduta diante de suspeita de crise tireotóxica ou coma mixedematoso; 
 1. Propranolol 40–80 mg VO a cada 6 h (ou 0,5–1 mg EV lento) para controlar o adrenérgico.
 2. Propiltiouracil 200 mg VO/SNG a cada 4 h (preferido na crise, bloqueia conversão) ou metimazol 20 mg a cada 6 h.
 3. Iodo (Lugol) **só 1 h depois da tionamida**; antes disso alimenta a síntese.
-4. Hidrocortisona 100 mg EV a cada 8 h.
+4. [Hidrocortisona](#farmaco-hidrocortisona) 100 mg EV a cada 8 h.
 5. Resfriar, hidratar e tratar o gatilho. **Não usar AAS**, que desloca hormônio da proteína.
 
 ## Conduta no coma mixedematoso
