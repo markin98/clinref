@@ -124,7 +124,7 @@ python3 scripts/converter_guia.py plantao "neu:Hipertensão intracraniana" hiper
 | `ren` | renal | DHE: as contas vão para calculadoras (etapa 5) |
 | `inf` | infecto | |
 | `div`, `pal` | pal | |
-| `apresentacoes` | `apresentacoes-ampolas` (emerg) → fichas | *Decisão do Markim (2026-12-08):* a tabela entra já como conduta; depois, fichas de emergência (só camada de uso) em lotes por grupo para os fármacos citados em ≥ 2 condutas, e cada lote tira suas linhas da conduta |
+| `apresentacoes` | `apresentacoes-ampolas` (emerg) → fichas | *Decisão do Markim (2026-12-08):* a tabela entra já como conduta; depois, fichas de emergência (só camada de uso) em lotes por grupo para os fármacos citados em ≥ 2 condutas, e cada lote tira suas linhas da conduta. *Ampliada pelo Markim (2026-12-08):* ficha para todo fármaco citado em ≥ 2 condutas, também fora da tabela de ampolas (corticoides, antitrombóticos, analgésicos, antimicrobianos e demais), em lotes por grupo |
 | `calc` | ferramentas | etapa 5 |
 
 ### Etapa 5 — Escalas e calculadoras

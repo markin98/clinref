@@ -3,7 +3,7 @@ titulo: Intubação em sequência rápida
 area: emerg
 ordem: 4
 tags: IOT intubação orotraqueal via aérea difícil 7 P LEMON SOAP-ME Cormack capnografia
-fontes: Literatura de via aérea difícil e sequência rápida de intubação (7 P's, LEMON, SOAP-ME) · Difficult Airway Society — algoritmos de via aérea não intubável · fda-rocuronio
+fontes: Literatura de via aérea difícil e sequência rápida de intubação (7 P's, LEMON, SOAP-ME) · Difficult Airway Society — algoritmos de via aérea não intubável · fda-rocuronio · fda-succinilcolina
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -63,10 +63,10 @@ Meta antes da indução: SpO₂ ≥ 94–95%.
 
 ## Bloqueio neuromuscular
 
-- Succinilcolina (suxametônio — mesmo fármaco): 1–2 mg/kg. Diluir 1 frasco de 100 mg em 10 mL de água destilada (10 mg/mL) e aspirar {peso:0.1-0.2:mL:1}. Início em 45–60 s; duração de 6–10 min.
+- [Succinilcolina](#farmaco-succinilcolina) (suxametônio — mesmo fármaco): 1–2 mg/kg (prática de emergência; a bula traz 0,6 mg/kg, de 0,3 a 1,1). Diluir 1 frasco de 100 mg em 10 mL de água destilada (10 mg/mL) e aspirar {peso:0.1-0.2:mL:1}. Início em 45–60 s; duração de 6–10 min.
 - [Rocurônio](#farmaco-rocuronio) (10 mg/mL): 1–1,2 mg/kg EV puro = {peso:0.1-0.12:mL:1}. Início em cerca de 1 min; com 0,6 mg/kg o relaxamento dura ~30 min, e doses maiores duram mais (no idoso, 1,2 mg/kg durou em mediana 94 min); reversível com sugamadex.
 
-> [!aviso] Succinilcolina: evitar em hipercalemia (ou suspeita), doença neuromuscular, queimado ou imobilizado há mais de 48–72 h e insuficiência renal grave.
+> [!aviso] **Succinilcolina — não usar** com hipertermia maligna (pessoal ou familiar), miopatia, ou depois da fase aguda de grande queimadura, politrauma, desnervação extensa ou lesão de neurônio motor superior (hipercalemia grave). Evitar em hipercalemia ou suspeita (insuficiência renal, digitálico) e em imobilização prolongada.
 
 ## Material por porte (adulto)
 
