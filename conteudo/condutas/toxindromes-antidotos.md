@@ -5,7 +5,7 @@ ordem: 1
 tags: intoxicação exógena envenenamento overdose toxíndrome antídoto opioide naloxona flumazenil paracetamol N-acetilcisteína tricíclico bicarbonato anticolinérgico simpatomimético cocaína colinérgico organofosforado carbamato chumbinho atropina pralidoxima lítio metanol etilenoglicol fomepizol betabloqueador bloqueador de canal de cálcio insulina alta dose monóxido de carbono metemoglobinemia azul de metileno serotoninérgica carvão ativado CIATox
 fontes: extrip, extrip-litio, nac-paracetamol, dart-paracetamol, organofosforado, eddleston-organofosforado, ciatox, fda-naloxona, fda-flumazenil
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 > [!nota] **O diagnóstico começa pelo exame físico, não pela história.** Metade dos pacientes não sabe, não lembra ou não conta o que tomou. Pupila, pele, ruídos hidroaéreos (RHA), temperatura e nível de consciência montam a toxíndrome e apontam a classe — e é a classe que define a conduta, não o nome do comprimido.
@@ -94,7 +94,7 @@ Suporte — **não há antídoto**. Proteção de via aérea, glicemia, **[tiami
 
 ## Intoxicação por betabloqueadores
 
-Glucagon 3–5 mg EV (frasco-ampola de 1 mg; pode repetir); cálcio; **insulina regular {peso:1:U:0} em bolus + {peso:0.5-1:U/h:0}** com glicose e controle de K⁺; vasopressor; marca-passo. Emulsão lipídica como resgate.
+Glucagon 3–5 mg EV (frasco-ampola de 1 mg; pode repetir); cálcio; **[insulina regular](#farmaco-insulina-regular) {peso:1:U:0} em bolus + {peso:0.5-1:U/h:0}** com glicose e controle de K⁺; vasopressor; marca-passo. Emulsão lipídica como resgate.
 
 ## Intoxicação por bloqueadores de canal de cálcio
 

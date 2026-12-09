@@ -5,7 +5,7 @@ ordem: 9
 tags: diabetes cetoacidose euglicêmica iSGLT2
 fontes: guia-plantao
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 Suspeite desta complicação em pessoa que usa iSGLT2 e apresenta sintomas compatíveis com acidose e cetose, mesmo com glicemia normal ou pouco elevada.
@@ -22,7 +22,7 @@ Gasometria com acidose e ânion gap alargado, mais cetonemia ou cetonúria. Glic
 
 ## Conduta
 
-Suspender o iSGLT2, hidratar e iniciar **insulina EV em infusão junto com soro glicosado desde o início**. A insulina interrompe a cetogênese e a glicose evita hipoglicemia. Repor potássio pelas mesmas regras da cetoacidose clássica.
+Suspender o iSGLT2, hidratar e iniciar **[insulina](#farmaco-insulina-regular) EV em infusão junto com soro glicosado desde o início**. A insulina interrompe a cetogênese e a glicose evita hipoglicemia. Repor potássio pelas mesmas regras da cetoacidose clássica.
 
 Costuma levar mais tempo para resolver que a cetoacidose clássica: manter insulina até fechar o ânion gap, não até normalizar a glicemia.
 

@@ -228,6 +228,19 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-hidrocortisona | Solu-Cortef (hydrocortisone sodium succinate) — prescribing information (Pfizer, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65eefd58-b166-4d71-ade6-45c8fdf86922 |
 | es-insuficiencia-adrenal | Bornstein et al. — Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline, J Clin Endocrinol Metab (rec. 4.1: crise adrenal) | 2016 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/ |
 
+## Fichas — corticoides e endócrinos
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| aemps-dexametasona | AEMPS (Espanha) — Fortecortin 4 mg/mL solução injetável: ficha técnica (CIMA) — doses por indicação | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/36225/FT_36225.html |
+| fda-dexametasona | Dexamethasone sodium phosphate injection 4 mg/mL (Fresenius Kabi) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4fedef4f-ec96-4f36-b2f0-01e243e3b89e |
+| nice-meningite | NICE NG240 — Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (corticoides: seção 1.8) | 2024 | vigente | https://www.nice.org.uk/guidance/ng240/chapter/Recommendations |
+| aemps-prednisona | AEMPS (Espanha) — Prednisona Cinfa 5 mg comprimidos: ficha técnica (CIMA) — doses e esquema de redução | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/75647/FT_75647.html |
+| aemps-metilprednisolona | AEMPS (Espanha) — Solu-Moderin 125 mg (succinato de metilprednisolona): ficha técnica (CIMA) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/49768/FT_49768.html |
+| fda-metilprednisolona | Solu-Medrol (methylprednisolone sodium succinate) — prescribing information (Pfizer, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7271310c-7764-4812-aa30-a5e90987c7a9 |
+| fda-insulina-regular | Humulin R U-100 (insulin human) — prescribing information (Lilly, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b519bd83-038c-4ec5-a231-a51ec5cc291f |
+| ada-crises-hiperglicemicas | Umpierrez et al. — Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (ADA/EASD/JBDS/AACE/DTS), Diabetes Care 2024;47:1257 | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/ |
+
 ## Atualização por diretriz — emergência, cardio e respiratório
 
 | Chave | Fonte | Versão/Ano | Situação | Link |

@@ -7,7 +7,7 @@ via_principal: EV (IM se não houver acesso)
 inicio_acao: —
 duracao_efeito: curta (ver Equivalência de corticoides)
 antidoto_ou_reversor: —
-classe_app: ED
+classe_app: EN
 subclasse: Corticoide de ação curta, com efeito mineralocorticoide
 marcas: Solu-Cortef; genéricos
 uso: Crise adrenal e insuficiência adrenal; choque séptico (ver Choque); adjuvante na anafilaxia e na crise de asma; crise tireotóxica e coma mixedematoso (ver Crise tireotóxica e mixedema).
