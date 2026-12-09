@@ -3,9 +3,9 @@ titulo: Síndrome coronariana aguda
 area: cardio
 ordem: 2
 tags: IAM STEMI IAMCSST dor torácica reperfusão ICP angioplastia trombólise tenecteplase alteplase AAS clopidogrel ticagrelor enoxaparina Killip VD
-fontes: ACC/AHA, Guideline for the Management of Acute Coronary Syndromes (2025) · SBC, Diretrizes de IAM com e sem supra de ST · Classificação de Killip-Kimball
+fontes: ACC/AHA, Guideline for the Management of Acute Coronary Syndromes (2025) · nice-sca · fda-enoxaparina · fda-clopidogrel · SBC, Diretrizes de IAM com e sem supra de ST · Classificação de Killip-Kimball
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 > [!nota] **Regra dos 10 minutos:** dor torácica ou equivalente anginoso (dispneia, síncope, dor epigástrica, mal-estar em diabético, idoso ou mulher) → **ECG de 12 derivações em até 10 min da chegada**, interpretado por médico. ECG normal não exclui: repetir a cada 15–30 min se a clínica persistir.
@@ -15,7 +15,7 @@ atualizado: 2026-12-07
 1. **ECG de 12 derivações** em ≤10 min; repetir seriado.
 2. **Monitor.** O₂ só se SpO₂ <90%.
 3. **Dois acessos** calibrosos, com coleta junto.
-4. **AAS** 300 mg mastigado (3 comprimidos de 100 mg).
+4. **[AAS](#farmaco-acido-acetilsalicilico)** 300 mg mastigado (3 comprimidos de 100 mg).
 5. **Troponina** de alta sensibilidade basal e em 1–3 h.
 6. **Decidir reperfusão:** se supra, acionar já.
 
@@ -49,7 +49,7 @@ Relativas (pesar risco × benefício, não proibitivas): PA >180×110 mmHg na ap
 
 - **Tenecteplase (TNK)** — preferível: bolus único, menor risco de erro. Bolus em 5 s, por faixa de peso: <60 kg 30 mg · 60–69 kg 35 mg · 70–79 kg 40 mg · 80–89 kg 45 mg · ≥90 kg 50 mg. **Metade da dose se ≥75 anos.**
 - **Alteplase (rt-PA), esquema acelerado:** bolus de 15 mg + {peso:0.75:mg:1:50} em 30 min + {peso:0.5:mg:1:35} em 60 min. **Total máx. 100 mg.**
-- **Anticoagulação associada — enoxaparina** (seringas de 20, 40, 60 e 80 mg): 30 mg EV em bolus + {peso:1:mg:0} SC 12/12 h. **≥75 anos: sem bolus** e {peso:0.75:mg:1} SC 12/12 h. ClCr <30 mL/min: {peso:1:mg:0} SC 1×/dia.
+- **Anticoagulação associada — [enoxaparina](#farmaco-enoxaparina)** (seringas de 20, 40, 60 e 80 mg): 30 mg EV em bolus + {peso:1:mg:0} SC 12/12 h. **≥75 anos: sem bolus** e {peso:0.75:mg:1} SC 12/12 h. ClCr <30 mL/min: {peso:1:mg:0} SC 1×/dia.
 
 ## Terapia antitrombótica e anti-isquêmica
 
@@ -57,7 +57,7 @@ Relativas (pesar risco × benefício, não proibitivas): PA >180×110 mmHg na ap
 |---|---|---|
 | AAS | 300 mg mastigado (ataque) → 100 mg/dia | Para todos, salvo alergia verdadeira ou sangramento ativo |
 | Ticagrelor | 180 mg (ataque) → 90 mg 12/12 h | Evitar se trombolisado (preferir clopidogrel), AVE hemorrágico prévio, hepatopatia grave. Dispneia é efeito comum e benigno |
-| Clopidogrel | 300 mg (ataque; 600 mg se ICP) → 75 mg/dia. **Trombolisado:** 300 mg se <75 anos; **75 mg sem ataque se ≥75 anos** | Antiagregante de escolha junto com trombolítico |
+| [Clopidogrel](#farmaco-clopidogrel) | 300 mg (ataque; 600 mg se ICP) → 75 mg/dia. **Trombolisado:** 300 mg se <75 anos; **75 mg sem ataque se ≥75 anos** | Antiagregante de escolha junto com trombolítico |
 | Enoxaparina | {peso:1:mg:0} SC 12/12 h | ≥75 anos: {peso:0.75:mg:1} SC 12/12 h · ClCr <30 mL/min: {peso:1:mg:0} SC 1×/dia |
 | Atorvastatina | 40–80 mg VO, ainda na fase aguda | Independe do LDL inicial; colher perfil lipídico em 24 h |
 | Dinitrato de isossorbida (Isordil SL) | 5 mg SL a cada 5 min, até 3 doses, se dor | **Proibido** em IAM de VD, PAS <90 mmHg ou sildenafila/tadalafila nas últimas 24–48 h. Dor que não cede: nitroglicerina EV ([Aminas vasoativas](#tema-aminas-vasoativas)) |

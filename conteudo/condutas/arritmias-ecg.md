@@ -29,7 +29,7 @@ atualizado: 2026-12-08
 
 > [!aviso] **TV polimórfica: desfibrilar, não sincronizar** — o QRS polimórfico impede a sincronização. Sem pulso, seguir o protocolo de PCR.
 
-FA instável: heparina não fracionada em bolus {peso:60-80:UI:0} (5.000 UI/mL; frasco de 5 mL = 25.000 UI) junto com a cardioversão. Flutter instável: anticoagulação como na FA.
+FA instável: [heparina não fracionada](#farmaco-heparina) em bolus {peso:60-80:UI:0} (5.000 UI/mL; frasco de 5 mL = 25.000 UI) junto com a cardioversão. Flutter instável: anticoagulação como na FA.
 
 ### Sedação para cardioversão
 

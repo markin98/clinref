@@ -241,6 +241,20 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-insulina-regular | Humulin R U-100 (insulin human) — prescribing information (Lilly, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b519bd83-038c-4ec5-a231-a51ec5cc291f |
 | ada-crises-hiperglicemicas | Umpierrez et al. — Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (ADA/EASD/JBDS/AACE/DTS), Diabetes Care 2024;47:1257 | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/ |
 
+## Fichas — antitrombóticos
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| nice-sca | NICE NG185 — Acute coronary syndromes (AAS 300 mg de ataque; antiagregação dupla) | 2020 | vigente | https://www.nice.org.uk/guidance/ng185/chapter/Recommendations |
+| nice-avc | NICE NG128 — Stroke and transient ischaemic attack in over 16s: diagnosis and initial management (AAS 300 mg/dia por 2 semanas) | 2019, atualizada 2022 | vigente | https://www.nice.org.uk/guidance/ng128/chapter/Recommendations |
+| aemps-aas | AEMPS (Espanha) — Adiro 100 mg comprimidos gastrorresistentes: ficha técnica (CIMA) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/62825/FT_62825.html |
+| fda-clopidogrel | Plavix (clopidogrel) — prescribing information (Sanofi, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227 |
+| fda-heparina | Heparin sodium injection, frascos (Hikma) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7014808d-cec9-4b2c-8eb5-940493e356ab |
+| fda-varfarina | Jantoven (warfarin sodium) — prescribing information (Upsher-Smith, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730 |
+| fda-rivaroxabana | Xarelto (rivaroxaban) — prescribing information (Janssen, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610 |
+| fda-apixabana | Eliquis (apixaban) — prescribing information (BMS/Pfizer, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0 |
+| fda-dabigatrana | Pradaxa cápsulas (dabigatran etexilate) — prescribing information (Boehringer Ingelheim, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9 |
+
 ## Atualização por diretriz — emergência, cardio e respiratório
 
 | Chave | Fonte | Versão/Ano | Situação | Link |

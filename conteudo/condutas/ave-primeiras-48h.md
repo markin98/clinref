@@ -5,7 +5,7 @@ ordem: 2
 tags: AVC acidente vascular encefálico pós-trombólise sangramento angioedema disfagia deglutição glicemia antiagregação AAS profilaxia TEV transformação hemorrágica edema maligno
 fontes: aha-asa-ave-isquemico, ms-avc, guia-plantao
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 ## Complicações da trombólise
@@ -25,8 +25,8 @@ atualizado: 2026-12-07
 | Deglutição | **Nada por via oral até triagem de disfagia** — inclusive medicação. Broncoaspiração é a principal complicação evitável |
 | Glicemia | Alvo 140–180 mg/dL; tratar hipoglicemia agressivamente e hiperglicemia com insulina, evitando oscilação |
 | Temperatura | Manter normotermia; investigar e tratar febre — hipertermia piora o desfecho neurológico |
-| Antiagregação | AAS 100–300 mg iniciado em 24–48 h; se trombolisado, só **após** TC de controle em 24 h |
-| Profilaxia de TEV | Compressão pneumática desde a admissão; heparina profilática (ex.: enoxaparina 40 mg SC 1x/dia) após 24 h no isquêmico, conforme risco no hemorrágico |
+| Antiagregação | [AAS](#farmaco-acido-acetilsalicilico) 100–300 mg iniciado em 24–48 h; se trombolisado, só **após** TC de controle em 24 h |
+| Profilaxia de TEV | Compressão pneumática desde a admissão; heparina profilática (ex.: [enoxaparina](#farmaco-enoxaparina) 40 mg SC 1x/dia) após 24 h no isquêmico, conforme risco no hemorrágico |
 | Estatina | Atorvastatina 20–80 mg/dia no isquêmico |
 | Investigação da etiologia | ECG e monitorização para FA, ecocardiograma, Doppler de carótidas, perfil lipídico e HbA1c |
 | Deterioração | Piora do nível de consciência → TC imediata: transformação hemorrágica, edema maligno de ACM, hidrocefalia |
