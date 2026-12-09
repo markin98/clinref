@@ -170,6 +170,8 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-furosemida | Furosemide injection (Baxter) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c71371a7-75c5-45b8-b762-8d782d4c71bc |
 | acc-aha-fa-2023 | Joglar et al. — 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation, Circulation 2024;149:e1–e156 (tabelas de controle de FC e de cardioversão farmacológica) | 2023 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/ |
 | cmaj-last | Antel e Ingelmo — Local anesthetic systemic toxicity, CMAJ 2022;194:E1288 | 2022 | vigente | https://doi.org/10.1503/cmaj.220835 |
+| fda-adenosina | Adenosine injection 3 mg/mL (Sagent) — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=546642f2-662f-46cf-9d82-5bb3bdcc7677 |
+| bula-cedilanide | Cedilanide (deslanosídeo) 0,2 mg/mL — texto da bula reproduzido em bula.com.br (sem data de registro; disponibilidade no Brasil não confirmada) | consultada em 2026 | a confirmar | https://bula.com.br/original/cedilanide |
 
 ## Fichas de emergência — sedação, analgesia e bloqueio
 
@@ -183,6 +185,10 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-morfina | Morphine sulfate injection (Hospira) — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809 |
 | fda-rocuronio | Rocuronium bromide injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c |
 | fda-sugamadex | Bridion (sugammadex) injection — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5171d883-fe8f-482c-97ab-40b00975b64a |
+| fda-succinilcolina | Anectine (succinylcholine chloride) injection (Sandoz) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04a4e6f5-6fa1-42e1-a3f9-21fca7786b15 |
+| fda-cisatracurio | Cisatracurium besylate injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67908e20-044d-454d-9c51-bf106e817bd0 |
+| fda-dexmedetomidina | Precedex (dexmedetomidine hydrochloride) injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=548a88c0-afda-427e-75ac-5af0cfa2224c |
+| ema-dexmedetomidina | EMA — Dexdor (dexmedetomidine): EPAR, resumo das características do medicamento (dose até 1,4 mcg/kg/h, sem ataque na UTI, SPICE III) | consultada em 2026 | vigente | https://www.ema.europa.eu/en/medicines/human/EPAR/dexdor |
 
 ## Fichas de emergência — neurológicos e antídotos
 
@@ -194,6 +200,8 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-tiamina | Thiamine hydrochloride injection (Meitheal) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3bfe8ac7-9294-4980-9635-90f8e6f6dd8e |
 | fda-naloxona | Naloxone hydrochloride injection (Baxter) — prescribing information (DailyMed) | 2020 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d8813be-6d22-46f1-ac25-0d8a817a521c |
 | fda-flumazenil | Flumazenil injection (Baxter) — prescribing information (DailyMed) | 2020 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8175c1eb-80af-48f1-813c-c8f0e736d894 |
+| aemps-biperideno | AEMPS (Espanha) — Akineton 5 mg/mL solução injetável: ficha técnica (CIMA) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/28994/FT_28994.html |
+| aemps-biperideno-cp | AEMPS (Espanha) — Akineton 2 mg comprimidos: ficha técnica (CIMA) | consultada em 2026 | vigente | https://cima.aemps.es/cima/pdfs/ft/26692/FT_26692.pdf |
 | aes-estado-de-mal | Glauser et al. — Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults (American Epilepsy Society), Epilepsy Curr 2016;16(1):48–61 — doses na figura 1 | 2016 | vigente | https://doi.org/10.5698/1535-7597-16.1.48 |
 | efns-wernicke | Galvin et al. — EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy, Eur J Neurol 2010;17:1408–1418 — recomendações lidas no resumo (texto completo fechado) | 2010 | vigente | https://doi.org/10.1111/j.1468-1331.2010.03153.x |
 | msd-wernicke | Khan e Semaan — Wernicke Encephalopathy, MSD Manual Professional Version | revisão completa nov. 2026 | vigente | https://www.msdmanuals.com/professional/psychiatric-disorders/alcohol-use-disorder/wernicke-encephalopathy |

@@ -22,9 +22,9 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 | [Amiodarona](#farmaco-amiodarona) | 50 mg/mL | 3 mL = 150 mg |
 | [Lidocaína 2% sem vasoconstritor](#farmaco-lidocaina) | 20 mg/mL | 20 mL = 400 mg |
 | [Atropina](#farmaco-atropina) | 0,25 mg/mL ou 0,5 mg/mL | 1 mL = 0,25 mg · 1 mL = 0,5 mg |
-| Deslanosídeo | 0,2 mg/mL | 2 mL = 0,4 mg |
+| [Deslanosídeo](#farmaco-deslanosideo) | 0,2 mg/mL | 2 mL = 0,4 mg |
 | [Metoprolol](#farmaco-metoprolol) | 1 mg/mL | 5 mL = 5 mg |
-| Adenosina | 3 mg/mL | 2 mL = 6 mg |
+| [Adenosina](#farmaco-adenosina) | 3 mg/mL | 2 mL = 6 mg |
 | [Nitroglicerina](#farmaco-nitroglicerina) | 5 mg/mL | 10 mL = 50 mg · 5 mL = 25 mg |
 | [Nitroprussiato](#farmaco-nitroprussiato) | Pó + diluente de 2 mL (reconstituído: 25 mg/mL) | 1 frasco-ampola = 50 mg |
 | [Hidralazina](#farmaco-hidralazina) | 20 mg/mL | 1 mL = 20 mg |
@@ -42,10 +42,10 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 | [Midazolam](#farmaco-midazolam) | 5 mg/mL ou 1 mg/mL | 3 mL = 15 mg · 5 mL = 5 mg |
 | [Fentanil](#farmaco-fentanil) | 50 mcg/mL | 10 mL = 500 mcg · 2 mL = 100 mcg |
 | [Morfina](#farmaco-morfina) | 10 mg/mL | 1 mL = 10 mg |
-| Succinilcolina | Pó; + 10 mL de AD = 10 mg/mL | 1 frasco = 100 mg |
+| [Succinilcolina](#farmaco-succinilcolina) | Pó; + 10 mL de AD = 10 mg/mL | 1 frasco = 100 mg |
 | [Rocurônio](#farmaco-rocuronio) | 10 mg/mL | 5 mL = 50 mg |
-| Cisatracúrio | 2 mg/mL | 5 mL = 10 mg |
-| Dexmedetomidina | 100 mcg/mL | 2 mL = 200 mcg |
+| [Cisatracúrio](#farmaco-cisatracurio) | 2 mg/mL | 5 mL = 10 mg |
+| [Dexmedetomidina](#farmaco-dexmedetomidina) | 100 mcg/mL | 2 mL = 200 mcg |
 
 ## Neuro, psiquiatria e antídotos
 
@@ -56,7 +56,7 @@ Use para converter dose em volume. As apresentações variam entre fabricantes e
 | [Diazepam](#farmaco-diazepam) | 5 mg/mL | 2 mL = 10 mg |
 | [Fenitoína](#farmaco-fenitoina) | 50 mg/mL | 5 mL = 250 mg |
 | [Fenobarbital](#farmaco-fenobarbital) | 100 mg/mL | 2 mL = 200 mg |
-| Biperideno | 5 mg/mL | 1 mL = 5 mg |
+| [Biperideno](#farmaco-biperideno) | 5 mg/mL | 1 mL = 5 mg |
 | [Tiamina (B1)](#farmaco-tiamina) | 100 mg/mL | 1 mL = 100 mg |
 | [Naloxona](#farmaco-naloxona) | 0,4 mg/mL | 1 mL = 0,4 mg |
 | [Flumazenil](#farmaco-flumazenil) | 0,1 mg/mL | 5 mL = 0,5 mg |

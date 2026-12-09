@@ -48,6 +48,7 @@ nunca um arquivo novo.
 
 | Fármaco | Tipo | Classe | Aprofundar | Ficha |
 |---|---|---|---|---|
+| Adenosina | emergencia | Antiarrítmico | — | [adenosina.md](adenosina.md) |
 | Adrenalina (epinefrina) | emergencia | Catecolamina | — | [adrenalina.md](adrenalina.md) |
 | Alprazolam | psicofarmaco | BZD | — | [alprazolam.md](alprazolam.md) |
 | Amiodarona | emergencia | Antiarrítmico | — | [amiodarona.md](amiodarona.md) |
@@ -56,12 +57,14 @@ nunca um arquivo novo.
 | Atomoxetina | psicofarmaco | Não estimulante | — | [atomoxetina.md](atomoxetina.md) |
 | Atropina | emergencia | Anticolinérgico | — | [atropina.md](atropina.md) |
 | Bicarbonato de sódio 8,4% | emergencia | Alcalinizante | — | [bicarbonato-sodio.md](bicarbonato-sodio.md) |
+| Biperideno | emergencia | Anticolinérgico | — | [biperideno.md](biperideno.md) |
 | Bromazepam | psicofarmaco | BZD | — | [bromazepam.md](bromazepam.md) |
 | Buprenorfina | psicofarmaco | Agonista parcial µ | — | [buprenorfina.md](buprenorfina.md) |
 | Bupropiona | psicofarmaco | IRDN | — | [bupropiona.md](bupropiona.md) |
 | Buspirona | psicofarmaco | Azapirona | — | [buspirona.md](buspirona.md) |
 | Carbamazepina | psicofarmaco | Estabilizador | — | [carbamazepina.md](carbamazepina.md) |
 | Cetamina | emergencia | Anestésico dissociativo | — | [cetamina.md](cetamina.md) |
+| Cisatracúrio | emergencia | Bloqueador neuromuscular | — | [cisatracurio.md](cisatracurio.md) |
 | Clomipramina | psicofarmaco | Tricíclico | — | [clomipramina.md](clomipramina.md) |
 | Clonazepam | psicofarmaco | BZD | — | [clonazepam.md](clonazepam.md) |
 | Clonidina | cronico | Agonista α2 | — | [clonidina.md](clonidina.md) |
@@ -69,7 +72,9 @@ nunca um arquivo novo.
 | Cloreto de sódio hipertônico | emergencia | Salina hipertônica | — | [cloreto-sodio-hipertonico.md](cloreto-sodio-hipertonico.md) |
 | Clorpromazina | psicofarmaco | Típico | — | [clorpromazina.md](clorpromazina.md) |
 | Clozapina | psicofarmaco | Atípico | — | [clozapina.md](clozapina.md) |
+| Deslanosídeo | emergencia | Digitálico | — | [deslanosideo.md](deslanosideo.md) |
 | Desvenlafaxina | psicofarmaco | IRSN | — | [desvenlafaxina.md](desvenlafaxina.md) |
+| Dexmedetomidina | emergencia | Agonista α2 | — | [dexmedetomidina.md](dexmedetomidina.md) |
 | Diazepam | psicofarmaco | BZD | — | [diazepam.md](diazepam.md) |
 | Dipirona (metamizol) | emergencia | Analgésico e antitérmico | — | [dipirona.md](dipirona.md) |
 | Dissulfiram | psicofarmaco | Aversivo | — | [dissulfiram.md](dissulfiram.md) |
@@ -122,6 +127,7 @@ nunca um arquivo novo.
 | Risperidona | psicofarmaco | Atípico | — | [risperidona.md](risperidona.md) |
 | Rocurônio | emergencia | Bloqueador neuromuscular | — | [rocuronio.md](rocuronio.md) |
 | Sertralina | psicofarmaco | ISRS | — | [sertralina.md](sertralina.md) |
+| Succinilcolina (suxametônio) | emergencia | Bloqueador neuromuscular | — | [succinilcolina.md](succinilcolina.md) |
 | Sulfato de magnésio | emergencia | Sal de magnésio | — | [sulfato-magnesio.md](sulfato-magnesio.md) |
 | Tiamina (vitamina B1) | emergencia | Vitamina | — | [tiamina.md](tiamina.md) |
 | Topiramato | psicofarmaco | Anticonvulsivante | — | [topiramato.md](topiramato.md) |

@@ -3,7 +3,7 @@ titulo: Arritmias e ECG
 area: cardio
 ordem: 1
 tags: taquicardia bradicardia FA flutter TSV TV torsades cardioversão desfibrilação OSACO adenosina amiodarona atropina
-fontes: aha-acls · acc-aha-fa-2023 · fda-amiodarona · SBC, Diretriz de Fibrilação Atrial · Bulas registradas na ANVISA (apresentações)
+fontes: aha-acls · acc-aha-fa-2023 · fda-amiodarona · fda-adenosina · SBC, Diretriz de Fibrilação Atrial · Bulas registradas na ANVISA (apresentações)
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -55,7 +55,7 @@ FA instável: heparina não fracionada em bolus {peso:60-80:UI:0} (5.000 UI/mL; 
 ### TSV paroxística (QRS estreito)
 
 1. Manobra vagal (Valsalva modificada).
-2. **Adenosina 6 mg** (2 mL da ampola de 6 mg/2 mL) em bolus EV rápido, com flush de 20 mL de SF 0,9% e braço elevado.
+2. [Adenosina](#farmaco-adenosina) **6 mg** (2 mL da ampola de 6 mg/2 mL) em bolus EV rápido, com flush de 20 mL de SF 0,9% e braço elevado.
 3. Sem resposta em 1–2 min: **12 mg** (4 mL); repetir 12 mg se preciso.
 
 Adenosina: **metade da dose** em transplantado cardíaco ou por acesso central; evitar na asma descompensada.

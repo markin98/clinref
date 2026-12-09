@@ -3,14 +3,14 @@ titulo: Emergências neuropsiquiátricas
 area: psiq
 ordem: 9
 tags: SNM · EPS · Wernicke
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · msd-wernicke · aus-alcool-2021 · sa-neml-tiamina
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · msd-wernicke · aus-alcool-2021 · sa-neml-tiamina · aemps-biperideno
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 ## Distonia aguda
 
-Horas a dias: torcicolo, crise oculógira, trismo, protrusão de língua; **laringoespasmo é emergência**. **Biperideno 5mg IM/EV** (1 amp), repetir em 30min se necessário — resposta em 15–30min. Formas leves: 2mg VO 2–3×/dia. Sem biperideno: prometazina 25–50mg IM.
+Horas a dias: torcicolo, crise oculógira, trismo, protrusão de língua; **laringoespasmo é emergência**. **[Biperideno](#farmaco-biperideno) 5 mg IM/EV** (1 amp), repetir em 30 min se necessário (máximo 10–20 mg/dia) — resposta em 15–30min. Formas leves: 1–2 mg VO 2–3×/dia. Sem biperideno: prometazina 25–50mg IM.
 
 ## Acatisia
 
