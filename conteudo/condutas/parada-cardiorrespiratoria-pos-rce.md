@@ -5,7 +5,7 @@ ordem: 1
 tags: PCR · RCP · retorno da circulação espontânea · pós-parada · controle de temperatura
 fontes: American Heart Association, Guidelines for CPR and Emergency Cardiovascular Care · Sociedade Brasileira de Cardiologia, Diretriz de Ressuscitação Cardiopulmonar e Cuidados de Emergência
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 ## Estabilização — A, B, C, D
@@ -25,7 +25,7 @@ atualizado: 2026-12-07
 | Disfunção de VE | Dobutamina {peso:2-20:mcg/min:0} (12,5 mg/mL, ampola de 20 mL = 250 mg) |
 | Vasopressor adjuvante | Vasopressina 0,03 U/min (20 U/mL, ampola de 1 mL) |
 | FV/TV recorrente pós-RCE | Amiodarona em infusão (50 mg/mL, ampola de 3 mL = 150 mg): 900 mg/24 h — 1 mg/min por 6 h, depois 0,5 mg/min |
-| SCA como causa (IAM com supra) | AAS 300 mg VO/SNG + clopidogrel 300–600 mg + heparina se indicada |
+| SCA como causa (IAM com supra) | [AAS](#farmaco-acido-acetilsalicilico) 300 mg VO/SNG + [clopidogrel](#farmaco-clopidogrel) 300–600 mg + heparina se indicada |
 | Convulsão pós-RCE | 1ª linha: midazolam {peso:0.1-0.2:mg:1} IV (5 mg/mL, ampola de 3 mL = 15 mg) → 2ª linha: [fenitoína](#farmaco-fenitoina) {peso:15-20:mg:0} IV (50 mg/mL, ampola de 5 mL = 250 mg) |
 
 ## Investigação da causa da PCR

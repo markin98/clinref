@@ -16,7 +16,7 @@ O script `scripts/build.py` lê estas fichas e gera `app/dados.js`.
 
 `classe_app` usa os códigos do filtro do app: `AD` antidepressivos, `AN` ansiolíticos e hipnóticos,
 `EH` estabilizadores, `AP` antipsicóticos, `TD` TDAH, `DQ` dependência; e, para as fichas de emergência, `CV` cardiovasculares, `SB` sedação,
-analgesia e bloqueio, `NA` neurológicos e antídotos, `EN` corticoides e endócrinos, `ED` eletrólitos e diversos. Para outras áreas, acrescentar
+analgesia e bloqueio, `NA` neurológicos e antídotos, `EN` corticoides e endócrinos, `AT` antitrombóticos, `ED` eletrólitos e diversos. Para outras áreas, acrescentar
 o código no objeto `C` de `app/index.html`.
 
 Origem: da molécula ao desfecho clínico. Pasta
@@ -48,11 +48,13 @@ nunca um arquivo novo.
 
 | Fármaco | Tipo | Classe | Aprofundar | Ficha |
 |---|---|---|---|---|
+| AAS (ácido acetilsalicílico) | emergencia | Antiagregante | — | [acido-acetilsalicilico.md](acido-acetilsalicilico.md) |
 | Adenosina | emergencia | Antiarrítmico | — | [adenosina.md](adenosina.md) |
 | Adrenalina (epinefrina) | emergencia | Catecolamina | — | [adrenalina.md](adrenalina.md) |
 | Alprazolam | psicofarmaco | BZD | — | [alprazolam.md](alprazolam.md) |
 | Amiodarona | emergencia | Antiarrítmico | — | [amiodarona.md](amiodarona.md) |
 | Amitriptilina | psicofarmaco | Tricíclico | — | [amitriptilina.md](amitriptilina.md) |
+| Apixabana | cronico | Anticoagulante oral direto | — | [apixabana.md](apixabana.md) |
 | Aripiprazol | psicofarmaco | Atípico (agonista parcial) | — | [aripiprazol.md](aripiprazol.md) |
 | Atomoxetina | psicofarmaco | Não estimulante | — | [atomoxetina.md](atomoxetina.md) |
 | Atropina | emergencia | Anticolinérgico | — | [atropina.md](atropina.md) |
@@ -68,10 +70,12 @@ nunca um arquivo novo.
 | Clomipramina | psicofarmaco | Tricíclico | — | [clomipramina.md](clomipramina.md) |
 | Clonazepam | psicofarmaco | BZD | — | [clonazepam.md](clonazepam.md) |
 | Clonidina | cronico | Agonista α2 | — | [clonidina.md](clonidina.md) |
+| Clopidogrel | emergencia | Antiagregante | — | [clopidogrel.md](clopidogrel.md) |
 | Cloreto de potássio (KCl) | emergencia | Repositor de potássio | — | [cloreto-potassio.md](cloreto-potassio.md) |
 | Cloreto de sódio hipertônico | emergencia | Salina hipertônica | — | [cloreto-sodio-hipertonico.md](cloreto-sodio-hipertonico.md) |
 | Clorpromazina | psicofarmaco | Típico | — | [clorpromazina.md](clorpromazina.md) |
 | Clozapina | psicofarmaco | Atípico | — | [clozapina.md](clozapina.md) |
+| Dabigatrana | cronico | Anticoagulante oral direto | — | [dabigatrana.md](dabigatrana.md) |
 | Deslanosídeo | emergencia | Digitálico | — | [deslanosideo.md](deslanosideo.md) |
 | Desvenlafaxina | psicofarmaco | IRSN | — | [desvenlafaxina.md](desvenlafaxina.md) |
 | Dexametasona | emergencia | Corticoide | — | [dexametasona.md](dexametasona.md) |
@@ -82,6 +86,7 @@ nunca um arquivo novo.
 | Dobutamina | emergencia | Inotrópico β1 | — | [dobutamina.md](dobutamina.md) |
 | Dopamina | emergencia | Catecolamina | — | [dopamina.md](dopamina.md) |
 | Duloxetina | psicofarmaco | IRSN | — | [duloxetina.md](duloxetina.md) |
+| Enoxaparina | emergencia | Heparina de baixo peso molecular | — | [enoxaparina.md](enoxaparina.md) |
 | Escitalopram | psicofarmaco | ISRS | — | [escitalopram.md](escitalopram.md) |
 | Etomidato | emergencia | Hipnótico | — | [etomidato.md](etomidato.md) |
 | Fenitoína | emergencia | Anticonvulsivante | — | [fenitoina.md](fenitoina.md) |
@@ -95,6 +100,7 @@ nunca um arquivo novo.
 | Glicose 50% | emergencia | Glicose hipertônica | — | [glicose-50.md](glicose-50.md) |
 | Gluconato de cálcio 10% | emergencia | Sal de cálcio | — | [gluconato-calcio.md](gluconato-calcio.md) |
 | Haloperidol | psicofarmaco | Típico | — | [haloperidol.md](haloperidol.md) |
+| Heparina não fracionada | emergencia | Anticoagulante parenteral | — | [heparina.md](heparina.md) |
 | Hidralazina EV | emergencia | Vasodilatador | — | [hidralazina.md](hidralazina.md) |
 | Hidrocortisona | emergencia | Corticoide | — | [hidrocortisona.md](hidrocortisona.md) |
 | Imipramina | psicofarmaco | Tricíclico | — | [imipramina.md](imipramina.md) |
@@ -129,6 +135,7 @@ nunca um arquivo novo.
 | Propofol | emergencia | Hipnótico | — | [propofol.md](propofol.md) |
 | Quetiapina | psicofarmaco | Atípico | — | [quetiapina.md](quetiapina.md) |
 | Risperidona | psicofarmaco | Atípico | — | [risperidona.md](risperidona.md) |
+| Rivaroxabana | cronico | Anticoagulante oral direto | — | [rivaroxabana.md](rivaroxabana.md) |
 | Rocurônio | emergencia | Bloqueador neuromuscular | — | [rocuronio.md](rocuronio.md) |
 | Sertralina | psicofarmaco | ISRS | — | [sertralina.md](sertralina.md) |
 | Succinilcolina (suxametônio) | emergencia | Bloqueador neuromuscular | — | [succinilcolina.md](succinilcolina.md) |
@@ -138,6 +145,7 @@ nunca um arquivo novo.
 | Trazodona | psicofarmaco | SARI | — | [trazodona.md](trazodona.md) |
 | Trifluoperazina | psicofarmaco | Típico | — | [trifluoperazina.md](trifluoperazina.md) |
 | Valproato / divalproato | psicofarmaco | Estabilizador | — | [valproato-divalproato.md](valproato-divalproato.md) |
+| Varfarina | cronico | Antagonista da vitamina K | — | [varfarina.md](varfarina.md) |
 | Venlafaxina | psicofarmaco | IRSN | — | [venlafaxina.md](venlafaxina.md) |
 | Vortioxetina | psicofarmaco | Multimodal | — | [vortioxetina.md](vortioxetina.md) |
 | Zolpidem | psicofarmaco | Hipnótico Z | — | [zolpidem.md](zolpidem.md) |
