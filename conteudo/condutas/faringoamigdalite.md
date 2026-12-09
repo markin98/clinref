@@ -5,7 +5,7 @@ ordem: 2
 tags: IVAS amigdalite faringite dor de garganta Centor estreptococo penicilina benzatina amoxicilina azitromicina
 fontes: Diretrizes brasileiras e internacionais por sistema · protocolos institucionais de antibioticoterapia empírica
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 ## Quando dar antibiótico (Centor)
@@ -27,5 +27,5 @@ Considerar antibiótico se houver **≥ 3** de:
 
 ## Sintomáticos
 
-- Prednisona 60 mg 1×/dia por 1–3 dias
+- [Prednisona](#farmaco-prednisona) 60 mg 1×/dia por 1–3 dias
 - ± Ibuprofeno 600 mg 8/8 h

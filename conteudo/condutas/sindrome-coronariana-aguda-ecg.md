@@ -5,7 +5,7 @@ ordem: 4
 tags: IAM supra ST território artéria culpada Sgarbossa Smith Wellens de Winter T hiperaguda aVR dorsal posterior pericardite repolarização precoce
 fontes: Quarta Definição Universal de Infarto do Miocárdio · Critérios de Sgarbossa e Sgarbossa modificado por Smith · Padrões de oclusão sem supra clássico (de Winter, Wellens, T hiperaguda, supra em aVR) · ACC/AHA, Guideline for the Management of Acute Coronary Syndromes (2025)
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 ## Critérios de IAM com supra de ST
@@ -79,4 +79,4 @@ Dois detalhes que fazem diferença na beira do leito:
 |---|---|
 | AAS ou ibuprofeno | AAS 650–1.000 mg 8/8 h **ou** ibuprofeno 600–800 mg 8/8 h |
 | Colchicina | 0,5 mg 12/12 h por 3–6 meses |
-| Prednisona (refratário) | 20 mg ({peso:0.25-0.5:mg/dia:1}) por 2–4 semanas |
+| [Prednisona](#farmaco-prednisona) (refratário) | 20 mg ({peso:0.25-0.5:mg/dia:1}) por 2–4 semanas |

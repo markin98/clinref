@@ -350,7 +350,7 @@ function areaForTool(id,name='',group=''){
  if(/^(infusao|qtc|pam)$/.test(id))return'cardio';
  if(id==='gotejamento')return'emerg';
 }
-const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',ED:'Eletrólitos e diversos'};
+const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',EN:'Corticoides e endócrinos',ED:'Eletrólitos e diversos'};
 const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
 const QUICK_DEFAULTS=['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-opioides','tema-desmame-bzd','tema-fissura'];
 const QUICK_ICON={'tema-agitacao':I.alert,'tema-abstinencia-alcool':I.bottle,'ferramenta-ciwa':I.calc,'tema-opioides':I.list,'tema-desmame-bzd':I.swap,'tema-fissura':I.bolt};

@@ -3,9 +3,9 @@ titulo: Meningite
 area: neuro
 ordem: 11
 tags: meningite meningococo pneumococo Listeria ceftriaxona ampicilina
-fontes: guia-plantao
+fontes: guia-plantao, nice-meningite, aemps-dexametasona
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 Use esta conduta para consultar os esquemas empíricos e a duração de tratamento para meningite registrados no Guia de Plantão.
@@ -30,7 +30,7 @@ Use esta conduta para consultar os esquemas empíricos e a duração de tratamen
 
 ## Medidas associadas
 
-- O guia indica dexametasona 20 min antes do antibiótico, registrando redução de sequelas por pneumococo.
+- [Dexametasona](#farmaco-dexametasona) 0,15 mg/kg EV 6/6 h: **1ª dose antes ou junto do 1º antibiótico**, sem atrasá-lo; manter se pneumococo ou *Haemophilus*, suspender nos outros agentes (NICE 2024).
 - Isolamento por gotículas nas primeiras 24 h se meningococo/*Haemophilus*.
 - Profilaxia de contactantes com rifampicina: meningococo a cada 12 h por 2 dias; *Haemophilus* a cada 24 h por 4 dias.
 - A dose de ceftriaxona para meningite (2 g a cada 12 h) é maior que a dose padrão citada no guia para outras infecções (1 g a cada 12 h), pela necessidade de penetração liquórica adequada.

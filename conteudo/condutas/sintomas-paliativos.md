@@ -27,7 +27,7 @@ Medidas não farmacológicas: cabeceira elevada, ambiente ventilado, técnicas d
 |---|---|
 | Induzida por opioide / gastroparesia | [Metoclopramida](#farmaco-metoclopramida) 10 mg (amp 2 mL = 10 mg) VO/SC/EV 8/8 h |
 | Metabólica (uremia, hipercalcemia, drogas) | [Haloperidol](#farmaco-haloperidol) 1–2 mg (amp 1 mL = 5 mg) VO/SC à noite (ou 0,5–1 mg 12/12 h) |
-| Hipertensão intracraniana | Dexametasona 4–8 mg/dia |
+| Hipertensão intracraniana | [Dexametasona](#farmaco-dexametasona) 4–8 mg/dia |
 | Obstrução intestinal maligna | Octreotide 100 mcg SC 8/8 h + dexametasona + antiemético; **evitar procinético se obstrução completa** |
 | Refratária / multifatorial | [Ondansetrona](#farmaco-ondansetrona) 4–8 mg (amp 4 mL = 8 mg) 8/8 h; considerar associar classes diferentes |
 

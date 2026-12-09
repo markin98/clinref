@@ -16,7 +16,7 @@ O script `scripts/build.py` lê estas fichas e gera `app/dados.js`.
 
 `classe_app` usa os códigos do filtro do app: `AD` antidepressivos, `AN` ansiolíticos e hipnóticos,
 `EH` estabilizadores, `AP` antipsicóticos, `TD` TDAH, `DQ` dependência; e, para as fichas de emergência, `CV` cardiovasculares, `SB` sedação,
-analgesia e bloqueio, `NA` neurológicos e antídotos, `ED` eletrólitos e diversos. Para outras áreas, acrescentar
+analgesia e bloqueio, `NA` neurológicos e antídotos, `EN` corticoides e endócrinos, `ED` eletrólitos e diversos. Para outras áreas, acrescentar
 o código no objeto `C` de `app/index.html`.
 
 Origem: da molécula ao desfecho clínico. Pasta
@@ -74,6 +74,7 @@ nunca um arquivo novo.
 | Clozapina | psicofarmaco | Atípico | — | [clozapina.md](clozapina.md) |
 | Deslanosídeo | emergencia | Digitálico | — | [deslanosideo.md](deslanosideo.md) |
 | Desvenlafaxina | psicofarmaco | IRSN | — | [desvenlafaxina.md](desvenlafaxina.md) |
+| Dexametasona | emergencia | Corticoide | — | [dexametasona.md](dexametasona.md) |
 | Dexmedetomidina | emergencia | Agonista α2 | — | [dexmedetomidina.md](dexmedetomidina.md) |
 | Diazepam | psicofarmaco | BZD | — | [diazepam.md](diazepam.md) |
 | Dipirona (metamizol) | emergencia | Analgésico e antitérmico | — | [dipirona.md](dipirona.md) |
@@ -97,6 +98,7 @@ nunca um arquivo novo.
 | Hidralazina EV | emergencia | Vasodilatador | — | [hidralazina.md](hidralazina.md) |
 | Hidrocortisona | emergencia | Corticoide | — | [hidrocortisona.md](hidrocortisona.md) |
 | Imipramina | psicofarmaco | Tricíclico | — | [imipramina.md](imipramina.md) |
+| Insulina regular | emergencia | Insulina | — | [insulina-regular.md](insulina-regular.md) |
 | Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
 | Levomepromazina | psicofarmaco | Típico | — | [levomepromazina.md](levomepromazina.md) |
 | Lidocaína (antiarrítmico) | emergencia | Antiarrítmico | — | [lidocaina.md](lidocaina.md) |
@@ -106,6 +108,7 @@ nunca um arquivo novo.
 | Lurasidona | psicofarmaco | Atípico | — | [lurasidona.md](lurasidona.md) |
 | Metadona | psicofarmaco | Agonista µ total | — | [metadona.md](metadona.md) |
 | Metilfenidato | psicofarmaco | Estimulante | — | [metilfenidato.md](metilfenidato.md) |
+| Metilprednisolona | emergencia | Corticoide | — | [metilprednisolona.md](metilprednisolona.md) |
 | Metoclopramida | emergencia | Antiemético D2 | — | [metoclopramida.md](metoclopramida.md) |
 | Metoprolol EV | emergencia | Betabloqueador | — | [metoprolol.md](metoprolol.md) |
 | Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
@@ -121,6 +124,7 @@ nunca um arquivo novo.
 | Ondansetrona | emergencia | Antiemético 5-HT3 | — | [ondansetrona.md](ondansetrona.md) |
 | Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
 | Paroxetina | psicofarmaco | ISRS | — | [paroxetina.md](paroxetina.md) |
+| Prednisona | emergencia | Corticoide | — | [prednisona.md](prednisona.md) |
 | Prometazina | emergencia | Anti-histamínico fenotiazínico | — | [prometazina.md](prometazina.md) |
 | Propofol | emergencia | Hipnótico | — | [propofol.md](propofol.md) |
 | Quetiapina | psicofarmaco | Atípico | — | [quetiapina.md](quetiapina.md) |

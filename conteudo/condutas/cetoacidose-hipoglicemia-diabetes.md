@@ -3,20 +3,20 @@ titulo: Cetoacidose, hipoglicemia e controle glicêmico
 area: renal
 ordem: 4
 tags: diabetes cetoacidose hipoglicemia insulina
-fontes: guia-plantao
+fontes: guia-plantao, ada-crises-hiperglicemicas
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 Use esta conduta para os esquemas de glicemia e diabetes descritos no guia de Plantão.
 
 ## Cetoacidose diabética e estado hiperosmolar
 
-| Etapa | Esquema do guia |
+| Etapa | Esquema |
 |---|---|
 | Volume | SF 0,9% 1000 mL na primeira hora (NaCl 0,45% se Na >135) |
-| Insulina | 0,1 U/kg/h ({peso:0.1:U/h:1}); quando glicemia chegar a 200, trocar para SG 5% e manter insulina |
-| Potássio | K >5,2: não repor; 3,5–5,2: repor 20–30 mEq/L; K <3,3: repor e adiar insulina |
+| [Insulina regular](#farmaco-insulina-regular) | **0,1 U/kg/h** ({peso:0.1:U/h:1}) em infusão fixa. Glicemia < 250: acrescentar SG 5–10% e **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}); manter glicemia ~200 até resolver a cetoacidose. Passar para SC com 1–2 h de sobreposição (ADA 2024) |
+| Potássio | K ≥ 5: não repor; K < 5: 20–30 mEq por litro de soro, alvo 4–5; **K < 3,5: repor 10 mEq/h e adiar a insulina até K > 3,5**. Dosar K 2 h depois de iniciar a insulina e a cada 4 h (ADA 2024) |
 
 ## Hipoglicemia e controle glicêmico na UTI
 
