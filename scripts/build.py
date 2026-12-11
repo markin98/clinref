@@ -202,13 +202,15 @@ def farmacos(R):
     for f in sorted((RAIZ / 'farmacos').glob('*.md')):
         if f.name == 'README.md' or f.name.startswith('TEMPLATE'): continue
         texto = f.read_text(encoding='utf-8')
-        if '{peso' in texto:
-            ERROS.append(f'farmacos/{f.name}: {{peso…}} só funciona em condutas — na ficha, escreva a dose por kg')
         meta, corpo = frente(texto, f.name)
         m = re.search(r'^\*\*Fontes:\*\*[ \t]*(.*)$', corpo, re.M)
         chaves, livre = citar(m.group(1), f'farmacos/{f.name}', R) if m else ([], '')
         if m: corpo = corpo[:m.start()] + corpo[m.end():]
         completa = re.search(r'^## Dose\s*$', corpo, re.M) is not None
+        # {peso…} só nas abas da ficha completa (o app mostra o campo de peso nela); no cabeçalho e na ficha antiga, não.
+        if '{peso' in corpo and completa: pesos(corpo, f'farmacos/{f.name}')
+        if '{peso' in corpo and not completa or any('{peso' in v for v in meta.values() if isinstance(v, str)):
+            ERROS.append(f'farmacos/{f.name}: {{peso…}} só funciona nas abas da ficha completa e em condutas — aqui, escreva a dose por kg')
         for k in ('farmaco', 'classe_app', 'subclasse', 'uso', 'alertas') + (() if completa else ('dose',)):
             if not meta.get(k): ERROS.append(f'farmacos/{f.name}: falta "{k}" (camada de uso)')
         d = {'id': f.stem, 'n': meta.get('farmaco', f.stem), 'k': meta.get('classe_app', ''), 's': meta.get('subclasse', ''),
