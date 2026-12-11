@@ -1,0 +1,64 @@
+// Teste da ficha completa (abas Dose/Ajustes/Segurança/Sobre) e da conduta com "Abordagem completa".
+//
+// Uso:  npm i --no-save playwright && npx playwright install chromium
+//       node testes/ficha.js
+// CHROME=<caminho do chrome.exe> usa um Chromium já instalado.
+const { chromium } = require('playwright');
+const { spawn, execFileSync } = require('child_process');
+const path = require('path');
+
+const REPO = path.resolve(__dirname, '..'), PORTA = 8131, BASE = `http://localhost:${PORTA}`;
+const PY = process.platform === 'win32' ? 'python' : 'python3';
+let falhas = 0;
+const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c || visto === undefined ? '' : ` — veio: ${JSON.stringify(visto)}`)); if (!c) falhas++; };
+
+(async () => {
+  execFileSync(PY, [path.join(REPO, 'scripts/build.py')], { env: { ...process.env, PYTHONIOENCODING: 'utf-8' } });
+  const srv = spawn(PY, [path.join(__dirname, 'servidor.py'), REPO, String(PORTA)], { stdio: 'inherit' });
+  for (let i = 0; i < 100; i++) { try { const r = await fetch(BASE + '/'); await r.text(); if (r.ok) break; } catch (e) {} await new Promise(r => setTimeout(r, 100)); }
+  const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 } })).newPage();
+    const erros = []; page.on('pageerror', e => erros.push(e.message));
+    const visiveis = () => page.$$eval('.aba', ps => ps.map(p => !p.hidden));
+    const selecionada = () => page.$$eval('[role=tab]', bs => bs.findIndex(b => b.getAttribute('aria-selected') === 'true'));
+
+    await page.goto(BASE + '/app/#farmaco-heparina'); await page.waitForTimeout(400);
+    const abas = await page.$$eval('[role=tab]', bs => bs.map(b => b.textContent));
+    ok(JSON.stringify(abas) === JSON.stringify(['Dose', 'Ajustes', 'Segurança', 'Sobre']), 'heparina tem as 4 abas na ordem', abas);
+    ok(JSON.stringify(await visiveis()) === JSON.stringify([true, false, false, false]), 'abre na aba Dose');
+    ok(await page.isVisible('.aba:not([hidden]) >> text=Usado nas condutas'), '"Usado nas condutas" na aba Dose');
+    ok(await page.isVisible('a.row[href="#tema-tromboembolismo-venoso"]'), 'lista a conduta de TVP e TEP');
+    ok(await page.isVisible('.tag.sel >> text=Alta vigilância'), 'selo de alta vigilância');
+
+    await page.click('[data-aba="2"]');
+    ok(JSON.stringify(await visiveis()) === JSON.stringify([false, false, true, false]), 'clicar em Segurança mostra só Segurança');
+    ok(await page.isVisible('h3 >> text=Contraindicações'), 'Segurança tem Contraindicações');
+
+    await page.focus('[data-aba="2"]'); await page.keyboard.press('ArrowRight');
+    ok(await selecionada() === 3, 'seta para a direita vai para Sobre', await selecionada());
+    await page.keyboard.press('ArrowRight');
+    ok(await selecionada() === 0, 'depois da última volta para a primeira', await selecionada());
+    await page.keyboard.press('End');
+    ok(await selecionada() === 3, 'End vai para a última', await selecionada());
+
+    const alvo = await page.$eval('[role=tab]', b => b.getBoundingClientRect().height);
+    ok(alvo >= 44, 'aba com alvo de toque ≥ 44 px', alvo);
+
+    // ficha no formato antigo continua igual, agora com "Usado nas condutas"
+    await page.goto(BASE + '/app/#farmaco-adenosina'); await page.waitForTimeout(400);
+    ok(await page.$('[role=tab]') === null, 'ficha antiga não tem abas');
+    ok(await page.isVisible('h2 >> text=Dose'), 'ficha antiga mostra a dose');
+    ok(await page.isVisible('a.row[href="#tema-arritmias-ecg"]'), 'ficha antiga lista as condutas que a citam');
+
+    await page.goto(BASE + '/app/#tema-tromboembolismo-venoso'); await page.waitForTimeout(400);
+    ok(await page.isVisible('.divisa >> text=Abordagem completa'), 'conduta mostra o separador "Abordagem completa"');
+    const ordem = await page.$$eval('.conduta-section summary h2', hs => hs.map(h => h.textContent));
+    ok(ordem[0] === 'Conduta' && ordem.indexOf('Definição') > 0, 'Conduta primeiro, abordagem depois', ordem);
+    ok(erros.length === 0, 'sem erro de JavaScript', erros);
+  } finally {
+    await browser.close(); srv.kill();
+  }
+  if (falhas) { console.log(`\n${falhas} falha(s)`); process.exit(1); }
+  console.log('\nTudo certo');
+})();

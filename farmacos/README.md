@@ -14,6 +14,32 @@ O script `scripts/build.py` lê estas fichas e gera `app/dados.js`.
   preenchida só para psicofármacos — a fluoxetina é o exemplo. Ficha sem texto abaixo do cabeçalho
   simplesmente não mostra o "Aprofundar".
 
+## Ficha completa (formato novo, em migração)
+
+Pedido do Markim (2026-12-10): fichas tão completas quanto as de um bulário comercial, mas organizadas
+para o plantão. A ficha completa troca os campos longos do cabeçalho por **4 abas** no corpo, como
+títulos `##`, nesta ordem; cada seção é um `###`, com uma afirmação por item e a fonte entre parênteses
+(`(bula)`, `(NICE)`...). Seção sem fonte aberta **não entra** (regra 3 de `docs/MIGRACAO.md`). Exemplo:
+`heparina.md`.
+
+| Aba | Seções (`###`), na ordem, só as que tiverem fonte |
+|---|---|
+| `## Dose` | uma seção **por indicação** (dose adulto, via, duração e link para a conduta); ajuste por exame (ex.: nomograma); Pediatria; Apresentações e preparo (forma, concentração, diluição, velocidade, sonda) |
+| `## Ajustes` | Renal (faixas de ClCr, diálise); Hepático; Idoso; Peso extremo; Gestação; Lactação |
+| `## Segurança` | Contraindicações; Alertas graves; Efeitos adversos; Interações; Monitorização; Superdose e reversão; Perioperatório |
+| `## Sobre` | Mecanismo; Farmacocinética (início, pico, meia-vida, eliminação); Nomes comerciais |
+
+- Cabeçalho da ficha completa: `farmaco`, `classe_app`, `subclasse`, `marcas`, `uso` (uma linha: para que
+  serve), `alertas` (só o que mata, 1–2 itens; aparece em destaque acima das abas), `status`, `atualizado`.
+  Os campos `dose`, `apresentacoes`, `farmacocinetica`, `interacoes` e `gestacao` saem: o conteúdo vai
+  para as abas.
+- **Selos** (opcionais, no cabeçalho): `sus:` (ex.: `RENAME`), `farmacia_popular: sim`,
+  `alta_vigilancia: sim` (lista do ISMP), `receituario:` (ex.: `controle especial (C1)`, `B1 (azul)`,
+  `antimicrobiano`). Cada selo precisa de fonte na linha `**Fontes:**`.
+- **"Usado nas condutas"** é montado pelo build: toda conduta que liga para `#farmaco-<id>` aparece no fim
+  da aba Dose (e no fim da ficha antiga). Não escrever essa lista à mão.
+- Sem `## Dose` no corpo, a ficha continua no formato antigo (campos do cabeçalho + "Aprofundar").
+
 `classe_app` usa os códigos do filtro do app: `AD` antidepressivos, `AN` ansiolíticos e hipnóticos,
 `EH` estabilizadores, `AP` antipsicóticos, `TD` TDAH, `DQ` dependência; e, para as fichas de emergência, `CV` cardiovasculares, `SB` sedação,
 analgesia e bloqueio, `NA` neurológicos e antídotos, `EN` corticoides e endócrinos, `AT` antitrombóticos, `ED` eletrólitos e diversos. Para outras áreas, acrescentar

@@ -2,3 +2,6 @@
 app/dados.js
 node_modules/
 __pycache__/
+
+# prints de referência de outros apps (não versionar)
+Photos-*.zip
