@@ -18,7 +18,7 @@ atualizado: 2026-12-11
 
 ### Dor aguda intensa (EV)
 
-- **Adulto: 0,1–0,2 mg/kg EV a cada 4 h se necessário** ({peso:0.1-0.2:mg:1}), **injetada devagar**, na menor dose que controle a dor (bula).
+- **Adulto: {peso:0.1-0.2:mg:1} EV a cada 4 h se necessário**, **injetada devagar**, na menor dose que controle a dor (bula).
 - Titular pela resposta e reavaliar sempre dor, efeitos adversos e sinais de abuso (bula).
 - Titulação, resgate, infusão e equivalência entre vias: [Opioides na dor paliativa](#tema-opioides-dor-paliativa).
 
