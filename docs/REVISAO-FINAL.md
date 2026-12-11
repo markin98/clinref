@@ -119,5 +119,45 @@ Base: [`INVENTARIO-DUPLICIDADES.md`](INVENTARIO-DUPLICIDADES.md) (do #23; linhas
 
 - Reescrever `crise-convulsiva` pelas fases do AES 2016 (`aes-estado-de-mal`: 5, 20 e 40 min; fenobarbital
   como alternativa na segunda fase; fase refratária com anestésico e EEG contínuo).
-- Hipomania e transtorno de pânico (DSM-5-TR não aberto); zonas I–IV do AUDIT (manual da OMS).
 - Opcional: tirar os links "guia anterior" e o `/?anterior` quando nada mais apontar para `arquivo/`.
+
+## 6. Trechos sem fonte — procurar ou tirar
+
+Lista única do que ficou sem fonte aberta conferida (regra 3 de `docs/MIGRACAO.md`). **Todo PR que deixar um
+trecho sem fonte acrescenta a linha aqui, no mesmo PR**; quem resolver apaga a linha e diz no PR o que fez
+(achou a fonte e registrou a chave, ou tirou o trecho como "removido sem fonte"). Levantamento de 2026-12-11,
+conferido contra o texto da `main` (9359784).
+
+Situação: **aberto** = nenhuma fonte do registro cobre o trecho; **conferir** = a conduta já cita uma fonte
+do registro, falta ver se o trecho está nela; **decidir** = há fonte, mas diverge de outra (Markim escolhe).
+
+| Onde | Trecho | O que já se tentou ou onde procurar | Situação |
+|---|---|---|---|
+| `arritmias-ecg` | Adenosina: metade da dose em transplantado cardíaco ou por acesso central | AHA bloqueia leitura automática; tentar ficha técnica espanhola (Adenocor, CIMA) | aberto |
+| `arritmias-ecg` | Heparina 60–80 UI/kg em bolus na FA instável com cardioversão | A ficha da heparina tem 80 UI/kg do CHEST 2012, mas para TEV | aberto |
+| `arritmias-ecg` | Metoprolol 2,5–5 mg EV até 3 doses; amiodarona 300 mg ou 5–7 mg/kg na FA | `acc-aha-fa-2023` | conferir |
+| `arritmias-ecg` | Fontes em texto livre: "SBC, Diretriz de FA", "Bulas registradas na ANVISA" | Trocar por chaves ou tirar | aberto |
+| `ave-primeiras-48h` | AAS 100–300 mg em 24–48 h | `aha-asa-ave-isquemico`; NICE NG128 (300 mg) | conferir |
+| `cetoacidose-hipoglicemia-diabetes` | SF 0,9% 1.000 mL na 1ª hora; NaCl 0,45% se Na > 135 | `ada-crises-hiperglicemicas` | conferir |
+| `cefaleia` | Dexametasona 10 mg EV "reduz recorrência" ("o guia registra") | Só `guia-plantao` | aberto |
+| `lombalgia` | Dexa-Citoneurin 1 ampola IM a cada 3 dias (×3) | Fonte em texto livre | aberto |
+| `anafilaxia-alergia` | Metilprednisolona 125 mg ou hidrocortisona 500 mg EV | Tentar WAO 2020 (PMC) | aberto |
+| `faringoamigdalite` | Prednisona 60 mg 1×/dia por 1–3 dias | Fontes em texto livre | aberto |
+| `hipertensao-intracraniana` | Manitol 20% 0,25–1 g/kg até 6/6 h; NaCl 20% 0,7 mL/kg (equivalência calculada) | `ncs-edema-cerebral` | conferir |
+| `crise-tireotoxica-mixedema` | Levotiroxina por SNG ao passar de EV para enteral | `ata-hipotireoidismo` | conferir |
+| `pre-eclampsia-eclampsia` | Hidralazina 5 mg EV a cada 20 min, máximo 30 mg | `ms-gestacao-alto-risco` | conferir |
+| `emergencias-neuropsiquiatricas`, `vitaminas-suplementacao` | Tiamina no Wernicke 500 mg EV 8/8 h × 2 dias (`msd-wernicke`) | EFNS 2010 dá 200 mg 3×/dia (`efns-wernicke`) | decidir |
+| `sindrome-coronariana-aguda` | "Metade da dose de TNK se ≥ 75 anos" | Não está na bula (`fda-tenecteplase`); tentar o STREAM-2 | aberto |
+| `sindrome-coronariana-aguda` | Fontes em texto livre: ACC/AHA 2025, SBC IAM | Registrar ACC/AHA 2025 com link | aberto |
+| `reversao-anticoagulacao` | CCP 4F 50 U/kg para anti-Xa; idarucizumabe 5 g; ingestão < 2 h → carvão | Fonte "Guia de Plantão" (texto livre); tentar bula do Praxbind e diretriz de reversão aberta | aberto |
+| `hemocomponentes` | Ácido tranexâmico 1 ampola em 50–100 mL, ou 2–3 ampolas 8/8 h; crioprecipitado 1 U/10 kg | A bula brasileira (`fresenius-acido-tranexamico`) dá 500–1.000 mg 3×/dia (2–4 ampolas) | aberto |
+| `farmacos/deslanosideo.md` | Ficha inteira em `rascunho` | Só texto de bula.com.br; Bulário Anvisa pela API foi negado | aberto |
+| `farmacos/vitamina-k.md` | Sem selo RENAME | Fitomenadiona não achada na RENAME 2024, nem como "vitamina K" | conferir |
+| `cefaleia`, `crise-convulsiva`, `disturbi-calcio-magnesio`, `disturbi-potasio`, `hipertensao-intracraniana`, `meningite`, `vertigem` | Tabelas "Esquema do guia" (doses vindas só do guia antigo) | Conferir dose a dose | aberto |
+| Psiquiatria | Hipomania e transtorno de pânico; zonas I–IV do AUDIT | DSM-5-TR não aberto; manual da OMS (AUDIT) | aberto |
+| Todo o repositório | 15 referências citadas sem link; 57 condutas e 49 fichas com fonte fora do registro | Lista no fim do `python scripts/build.py` | aberto |
+
+Já resolvidos antes deste levantamento (não voltar à lista): succinilcolina 1,5 mg/kg (`das-2025`), heparina por
+peso no TEV (CHEST 2012), adrenalina na PCR (AHA 2025), emulsão lipídica (`cmaj-last`), diluente da noradrenalina
+(`walker-norepinefrina`), ampola brasileira do ácido tranexâmico (`fresenius-acido-tranexamico`). Não estão mais
+no texto: lidocaína "máx. 3 mg/kg" na PCR, furosemida na hipercalemia, prednisona na pericardite e na farmacodermia.
