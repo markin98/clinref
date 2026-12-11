@@ -13,7 +13,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
 | aha-acls | American Heart Association — 2025 Guidelines for CPR and ECC, Part 9: Adult Advanced Life Support, Circulation 2025;152:S538–S577 | 2025 | vigente | https://doi.org/10.1161/CIR.0000000000001376 |
-| rcuk-als-2025 | Resuscitation Council UK — 2025 Adult Advanced Life Support Guidelines (acesso IO, trombolítico no TEP, desfibrilação sequencial dupla) | 2025 | vigente | https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines |
+| rcuk-als-2025 | Resuscitation Council UK — 2025 Adult Advanced Life Support Guidelines (acesso IO, trombolítico no TEP, desfibrilação sequencial dupla, bradicardia) | 2025 | vigente | https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines |
 | atls | American College of Surgeons — ATLS: Advanced Trauma Life Support | vigente | vigente | https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/ |
 | crash-2 | CRASH-2 collaborators — Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage, Lancet 2010;376:23–32; e análise do tempo de tratamento, Lancet 2011;377:1096–1101 (resumos abertos) | 2010 | vigente | https://doi.org/10.1016/S0140-6736(10)60835-5 |
 | crash-3 | CRASH-3 trial collaborators — Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury, Lancet 2019;394:1713–1723 | 2019 | vigente | https://doi.org/10.1016/S0140-6736(19)32233-0 |

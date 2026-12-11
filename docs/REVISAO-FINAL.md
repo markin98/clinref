@@ -151,6 +151,7 @@ do registro, falta ver se o trecho está nela; **decidir** = há fonte, mas dive
 | `sindrome-coronariana-aguda` | Fontes em texto livre: ACC/AHA 2025, SBC IAM | Registrar ACC/AHA 2025 com link | aberto |
 | `reversao-anticoagulacao` | CCP 4F 50 U/kg para anti-Xa; idarucizumabe 5 g; ingestão < 2 h → carvão | Fonte "Guia de Plantão" (texto livre); tentar bula do Praxbind e diretriz de reversão aberta | aberto |
 | `hemocomponentes` | Ácido tranexâmico 1 ampola em 50–100 mL, ou 2–3 ampolas 8/8 h; crioprecipitado 1 U/10 kg | A bula brasileira (`fresenius-acido-tranexamico`) dá 500–1.000 mg 3×/dia (2–4 ampolas) | aberto |
+| `arritmias-ecg`, `farmacos/dopamina.md` | Dopamina 5–20 mcg/kg/min na bradicardia instável (saiu da ficha; segue na conduta) | `aha-acls` (o algoritmo da AHA não abre por curl; a RCUK 2025 só cita adrenalina e isoprenalina) | conferir |
 | `farmacos/succinilcolina.md` | No Brasil: frasco-ampola de pó de 100 mg, reconstituído com 10 mL = 10 mg/mL | Só o guia antigo (`guia-plantao`); procurar bula brasileira aberta | aberto |
 | `farmacos/deslanosideo.md` | Ficha inteira em `rascunho` | Só texto de bula.com.br; Bulário Anvisa pela API foi negado | aberto |
 | `farmacos/vitamina-k.md` | Sem selo RENAME | Fitomenadiona não achada na RENAME 2024, nem como "vitamina K" | conferir |
