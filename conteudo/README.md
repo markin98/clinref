@@ -33,11 +33,10 @@ primeiro abre sozinho):
 
 1. Uma linha de abertura: "Use diante de…".
 2. `## Conduta` — passos numerados como `###` (ex.: `### 1. Suspeita — escolher o exame`,
-   `### 2. Tratamento`, `### 3. Duração`, `### 4. Alta e orientações`). **Escolha e dose em passos
-   separados** (pedido do Markim): primeiro "Qual fármaco", tabela situação → escolha **só com nomes**;
-   depois "Doses", **uma tabela com todos os fármacos juntos** (fármaco com link para a ficha | dose |
-   observações), dose por peso com `{peso:…}`. Nunca um fármaco com dose na tabela de escolha e outro
-   numa seção à parte.
+   `### 2. Tratamento, seguimento e alta`). Poucos passos: tratamento, duração/seguimento e alta ficam num passo só, com a tabela e itens curtos abaixo. **Tratamento numa tabela só** (pedido do Markim):
+   situação → esquema **com dose** (link para a ficha, dose por peso com `{peso:…}`) → duração. Na
+   primeira vez a dose vem completa; nas linhas seguintes, "doses da linha X". Nunca citar o fármaco
+   na escolha e repetir numa seção de doses à parte.
 3. Abordagem completa, cada uma como `##` e nesta ordem, só as que tiverem fonte: `## Definição`,
    `## Fisiopatologia`, `## Quadro clínico`, `## Diagnóstico`, `## Diagnóstico diferencial`,
    `## Complicações e prognóstico`. O app põe o separador "Abordagem completa" antes da primeira.
