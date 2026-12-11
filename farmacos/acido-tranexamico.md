@@ -10,7 +10,7 @@ sus: RENAME
 uso: Antifibrinolítico EV — trauma com sangramento e TCE em até 3 h, hemorragia pós-parto; extração dentária na hemofilia.
 alertas: **Só EV: na raque ou peridural, por engano, já causou convulsão, arritmia e morte** — rotular a seringa (bula). **Trauma: só nas primeiras 3 h**; depois disso pareceu aumentar a morte por sangramento (CRASH-2).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-11
 ---
 
 ## Dose
@@ -34,6 +34,7 @@ atualizado: 2026-12-10
 ### Hemorragia digestiva — não usar
 
 - **Não reduziu a morte por sangramento digestivo** e aumentou TVP e TEP (0,8% contra 0,4%): não usar fora de estudo (HALT-IT).
+- A bula brasileira ainda traz a hemorragia digestiva entre as indicações, com dados anteriores ao HALT-IT (bula brasileira).
 
 ### Extração dentária na hemofilia
 
@@ -41,10 +42,12 @@ atualizado: 2026-12-10
 
 ### Apresentações e preparo
 
-- Bula americana: ampola ou frasco de **1.000 mg/10 mL (100 mg/mL)**. Conferir a concentração da ampola disponível antes de aspirar (bula).
+- **No Brasil: ampola de 250 mg/5 mL (50 mg/mL)**, caixas de 5 ou 50: **1 g = 4 ampolas = 20 mL** (bula brasileira).
+- Bula americana: ampola ou frasco de 1.000 mg/10 mL (100 mg/mL) — a mesma dose em mL muda com a concentração; conferir a ampola antes de aspirar (bula).
 - No SUS: comprimido de 250 mg (RENAME).
 - Pode ir puro ou diluído a 10–20 mg/mL em soluções eletrolíticas, glicosadas ou de aminoácidos; **não misturar com sangue nem com penicilina** (bula).
-- **Injeção rápida causa hipotensão** (bula): o ataque vai em 10 min (CRASH-2).
+- **Injeção rápida causa hipotensão** (bula); a bula brasileira manda não passar de **50 mg/min** (1 g em pelo menos 20 min), puro ou diluído em SF, SG 5% ou Ringer, em via própria (bula brasileira).
+- Nos estudos, o ataque de 1 g foi em 10 min (CRASH-2, CRASH-3).
 
 ## Ajustes
 
@@ -115,4 +118,4 @@ atualizado: 2026-12-10
 
 - Transamin; Cyklokapron (EUA).
 
-**Fontes:** fda-acido-tranexamico, crash-2, crash-3, woman, halt-it, rename-2024
+**Fontes:** fda-acido-tranexamico, fresenius-acido-tranexamico, crash-2, crash-3, woman, halt-it, rename-2024
