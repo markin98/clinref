@@ -3,23 +3,91 @@ tipo_ficha: emergencia
 farmaco: Morfina
 classe: Opioide
 guias_relacionados: [paciente_critico, plantao]
-via_principal: EV lenta (também SC e VO)
-inicio_acao: minutos (EV)
-duracao_efeito: cerca de 4 h
-antidoto_ou_reversor: naloxona
 classe_app: SB
-subclasse: Opioide agonista µ
-marcas: Dimorf, genéricos (sulfato de morfina)
+subclasse: Opioide agonista µ pleno
+marcas: Dimorf; genéricos (sulfato de morfina)
+sus: RENAME
+alta_vigilancia: sim
 uso: Dor intensa que exige opioide quando as alternativas não bastam; dor oncológica e cuidados paliativos.
-dose: Bula: EV 0,1–0,2 mg/kg a cada 4 h se necessário, injetada devagar, na menor dose que controle a dor. Titulação, resgate, infusão contínua e equivalência entre vias na conduta Opioides na dor paliativa.
-apresentacoes: Ampola de 1 mL = 10 mg (10 mg/mL). Diluição usual: 1 ampola + 9 mL de água destilada = 1 mg/mL. Não usar se estiver mais escura que amarelo-claro ou com precipitado.
-farmacocinetica: Meia-vida de eliminação de 1,5–2 h. Na insuficiência renal e na cirrose a farmacocinética muda.
-alertas: **Depressão respiratória**: naloxona à mão ao iniciar. Injeção EV rápida pode causar rigidez da parede torácica. Hipotensão grave (pior na hipovolemia e no choque). **Contraindicada:** depressão respiratória importante, asma aguda grave sem monitorização, uso de IMAO nos últimos 14 dias, obstrução intestinal ou íleo paralítico. Retém CO₂ e pode subir a PIC; mascara o curso do TCE. Espasmo do esfíncter de Oddi. Insuficiência renal ou cirrose: começar com dose menor e titular devagar.
-interacoes: **IMAO (ou até 14 dias depois): contraindicada** · benzodiazepínico e outros depressores: depressão respiratória e morte · fenotiazinas e anestésicos gerais: hipotensão
-gestacao: Uso prolongado na gestação causa abstinência neonatal.
-desmame: Após uso prolongado, reduzir aos poucos; não suspender de vez em quem tem dependência física.
+alertas: **Depressão respiratória** — naloxona e material de reanimação à mão ao começar (bula). **Erro de dose:** há várias concentrações; não confundir mg com mL (bula).
 status: revisado
-atualizado: 2026-12-08
+atualizado: 2026-12-11
 ---
 
-**Fontes:** fda-morfina
+## Dose
+
+### Dor aguda intensa (EV)
+
+- **Adulto: 0,1–0,2 mg/kg EV a cada 4 h se necessário** ({peso:0.1-0.2:mg:1}), **injetada devagar**, na menor dose que controle a dor (bula).
+- Titular pela resposta e reavaliar sempre dor, efeitos adversos e sinais de abuso (bula).
+- Titulação, resgate, infusão e equivalência entre vias: [Opioides na dor paliativa](#tema-opioides-dor-paliativa).
+
+### Apresentações e preparo
+
+- **No SUS: ampola de 10 mg/mL**; solução oral de 10 mg/mL; comprimidos de 10 e 30 mg (RENAME).
+- Bula americana: 2, 4, 8, 10 e 15 mg/mL — conferir a concentração antes de aspirar (bula).
+- Não usar se estiver mais escura que amarelo-claro ou com precipitado (bula).
+
+## Ajustes
+
+### Idoso, caquético ou debilitado
+
+- Mais sensível; começar pela dose baixa; a depressão respiratória é o principal risco (bula).
+
+### Renal e hepático
+
+- Na insuficiência renal e na cirrose a farmacocinética muda: **começar com dose menor e titular devagar** (bula).
+
+### Gestação
+
+- Uso prolongado na gestação causa abstinência neonatal (bula).
+
+## Segurança
+
+### Contraindicações
+
+- Depressão respiratória importante (bula).
+- Asma aguda ou grave sem monitorização ou sem material de reanimação (bula).
+- **IMAO em uso ou nos últimos 14 dias** (bula).
+- Obstrução intestinal, conhecida ou suspeita, inclusive íleo paralítico (bula).
+- Alergia à morfina (bula).
+
+### Alertas graves
+
+- **Depressão respiratória com risco de morte**, maior no DPOC, no cor pulmonale, no idoso e no debilitado (bula).
+- **Com benzodiazepínico ou outro depressor do SNC:** sedação profunda, coma e morte (bula).
+- **Injeção EV rápida:** rigidez da parede torácica (bula).
+- **Hipotensão grave**, pior na hipovolemia e no choque; evitar no choque (bula).
+- **PIC alta, tumor ou TCE:** a retenção de CO₂ sobe a PIC; evitar no rebaixamento de consciência (bula).
+- Espasmo do esfíncter de Oddi; pode subir a amilase (bula).
+- Dose alta EV é excitatória (hiperatividade simpática) (bula).
+- Hiperalgesia induzida por opioide (bula).
+
+### Interações
+
+- IMAO: contraindicada (bula).
+- Fenotiazinas e anestésicos gerais: hipotensão (bula).
+
+### Superdose
+
+- Depressão respiratória, coma, miose, flacidez, pele fria; às vezes edema pulmonar, bradicardia, hipotensão e hipoglicemia (bula). Antídoto: [naloxona](#farmaco-naloxona).
+
+### Desmame
+
+- Em quem pode ter dependência física: **reduzir 25–50% a cada 2–4 dias**, vigiando abstinência; se surgir, voltar à dose anterior e reduzir mais devagar; nunca suspender de vez (bula).
+
+## Sobre
+
+### Mecanismo
+
+- Agonista opioide pleno, relativamente seletivo para o receptor µ; sem teto para a analgesia (bula).
+
+### Farmacocinética
+
+- Meia-vida terminal de 1,5–4,5 h; glicuronidação hepática em morfina-3-glicuronídeo, inativa (bula).
+
+### Nomes comerciais
+
+- Dimorf; genéricos.
+
+**Fontes:** fda-morfina, rename-2024, ismp-alta-vigilancia
