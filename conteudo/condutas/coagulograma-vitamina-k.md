@@ -22,7 +22,7 @@ Use para interpretar padrões de coagulograma alterado e consultar o esquema de 
 
 > [!nota] **Teste que separa deficiência de vitamina K de hepatopatia:** na deficiência de vitamina K o **fator V é normal** (não depende dela) e o RNI corrige com a reposição em 12–24h. Na hepatopatia o fator V também cai e a reposição corrige pouco. Na prática: se o RNI melhora com vitamina K, o fígado está razoável.
 
-**Vitamina K = fitomenadiona (vitamina K₁).** É esse o nome no rótulo e na farmácia — daí a dificuldade de encontrá-la nos manuais quando se procura por "vitamina K".
+**[Vitamina K](#farmaco-vitamina-k) = fitomenadiona (vitamina K₁).** É esse o nome no rótulo e na farmácia — daí a dificuldade de encontrá-la nos manuais quando se procura por "vitamina K".
 
 | Item | Detalhe |
 |---|---|

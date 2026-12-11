@@ -37,8 +37,8 @@ atualizado: 2026-12-07
 
 | Droga | Dose |
 |---|---|
-| Alteplase (rt-PA) | Total {peso:0.9:mg:1:90}: **10% em bolus** em 1 min ({peso:0.09:mg:1:9}) + 90% restante em **infusão de 60 min** ({peso:0.81:mg:1:81}) |
-| Tenecteplase (TNK) | {peso:0.25:mg:2:25} em **bolus único** — não inferior à alteplase e mais prática; alternativa aceita, especialmente antes de trombectomia |
+| [Alteplase](#farmaco-alteplase) (rt-PA) | Total {peso:0.9:mg:1:90}: **10% em bolus** em 1 min ({peso:0.09:mg:1:9}) + 90% restante em **infusão de 60 min** ({peso:0.81:mg:1:81}) |
+| [Tenecteplase](#farmaco-tenecteplase) (TNK) | {peso:0.25:mg:2:25} em **bolus único** — não inferior à alteplase e mais prática; alternativa aceita, especialmente antes de trombectomia |
 
 - Janela padrão: **até 4,5 h** do último momento visto bem.
 - Idade ≥ 18 anos, sem limite superior de idade (> 80 anos segue elegível dentro de 4,5 h).

@@ -25,7 +25,7 @@ O X vem antes do A porque hemorragia exsanguinante mata em minutos — precede a
 |---|---|
 | Sangramento externo maciço visível | Compressão direta firme; se em membro e refratário: **torniquete** proximal à lesão, anotar o horário |
 | Sangramento em junção (axila, virilha, pescoço) | Compressão + curativo hemostático (gaze com agente hemostático), empacotamento da ferida |
-| Antifibrinolítico | Ácido tranexâmico 1 g EV em 10 min + 1 g em 8 h — iniciar em até 3 h do trauma |
+| Antifibrinolítico | [Ácido tranexâmico](#farmaco-acido-tranexamico) 1 g EV em 10 min + 1 g em 8 h — iniciar em até 3 h do trauma |
 
 ## A — Via aérea e proteção cervical
 
