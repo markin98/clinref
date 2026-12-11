@@ -37,7 +37,7 @@ atualizado: 2026-12-11
 
 ### Apresentações e preparo
 
-- No SUS: 20 mg/mL (2%) injetável (RENAME).
+- No SUS: 10 mg/mL (1%) e 20 mg/mL (2%) injetável (RENAME).
 - Bula americana: pré-mistura em SG 5% a 4 mg/mL (15–60 mL/h = 1–4 mg/min) e 8 mg/mL (7,5–30 mL/h) (bula).
 - Não acrescentar a equipo de sangue (pseudoaglutinação ou hemólise) (bula).
 

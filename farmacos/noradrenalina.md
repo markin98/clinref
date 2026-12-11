@@ -35,7 +35,8 @@ atualizado: 2026-12-11
 
 ### Apresentações e preparo
 
-- **Ampola de 4 mL = 4 mg de base (1 mg/mL)** (bula). O rótulo "2 mg/mL" é do hemitartarato e equivale a **1 mg/mL de base**; "4 mg/4 mL" já é base (InCor).
+- **Ampola de 4 mL = 4 mg de base (1 mg/mL)** (bula). No SUS: hemitartarato 2 mg/mL (RENAME).
+- O rótulo "2 mg/mL" é do hemitartarato e equivale a **1 mg/mL de base**; "4 mg/4 mL" já é base (InCor).
 - **Diluente:** a bula usa SG 5% (com ou sem NaCl) e não recomenda SF 0,9% puro, pelo risco de oxidação (bula); estudo de estabilidade não achou diferença entre SF 0,9% e SG 5%, protegido da luz (Walker).
 - Bula: 4 mg em 1.000 mL = 4 mcg/mL; usar concentração maior em quem precisa restringir volume (bula).
 - Diluída, dura até 24 h em temperatura ambiente, protegida da luz (bula).
