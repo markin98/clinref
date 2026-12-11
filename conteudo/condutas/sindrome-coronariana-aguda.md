@@ -47,8 +47,8 @@ Relativas (pesar risco × benefício, não proibitivas): PA >180×110 mmHg na ap
 
 ### Doses
 
-- **Tenecteplase (TNK)** — preferível: bolus único, menor risco de erro. Bolus em 5 s, por faixa de peso: <60 kg 30 mg · 60–69 kg 35 mg · 70–79 kg 40 mg · 80–89 kg 45 mg · ≥90 kg 50 mg. **Metade da dose se ≥75 anos.**
-- **Alteplase (rt-PA), esquema acelerado:** bolus de 15 mg + {peso:0.75:mg:1:50} em 30 min + {peso:0.5:mg:1:35} em 60 min. **Total máx. 100 mg.**
+- **[Tenecteplase](#farmaco-tenecteplase) (TNK)** — preferível: bolus único, menor risco de erro. Bolus em 5 s, por faixa de peso: <60 kg 30 mg · 60–69 kg 35 mg · 70–79 kg 40 mg · 80–89 kg 45 mg · ≥90 kg 50 mg. **Metade da dose se ≥75 anos.**
+- **[Alteplase](#farmaco-alteplase) (rt-PA), esquema acelerado:** bolus de 15 mg + {peso:0.75:mg:1:50} em 30 min + {peso:0.5:mg:1:35} em 60 min. **Total máx. 100 mg.**
 - **Anticoagulação associada — [enoxaparina](#farmaco-enoxaparina)** (seringas de 20, 40, 60 e 80 mg): 30 mg EV em bolus + {peso:1:mg:0} SC 12/12 h. **≥75 anos: sem bolus** e {peso:0.75:mg:1} SC 12/12 h. ClCr <30 mL/min: {peso:1:mg:0} SC 1×/dia.
 
 ## Terapia antitrombótica e anti-isquêmica
