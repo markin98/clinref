@@ -3,7 +3,7 @@ titulo: TVP e TEP
 area: resp
 ordem: 2
 tags: TVP TEP trombose venosa profunda embolia pulmonar anticoagulação D-dímero Doppler angiotomografia Wells PERC heparina
-fontes: nice-tev, chest-hnf-2012, fda-rivaroxabana, fda-apixabana, fda-enoxaparina
+fontes: nice-tev, chest-hnf-2012, fda-rivaroxabana, fda-apixabana, fda-enoxaparina, fda-dabigatrana, fda-varfarina, fda-heparina
 status: revisado
 atualizado: 2026-12-10
 ---
@@ -44,13 +44,13 @@ Calcule o [Wells para TVP](#ferramenta-wells-tvp) (2 níveis).
 - Colher hemograma, função renal e hepática, TP e TTPa, **sem esperar o resultado** para anticoagular; rever os exames em 24 h.
 - Preferir um anticoagulante que possa continuar se o diagnóstico se confirmar.
 
-### 4. Tratamento da TVP proximal ou do TEP confirmados
+### 4. Qual anticoagulante
 
 | Situação | Escolha |
 |---|---|
-| **Maioria** | **[Apixabana](#farmaco-apixabana)** 10 mg VO 12/12 h por 7 dias, depois 5 mg 12/12 h — ou **[rivaroxabana](#farmaco-rivaroxabana)** 15 mg VO 12/12 h por 21 dias, depois 20 mg 1×/dia, com comida |
-| Apixabana e rivaroxabana não servem | [Enoxaparina](#farmaco-enoxaparina) por ≥ 5 dias, depois [dabigatrana](#farmaco-dabigatrana) ou edoxabana — ou enoxaparina junto com [varfarina](#farmaco-varfarina) por ≥ 5 dias e até INR ≥ 2 em 2 medidas, depois só varfarina |
-| **TEP com instabilidade hemodinâmica** | **[Heparina não fracionada](#farmaco-heparina) em infusão contínua** e considerar **trombólise sistêmica**. TEP estável, mesmo com disfunção do VD: **não** trombolisar |
+| **Maioria** | **Apixabana ou rivaroxabana** |
+| Apixabana e rivaroxabana não servem | Enoxaparina por ≥ 5 dias, depois dabigatrana ou edoxabana — ou enoxaparina junto com varfarina, depois só varfarina |
+| **TEP com instabilidade hemodinâmica** | **Heparina não fracionada em infusão contínua** e considerar **trombólise sistêmica**. TEP estável, mesmo com disfunção do VD: **não** trombolisar |
 | ClCr 15–50 mL/min | Apixabana, rivaroxabana, HBPM seguida de edoxabana (ou dabigatrana se ClCr ≥ 30), ou heparina com varfarina |
 | ClCr < 15 mL/min | HBPM ou heparina não fracionada, com ou sem varfarina |
 | Câncer ativo | Considerar DOAC; se não servir, HBPM (com ou sem varfarina). Escolher pelo tumor, interações e risco de sangramento |
@@ -59,30 +59,27 @@ Calcule o [Wells para TVP](#ferramenta-wells-tvp) (2 níveis).
 
 > [!aviso] Não usar heparina não fracionada com varfarina como rotina: só com insuficiência renal ou risco alto de sangramento.
 
-### Heparina não fracionada — dose por peso
+### 5. Doses do tratamento
 
-- **Bolus {peso:80:UI:0} EV, depois {peso:18:UI/h:0}** em infusão (CHEST 2012). Com solução de 100 UI/mL (25.000 UI em 250 mL de SF 0,9%): {peso:0.18:mL/h:1}.
-- Ajustar pelo TTPa com o nomograma da [ficha da heparina](#farmaco-heparina); TTPa a cada ~4 h no início.
+| Fármaco | Dose | Observações |
+|---|---|---|
+| [Apixabana](#farmaco-apixabana) | **10 mg VO 12/12 h por 7 dias, depois 5 mg 12/12 h** | Depois de ≥ 6 meses, se continuar: 2,5 mg 12/12 h. Pode ser triturada, inclusive por sonda |
+| [Rivaroxabana](#farmaco-rivaroxabana) | **15 mg VO 12/12 h por 21 dias, depois 20 mg 1×/dia**, com comida | ClCr < 15: evitar. Depois de ≥ 6 meses, se continuar: 10 mg 1×/dia |
+| [Enoxaparina](#farmaco-enoxaparina) | **{peso:1:mg:0} SC 12/12 h** — ou {peso:1.5:mg:0} SC 1×/dia | ClCr < 30: {peso:1:mg:0} SC 1×/dia. Na TVP/TEP a idade não muda a dose (o 0,75 mg/kg em ≥ 75 anos é do IAM com supra) |
+| [Heparina não fracionada](#farmaco-heparina) | **Bolus {peso:80:UI:0} EV, depois {peso:18:UI/h:0}** | Solução de 100 UI/mL (25.000 UI em 250 mL de SF 0,9%): {peso:0.18:mL/h:1}. TTPa a cada ~4 h no início; ajustar pelo nomograma da ficha |
+| [Dabigatrana](#farmaco-dabigatrana) | **150 mg VO 12/12 h**, depois de 5–10 dias de anticoagulante parenteral | Só com ClCr > 30. Engolir a cápsula inteira |
+| [Varfarina](#farmaco-varfarina) | **2–5 mg VO 1×/dia** para começar, ajustando pelo INR (alvo 2–3) | Junto com a heparina por ≥ 5 dias e até INR ≥ 2 em 2 medidas; então só varfarina |
 
-### Enoxaparina — doses
+Profilaxia de TEV (não é tratamento): enoxaparina **40 mg SC 1×/dia, dose fixa** (30 mg com ClCr < 30), ou heparina não fracionada 5.000 UI SC a cada 8–12 h.
 
-| Contexto | Dose |
-|---|---|
-| Tratamento de TVP/TEP | {peso:1:mg:0} SC 12/12 h — ou {peso:1.5:mg:0} SC 1×/dia |
-| Tratamento com ClCr < 30 mL/min | {peso:1:mg:0} SC 1×/dia |
-| Profilaxia (clínico internado, cirurgia abdominal) | **40 mg SC 1×/dia — dose fixa, não por peso** |
-| Profilaxia com ClCr < 30 mL/min | 30 mg SC 1×/dia |
-
-Na TVP/TEP a idade não muda a dose. A redução para 0,75 mg/kg em ≥ 75 anos é do IAM com supra: ver [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
-
-### 5. Duração
+### 6. Duração
 
 - **Pelo menos 3 meses** (3–6 meses com câncer ativo); então rever se continua.
 - **Provocado**, com o fator de risco já resolvido e evolução sem complicação: considerar parar em 3 meses.
 - **Não provocado:** considerar continuar além de 3 meses (6 com câncer). Com risco baixo de sangramento, o benefício costuma superar o risco. [HAS-BLED](#ferramenta-has-bled) ≥ 4 que não dá para modificar: discutir parar.
 - Recusou continuar a anticoagulação: considerar AAS 75 ou 150 mg/dia.
 
-### 6. Alta e orientações
+### 7. Alta e orientações
 
 - **TEP de baixo risco:** considerar tratamento ambulatorial, com ferramenta validada de estratificação de risco e plano de seguimento combinado.
 - Explicar por escrito como usar o anticoagulante, por quanto tempo, efeitos adversos e sinais de alerta; entregar cartão de anticoagulado.
