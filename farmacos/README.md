@@ -24,7 +24,7 @@ títulos `##`, nesta ordem; cada seção é um `###`, com uma afirmação por it
 
 | Aba | Seções (`###`), na ordem, só as que tiverem fonte |
 |---|---|
-| `## Dose` | uma seção **por indicação** (dose adulto, via, duração e link para a conduta); ajuste por exame (ex.: nomograma); Pediatria; Apresentações e preparo (forma, concentração, diluição, velocidade, sonda) |
+| `## Dose` | uma seção **por indicação** (dose adulto, via, duração e link para a conduta); ajuste por exame (ex.: nomograma, alvo de INR); Dose esquecida; Troca (de e para outro fármaco); Pediatria; Apresentações e preparo (forma, concentração, diluição, velocidade, sonda) |
 | `## Ajustes` | Renal (faixas de ClCr, diálise); Hepático; Idoso; Peso extremo; Gestação; Lactação |
 | `## Segurança` | Contraindicações; Alertas graves; Efeitos adversos; Interações; Monitorização; Superdose e reversão; Perioperatório |
 | `## Sobre` | Mecanismo; Farmacocinética (início, pico, meia-vida, eliminação); Nomes comerciais |
@@ -36,6 +36,7 @@ títulos `##`, nesta ordem; cada seção é um `###`, com uma afirmação por it
 - **Selos** (opcionais, no cabeçalho): `sus:` (ex.: `RENAME`), `farmacia_popular: sim`,
   `alta_vigilancia: sim` (lista do ISMP), `receituario:` (ex.: `controle especial (C1)`, `B1 (azul)`,
   `antimicrobiano`). Cada selo precisa de fonte na linha `**Fontes:**`.
+- **Dose por peso:** nas abas, `{peso:…}` funciona como nas condutas (`conteudo/README.md`) e a ficha ganha o campo de peso no topo. No cabeçalho e na ficha antiga, não: o build recusa.
 - **"Usado nas condutas"** é montado pelo build: toda conduta que liga para `#farmaco-<id>` aparece no fim
   da aba Dose (e no fim da ficha antiga). Não escrever essa lista à mão.
 - Sem `## Dose` no corpo, a ficha continua no formato antigo (campos do cabeçalho + "Aprofundar").

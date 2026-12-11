@@ -46,12 +46,28 @@ class Build(unittest.TestCase):
                 self.assertEqual(codigo, 1, saida)
                 self.assertIn(msg, saida)
 
-    def test_dose_por_peso_em_ficha_para_o_build(self):
-        ficha = next(f for f in (self.tmp / 'farmacos').glob('*.md') if f.name != 'README.md' and not f.name.startswith('TEMPLATE'))
+    def test_dose_por_peso_em_ficha_antiga_para_o_build(self):
+        ficha = self.tmp / 'farmacos/fluoxetina.md'  # formato antigo, sem abas
         ficha.write_text(ficha.read_text(encoding='utf-8') + '\nDose: {peso:1:mg}\n', encoding='utf-8')
         codigo, saida = self.build()
         self.assertEqual(codigo, 1, saida)
-        self.assertIn('só funciona em condutas', saida)
+        self.assertIn('só funciona nas abas da ficha completa', saida)
+
+    def test_dose_por_peso_na_ficha_completa(self):
+        ficha = self.tmp / 'farmacos/heparina.md'
+        texto = ficha.read_text(encoding='utf-8')
+        ficha.write_text(texto.replace('### Profilaxia de TEV\n', '### Profilaxia de TEV\n\n- Teste: {peso:1:mg:0}.\n', 1), encoding='utf-8')
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 0, saida)
+        self.assertIn('{peso:1:mg:0}', (self.tmp / 'app/dados.js').read_text(encoding='utf-8'))
+        ficha.write_text(texto.replace('### Profilaxia de TEV\n', '### Profilaxia de TEV\n\n- Teste: {peso:1,5:mg}.\n', 1), encoding='utf-8')
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 1, saida)
+        self.assertIn('mal escrita', saida)
+        ficha.write_text(texto.replace('uso: ', 'uso: {peso:1:mg} ', 1), encoding='utf-8')
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 1, saida)
+        self.assertIn('só funciona nas abas da ficha completa', saida)
 
 
     def dados(self):
