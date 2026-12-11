@@ -3,22 +3,103 @@ tipo_ficha: emergencia
 farmaco: Rocurônio
 classe: Bloqueador neuromuscular
 guias_relacionados: [paciente_critico, plantao]
-via_principal: EV em bolus ou infusão
-inicio_acao: cerca de 1 min (0,4–6 min)
-duracao_efeito: cerca de 30 min com 0,6 mg/kg; mais com doses maiores
-antidoto_ou_reversor: sugamadex
 classe_app: SB
-subclasse: Bloqueador neuromuscular não despolarizante
-marcas: Esmeron, genéricos (brometo de rocurônio)
+subclasse: Bloqueador neuromuscular não despolarizante (aminoesteroide)
+marcas: Esmeron; genéricos (brometo de rocurônio)
+alta_vigilancia: sim
 uso: Bloqueio neuromuscular para intubação, inclusive em sequência rápida, e para ventilação mecânica.
-dose: Bula: intubação 0,6 mg/kg (bloqueio em ~1 min, ~31 min de relaxamento); sequência rápida 0,6–1,2 mg/kg (boas condições em < 2 min); a DAS 2025 usa 1,2 mg/kg. Manutenção 0,1–0,2 mg/kg quando o bloqueio começar a ceder, ou infusão a partir de 10–12 mcg/kg/min, iniciada só depois de sinal de recuperação. No idoso, 1,2 mg/kg durou em mediana 94 min. Reversão imediata: sugamadex 16 mg/kg cerca de 3 min depois de 1,2 mg/kg de rocurônio.
-apresentacoes: Frasco de 5 mL = 50 mg (10 mg/mL). Guardar na geladeira (2–8 °C); fora dela, usar em até 60 dias. Compatível com SF 0,9%, SG 5% e Ringer lactato.
-farmacocinetica: Circulação lenta (cardiopata, idoso) atrasa o início.
-alertas: **Não seda nem analgesia: só com sedação adequada.** Paralisa a respiração — confirmar o frasco e rotular a seringa para não trocar com outra droga. Anafilaxia. Efeito profundo em miastenia, Lambert-Eaton, caquexia e câncer avançado. Uso prolongado na UTI: monitorar com estimulador de nervo; pode surgir tolerância.
-interacoes: Aminoglicosídeos, vancomicina, polimixina, magnésio, lítio, anestésicos locais, procainamida, quinidina e halogenados prolongam o bloqueio · carbamazepina ou fenitoína de uso crônico: bloqueio mais curto · não misturar com solução alcalina na mesma seringa ou via
-gestacao: Sem estudos adequados em gestantes.
+alertas: **Não seda nem analgesia: só com sedação adequada** (bula). **Paralisa a respiração:** confirmar o frasco e rotular a seringa para não trocar com outra droga (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-11
 ---
 
-**Fontes:** fda-rocuronio, fda-sugamadex, das-2025
+## Dose
+
+### Sequência rápida
+
+- **{peso:1.2:mg:0} EV** (DAS 2025); bula: 0,6–1,2 mg/kg, com boas condições de intubação em < 2 min (bula).
+- Ele ou a succinilcolina, se ela não for contraindicada (SCCM). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
+
+### Intubação eletiva
+
+- **0,6 mg/kg EV:** bloqueio em ~1 min e ~31 min de relaxamento (bula).
+
+### Manutenção
+
+- **0,1–0,2 mg/kg** quando o bloqueio começar a ceder (bula).
+- Infusão: começar com **10–12 mcg/kg/min** só depois de sinal de recuperação do bloqueio, ajustando pelo estimulador de nervo (bula).
+
+### Reversão
+
+- Sugamadex **16 mg/kg** cerca de 3 min depois de 1,2 mg/kg de rocurônio, quando é preciso reverter na hora (bula do sugamadex).
+- Sugamadex reverte o bloqueio, mas não desobstrui a via aérea (DAS 2025).
+
+### Pediatria
+
+- Intubação: 0,6 mg/kg; 0,45 mg/kg pode bastar conforme a técnica e a idade (bula).
+
+### Obeso
+
+- Calcular a dose pelo **peso real** (bula).
+
+### Apresentações e preparo
+
+- **10 mg/mL**: frasco de 5 mL = 50 mg (bula). {peso:0.12:mL:1} = 1,2 mg/kg.
+- **Geladeira (2–8 °C)**; fora dela, usar em até 60 dias (bula).
+- Compatível com SF 0,9%, SG 5% e Ringer lactato; **não misturar com solução alcalina** na mesma seringa ou via (bula).
+
+## Ajustes
+
+### Idoso
+
+- Início e duração um pouco maiores; **1,2 mg/kg durou em mediana 94 min** (bula). Mais risco de paralisia residual (bula).
+
+### Hepático
+
+- Excreção sobretudo hepática: usar com cautela; na hepatopatia, 0,6 mg/kg durou em mediana 60 min (bula).
+
+### Renal
+
+- Dose usual; a duração não aumentou, mas variou muito (22–90 min) (bula).
+
+### Gestação
+
+- Não recomendado para sequência rápida na cesárea (bula).
+
+## Segurança
+
+### Contraindicações
+
+- Alergia ao rocurônio ou a outro bloqueador neuromuscular (bula).
+
+### Alertas graves
+
+- Só com intubação, ventilação, oxigênio e antagonista à mão (bula).
+- **Anafilaxia**, inclusive fatal; cautela em quem já reagiu a outro bloqueador (bula).
+- **Paralisia residual:** extubar só com recuperação suficiente (bula).
+- **Efeito profundo** em miastenia gravis, Lambert-Eaton, caquexia, doença neuromuscular e câncer avançado; na miastenia, dose-teste pequena e estimulador de nervo (bula).
+- Circulação lenta (cardiopata, idoso) atrasa o início (bula).
+- Pode subir a resistência vascular pulmonar: cautela na hipertensão pulmonar e na valvopatia (bula).
+- Uso prolongado na UTI: monitorar com estimulador de nervo; pode surgir tolerância (bula).
+- Hipertermia maligna: conhecer sinais e tratamento antes de qualquer anestesia (bula).
+
+### Interações
+
+- **Prolongam o bloqueio:** aminoglicosídeos, vancomicina, polimixina, magnésio, lítio, anestésicos locais, procainamida, quinidina e halogenados (bula).
+- **Encurtam:** carbamazepina ou fenitoína de uso crônico (bula).
+
+## Sobre
+
+### Mecanismo
+
+- Bloqueador não despolarizante: compete com a acetilcolina no receptor nicotínico da placa motora (bula).
+
+### Farmacocinética
+
+- Não depende da colinesterase plasmática (bula).
+
+### Nomes comerciais
+
+- Esmeron; genéricos.
+
+**Fontes:** fda-rocuronio, fda-sugamadex, das-2025, sccm-sri-2023, ismp-alta-vigilancia

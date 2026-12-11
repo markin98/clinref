@@ -3,23 +3,99 @@ tipo_ficha: emergencia
 farmaco: Propofol
 classe: Hipnótico
 guias_relacionados: [paciente_critico, plantao]
-via_principal: EV em bolus ou infusão contínua
-inicio_acao: segundos
-duracao_efeito: minutos após suspender
-antidoto_ou_reversor: —
 classe_app: SB
 subclasse: Hipnótico (emulsão lipídica)
-marcas: Diprivan, genéricos
+marcas: Diprivan; genéricos
+alta_vigilancia: sim
 uso: Indução da anestesia e da intubação; sedação contínua do paciente intubado em ventilação mecânica.
-dose: Bula: indução 2–2,5 mg/kg (adulto < 65 anos, ASA I–II); idoso, debilitado ou ASA III–IV 1–1,5 mg/kg, titulando pela resposta. Sedação na UTI: iniciar 5 mcg/kg/min (0,3 mg/kg/h), subir 5–10 mcg/kg/min com pelo menos 5 min entre os ajustes; manutenção usual 5–50 mcg/kg/min (0,3–3 mg/kg/h); **não passar de 4 mg/kg/h** sem motivo forte. Sem bolus repetidos para sedar idoso ou ASA III–IV.
-apresentacoes: Propofol 1% = 10 mg/mL (frasco-ampola de 20 mL = 200 mg; há de 10, 50 e 100 mL). Agitar antes de usar; não usar se a emulsão separou. Frasco e equipo aberto: descartar em 12 h. Não infundir na mesma via que sangue ou plasma.
-farmacocinetica: Efeito em segundos e curto após suspender; no idoso a depuração é menor e o nível maior.
-alertas: **Hipotensão e depressão cardiovascular, que podem ser intensas:** responder com volume, vasopressor ou suspensão. Apneia na indução, às vezes por mais de 60 s. Sem efeito vagolítico: bradicardia e assistolia. **Síndrome da infusão do propofol** (acidose metabólica, hipercalemia, rabdomiólise, lipemia, IRA, ECG tipo Brugada, falência cardíaca), sobretudo acima de 5 mg/kg/h por mais de 48 h. Triglicérides: 1 mL tem 0,1 g de gordura (1,1 kcal) — descontar da nutrição. **Contraindicado em quem teve anafilaxia a ovo ou soja.** Técnica asséptica: a emulsão favorece crescimento bacteriano.
-interacoes: Opioide e benzodiazepínico: reduzem a dose e aprofundam a hipotensão · fentanil em criança: bradicardia grave
-gestacao: Décadas de uso, sobretudo na cesárea, sem risco de malformação identificado; pode deprimir o recém-nascido.
-desmame: A necessidade muda com o tempo: reavaliar a dose e reduzir a infusão quando possível.
+alertas: **Hipotensão e depressão cardiovascular, que podem ser intensas** — respondem a parar a infusão, volume ou vasopressor (bula). **Contraindicado em quem teve anafilaxia a ovo ou soja** (bula).
 status: revisado
-atualizado: 2026-12-08
+atualizado: 2026-12-11
 ---
 
-**Fontes:** fda-propofol
+## Dose
+
+### Indução da intubação (sequência rápida)
+
+- **Grave, idoso, debilitado ou ASA III–IV: {peso:1-1.5:mg:0} EV**, titulando pela resposta (bula).
+- Adulto < 65 anos, ASA I–II: {peso:2-2.5:mg:0} EV (bula).
+- Bolus rápido aumenta hipotensão, apneia e queda de saturação; opioide e benzodiazepínico antes reduzem a dose (bula).
+- Na intubação, a hipotensão pede dose cuidadosa; uma dose pode não manter a anestesia se a intubação demorar (DAS 2025).
+- Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
+
+### Sedação na UTI (intubado em ventilação mecânica)
+
+- **Começar a 5 mcg/kg/min (0,3 mg/kg/h)**, devagar, sem bolus; subir 5–10 mcg/kg/min com **pelo menos 5 min entre os ajustes** (bula).
+- Manutenção usual: **5–50 mcg/kg/min (0,3–3 mg/kg/h)** (bula).
+- **Não passar de 4 mg/kg/h** sem que o benefício supere o risco (bula).
+- Reavaliar o nível de sedação todo dia (bula).
+
+### Sedação para procedimento (adulto)
+
+- Início: 100–150 mcg/kg/min por 3–5 min, ou injeção lenta; manutenção usual 25–75 mcg/kg/min, preferindo infusão a bolus (bula).
+- No idoso, debilitado ou ASA III–IV: **sem bolus rápido** (bula).
+
+### Pediatria
+
+- Indução a partir de 3 anos e manutenção da anestesia a partir de 2 meses (bula).
+- **Não indicado para sedação na UTI pediátrica:** mortalidade de 9% contra 4% com outros sedativos num estudo (bula).
+
+### Apresentações e preparo
+
+- **Propofol 1% = 10 mg/mL**: frascos de 10, 20, 50 e 100 mL (200 mg = 20 mL) (bula). {peso:0.1-0.15:mL:1} = 1–1,5 mg/kg.
+- Agitar antes de usar; não usar se a emulsão separou (bula).
+- Técnica asséptica; começar logo e **terminar em até 12 h depois de aberto**, descartando frasco, equipo e sobra (bula).
+- Não passar no mesmo cateter com sangue ou plasma (bula).
+
+## Ajustes
+
+### Idoso
+
+- Depuração menor e nível maior: dose de indução menor, infusão mais lenta, **sem bolus rápido** (bula).
+
+### Gestação
+
+- Décadas de uso, sobretudo na cesárea, sem risco de malformação identificado; pode deprimir o recém-nascido (bula).
+
+### Lactação
+
+- Passa para o leite, sem efeito adverso descrito no lactente (bula).
+
+## Segurança
+
+### Contraindicações
+
+- Alergia ao propofol ou a componentes (bula).
+- **Anafilaxia a ovo ou soja**, ou a derivados (bula).
+
+### Alertas graves
+
+- **Hipotensão e depressão cardiovascular**, que podem ser intensas (bula).
+- **Apneia na indução:** com 2–2,5 mg/kg, durou 30–60 s em 24% e mais de 60 s em 12% (bula).
+- **Sem efeito vagolítico:** bradicardia, assistolia e raramente parada; criança com fentanil é mais suscetível (bula).
+- **Síndrome da infusão do propofol** — acidose metabólica grave, hipercalemia, lipemia, rabdomiólise, hepatomegalia, IRA, ECG tipo Brugada, falência cardíaca —, sobretudo acima de **5 mg/kg/h por mais de 48 h**, com sepse, lesão neurológica grave, vasopressor ou corticoide (bula).
+- **Triglicérides:** 1 mL tem ~0,1 g de gordura (1,1 kcal) — descontar da nutrição e acompanhar quem tem risco (bula).
+- Contaminação: a emulsão favorece crescimento de microrganismos (bula).
+- Convulsão ao despertar no epiléptico (bula).
+
+### Monitorização
+
+- Pressão, saturação e respiração contínuas; triglicérides no uso prolongado (bula).
+- Infusão por mais de 5 dias: pausar para repor zinco (perda urinária de ~2,5–3 mg/dia) (bula).
+
+### Interações
+
+- Opioide e benzodiazepínico: reduzem a dose e aprofundam a hipotensão (bula).
+- Fentanil na criança: bradicardia grave (bula).
+
+## Sobre
+
+### Farmacocinética
+
+- Efeito em segundos e curto depois de parar; no idoso, volume de distribuição e depuração menores (bula).
+
+### Nomes comerciais
+
+- Diprivan; genéricos.
+
+**Fontes:** fda-propofol, das-2025, ismp-alta-vigilancia
