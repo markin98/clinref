@@ -13,10 +13,17 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
 | aha-acls | American Heart Association — 2025 Guidelines for CPR and ECC, Part 9: Adult Advanced Life Support, Circulation 2025;152:S538–S577 | 2025 | vigente | https://doi.org/10.1161/CIR.0000000000001376 |
+| rcuk-als-2025 | Resuscitation Council UK — 2025 Adult Advanced Life Support Guidelines (acesso IO, trombolítico no TEP, desfibrilação sequencial dupla) | 2025 | vigente | https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines |
 | atls | American College of Surgeons — ATLS: Advanced Trauma Life Support | vigente | vigente | https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/ |
 | crash-2-3 | CRASH-2 e CRASH-3 — ácido tranexâmico no trauma | — | vigente | — |
 | sbc-rcp | Sociedade Brasileira de Cardiologia — Diretriz de Ressuscitação Cardiopulmonar e Cuidados de Emergência | vigente | vigente | — |
-| via-aerea-dificil | Difficult Airway Society — algoritmos de via aérea difícil/não intubável; literatura de 7 P's, LEMON, SOAP-ME | vigente | vigente | — |
+| das-2025 | Difficult Airway Society — 2025 guidelines for management of unanticipated difficult tracheal intubation in adults, Br J Anaesth 2026;136:283–307 (planos A–D, 3 + 1 tentativas, rocurônio 1,2 e succinilcolina 1,5 mg/kg, cricotireoidostomia com bisturi) | 2025 | vigente | https://doi.org/10.1016/j.bja.2025.10.006 |
+| das-uti-2018 | Higgs et al. (DAS, ICS, FICM, RCoA) — Guidelines for the management of tracheal intubation in critically ill adults, Br J Anaesth 2018;120:323–352 (MACOCHA, oxigênio nasal, hemodinâmica, cuidados com o tubo) | 2018 | vigente | https://doi.org/10.1016/j.bja.2017.10.021 |
+| sccm-sri-2023 | Society of Critical Care Medicine — Clinical Practice Guidelines for Rapid Sequence Intubation in the Critically Ill Adult Patient, Crit Care Med 2023;51:1411–1430 | 2023 | vigente | https://doi.org/10.1097/CCM.0000000000006000 |
+| preoxi-2024 | Gibbs et al. — Noninvasive Ventilation for Preoxygenation during Emergency Intubation (PREOXI), N Engl J Med 2024;390:2165–2177 | 2024 | vigente | https://doi.org/10.1056/NEJMoa2313680 |
+| device-2023 | Prekker et al. — Video versus Direct Laryngoscopy for Tracheal Intubation of Critically Ill Adults (DEVICE), N Engl J Med 2023;389:418–429 | 2023 | vigente | https://doi.org/10.1056/NEJMoa2301601 |
+| prepare-2-2022 | Russell et al. — Effect of Fluid Bolus Administration on Cardiovascular Collapse Among Critically Ill Patients Undergoing Tracheal Intubation (PREPARE II), JAMA 2022;328:270–279 | 2022 | vigente | https://doi.org/10.1001/jama.2022.9792 |
+| rsi-cetamina-etomidato-2026 | Casey et al. — Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults (RSI), N Engl J Med 2026;394:1608–1620 | 2026 | vigente | https://doi.org/10.1056/NEJMoa2511420 |
 | glasgow | Teasdale e Jennett — Assessment of coma and impaired consciousness (Escala de coma de Glasgow), Lancet | 1974 | vigente | https://doi.org/10.1016/S0140-6736(74)91639-0 |
 
 ## Choque e sepse
@@ -181,6 +188,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-cetamina | Ketamine hydrochloride injection (Amneal) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64a483f2-eb08-4993-84ce-9d8ddc757f2c |
 | cristalia-ketamin | Ketamin (cloridrato de escetamina) 50 mg/mL — bula para o profissional de saúde, Cristália | consultada em 2026 | vigente | https://cristalia.com.br/produto/341/bula-profissional |
 | fda-propofol | Diprivan (propofol) injectable emulsion (Fresenius Kabi) — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e3105799-a4b6-f3f4-e6e2-b2b29bbdb538 |
+| fda-midazolam | Midazolam injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1abda8b8-48a8-4995-af86-39220d1aa240 |
 | fda-fentanil | Fentanyl citrate injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bfa8018a-4cbc-434b-e09e-782872b0340a |
 | fda-morfina | Morphine sulfate injection (Hospira) — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809 |
 | fda-rocuronio | Rocuronium bromide injection (Hospira) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c |
