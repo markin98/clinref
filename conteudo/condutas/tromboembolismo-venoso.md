@@ -46,23 +46,30 @@ Calcule o [Wells para TVP](#ferramenta-wells-tvp) (2 níveis).
 
 ### 4. Tratamento, seguimento e alta
 
-| Situação | Esquema | Duração |
-|---|---|---|
-| **Maioria** | **[Apixabana](#farmaco-apixabana) 10 mg VO 12/12 h por 7 dias, depois 5 mg 12/12 h** — ou **[rivaroxabana](#farmaco-rivaroxabana) 15 mg VO 12/12 h por 21 dias, depois 20 mg 1×/dia**, com comida | **≥ 3 meses**, então rever |
-| Apixabana e rivaroxabana não servem | **[Enoxaparina](#farmaco-enoxaparina) {peso:1:mg:0} SC 12/12 h** (ou {peso:1.5:mg:0} 1×/dia) por ≥ 5 dias, depois **[dabigatrana](#farmaco-dabigatrana) 150 mg VO 12/12 h** (só com ClCr > 30) ou edoxabana — ou enoxaparina junto com **[varfarina](#farmaco-varfarina) 2–5 mg VO 1×/dia** por ≥ 5 dias e até INR ≥ 2 em 2 medidas, depois só varfarina (INR 2–3) | ≥ 3 meses |
-| **TEP com instabilidade hemodinâmica** | **[Heparina não fracionada](#farmaco-heparina): bolus {peso:80:UI:0} EV, depois {peso:18:UI/h:0}** ({peso:0.18:mL/h:1} da solução de 100 UI/mL: 25.000 UI em 250 mL de SF 0,9%), TTPa a cada ~4 h e ajuste pelo nomograma da ficha; e considerar **trombólise sistêmica** | ≥ 3 meses no total |
-| ClCr 15–50 mL/min | Apixabana ou rivaroxabana nas doses da linha "Maioria" — ou enoxaparina seguida de edoxabana (ou de dabigatrana se ClCr ≥ 30) — ou heparina com varfarina | ≥ 3 meses |
-| ClCr < 15 mL/min | Heparina não fracionada (dose da linha "TEP com instabilidade hemodinâmica") ou enoxaparina **{peso:1:mg:0} SC 1×/dia**, com ou sem varfarina | ≥ 3 meses |
-| Câncer ativo | Considerar apixabana ou rivaroxabana (doses da linha "Maioria"); se não servir, enoxaparina (com ou sem varfarina). Escolher pelo tumor, interações e risco de sangramento | **3–6 meses**, então rever |
-| Síndrome antifosfolípide triplo-positiva | Enoxaparina junto com varfarina até INR ≥ 2 em 2 medidas (≥ 5 dias), depois só varfarina | ≥ 3 meses |
-| Peso < 50 kg ou > 120 kg | Qualquer esquema acima, com monitoração regular do nível terapêutico | ≥ 3 meses |
+| Fármaco | Dose | Quando usar | Duração e cuidados |
+|---|---|---|---|
+| **[Apixabana](#farmaco-apixabana)** — 1ª escolha | **10 mg VO 12/12 h por 7 dias, depois 5 mg 12/12 h** | Maioria; também com ClCr 15–50 e câncer ativo | ≥ 3 meses (3–6 com câncer). Continuando após ≥ 6 meses: 2,5 mg 12/12 h. Pode ser triturada (sonda) |
+| **[Rivaroxabana](#farmaco-rivaroxabana)** — 1ª escolha | **15 mg VO 12/12 h por 21 dias, depois 20 mg 1×/dia**, com comida | Maioria; também com ClCr 15–50 e câncer ativo | ≥ 3 meses (3–6 com câncer). Continuando após ≥ 6 meses: 10 mg 1×/dia. Evitar com ClCr < 15 |
+| **[Heparina não fracionada](#farmaco-heparina)** | **Bolus {peso:80:UI:0} EV, depois {peso:18:UI/h:0}** — {peso:0.18:mL/h:1} da solução de 100 UI/mL (25.000 UI em 250 mL de SF 0,9%) | **TEP com instabilidade hemodinâmica** (e considerar trombólise); ClCr < 15; com varfarina se ClCr 15–50 ou risco alto de sangramento | TTPa a cada ~4 h no início; ajustar pelo nomograma da ficha |
+| **[Enoxaparina](#farmaco-enoxaparina)** | **{peso:1:mg:0} SC 12/12 h** ou {peso:1.5:mg:0} SC 1×/dia. ClCr < 30: {peso:1:mg:0} SC 1×/dia | Apixabana e rivaroxabana não servem: ≥ 5 dias antes de dabigatrana ou edoxabana, ou junto com varfarina; ClCr < 15; câncer ativo; SAF triplo-positiva (com varfarina) | A idade não muda a dose na TVP/TEP (0,75 mg/kg em ≥ 75 anos é do IAM com supra) |
+| **[Dabigatrana](#farmaco-dabigatrana)** | **150 mg VO 12/12 h**, depois de 5–10 dias de anticoagulante parenteral | Apixabana e rivaroxabana não servem, com ClCr ≥ 30 | ≥ 3 meses. Engolir a cápsula inteira |
+| **[Varfarina](#farmaco-varfarina)** | **2–5 mg VO 1×/dia** para começar; alvo INR 2–3 | Com enoxaparina ou heparina quando apixabana e rivaroxabana não servem; SAF triplo-positiva; ClCr < 50 | Junto com a heparina por ≥ 5 dias e até INR ≥ 2 em 2 medidas; então só varfarina |
 
-> [!aviso] **TEP estável, mesmo com disfunção do VD: não trombolisar.** Não usar heparina não fracionada com varfarina como rotina: só com insuficiência renal ou risco alto de sangramento.
+> [!aviso] **TEP estável, mesmo com disfunção do VD: não trombolisar.** Heparina não fracionada com varfarina não é rotina. Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico.
 
-- **Em 3 meses (3–6 com câncer), rever:** provocado com fator resolvido → considerar parar; não provocado → considerar continuar se o risco de sangramento for baixo ([HAS-BLED](#ferramenta-has-bled) ≥ 4 não modificável: discutir parar). Continuando após ≥ 6 meses: apixabana 2,5 mg 12/12 h ou rivaroxabana 10 mg 1×/dia. Recusou continuar: considerar AAS 75 ou 150 mg/dia.
-- **Alta:** TEP de baixo risco pode tratar em casa (ferramenta validada de estratificação + seguimento combinado). Orientar por escrito uso, duração e sinais de alerta; cartão de anticoagulado. Heparinas são de origem animal; apixabana e rivaroxabana têm lactose.
-- **Não usar:** meia elástica para prevenir síndrome pós-trombótica ou recorrência; filtro de veia cava, salvo anticoagulação contraindicada (retirar depois) ou TEP apesar de anticoagulação adequada.
-- Enoxaparina: com ClCr < 30, {peso:1:mg:0} SC 1×/dia; a idade não muda a dose na TVP/TEP. Profilaxia (não é tratamento): 40 mg SC 1×/dia, fixa (30 mg com ClCr < 30), ou heparina 5.000 UI SC 8–12/12 h.
+**Seguimento (em 3 meses; 3–6 com câncer):**
+
+- Provocado, fator resolvido: considerar parar.
+- Não provocado com risco baixo de sangramento: considerar continuar; [HAS-BLED](#ferramenta-has-bled) ≥ 4 não modificável: discutir parar.
+- Recusou continuar: considerar AAS 75 ou 150 mg/dia.
+
+**Alta:**
+
+- TEP de baixo risco pode tratar em casa (ferramenta validada de estratificação e seguimento combinado).
+- Orientar por escrito uso, duração e sinais de alerta; cartão de anticoagulado. Heparinas são de origem animal; apixabana e rivaroxabana têm lactose.
+- **Não usar** meia elástica para prevenir recorrência ou síndrome pós-trombótica. Filtro de veia cava só se a anticoagulação for contraindicada (retirar depois) ou com TEP apesar de anticoagulação adequada.
+
+Profilaxia de TEV (não é tratamento): enoxaparina **40 mg SC 1×/dia, dose fixa** (30 mg com ClCr < 30) ou heparina 5.000 UI SC a cada 8–12 h.
 
 ## Definição
 
