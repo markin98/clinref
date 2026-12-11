@@ -13,6 +13,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
 | aha-acls | American Heart Association — 2025 Guidelines for CPR and ECC, Part 9: Adult Advanced Life Support, Circulation 2025;152:S538–S577 | 2025 | vigente | https://doi.org/10.1161/CIR.0000000000001376 |
+| rcuk-als-2025 | Resuscitation Council UK — 2025 Adult Advanced Life Support Guidelines (acesso IO, trombolítico no TEP, desfibrilação sequencial dupla) | 2025 | vigente | https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines |
 | atls | American College of Surgeons — ATLS: Advanced Trauma Life Support | vigente | vigente | https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/ |
 | crash-2-3 | CRASH-2 e CRASH-3 — ácido tranexâmico no trauma | — | vigente | — |
 | sbc-rcp | Sociedade Brasileira de Cardiologia — Diretriz de Ressuscitação Cardiopulmonar e Cuidados de Emergência | vigente | vigente | — |
