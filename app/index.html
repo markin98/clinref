@@ -167,6 +167,12 @@ details.ar[open] summary .cv{transform:rotate(180deg)}
 details.ar .rows{padding:0 0 10px 38px}
 details.ar .row{border-left:3px solid var(--cat-s);padding-left:8px}
 details.ar .row:hover{border-left-color:var(--cat)}
+.tag.sel{background:var(--ink);color:var(--bg)}
+.abas{position:sticky;top:calc(env(safe-area-inset-top) + 66px);z-index:4;display:grid;gap:4px;margin:16px 0 4px;padding:4px;border-radius:16px;background:var(--card2);box-shadow:0 0 0 6px var(--bg)}
+.abas button{min-height:44px;border:0;border-radius:12px;background:transparent;color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:4px}
+.abas button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.aba>h3:first-child{margin-top:16px}
+.divisa{margin:26px 2px 6px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mut)}
 .tag{font-size:13px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--card2);color:var(--mut);white-space:nowrap}
 .row.off{color:var(--mut)}
 </style>
@@ -517,10 +523,12 @@ function blocks(b){return b.map(x=>{
  if(x.t==='tbl'&&x.h.length<=3&&x.r.every(r=>r.every(c=>c.length<=42)))return`<div class="mt"><table><thead><tr>${x.h.map(h=>`<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${x.r.map(r=>`<tr>${r.map((c,i)=>i?`<td>${md(c)}</td>`:`<th scope="row">${md(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
  if(x.t==='tbl')return x.r.map(r=>`<div class="tc"><div class="k">${md(r[0])}</div><dl>${r.slice(1).map((c,i)=>`<dt>${esc(x.h[i+1])}</dt><dd>${md(c)}</dd>`).join('')}</dl></div>`).join('');
  return''}).join('')}
+const ABORDAGEM=['Definição','Fisiopatologia','Quadro clínico','Diagnóstico','Diagnóstico diferencial','Complicações e prognóstico'];
 function condutaBlocks(b){
  const before=[],sections=[];let current=null;
  for(const x of b){if(x.t==='h'){current={title:x.x,blocks:[]};sections.push(current)}else if(current)current.blocks.push(x);else before.push(x)}
- return blocks(before)+sections.map((s,i)=>`<details class="conduta-section"${i===0?' open':''}><summary><h2>${md(s.title)}</h2><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(s.blocks)}</div></details>`).join('')
+ const ab=sections.findIndex(s=>ABORDAGEM.includes(s.title));
+ return blocks(before)+sections.map((s,i)=>`${i===ab?'<p class="divisa">Abordagem completa</p>':''}<details class="conduta-section"${i===0?' open':''}><summary><h2>${md(s.title)}</h2><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(s.blocks)}</div></details>`).join('')
 }
 function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,tone:paletteForArea(t.a),html:`<div class="tema-head"><div class="meta"><span class="tag">${esc(areaName(t.a))}</span></div>${temPeso?pesoCampo():''}</div>${condutaBlocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
 /* ---------- REFERÊNCIAS (registro central: referencias/fontes.md) ---------- */
@@ -534,7 +542,12 @@ function referencias(){const G={};Object.entries(R).forEach(([k,r])=>(G[r.g]=G[r
  return{title:'Referências',html:`<p>Todas as fontes do app: cada uma leva ao link original e às condutas e fichas que a citam.</p>${Object.entries(G).map(([g,l])=>`<h2>${esc(g)}</h2><div class="rows">${l.map(([k,r])=>row('referencia-'+k,{t:r.n,s:(r.c.length?r.c.length+(r.c.length>1?' citações':' citação'):'Sem citação ainda')+(r.u?'':' · sem link'),ic:I.book})).join('')}</div>`).join('')}`}}
 function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
  const r=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:'';
- return{title:x.n,html:`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span></div><p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:15px">${esc(x.b)}</p><h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}${fontes(x.f,x.src,x.up)}`}}
+ const sel=(x.sel||[]).map(([n,v])=>`<span class="tag sel">${esc(n)}${v?': '+esc(v):''}</span>`).join('');
+ const em=(x.em||[]).length?`<h3>Usado nas condutas</h3><div class="rows">${x.em.map(k=>row('tema-'+k,{t:T[k].t,s:areaName(T[k].a),ic:I.list},'',paletteForArea(T[k].a))).join('')}</div>`:'';
+ const head=`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span>${sel}</div><p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:15px">${esc(x.b)}</p>`;
+ if(x.abas){const n=x.abas.length;
+  return{title:x.n,html:`${head}<div class="cl warn">${md(x.al)}</div><div class="abas" role="tablist" aria-label="Seções da ficha" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${x.abas.map((a,i)=>`<button type="button" role="tab" id="ab-${i}" aria-controls="ap-${i}" aria-selected="${i===0}" data-aba="${i}">${esc(a.t)}</button>`).join('')}</div>${x.abas.map((a,i)=>`<section class="aba" role="tabpanel" id="ap-${i}" aria-labelledby="ab-${i}"${i?' hidden':''}>${blocks(a.b)}${i===0?em:''}</section>`).join('')}${fontes(x.f,x.src,x.up)}`}}
+ return{title:x.n,html:`${head}<h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${em}${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}${fontes(x.f,x.src,x.up)}`}}
 
 /* Escalas do paciente crítico: itens, pontos e cortes idênticos ao guia anterior (seção escalas).
    Mudou um ponto ou um corte? testes/ferramentas.js tem que mudar junto.
@@ -839,8 +852,11 @@ function route(){
 }
 $('back').addEventListener('click',()=>{history.length>1?history.back():location.hash=last});
 $('fav').addEventListener('click',()=>{const h=location.hash.slice(1);favs=favs.includes(h)?favs.filter(x=>x!==h):[h,...favs];LS.set('favs',favs);route()});
-document.addEventListener('click',e=>{const g=e.target.closest('[data-go=busca]');if(g){e.preventDefault();openS()}
+document.addEventListener('click',e=>{const ab=e.target.closest('[data-aba]');if(ab){const d=ab.closest('.doc')||document;d.querySelectorAll('[data-aba]').forEach(b=>b.setAttribute('aria-selected',b===ab));d.querySelectorAll('.aba').forEach((p,i)=>p.hidden=String(i)!==ab.dataset.aba);return}
+ const g=e.target.closest('[data-go=busca]');if(g){e.preventDefault();openS()}
  const c=e.target.closest('#fchips button');if(c){fcls=c.dataset.k;farmacos()}});
+document.addEventListener('keydown',e=>{const ab=e.target.closest('[data-aba]');if(!ab||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+ const bs=[...ab.parentElement.querySelectorAll('[data-aba]')],i=bs.indexOf(ab),n=bs.length,k={ArrowLeft:(i+n-1)%n,ArrowRight:(i+1)%n,Home:0,End:n-1}[e.key];e.preventDefault();bs[k].focus();bs[k].click()});
 $('fq').addEventListener('input',farmacos);
 
 /* ---------- BUSCA ---------- */

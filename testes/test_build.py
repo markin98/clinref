@@ -143,3 +143,66 @@ class Ferramentas(unittest.TestCase):
         self.assertEqual(set(build.FERRAMENTAS), no_app)
         for x in no_app:
             self.assertRegex(app, rf"\n'?{x}'?:", f'TOOLS lista {x}, mas TOOL não tem a ferramenta')
+
+
+FICHA = """---
+farmaco: Teste
+classe_app: AT
+subclasse: Teste
+uso: Para teste.
+alertas: Nenhum.
+sus: RENAME
+alta_vigilancia: sim
+---
+
+## Dose
+
+### Indicação
+
+- 1 mg (bula).
+
+## Segurança
+
+### Contraindicações
+
+- Alergia (bula).
+"""
+
+
+class FichaCompleta(Build):
+    def ficha(self, texto):
+        (self.tmp / 'farmacos/teste-abas.md').write_text(texto, encoding='utf-8')
+
+    def dados(self):
+        import json
+        js = (self.tmp / 'app/dados.js').read_text(encoding='utf-8')
+        return json.loads(js[js.index('window.CR=') + 10:js.rindex(';')])
+
+    def test_abas_selos_e_usado_nas_condutas(self):
+        self.ficha(FICHA)
+        self.conduta(EXEMPLO + '\nVer [Teste](#farmaco-teste-abas).\n')
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 0, saida)
+        d = next(x for x in self.dados()['D'] if x['id'] == 'teste-abas')
+        self.assertEqual([a['t'] for a in d['abas']], ['Dose', 'Segurança'])
+        self.assertEqual(d['sel'], [['SUS', 'RENAME'], ['Alta vigilância', '']])
+        self.assertEqual(d['em'], ['peso-teste'])
+        self.assertNotIn('est', d)
+
+    def test_ficha_completa_dispensa_dose_no_cabecalho(self):
+        self.ficha(FICHA)
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 0, saida)
+
+    def test_aba_que_nao_existe_para_o_build(self):
+        self.ficha(FICHA.replace('## Segurança', '## Cuidados'))
+        codigo, saida = self.build()
+        self.assertNotEqual(codigo, 0)
+        self.assertIn('aba "Cuidados" não existe', saida)
+
+    def test_abas_fora_de_ordem_param_o_build(self):
+        a, b = FICHA.split('## Segurança')
+        self.ficha(a.replace('## Dose', '## Segurança' + b.rstrip('\n') + '\n\n## Dose', 1))
+        codigo, saida = self.build()
+        self.assertNotEqual(codigo, 0)
+        self.assertIn('abas fora de ordem', saida)

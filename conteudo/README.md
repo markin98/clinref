@@ -26,6 +26,22 @@ atualizado: 2026-12-07
 ---
 ```
 
+### Organização da conduta
+
+Primeiro o que se faz no plantão, depois a abordagem completa. Títulos `##` viram blocos recolhíveis (o
+primeiro abre sozinho):
+
+1. Uma linha de abertura: "Use diante de…".
+2. `## Conduta` — passos numerados como `###` (ex.: `### 1. Suspeita — escolher o exame`,
+   `### 2. Tratamento`, `### 3. Duração`, `### 4. Alta e orientações`). Tratamento por situação em
+   tabela (situação → escolha), fármacos sempre com link para a ficha e dose por peso com `{peso:…}`.
+3. Abordagem completa, cada uma como `##` e nesta ordem, só as que tiverem fonte: `## Definição`,
+   `## Fisiopatologia`, `## Quadro clínico`, `## Diagnóstico`, `## Diagnóstico diferencial`,
+   `## Complicações e prognóstico`. O app põe o separador "Abordagem completa" antes da primeira.
+4. `## Em outras condutas` — links relacionados.
+
+Exemplo: `condutas/tromboembolismo-venoso.md`.
+
 ### O que dá para usar no texto
 
 | Escreva | Vira no app |

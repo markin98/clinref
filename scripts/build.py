@@ -175,6 +175,28 @@ def condutas(R):
 USO = [('uso', 'u'), ('dose', 'd'), ('apresentacoes', 'a'), ('farmacocinetica', 'p'), ('alertas', 'al'),
        ('interacoes', 'ix'), ('gestacao', 'g'), ('desmame', 'w')]
 
+# Ficha completa (farmacos/README.md, "Ficha completa"): o corpo tem as abas como títulos `##`, nesta
+# ordem; cada seção é um `###`. Sem `## Dose` no corpo, a ficha segue no formato antigo (campos do
+# front matter + Aprofundar).
+ABAS = ('Dose', 'Ajustes', 'Segurança', 'Sobre')
+# Selos do cabeçalho: campo do front matter → rótulo. O valor diz o que mostrar ("sim" mostra só o rótulo).
+SELOS = (('sus', 'SUS'), ('farmacia_popular', 'Farmácia Popular'), ('alta_vigilancia', 'Alta vigilância'),
+         ('receituario', 'Receita'))
+
+def abas(corpo, arq):
+    bs, out = blocos(corpo, arq), []
+    for b in bs:
+        if b['t'] == 'h':
+            if b['x'] not in ABAS: ERROS.append(f'{arq}: aba "{b["x"]}" não existe — use {", ".join(ABAS)}')
+            out.append({'t': b['x'], 'b': []})
+        elif not out: ERROS.append(f'{arq}: texto antes da primeira aba (## Dose)')
+        else: out[-1]['b'].append(b)
+    nomes = [x['t'] for x in out]
+    if nomes != [a for a in ABAS if a in nomes]: ERROS.append(f'{arq}: abas fora de ordem — {", ".join(ABAS)}')
+    for x in out:
+        if not x['b']: ERROS.append(f'{arq}: aba "{x["t"]}" vazia — tire o título ou preencha')
+    return out
+
 def farmacos(R):
     D = []
     for f in sorted((RAIZ / 'farmacos').glob('*.md')):
@@ -186,13 +208,18 @@ def farmacos(R):
         m = re.search(r'^\*\*Fontes:\*\*[ \t]*(.*)$', corpo, re.M)
         chaves, livre = citar(m.group(1), f'farmacos/{f.name}', R) if m else ([], '')
         if m: corpo = corpo[:m.start()] + corpo[m.end():]
-        for k in ('farmaco', 'classe_app', 'subclasse', 'uso', 'dose', 'alertas'):
+        completa = re.search(r'^## Dose\s*$', corpo, re.M) is not None
+        for k in ('farmaco', 'classe_app', 'subclasse', 'uso', 'alertas') + (() if completa else ('dose',)):
             if not meta.get(k): ERROS.append(f'farmacos/{f.name}: falta "{k}" (camada de uso)')
         d = {'id': f.stem, 'n': meta.get('farmaco', f.stem), 'k': meta.get('classe_app', ''), 's': meta.get('subclasse', ''),
              'b': meta.get('marcas', ''), 'st': meta.get('status', ''), 'up': meta.get('atualizado', ''), 'f': chaves, 'src': livre}
         for k, v in USO: d[v] = meta.get(k, '')
-        est = blocos(corpo, f.name) if corpo.strip() else []
-        if est: d['est'] = est
+        selos = [[r, '' if meta[k].strip().lower() == 'sim' else meta[k].strip()] for k, r in SELOS if meta.get(k, '').strip()]
+        if selos: d['sel'] = selos
+        if completa: d['abas'] = abas(corpo, f'farmacos/{f.name}')
+        else:
+            est = blocos(corpo, f.name) if corpo.strip() else []
+            if est: d['est'] = est
         D.append(d)
     return D
 
@@ -222,7 +249,12 @@ def main():
             if b['t'] == 'go' and b['to'] not in alvos: ERROS.append(f'{onde}: link para #{b["to"]} não existe')
     alvos |= {'referencia-' + k for k in R} | {'referencias'}
     for k, t in T.items(): links(t['b'], f'condutas/{k}.md')
-    for d in D: links(d.get('est', []), f'farmacos/{d["id"]}.md')
+    for d in D: links(d.get('est', []) + [b for a in d.get('abas', []) for b in a['b']], f'farmacos/{d["id"]}.md')
+    # "Usado nas condutas": quem liga para a ficha, na ordem do app (área, ordem)
+    for d in D:
+        alvo = f'](#farmaco-{d["id"]})'
+        d['em'] = [k for k, t in sorted(T.items(), key=lambda kt: (kt[1]['a'], kt[1]['o'], kt[1]['t']))
+                   if alvo in json.dumps(t['b'], ensure_ascii=False)]
     if ERROS:
         print('Build falhou:\n- ' + '\n- '.join(ERROS)); sys.exit(1)
     js = '/* Gerado por scripts/build.py — não editar à mão. Edite conteudo/ e farmacos/. */\nwindow.CR=' + \
