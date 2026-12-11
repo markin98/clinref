@@ -2,111 +2,99 @@
 titulo: Intubação em sequência rápida
 area: emerg
 ordem: 4
-tags: IOT intubação orotraqueal via aérea difícil 7 P LEMON SOAP-ME Cormack capnografia
-fontes: Literatura de via aérea difícil e sequência rápida de intubação (7 P's, LEMON, SOAP-ME) · Difficult Airway Society — algoritmos de via aérea não intubável · fda-rocuronio · fda-succinilcolina
-status: migrado
-atualizado: 2026-12-08
+tags: IOT · intubação orotraqueal · sequência rápida · via aérea difícil · MACOCHA · pré-oxigenação · videolaringoscópio · bougie · capnografia · etomidato · cetamina · rocurônio · succinilcolina · cricotireoidostomia
+fontes: das-2025, das-uti-2018, sccm-sri-2023, preoxi-2024, device-2023, prepare-2-2022, rsi-cetamina-etomidato-2026, fda-etomidato, fda-cetamina, fda-propofol, fda-midazolam, fda-fentanil, fda-rocuronio, fda-succinilcolina, fda-sugamadex
+status: revisado
+atualizado: 2026-12-10
 ---
 
-## Quando intubar
+Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigenar o tempo todo, induzir e paralisar juntos e acertar na 1ª tentativa.
 
-- Falência de via aérea: incapacidade de proteger a via aérea, [Glasgow](#ferramenta-glasgow) ≤ 8.
-- Falência ventilatória: insuficiência respiratória hipercápnica refratária, fadiga muscular.
-- Falência de oxigenação: hipoxemia refratária a O₂/VNI.
-- Instabilidade prevista: choque grave, transporte instável, procedimento.
-- Neurológica: TCE grave, estado de mal epiléptico refratário, AVC com rebaixamento.
+## Conduta
 
-## Os 7 P da sequência rápida
+### 1. Avaliar e planejar
 
-1. **Preparação:** material, drogas, plano A/B/C (SOAP-ME abaixo).
-2. **Pré-oxigenação:** O₂ a 100% por 3 min.
-3. **Pré-tratamento:** otimizar hemodinâmica e PIC; noradrenalina pronta se PA limítrofe.
-4. **Paralisia + indução**, quase simultâneas: indutor + bloqueador (doses abaixo).
-5. **Posicionamento:** posição olfativa (*sniffing*) ou rampa.
-6. **Prova:** laringoscopia e intubação.
-7. **Pós-intubação:** confirmação, fixação e [sedoanalgesia](#tema-sedoanalgesia-pos-iot).
+- Avaliar a via aérea antes da indução, incluindo a fisiologia: hipoxemia e instabilidade tornam difícil uma via aérea anatomicamente normal (DAS 2025).
 
-## Preparação — SOAP-ME
+| MACOCHA | Pontos |
+|---|---|
+| Mallampati III ou IV | 5 |
+| Apneia obstrutiva do sono | 2 |
+| Mobilidade cervical reduzida | 1 |
+| Abertura da boca < 3 cm | 1 |
+| Coma | 1 |
+| Hipoxemia grave (SpO₂ < 80%) | 1 |
+| Operador não anestesista | 1 |
 
-- **S** — sucção testada e à mão.
-- **O** — oxigênio: fonte, bolsa-válvula-máscara (BVM), máscara não reinalante.
-- **A** — via aérea: tubo orotraqueal (TOT) do número adequado, mais um acima e um abaixo; laringoscópio testado, fio-guia, dispositivo supraglótico de resgate, videolaringoscópio.
-- **P** — posição do paciente.
-- **M** — monitorização: SpO₂, PA, ECG, capnografia.
-- **E** — equipamento e drogas: indução, bloqueio e vasopressor à beira-leito.
+- **MACOCHA ≥ 3: intubação difícil prevista** — único escore validado no paciente crítico; considerar o videolaringoscópio desde o início (DAS UTI).
+- Ventilação sob máscara difícil é mais provável com dificuldade prévia, apneia do sono, radioterapia, IMC alto, pescoço largo, Mallampati 3–4 e sexo masculino (DAS 2025).
+- **Dizer o plano A–D à equipe antes de começar:** A tubo; B dispositivo supraglótico de 2ª geração; C máscara facial; D cricotireoidostomia (DAS 2025). Definir antes quem faz a 2ª tentativa e a via cirúrgica; usar checklist (DAS UTI).
+- Dificuldade prevista em A, B, C ou D: considerar intubação acordado, com quem tenha experiência (DAS 2025; DAS UTI).
+- Localizar a membrana cricotireóidea antes da indução: palpação ou, mais preciso, ultrassom (DAS UTI).
+- À mão e testados: aspirador ligado; **capnografia de onda** e som do oxímetro ligados antes da indução; videolaringoscópio; bougie ou fio-guia; supraglótico de 2ª geração; bisturi lâmina 10, bougie e tubo 6,0 (DAS 2025). Acesso venoso ou IO seguro (DAS UTI).
 
-> [!aviso] Defina o plano de via aérea difícil **antes** de começar, com a cricotireoidostomia de resgate incluída.
+### 2. Posicionar e pré-oxigenar
 
-## Via aérea difícil prevista — LEMON
+- **Cabeceira elevada** (semi-Fowler); no obeso e na sequência rápida, ≥ 30° (SCCM; DAS 2025).
+- Pré-oxigenar todos, de preferência com pressão positiva; com máscara, alvo de O₂ expirado (ETO₂) ≥ 0,9 se houver monitor (DAS 2025).
+- **Hipoxemia grave (PaO₂/FiO₂ < 150): VNI** (SCCM). Comparada à máscara, a VNI reduziu a hipoxemia na intubação (9,1% contra 18,5%) (PREOXI). Oxigenação prejudicada: CPAP 5–10 cmH₂O (DAS UTI).
+- Laringoscopia difícil prevista: cateter nasal de alto fluxo (SCCM).
+- **Oxigênio nasal durante toda a intubação:** cateter comum a 5 L/min acordado e 15 L/min depois da perda da consciência, ou alto fluxo (DAS UTI).
+- Agitado que não tolera máscara, VNI ou alto fluxo: sedar para pré-oxigenar (SCCM), por exemplo com pequenas doses de cetamina (DAS UTI).
+- Já em VNI ou alto fluxo que está falhando: intubar logo — adiar leva a hipoxemia grave na intubação (DAS UTI).
+- Alto risco de vômito ou aspiração: sonda nasogástrica para esvaziar, se o benefício superar o risco (SCCM).
 
-- **L** — olhar por fora: trauma facial, retrognatia, obesidade.
-- **E** — avaliar 3-3-2: abertura oral, mento–hioide, hioide–tireoide.
-- **M** — Mallampati elevado.
-- **O** — obstrução ou obesidade.
-- **N** — mobilidade cervical reduzida.
+### 3. Hemodinâmica antes da indução
 
-## Pré-oxigenação
+- **Instabilidade é a complicação grave mais comum** da intubação do paciente crítico: otimizar antes de induzir e deixar uma pessoa só para a PA (DAS 2025; DAS UTI).
+- [Vasopressor](#farmaco-noradrenalina) pronto para bolus e infusão; no choque, considerar começar antes da indução (DAS UTI).
+- **Volume conforme a volemia, não de rotina:** 500 mL de cristaloide para todos não reduziu o colapso cardiovascular (21,0% contra 18,2%) (PREPARE II).
+- Depois do tubo, no instável: sem volumes correntes e frequências altos, sem PEEP alta e sem manobra de recrutamento (DAS UTI).
 
-- Máscara não reinalante a 15 L/min: padrão, por 3 min.
-- VNI ou BVM com PEEP: se hipoxemia (SpO₂ < 93%).
-- Cânula nasal de alto fluxo: manter durante a laringoscopia (oxigenação apneica).
+### 4. Induzir e paralisar — fármacos
 
-Meta antes da indução: SpO₂ ≥ 94–95%.
+- **Indutor e bloqueador juntos, sem intervalo** (DAS 2025). Indutor sempre com bloqueador, e bloqueador sempre com indutor (SCCM).
+- Não esperar ventilar sob máscara para dar o bloqueador (DAS 2025).
 
-## Indução
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **[Etomidato](#farmaco-etomidato)** (2 mg/mL) | **{peso:0.3:mg:0} EV** = {peso:0.15:mL:1}, em 30–60 s (faixa da bula: 0,2–0,6 mg/kg) | Indutor; mortalidade e hipotensão iguais às dos outros indutores (SCCM) | Suprime o cortisol por 6–8 h: não usar em infusão (bula). Não dar corticoide para compensar (SCCM) |
+| **[Cetamina](#farmaco-cetamina)** (50 mg/mL) | **{peso:1-2:mg:0} EV** = {peso:0.02-0.04:mL:1}, em 60 s (DAS UTI) | Indutor; menos instabilidade que propofol (DAS UTI) | Contra o etomidato: mortalidade igual, mais colapso cardiovascular (22,1% contra 17,0%) (RSI). Contraindicada quando subir a PA for perigoso (bula) |
+| **[Propofol](#farmaco-propofol)** (10 mg/mL) | Grave ou idoso: **{peso:1-1.5:mg:0} EV** = {peso:0.1-0.15:mL:1}; estável e < 65 anos: {peso:2-2.5:mg:0} (bula) | Paciente estável | **Hipotensão**: dose cuidadosa (DAS 2025). Uma dose pode não manter a anestesia se a intubação demorar (DAS 2025) |
+| **[Midazolam](#farmaco-midazolam)** (5 mg/mL) | Doença grave: **{peso:0.15-0.25:mg:1} EV** = {peso:0.03-0.05:mL:1}, em 20–30 s (bula) | Sem os outros indutores | Induz em 1,5–2,5 min; reduz PA e débito (bula) |
+| **[Fentanil](#farmaco-fentanil)** (50 mcg/mL) | **100 mcg EV** 1–2 min antes da indução (bula do etomidato); dose baixa da bula: {peso:2:mcg:0} = {peso:0.04:mL:1} | Coindução: permite menos hipnótico e dá mais estabilidade (DAS UTI) | Rigidez torácica com dose alta e injeção rápida; hipotensão no choque (bula) |
+| **[Rocurônio](#farmaco-rocuronio)** (10 mg/mL) | **{peso:1.2:mg:0} EV** = {peso:0.12:mL:1} (DAS 2025; bula: 0,6–1,2 mg/kg) | Bloqueador: ele ou a succinilcolina, se ela não for contraindicada (SCCM); talvez mais racional no crítico (DAS UTI) | Dura muito: 1,2 mg/kg durou em mediana 94 min no idoso (bula). Sugamadex reverte, mas não desobstrui a via aérea (DAS 2025) |
+| **[Succinilcolina](#farmaco-succinilcolina)** (frasco de 100 mg + 10 mL de água destilada = 10 mg/mL) | **{peso:1.5:mg:0} EV** = {peso:0.15:mL:1} (DAS 2025; bula: média 0,6 mg/kg) | Bloqueador, se não houver contraindicação (SCCM) | **Hipercalemia grave e parada**; não usar com hipertermia maligna, miopatia ou depois da fase aguda de queimadura, politrauma ou desnervação (bula). Curta: pode acabar antes de uma intubação difícil (DAS UTI) |
 
-- [Etomidato](#farmaco-etomidato) (2 mg/mL): 0,3 mg/kg EV = {peso:0.15:mL:1}. Estabilidade hemodinâmica; supressão adrenal — evitar em sepse se possível.
-- [Cetamina](#farmaco-cetamina) (50 mg/mL): 1–1,5 mg/kg EV = {peso:0.02-0.03:mL:1}. Preserva PA; cautela em cardiopatia isquêmica grave.
-- [Propofol](#farmaco-propofol): {peso:1-2:mg:0}. Ação rápida; hipotensão significativa.
-- [Midazolam](#farmaco-midazolam): {peso:0.1-0.3:mg:1}. Alternativa se os outros estiverem indisponíveis; início mais lento.
-- [Fentanil](#farmaco-fentanil) (50 mcg/mL), analgesia pré-indução: 2–3 mcg/kg EV lento = {peso:0.04-0.06:mL:1}.
+### 5. Intubar — plano A
 
-## Bloqueio neuromuscular
+- **Videolaringoscópio sempre que possível** (DAS 2025): sucesso na 1ª tentativa de 85,1% contra 70,8% com o laringoscópio direto (DEVICE). Tela visível para toda a equipe (DAS UTI).
+- Lâmina hiperangulada: sempre com fio-guia, bougie ou broncoscópio flexível (DAS 2025).
+- Visão ruim: manipulação laríngea externa — pressão para trás, para cima e para a direita na cartilagem tireoide (BURP) (DAS 2025).
+- **Não passar o bougie às cegas** (sem ver a glote, Cormack 3–4) **nem buscar o "sinal de parada"** ao avançá-lo: risco de trauma e perfuração (DAS 2025).
+- Pressão na cricoide: se usada, tirar quando a visão estiver ruim, ao colocar o supraglótico ou se vomitar (DAS 2025).
+- **No máximo 3 tentativas + 1 de alguém mais experiente** (3 + 1), cada uma com uma mudança: posição, lâmina, introdutor, operador, BURP, aspiração, bloqueio (DAS 2025).
+- **Dessaturou: parar a tentativa e ventilar com máscara**; oxigenar entre as tentativas e manter a anestesia (DAS 2025).
 
-- [Succinilcolina](#farmaco-succinilcolina) (suxametônio — mesmo fármaco): 1–2 mg/kg (prática de emergência; a bula traz 0,6 mg/kg, de 0,3 a 1,1). Diluir 1 frasco de 100 mg em 10 mL de água destilada (10 mg/mL) e aspirar {peso:0.1-0.2:mL:1}. Início em 45–60 s; duração de 6–10 min.
-- [Rocurônio](#farmaco-rocuronio) (10 mg/mL): 1–1,2 mg/kg EV puro = {peso:0.1-0.12:mL:1}. Início em cerca de 1 min; com 0,6 mg/kg o relaxamento dura ~30 min, e doses maiores duram mais (no idoso, 1,2 mg/kg durou em mediana 94 min); reversível com sugamadex.
+### 6. Confirmar e cuidar do tubo
 
-> [!aviso] **Succinilcolina — não usar** com hipertermia maligna (pessoal ou familiar), miopatia, ou depois da fase aguda de grande queimadura, politrauma, desnervação extensa ou lesão de neurônio motor superior (hipercalemia grave). Evitar em hipercalemia ou suspeita (insuficiência renal, digitálico) e em imobilização prolongada.
+- **Confirmar com CO₂ expirado sustentado na capnografia de onda** e vendo o tubo passar pelas cordas (DAS 2025).
+- O CO₂ exclui o esôfago, mas não o brônquio nem a faringe (DAS 2025). O RX de tórax mostra a profundidade e as complicações, não a posição na traqueia (DAS UTI).
+- Anotar a profundidade e conferir a cada turno; **balonete a 20–30 cmH₂O**; vazamento do balonete é extubação parcial até prova em contrário (DAS UTI).
+- Sedação e analgesia: [Sedoanalgesia pós-intubação](#tema-sedoanalgesia-pos-iot).
 
-## Material por porte (adulto)
+### 7. Falhou — planos B, C e D
 
-| Item | Menor / mulher | Maior / homem |
-|---|---|---|
-| Lâmina Macintosh (curva) | nº 3 | nº 4 |
-| Lâmina Miller (reta) | nº 2 | nº 3 |
-| TOT, diâmetro interno | 7,0–7,5 mm | 7,5–8,5 mm |
-| Marca na comissura/dentes | ~21 cm | ~23 cm |
+1. **B — supraglótico de 2ª geração**, até 3 tentativas, sem pressão na cricoide (DAS 2025; DAS UTI). Oxigenou: parar e combinar o próximo passo — acordar se o tubo não for essencial; se for, uma tentativa pelo supraglótico com broncoscópio ou via cirúrgica. **Não intubar às cegas pelo supraglótico** (DAS 2025).
+2. **C — última tentativa com máscara:** bloqueio adequado, melhor posição, cânulas, técnica a quatro mãos e anestesia adequada (DAS 2025).
+3. **D — não intubo, não oxigeno: cricotireoidostomia com bisturi.** Declarar em voz alta; dose plena de bloqueador antes (se já deu sugamadex, usar outro que não rocurônio) e extensão máxima do pescoço (DAS 2025).
 
-- Profundidade, regra prática: diâmetro do TOT (mm) × 3 ≈ marca em cm nos dentes. A variação individual é comum: confirme com ausculta e, se possível, RX de tórax.
-- Balonete: insuflar até vedar (sem escape audível na ventilação); pressão-alvo 20–30 cmH₂O, aferida com manômetro se disponível. Hiperinsuflação causa isquemia e estenose traqueal; hipoinsuflação permite aspiração e fuga de ar.
+- **Técnica (DAS 2025):** incisão vertical na linha média, de até 8 cm, de baixo para cima → dissecção romba com os dedos → achar a membrana cricotireóidea com o indicador → incisão transversal com o corte voltado para você → girar 90° (corte para os pés) e tracionar → deslizar o bougie ao lado da lâmina, 10–15 cm → tubo 6,0 com balonete sobre o bougie → insuflar e confirmar com capnografia.
+- Sugamadex não é estratégia confiável na falha: não garante via aérea pérvia e atrasa o plano (DAS 2025).
+- Obeso: falhou, não insistir em tentativas; ir cedo para a via cirúrgica (DAS UTI).
 
-## Laringoscopia — Cormack–Lehane
+## Em outras condutas
 
-| Grau | Visão | Conduta |
-|---|---|---|
-| I | Glote inteira | Intubação direta |
-| II | Só a porção posterior da glote | Manobra BURP costuma ajudar |
-| III | Só epiglote, sem glote | Bougie |
-| IV | Nem a epiglote | Videolaringoscópio, via aérea alternativa ou cricotireoidostomia |
-
-- BURP: pressão posterior, superior e para a direita na cartilagem tireoide.
-- Bougie: sentir os "cliques" dos anéis traqueais ao avançar confirma a posição antes de deslizar o tubo sobre ele.
-- Videolaringoscópio: preferir **de saída** se via aérea difícil prevista, pescoço imobilizado ou Mallampati elevado — melhora o sucesso na 1ª tentativa em relação à laringoscopia direta.
-
-## Confirmação do tubo
-
-1. **Capnografia (ETCO₂):** padrão-ouro — onda em platô sustentada.
-2. Ausculta em 5 pontos: epigástrio, bases e ápices bilaterais.
-3. Elevação simétrica do tórax.
-4. RX de tórax: confirma a profundidade (ponta 2–4 cm acima da carina).
-
-## Complicações imediatas
-
-> [!aviso] Intubação esofágica: reconheça pela **ausência de ETCO₂**, retire o tubo e reventile.
-
-- Hipotensão pós-indução: fluido ou vasopressor em bolus; reduzir a dose de indução.
-
-> [!nota] **Adrenalina em bolus para a hipotensão peri-IOT:** 1 mL de adrenalina (1 mg/mL) + 19 mL de SF 0,9% = 50 mcg/mL → 0,5–1 mL EV a cada 5 min.
-- Hipoxemia durante a tentativa: interromper, ventilar com BVM, otimizar e tentar de novo.
-- Intubação seletiva: recuar o tubo guiado por ausculta e RX.
-- Laringo ou broncoespasmo: aprofundar a sedação; broncodilatador se necessário.
+- [Sedoanalgesia pós-intubação](#tema-sedoanalgesia-pos-iot)
+- [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria)
+- [Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial)
