@@ -313,6 +313,8 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-mirtazapina | Remeron e RemeronSolTab (mirtazapine) — prescribing information (Organon, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887 |
 | anttila-2001 | Anttila SA, Leinonen EV — A review of the pharmacological and clinical profile of mirtazapine. CNS Drug Rev 2001;7:249–264 (antagonismo α2, 5-HT2 e 5-HT3; resumo aberto) | 2001 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6494141/ |
 | cuomo-2026 | Cuomo A et al. — A narrative review on trazodone as a multimodal and multifunctional antidepressant. Ann Gen Psychiatry 2026;25:32 (ocupação por dose, insônia, farmacocinética) | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13112903/ |
+| fda-vortioxetina | Trintellix (vortioxetine) — prescribing information (Takeda, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a5b68e2-14d0-419d-9ec6-1ca97145e838 |
+| katona-2014 | Katona CL, Katona CP — New generation multi-modal antidepressants: focus on vortioxetine for major depressive disorder. Neuropsychiatr Dis Treat 2014;10:349–354 (neurotransmissores por região, memória em ratos) | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3933721/ |
 
 ## Atualização por diretriz — emergência, cardio e respiratório
 
