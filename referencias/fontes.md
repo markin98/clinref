@@ -151,7 +151,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
 | abp-agitacao-2019 | Baldaçara et al. — Brazilian guidelines for the management of psychomotor agitation. Part 2. Pharmacological approach (ABP), Braz J Psychiatry | 2019 | vigente | https://doi.org/10.1590/1516-4446-2018-0177 |
-| fda-desvenlafaxina | Desvenlafaxine extended-release tablets — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bd203d2-477e-4d12-a875-cb8009f42410 |
+| fda-desvenlafaxina | Pristiq (desvenlafaxine) extended-release tablets — prescribing information (Pfizer/Wyeth, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce |
 | fda-trazodona | Trazodone hydrochloride tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed3039d8-3d27-4b71-a4b0-812943c9457f |
 | fda-olanzapina | Olanzapine tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8626e68-088d-47ff-bf06-489a778815aa |
 | fda-clonazepam | Clonazepam tablets — prescribing information (DailyMed) | 2008 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acbce0e8-5098-4785-943b-8bdb5ff17fab |
@@ -301,6 +301,12 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | del-casale-2019 | Del Casale A et al. — Psychopharmacological treatment of obsessive-compulsive disorder (OCD). Curr Neuropharmacol 2019;17:710–736 | 2019 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7059159/ |
 | browning-2015 | Browning KN — Role of central vagal 5-HT3 receptors in gastrointestinal physiology and pathophysiology. Front Neurosci 2015;9:413 | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4625078/ |
 | atmaca-2020 | Atmaca M — Selective serotonin reuptake inhibitor-induced sexual dysfunction: current management perspectives. Neuropsychiatr Dis Treat 2020;16:1043–1050 | 2020 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7182464/ |
+| fda-venlafaxina | Effexor XR (venlafaxine) extended-release capsules — prescribing information (Viatris, DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e |
+| cima-venlafaxina | AEMPS (Espanha) — Vandral Retard 75 mg cápsulas de liberação prolongada: ficha técnica (CIMA) (dose máxima de 375 mg na depressão, renal, superdose) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/62401/FT_62401.html |
+| fda-duloxetina | Duloxetine delayed-release capsules — prescribing information (ANI Pharmaceuticals, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb37745f-fb40-4f7f-8143-ea1874c38e1b |
+| sansone-2014 | Sansone RA, Sansone LA — Serotonin norepinephrine reuptake inhibitors: a pharmacological comparison. Innov Clin Neurosci 2014;11(3-4):37–42 (proporção SERT:NET, inibição em sequência, meia-vida) | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4008300/ |
+| obata-2017 | Obata H — Analgesic mechanisms of antidepressants for neuropathic pain. Int J Mol Sci 2017;18:2483 (noradrenalina medular, α2, via descendente do locus coeruleus) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5713449/ |
+| moron-2002 | Morón JA et al. — Dopamine uptake through the norepinephrine transporter in brain regions with low levels of the dopamine transporter: evidence from knock-out mouse lines. J Neurosci 2002;22:389–395 | 2002 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6758674/ |
 
 ## Atualização por diretriz — emergência, cardio e respiratório
 
