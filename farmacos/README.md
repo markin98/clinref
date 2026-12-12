@@ -176,7 +176,7 @@ nunca um arquivo novo.
 | Valproato / divalproato | psicofarmaco | Estabilizador | — | [valproato-divalproato.md](valproato-divalproato.md) |
 | Varfarina | cronico | Antagonista da vitamina K | — | [varfarina.md](varfarina.md) |
 | Venlafaxina | psicofarmaco | IRSN | sim | [venlafaxina.md](venlafaxina.md) |
-| Vortioxetina | psicofarmaco | Multimodal | — | [vortioxetina.md](vortioxetina.md) |
+| Vortioxetina | psicofarmaco | Multimodal | sim | [vortioxetina.md](vortioxetina.md) |
 | Zolpidem | psicofarmaco | Hipnótico Z | — | [zolpidem.md](zolpidem.md) |
 | Zuclopentixol | psicofarmaco | Típico (tioxanteno) | — | [zuclopentixol.md](zuclopentixol.md) |
 
