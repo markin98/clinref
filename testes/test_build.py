@@ -47,7 +47,7 @@ class Build(unittest.TestCase):
                 self.assertIn(msg, saida)
 
     def test_dose_por_peso_em_ficha_antiga_para_o_build(self):
-        ficha = self.tmp / 'farmacos/fluoxetina.md'  # formato antigo, sem abas
+        ficha = self.tmp / 'farmacos/deslanosideo.md'  # formato antigo, sem abas
         ficha.write_text(ficha.read_text(encoding='utf-8') + '\nDose: {peso:1:mg}\n', encoding='utf-8')
         codigo, saida = self.build()
         self.assertEqual(codigo, 1, saida)
@@ -112,9 +112,9 @@ class Build(unittest.TestCase):
     def test_fontes_da_ficha_saem_do_corpo(self):
         d = self.dados() if self.build()[0] == 0 else self.fail('build falhou')
         fl = next(x for x in d['D'] if x['id'] == 'fluoxetina')
-        self.assertEqual(fl['f'], ['stahl', 'bulas-anvisa', 'bula-fda', 'pdsp-ki', 'uptodate'])
-        self.assertNotIn('Fontes:', str(fl.get('est', '')))
-        self.assertIn('farmaco-fluoxetina', d['R']['stahl']['c'])
+        self.assertEqual(fl['f'], ['fda-fluoxetina', 'rename-2024', 'anvisa-rdc-985-2025', 'chembl', 'ni-miledi-1997', 'yohn-2017', 'liu-2017', 'carhart-harris-2017', 'ravinder-2011', 'mccabe-2010', 'jalal-2023', 'del-casale-2019', 'browning-2015', 'atmaca-2020'])
+        self.assertNotIn('Fontes:', str(fl.get('abas', '')))
+        self.assertIn('farmaco-fluoxetina', d['R']['chembl']['c'])
 
     def test_fontes_em_texto_livre_continuam_aceitas(self):
         self.conduta(EXEMPLO.replace('fontes: testes/peso.js', 'fontes: Rossaint R et al., 2023 · atls'))
@@ -215,6 +215,17 @@ class FichaCompleta(Build):
         codigo, saida = self.build()
         self.assertNotEqual(codigo, 0)
         self.assertIn('aba "Cuidados" não existe', saida)
+
+    def test_aprofundar_e_a_ultima_aba(self):
+        self.ficha(FICHA + '\n## Aprofundar\n\n### Alvos\n\n- Teste (bula).\n')
+        codigo, saida = self.build()
+        self.assertEqual(codigo, 0, saida)
+        d = next(x for x in self.dados()['D'] if x['id'] == 'teste-abas')
+        self.assertEqual([a['t'] for a in d['abas']], ['Dose', 'Segurança', 'Aprofundar'])
+        self.ficha(FICHA.replace('## Dose', '## Aprofundar\n\n### Alvos\n\n- Teste (bula).\n\n## Dose', 1))
+        codigo, saida = self.build()
+        self.assertNotEqual(codigo, 0)
+        self.assertIn('abas fora de ordem', saida)
 
     def test_abas_fora_de_ordem_param_o_build(self):
         a, b = FICHA.split('## Segurança')

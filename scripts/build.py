@@ -177,8 +177,9 @@ USO = [('uso', 'u'), ('dose', 'd'), ('apresentacoes', 'a'), ('farmacocinetica', 
 
 # Ficha completa (farmacos/README.md, "Ficha completa"): o corpo tem as abas como títulos `##`, nesta
 # ordem; cada seção é um `###`. Sem `## Dose` no corpo, a ficha segue no formato antigo (campos do
-# front matter + Aprofundar).
-ABAS = ('Dose', 'Ajustes', 'Segurança', 'Sobre')
+# front matter + Aprofundar). `## Aprofundar` (opcional, por último) é a camada de estudo: alvos e
+# mecanismo além da bula.
+ABAS = ('Dose', 'Ajustes', 'Segurança', 'Sobre', 'Aprofundar')
 # Selos do cabeçalho: campo do front matter → rótulo. O valor diz o que mostrar ("sim" mostra só o rótulo).
 SELOS = (('sus', 'SUS'), ('farmacia_popular', 'Farmácia Popular'), ('alta_vigilancia', 'Alta vigilância'),
          ('receituario', 'Receita'))
@@ -263,7 +264,7 @@ def main():
          json.dumps({'areas': areas, 'T': T, 'D': D, 'R': R}, ensure_ascii=False, separators=(',', ':')) + ';\n'
     (RAIZ / 'app').mkdir(exist_ok=True)
     (RAIZ / 'app/dados.js').write_text(js, encoding='utf-8')
-    print(f'ok: {len(T)} condutas, {len(D)} fármacos ({sum(1 for d in D if "est" in d)} com Aprofundar) → app/dados.js ({len(js)//1024} KB)')
+    print(f'ok: {len(T)} condutas, {len(D)} fármacos ({sum(1 for d in D if "est" in d or any(x["t"] == "Aprofundar" for x in d.get("abas", [])))} com Aprofundar) → app/dados.js ({len(js)//1024} KB)')
     citadas = [r for r in R.values() if r['c']]
     print(f'   referências: {len(R)} no registro, {len(citadas)} citadas ({sum(1 for r in citadas if not r["u"])} delas sem link); '
           f'sem fonte do registro: {sum(1 for t in T.values() if not t["f"])} condutas, {sum(1 for d in D if not d["f"])} fichas')

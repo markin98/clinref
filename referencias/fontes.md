@@ -277,6 +277,26 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-apixabana | Eliquis (apixaban) — prescribing information (BMS/Pfizer, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0 |
 | fda-dabigatrana | Pradaxa cápsulas (dabigatran etexilate) — prescribing information (Boehringer Ingelheim, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9 |
 
+## Fichas — psiquiátricas
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| fda-sertralina | Zoloft (sertraline hydrochloride) — prescribing information (Pfizer, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7 |
+| fda-fluoxetina | Prozac (fluoxetine) — prescribing information (Lilly, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c88f33ed-6dfb-4c5e-bc01-d8e36dd97299 |
+| anvisa-rdc-985-2025 | ANVISA — RDC nº 985, de 29/07/2025: atualização do Anexo I da Portaria SVS/MS nº 344/1998 (listas de substâncias controladas; selo de receituário) | 2025 | vigente | https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/copy4_of_ResoluodaDiretoriaColegiadaRDCn985de29072025.pdf |
+| chembl | ChEMBL (EMBL-EBI) — afinidades medidas (Ki) por alvo humano; valores variam por ensaio: usar como ordem de grandeza | consultada em 2026-12 | vigente | https://www.ebi.ac.uk/chembl/ |
+| sanchez-2014 | Sanchez C, Reines EH, Montgomery SA — A comparative review of escitalopram, paroxetine, and sertraline: Are they all alike? Int Clin Psychopharmacol 2014;29:185–196 (afinidades, seletividade, ocupação do SERT) | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4047306/ |
+| yohn-2017 | Yohn CN, Gergues MM, Samuels BA — The role of 5-HT receptors in depression. Mol Brain 2017;10:28 (autorreceptor 5-HT1A, 5-HT2C) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5483313/ |
+| liu-2017 | Liu B et al. — From Serotonin to Neuroplasticity: Evolvement of Theories for Major Depressive Disorder. Front Cell Neurosci 2017;11:305 (AMPc–CREB–BDNF, neuroplasticidade) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5624993/ |
+| ni-miledi-1997 | Ni YG, Miledi R — Blockage of 5HT2C serotonin receptors by fluoxetine (Prozac). Proc Natl Acad Sci U S A 1997;94:2036–2040 | 1997 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC20038/ |
+| carhart-harris-2017 | Carhart-Harris RL, Nutt DJ — Serotonin and brain function: a tale of two receptors. J Psychopharmacol 2017;31:1091–1120 (rafe, 5-HT1A e 5-HT2A) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5606297/ |
+| ravinder-2011 | Ravinder S et al. — Cellular correlates of enhanced anxiety caused by acute treatment with the SSRI fluoxetine in rats. Front Behav Neurosci 2011;5:88 (amígdala basolateral) | 2011 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3246766/ |
+| mccabe-2010 | McCabe C et al. — Diminished neural processing of aversive and rewarding stimuli during SSRI treatment. Biol Psychiatry 2010;67:439–445 (estriado ventral, embotamento) | 2010 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC2828549/ |
+| jalal-2023 | Jalal B et al. — Obsessive-compulsive disorder: etiology, neuropathology, and cognitive dysfunction. Brain Behav 2023;13:e3000 (circuito CSTC) | 2023 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC10275553/ |
+| del-casale-2019 | Del Casale A et al. — Psychopharmacological treatment of obsessive-compulsive disorder (OCD). Curr Neuropharmacol 2019;17:710–736 | 2019 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7059159/ |
+| browning-2015 | Browning KN — Role of central vagal 5-HT3 receptors in gastrointestinal physiology and pathophysiology. Front Neurosci 2015;9:413 | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4625078/ |
+| atmaca-2020 | Atmaca M — Selective serotonin reuptake inhibitor-induced sexual dysfunction: current management perspectives. Neuropsychiatr Dis Treat 2020;16:1043–1050 | 2020 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7182464/ |
+
 ## Atualização por diretriz — emergência, cardio e respiratório
 
 | Chave | Fonte | Versão/Ano | Situação | Link |

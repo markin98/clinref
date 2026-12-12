@@ -154,10 +154,13 @@ do registro, falta ver se o trecho está nela; **decidir** = há fonte, mas dive
 | `arritmias-ecg`, `farmacos/dopamina.md` | Dopamina 5–20 mcg/kg/min na bradicardia instável (saiu da ficha; segue na conduta) | `aha-acls` (o algoritmo da AHA não abre por curl; a RCUK 2025 só cita adrenalina e isoprenalina) | conferir |
 | `farmacos/succinilcolina.md` | No Brasil: frasco-ampola de pó de 100 mg, reconstituído com 10 mL = 10 mg/mL | Só o guia antigo (`guia-plantao`); procurar bula brasileira aberta | aberto |
 | `farmacos/deslanosideo.md` | Ficha inteira em `rascunho` | Só texto de bula.com.br; Bulário Anvisa pela API foi negado | aberto |
+| `farmacos/sertralina.md` | Saíram: TAG no uso; "para cardiopatas"; "preferida na gestação e na amamentação"; comprimido de 75 mg; desmame "proporcional, a cada 2–4 semanas" | Fora da bula americana; procurar bula brasileira (Bulário Anvisa) e diretriz aberta (CANMAT, NICE) | aberto |
+| `farmacos/fluoxetina.md` | Saíram: TDPM e usos fora da bula (TAG, ansiedade social, TEPT, compulsão alimentar); gotas; "pode parar de vez a partir de 20 mg" e "ponte no desmame de paroxetina e venlafaxina"; tamoxifeno, codeína e tramadol (CYP2D6) e clopidogrel e omeprazol (CYP2C19) | Fora da bula do Prozac; procurar bula brasileira e as bulas do tamoxifeno e do clopidogrel | aberto |
+| `farmacos/fluoxetina.md` (Aprofundar) | Saíram da tabela de circuitos (refeita com fontes abertas) o hipotálamo (apetite, anorexia) e o 5-HT2A medular na função sexual; saiu a tabela de efeito adverso → mecanismo (Stahl); norfluoxetina no 5-HT2C (Ki 20–40 nM); ocupação de ~80% do SERT com 20 mg; "TOC pede 40–80 mg por saturação do CSTC"; biodisponibilidade 60–80%, Vd 12–43 L/kg e autoinibição do CYP2D6; disfunção sexual em 25–70% | Stahl e UpToDate não são abertos; procurar revisão aberta (PMC) por item | aberto |
 | `farmacos/vitamina-k.md` | Sem selo RENAME | Fitomenadiona não achada na RENAME 2024, nem como "vitamina K" | conferir |
 | `cefaleia`, `crise-convulsiva`, `disturbi-calcio-magnesio`, `disturbi-potasio`, `hipertensao-intracraniana`, `meningite`, `vertigem` | Tabelas "Esquema do guia" (doses vindas só do guia antigo) | Conferir dose a dose | aberto |
 | Psiquiatria | Hipomania e transtorno de pânico; zonas I–IV do AUDIT | DSM-5-TR não aberto; manual da OMS (AUDIT) | aberto |
-| Todo o repositório | 15 referências citadas sem link; 57 condutas e 49 fichas com fonte fora do registro | Lista no fim do `python scripts/build.py` | aberto |
+| Todo o repositório | 11 referências citadas sem link; 57 condutas e 47 fichas com fonte fora do registro | Lista no fim do `python scripts/build.py` | aberto |
 
 Já resolvidos antes deste levantamento (não voltar à lista): succinilcolina 1,5 mg/kg (`das-2025`), heparina por
 peso no TEV (CHEST 2012), adrenalina na PCR (AHA 2025), emulsão lipídica (`cmaj-last`), diluente da noradrenalina
