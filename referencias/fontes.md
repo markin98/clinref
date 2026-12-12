@@ -289,6 +289,13 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | yohn-2017 | Yohn CN, Gergues MM, Samuels BA — The role of 5-HT receptors in depression. Mol Brain 2017;10:28 (autorreceptor 5-HT1A, 5-HT2C) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5483313/ |
 | liu-2017 | Liu B et al. — From Serotonin to Neuroplasticity: Evolvement of Theories for Major Depressive Disorder. Front Cell Neurosci 2017;11:305 (AMPc–CREB–BDNF, neuroplasticidade) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5624993/ |
 | ni-miledi-1997 | Ni YG, Miledi R — Blockage of 5HT2C serotonin receptors by fluoxetine (Prozac). Proc Natl Acad Sci U S A 1997;94:2036–2040 | 1997 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC20038/ |
+| carhart-harris-2017 | Carhart-Harris RL, Nutt DJ — Serotonin and brain function: a tale of two receptors. J Psychopharmacol 2017;31:1091–1120 (rafe, 5-HT1A e 5-HT2A) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5606297/ |
+| ravinder-2011 | Ravinder S et al. — Cellular correlates of enhanced anxiety caused by acute treatment with the SSRI fluoxetine in rats. Front Behav Neurosci 2011;5:88 (amígdala basolateral) | 2011 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3246766/ |
+| mccabe-2010 | McCabe C et al. — Diminished neural processing of aversive and rewarding stimuli during SSRI treatment. Biol Psychiatry 2010;67:439–445 (estriado ventral, embotamento) | 2010 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC2828549/ |
+| jalal-2023 | Jalal B et al. — Obsessive-compulsive disorder: etiology, neuropathology, and cognitive dysfunction. Brain Behav 2023;13:e3000 (circuito CSTC) | 2023 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC10275553/ |
+| del-casale-2019 | Del Casale A et al. — Psychopharmacological treatment of obsessive-compulsive disorder (OCD). Curr Neuropharmacol 2019;17:710–736 | 2019 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7059159/ |
+| browning-2015 | Browning KN — Role of central vagal 5-HT3 receptors in gastrointestinal physiology and pathophysiology. Front Neurosci 2015;9:413 | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4625078/ |
+| atmaca-2020 | Atmaca M — Selective serotonin reuptake inhibitor-induced sexual dysfunction: current management perspectives. Neuropsychiatr Dis Treat 2020;16:1043–1050 | 2020 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7182464/ |
 
 ## Atualização por diretriz — emergência, cardio e respiratório
 

@@ -112,7 +112,7 @@ class Build(unittest.TestCase):
     def test_fontes_da_ficha_saem_do_corpo(self):
         d = self.dados() if self.build()[0] == 0 else self.fail('build falhou')
         fl = next(x for x in d['D'] if x['id'] == 'fluoxetina')
-        self.assertEqual(fl['f'], ['fda-fluoxetina', 'rename-2024', 'anvisa-rdc-985-2025', 'chembl', 'ni-miledi-1997', 'yohn-2017', 'liu-2017'])
+        self.assertEqual(fl['f'], ['fda-fluoxetina', 'rename-2024', 'anvisa-rdc-985-2025', 'chembl', 'ni-miledi-1997', 'yohn-2017', 'liu-2017', 'carhart-harris-2017', 'ravinder-2011', 'mccabe-2010', 'jalal-2023', 'del-casale-2019', 'browning-2015', 'atmaca-2020'])
         self.assertNotIn('Fontes:', str(fl.get('abas', '')))
         self.assertIn('farmaco-fluoxetina', d['R']['chembl']['c'])
 

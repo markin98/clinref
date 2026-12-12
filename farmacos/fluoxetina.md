@@ -174,4 +174,16 @@ atualizado: 2026-12-11
 - Os receptores acoplados a AMPc ativam PKA e o fator de transcrição CREB, que comanda genes de plasticidade como o BDNF (Liu 2017).
 - Antidepressivos aumentam os fatores neurotróficos e melhoram a plasticidade no hipocampo e no córtex pré-frontal (Liu 2017).
 
-**Fontes:** fda-fluoxetina, rename-2024, anvisa-rdc-985-2025, chembl, ni-miledi-1997, yohn-2017, liu-2017
+### Circuitos
+
+| Via | O que o ISRS faz | Na prática |
+|---|---|---|
+| **Rafe** (dorsal e mediana) → prosencéfalo | O autorreceptor 5-HT1A da rafe controla o disparo e a saída de serotonina para todo o prosencéfalo (Carhart-Harris 2017) | O freio só sai em semanas: daí a latência (Yohn 2017) |
+| **Hipocampo** e sistema límbico | Concentram os 5-HT1A pós-sinápticos, o principal receptor inibitório da serotonina (Carhart-Harris 2017); ganham plasticidade e BDNF com o uso crônico (Liu 2017) | Melhora lenta do humor |
+| **Amígdala basolateral** | Em ratos, uma dose de fluoxetina aumentou o disparo dos neurônios e a ansiedade em 1 h (Ravinder 2011) | A ansiedade pode piorar no início e cair depois de semanas (Ravinder 2011): no pânico, a bula já começa com 10 mg, metade da dose da depressão (bula) |
+| **Estriado ventral e córtex orbitofrontal** | Com ISRS (citalopram), menos resposta à recompensa e ao estímulo aversivo em voluntários (McCabe 2010) | Pode explicar o embotamento afetivo e a eficácia discutida quando predominam anedonia e falta de motivação (McCabe 2010) |
+| **Córtex orbitofrontal → estriado (caudado) → tálamo → córtex** | Circuito hiperativo no TOC, que se normaliza com tratamento farmacológico ou psicoterápico (Jalal 2023) | No TOC, 8–12 semanas de ISRS, 4–6 delas na dose máxima tolerada, antes de trocar (Del Casale 2019) |
+| **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea está entre os efeitos mais comuns (bula) |
+| **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
+
+**Fontes:** fda-fluoxetina, rename-2024, anvisa-rdc-985-2025, chembl, ni-miledi-1997, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020

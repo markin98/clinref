@@ -28,7 +28,7 @@ Aprofundar), como títulos `##`, nesta ordem; cada seção é um `###`, com uma 
 | `## Ajustes` | Renal (faixas de ClCr, diálise); Hepático; Idoso; Peso extremo; Gestação; Lactação |
 | `## Segurança` | Contraindicações; Alertas graves; Efeitos adversos; Interações; Monitorização; Superdose e reversão; Perioperatório |
 | `## Sobre` | Mecanismo; Farmacocinética (início, pico, meia-vida, eliminação); Nomes comerciais |
-| `## Aprofundar` (opcional; nas psiquiátricas) | Alvos (afinidades, Ki como ordem de grandeza); Do bloqueio ao efeito (o que a bula não explica: autorreceptor, plasticidade). Só fonte aberta (revisão no PMC, ChEMBL); o que já está em Sobre não se repete. Exemplo: `fluoxetina.md` |
+| `## Aprofundar` (opcional; nas psiquiátricas) | Alvos (afinidades, Ki como ordem de grandeza); Do bloqueio ao efeito (o que a bula não explica: autorreceptor, plasticidade). Circuitos (tabela Via | O que o fármaco faz | Na prática: rafe, hipocampo, amígdala, estriado, CSTC, vias periféricas dos efeitos adversos). Só fonte aberta (revisão no PMC, ChEMBL); o que já está em Sobre não se repete. Exemplo: `fluoxetina.md` |
 
 - Cabeçalho da ficha completa: `farmaco`, `classe_app`, `subclasse`, `marcas`, `uso` (uma linha: para que
   serve), `alertas` (só o que mata, 1–2 itens; aparece em destaque acima das abas), `status`, `atualizado`.
