@@ -4,140 +4,174 @@ farmaco: Fluoxetina
 classe_app: AD
 subclasse: ISRS
 marcas: Prozac, Daforin, Verotina
-classe: ISRS
-guias_relacionados: [psiquiatria]
-alvo_primario: SERT
-meia_vida: 4–6 d (fluoxetina) / 4–16 d (norfluoxetina)
-metabolito_ativo: norfluoxetina
-cyp_principal: CYP2D6
-inibidor_de: CYP2D6 (potente), CYP2C19 (moderado)
-uso: Depressão, bulimia (60 mg), TOC, TDPM. Boa para baixa adesão e como ponte no desmame de outros ISRS.
-dose: 10–20 mg → 20–60 mg · máx 80 mg
-apresentacoes: Cáps 10, 20 mg · comp 20 mg · solução oral (gotas)
-farmacocinetica: t½ 4–6 d (norfluoxetina até 16 d) · inibidor forte de 2D6
-alertas: Ativação, insônia, disfunção sexual, sangramento, hiponatremia (idosos). Após suspender, esperar 5 sem antes de iniciar IMAO.
-interacoes: Tamoxifeno (↓ eficácia) · tricíclicos, aripiprazol, risperidona ↑ nível · tramadol/triptanos · AINE/anticoagulantes
-gestacao: ISRS em geral aceitáveis; pequeno risco de HPPN e adaptação neonatal.
-desmame: Costuma dispensar desmame; de 20 mg pode suspender
+sus: RENAME
+receituario: controle especial (C1)
+uso: Depressão (a partir dos 8 anos), TOC (a partir dos 7), bulimia e pânico; com olanzapina, depressão bipolar I e depressão resistente.
+alertas: **IMAO só 5 semanas depois de parar a fluoxetina** (e fluoxetina só 14 dias depois de parar o IMAO): síndrome serotoninérgica (bula). **Pensamento e comportamento suicida em criança, adolescente e adulto de 18–24 anos:** vigiar no início e a cada mudança de dose (bula).
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-11
 ---
 
-# Fluoxetina
+## Dose
 
-**Classe:** ISRS, o primeiro comercializado (1987).
-**Indicações (bula):** depressão maior (≥8 anos), TOC (≥7 anos), bulimia nervosa, transtorno de pânico, TDPM.
-**Off-label consolidado:** TAG, ansiedade social, TEPT, compulsão alimentar; associada à olanzapina, depressão bipolar I e depressão resistente.
+### Depressão maior
 
-## 1. Alvos
+- Adulto: **20 mg pela manhã**; 20 mg basta para a maioria (bula).
+- Sem melhora depois de várias semanas: subir; acima de 20 mg, 1×/dia de manhã ou 2×/dia (manhã e meio-dia); **máximo 80 mg/dia** (bula).
+- Criança e adolescente: 10 ou 20 mg/dia; com 10 mg, passar a 20 mg depois de 1 semana; na criança de baixo peso, 10 mg pode ser a dose-alvo (bula).
+- Antes de começar, rastrear bipolaridade, com história familiar de suicídio, bipolaridade e depressão (bula).
+- Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
-| Alvo | Ki (nM) | Ação | Relevância |
-|---|---|---|---|
-| SERT | ~0,8 | Inibição | Alvo primário |
-| **5-HT2C** | ~55–70 | Antagonismo | Assinatura da droga — perfil ativador |
-| Sigma-1 | ~240 | Ligação | Incerta |
-| NET | ~240–600 | Inibição fraca | ~300× menos potente que no SERT |
-| M1 / H1 / α1 | >500–6.000 | Desprezível | Ausência do perfil anticolinérgico e sedativo dos ADTs |
+### TOC
 
-20 mg/dia ocupam ~80% do SERT estriatal em estudos de PET. O platô de ocupação explica por que, na depressão, doses acima de 20 mg raramente agregam — e por que o TOC, que depende de saturação dos circuitos CSTC, exige 40–80 mg.
+- Adulto: 20 mg pela manhã; faixa 20–60 mg; **máximo 80 mg/dia** (bula).
+- O efeito pleno pode levar 5 semanas ou mais (bula).
+- Adolescente e criança de peso maior: 10 mg/dia, 20 mg depois de 2 semanas; faixa 20–60 mg (bula).
+- Criança de baixo peso: 10 mg/dia; faixa 20–30 mg (bula).
 
-**Norfluoxetina:** equipotente no SERT e antagonista 5-HT2C ainda mais potente (Ki ~20–40 nM). Em uso crônico, o paciente está exposto a dois ISRS simultaneamente.
+### Bulimia
 
-## 2. Mecanismo
+- **60 mg/dia pela manhã**; pode chegar a essa dose em alguns dias (bula).
+- Nos ensaios, só 60 mg superou o placebo; acima disso não foi estudado (bula).
 
-- **Proximal (primeira dose):** o bloqueio do SERT acumula 5-HT na região somatodendrítica da rafe, estimula autorreceptores 5-HT1A e *reduz* o disparo serotoninérgico. Já há efeito adverso, ainda não há eficácia.
-- **Distal (2–4 semanas):** dessensibilização e *downregulation* desses autorreceptores (e dos 5-HT1B/1D terminais) desfazem o freio; só então a 5-HT sobe nos terminais corticolímbicos.
-- **Downstream (semanas a meses):** AMPc → PKA → CREB, aumento de BDNF, neurogênese no giro denteado.
-- **Latência:** efeito adverso = mecanismo proximal (dia 1); eficácia = mecanismo distal (semana 3–4). Não julgar resposta antes de 4 semanas em dose adequada — na fluoxetina, mais tarde ainda, pelo *steady state* longo.
+### Pânico
 
-## 3. Circuitos
+- **10 mg/dia na 1ª semana**, depois 20 mg (bula).
+- Acima de 60 mg/dia não foi estudado (bula).
 
-Origem nos núcleos da rafe, com projeções difusas.
+### Com olanzapina
 
-| Projeção | Domínio | Efeito |
-|---|---|---|
-| CPF ventromedial / cingulado | Humor, ruminação | Núcleo do efeito antidepressivo |
-| CPF dorsolateral | Cognição, concentração | Melhora tardia |
-| Amígdala | Medo, ansiedade | Piora inicial, melhora tardia — base do *start low* no pânico |
-| CSTC (orbitofrontal–estriado–tálamo) | Obsessões, compulsões | Dose alta, latência de 8–12 semanas |
-| Estriado ventral (5-HT2C inibindo DA) | Recompensa, motivação | Embotamento afetivo, apatia |
-| Hipotálamo | Apetite, sono | Anorexia, insônia |
-| Medula (5-HT2A descendente) | Função sexual | Retardo ejaculatório, anorgasmia |
-| Área postrema e aferentes vagais (5-HT3) | Náusea | Precoce e transitória |
+- Depressão bipolar I: à noite, começar com [olanzapina](#farmaco-olanzapina) 5 mg + fluoxetina 20 mg; fluoxetina 20–50 mg e olanzapina 5–12,5 mg (bula).
+- Depressão resistente (falha de 2 antidepressivos): mesmo início; fluoxetina 20–50 mg e olanzapina 5–20 mg (bula).
+- Hipotensão fácil, hepatopatia ou metabolismo lento: olanzapina 2,5–5 mg com fluoxetina 20 mg (bula).
+- Fluoxetina sozinha **não** trata depressão bipolar nem resistente (bula).
 
-O antagonismo 5-HT2C desinibe DA e NE no córtex frontal — mecanismo ativador e pró-cognitivo, e o racional da combinação olanzapina-fluoxetina.
+### Troca com IMAO
 
-## 4. Cinética
+- Pelo menos 14 dias entre parar um IMAO e começar a fluoxetina (bula).
+- Pelo menos **5 semanas** entre parar a fluoxetina e começar um IMAO (bula).
+- Linezolida ou azul de metileno EV de urgência: parar a fluoxetina e vigiar síndrome serotoninérgica por 5 semanas, ou até 24 h depois da última dose deles, o que vier antes (bula).
 
-- **Absorção:** >90% absorvida, F sistêmica ~60–80% após primeira passagem. Tmax 6–8 h. Alimento retarda sem alterar extensão (tomar com comida reduz náusea).
-- **Linearidade:** não linear — **autoinibe o CYP2D6**, de modo que dobrar a dose mais que dobra a concentração.
-- **Distribuição:** ligação proteica ~94,5%; **Vd 12–43 L/kg** (muito lipofílica, amplo sequestro tecidual, diálise inútil em intoxicação).
-- **Metabolismo:** CYP2D6 (principal), com 2C9, 2C19 e 3A4 → norfluoxetina. Metabolizadores lentos do 2D6 atingem níveis maiores; a autoinibição faz todo paciente crônico se comportar como tal.
-- **Meia-vida:** fluoxetina 1–3 d em dose única, 4–6 d em uso crônico; norfluoxetina 4–16 d (média ~9 d).
-- ***Steady state*** ~4–5 semanas → **aguardar 4–6 semanas entre incrementos de dose**.
-- **Descontinuação:** praticamente sem síndrome de descontinuação (autotapering); pode ser suspensa abruptamente. Útil como ponte para desmontar paroxetina ou venlafaxina.
-- **Washout:** 5 semanas antes de IMAO (contra 2 semanas dos demais ISRS). A inibição do 2D6 persiste semanas após a suspensão.
-- **Ajustes:** sem ajuste renal; reduzir dose ou espaçar para dias alternados em hepatopatia.
+### Suspensão
 
-## 5. Interações
+- Reduzir aos poucos sempre que der; com sintoma intolerável, voltar à dose anterior e descer mais devagar (bula).
+- Os níveis caem devagar depois da última dose, o que pode reduzir os sintomas de retirada (bula).
 
-**Farmacocinéticas** — inibidor potente do CYP2D6, moderado do 2C19:
+### Apresentações
 
-- **Tamoxifeno**: bloqueia a conversão a endoxifeno → evitar.
-- **Codeína, tramadol**: bloqueia a bioativação → falha analgésica.
-- Risperidona, haloperidol, aripiprazol, tricíclicos, metoprolol, propafenona, flecainida: elevação de níveis.
-- Via 2C19: diazepam, fenitoína, omeprazol, clopidogrel (perda de ativação).
+- SUS: cápsula e comprimido de 20 mg (RENAME).
+- Cápsulas de 10, 20 e 40 mg (bula americana).
 
-**Farmacodinâmicas:**
+## Ajustes
 
-- **Síndrome serotoninérgica**: IMAO (contraindicado), linezolida, azul de metileno, tramadol, triptanos, ondansetrona, lítio, erva-de-são-joão.
-- **Sangramento**: depleção de 5-HT plaquetária; somar AINE, AAS ou anticoagulante aumenta o risco — considerar IBP.
-- **Hiponatremia/SIADH**: tiazídicos, sobretudo em idosos.
-- **QT**: risco baixo (bem menor que citalopram), mas somável.
+### Hepático
 
-## 6. Prática
+- Cirrose: dose menor ou menos frequente (bula).
+- Na cirrose, a meia-vida da fluoxetina vai a 7,6 dias (normal 2–3) e a da norfluoxetina, a 12 dias (normal 7–9) (bula).
 
-### Doses
+### Renal
 
-| Indicação | Inicial | Usual | Máxima |
-|---|---|---|---|
-| Depressão maior | 20 (10 se ansioso) | 20–40 | 80 |
-| TOC | 20 | 40–60 | 80 |
-| Bulimia | 20 | **60** | 80 |
-| Pânico | **10** | 20 | 60 |
-| TDPM | 20 | 20 contínuo ou fase lútea | 20 |
-| Pediatria (depressão/TOC) | 10 | 20 | 60 |
+- Sem ajuste de rotina; na diálise, 20 mg/dia dá níveis iguais aos de quem tem rim normal (bula).
 
-Administrar pela manhã (perfil ativador). Idoso e hepatopata: metade da dose ou dias alternados.
+### Idoso
 
-### Efeitos adversos → mecanismo
+- Considerar dose menor ou menos frequente (bula).
+- Hiponatremia é mais provável no idoso (bula).
 
-| Efeito | Mecanismo | Curso / conduta |
-|---|---|---|
-| Náusea, diarreia | 5-HT3 no TGI e área postrema | Precoce, transitório; tomar com alimento |
-| Insônia, agitação, ansiedade inicial | 5-HT2A e ativação DA/NE via 5-HT2C | Dose matinal; iniciar 10 mg |
-| Anorexia, perda de peso | Hipotálamo, 5-HT2C | Desejável ou não, conforme o caso |
-| **Disfunção sexual (25–70%)** | 5-HT2A espinhal, ↓DA e ↓NO | Persistente, dose-dependente; principal causa de abandono |
-| Embotamento afetivo, apatia | ↓ tônus dopaminérgico frontal/estriatal | Frequentemente confundido com depressão residual |
-| Hiponatremia / SIADH | ↑ ADH | Idoso; dosar sódio se confusão, queda ou letargia |
-| Sangramento | Depleção de 5-HT plaquetária | Cuidado com AINE e anticoagulante |
-| Virada maníaca | Ativação em bipolaridade não diagnosticada | **Rastrear bipolaridade antes de prescrever** |
-| Síndrome serotoninérgica | Excesso sinérgico de 5-HT | Alteração mental + hiperatividade autonômica + clônus |
-| Ideação suicida em <25 anos | Ativação precoce antes do efeito no humor | Seguimento próximo nas primeiras semanas |
+### Diabetes
 
-### Populações especiais
+- Pode dar hipoglicemia durante o uso e hiperglicemia ao parar; ajustar insulina ou hipoglicemiante oral se preciso (bula).
 
-- **Gestação:** dos ISRS mais estudados, risco absoluto baixo; trocar uma fluoxetina que já funciona exige pesar o risco de recaída. Uso no 3º trimestre: possível má-adaptação neonatal, geralmente autolimitada.
-- **Lactação:** pior perfil relativo entre os ISRS pelo acúmulo de norfluoxetina no lactente — preferir alternativa quando se inicia do zero.
-- **Pediatria:** melhor base de evidência entre os ISRS; único aprovado a partir dos 8 anos.
-- **Idoso:** hiponatremia, quedas, interações; meia-vida ainda mais longa.
+### Gestação
 
-### Monitorização
+- Décadas de estudos não mostram mais malformação maior nem aborto; alguns acharam mais malformação cardíaca, sem prova de causa (bula).
+- Fim da gestação: o recém-nascido pode precisar de suporte respiratório e alimentar e tem risco de hipertensão pulmonar persistente (bula).
+- No mês antes do parto: risco de hemorragia pós-parto até 2× maior (bula).
+- Quem para o antidepressivo na gestação recai mais; pesar o risco da depressão sem tratamento (bula).
 
-Peso; sódio (sobretudo em idosos); rastreio de bipolaridade antes do início; avaliação de ideação suicida nas primeiras 4 semanas; revisão de interações por CYP2D6 a cada nova prescrição.
+### Lactação
 
----
+- Fluoxetina e norfluoxetina passam para o leite; a norfluoxetina apareceu no sangue de 85% dos lactentes (bula).
+- Há relatos de agitação, irritabilidade, mamada ruim e pouco ganho de peso: vigiar o bebê (bula).
 
-**Em uma linha:** inibição potente do SERT somada a antagonismo 5-HT2C (ativador, anorexígeno, pró-dopaminérgico frontal), com metabólito ativo de meia-vida longa. Encaixa em depressão com lentificação e hipersonia, adolescente, baixa adesão e bulimia; evitar em ansioso insone, idoso polimedicado, usuária de tamoxifeno e lactante.
+## Segurança
 
-**Fontes:** stahl, bulas-anvisa, bula-fda, pdsp-ki, uptodate
+### Contraindicações
+
+- IMAO junto ou nas 5 semanas depois da fluoxetina; fluoxetina nos 14 dias depois de um IMAO (bula).
+- Começar a fluoxetina em quem está com linezolida ou azul de metileno EV (bula).
+- **Pimozida e tioridazina:** a fluoxetina sobe o nível deles pelo CYP2D6 e também alonga o QT; tioridazina só 5 semanas depois de parar (bula).
+
+### Alertas graves
+
+- **Suicídio:** mais pensamento e comportamento suicida até os 24 anos; vigiar no início e a cada mudança de dose (bula).
+- **Síndrome serotoninérgica:** risco maior com outro ISRS ou IRSN, triptano, tricíclico, opioide, lítio, buspirona, anfetamina, triptofano e erva-de-são-joão (bula).
+- **Rash ou urticária em 7%**, às vezes com febre, artralgia e vasculite: suspender se não houver outra causa (bula).
+- **Virada maníaca** em bipolar não diagnosticado (bula).
+- **Sangramento**, maior com AAS, AINE e varfarina (bula).
+- **Hiponatremia por SIADH**, até abaixo de 110 mmol/L; risco maior no idoso, com diurético ou hipovolêmico (bula).
+- **QT longo e torsades:** cautela com QT longo congênito ou prévio, hipocalemia, hipomagnesemia, IAM recente, IC descompensada, bradiarritmia e metabolizador lento do CYP2D6 (bula).
+- Glaucoma de ângulo fechado em ângulo estreito não tratado (bula).
+- Convulsão: cautela em quem já teve (bula).
+- **Meia-vida longa:** uma mudança de dose leva semanas para aparecer no sangue, e as interações continuam semanas depois de parar (bula).
+
+### Efeitos adversos
+
+- Mais comuns (5% ou mais e o dobro do placebo): náusea, diarreia, boca seca, dispepsia, anorexia, insônia, ansiedade, nervosismo, sonolência, tremor, sudorese, astenia, bocejo, sonhos anormais, rash e disfunção sexual (bula).
+- **Anorexia** em 11% na depressão (placebo 2%) e 17% no TOC; atenção no paciente magro e na bulimia (bula).
+- Ansiedade, nervosismo ou insônia em 12–16% na depressão (placebo 7–9%) (bula).
+- **Disfunção sexual:** perguntar antes de começar e durante (bula).
+
+### Interações
+
+- **CYP2D6:** a fluoxetina faz o paciente se comportar como metabolizador lento; começar pela dose baixa de flecainida, propafenona, tricíclicos e outros de margem estreita, inclusive até 5 semanas depois de parar a fluoxetina (bula).
+- Tricíclicos: imipramina e desipramina subiram 2 a 10 vezes, efeito que dura 3 semanas ou mais depois de parar (bula).
+- Fenitoína e carbamazepina: subiram até a intoxicação (bula).
+- Lítio: nível subiu ou caiu; dosar (bula).
+- Diazepam: meia-vida pode aumentar; alprazolam: nível sobe (bula).
+- Varfarina: acompanhar ao começar ou parar a fluoxetina (bula).
+- ECT: raros relatos de convulsão prolongada (bula).
+
+### Superdose
+
+- Convulsão e alteração de consciência, que podem atrasar (bula).
+- QRS e QTc largos, taquiarritmia de QRS largo, torsades e parada, também tardios; hipertensão é o mais comum (bula).
+- Síndrome serotoninérgica, mais provável com outros serotoninérgicos (bula).
+- Carvão ativado se chegar cedo (bula). Manejo geral: [toxíndromes e antídotos](#tema-toxindromes-antidotos).
+
+## Sobre
+
+### Mecanismo
+
+- Inibe a recaptação de serotonina, com potência muito maior que na de noradrenalina (bula).
+- Liga-se a receptores muscarínicos, histamínicos e α1 muito menos que os tricíclicos, por isso não tem o perfil anticolinérgico e sedativo deles (bula).
+
+### Farmacocinética
+
+- Pico em 6–8 h; a comida atrasa 1–2 h, sem mudar o quanto é absorvido (bula).
+- Ligação a proteínas de ~94,5% (bula).
+- Metabolismo hepático; o único metabólito ativo é a norfluoxetina, e a S-norfluoxetina é tão potente quanto a fluoxetina (bula).
+- **Não linear:** o nível em uso crônico fica acima do previsto pela dose única (bula).
+- Meia-vida da fluoxetina: 1–3 dias na dose única, 4–6 dias no uso crônico; da norfluoxetina, 4–16 dias (bula).
+- **Equilíbrio em 4–5 semanas;** depois de parar, o fármaco ativo fica semanas no corpo (bula).
+- ~7% são metabolizadores lentos do CYP2D6: têm mais S-fluoxetina e menos S-norfluoxetina, com a mesma soma ativa (bula).
+
+## Aprofundar
+
+### Alvos
+
+- SERT: Ki ~2 nM, mediana de 14 ensaios (0,3–98) (ChEMBL).
+- **5-HT2C:** Ki ~65–97 nM; antagonista competitivo e reversível, mas o bloqueio funcional precisou de concentração micromolar (Ni 1997).
+- Sigma-1: Ki ~210 nM (ChEMBL).
+- M1: Ki ~770 nM (ChEMBL).
+- NET: Ki ~1.500 nM (440–2.000); DAT: Ki ~6.000 nM (ChEMBL).
+
+### Do bloqueio ao efeito
+
+- O autorreceptor 5-HT1A da rafe freia o disparo do neurônio serotoninérgico quando a serotonina sobe ali (Yohn 2017).
+- Com o uso crônico do ISRS, esse autorreceptor dessensibiliza e o freio se desfaz, num processo de semanas (Yohn 2017).
+- O excesso de atividade do 5-HT2C pode participar da depressão e da ansiedade; a agomelatina, que bloqueia o 5-HT2C, é antidepressiva e ansiolítica (Yohn 2017).
+- Os receptores acoplados a AMPc ativam PKA e o fator de transcrição CREB, que comanda genes de plasticidade como o BDNF (Liu 2017).
+- Antidepressivos aumentam os fatores neurotróficos e melhoram a plasticidade no hipocampo e no córtex pré-frontal (Liu 2017).
+
+**Fontes:** fda-fluoxetina, rename-2024, anvisa-rdc-985-2025, chembl, ni-miledi-1997, yohn-2017, liu-2017

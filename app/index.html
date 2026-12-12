@@ -168,7 +168,7 @@ details.ar .rows{padding:0 0 10px 38px}
 details.ar .row{border-left:3px solid var(--cat-s);padding-left:8px}
 details.ar .row:hover{border-left-color:var(--cat)}
 .tag.sel{background:var(--ink);color:var(--bg)}
-.abas{position:sticky;top:calc(env(safe-area-inset-top) + 66px);z-index:4;display:grid;gap:4px;margin:16px 0 4px;padding:4px;border-radius:16px;background:var(--card2);box-shadow:0 0 0 6px var(--bg)}
+.abas{position:sticky;top:calc(env(safe-area-inset-top) + 66px);z-index:4;display:grid;gap:4px;overflow-x:auto;margin:16px 0 4px;padding:4px;border-radius:16px;background:var(--card2);box-shadow:0 0 0 6px var(--bg)}
 .abas button{min-height:44px;border:0;border-radius:12px;background:transparent;color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:4px}
 .abas button[aria-selected=true]{background:var(--ink);color:var(--bg)}
 .aba>h3:first-child{margin-top:16px}
@@ -546,7 +546,7 @@ function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
  const em=(x.em||[]).length?`<h3>Usado nas condutas</h3><div class="rows">${x.em.map(k=>row('tema-'+k,{t:T[k].t,s:areaName(T[k].a),ic:I.list},'',paletteForArea(T[k].a))).join('')}</div>`:'';
  const head=`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span>${sel}</div><p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:15px">${esc(x.b)}</p>${JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():''}`;
  if(x.abas){const n=x.abas.length;
-  return{title:x.n,html:`${head}<div class="cl warn">${md(x.al)}</div><div class="abas" role="tablist" aria-label="Seções da ficha" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${x.abas.map((a,i)=>`<button type="button" role="tab" id="ab-${i}" aria-controls="ap-${i}" aria-selected="${i===0}" data-aba="${i}">${esc(a.t)}</button>`).join('')}</div>${x.abas.map((a,i)=>`<section class="aba" role="tabpanel" id="ap-${i}" aria-labelledby="ab-${i}"${i?' hidden':''}>${blocks(a.b)}${i===0?em:''}</section>`).join('')}${fontes(x.f,x.src,x.up)}`}}
+  return{title:x.n,html:`${head}<div class="cl warn">${md(x.al)}</div><div class="abas" role="tablist" aria-label="Seções da ficha" style="grid-template-columns:repeat(${n},minmax(min-content,1fr))">${x.abas.map((a,i)=>`<button type="button" role="tab" id="ab-${i}" aria-controls="ap-${i}" aria-selected="${i===0}" data-aba="${i}">${esc(a.t)}</button>`).join('')}</div>${x.abas.map((a,i)=>`<section class="aba" role="tabpanel" id="ap-${i}" aria-labelledby="ab-${i}"${i?' hidden':''}>${blocks(a.b)}${i===0?em:''}</section>`).join('')}${fontes(x.f,x.src,x.up)}`}}
  return{title:x.n,html:`${head}<h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${em}${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}${fontes(x.f,x.src,x.up)}`}}
 
 /* Escalas do paciente crítico: itens, pontos e cortes idênticos ao guia anterior (seção escalas).

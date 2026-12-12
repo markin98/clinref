@@ -277,6 +277,19 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-apixabana | Eliquis (apixaban) — prescribing information (BMS/Pfizer, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0 |
 | fda-dabigatrana | Pradaxa cápsulas (dabigatran etexilate) — prescribing information (Boehringer Ingelheim, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9 |
 
+## Fichas — psiquiátricas
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| fda-sertralina | Zoloft (sertraline hydrochloride) — prescribing information (Pfizer, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7 |
+| fda-fluoxetina | Prozac (fluoxetine) — prescribing information (Lilly, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c88f33ed-6dfb-4c5e-bc01-d8e36dd97299 |
+| anvisa-rdc-985-2025 | ANVISA — RDC nº 985, de 29/07/2025: atualização do Anexo I da Portaria SVS/MS nº 344/1998 (listas de substâncias controladas; selo de receituário) | 2025 | vigente | https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/copy4_of_ResoluodaDiretoriaColegiadaRDCn985de29072025.pdf |
+| chembl | ChEMBL (EMBL-EBI) — afinidades medidas (Ki) por alvo humano; valores variam por ensaio: usar como ordem de grandeza | consultada em 2026-12 | vigente | https://www.ebi.ac.uk/chembl/ |
+| sanchez-2014 | Sanchez C, Reines EH, Montgomery SA — A comparative review of escitalopram, paroxetine, and sertraline: Are they all alike? Int Clin Psychopharmacol 2014;29:185–196 (afinidades, seletividade, ocupação do SERT) | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4047306/ |
+| yohn-2017 | Yohn CN, Gergues MM, Samuels BA — The role of 5-HT receptors in depression. Mol Brain 2017;10:28 (autorreceptor 5-HT1A, 5-HT2C) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5483313/ |
+| liu-2017 | Liu B et al. — From Serotonin to Neuroplasticity: Evolvement of Theories for Major Depressive Disorder. Front Cell Neurosci 2017;11:305 (AMPc–CREB–BDNF, neuroplasticidade) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5624993/ |
+| ni-miledi-1997 | Ni YG, Miledi R — Blockage of 5HT2C serotonin receptors by fluoxetine (Prozac). Proc Natl Acad Sci U S A 1997;94:2036–2040 | 1997 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC20038/ |
+
 ## Atualização por diretriz — emergência, cardio e respiratório
 
 | Chave | Fonte | Versão/Ano | Situação | Link |

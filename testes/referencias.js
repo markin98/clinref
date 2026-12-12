@@ -54,8 +54,8 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
 
     await page.goto(BASE + '/app/#farmaco-fluoxetina');
     h = await hrefs('#v-det .rows a.row');
-    ok(h.includes('#referencia-stahl') && h.includes('#referencia-pdsp-ki'), 'ficha: fontes da linha **Fontes:** viram links', h);
-    await page.goto(BASE + '/app/#referencia-stahl');
+    ok(h.includes('#referencia-fda-fluoxetina') && h.includes('#referencia-chembl'), 'ficha: fontes da linha **Fontes:** viram links', h);
+    await page.goto(BASE + '/app/#referencia-chembl');
     ok((await hrefs('#v-det .rows a.row')).includes('#farmaco-fluoxetina'), 'referência: "Citada em" leva à ficha que a cita');
 
     await page.goto(BASE + '/app/#tema-agitacao');

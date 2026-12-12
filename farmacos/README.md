@@ -17,8 +17,8 @@ O script `scripts/build.py` lê estas fichas e gera `app/dados.js`.
 ## Ficha completa (formato novo, em migração)
 
 Pedido do Markim (2026-12-10): fichas tão completas quanto as de um bulário comercial, mas organizadas
-para o plantão. A ficha completa troca os campos longos do cabeçalho por **4 abas** no corpo, como
-títulos `##`, nesta ordem; cada seção é um `###`, com uma afirmação por item e a fonte entre parênteses
+para o plantão. A ficha completa troca os campos longos do cabeçalho por **4 abas** no corpo (5 com
+Aprofundar), como títulos `##`, nesta ordem; cada seção é um `###`, com uma afirmação por item e a fonte entre parênteses
 (`(bula)`, `(NICE)`...). Seção sem fonte aberta **não entra** (regra 3 de `docs/MIGRACAO.md`). Exemplo:
 `heparina.md`.
 
@@ -28,6 +28,7 @@ títulos `##`, nesta ordem; cada seção é um `###`, com uma afirmação por it
 | `## Ajustes` | Renal (faixas de ClCr, diálise); Hepático; Idoso; Peso extremo; Gestação; Lactação |
 | `## Segurança` | Contraindicações; Alertas graves; Efeitos adversos; Interações; Monitorização; Superdose e reversão; Perioperatório |
 | `## Sobre` | Mecanismo; Farmacocinética (início, pico, meia-vida, eliminação); Nomes comerciais |
+| `## Aprofundar` (opcional; nas psiquiátricas) | Alvos (afinidades, Ki como ordem de grandeza); Do bloqueio ao efeito (o que a bula não explica: autorreceptor, plasticidade). Só fonte aberta (revisão no PMC, ChEMBL); o que já está em Sobre não se repete. Exemplo: `fluoxetina.md` |
 
 - Cabeçalho da ficha completa: `farmaco`, `classe_app`, `subclasse`, `marcas`, `uso` (uma linha: para que
   serve), `alertas` (só o que mata, 1–2 itens; aparece em destaque acima das abas), `status`, `atualizado`.
