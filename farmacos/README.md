@@ -95,6 +95,7 @@ nunca um arquivo novo.
 | Carbamazepina | psicofarmaco | Estabilizador | — | [carbamazepina.md](carbamazepina.md) |
 | Cetamina | emergencia | Anestésico dissociativo | — | [cetamina.md](cetamina.md) |
 | Cisatracúrio | emergencia | Bloqueador neuromuscular | — | [cisatracurio.md](cisatracurio.md) |
+| Citalopram | psicofarmaco | ISRS | sim | [citalopram.md](citalopram.md) |
 | Clomipramina | psicofarmaco | Tricíclico | — | [clomipramina.md](clomipramina.md) |
 | Clonazepam | psicofarmaco | BZD | — | [clonazepam.md](clonazepam.md) |
 | Clonidina | cronico | Agonista α2 | — | [clonidina.md](clonidina.md) |
@@ -105,7 +106,7 @@ nunca um arquivo novo.
 | Clozapina | psicofarmaco | Atípico | — | [clozapina.md](clozapina.md) |
 | Dabigatrana | cronico | Anticoagulante oral direto | — | [dabigatrana.md](dabigatrana.md) |
 | Deslanosídeo | emergencia | Digitálico | — | [deslanosideo.md](deslanosideo.md) |
-| Desvenlafaxina | psicofarmaco | IRSN | — | [desvenlafaxina.md](desvenlafaxina.md) |
+| Desvenlafaxina | psicofarmaco | IRSN | sim | [desvenlafaxina.md](desvenlafaxina.md) |
 | Dexametasona | emergencia | Corticoide | — | [dexametasona.md](dexametasona.md) |
 | Dexmedetomidina | emergencia | Agonista α2 | — | [dexmedetomidina.md](dexmedetomidina.md) |
 | Diazepam | psicofarmaco | BZD | — | [diazepam.md](diazepam.md) |
@@ -113,16 +114,16 @@ nunca um arquivo novo.
 | Dissulfiram | psicofarmaco | Aversivo | — | [dissulfiram.md](dissulfiram.md) |
 | Dobutamina | emergencia | Inotrópico β1 | — | [dobutamina.md](dobutamina.md) |
 | Dopamina | emergencia | Catecolamina | — | [dopamina.md](dopamina.md) |
-| Duloxetina | psicofarmaco | IRSN | — | [duloxetina.md](duloxetina.md) |
+| Duloxetina | psicofarmaco | IRSN | sim | [duloxetina.md](duloxetina.md) |
 | Enoxaparina | emergencia | Heparina de baixo peso molecular | — | [enoxaparina.md](enoxaparina.md) |
-| Escitalopram | psicofarmaco | ISRS | — | [escitalopram.md](escitalopram.md) |
+| Escitalopram | psicofarmaco | ISRS | sim | [escitalopram.md](escitalopram.md) |
 | Etomidato | emergencia | Hipnótico | — | [etomidato.md](etomidato.md) |
 | Fenitoína | emergencia | Anticonvulsivante | — | [fenitoina.md](fenitoina.md) |
 | Fenobarbital | emergencia | Barbitúrico | — | [fenobarbital.md](fenobarbital.md) |
 | Fentanil | emergencia | Opioide | — | [fentanil.md](fentanil.md) |
 | Flumazenil | emergencia | Antagonista benzodiazepínico | — | [flumazenil.md](flumazenil.md) |
 | Fluoxetina | psicofarmaco | ISRS | sim | [fluoxetina.md](fluoxetina.md) |
-| Fluvoxamina | psicofarmaco | ISRS | — | [fluvoxamina.md](fluvoxamina.md) |
+| Fluvoxamina | psicofarmaco | ISRS | sim | [fluvoxamina.md](fluvoxamina.md) |
 | Furosemida EV | emergencia | Diurético de alça | — | [furosemida.md](furosemida.md) |
 | Gabapentina | cronico | Gabapentinoide | — | [gabapentina.md](gabapentina.md) |
 | Glicose 50% | emergencia | Glicose hipertônica | — | [glicose-50.md](glicose-50.md) |
@@ -157,7 +158,7 @@ nunca um arquivo novo.
 | Olanzapina | psicofarmaco | Atípico | — | [olanzapina.md](olanzapina.md) |
 | Ondansetrona | emergencia | Antiemético 5-HT3 | — | [ondansetrona.md](ondansetrona.md) |
 | Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
-| Paroxetina | psicofarmaco | ISRS | — | [paroxetina.md](paroxetina.md) |
+| Paroxetina | psicofarmaco | ISRS | sim | [paroxetina.md](paroxetina.md) |
 | Prednisona | emergencia | Corticoide | — | [prednisona.md](prednisona.md) |
 | Prometazina | emergencia | Anti-histamínico fenotiazínico | — | [prometazina.md](prometazina.md) |
 | Propofol | emergencia | Hipnótico | — | [propofol.md](propofol.md) |
@@ -165,7 +166,7 @@ nunca um arquivo novo.
 | Risperidona | psicofarmaco | Atípico | — | [risperidona.md](risperidona.md) |
 | Rivaroxabana | cronico | Anticoagulante oral direto | — | [rivaroxabana.md](rivaroxabana.md) |
 | Rocurônio | emergencia | Bloqueador neuromuscular | — | [rocuronio.md](rocuronio.md) |
-| Sertralina | psicofarmaco | ISRS | — | [sertralina.md](sertralina.md) |
+| Sertralina | psicofarmaco | ISRS | sim | [sertralina.md](sertralina.md) |
 | Succinilcolina (suxametônio) | emergencia | Bloqueador neuromuscular | — | [succinilcolina.md](succinilcolina.md) |
 | Sulfato de magnésio | emergencia | Sal de magnésio | — | [sulfato-magnesio.md](sulfato-magnesio.md) |
 | Tiamina (vitamina B1) | emergencia | Vitamina | — | [tiamina.md](tiamina.md) |
@@ -174,7 +175,7 @@ nunca um arquivo novo.
 | Trifluoperazina | psicofarmaco | Típico | — | [trifluoperazina.md](trifluoperazina.md) |
 | Valproato / divalproato | psicofarmaco | Estabilizador | — | [valproato-divalproato.md](valproato-divalproato.md) |
 | Varfarina | cronico | Antagonista da vitamina K | — | [varfarina.md](varfarina.md) |
-| Venlafaxina | psicofarmaco | IRSN | — | [venlafaxina.md](venlafaxina.md) |
+| Venlafaxina | psicofarmaco | IRSN | sim | [venlafaxina.md](venlafaxina.md) |
 | Vortioxetina | psicofarmaco | Multimodal | — | [vortioxetina.md](vortioxetina.md) |
 | Zolpidem | psicofarmaco | Hipnótico Z | — | [zolpidem.md](zolpidem.md) |
 | Zuclopentixol | psicofarmaco | Típico (tioxanteno) | — | [zuclopentixol.md](zuclopentixol.md) |
