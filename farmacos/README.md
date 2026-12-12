@@ -90,7 +90,7 @@ nunca um arquivo novo.
 | Biperideno | emergencia | Anticolinérgico | — | [biperideno.md](biperideno.md) |
 | Bromazepam | psicofarmaco | BZD | — | [bromazepam.md](bromazepam.md) |
 | Buprenorfina | psicofarmaco | Agonista parcial µ | — | [buprenorfina.md](buprenorfina.md) |
-| Bupropiona | psicofarmaco | IRDN | — | [bupropiona.md](bupropiona.md) |
+| Bupropiona | psicofarmaco | IRDN | sim | [bupropiona.md](bupropiona.md) |
 | Buspirona | psicofarmaco | Azapirona | — | [buspirona.md](buspirona.md) |
 | Carbamazepina | psicofarmaco | Estabilizador | — | [carbamazepina.md](carbamazepina.md) |
 | Cetamina | emergencia | Anestésico dissociativo | — | [cetamina.md](cetamina.md) |
@@ -147,7 +147,7 @@ nunca um arquivo novo.
 | Metoclopramida | emergencia | Antiemético D2 | — | [metoclopramida.md](metoclopramida.md) |
 | Metoprolol EV | emergencia | Betabloqueador | — | [metoprolol.md](metoprolol.md) |
 | Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
-| Mirtazapina | psicofarmaco | NaSSA | — | [mirtazapina.md](mirtazapina.md) |
+| Mirtazapina | psicofarmaco | NaSSA | sim | [mirtazapina.md](mirtazapina.md) |
 | Morfina | emergencia | Opioide | — | [morfina.md](morfina.md) |
 | Naloxona | emergencia | Antagonista opioide | — | [naloxona.md](naloxona.md) |
 | Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
@@ -171,7 +171,7 @@ nunca um arquivo novo.
 | Sulfato de magnésio | emergencia | Sal de magnésio | — | [sulfato-magnesio.md](sulfato-magnesio.md) |
 | Tiamina (vitamina B1) | emergencia | Vitamina | — | [tiamina.md](tiamina.md) |
 | Topiramato | psicofarmaco | Anticonvulsivante | — | [topiramato.md](topiramato.md) |
-| Trazodona | psicofarmaco | SARI | — | [trazodona.md](trazodona.md) |
+| Trazodona | psicofarmaco | SARI | sim | [trazodona.md](trazodona.md) |
 | Trifluoperazina | psicofarmaco | Típico | — | [trifluoperazina.md](trifluoperazina.md) |
 | Valproato / divalproato | psicofarmaco | Estabilizador | — | [valproato-divalproato.md](valproato-divalproato.md) |
 | Varfarina | cronico | Antagonista da vitamina K | — | [varfarina.md](varfarina.md) |

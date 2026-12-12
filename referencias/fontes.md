@@ -307,6 +307,12 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | sansone-2014 | Sansone RA, Sansone LA — Serotonin norepinephrine reuptake inhibitors: a pharmacological comparison. Innov Clin Neurosci 2014;11(3-4):37–42 (proporção SERT:NET, inibição em sequência, meia-vida) | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4008300/ |
 | obata-2017 | Obata H — Analgesic mechanisms of antidepressants for neuropathic pain. Int J Mol Sci 2017;18:2483 (noradrenalina medular, α2, via descendente do locus coeruleus) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5713449/ |
 | moron-2002 | Morón JA et al. — Dopamine uptake through the norepinephrine transporter in brain regions with low levels of the dopamine transporter: evidence from knock-out mouse lines. J Neurosci 2002;22:389–395 | 2002 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6758674/ |
+| fda-bupropiona | Wellbutrin XL (bupropion hydrochloride extended-release) — prescribing information (Bausch Health, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a435da9d-f6e8-4ddc-897d-8cd2bf777b21 |
+| cima-bupropiona | AEMPS (Espanha) — Zyntabac 150 mg comprimidos de liberação prolongada: ficha técnica (CIMA) (cessação do tabagismo) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/63265/FT_63265.html |
+| stahl-2004 | Stahl SM et al. — A review of the neuropharmacology of bupropion, a dual norepinephrine and dopamine reuptake inhibitor. Prim Care Companion J Clin Psychiatry 2004;6:159–166 (ocupação do DAT, accumbens, pré-frontal, tabagismo) | 2004 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC514842/ |
+| fda-mirtazapina | Remeron e RemeronSolTab (mirtazapine) — prescribing information (Organon, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887 |
+| anttila-2001 | Anttila SA, Leinonen EV — A review of the pharmacological and clinical profile of mirtazapine. CNS Drug Rev 2001;7:249–264 (antagonismo α2, 5-HT2 e 5-HT3; resumo aberto) | 2001 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6494141/ |
+| cuomo-2026 | Cuomo A et al. — A narrative review on trazodone as a multimodal and multifunctional antidepressant. Ann Gen Psychiatry 2026;25:32 (ocupação por dose, insônia, farmacocinética) | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13112903/ |
 
 ## Atualização por diretriz — emergência, cardio e respiratório
 
