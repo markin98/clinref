@@ -154,7 +154,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-desvenlafaxina | Pristiq (desvenlafaxine) extended-release tablets — prescribing information (Pfizer/Wyeth, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce |
 | fda-trazodona | Trazodone hydrochloride tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed3039d8-3d27-4b71-a4b0-812943c9457f |
 | fda-olanzapina | Olanzapine tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8626e68-088d-47ff-bf06-489a778815aa |
-| fda-clonazepam | Clonazepam tablets — prescribing information (DailyMed) | 2008 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acbce0e8-5098-4785-943b-8bdb5ff17fab |
+| fda-clonazepam | Klonopin (clonazepam) tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1 |
 | fda-imipramina | Imipramine hydrochloride tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5f60cf1-6f14-40a3-a794-9d69b28088d8 |
 | fda-amitriptilina | Amitriptyline hydrochloride tablets — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33807ee6-8443-4613-8bbe-d66f6010fc60 |
 
@@ -327,6 +327,15 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-clomipramina | Anafranil (clomipramine hydrochloride) capsules — prescribing information (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4074b555-7635-41a9-809d-fae3b3610059 |
 | cima-clomipramina | AEMPS (Espanha) — Anafranil 25 mg comprimidos recubiertos: ficha técnica (CIMA) (depressão, fobias, pânico, cataplexia, enurese, QT, interações, gestação) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/44656/FT_44656.html |
 | cima-imipramina | AEMPS (Espanha) — Tofranil 25 mg comprimidos recubiertos: ficha técnica (CIMA) (pânico, dor crônica, idoso, contraindicações, farmacocinética, superdose) | 2025 | vigente | https://cima.aemps.es/cima/dochtml/ft/31004/FT_31004.html |
+| fda-alprazolam | Xanax (alprazolam) tablets — prescribing information (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb5cf72e-3a41-41a8-9a38-80f974eca33f |
+| fda-alprazolam-xr | Xanax XR (alprazolam) extended-release tablets — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8990714-c2f5-4b0c-9f1c-91d77156d962 |
+| cima-alprazolam | AEMPS (Espanha) — Trankimazin: ficha técnica (CIMA) (ansiedade, pânico, gotas, interações, superdose) | 2021 | vigente | https://cima.aemps.es/cima/dochtml/ft/56026/FT_56026.html |
+| cima-clonazepam | AEMPS (Espanha) — Rivotril: ficha técnica (CIMA) (epilepsia, gotas, insuficiência hepática, nível sérico, superdose) | 2019 | vigente | https://cima.aemps.es/cima/dochtml/ft/52334/FT_52334.html |
+| fda-diazepam | Valium (diazepam) tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554baee5-b171-4452-a50a-41a0946f956c |
+| fda-diazepam-inj | Diazepam injection, USP (Hospira) — prescribing information (DailyMed) (estado de mal, velocidade EV, propilenoglicol) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e7dd743-a87b-4ab3-b6ae-f116cd0c8b0f |
+| cima-diazepam | AEMPS (Espanha) — Valium 5 e 10 mg comprimidos: ficha técnica (CIMA) (idoso, hepatopatia, interações por CYP3A4/2C19, metabolizador lento) | 2021 | vigente | https://cima.aemps.es/cima/dochtml/ft/39905/FT_39905.html |
+| cima-diazepam-inj | AEMPS (Espanha) — Valium 10 mg/2 mL solução injetável: ficha técnica (CIMA) (estado de mal em mg/kg, eclâmpsia, tétano, adsorção ao PVC) | 2025 | vigente | https://cima.aemps.es/cima/dochtml/ft/39943/FT_39943.html |
+| engin-2022 | Engin E — GABAA receptor subtypes and benzodiazepine use, misuse, and abuse. Front Psychiatry 2022;13:1060949 (subunidades α, tolerância, reforço) | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9879605/ |
 
 ## Atualização por diretriz — emergência, cardio e respiratório
 
