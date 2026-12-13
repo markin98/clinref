@@ -79,6 +79,7 @@ nunca um arquivo novo.
 | AAS (ácido acetilsalicílico) | emergencia | Antiagregante | — | [acido-acetilsalicilico.md](acido-acetilsalicilico.md) |
 | Adenosina | emergencia | Antiarrítmico | — | [adenosina.md](adenosina.md) |
 | Adrenalina (epinefrina) | emergencia | Catecolamina | — | [adrenalina.md](adrenalina.md) |
+| Agomelatina | psicofarmaco | Melatoninérgico | sim | [agomelatina.md](agomelatina.md) |
 | Alprazolam | psicofarmaco | BZD | — | [alprazolam.md](alprazolam.md) |
 | Amiodarona | emergencia | Antiarrítmico | — | [amiodarona.md](amiodarona.md) |
 | Amitriptilina | psicofarmaco | Tricíclico | — | [amitriptilina.md](amitriptilina.md) |
@@ -116,6 +117,7 @@ nunca um arquivo novo.
 | Dopamina | emergencia | Catecolamina | — | [dopamina.md](dopamina.md) |
 | Duloxetina | psicofarmaco | IRSN | sim | [duloxetina.md](duloxetina.md) |
 | Enoxaparina | emergencia | Heparina de baixo peso molecular | — | [enoxaparina.md](enoxaparina.md) |
+| Escetamina (spray nasal) | psicofarmaco | Antagonista NMDA | sim | [escetamina.md](escetamina.md) |
 | Escitalopram | psicofarmaco | ISRS | sim | [escitalopram.md](escitalopram.md) |
 | Etomidato | emergencia | Hipnótico | — | [etomidato.md](etomidato.md) |
 | Fenitoína | emergencia | Anticonvulsivante | — | [fenitoina.md](fenitoina.md) |
@@ -148,6 +150,7 @@ nunca um arquivo novo.
 | Metoprolol EV | emergencia | Betabloqueador | — | [metoprolol.md](metoprolol.md) |
 | Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
 | Mirtazapina | psicofarmaco | NaSSA | sim | [mirtazapina.md](mirtazapina.md) |
+| Moclobemida | psicofarmaco | IMAO-A reversível | sim | [moclobemida.md](moclobemida.md) |
 | Morfina | emergencia | Opioide | — | [morfina.md](morfina.md) |
 | Naloxona | emergencia | Antagonista opioide | — | [naloxona.md](naloxona.md) |
 | Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
@@ -171,6 +174,7 @@ nunca um arquivo novo.
 | Sulfato de magnésio | emergencia | Sal de magnésio | — | [sulfato-magnesio.md](sulfato-magnesio.md) |
 | Tiamina (vitamina B1) | emergencia | Vitamina | — | [tiamina.md](tiamina.md) |
 | Topiramato | psicofarmaco | Anticonvulsivante | — | [topiramato.md](topiramato.md) |
+| Tranilcipromina | psicofarmaco | IMAO irreversível | sim | [tranilcipromina.md](tranilcipromina.md) |
 | Trazodona | psicofarmaco | SARI | sim | [trazodona.md](trazodona.md) |
 | Trifluoperazina | psicofarmaco | Típico | — | [trifluoperazina.md](trifluoperazina.md) |
 | Valproato / divalproato | psicofarmaco | Estabilizador | — | [valproato-divalproato.md](valproato-divalproato.md) |
