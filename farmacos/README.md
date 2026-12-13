@@ -82,7 +82,7 @@ nunca um arquivo novo.
 | Agomelatina | psicofarmaco | Melatoninérgico | sim | [agomelatina.md](agomelatina.md) |
 | Alprazolam | psicofarmaco | BZD | — | [alprazolam.md](alprazolam.md) |
 | Amiodarona | emergencia | Antiarrítmico | — | [amiodarona.md](amiodarona.md) |
-| Amitriptilina | psicofarmaco | Tricíclico | — | [amitriptilina.md](amitriptilina.md) |
+| Amitriptilina | psicofarmaco | Tricíclico | sim | [amitriptilina.md](amitriptilina.md) |
 | Apixabana | cronico | Anticoagulante oral direto | — | [apixabana.md](apixabana.md) |
 | Aripiprazol | psicofarmaco | Atípico (agonista parcial) | — | [aripiprazol.md](aripiprazol.md) |
 | Atomoxetina | psicofarmaco | Não estimulante | — | [atomoxetina.md](atomoxetina.md) |
@@ -157,7 +157,7 @@ nunca um arquivo novo.
 | Nitroglicerina EV | emergencia | Nitrato | — | [nitroglicerina.md](nitroglicerina.md) |
 | Nitroprussiato de sódio | emergencia | Vasodilatador | — | [nitroprussiato.md](nitroprussiato.md) |
 | Noradrenalina (norepinefrina) | emergencia | Vasopressor | — | [noradrenalina.md](noradrenalina.md) |
-| Nortriptilina | psicofarmaco | Tricíclico | — | [nortriptilina.md](nortriptilina.md) |
+| Nortriptilina | psicofarmaco | Tricíclico | sim | [nortriptilina.md](nortriptilina.md) |
 | Olanzapina | psicofarmaco | Atípico | — | [olanzapina.md](olanzapina.md) |
 | Ondansetrona | emergencia | Antiemético 5-HT3 | — | [ondansetrona.md](ondansetrona.md) |
 | Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
