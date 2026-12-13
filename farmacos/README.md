@@ -80,7 +80,7 @@ nunca um arquivo novo.
 | Adenosina | emergencia | Antiarrítmico | — | [adenosina.md](adenosina.md) |
 | Adrenalina (epinefrina) | emergencia | Catecolamina | — | [adrenalina.md](adrenalina.md) |
 | Agomelatina | psicofarmaco | Melatoninérgico | sim | [agomelatina.md](agomelatina.md) |
-| Alprazolam | psicofarmaco | BZD | — | [alprazolam.md](alprazolam.md) |
+| Alprazolam | psicofarmaco | BZD | sim | [alprazolam.md](alprazolam.md) |
 | Amiodarona | emergencia | Antiarrítmico | — | [amiodarona.md](amiodarona.md) |
 | Amitriptilina | psicofarmaco | Tricíclico | sim | [amitriptilina.md](amitriptilina.md) |
 | Apixabana | cronico | Anticoagulante oral direto | — | [apixabana.md](apixabana.md) |
@@ -98,7 +98,7 @@ nunca um arquivo novo.
 | Cisatracúrio | emergencia | Bloqueador neuromuscular | — | [cisatracurio.md](cisatracurio.md) |
 | Citalopram | psicofarmaco | ISRS | sim | [citalopram.md](citalopram.md) |
 | Clomipramina | psicofarmaco | Tricíclico | sim | [clomipramina.md](clomipramina.md) |
-| Clonazepam | psicofarmaco | BZD | — | [clonazepam.md](clonazepam.md) |
+| Clonazepam | psicofarmaco | BZD | sim | [clonazepam.md](clonazepam.md) |
 | Clonidina | cronico | Agonista α2 | — | [clonidina.md](clonidina.md) |
 | Clopidogrel | emergencia | Antiagregante | — | [clopidogrel.md](clopidogrel.md) |
 | Cloreto de potássio (KCl) | emergencia | Repositor de potássio | — | [cloreto-potassio.md](cloreto-potassio.md) |
@@ -110,7 +110,7 @@ nunca um arquivo novo.
 | Desvenlafaxina | psicofarmaco | IRSN | sim | [desvenlafaxina.md](desvenlafaxina.md) |
 | Dexametasona | emergencia | Corticoide | — | [dexametasona.md](dexametasona.md) |
 | Dexmedetomidina | emergencia | Agonista α2 | — | [dexmedetomidina.md](dexmedetomidina.md) |
-| Diazepam | psicofarmaco | BZD | — | [diazepam.md](diazepam.md) |
+| Diazepam | psicofarmaco | BZD | sim | [diazepam.md](diazepam.md) |
 | Dipirona (metamizol) | emergencia | Analgésico e antitérmico | — | [dipirona.md](dipirona.md) |
 | Dissulfiram | psicofarmaco | Aversivo | — | [dissulfiram.md](dissulfiram.md) |
 | Dobutamina | emergencia | Inotrópico β1 | — | [dobutamina.md](dobutamina.md) |
