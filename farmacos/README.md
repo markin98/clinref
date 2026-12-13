@@ -82,7 +82,7 @@ nunca um arquivo novo.
 | Agomelatina | psicofarmaco | Melatoninérgico | sim | [agomelatina.md](agomelatina.md) |
 | Alprazolam | psicofarmaco | BZD | — | [alprazolam.md](alprazolam.md) |
 | Amiodarona | emergencia | Antiarrítmico | — | [amiodarona.md](amiodarona.md) |
-| Amitriptilina | psicofarmaco | Tricíclico | — | [amitriptilina.md](amitriptilina.md) |
+| Amitriptilina | psicofarmaco | Tricíclico | sim | [amitriptilina.md](amitriptilina.md) |
 | Apixabana | cronico | Anticoagulante oral direto | — | [apixabana.md](apixabana.md) |
 | Aripiprazol | psicofarmaco | Atípico (agonista parcial) | — | [aripiprazol.md](aripiprazol.md) |
 | Atomoxetina | psicofarmaco | Não estimulante | — | [atomoxetina.md](atomoxetina.md) |
@@ -97,7 +97,7 @@ nunca um arquivo novo.
 | Cetamina | emergencia | Anestésico dissociativo | — | [cetamina.md](cetamina.md) |
 | Cisatracúrio | emergencia | Bloqueador neuromuscular | — | [cisatracurio.md](cisatracurio.md) |
 | Citalopram | psicofarmaco | ISRS | sim | [citalopram.md](citalopram.md) |
-| Clomipramina | psicofarmaco | Tricíclico | — | [clomipramina.md](clomipramina.md) |
+| Clomipramina | psicofarmaco | Tricíclico | sim | [clomipramina.md](clomipramina.md) |
 | Clonazepam | psicofarmaco | BZD | — | [clonazepam.md](clonazepam.md) |
 | Clonidina | cronico | Agonista α2 | — | [clonidina.md](clonidina.md) |
 | Clopidogrel | emergencia | Antiagregante | — | [clopidogrel.md](clopidogrel.md) |
@@ -134,7 +134,7 @@ nunca um arquivo novo.
 | Heparina não fracionada | emergencia | Anticoagulante parenteral | — | [heparina.md](heparina.md) |
 | Hidralazina EV | emergencia | Vasodilatador | — | [hidralazina.md](hidralazina.md) |
 | Hidrocortisona | emergencia | Corticoide | — | [hidrocortisona.md](hidrocortisona.md) |
-| Imipramina | psicofarmaco | Tricíclico | — | [imipramina.md](imipramina.md) |
+| Imipramina | psicofarmaco | Tricíclico | sim | [imipramina.md](imipramina.md) |
 | Insulina regular | emergencia | Insulina | — | [insulina-regular.md](insulina-regular.md) |
 | Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
 | Levomepromazina | psicofarmaco | Típico | — | [levomepromazina.md](levomepromazina.md) |
@@ -157,7 +157,7 @@ nunca um arquivo novo.
 | Nitroglicerina EV | emergencia | Nitrato | — | [nitroglicerina.md](nitroglicerina.md) |
 | Nitroprussiato de sódio | emergencia | Vasodilatador | — | [nitroprussiato.md](nitroprussiato.md) |
 | Noradrenalina (norepinefrina) | emergencia | Vasopressor | — | [noradrenalina.md](noradrenalina.md) |
-| Nortriptilina | psicofarmaco | Tricíclico | — | [nortriptilina.md](nortriptilina.md) |
+| Nortriptilina | psicofarmaco | Tricíclico | sim | [nortriptilina.md](nortriptilina.md) |
 | Olanzapina | psicofarmaco | Atípico | — | [olanzapina.md](olanzapina.md) |
 | Ondansetrona | emergencia | Antiemético 5-HT3 | — | [ondansetrona.md](ondansetrona.md) |
 | Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
