@@ -315,6 +315,13 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | cuomo-2026 | Cuomo A et al. — A narrative review on trazodone as a multimodal and multifunctional antidepressant. Ann Gen Psychiatry 2026;25:32 (ocupação por dose, insônia, farmacocinética) | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13112903/ |
 | fda-vortioxetina | Trintellix (vortioxetine) — prescribing information (Takeda, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a5b68e2-14d0-419d-9ec6-1ca97145e838 |
 | katona-2014 | Katona CL, Katona CP — New generation multi-modal antidepressants: focus on vortioxetine for major depressive disorder. Neuropsychiatr Dis Treat 2014;10:349–354 (neurotransmissores por região, memória em ratos) | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3933721/ |
+| fda-tranilcipromina | Parnate (tranylcypromine) — prescribing information (Advanz Pharma, DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b72d8187-dfcc-4ea0-b5e9-c0be95b69a27 |
+| cima-moclobemida | AEMPS (Espanha) — Manerix 150 e 300 mg comprimidos: ficha técnica (CIMA) | 2023 | vigente | https://cima.aemps.es/cima/dochtml/ft/59169/FT_59169.html |
+| cima-agomelatina | AEMPS (Espanha) — Valdoxan 25 mg comprimidos: ficha técnica (CIMA; autorização europeia) | 2025 | vigente | https://cima.aemps.es/cima/dochtml/ft/08499003/FT_08499003.html |
+| fda-escetamina | Spravato (esketamine) nasal spray — prescribing information (Janssen, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed |
+| finberg-2016 | Finberg JPM, Rabey JM — Inhibitors of MAO-A and MAO-B in psychiatry and neurology. Front Pharmacol 2016;7:340 (MAO-A e MAO-B, inibição irreversível, efeito queijo, RIMA; um autor é codesenvolvedor da rasagilina) | 2016 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5067815/ |
+| millan-2022 | Millan MJ — Agomelatine for the treatment of generalized anxiety disorder: focus on its distinctive mechanism of action. Ther Adv Psychopharmacol 2022;12:20451253221105128 (5-HT2C, MT1 e MT2, circuitos; autor ex-funcionário do fabricante) | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9251978/ |
+| van-hoogdalem-2026 | van Hoogdalem MW et al. — Esketamine nasal spray: mechanism of action, clinical, and translational science. Clin Transl Sci 2026;19(4):e70527 (NMDA, glutamato, BDNF e mTORC1; autores funcionários do fabricante) | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13045265/ |
 
 ## Atualização por diretriz — emergência, cardio e respiratório
 
