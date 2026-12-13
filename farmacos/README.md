@@ -97,7 +97,7 @@ nunca um arquivo novo.
 | Cetamina | emergencia | Anestésico dissociativo | — | [cetamina.md](cetamina.md) |
 | Cisatracúrio | emergencia | Bloqueador neuromuscular | — | [cisatracurio.md](cisatracurio.md) |
 | Citalopram | psicofarmaco | ISRS | sim | [citalopram.md](citalopram.md) |
-| Clomipramina | psicofarmaco | Tricíclico | — | [clomipramina.md](clomipramina.md) |
+| Clomipramina | psicofarmaco | Tricíclico | sim | [clomipramina.md](clomipramina.md) |
 | Clonazepam | psicofarmaco | BZD | — | [clonazepam.md](clonazepam.md) |
 | Clonidina | cronico | Agonista α2 | — | [clonidina.md](clonidina.md) |
 | Clopidogrel | emergencia | Antiagregante | — | [clopidogrel.md](clopidogrel.md) |
@@ -134,7 +134,7 @@ nunca um arquivo novo.
 | Heparina não fracionada | emergencia | Anticoagulante parenteral | — | [heparina.md](heparina.md) |
 | Hidralazina EV | emergencia | Vasodilatador | — | [hidralazina.md](hidralazina.md) |
 | Hidrocortisona | emergencia | Corticoide | — | [hidrocortisona.md](hidrocortisona.md) |
-| Imipramina | psicofarmaco | Tricíclico | — | [imipramina.md](imipramina.md) |
+| Imipramina | psicofarmaco | Tricíclico | sim | [imipramina.md](imipramina.md) |
 | Insulina regular | emergencia | Insulina | — | [insulina-regular.md](insulina-regular.md) |
 | Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
 | Levomepromazina | psicofarmaco | Típico | — | [levomepromazina.md](levomepromazina.md) |

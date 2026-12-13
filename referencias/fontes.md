@@ -324,6 +324,9 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | van-hoogdalem-2026 | van Hoogdalem MW et al. — Esketamine nasal spray: mechanism of action, clinical, and translational science. Clin Transl Sci 2026;19(4):e70527 (NMDA, glutamato, BDNF e mTORC1; autores funcionários do fabricante) | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13045265/ |
 | fda-nortriptilina | Nortriptyline hydrochloride capsules — prescribing information (Zydus, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f22dce73-b895-4fe2-8cf7-816dca93c246 |
 | cima-amitriptilina | AEMPS (Espanha) — Amitriptilina hidrocloruro Tarbis 25 mg comprimidos: ficha técnica (CIMA) (dor neuropática, profilaxia de cefaleia e enxaqueca, enurese, superdose) | 2024 | vigente | https://cima.aemps.es/cima/dochtml/ft/89862/FT_89862.html |
+| fda-clomipramina | Anafranil (clomipramine hydrochloride) capsules — prescribing information (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4074b555-7635-41a9-809d-fae3b3610059 |
+| cima-clomipramina | AEMPS (Espanha) — Anafranil 25 mg comprimidos recubiertos: ficha técnica (CIMA) (depressão, fobias, pânico, cataplexia, enurese, QT, interações, gestação) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/44656/FT_44656.html |
+| cima-imipramina | AEMPS (Espanha) — Tofranil 25 mg comprimidos recubiertos: ficha técnica (CIMA) (pânico, dor crônica, idoso, contraindicações, farmacocinética, superdose) | 2025 | vigente | https://cima.aemps.es/cima/dochtml/ft/31004/FT_31004.html |
 
 ## Atualização por diretriz — emergência, cardio e respiratório
 
