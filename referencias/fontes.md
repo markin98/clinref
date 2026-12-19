@@ -98,6 +98,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | ciwa-cows | CIWA-Ar (Sullivan et al., 1989); COWS | — | vigente |
 | risco-suicida | Diretrizes de avaliação e manejo do risco de suicídio (ABP, OMS, Ministério da Saúde) | vigente | vigente |
 | catatonia-bush-francis | Literatura de catatonia — escala de Bush-Francis, teste do lorazepam, ECT | vigente | vigente |
+| rasmussen-2016 | Rasmussen SA, Mazurek MF, Rosebush PI — [Catatonia: Our current understanding of its diagnosis, treatment and pathophysiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC5183991/). World J Psychiatry 2016;6:391–398 | 2016 | vigente |
 | primeiro-episodio-psicotico | Diretrizes de primeiro episódio psicótico e intervenção precoce | vigente | vigente |
 | contencao-mecanica | Recomendações sobre contenção mecânica em saúde mental (CFM, ABP) | vigente | vigente |
 | asam-bzd-tapering | Joint Clinical Practice Guideline on Benzodiazepine Tapering (ASAM + 9 sociedades), J Gen Intern Med | 2025 | vigente |
@@ -333,6 +334,9 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | cima-clonazepam | AEMPS (Espanha) — Rivotril: ficha técnica (CIMA) (epilepsia, gotas, insuficiência hepática, nível sérico, superdose) | 2019 | vigente | https://cima.aemps.es/cima/dochtml/ft/52334/FT_52334.html |
 | fda-diazepam | Valium (diazepam) tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554baee5-b171-4452-a50a-41a0946f956c |
 | fda-diazepam-inj | Diazepam injection, USP (Hospira) — prescribing information (DailyMed) (estado de mal, velocidade EV, propilenoglicol) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e7dd743-a87b-4ab3-b6ae-f116cd0c8b0f |
+| fda-lorazepam | Ativan (lorazepam) tablets — prescribing information (DailyMed) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89057c93-8155-4040-acec-64e877bd2b4c |
+| fda-lorazepam-inj | Ativan (lorazepam) injection — prescribing information (DailyMed) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e |
+| cima-lorazepam | AEMPS (Espanha) — Orfidal 1 mg comprimidos: ficha técnica (CIMA 49796) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/49796/FT_49796.html |
 | cima-diazepam | AEMPS (Espanha) — Valium 5 e 10 mg comprimidos: ficha técnica (CIMA) (idoso, hepatopatia, interações por CYP3A4/2C19, metabolizador lento) | 2021 | vigente | https://cima.aemps.es/cima/dochtml/ft/39905/FT_39905.html |
 | cima-diazepam-inj | AEMPS (Espanha) — Valium 10 mg/2 mL solução injetável: ficha técnica (CIMA) (estado de mal em mg/kg, eclâmpsia, tétano, adsorção ao PVC) | 2025 | vigente | https://cima.aemps.es/cima/dochtml/ft/39943/FT_39943.html |
 | engin-2022 | Engin E — GABAA receptor subtypes and benzodiazepine use, misuse, and abuse. Front Psychiatry 2022;13:1060949 (subunidades α, tolerância, reforço) | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9879605/ |

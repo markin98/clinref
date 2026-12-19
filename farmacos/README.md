@@ -141,7 +141,7 @@ nunca um arquivo novo.
 | Lidocaína (antiarrítmico) | emergencia | Antiarrítmico | — | [lidocaina.md](lidocaina.md) |
 | Lisdexanfetamina | psicofarmaco | Estimulante (pró-fármaco) | — | [lisdexanfetamina.md](lisdexanfetamina.md) |
 | Lítio | psicofarmaco | Estabilizador | — | [litio.md](litio.md) |
-| Lorazepam | psicofarmaco | BZD | — | [lorazepam.md](lorazepam.md) |
+| Lorazepam | psicofarmaco | BZD | sim | [lorazepam.md](lorazepam.md) |
 | Lurasidona | psicofarmaco | Atípico | — | [lurasidona.md](lurasidona.md) |
 | Metadona | psicofarmaco | Agonista µ total | — | [metadona.md](metadona.md) |
 | Metilfenidato | psicofarmaco | Estimulante | — | [metilfenidato.md](metilfenidato.md) |
