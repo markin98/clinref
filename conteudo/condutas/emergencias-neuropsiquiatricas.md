@@ -3,7 +3,7 @@ titulo: Emergências neuropsiquiátricas
 area: psiq
 ordem: 9
 tags: SNM · EPS · Wernicke
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · msd-wernicke · aus-alcool-2021 · sa-neml-tiamina · aemps-biperideno
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · msd-wernicke · rasmussen-2016 · rogers-2023 · aus-alcool-2021 · sa-neml-tiamina · aemps-biperideno
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -62,8 +62,8 @@ Gatilho: serotoninérgico associado a outro (ISRS + tramadol, triptano, IMAO, li
 | Estereotipia, maneirismo, careteamento | Movimentos repetitivos sem finalidade |
 | Agitação catatônica | Excitação sem propósito, não responsiva ao ambiente |
 
-- **Teste do lorazepam:** 1–2mg EV ou VO — melhora em minutos a poucas horas confirma o diagnóstico e já é tratamento. Onde não há lorazepam, diazepam EV serve como alternativa
-- **Tratamento:** benzodiazepínico em dose titulada e mantida; **eletroconvulsoterapia** é o tratamento definitivo nos casos refratários ou graves
+- **Teste do lorazepam:** [lorazepam](#farmaco-lorazepam) **1–2 mg EV, 1–2 mg IM ou 2 mg VO**; reavaliar após 5 min (EV), 15 min (IM) ou 30 min (VO). Queda de 50% numa escala padronizada (BFCRS) torna o diagnóstico mais provável, mas não é 100% específica (Rogers 2023). Por SL ou IM, outro esquema repete a dose após 3 h e de novo 3 h depois; dose menor em jovem, idoso, doente clínico e com suspeita de apneia do sono (Rasmussen 2016). Resposta menor na esquizofrenia (59%) e na catatonia de longa data, onde se pensa em eletroconvulsoterapia (Rasmussen 2016). Onde não há lorazepam, diazepam EV serve como alternativa
+- **Tratamento:** lorazepam em dose titulada e mantida, em geral 1–4 mg/dia, em 2–4 tomadas (até 16 mg/dia em alguns estudos); **catatonia maligna: 8 mg/dia (VO, IM ou EV), subindo até 24 mg/dia, e eletroconvulsoterapia se não houver resposta em 48–72 h** (Rogers 2023); **eletroconvulsoterapia** é o tratamento definitivo nos casos refratários ou graves
 - **Suspender ou evitar antipsicótico** enquanto catatônico — pode precipitar a forma maligna
 - **Suporte clínico é parte do tratamento:** hidratação, nutrição, profilaxia de trombose, cuidado de pele e prevenção de broncoaspiração
 - Investigar causa orgânica: infecção, distúrbio metabólico, epilepsia, encefalite autoimune
