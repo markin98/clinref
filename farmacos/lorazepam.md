@@ -71,6 +71,7 @@ atualizado: 2026-12-13
 ### Hepático
 
 - A insuficiência hepática leve ou moderada não alterou de forma significativa a depuração em dados farmacocinéticos; usar com cautela (CIMA).
+- Como todo BZD, pode piorar a encefalopatia hepática: cautela na insuficiência hepática grave ou na encefalopatia, com doses menores (bula).
 - A ficha espanhola contraindica na insuficiência hepática grave (CIMA).
 
 ### Idoso
