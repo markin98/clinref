@@ -30,9 +30,14 @@ atualizado: 2026-12-13
 
 ### Catatonia
 
-- Teste: **1–2 mg SL ou IM**; repetir após 3 h e, se necessário, mais uma vez após outras 3 h (Rasmussen 2016).
-- Usar dose menor em jovens, idosos, pacientes clinicamente comprometidos ou com suspeita de apneia; monitorar sedação e respiração (Rasmussen 2016).
-- Em uma série de 153 pacientes, 86% responderam; a resposta foi 59% na catatonia associada à esquizofrenia. Manter a dose eficaz até tratar a causa (Rasmussen 2016).
+- Teste (desafio): **1–2 mg EV, 1–2 mg IM ou 2 mg VO**; reavaliar após 5 min (EV), 15 min (IM) ou 30 min (VO) (BAP 2023).
+- Resposta positiva: queda de 50% numa escala padronizada, como a BFCRS; torna o diagnóstico mais provável, mas não é 100% específica (BAP 2023).
+- A resposta por VO costuma ser mais lenta, e a via oral é mais difícil de usar no paciente agitado ou hipocinético (BAP 2023).
+- Tratamento: a maioria dos estudos usou **1–4 mg/dia**, alguns até 16 mg/dia; há relato de benefício com 24 mg/dia. Em geral, 2–4 tomadas por dia, por VO, IM ou EV (BAP 2023).
+- Esquema de um serviço de referência: 1–2 mg SL ou IM; repetir após 3 h e, se necessário, mais uma vez após outras 3 h. Em 153 pacientes, 86% responderam; na esquizofrenia, 59% (Rasmussen 2016).
+- Dose menor em jovens, idosos, doentes clínicos e com suspeita de apneia do sono; monitorar sedação e respiração (Rasmussen 2016).
+- **Catatonia maligna:** suspender os antagonistas de dopamina e começar **8 mg/dia (VO, IM ou EV)**, subindo conforme a resposta e a tolerância até **24 mg/dia**. Sem resposta total ou parcial em 48–72 h, eletroconvulsoterapia (BAP 2023).
+- Manter a dose eficaz até tratar a causa; parar antes pode trazer a catatonia de volta (Rasmussen 2016).
 - Conduta: [emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas).
 
 ### Estado de mal epiléptico (EV)
@@ -161,4 +166,4 @@ atualizado: 2026-12-13
 | **Hipocampo, receptores GABA-A** | Reforça a inibição; quase não há tolerância à amnésia (Engin 2022) | Amnésia anterógrada, especialmente com dose sedativa (Engin 2022; bula injetável) |
 | **Área tegmentar ventral → núcleo accumbens** | Potencializa sinalização GABAérgica e pode desinibir neurônios dopaminérgicos | Reforço e risco de uso problemático (Engin 2022) |
 
-**Fontes:** fda-lorazepam, fda-lorazepam-inj, cima-lorazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, rasmussen-2016, asam-bzd-tapering, jesse-2017, kattimani-2013
+**Fontes:** fda-lorazepam, fda-lorazepam-inj, cima-lorazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, rasmussen-2016, rogers-2023, asam-bzd-tapering, jesse-2017, kattimani-2013
