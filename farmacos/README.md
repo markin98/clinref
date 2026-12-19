@@ -139,12 +139,12 @@ nunca um arquivo novo.
 | Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
 | Levomepromazina | psicofarmaco | Típico | — | [levomepromazina.md](levomepromazina.md) |
 | Lidocaína (antiarrítmico) | emergencia | Antiarrítmico | — | [lidocaina.md](lidocaina.md) |
-| Lisdexanfetamina | psicofarmaco | Estimulante (pró-fármaco) | — | [lisdexanfetamina.md](lisdexanfetamina.md) |
+| Lisdexanfetamina | psicofarmaco | Estimulante (pró-fármaco) | sim | [lisdexanfetamina.md](lisdexanfetamina.md) |
 | Lítio | psicofarmaco | Estabilizador | — | [litio.md](litio.md) |
 | Lorazepam | psicofarmaco | BZD | sim | [lorazepam.md](lorazepam.md) |
 | Lurasidona | psicofarmaco | Atípico | — | [lurasidona.md](lurasidona.md) |
 | Metadona | psicofarmaco | Agonista µ total | — | [metadona.md](metadona.md) |
-| Metilfenidato | psicofarmaco | Estimulante | — | [metilfenidato.md](metilfenidato.md) |
+| Metilfenidato | psicofarmaco | Estimulante | sim | [metilfenidato.md](metilfenidato.md) |
 | Metilprednisolona | emergencia | Corticoide | — | [metilprednisolona.md](metilprednisolona.md) |
 | Metoclopramida | emergencia | Antiemético D2 | — | [metoclopramida.md](metoclopramida.md) |
 | Metoprolol EV | emergencia | Betabloqueador | — | [metoprolol.md](metoprolol.md) |
