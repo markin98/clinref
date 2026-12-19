@@ -120,4 +120,27 @@ atualizado: 2026-12-19
 - **Meia-vida da dextroanfetamina de 10–11,3 h no adulto** e de 8,6–9,5 h em crianças de 6 a 12 anos (bula).
 - Não há acúmulo no estado de equilíbrio (bula).
 
-**Fontes:** fda-lisdexanfetamina, rename-2024, anvisa-rdc-985-2025
+## Aprofundar
+
+### Alvos
+
+- A anfetamina inibe os transportadores de dopamina (DAT) e de noradrenalina (NET), inibe o transportador vesicular de monoaminas 2 (VMAT-2) e inibe a monoamina oxidase (Faraone 2018).
+- Ao inibir o VMAT-2, libera dopamina das vesículas; a dopamina do citosol sai então por transporte reverso pelo DAT (Faraone 2018).
+- O efeito principal é subir a dopamina e a noradrenalina no meio extracelular da sinapse (Faraone 2018).
+
+### Do bloqueio ao efeito
+
+- O estriado concentra a maior parte dos DAT do cérebro e parece ser o principal sítio de ação da anfetamina; há efeito direto também no córtex e na área tegmentar ventral (Faraone 2018).
+- Em humanos sadios, a anfetamina libera dopamina em várias regiões: estriado dorsal e ventral, substância negra e partes do córtex (Faraone 2018).
+- A dopamina liberada no estriado ventral se associa à euforia e, em outro estudo, a mais desejo da droga e busca de novidade (Faraone 2018).
+- O efeito no fluxo sanguíneo cerebral depende da dose: doses menores diminuem o fluxo nos córtices frontal e temporal e no estriado, e doses maiores aumentam no cíngulo anterior, caudado, putâmen e tálamo (Faraone 2018).
+
+### Circuitos
+
+| Via | O que a anfetamina faz | Na prática |
+|---|---|---|
+| **Estriado dorsal** | Principal sítio de ação; libera dopamina (Faraone 2018) | Ativação e resposta motora; efeito sobre a atenção (Faraone 2018) |
+| **Estriado ventral → circuito de recompensa** | Libera dopamina; o efeito se associa à euforia e ao desejo (Faraone 2018) | Reforço e risco de abuso (bula) |
+| **Córtex pré-frontal** | Sobe dopamina e noradrenalina; muda o fluxo sanguíneo regional (Faraone 2018) | Atenção e função executiva, que ficam hipoativas no TDAH (Faraone 2018) |
+
+**Fontes:** fda-lisdexanfetamina, rename-2024, anvisa-rdc-985-2025, faraone-2018

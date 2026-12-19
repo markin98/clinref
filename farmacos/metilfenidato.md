@@ -126,4 +126,30 @@ Doses pelas bulas americanas do Ritalin (liberação imediata) e do Concerta (li
 - Metabolizado por desesterificação a ácido ritalínico, quase inativo, por esterases não microssomais, e não pelo citocromo; 78% a 97% sai na urina em 48–96 h (bula).
 - **Meia-vida do Concerta em cerca de 3,5 h**, com o 1º pico em cerca de 1 h e o pico máximo entre 6 e 10 h; não há acúmulo com dose única diária (bula).
 
-**Fontes:** fda-ritalin, fda-concerta, rename-2024, anvisa-rdc-985-2025
+## Aprofundar
+
+### Alvos
+
+- O metilfenidato inibe o DAT e o NET (Faraone 2018).
+- Tem afinidade e ação agonista pelo receptor 5-HT1A e redistribui o VMAT-2 (Faraone 2018).
+- Pela ativação de receptores α2 adrenérgicos, aumenta a excitabilidade cortical; o efeito pró-cognitivo na memória de trabalho foi bloqueado pelo antagonista α2 idazoxano (Faraone 2018).
+- Em doses terapêuticas (0,35–0,55 mg/kg), ocupa 70% a 80% dos NET (Faraone 2018).
+
+### Do bloqueio ao efeito
+
+- Sobe a dopamina e a noradrenalina extracelulares; no rato, a microdiálise mostra aumento de dopamina estriatal menor que com a anfetamina, mas a queda do potencial de ligação medida por PET em roedores e primatas não humanos é de magnitude parecida (Faraone 2018).
+- Em adultos com TDAH, a melhora global dos sintomas se associa à disponibilidade de DAT no estriado; o aumento de dopamina no estriado ventral se associa à melhora dos sintomas (Faraone 2018).
+- No TDAH, a disponibilidade de DAT e de receptores D2/D3 no núcleo accumbens e no mesencéfalo é menor que nos controles, e a queda se correlaciona com menor motivação (Faraone 2018).
+- Na ressonância funcional, aumenta a ativação dos córtices parietal e pré-frontal e a desativação da ínsula e do cíngulo posterior, durante tarefas de atenção e memória de trabalho (Faraone 2018).
+- Em estudo de espectroscopia no infravermelho, a melhora da memória de trabalho veio com menor ativação do córtex pré-frontal lateral direito (Faraone 2018).
+
+### Circuitos
+
+| Via | O que o metilfenidato faz | Na prática |
+|---|---|---|
+| **Estriado** | Bloqueia o DAT e sobe a dopamina extracelular (Faraone 2018) | Melhora de sintomas ligada à disponibilidade de DAT (Faraone 2018) |
+| **Estriado ventral → recompensa** | Sobe a dopamina; em adultos sadios, reduz a conectividade funcional do núcleo accumbens com os núcleos da base e o córtex pré-frontal medial e temporal (Faraone 2018) | Motivação e resposta à recompensa, alteradas no TDAH (Faraone 2018) |
+| **Córtex pré-frontal e parietal** | Bloqueia o NET, ativa receptores α2 e aumenta a ativação nas tarefas de atenção (Faraone 2018) | Atenção e memória de trabalho (Faraone 2018) |
+| **Tálamo e outras regiões ricas em NET** | Ocupa 70% a 80% dos NET em dose terapêutica (Faraone 2018) | Efeito noradrenérgico central (Faraone 2018) |
+
+**Fontes:** fda-ritalin, fda-concerta, rename-2024, anvisa-rdc-985-2025, faraone-2018
