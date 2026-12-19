@@ -89,7 +89,7 @@ nunca um arquivo novo.
 | Atropina | emergencia | Anticolinérgico | — | [atropina.md](atropina.md) |
 | Bicarbonato de sódio 8,4% | emergencia | Alcalinizante | — | [bicarbonato-sodio.md](bicarbonato-sodio.md) |
 | Biperideno | emergencia | Anticolinérgico | — | [biperideno.md](biperideno.md) |
-| Bromazepam | psicofarmaco | BZD | — | [bromazepam.md](bromazepam.md) |
+| Bromazepam | psicofarmaco | BZD | sim | [bromazepam.md](bromazepam.md) |
 | Buprenorfina | psicofarmaco | Agonista parcial µ | — | [buprenorfina.md](buprenorfina.md) |
 | Bupropiona | psicofarmaco | IRDN | sim | [bupropiona.md](bupropiona.md) |
 | Buspirona | psicofarmaco | Azapirona | — | [buspirona.md](buspirona.md) |
