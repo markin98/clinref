@@ -98,7 +98,6 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | ciwa-cows | CIWA-Ar (Sullivan et al., 1989); COWS | — | vigente |
 | risco-suicida | Diretrizes de avaliação e manejo do risco de suicídio (ABP, OMS, Ministério da Saúde) | vigente | vigente |
 | catatonia-bush-francis | Literatura de catatonia — escala de Bush-Francis, teste do lorazepam, ECT | vigente | vigente |
-| rasmussen-2016 | Rasmussen SA, Mazurek MF, Rosebush PI — [Catatonia: Our current understanding of its diagnosis, treatment and pathophysiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC5183991/). World J Psychiatry 2016;6:391–398 | 2016 | vigente |
 | primeiro-episodio-psicotico | Diretrizes de primeiro episódio psicótico e intervenção precoce | vigente | vigente |
 | contencao-mecanica | Recomendações sobre contenção mecânica em saúde mental (CFM, ABP) | vigente | vigente |
 | asam-bzd-tapering | Joint Clinical Practice Guideline on Benzodiazepine Tapering (ASAM + 9 sociedades), J Gen Intern Med | 2025 | vigente |
@@ -337,6 +336,9 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-lorazepam | Ativan (lorazepam) tablets — prescribing information (DailyMed) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89057c93-8155-4040-acec-64e877bd2b4c |
 | fda-lorazepam-inj | Ativan (lorazepam) injection — prescribing information (DailyMed) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e |
 | cima-lorazepam | AEMPS (Espanha) — Orfidal 1 mg comprimidos: ficha técnica (CIMA 49796) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/49796/FT_49796.html |
+| rasmussen-2016 | Rasmussen SA, Mazurek MF, Rosebush PI — Catatonia: Our current understanding of its diagnosis, treatment and pathophysiology. World J Psychiatry 2016;6(4):391 (lorazepam 1–2 mg SL ou IM, repetir em 3 h; 86% de resposta em 153) | 2016 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5183991/ |
+| jesse-2017 | Jesse S et al. — Alcohol withdrawal syndrome: mechanisms, manifestations, and management. Acta Neurol Scand 2017;135(1):4 (publicado online em 2016) (BZD de ação curta; lorazepam ou oxazepam no idoso e na cirrose) | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6084325/ |
+| kattimani-2013 | Kattimani S, Bharadwaj B — Clinical management of alcohol withdrawal: a systematic review. Ind Psychiatry J 2013;22(2):100 (lorazepam na doença hepática, pulmonar e no idoso; 2 mg EV na convulsão de abstinência) | 2013 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4085800/ |
 | cima-diazepam | AEMPS (Espanha) — Valium 5 e 10 mg comprimidos: ficha técnica (CIMA) (idoso, hepatopatia, interações por CYP3A4/2C19, metabolizador lento) | 2021 | vigente | https://cima.aemps.es/cima/dochtml/ft/39905/FT_39905.html |
 | cima-diazepam-inj | AEMPS (Espanha) — Valium 10 mg/2 mL solução injetável: ficha técnica (CIMA) (estado de mal em mg/kg, eclâmpsia, tétano, adsorção ao PVC) | 2025 | vigente | https://cima.aemps.es/cima/dochtml/ft/39943/FT_39943.html |
 | engin-2022 | Engin E — GABAA receptor subtypes and benzodiazepine use, misuse, and abuse. Front Psychiatry 2022;13:1060949 (subunidades α, tolerância, reforço) | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9879605/ |

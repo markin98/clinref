@@ -23,8 +23,9 @@ atualizado: 2026-12-13
 
 ### Abstinência alcoólica
 
-- Lorazepam: **1–4 mg por dose**, conforme gravidade e resposta, dentro de protocolo com avaliação seriada (conduta).
-- Pode ser escolhido em idosos ou hepatopatas por sua glicuronidação direta e ausência de metabólito ativo; a escolha e a dose devem considerar a condição clínica (conduta; CIMA).
+- No idoso e no cirrótico ou com disfunção hepática grave, o lorazepam ou o oxazepam é preferido ao diazepam (Jesse 2017); o lorazepam EV ou IM serve quando há doença hepática ou pulmonar ou risco de sedação excessiva e depressão respiratória com o diazepam (Kattimani 2013).
+- Convulsão de abstinência: 2 mg EV de lorazepam como profilaxia a quem já convulsionou neste episódio ou tem história de convulsão (Kattimani 2013).
+- Esquema e dose de rotina: na conduta, guiados pelo CIWA-Ar.
 - Conduta: [abstinência alcoólica](#tema-abstinencia-alcool).
 
 ### Catatonia
@@ -137,7 +138,7 @@ atualizado: 2026-12-13
 
 ### Nomes comerciais
 
-- Ativan (EUA) e Orfidal (Espanha). A marca Lorax não foi confirmada nas fontes consultadas.
+- Ativan (EUA) e Orfidal (Espanha) (bula; CIMA).
 
 ## Aprofundar
 
@@ -160,4 +161,4 @@ atualizado: 2026-12-13
 | **Hipocampo, receptores GABA-A** | Reforça a inibição; quase não há tolerância à amnésia (Engin 2022) | Amnésia anterógrada, especialmente com dose sedativa (Engin 2022; bula injetável) |
 | **Área tegmentar ventral → núcleo accumbens** | Potencializa sinalização GABAérgica e pode desinibir neurônios dopaminérgicos | Reforço e risco de uso problemático (Engin 2022) |
 
-**Fontes:** fda-lorazepam, fda-lorazepam-inj, cima-lorazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, rasmussen-2016
+**Fontes:** fda-lorazepam, fda-lorazepam-inj, cima-lorazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, rasmussen-2016, asam-bzd-tapering, jesse-2017, kattimani-2013

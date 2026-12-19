@@ -3,7 +3,7 @@ titulo: Emergências neuropsiquiátricas
 area: psiq
 ordem: 9
 tags: SNM · EPS · Wernicke
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · msd-wernicke · aus-alcool-2021 · sa-neml-tiamina · aemps-biperideno
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · msd-wernicke · rasmussen-2016 · aus-alcool-2021 · sa-neml-tiamina · aemps-biperideno
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -62,7 +62,7 @@ Gatilho: serotoninérgico associado a outro (ISRS + tramadol, triptano, IMAO, li
 | Estereotipia, maneirismo, careteamento | Movimentos repetitivos sem finalidade |
 | Agitação catatônica | Excitação sem propósito, não responsiva ao ambiente |
 
-- **Teste do lorazepam:** 1–2mg EV ou VO — melhora em minutos a poucas horas confirma o diagnóstico e já é tratamento. Onde não há lorazepam, diazepam EV serve como alternativa
+- **Teste do lorazepam:** [lorazepam](#farmaco-lorazepam) **1–2 mg SL ou IM**; sem resposta, repetir em 3 h e de novo 3 h depois (Rasmussen 2016). Dose menor em jovem, idoso, doente clínico e com suspeita de apneia do sono. Melhora em minutos a poucas horas apoia o diagnóstico e já inicia o tratamento; a resposta é menor na esquizofrenia (59%) e na catatonia de longa data, onde se pensa em eletroconvulsoterapia (Rasmussen 2016). Onde não há lorazepam, diazepam EV serve como alternativa
 - **Tratamento:** benzodiazepínico em dose titulada e mantida; **eletroconvulsoterapia** é o tratamento definitivo nos casos refratários ou graves
 - **Suspender ou evitar antipsicótico** enquanto catatônico — pode precipitar a forma maligna
 - **Suporte clínico é parte do tratamento:** hidratação, nutrição, profilaxia de trombose, cuidado de pele e prevenção de broncoaspiração
