@@ -3,7 +3,7 @@ titulo: Psicoestimulantes
 area: psiq
 ordem: 7
 tags: conversão · troca · suspensão
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · fda-ritalin · fda-concerta · fda-lisdexanfetamina · anvisa-ritalina · anvisa-concerta · cima-concerta · cima-medikinet · cima-elvanse
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · fda-ritalin · fda-concerta · fda-lisdexanfetamina · anvisa-ritalina · anvisa-concerta · anvisa-venvanse · cima-concerta · cima-medikinet · cima-elvanse
 status: migrado
 atualizado: 2026-12-19
 ---
@@ -19,9 +19,9 @@ Faixas pelas bulas brasileiras do profissional (Ritalina e Ritalina LA, Concerta
 | **Metilfenidato de liberação imediata** (Ritalina) | Comprimido de 10 mg | Criança: começar com 5 mg 1–2×/dia, **máximo de 60 mg/dia**; adulto com TDAH: **máximo de 80 mg/dia**; narcolepsia: média de 20–30 mg/dia em 2–3 tomadas, máximo de 60 mg | Pico em 1–2 h; meia-vida de cerca de 2 h; sem dado de duração |
 | **Metilfenidato de liberação prolongada em cápsula** (Ritalina LA) | Cápsulas de 10, 20, 30 e 40 mg | **1 tomada matinal**, começando com 20 mg; **máximo de 60 mg/dia na criança e de 80 mg/dia no adulto**; não serve para narcolepsia | **Perfil bimodal, 2 picos com cerca de 4 h de intervalo**; exposição comparável à do comprimido 2×/dia |
 | **Metilfenidato de liberação prolongada em comprimido** (Concerta) | Comprimidos de 18, 36 e 54 mg | **1 tomada matinal**; **máximo de 54 mg/dia de 6 a 12 anos e de 72 mg/dia no adolescente e no adulto** | **22% da dose sai na 1ª hora e 100% em 10 h**; efeito até 12 h |
-| **Lisdexanfetamina** (Vyvanse) | Não conferida (cápsulas de 10 a 70 mg nos EUA) | 30 mg/dia de manhã, **máximo de 70 mg/dia** | Pró-fármaco; efeito significativo de 2 a 12 h depois da tomada em estudo pediátrico de sala de aula, sem efeito na 1ª hora |
+| **Lisdexanfetamina** (Vyvanse) | Venvanse: cápsulas de 30, 50 e 70 mg (bula BR do paciente) | 30 mg/dia de manhã, **máximo de 70 mg/dia** | Pró-fármaco; efeito significativo de 2 a 12 h depois da tomada em estudo pediátrico de sala de aula, sem efeito na 1ª hora |
 
-As apresentações brasileiras da lisdexanfetamina não foram conferidas.
+A dose da lisdexanfetamina vem da bula americana; só achei a bula brasileira do paciente da Venvanse (apresentações e contraindicações).
 
 ## Troca de metilfenidato de liberação imediata para a Ritalina LA
 
@@ -80,5 +80,5 @@ Dose inicial do Concerta pela dose do metilfenidato de liberação imediata, tom
 | Sono | Insônia é frequente; evitar dose à tarde (a bula do Ritalin manda a última tomada antes das 18 h) |
 | Psiquiátrico | Ansiedade, irritabilidade, tiques e piora de Tourette; **virada maníaca ou mista** em bipolar (rastrear antes); psicose prévia pode piorar; em cerca de 0,1% surgem sintomas psicóticos ou maníacos sem história prévia |
 | Olho | O metilfenidato pode subir a pressão intraocular; glaucoma de ângulo aberto só se o benefício superar o risco; avaliação oftalmológica no risco de glaucoma agudo |
-| Contraindicações | **Pelas bulas brasileiras da Ritalina e do Concerta:** hipersensibilidade; **ansiedade, tensão ou agitação acentuadas**; hipertireoidismo; **glaucoma**; **feocromocitoma**; **IMAO ou até 14 dias depois**; doença cardiovascular prévia (hipertensão grave, angina, insuficiência cardíaca, cardiomiopatia, infarto, arritmia grave, canalopatia); Ritalina: **diagnóstico ou história familiar de Tourette**; Concerta: depressão grave, anorexia nervosa, tendência suicida, psicose, transtorno grave do humor, mania, esquizofrenia, personalidade psicopática ou borderline, bipolar tipo I mal controlado e doença cerebrovascular. **Pelas bulas americanas**, só hipersensibilidade e IMAO; o resto é alerta. As fichas espanholas (Concerta, Medikinet, Elvanse) trazem listas parecidas, e a do Elvanse inclui hipertireoidismo, agitação, doença cardiovascular sintomática, hipertensão moderada ou grave, glaucoma e feocromocitoma |
+| Contraindicações | **Pelas bulas brasileiras da Ritalina e do Concerta:** hipersensibilidade; **ansiedade, tensão ou agitação acentuadas**; hipertireoidismo; **glaucoma**; **feocromocitoma**; **IMAO ou até 14 dias depois**; doença cardiovascular prévia (hipertensão grave, angina, insuficiência cardíaca, cardiomiopatia, infarto, arritmia grave, canalopatia); Ritalina: **diagnóstico ou história familiar de Tourette**; Concerta: depressão grave, anorexia nervosa, tendência suicida, psicose, transtorno grave do humor, mania, esquizofrenia, personalidade psicopática ou borderline, bipolar tipo I mal controlado e doença cerebrovascular. **Pelas bulas americanas**, só hipersensibilidade e IMAO; o resto é alerta. A bula brasileira do paciente da Venvanse lista, entre outras, doença do coração, hipertensão moderada a grave, hipertireoidismo, glaucoma, ansiedade ou agitação acentuadas e **história de abuso de drogas**. As fichas espanholas (Concerta, Medikinet, Elvanse) trazem listas parecidas, e a do Elvanse inclui hipertireoidismo, agitação, doença cardiovascular sintomática, hipertensão moderada ou grave, glaucoma e feocromocitoma |
 | Receituário | Notificação de Receita A (lista A3, RDC 985/2025): planejar quantidade e data de retorno |

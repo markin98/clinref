@@ -3,7 +3,7 @@ tipo_ficha: psicofarmaco
 farmaco: Lisdexanfetamina
 classe_app: TD
 subclasse: Estimulante (pró-fármaco da dextroanfetamina)
-marcas: Vyvanse
+marcas: Venvanse (Vyvanse nos EUA)
 receituario: Notificação de Receita A (lista A3)
 uso: TDAH em adultos e crianças a partir de 6 anos; transtorno de compulsão alimentar moderado a grave em adultos.
 alertas: **Alto potencial de abuso e desvio; uso por via nasal ou injetável e doses altas podem causar overdose e morte** (bula). **Evitar na doença cardíaca estrutural ou grave**: houve morte súbita (bula). **Contraindicado com IMAO ou até 14 dias depois**: crise hipertensiva (bula).
@@ -39,8 +39,9 @@ atualizado: 2026-12-19
 
 ### Apresentações
 
-- Cápsulas de 10, 20, 30, 40, 50, 60 e 70 mg e comprimidos mastigáveis de 10, 20, 30, 40, 50 e 60 mg (bula).
-- Não está na RENAME (RENAME). As apresentações brasileiras não foram conferidas.
+- **No Brasil (Venvanse):** cápsulas duras de 30, 50 e 70 mg, em caixa de 28; a bula brasileira não traz comprimido mastigável (bula BR do paciente).
+- Nos EUA: cápsulas de 10, 20, 30, 40, 50, 60 e 70 mg e comprimidos mastigáveis de 10, 20, 30, 40, 50 e 60 mg (bula EUA).
+- Não está na RENAME (RENAME). Só consegui a bula do paciente da Takeda; a do profissional não baixou, então a dose segue a bula americana.
 
 ## Ajustes
 
@@ -51,6 +52,7 @@ atualizado: 2026-12-19
 
 ### Idoso
 
+- A bula brasileira diz que não foi estudado em adulto acima de 55 anos (bula BR do paciente).
 - Faltam dados em número suficiente; começar na faixa baixa de dose, pela maior frequência de doença renal, hepática e cardíaca (bula).
 
 ### Criança
@@ -60,12 +62,14 @@ atualizado: 2026-12-19
 
 ### Gestação
 
+- **Categoria C** na bula brasileira; não usar na gravidez sem orientação médica (bula BR do paciente).
 - Os dados são insuficientes para estimar o risco de malformação ou aborto; nos filhos de mães dependentes de anfetamina, houve parto prematuro e baixo peso (bula).
 - A anfetamina causa vasoconstrição, pode reduzir a perfusão placentária e estimular contrações; monitorar o recém-nascido quanto a abstinência: dificuldade de alimentação, irritabilidade, agitação e sonolência excessiva (bula).
 - Existe registro de gestação para medicamentos de TDAH (bula).
 
 ### Lactação
 
+- A bula brasileira manda **interromper a amamentação** enquanto durar o tratamento (bula BR do paciente).
 - A anfetamina passa para o leite, em 2% a 13,8% da dose materna ajustada ao peso; não há relato de efeito adverso no lactente, e os efeitos de longo prazo no neurodesenvolvimento são desconhecidos (bula).
 - Doses altas podem reduzir a produção de leite (bula).
 
@@ -73,6 +77,7 @@ atualizado: 2026-12-19
 
 ### Contraindicações
 
+- **Pela bula brasileira do paciente:** doença do coração, endurecimento das artérias, **pressão alta moderada a grave**, hipertireoidismo, **glaucoma**, **muita ansiedade, tensão ou agitação**, **história de abuso de drogas**, IMAO até 14 dias antes e alergia a outros estimulantes (bula BR do paciente). A americana lista só a hipersensibilidade e o IMAO.
 - Hipersensibilidade a anfetaminas ou aos excipientes; houve anafilaxia, síndrome de Stevens-Johnson, angioedema e urticária (bula).
 - **IMAO, ou até 14 dias depois de parar** (inclui linezolida e azul de metileno EV): risco de crise hipertensiva (bula).
 
@@ -143,4 +148,4 @@ atualizado: 2026-12-19
 | **Estriado ventral → circuito de recompensa** | Libera dopamina; o efeito se associa à euforia e ao desejo (Faraone 2018) | Reforço e risco de abuso (bula) |
 | **Córtex pré-frontal** | Sobe dopamina e noradrenalina; muda o fluxo sanguíneo regional (Faraone 2018) | Atenção e função executiva, que ficam hipoativas no TDAH (Faraone 2018) |
 
-**Fontes:** fda-lisdexanfetamina, rename-2024, anvisa-rdc-985-2025, faraone-2018
+**Fontes:** anvisa-venvanse, fda-lisdexanfetamina, rename-2024, anvisa-rdc-985-2025, faraone-2018
