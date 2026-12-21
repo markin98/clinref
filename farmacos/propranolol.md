@@ -2,6 +2,7 @@
 tipo_ficha: cronico
 farmaco: Propranolol
 classe_app: CV
+sus: RENAME
 subclasse: Betabloqueador não seletivo
 marcas: Genérico (cloridrato de propranolol); Inderal LA (EUA)
 uso: Hipertensão, angina, arritmias, profilaxia da enxaqueca, tremor essencial, cardiomiopatia hipertrófica, tireotoxicose e feocromocitoma (adjuvante); a bula brasileira inclui ansiedade e taquicardia por ansiedade.
@@ -84,7 +85,7 @@ atualizado: 2026-12-20
 
 - **Brasil:** comprimidos de 10 e 40 mg, caixa com 30, na bula do genérico lida; o histórico dessa bula cita também 80 mg (bula BR). Engolir inteiros com água (bula BR). Contém lactose (bula BR).
 - **EUA:** comprimidos de 10, 20, 40, 60 e 80 mg (bula EUA); Inderal LA em cápsulas de 60, 80, 120 e 160 mg (bula EUA).
-- Presença na RENAME e na Farmácia Popular: não conferida.
+- RENAME 2024: o cloridrato de propranolol comprimido consta no componente básico; as concentrações não foram lidas com segurança no PDF (a tabela extraída vem desalinhada) (RENAME). Farmácia Popular: não conferida.
 
 ## Ajustes
 

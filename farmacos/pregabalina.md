@@ -200,6 +200,6 @@ atualizado: 2026-12-20
 |---|---|---|
 | **Corna dorsal da medula** | Reduz a liberação de neurotransmissores pró-nociceptivos dependentes de cálcio | Efeito analgésico na dor neuropática (bula EUA; McAnally 2020) |
 | **Vias descendentes do tronco encefálico** | Pode atuar sobre vias noradrenérgicas e serotoninérgicas que modulam a dor na medula | Contribuição ao efeito analgésico (bula EUA) |
-| **Sistema mesolímbico, núcleo accumbens** | A revisão propõe que gabapentinoides reduzam a expressão de α2δ, trombospondinas e NMDA, que aumentam com drogas de abuso | Hipótese sobre risco de uso indevido, não demonstrada; a bula registra relatos de abuso e euforia (McAnally 2020; bula EUA) |
+| **Sistema mesolímbico, núcleo accumbens** | A revisão argumenta que gabapentinoides não mostraram elicitar dopamina no núcleo accumbens e que podem agir como antagonistas funcionais de NMDA, possivelmente pela trombospondina; é uma hipótese de uma revisão narrativa que defende baixo potencial aditivo | Não demonstra ausência de risco: a bula registra relatos de abuso e euforia (McAnally 2020; bula EUA) |
 
 **Fontes:** fda-lyrica, fda-lyrica-cr, anvisa-lyrica, mcanally-2020, rename-2024, anvisa-rdc-985-2025
