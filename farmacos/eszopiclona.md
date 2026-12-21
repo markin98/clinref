@@ -99,7 +99,7 @@ atualizado: 2026-12-20
 - **Álcool:** efeito aditivo sobre o desempenho psicomotor, até 4 h após o álcool; não administrar junto (bula EUA; bula BR).
 - **Outros depressores do SNC** (benzodiazepínicos, opioides, tricíclicos, anticonvulsivantes, anti-histamínicos sedativos, neurolépticos): considerar reduzir a dose de ambos; não associar a outro hipnótico na hora de dormir ou na madrugada (bula EUA; bula BR).
 - **Olanzapina:** menor pontuação no teste de substituição de símbolos (DSST) por efeito farmacodinâmico, sem mudança farmacocinética (bula EUA; bula BR).
-- **Inibidores potentes da CYP3A4:** o cetoconazol 400 mg/dia por 5 dias elevou a exposição em 2,2 vezes; itraconazol, claritromicina, nefazodona, ritonavir e nelfinavir devem agir de forma semelhante. Dose máxima de 2 mg (bula EUA; bula BR). A bula brasileira cita ainda diclofenaco, imatinibe, isoniazida, nicardipina, propofol, quinidina, telitromicina e verapamil como inibidores potentes (bula BR).
+- **Inibidores potentes da CYP3A4:** o cetoconazol elevou a exposição (bula EUA); a bula brasileira dá 2,2 vezes com 400 mg/dia por 5 dias (bula BR). Itraconazol, claritromicina, nefazodona, ritonavir e nelfinavir devem agir de forma semelhante. Dose máxima de 2 mg (bula EUA; bula BR). A bula brasileira cita ainda diclofenaco, imatinibe, isoniazida, nicardipina, propofol, quinidina, telitromicina e verapamil como inibidores potentes (bula BR).
 - **Indutores da CYP3A4:** a rifampicina reduziu a exposição da zopiclona racêmica em 80%, e efeito semelhante é esperado; a bula brasileira cita ainda carbamazepina, fenobarbital e fenitoína (bula EUA; bula BR).
 - **Fitoterápicos (bula BR):** erva-de-são-joão (indutora; pode reduzir o efeito), kava kava e valeriana (podem somar sedação) (bula BR).
 - Sem interação relevante com paroxetina, lorazepam, digoxina e varfarina (bula BR; bula EUA, digoxina e varfarina).
@@ -111,7 +111,7 @@ atualizado: 2026-12-20
 
 ### Superdose e reversão
 
-- Sonolência a coma, ataxia, hipotonia, hipotensão, depressão respiratória; há relato de metemoglobinemia com superdose de zopiclona racêmica, e de mortes europeias com zopiclona, em geral junto a outros depressores (bula EUA; bula BR).
+- Sonolência a coma, ataxia, hipotonia, hipotensão, depressão respiratória; a metemoglobinemia consta como sintoma na bula brasileira (bula BR); a bula americana relata metemoglobinemia com superdose de zopiclona racêmica e mortes isoladas em relatos europeus (bula EUA).
 - Suporte e medidas sintomáticas; lavagem gástrica ou carvão ativado só valem se feitos logo após a ingestão (bula BR); considerar dosar metemoglobina na superdose alta (bula EUA).
 - **Flumazenil** pode ser útil, e a bula brasileira o cita como antídoto em todos os casos (bula EUA; bula BR).
 - A diálise não tem valor determinado (bula EUA; bula BR).

@@ -3,11 +3,11 @@ tipo_ficha: psicofarmaco
 farmaco: Zopiclona
 classe_app: AN
 subclasse: Hipnótico Z
-marcas: Imovane (Brasil); Limován, Datolan (Espanha)
+marcas: Imovane (Brasil); Limován (Espanha)
 receituario: controle especial (B1)
 guias_relacionados: [psiquiatria, plantao]
 uso: Insônia por curto prazo em adultos.
-alertas: **Comportamentos complexos do sono (dormir andando, dirigir dormindo), por vezes fatais: parar na hora e não usar mais** (bula BR; CIMA). **Com opioide ou álcool: sedação profunda, depressão respiratória, coma e morte** (bula BR; CIMA).
+alertas: **Comportamentos complexos do sono (dormir andando, dirigir dormindo), por vezes fatais: parar na hora e não usar mais** (bula BR; CIMA). **Com opioide: sedação, depressão respiratória, coma e morte; o álcool soma efeito sedativo** (bula BR; CIMA).
 status: revisado
 atualizado: 2026-12-20
 ---
@@ -34,7 +34,7 @@ atualizado: 2026-12-20
 ### Apresentações e preparo
 
 - **Brasil:** Imovane, comprimido revestido de 7,5 mg, caixa com 20 (bula BR).
-- **Espanha:** comprimidos de 7,5 mg, ranhurados e divisíveis em doses iguais (Limován, caixa com 28), e de 3,75 mg (genérico) (CIMA).
+- **Espanha:** comprimidos de 7,5 mg, ranhurados e divisíveis em doses iguais (Limován, caixa com 28) (CIMA).
 - Contém lactose; o Limován contém também amido de trigo (CIMA).
 - Não usei bula americana: não foi consultada. Não está na RENAME (RENAME).
 - A bula brasileira foi lida em cópia de terceiros; a versão vigente não foi conferida no bulário da Anvisa.
@@ -45,7 +45,7 @@ atualizado: 2026-12-20
 
 - **Dose inicial de 3,75 mg**, podendo subir a 7,5 mg se necessário (bula BR; CIMA).
 - Em cirróticos, a depuração plasmática cai cerca de 40%, por menor desmetilação (bula BR; CIMA).
-- **Insuficiência grave: contraindicado**, pelo risco de encefalopatia (bula BR; CIMA).
+- **Insuficiência grave: contraindicado**, pelo risco de encefalopatia (CIMA); a bula brasileira também a contraindica (bula BR).
 
 ### Renal
 
@@ -71,7 +71,7 @@ atualizado: 2026-12-20
 
 ### Lactação
 
-- A concentração no leite é muito baixa (o lactente recebe menos de 1% da dose materna em 24 h), mas a zopiclona não deve ser usada por mulheres que amamentam (bula BR; CIMA).
+- A concentração no leite é muito baixa (o lactente recebe até 1% da dose materna em 24 h), mas a zopiclona não deve ser usada por mulheres que amamentam (bula BR; CIMA).
 
 ## Segurança
 
@@ -87,7 +87,7 @@ atualizado: 2026-12-20
 - **Opioides:** sedação, depressão respiratória, coma e morte; reservar a associação a quem não tem alternativa, com a menor dose e a menor duração, e monitorar de perto (bula BR; CIMA).
 - **Depressão respiratória:** precaução na função respiratória comprometida (bula BR; CIMA).
 - **Dependência, abuso e abstinência:** o risco aumenta com dose e duração, e é maior com transtorno psiquiátrico ou abuso de álcool ou drogas; os casos de dependência foram mais frequentes após mais de 4 semanas (bula BR; CIMA).
-- **Retirada:** após parada brusca, cefaleia, dor muscular, ansiedade extrema, tensão, inquietação, confusão e irritabilidade; nos casos graves, despersonalização, hiperacusia, dormência e formigamento, hipersensibilidade a luz, ruído e toque, alucinações e, em casos muito raros, convulsões (bula BR; CIMA). Reduzir a dose de forma gradual e avisar o paciente (bula BR; CIMA).
+- **Retirada:** após parada brusca, insônia de rebote, dor muscular, ansiedade, tremor, sudorese, agitação, confusão, cefaleia, palpitação, taquicardia, delírio, pesadelos e irritabilidade; nos casos graves, desrealização, despersonalização, hiperacusia, dormência e formigamento, hipersensibilidade a luz, ruído e toque, alucinações e, em casos muito raros, convulsões (bula BR). A ficha espanhola cita ansiedade extrema, tensão e inquietação e, entre os casos graves, alucinações ou convulsões epilépticas (CIMA). Reduzir a dose de forma gradual e avisar o paciente (bula BR; CIMA).
 - **Insônia de rebote:** reaparecimento dos sintomas, mais intensos, após a retirada (bula BR; CIMA).
 - **Tolerância:** não há tolerância acentuada por até 4 semanas (bula BR; CIMA). Estudos descritos nas bulas não mostraram tolerância ao efeito hipnótico por até 17 semanas (bula BR; CIMA).
 - **Amnésia anterógrada**, sobretudo se o sono é interrompido ou o paciente demora a deitar; garantir 7 a 8 h de sono ininterrupto (CIMA; bula BR).
@@ -136,7 +136,7 @@ atualizado: 2026-12-20
 
 ### Nomes comerciais
 
-- Brasil: Imovane. Espanha: Limován, Datolan e genéricos (CIMA).
+- Brasil: Imovane. Espanha: Limován (CIMA).
 
 ## Aprofundar
 

@@ -3,7 +3,7 @@ tipo_ficha: cronico
 farmaco: Propranolol
 classe_app: CV
 subclasse: Betabloqueador não seletivo
-marcas: Genérico (cloridrato de propranolol); Inderal LA e Inderal XL (EUA)
+marcas: Genérico (cloridrato de propranolol); Inderal LA (EUA)
 uso: Hipertensão, angina, arritmias, profilaxia da enxaqueca, tremor essencial, cardiomiopatia hipertrófica, tireotoxicose e feocromocitoma (adjuvante); a bula brasileira inclui ansiedade e taquicardia por ansiedade.
 alertas: **Não suspender de repente: piora da angina e infarto após a retirada brusca; reduzir ao longo de semanas** (bula). **Contraindicado na asma, no bloqueio AV de 2º ou 3º grau, na bradicardia e no choque cardiogênico** (bula).
 status: revisado
@@ -11,6 +11,8 @@ atualizado: 2026-12-20
 ---
 
 ## Dose
+
+> A tabela "Resumo das doses" da bula brasileira está com os rótulos das linhas deslocados em relação aos valores (por exemplo, angina com 160/640 mg, enquanto o texto da posologia dá máximo de 480 mg). As doses abaixo seguem o texto da posologia (bula BR).
 
 ### Hipertensão
 
@@ -89,7 +91,7 @@ atualizado: 2026-12-20
 ### Renal
 
 - A meia-vida pode aumentar na insuficiência renal significativa; ter cuidado ao iniciar e ao escolher a dose inicial (bula BR).
-- Na insuficiência renal crônica, o pico de propranolol ficou 2 a 3 vezes maior que o de pessoas sadias (estudo de 5 pacientes); usar com cautela (bula EUA).
+- Na insuficiência renal crônica, a bula descreve o pico de propranolol 2 a 3 vezes maior que o de pessoas sadias (estudo de 5 pacientes; os valores citados, 161 contra 26 ng/mL, sugerem diferença maior); usar com cautela (bula EUA).
 - Não é dialisável de forma relevante (bula EUA).
 
 ### Hepático
@@ -199,6 +201,6 @@ atualizado: 2026-12-20
 
 ### Nomes comerciais
 
-- Brasil: genéricos de cloridrato de propranolol; EUA: Inderal LA, Inderal XL.
+- Brasil: genéricos de cloridrato de propranolol; EUA: Inderal LA.
 
 **Fontes:** anvisa-propranolol, fda-propranolol, fda-inderal-la

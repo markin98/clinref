@@ -28,7 +28,7 @@ atualizado: 2026-12-20
 
 ### Apresentações e preparo
 
-- **Espanha:** Circadin, comprimido de liberação prolongada de 2 mg, caixa com 30 (CIMA). Contém lactose (CIMA).
+- **Espanha:** Circadin, comprimido de liberação prolongada de 2 mg, em blisters de 7, 20 ou 21 comprimidos, ou de 30 em duas tiras de 15 (CIMA). Contém lactose (CIMA).
 - Conservar abaixo de 25 °C, no envase original, protegido da luz (CIMA).
 - **Brasil:** a melatonina é regulada como suplemento alimentar, não como medicamento. Os suplementos autorizados são para adultos de 19 anos ou mais, com ingestão diária máxima de 0,21 mg (Anvisa, alerta GGMON; o texto do alerta não abriu e esse limite vem de trecho citado em busca, sem conferência na página oficial). Não há apresentação de 2 mg de liberação prolongada com registro de medicamento pesquisada nesta ficha.
 - Não está na RENAME: não conferido nesta ficha.
@@ -83,6 +83,8 @@ atualizado: 2026-12-20
 - Cautela com 5- e 8-metoxipsoraleno, cimetidina e estrógenos (anticoncepcional ou reposição), que aumentam a concentração de melatonina (CIMA).
 - Quinolonas, inibidoras da CYP1A2, podem elevar a exposição; carbamazepina e rifampicina, indutoras, podem reduzi-la. O fumo também reduz a concentração (CIMA).
 - Álcool, benzodiazepínicos, antidepressivos, agonistas e antagonistas adrenérgicos e opioides alteram a melatonina endógena; se interferem nos efeitos do Circadin, não foi estudado (CIMA).
+- **Álcool: não ingerir junto, porque reduz a eficácia** (CIMA).
+- **Pode potenciar o efeito sedativo de benzodiazepínicos e de hipnóticos não benzodiazepínicos, como zaleplona, zolpidem e zopiclona**; com zolpidem, houve mais prejuízo de atenção, memória e coordenação (CIMA). Ver [zolpidem](#farmaco-zolpidem) e [zopiclona](#farmaco-zopiclona).
 - *In vitro*, a melatonina induz a CYP3A em concentração acima da terapêutica; a relevância clínica é desconhecida (CIMA).
 
 ### Superdose e reversão

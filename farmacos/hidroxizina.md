@@ -26,7 +26,7 @@ atualizado: 2026-12-20
 
 - **A bula brasileira não traz ansiedade entre as indicações**; indica só o prurido (bula BR).
 - **Espanha (adulto, mais de 18 anos):** 50 mg/dia em 3 tomadas de 12,5, 12,5 e 25 mg; o médico avalia dose maior à noite. Em casos mais graves, até 100 mg/dia, que é o máximo diário (CIMA).
-- **EUA:** adultos, 50 a 100 mg, 4 vezes ao dia; menores de 6 anos, 50 mg/dia divididos; maiores de 6 anos, 50 a 100 mg/dia divididos (bula EUA). **A dose americana é muito maior que a espanhola e que o máximo de 100 mg/dia das bulas brasileira e espanhola**; as fontes divergem e esta ficha não escolhe entre elas.
+- **EUA:** adultos, 50 a 100 mg, 4 vezes ao dia; menores de 6 anos, 50 mg/dia divididos; maiores de 6 anos, 50 a 100 mg/dia divididos (bula EUA). **A dose americana é muito maior que a espanhola, que limita o adulto a 100 mg/dia** (CIMA). A bula brasileira dá 25 mg 3 a 4 vezes ao dia para o adulto, sem teto diário descrito, e 100 mg/dia só para criança com mais de 40 kg (bula BR). As fontes divergem e esta ficha não escolhe entre elas.
 - A eficácia como ansiolítico por mais de 4 meses não foi avaliada em estudos sistemáticos; reavaliar o uso periodicamente (bula EUA).
 
 ### Sedação pré-operatória
@@ -61,7 +61,7 @@ atualizado: 2026-12-20
 
 ### Gestação
 
-- **Contraindicada**, nas bulas brasileira e espanhola; categoria C (bula BR; CIMA). A hidroxizina atravessa a placenta e atinge, no feto, concentração maior que a materna (CIMA).
+- **Contraindicada**, nas bulas brasileira e espanhola (bula BR; CIMA); categoria C na bula brasileira (bula BR). A hidroxizina atravessa a placenta e atinge, no feto, concentração maior que a materna (CIMA).
 - A bula americana contraindica no início da gestação, pela falta de dados humanos e pelas malformações vistas em ratos e camundongos em doses bem acima das humanas (bula EUA).
 - Exposição no fim da gestação ou no parto: hipotonia, distúrbios do movimento (incluindo extrapiramidais), clonias, depressão do SNC, hipóxia neonatal e retenção urinária no recém-nascido (CIMA).
 
@@ -80,7 +80,7 @@ atualizado: 2026-12-20
 
 ### Alertas graves
 
-- **Prolongamento do QT e torsades de pointes**, em geral com outros fatores de risco (doença cardíaca, distúrbio eletrolítico, outros fármacos). Se surgirem sinais de arritmia, suspender e buscar atendimento imediato (bula BR; bula EUA; CIMA).
+- **Prolongamento do QT e torsades de pointes**, em geral com outros fatores de risco (doença cardíaca, distúrbio eletrolítico, outros fármacos). Se surgirem sinais de arritmia, suspender e buscar atendimento imediato (CIMA).
 - **Convulsões:** mais casos em crianças que em adultos; cautela em quem tem risco aumentado de convulsão. Crianças têm mais reações no SNC (bula BR; CIMA).
 - **Efeitos anticolinérgicos:** cautela em glaucoma, obstrução do fluxo vesical, hipertrofia prostática, retenção urinária, doença de Parkinson, epilepsia, miastenia, demência e redução da motilidade gastrointestinal (bula BR; CIMA).
 - **Sonolência:** não dirigir nem operar máquinas durante o tratamento (bula BR; bula EUA; CIMA).

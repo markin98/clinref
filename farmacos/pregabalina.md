@@ -109,7 +109,7 @@ atualizado: 2026-12-20
 ### Contraindicações
 
 - Hipersensibilidade conhecida à pregabalina ou a componente da fórmula (bula BR; bula EUA).
-- Intolerância hereditária à galactose, deficiência de lactase de Lapp ou má absorção de glicose-galactose: não usar a cápsula, que contém lactose (bula BR).
+- Intolerância hereditária à galactose, deficiência de lactase de Lapp ou má absorção de glicose-galactose: não usar a cápsula, que contém lactose; a bula traz isso nas advertências, não nas contraindicações (bula BR).
 
 ### Alertas graves
 
@@ -157,7 +157,7 @@ atualizado: 2026-12-20
 
 - Em superdoses de até 15 g não houve reação inesperada; no pós-comercialização, relatam-se afetividade alterada, sonolência, confusão, depressão, agitação e inquietação, além de convulsões (bula BR).
 - A bula americana acrescenta redução da consciência e bloqueio cardíaco, com mortes em superdose isolada e com outros depressores do SNC (bula EUA).
-- **Não há antídoto específico.** Tratar com medidas gerais de suporte; a hemodiálise remove parte do fármaco (bula BR; bula EUA).
+- Não há antídoto específico (bula EUA). Tratar com medidas gerais de suporte; a hemodiálise remove parte do fármaco (bula BR; bula EUA).
 - Manejo geral: [toxíndromes e antídotos](#tema-toxindromes-antidotos).
 
 ## Sobre
