@@ -181,7 +181,7 @@ nunca um arquivo novo.
 | Varfarina | cronico | Antagonista da vitamina K | — | [varfarina.md](varfarina.md) |
 | Venlafaxina | psicofarmaco | IRSN | sim | [venlafaxina.md](venlafaxina.md) |
 | Vortioxetina | psicofarmaco | Multimodal | sim | [vortioxetina.md](vortioxetina.md) |
-| Zolpidem | psicofarmaco | Hipnótico Z | — | [zolpidem.md](zolpidem.md) |
+| Zolpidem | psicofarmaco | Hipnótico Z | sim | [zolpidem.md](zolpidem.md) |
 | Zuclopentixol | psicofarmaco | Típico (tioxanteno) | — | [zuclopentixol.md](zuclopentixol.md) |
 
 ## Estrutura
