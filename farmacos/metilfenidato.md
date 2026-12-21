@@ -5,126 +5,158 @@ classe_app: TD
 subclasse: Estimulante
 marcas: Ritalina, Ritalina LA, Concerta
 receituario: Notificação de Receita A (lista A3)
-uso: TDAH em criança a partir de 6 anos e em adulto; narcolepsia (liberação imediata).
-alertas: **Alto potencial de abuso e desvio; uso por via nasal ou injetável e doses altas podem causar overdose e morte** (bula). **Evitar na doença cardíaca estrutural ou grave**: houve morte súbita (bula). **Contraindicado com IMAO ou até 14 dias depois**: crise hipertensiva (bula).
+uso: TDAH em criança a partir de 6 anos e em adulto; narcolepsia em adulto (só a Ritalina de liberação imediata).
+alertas: **Alto potencial de abuso e desvio; uso por via nasal ou injetável e doses altas podem causar overdose e morte** (bula EUA). **Contraindicado com IMAO ou até 14 dias depois: crise hipertensiva** (bulas BR e EUA). **Pelas bulas brasileiras, contraindicado também na ansiedade, tensão ou agitação acentuadas, glaucoma, feocromocitoma, hipertireoidismo, cardiopatia ou hipertensão grave, depressão grave, mania, psicose e tiques ou Tourette** (bula BR).
 status: revisado
-atualizado: 2026-12-19
+atualizado: 2026-12-20
 ---
 
 ## Dose
 
-Doses pelas bulas americanas do Ritalin (liberação imediata) e do Concerta (liberação prolongada OROS). A Ritalina LA não foi conferida.
+Doses pelas bulas brasileiras do profissional (Ritalina e Ritalina LA, da Novartis; Concerta, da Janssen). Onde a bula brasileira não traz o dado, vale a bula americana, marcada como "bula EUA".
 
-### TDAH — liberação imediata (Ritalin)
+### TDAH — liberação imediata (Ritalina, comprimido de 10 mg)
 
-- Antes de começar: história cardíaca, história familiar de morte súbita ou arritmia ventricular, exame físico e história familiar e clínica de tiques ou Tourette (bula).
-- Criança a partir de 6 anos: **5 mg 2×/dia**, antes do café e do almoço; subir 5–10 mg por semana; **dose acima de 60 mg/dia não é recomendada** (bula).
-- Adulto: dose média de **20–30 mg/dia**, dividida em 2 ou 3 tomadas, de preferência 30–45 min antes das refeições; **máximo de 60 mg/dia** (bula).
-- Quem não dorme com dose tardia: última tomada antes das 18 h (bula).
-- Sem melhora em 1 mês após o ajuste adequado, suspender; se houver piora paradoxal ou efeito adverso, reduzir ou suspender (bula).
+- Antes de começar: avaliar doença cardiovascular e psiquiátrica prévia e história familiar de morte súbita, arritmia ventricular e distúrbio psiquiátrico; medir peso e altura e marcar no gráfico de crescimento (bula BR). Avaliar também história familiar e clínica de tiques ou Tourette (bula EUA).
+- Criança a partir de 6 anos: **5 mg 1 ou 2×/dia** (por exemplo, no café da manhã e no almoço), subindo 5–10 mg por semana, em doses divididas (bula BR).
+- **Dose diária acima de 60 mg não é recomendada na criança; acima de 80 mg não é recomendada no adulto com TDAH** (bula BR). A bula americana do Ritalin dá o máximo de 60 mg/dia também ao adulto, com dose média de 20–30 mg/dia em 2 ou 3 tomadas, antes das refeições (bula EUA).
+- Se o efeito acabar cedo ao anoitecer e voltarem os sintomas ou a insônia, uma dose pequena do comprimido ao anoitecer pode resolver (bula BR); ao contrário, quem não dorme com dose tardia deve tomar a última antes das 18 h (bula EUA).
+- Sem melhora em 1 mês depois da titulação, suspender; se houver piora ou efeito adverso, reduzir ou suspender (bulas BR e EUA).
+- O tratamento não precisa ser indefinido: reavaliar periodicamente, com períodos sem a medicação; a melhora pode se manter depois de suspender, e na criança a suspensão costuma ocorrer durante ou depois da puberdade (bula BR).
 
-### TDAH — liberação prolongada (Concerta)
+### TDAH — liberação prolongada em cápsula (Ritalina LA)
 
-- **1×/dia, de manhã**, com ou sem comida; engolir inteiro com líquido, sem partir, triturar nem mastigar (bula).
-- Quem não usava metilfenidato: criança de 6 a 12 anos, 18 mg (faixa de 18 a 54 mg); adolescente de 13 a 17 anos, 18 mg (18 a 72 mg, **sem passar de 2 mg/kg/dia**); adulto de 18 a 65 anos, 18 ou 36 mg (18 a 72 mg). Subir de 18 em 18 mg por semana; se a titulação for mais lenta, passar de 18 para 27 mg (bula).
-- Troca a partir do metilfenidato de liberação imediata, 2 ou 3 vezes ao dia: 5 mg → 18 mg; 10 mg → 36 mg; 15 mg → 54 mg; 20 mg → 72 mg (esta só de 13 a 65 anos). Máximo de 54 mg/dia de 6 a 12 anos e de 72 mg/dia de 13 a 65 anos (bula).
-- Sem melhora em 1 mês após o ajuste adequado, suspender (bula).
+- **1×/dia, de manhã**; as cápsulas de 10, 20, 30 e 40 mg não devem ser trituradas, mastigadas nem divididas (bula BR).
+- Criança a partir de 6 anos e adulto sem uso prévio de metilfenidato: **começar com 20 mg/dia**; 10 mg só por decisão do médico para dose inicial menor (bula BR).
+- Ajustar a cada semana: **+10 mg na criança e +20 mg no adulto**; **máximo de 60 mg/dia na criança e de 80 mg/dia no adulto** (bula BR).
+- **Troca a partir da liberação imediata:** a dose da LA é igual à dose diária total do comprimido: 5 mg 2×/dia → 10 mg; 10 mg 2×/dia → 20 mg; 15 mg 2×/dia → 30 mg; 20 mg 2×/dia → 40 mg, sem passar de 60 mg na criança e 80 mg no adulto. Para outros esquemas, usar o julgamento clínico (bula BR).
+- Em quem já usa metilfenidato, o adulto pode continuar a mesma dose diária (bula BR).
+- A cápsula pode ser engolida inteira ou aberta e espalhada sobre alimento leve e não quente, como suco de maçã; a mistura é consumida na hora e toda (bula BR).
+- Narcolepsia: só a Ritalina de liberação imediata é aprovada, não a LA (bula BR).
+
+### TDAH — liberação prolongada em comprimido (Concerta)
+
+- **1×/dia, de manhã**, com ou sem comida; engolir inteiro com líquido, sem partir, abrir, triturar nem mastigar (bula BR).
+- Quem não usava metilfenidato ou usava outro estimulante: criança e adolescente, **18 mg**; adulto, **18 ou 36 mg** (bula BR).
+- Subir 18 mg por vez, em intervalos de cerca de 1 semana; **máximo de 54 mg/dia de 6 a 12 anos e de 72 mg/dia no adolescente e no adulto** (bula BR). A bula americana acrescenta que, no adolescente, a dose não passa de 2 mg/kg/dia e que se pode passar de 18 para 27 mg se for preciso titular mais devagar (bula EUA).
+- Troca a partir da liberação imediata, em 2 ou 3 tomadas por dia: 5 mg → 18 mg; 10 mg → 36 mg; 54 mg pode servir em alguns casos (bula BR). Pela tabela americana: 15 mg → 54 mg e 20 mg → 72 mg, esta só de 13 a 65 anos (bula EUA).
+- Trocar de um metilfenidato de liberação prolongada para outro só com supervisão médica, porque os perfis de liberação e a tolerabilidade diferem (bula BR).
+- Uso por mais de 4 semanas não foi avaliado de forma sistemática; reavaliar periodicamente, com períodos sem a medicação (bula BR).
+- Sem melhora em 1 mês depois do ajuste adequado, suspender (bula EUA).
 - Outras trocas e equivalências: [psicoestimulantes](#tema-psicoestimulantes).
 
-### Narcolepsia
+### Narcolepsia (adulto, só Ritalina de liberação imediata)
 
-- A bula do Ritalin indica o uso na narcolepsia, mas a seção de dose não traz esquema para ela. Não conferi a dose por outra fonte.
+- **Dose média de 20–30 mg/dia, em 2 ou 3 tomadas**; alguns precisam de 40–60 mg/dia e outros se controlam com 10–15 mg/dia; **máximo de 60 mg/dia** (bula BR).
+- Quem tem dificuldade para dormir toma a última dose antes das 18 h (bula BR).
 
 ### Suspensão
 
-- A bula descreve **dependência física**: parada brusca ou redução grande depois de uso prolongado pode dar humor disfórico, depressão, fadiga, sonhos vívidos e desagradáveis, insônia ou hipersonia, aumento do apetite e retardo ou agitação psicomotora (bula).
-- Priapismo também ocorreu na retirada, inclusive em pausas do tratamento (bula).
+- A bula americana descreve **dependência física**: parada brusca ou redução grande depois de uso prolongado pode dar humor disfórico, depressão, fadiga, sonhos vívidos e desagradáveis, insônia ou hipersonia, aumento do apetite e retardo ou agitação psicomotora (bula EUA).
+- A bula brasileira do Concerta diz que a interrupção depois de uso terapêutico crônico pode **precipitar sintomas do transtorno de base**, que podem exigir acompanhamento, e que a retirada do uso abusivo exige supervisão cuidadosa, porque pode surgir depressão grave (bula BR).
+- O abuso crônico pode levar a tolerância acentuada e dependência psicológica, e há episódios de psicose franca, sobretudo com o uso parenteral (bula BR).
+- Priapismo também ocorreu na retirada, inclusive em pausas do tratamento (bulas BR e EUA).
 - A [conduta de psicoestimulantes](#tema-psicoestimulantes) trata a retirada e a retitulação.
 
 ### Apresentações
 
-- Ritalin: comprimidos de 5, 10 e 20 mg. Concerta: comprimidos de liberação prolongada de 18, 27, 36 e 54 mg (bulas americanas).
-- Não está na RENAME (RENAME). As apresentações brasileiras (comprimido de 10 mg, Ritalina LA em cápsulas, Concerta de 18, 36 e 54 mg) não foram conferidas.
+- **No Brasil (bulas):** Ritalina, comprimidos de 10 mg (caixas de 30 ou 60); Ritalina LA, cápsulas de 10, 20, 30 e 40 mg (caixa de 30); Concerta, comprimidos de 18, 36 e 54 mg (caixa de 30) (bula BR).
+- Nos EUA: Ritalin de 5, 10 e 20 mg e Concerta de 18, 27, 36 e 54 mg (bula EUA); o de 27 mg e o de 5 e 20 mg não constam das bulas brasileiras.
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
 ### Renal e hepático
 
-- Sem estudo no Ritalin; o efeito esperado é mínimo, porque menos de 1% sai inalterado na urina e o principal metabólito é quase inativo (bula).
-- Também sem estudo na insuficiência hepática; o efeito esperado é mínimo, pois a metabolização é por esterases espalhadas pelo corpo (bula).
+- Sem estudo nem experiência em insuficiência renal ou hepática no Ritalina e no Concerta (bula BR).
+- O efeito esperado é mínimo: menos de 1% sai inalterado na urina, o principal metabólito é quase inativo e a metabolização é por esterases espalhadas pelo corpo (bula EUA).
 
 ### Idoso
 
-- O Ritalin não foi estudado no idoso; o Concerta não é indicado acima de 65 anos (bula).
+- A Ritalina não foi estudada no idoso, e o Concerta não foi avaliado acima de 65 anos (bula BR); o Concerta não é indicado acima de 65 anos (bula EUA).
 
 ### Criança
 
-- Indicado a partir de 6 anos; abaixo disso o Concerta deu exposição maior e mais efeito adverso, como perda de peso (bula).
-- Acompanhar peso e altura: houve lentidão temporária do crescimento, de cerca de 2 cm e 2,7 kg em 3 anos com uso 7 dias por semana, sem recuperação no período; se não crescer ou ganhar peso como esperado, pode ser preciso interromper (bula).
+- Indicado a partir de 6 anos; abaixo disso o Concerta não deve ser usado (bula BR).
+- Acompanhar peso e altura: houve lentidão temporária do crescimento, de cerca de 2 cm e 2,7 kg em 3 anos com uso 7 dias por semana, sem recuperação no período; se não crescer ou ganhar peso como esperado, pode ser preciso interromper (bulas BR e EUA).
 
 ### Gestação
 
-- Estudos publicados e relatos pós-comercialização não identificaram risco de malformação maior, aborto ou desfecho adverso materno ou fetal; pode haver risco ao feto com estimulantes na gestação (bula).
-- Existe registro de gestação para medicamentos de TDAH (bula).
+- **Categoria C** (bula BR). Não há experiência suficiente em grávidas; só usar se o benefício superar o risco ao feto; foi teratogênico em coelhos (bula BR).
+- Estudos publicados e relatos pós-comercialização não identificaram risco de malformação maior, aborto ou desfecho adverso materno ou fetal; pode haver risco ao feto com estimulantes na gestação (bula EUA).
+- Existe registro de gestação para medicamentos de TDAH (bula EUA).
 
 ### Lactação
 
-- O metilfenidato passa para o leite, em 0,16% a 0,7% da dose materna ajustada ao peso; sem relato de efeito adverso no lactente nem na produção de leite; efeitos de longo prazo no neurodesenvolvimento são desconhecidos (bula).
-- Observar o lactente quanto a agitação, insônia, anorexia e menor ganho de peso (bula).
+- O metilfenidato passa para o leite; a bula brasileira manda decidir entre interromper a amamentação ou o tratamento, pesando o benefício de cada um (bula BR).
+- Pela bula americana: 0,16% a 0,7% da dose materna ajustada ao peso, sem relato de efeito adverso no lactente nem na produção de leite; efeitos de longo prazo no neurodesenvolvimento são desconhecidos; observar agitação, insônia, anorexia e menor ganho de peso (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- Hipersensibilidade ao metilfenidato ou aos excipientes; houve angioedema e anafilaxia (bula).
-- **IMAO, ou até 14 dias depois de parar**: risco de crise hipertensiva (bula).
+- **Pelas bulas brasileiras da Ritalina e do Concerta:**
+  - Hipersensibilidade ao metilfenidato ou a qualquer excipiente.
+  - **Ansiedade, tensão ou agitação acentuadas.**
+  - Hipertireoidismo.
+  - Doença cardiovascular prévia: hipertensão grave, angina, doença arterial oclusiva, insuficiência cardíaca, cardiopatia congênita significativa, cardiomiopatia, infarto, arritmia que ameaça a vida e canalopatia.
+  - **IMAO, ou até 14 dias depois de parar** (a Ritalina cita 2 semanas).
+  - **Glaucoma.**
+  - **Feocromocitoma**, atual ou prévio.
+  - **Ritalina: diagnóstico ou história familiar de síndrome de Tourette.**
+  - **Concerta:** diagnóstico ou história de depressão grave, anorexia nervosa, tendência suicida, sintomas psicóticos, transtorno grave do humor, mania, esquizofrenia, transtorno de personalidade psicopática ou borderline, bipolar tipo I mal controlado e doença cerebrovascular prévia (aneurisma, vasculite, AVC) (bula BR).
+- **Pelas bulas americanas, só duas:** hipersensibilidade (houve angioedema e anafilaxia) e IMAO ou até 14 dias depois (bula EUA). Ali, o resto aparece como alerta.
+- Tratamento com estimulante não se inicia em psicose aguda, mania aguda ou tendência suicida aguda; tratar e controlar antes (bula BR).
 
 ### Alertas graves
 
-- **Abuso, uso indevido e dependência:** alto potencial; pode ser desviado; uso por via nasal ou injetável e doses altas aumentam o risco de overdose e morte. Avaliar o risco antes e durante o tratamento, guardar em local seguro e não dar a outra pessoa (bula).
-- **Doença cardíaca grave:** morte súbita em quem tem alteração estrutural ou doença cardíaca grave, mesmo com a dose do TDAH; evitar na alteração estrutural, miocardiopatia, arritmia grave e doença coronariana (bula).
-- **Pressão e frequência cardíaca:** sobem em média 2–4 mmHg e 3–6 bpm, e alguns sobem mais: monitorar (bula).
-- **Psiquiátricos:** pode piorar psicose prévia; pode induzir mania ou episódio misto no bipolar (fazer rastreio antes); em cerca de 0,1% surgem sintomas psicóticos ou maníacos sem história prévia, e aí considerar suspender (bula).
-- **Priapismo:** ereção prolongada e dolorosa, às vezes com cirurgia; procurar atendimento na hora (bula).
-- **Vasculopatia periférica, inclusive Raynaud**: observar mudanças nos dedos; pode haver úlcera digital (bula).
-- **Tiques e piora da síndrome de Tourette** (bula).
-- **Olho:** pode subir a pressão intraocular; glaucoma de ângulo aberto só se o benefício superar o risco; risco de glaucoma agudo de ângulo fechado (por exemplo, hipermetropia importante) pede avaliação oftalmológica (bula).
-- **Concerta e estreitamento do trato gastrointestinal:** o comprimido não muda de forma; em geral não usar na estenose grave, e só em quem engole o comprimido inteiro (bula).
+- **Abuso, uso indevido e dependência:** alto potencial; pode ser desviado; uso por via nasal ou injetável e doses altas aumentam o risco de overdose e morte. Avaliar o risco antes e durante o tratamento, guardar em local seguro e não dar a outra pessoa (bula EUA). O Concerta pede cautela em quem tem história de dependência de droga ou álcool (bula BR).
+- **Doença cardíaca grave:** morte súbita em quem tem alteração estrutural ou doença cardíaca grave, mesmo com a dose do TDAH; evitar na alteração estrutural, miocardiopatia, arritmia grave e doença coronariana (bula EUA).
+- **Pressão e frequência cardíaca:** sobem em média 2–4 mmHg e 3–6 bpm, e alguns sobem mais: monitorar (bula EUA).
+- **Psiquiátricos:** pode piorar psicose prévia; pode induzir mania ou episódio misto no bipolar (fazer rastreio antes); em cerca de 0,1% surgem sintomas psicóticos ou maníacos sem história prévia, e aí considerar suspender (bulas EUA e BR).
+- **Priapismo:** ereção prolongada e dolorosa, às vezes com cirurgia; procurar atendimento na hora (bulas BR e EUA).
+- **Vasculopatia periférica, inclusive Raynaud**: observar mudanças nos dedos; pode haver úlcera digital (bula EUA).
+- **Tiques e piora da síndrome de Tourette** (bulas BR e EUA).
+- **Olho:** pode subir a pressão intraocular; risco de glaucoma agudo de ângulo fechado (por exemplo, hipermetropia importante) pede avaliação oftalmológica (bula EUA). Pela bula brasileira o glaucoma é contraindicação.
+- **Concerta e estreitamento do trato gastrointestinal:** o comprimido não muda de forma; em geral não usar na estenose grave, e só em quem engole o comprimido inteiro (bula EUA).
+- **Distúrbio cerebrovascular**, como vasculite e AVC, foi relatado (bula BR).
 
 ### Efeitos adversos
 
-- Concerta, na criança: dor abdominal alta, insônia, nasofaringite, vômito e febre (bula).
-- Concerta, no adulto (5% ou mais): diminuição do apetite, cefaleia, boca seca, náusea, insônia, ansiedade, tontura, perda de peso, irritabilidade, taquicardia e sudorese (bula).
-- Mais comuns na suspensão por efeito adverso: ansiedade, irritabilidade, insônia e aumento da pressão (bula).
-- O comprimido vazio do Concerta pode sair nas fezes; é esperado (bula).
+- Concerta, na criança: dor abdominal alta, insônia, nasofaringite, vômito e febre (bula EUA).
+- Concerta, no adulto (5% ou mais): diminuição do apetite, cefaleia, boca seca, náusea, insônia, ansiedade, tontura, perda de peso, irritabilidade, taquicardia e sudorese (bula EUA).
+- Mais comuns na suspensão por efeito adverso: ansiedade, irritabilidade, insônia e aumento da pressão (bula EUA).
+- O comprimido vazio do Concerta pode sair nas fezes; é esperado (bula EUA).
 
 ### Interações
 
-- **IMAO:** contraindicado (bula).
-- Anti-hipertensivos: o metilfenidato pode reduzir o efeito; monitorar a pressão e ajustar (bula).
-- Anestésicos halogenados: risco de subida súbita de pressão e frequência na cirurgia; evitar no dia da cirurgia (bula).
-- Risperidona: ao mudar a dose de qualquer um dos dois, pode aumentar o risco de sintomas extrapiramidais (bula).
+- **IMAO:** contraindicado (bulas BR e EUA).
+- Anti-hipertensivos: o metilfenidato pode reduzir o efeito; monitorar a pressão e ajustar (bula EUA).
+- Anestésicos halogenados: risco de subida súbita de pressão e frequência na cirurgia; evitar no dia da cirurgia (bula EUA).
+- Risperidona: ao mudar a dose de qualquer um dos dois, pode aumentar o risco de sintomas extrapiramidais (bula EUA).
 
 ### Superdose
 
-- Taquiarritmia, hipertensão ou hipotensão; vasoespasmo, infarto ou dissecção de aorta podem levar à morte súbita; cardiomiopatia de Takotsubo (bula).
-- Agitação, confusão, alucinações, síndrome serotoninérgica, convulsão, AVC e coma; hipertermia acima de 40 °C e rabdomiólise (bula).
-- Considerar ingestão de mais de uma substância; a diálise não ajuda, pelo grande volume de distribuição e a metabolização rápida (bula).
+- Taquiarritmia, hipertensão ou hipotensão; vasoespasmo, infarto ou dissecção de aorta podem levar à morte súbita; cardiomiopatia de Takotsubo (bula EUA).
+- Agitação, confusão, alucinações, síndrome serotoninérgica, convulsão, AVC e coma; hipertermia acima de 40 °C e rabdomiólise (bula EUA).
+- Considerar ingestão de mais de uma substância; a diálise não ajuda, pelo grande volume de distribuição e a metabolização rápida (bula EUA).
 - Manejo geral: [toxíndromes e antídotos](#tema-toxindromes-antidotos).
 
 ## Sobre
 
 ### Mecanismo
 
-- Estimulante do sistema nervoso central; bloqueia a recaptação de noradrenalina e dopamina no neurônio pré-sináptico e aumenta a liberação delas no meio extraneuronal; o modo de ação terapêutica no TDAH e na narcolepsia não se conhece (bula).
-- Mistura racêmica dos isômeros d e l-treo; o d-treo é o mais ativo (bula).
+- Estimulante do sistema nervoso central; bloqueia a recaptação de noradrenalina e dopamina no neurônio pré-sináptico e aumenta a liberação delas no meio extraneuronal; o modo de ação terapêutica no TDAH e na narcolepsia não se conhece (bulas EUA e BR do Concerta).
+- A bula brasileira da Ritalina descreve um estimulante fraco, com efeito mais evidente sobre a atividade mental que sobre a motora, e atribui o efeito à inibição da recaptação de dopamina no estriado, **sem disparar a liberação de dopamina** (bula BR); a descrição difere da do Concerta.
+- Mistura racêmica dos isômeros d e l-treo; o d-treo é o mais ativo (bulas BR e EUA).
 
 ### Farmacocinética
 
-- Biodisponibilidade de 22% (d) e 5% (l); o comprimido de liberação imediata chega ao pico em cerca de 2 h; a comida não muda a absorção do Ritalin (bula).
-- Ligação a proteínas baixa (10% a 33%) (bula).
-- Metabolizado por desesterificação a ácido ritalínico, quase inativo, por esterases não microssomais, e não pelo citocromo; 78% a 97% sai na urina em 48–96 h (bula).
-- **Meia-vida do Concerta em cerca de 3,5 h**, com o 1º pico em cerca de 1 h e o pico máximo entre 6 e 10 h; não há acúmulo com dose única diária (bula).
+- Biodisponibilidade de 22% (d) e 5% (l); o comprimido de liberação imediata chega ao pico em 1–2 h (bula BR); a comida não muda a absorção (bula EUA). Meia-vida de eliminação de cerca de 2 h (bula BR).
+- **Ritalina LA: perfil bimodal, com 2 picos separados por cerca de 4 h**; a exposição de 1 dose única diária é comparável à da mesma dose total do comprimido em 2×/dia, com menos flutuação entre pico e vale; refeição gordurosa reduz o 2º pico em cerca de 25% e atrasa o 1º em 1 h (bula BR).
+- **Concerta:** libera 22% do metilfenidato na 1ª hora e 100% em 10 h; 1º pico em 1–2 h e pico máximo em 6–8 h; efeito observado até 12 h (bula BR). Meia-vida de cerca de 3,5 h, sem acúmulo com dose única diária (bulas BR e EUA).
+- Ligação a proteínas baixa (10% a 33%) (bulas BR e EUA).
+- Metabolizado por desesterificação a ácido ritalínico, quase inativo, pela carboxilesterase CES1A1, e não pelo citocromo; 78% a 97% sai na urina em 48–96 h (bula BR).
 
 ## Aprofundar
 
@@ -152,4 +184,4 @@ Doses pelas bulas americanas do Ritalin (liberação imediata) e do Concerta (li
 | **Córtex pré-frontal e parietal** | Bloqueia o NET, ativa receptores α2 e aumenta a ativação nas tarefas de atenção (Faraone 2018) | Atenção e memória de trabalho (Faraone 2018) |
 | **Tálamo e outras regiões ricas em NET** | Ocupa 70% a 80% dos NET em dose terapêutica (Faraone 2018) | Efeito noradrenérgico central (Faraone 2018) |
 
-**Fontes:** fda-ritalin, fda-concerta, rename-2024, anvisa-rdc-985-2025, faraone-2018
+**Fontes:** anvisa-ritalina, anvisa-concerta, fda-ritalin, fda-concerta, rename-2024, anvisa-rdc-985-2025, faraone-2018
