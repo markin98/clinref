@@ -119,6 +119,7 @@ nunca um arquivo novo.
 | Enoxaparina | emergencia | Heparina de baixo peso molecular | — | [enoxaparina.md](enoxaparina.md) |
 | Escetamina (spray nasal) | psicofarmaco | Antagonista NMDA | sim | [escetamina.md](escetamina.md) |
 | Escitalopram | psicofarmaco | ISRS | sim | [escitalopram.md](escitalopram.md) |
+| Eszopiclona | psicofarmaco | Hipnótico Z | sim | [eszopiclona.md](eszopiclona.md) |
 | Etomidato | emergencia | Hipnótico | — | [etomidato.md](etomidato.md) |
 | Fenitoína | emergencia | Anticonvulsivante | — | [fenitoina.md](fenitoina.md) |
 | Fenobarbital | emergencia | Barbitúrico | — | [fenobarbital.md](fenobarbital.md) |
@@ -134,6 +135,7 @@ nunca um arquivo novo.
 | Heparina não fracionada | emergencia | Anticoagulante parenteral | — | [heparina.md](heparina.md) |
 | Hidralazina EV | emergencia | Vasodilatador | — | [hidralazina.md](hidralazina.md) |
 | Hidrocortisona | emergencia | Corticoide | — | [hidrocortisona.md](hidrocortisona.md) |
+| Hidroxizina | psicofarmaco | Anti-histamínico ansiolítico | — | [hidroxizina.md](hidroxizina.md) |
 | Imipramina | psicofarmaco | Tricíclico | sim | [imipramina.md](imipramina.md) |
 | Insulina regular | emergencia | Insulina | — | [insulina-regular.md](insulina-regular.md) |
 | Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
@@ -143,6 +145,7 @@ nunca um arquivo novo.
 | Lítio | psicofarmaco | Estabilizador | — | [litio.md](litio.md) |
 | Lorazepam | psicofarmaco | BZD | sim | [lorazepam.md](lorazepam.md) |
 | Lurasidona | psicofarmaco | Atípico | — | [lurasidona.md](lurasidona.md) |
+| Melatonina | psicofarmaco | Agonista de receptor de melatonina | — | [melatonina.md](melatonina.md) |
 | Metadona | psicofarmaco | Agonista µ total | — | [metadona.md](metadona.md) |
 | Metilfenidato | psicofarmaco | Estimulante | sim | [metilfenidato.md](metilfenidato.md) |
 | Metilprednisolona | emergencia | Corticoide | — | [metilprednisolona.md](metilprednisolona.md) |
@@ -151,6 +154,7 @@ nunca um arquivo novo.
 | Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
 | Mirtazapina | psicofarmaco | NaSSA | sim | [mirtazapina.md](mirtazapina.md) |
 | Moclobemida | psicofarmaco | IMAO-A reversível | sim | [moclobemida.md](moclobemida.md) |
+| Modafinil | psicofarmaco | Promotor de vigília | — | [modafinil.md](modafinil.md) |
 | Morfina | emergencia | Opioide | — | [morfina.md](morfina.md) |
 | Naloxona | emergencia | Antagonista opioide | — | [naloxona.md](naloxona.md) |
 | Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
@@ -163,8 +167,10 @@ nunca um arquivo novo.
 | Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
 | Paroxetina | psicofarmaco | ISRS | sim | [paroxetina.md](paroxetina.md) |
 | Prednisona | emergencia | Corticoide | — | [prednisona.md](prednisona.md) |
+| Pregabalina | psicofarmaco | Gabapentinoide | sim | [pregabalina.md](pregabalina.md) |
 | Prometazina | emergencia | Anti-histamínico fenotiazínico | — | [prometazina.md](prometazina.md) |
 | Propofol | emergencia | Hipnótico | — | [propofol.md](propofol.md) |
+| Propranolol | cronico | Betabloqueador não seletivo | — | [propranolol.md](propranolol.md) |
 | Quetiapina | psicofarmaco | Atípico | — | [quetiapina.md](quetiapina.md) |
 | Risperidona | psicofarmaco | Atípico | — | [risperidona.md](risperidona.md) |
 | Rivaroxabana | cronico | Anticoagulante oral direto | — | [rivaroxabana.md](rivaroxabana.md) |
@@ -182,6 +188,7 @@ nunca um arquivo novo.
 | Venlafaxina | psicofarmaco | IRSN | sim | [venlafaxina.md](venlafaxina.md) |
 | Vortioxetina | psicofarmaco | Multimodal | sim | [vortioxetina.md](vortioxetina.md) |
 | Zolpidem | psicofarmaco | Hipnótico Z | sim | [zolpidem.md](zolpidem.md) |
+| Zopiclona | psicofarmaco | Hipnótico Z | sim | [zopiclona.md](zopiclona.md) |
 | Zuclopentixol | psicofarmaco | Típico (tioxanteno) | — | [zuclopentixol.md](zuclopentixol.md) |
 
 ## Estrutura
