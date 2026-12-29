@@ -3,7 +3,7 @@ titulo: Emergências neuropsiquiátricas
 area: psiq
 ordem: 9
 tags: SNM · EPS · Wernicke
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · msd-wernicke · rasmussen-2016 · rogers-2023 · aus-alcool-2021 · sa-neml-tiamina · aemps-biperideno
+fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · msd-wernicke · rasmussen-2016 · rogers-2023 · aus-alcool-2021 · sa-neml-tiamina · aemps-biperideno · gerolymos-2024
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -14,7 +14,7 @@ Horas a dias: torcicolo, crise oculógira, trismo, protrusão de língua; **lari
 
 ## Acatisia
 
-Dias a semanas: inquietação interna insuportável, incapacidade de ficar parado. **Confundida com piora da agitação** — e aí se aumenta o antipsicótico, piorando tudo. Reduzir a dose; propranolol 20–40mg 12/12h; benzodiazepínico; mirtazapina. **Anticolinérgico não resolve**.
+Dias a semanas: inquietação interna insuportável, incapacidade de ficar parado. **Confundida com piora da agitação** — e aí se aumenta o antipsicótico, piorando tudo. Reduzir a dose. Na meta-análise de 2024, **mirtazapina 15mg/dia**, **biperideno** (2,5–15mg/dia) e **vitamina B6** tiveram o melhor efeito; **propranolol** (20–120mg/dia nos estudos) também foi eficaz; clonazepam não teve efeito significativo (gerolymos-2024).
 
 ## Parkinsonismo induzido por antipsicótico
 
