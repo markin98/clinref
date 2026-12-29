@@ -41,7 +41,7 @@ atualizado: 2026-12-07
 | **Carbamazepina** | Espinha bífida, deficiência de vitamina K tardia; teratogenicidade próxima à do valproato | Evitar; se mantida, folato e vitamina K no fim da gestação |
 | **Lítio** | Malformação cardíaca — risco **bem menor do que se pensava**. Cardiopatia em ~2,4% dos expostos contra 1,15% dos não expostos; anomalia de Ebstein em torno de 0,6% contra 0,18%. O risco é **dose-dependente** e não apareceu com doses ≤600mg/dia | Pode ser mantido quando o benefício é claro (bipolar grave, boa resposta prévia, risco suicida). Menor dose eficaz, litemia frequente, **ecocardiograma fetal** e ultrassom morfológico. Hidratação no periparto; suspender 24–48h antes do parto |
 | **Lamotrigina** | Perfil favorável — **sem aumento consistente de malformação** | Preferida na prevenção de depressão bipolar. O **clearance sobe muito na gestação**: monitorar e ajustar, reduzindo rápido no pós-parto |
-| **Quetiapina** | Boa alternativa ao valproato em mulher em idade fértil | Considerada primeira escolha entre os antipsicóticos nesse cenário |
+| **Quetiapina** | Alternativa ao valproato em mulher em idade fértil (opinião de consenso; a bula não traz recomendação de preferência) | Entre os antipsicóticos, costuma ser a mais usada nesse cenário (consenso, não bula) |
 
 > [!aviso] **A conversa que precisa acontecer antes:** toda mulher em idade fértil que recebe valproato ou carbamazepina precisa de contracepção eficaz e de registro da discussão em prontuário. Lembrar que a **carbamazepina reduz a eficácia do anticoncepcional hormonal** por indução enzimática — a combinação "carbamazepina + pílula" é uma armadilha frequente.
 
@@ -49,11 +49,13 @@ atualizado: 2026-12-07
 
 | Classe | Gestação | Lactação |
 |---|---|---|
-| Haloperidol | Longa experiência de uso; opção em agitação aguda na gestante | Compatível com monitorização |
-| Quetiapina / olanzapina | Boa base de dados; olanzapina soma risco metabólico e de **diabetes gestacional** | Quetiapina tem das menores transferências |
-| Risperidona | Aceitável; hiperprolactinemia pode dificultar a concepção | Aceitável |
-| Clozapina | Manter apenas se refratariedade justificar; risco de agranulocitose neonatal | **Evitar** |
+| Haloperidol | Longa experiência de uso; opção em agitação aguda na gestante | Bula BR do comprimido e das gotas **contraindica**; bula EUA do injetável recomenda não amamentar. Se amamentar, decisão individual com monitorização do lactente |
+| Quetiapina / olanzapina | Base de dados ampla; olanzapina soma risco metabólico | Bulas BR mandam **não amamentar** (olanzapina; quetiapina contraindica na versão AstraZeneca e manda evitar na outra). Bula EUA manda pesar benefício e monitorar o lactente. A transferência da quetiapina é baixa na literatura de consenso |
+| Risperidona | Aceitável; hiperprolactinemia pode dificultar a concepção | Bula BR: **não deve amamentar**; bula EUA: pesar o benefício e monitorar sedação, ganho de peso e sintomas extrapiramidais do lactente |
+| Clozapina | Manter apenas se refratariedade justificar; risco de agranulocitose neonatal | **Evitar** (bula BR: não amamentar) |
 | Benzodiazepínicos | Cautela. Perto do parto: **hipotonia neonatal e abstinência no recém-nascido**. Uso pontual é diferente de uso contínuo | Preferir meia-vida curta e dose única; vigiar sedação e ganho de peso do lactente |
 | Lítio | Ver acima | Passagem significativa ao leite — se amamentar, monitorar o lactente e manter hidratação |
 
 > [!nota] **Agitação aguda na gestante:** haloperidol ± prometazina é o esquema de escolha. **Valproato está fora.** Preferir via oral, decúbito lateral esquerdo a partir do 2º trimestre e monitorização materna e fetal. Convulsão em gestante ≥20 semanas é eclâmpsia até prova em contrário.
+
+> [!aviso] **Lactação e bula:** as bulas brasileiras de haloperidol (comprimido e gotas), risperidona, olanzapina, clozapina e quetiapina (AstraZeneca) não aceitam a amamentação; as americanas mandam pesar o benefício e monitorar o lactente. A linha da tabela segue esta divergência; detalhes em cada ficha de fármaco.

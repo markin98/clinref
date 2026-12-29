@@ -27,10 +27,10 @@ Antagonismo D2 associado a bloqueio 5HT2A — menos extrapiramidal, mais custo m
 
 | Fármaco | Faixa | Melhor escolha quando | Preço a pagar |
 |---|---|---|---|
-| **Risperidona** | 1–6mg/dia | Sintomas positivos; **impulsividade e agressividade** (TEA, TPB) em dose baixa; tiques | A partir de **4mg**: EPS e a **maior hiperprolactinemia** entre os atípicos |
+| **Risperidona** | 1–6mg/dia | Sintomas positivos; **impulsividade e agressividade** (TEA; TPB e tiques são uso fora da bula) em dose baixa | A partir de **4mg**: EPS e a **maior hiperprolactinemia** entre os atípicos |
 | **Paliperidona** | 3–12mg/dia · depot mensal a semestral | Metabólito ativo da risperidona; **má adesão** — a melhor opção depot | Mesmo perfil de prolactina |
 | **Olanzapina** | 5–20mg/dia · IM 10mg | Mania e agitação aguda; paciente que **precisa ganhar peso** | **Risco metabólico alto.** Nunca IM junto de BZD parenteral |
-| **Quetiapina** | 25–800mg/dia | **Depressão bipolar** (300mg XR), sintomas negativos. Dose sedativa (25–100mg) ≠ dose antipsicótica (400–800mg); **não usar dose baixa só para insônia** (risco metabólico sem benefício demonstrado) | Sedação intensa, hipotensão, peso, QTc |
+| **Quetiapina** | 25–800mg/dia | **Depressão bipolar** (300mg XR), sintomas negativos (sem indicação em bula). Dose sedativa (25–100mg) ≠ dose antipsicótica (400–800mg); **não usar dose baixa só para insônia** (risco metabólico sem benefício demonstrado) | Sedação intensa, hipotensão, peso, QTc |
 | **Ziprasidona** | 80–160mg/dia | Neutralidade metabólica | **QTc**; exige **tomar com refeição** — em jejum a absorção cai pela metade |
 | **Lurasidona** | 40–160mg/dia | Depressão bipolar com neutralidade metabólica | Acatisia; exige refeição de ≥350 kcal |
 | **Asenapina** | 5–10mg 2×/dia SL | **Sublingual** — útil na recusa da via oral | Hipoestesia oral; não engolir nem beber por 10min |
@@ -67,7 +67,7 @@ Agonismo parcial D2 — estabilizam o tônus dopaminérgico em vez de bloqueá-l
 | Cenário | Método | Armadilha específica |
 |---|---|---|
 | Troca padrão | **Cruzada em 2–4 semanas**: subir o novo até dose eficaz antes de retirar o antigo | Trocar rápido em paciente instável é a principal causa de reinternação |
-| Saindo de olanzapina, quetiapina ou clozapina | Retirada **lenta** | **Rebote colinérgico** — náusea, cólica, sudorese, insônia, agitação. Costuma ser confundido com recaída e leva a reintroduzir sem necessidade |
+| Saindo de olanzapina, quetiapina ou clozapina | Retirada **lenta** | **Sintomas de descontinuação** — as bulas de olanzapina citam sudorese, náusea e vômito (muito raros no Brasil); a explicação por rebote colinérgico e o quadro completo (cólica, insônia, agitação) vêm de consenso, não de bula. Costuma ser confundido com recaída e leva a reintroduzir sem necessidade |
 | Saindo de um sedativo → entrando em aripiprazol | Sobreposição mais longa, aripiprazol em dose baixa | Insônia e **acatisia** nas primeiras semanas; o agonista parcial pode dar **piora psicótica transitória** ao substituir um antagonista pleno |
 | **Retirada de clozapina** | Reduzir **25mg por semana**; nunca abruptamente | Suspensão abrupta causa **psicose de rebote grave** e quadro colinérgico. Exceção: agranulocitose e miocardite, onde se suspende na hora e se cobre com outro antipsicótico |
 | Oral → depot | Manter o oral até o depot atingir nível estável | Tempo até o platô varia por formulação — retirar o oral cedo demais causa recaída semanas depois |

@@ -42,6 +42,8 @@ Medidas não farmacológicas: cabeceira elevada, ambiente ventilado, técnicas d
 | [Midazolam](#farmaco-midazolam) (agitação refratária) | 2,5–5 mg SC/EV, ou infusão 10–30 mg/24 h |
 | [Levomepromazina](#farmaco-levomepromazina) (refratário) | 6,25–12,5 mg SC 12/12 h |
 
+> [!nota] **Uso fora da bula:** as bulas de haloperidol (BR, EUA e CIMA) não trazem dose subcutânea nem para delirium, e a via EV não é aprovada nos EUA (ECG se usada). As bulas de levomepromazina não trazem dose SC. A risperidona no delirium também não tem indicação em bula. As doses desta tabela são de prática paliativa (fonte da conduta), não de bula.
+
 ## Sororoca e tosse
 
 | Sintoma | Droga e dose |
