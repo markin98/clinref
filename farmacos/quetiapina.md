@@ -7,7 +7,7 @@ marcas: Seroquel, Seroquel XRO (Seroquel e Seroquel XR nos EUA)
 receituario: controle especial (C1)
 sus: RENAME
 guias_relacionados: [psiquiatria]
-uso: Esquizofrenia, mania e depressão bipolar, manutenção do transtorno bipolar; no XR (EUA), também adjuvante na depressão maior. Insônia não é indicação de bula.
+uso: Esquizofrenia, mania e depressão bipolar, manutenção do transtorno bipolar; no XR (EUA e Seroquel XRO no Brasil), também adjuvante na depressão maior. Insônia não é indicação de bula.
 alertas: **Aumenta a mortalidade em idoso com psicose da demência** (bula EUA, alerta em destaque). **Pode aumentar pensamento e comportamento suicida em jovem até 24 anos** (bula EUA, alerta em destaque).
 status: revisado
 atualizado: 2026-12-21
@@ -52,7 +52,7 @@ atualizado: 2026-12-21
 
 - Adjuvante de antidepressivo no adulto: 50 mg/dia nos dias 1 e 2 e 150 mg/dia no dia 3; faixa 150–300 mg/dia, máximo 300 mg/dia (bula EUA, XR).
 - A eficácia foi estabelecida em dois estudos de 6 semanas em adultos com resposta inadequada ao antidepressivo (bula EUA, XR).
-- Esta indicação não consta na bula brasileira do Seroquel que foi lida (bula BR; a bula do XRO brasileiro não foi lida).
+- **Brasil:** a bula do Seroquel XRO indica a depressão maior em terapia adjuvante com antidepressivo, à noite: 50 mg nos dias 1 e 2 e 150 mg nos dias 3 e 4; efeito observado com 150 e 300 mg/dia. A bula do Seroquel de comprimidos comuns não traz essa indicação (bula BR). No XRO brasileiro, esquizofrenia: 300 mg no dia 1, 600 mg no dia 2 e até 800 mg depois; faixa eficaz de 400 a 800 mg/dia (bula BR).
 
 ### Insônia
 
@@ -76,7 +76,7 @@ atualizado: 2026-12-21
 ### Apresentações e preparo
 
 - **EUA:** Seroquel em comprimidos de 25, 50, 100, 200, 300 e 400 mg; Seroquel XR de 50, 150, 200, 300 e 400 mg (bula EUA; bula EUA, XR).
-- **Brasil:** Seroquel em comprimidos revestidos de 25 mg (14 unidades), 100 mg e 200 mg (28 unidades cada) (bula BR). As apresentações do Seroquel XRO não foram conferidas em bula.
+- **Brasil:** Seroquel em comprimidos revestidos de 25 mg (14 unidades), 100 mg e 200 mg (28 unidades cada) (bula BR). Seroquel XRO: 50, 200 e 300 mg, caixas com 30 (cópia de terceiros da bula BR).
 - **RENAME 2024:** quetiapina em comprimidos de 25, 100, 200 e 300 mg, no componente especializado (RENAME).
 - Armazenar em temperatura ambiente, 15 °C a 30 °C (bula BR).
 - A bula brasileira foi lida em cópia de terceiros (Consulta Remédios); não foi conferida a versão vigente no bulário da Anvisa.
@@ -129,15 +129,15 @@ atualizado: 2026-12-21
 ### Lactação
 
 - **EUA:** o leite contém menos de 1% da dose materna por peso (dose relativa do lactente), sem evento adverso consistente nos lactentes; ponderar o benefício do aleitamento e a necessidade materna (bula EUA).
-- **Brasil: contraindicado no aleitamento e na doação de leite** (bula BR). A bula brasileira orienta evitar a amamentação (bula BR).
-- **Divergência entre as bulas:** a americana não proíbe e a brasileira contraindica (bula EUA; bula BR).
+- **Brasil:** a bula do titular AstraZeneca contraindica o aleitamento e a doação de leite; a cópia da Pharlab contraindica só a hipersensibilidade e orienta evitar a amamentação. As bulas brasileiras divergem entre titulares (bula BR).
+- **Divergência entre as bulas:** a americana não proíbe; a brasileira da AstraZeneca contraindica e a da Pharlab manda evitar (bula EUA; bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
 - **EUA:** hipersensibilidade à quetiapina ou a excipiente; há relato de anafilaxia (bula EUA).
-- **Brasil:** hipersensibilidade a componente da fórmula; síndrome de má absorção de glicose-galactose (o comprimido contém lactose); aleitamento e doação de leite (bula BR).
+- **Brasil:** hipersensibilidade a componente da fórmula; síndrome de má absorção de glicose-galactose (o comprimido contém lactose); aleitamento e doação de leite (bula BR, versão AstraZeneca; a cópia da Pharlab lista só hipersensibilidade).
 
 ### Alertas graves
 

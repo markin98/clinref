@@ -65,7 +65,7 @@ atualizado: 2026-12-21
 
 ### Injetável de ação prolongada (Risperdal Consta)
 
-- **Indicação:** esquizofrenia (EUA e Brasil) e manutenção do bipolar I, em monoterapia ou adjuvante a lítio ou valproato (bula EUA; bula BR).
+- **Indicação:** esquizofrenia (EUA e Brasil) e manutenção do bipolar I, em monoterapia ou adjuvante a lítio ou valproato (bula EUA); na bula BR do Consta, adjuvante em quem tem recaídas frequentes, sem citar lítio ou valproato.
 - **Dose:** **25 mg IM a cada 2 semanas**, no glúteo ou no deltoide (as duas vias são bioequivalentes); alguns pacientes se beneficiam de 37,5 ou 50 mg, e acima de 50 mg não houve ganho nem estudo no bipolar (bula EUA; bula BR).
 - **Início:** a liberação principal só começa **3 semanas** depois da primeira injeção, é mantida da 4ª à 6ª semana e some por volta da 7ª (bula EUA; bula BR).
 - **Cobertura oral:** dar risperidona oral (ou outro antipsicótico) com a primeira injeção e **por 3 semanas**, e então suspendê-la (bula EUA; bula BR). Quem reinicia depois de uma pausa também precisa da cobertura oral (bula EUA).
@@ -228,7 +228,7 @@ atualizado: 2026-12-21
 
 - Absorção boa; biodisponibilidade oral absoluta de 70% (bula EUA). Solução, comprimido e M-TAB são bioequivalentes (bula EUA; bula BR).
 - Pico da risperidona em cerca de 1 hora; o da 9-hidroxirrisperidona, em cerca de 3 horas nos metabolizadores rápidos e 17 horas nos lentos (bula EUA). A bula brasileira dá pico de 1 a 2 horas (bula BR).
-- Ligação a proteínas de cerca de 90% para a risperidona e 77% para a 9-hidroxi; volume de distribuição de 1 a 2 L/kg (bula EUA; bula BR).
+- Ligação a proteínas de cerca de 90% para a risperidona (bula EUA; 88% na bula BR) e 77% para a 9-hidroxi; volume de distribuição de 1 a 2 L/kg (bula EUA; bula BR).
 - Metabolismo hepático, sobretudo por hidroxilação pela CYP2D6 até 9-hidroxirrisperidona; via menor por N-desalquilação (bula EUA; bula BR). A bula brasileira cita também a CYP3A4 e a glicoproteína-P (bula BR).
 - **Meia-vida:** cerca de 20 horas para o conjunto (bula EUA); a bula brasileira diz 3 horas para a risperidona e 24 horas para a 9-hidroxi e a fração ativa (bula BR).
 - **Equilíbrio:** em 1 dia para a risperidona nos metabolizadores rápidos e em 5 a 6 dias para a 9-hidroxi (bula EUA).
@@ -260,7 +260,7 @@ atualizado: 2026-12-21
 
 | Via | O que o fármaco faz | Na prática |
 |---|---|---|
-| **Mesolímbica e límbica do córtex pré-frontal** | Bloqueia receptores D2 e D1 (Stojković 2022) | Redução dos sintomas positivos (bula BR; Stojković 2022) |
+| **Mesolímbica e límbica do córtex pré-frontal** | Bloqueia receptores D2 e D1 (Stojković 2022) | Redução dos sintomas positivos (bula BR) |
 | **Tuberoinfundibular** (hipotálamo → hipófise) | O bloqueio D2 nos lactotrofos tira a inibição dopaminérgica da prolactina (Stojković 2022) | Hiperprolactinemia, com galactorreia, amenorreia, queda da libido e fertilidade (Stojković 2022; bula EUA) |
 
 **Fontes:** fda-risperdal, fda-risperdal-consta, anvisa-risperdal, anvisa-risperdal-consta, anvisa-zargus, rename-2024, anvisa-rdc-985-2025, stojkovic-2022

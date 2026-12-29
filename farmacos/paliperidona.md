@@ -41,7 +41,7 @@ atualizado: 2026-12-21
 - **Quem nunca tomou paliperidona oral nem risperidona (oral ou injetável):** estabelecer tolerabilidade com o oral antes da primeira injeção (bula EUA; bula BR).
 - **Dose é expressa de dois jeitos.** A bula EUA conta o palmitato (39, 78, 117, 156 e 234 mg); a bula BR e a CIMA contam mg equivalentes de paliperidona (25, 50, 75, 100 e 150 mg). Equivalência: 39 = 25; 78 = 50; 117 = 75; 156 = 100; 234 = 150 (bula EUA).
 - **Início (deltoide):** 234 mg no dia 1 e 156 mg no dia 8 (bula EUA); em mg eq, **150 mg e 100 mg** (bula BR; CIMA).
-- **Manutenção:** **117 mg por mês** (75 mg eq), na faixa de 39 a 234 mg (25 a 150 mg eq), a partir de 5 semanas após a primeira injeção; deltoide ou glúteo (bula EUA; bula BR; CIMA).
+- **Manutenção:** **117 mg por mês** (75 mg eq), na faixa de 39 a 234 mg (25 a 150 mg eq nos EUA e na CIMA; na bula BR, 50 a 150 mg eq, pois só há 50, 75, 100 e 150 mg), a partir de 5 semanas após a primeira injeção; deltoide ou glúteo (bula EUA; bula BR; CIMA).
 - Esquizoafetivo: faixa de 78 a 234 mg (50 a 150 mg eq); o 39 mg (25 mg eq) não foi estudado nessa indicação (bula EUA; bula BR).
 - A CIMA indica o Xeplion só para manutenção da esquizofrenia em adultos estabilizados com paliperidona ou risperidona; sem estabilização oral prévia, só se os sintomas forem leves a moderados (CIMA).
 - A CIMA não permite usar o Xeplion para agitação aguda ou psicose grave que exijam controle imediato (CIMA).
@@ -115,7 +115,7 @@ atualizado: 2026-12-21
 - **EUA:** Invega, comprimido de liberação prolongada de 3, 6 e 9 mg; Invega Sustenna 39, 78, 117, 156 e 234 mg; Invega Trinza 273, 410, 546 e 819 mg; Invega Hafyera 1.092 e 1.560 mg (bula EUA).
 - **Brasil:** Invega, comprimido revestido de liberação prolongada de 3, 6 e 9 mg, caixa com 28 (bula BR).
 - **Brasil:** Invega Sustenna em seringa de 50, 75, 100 e 150 mg (mg eq) e Invega Trinza em seringa de 175, 263, 350 e 525 mg (bula BR).
-- **Espanha:** Xeplion de 50, 75, 100 e 150 mg; Trevicta de 175, 263 e 350 mg; Byannli de 700 e 1.000 mg (CIMA).
+- **Espanha:** Xeplion de 25, 50, 75, 100 e 150 mg; Trevicta de 175, 263 e 350 mg; Byannli de 700 e 1.000 mg (CIMA).
 - Não está na RENAME (RENAME). As bulas brasileiras foram lidas em cópia de terceiros (Consulta Remédios); a versão vigente no bulário da Anvisa não foi conferida.
 
 ## Ajustes
@@ -127,7 +127,7 @@ atualizado: 2026-12-21
 - **Comprimido, leve (ClCr de 50 a menos de 80 mL/min):** iniciar com 3 mg/dia; máximo 6 mg/dia (bula EUA; bula BR).
 - **Comprimido, moderada a grave (ClCr de 10 a menos de 50 mL/min):** EUA, 3 mg em dias alternados, podendo chegar a 3 mg por dia; Brasil, 3 mg 1 vez ao dia (bula EUA; bula BR).
 - **Comprimido, ClCr abaixo de 10 mL/min:** não estudado; uso não recomendado (bula EUA; bula BR).
-- **Mensal, leve:** 156 mg no dia 1 e 117 mg no dia 8 no deltoide, depois 78 mg por mês, na faixa de 39 a 156 mg; máximo 156 mg (bula EUA). Em mg eq: 100 mg e 75 mg, depois 50 mg, faixa de 50 a 100 mg (bula BR; CIMA).
+- **Mensal, leve:** 156 mg no dia 1 e 117 mg no dia 8 no deltoide, depois 78 mg por mês, na faixa de 39 a 156 mg; máximo 156 mg (bula EUA). Em mg eq: 100 mg e 75 mg, depois 50 mg, faixa de 50 a 100 mg (bula BR); a CIMA dá 50 mg com faixa de 25 a 100 mg.
 - **Trimestral e semestral, leve:** estabilizar primeiro com o mensal e só então passar; no Brasil, o máximo do trimestral na insuficiência leve é 350 mg eq (bula EUA; bula BR).
 - **Mensal, trimestral e semestral, ClCr abaixo de 50 mL/min:** não recomendados (bula EUA; bula BR; CIMA).
 
@@ -167,7 +167,7 @@ atualizado: 2026-12-21
 ### Contraindicações
 
 - Hipersensibilidade conhecida à paliperidona, à risperidona ou a qualquer excipiente; há relato de reação anafilática e angioedema (bula EUA; bula BR; CIMA).
-- Comprimido: evitar, em geral, estreitamento grave do trato gastrointestinal (pré-existente), porque a casca do comprimido não se deforma; só usar em quem engole o comprimido inteiro (bula EUA; bula BR).
+- Comprimido, em Advertências (não é contraindicação formal): evitar, em geral, estreitamento grave do trato gastrointestinal (pré-existente), porque a casca do comprimido não se deforma; só usar em quem engole o comprimido inteiro (bula EUA; bula BR).
 
 ### Alertas graves
 
@@ -257,7 +257,7 @@ atualizado: 2026-12-21
 - **Eliminação:** 59% da dose sai inalterada na urina e cerca de 32% como metabólitos; cerca de 80% da radioatividade foi recuperada na urina e 11% nas fezes (bula EUA).
 - O metabolismo pelo CYP2D6 e CYP3A4 é limitado; metabolizadores lentos e rápidos da CYP2D6 não diferem em exposição (bula EUA).
 - **Mensal:** pico mediano em 13 dias; liberação por até 126 dias; meia-vida mediana aparente de 25 a 49 dias (bula EUA; bula BR).
-- **Trimestral:** pico mediano em 30 a 33 dias; meia-vida mediana de 84 a 95 dias no deltoide e 118 a 139 dias no glúteo; 18 meses após suspender 819 mg, resta cerca de 3% da concentração (bula EUA).
+- **Trimestral:** pico mediano em 30 a 33 dias; meia-vida mediana de 84 a 95 dias no deltoide e 118 a 139 dias no glúteo; 18 meses após suspender 819 mg, restam cerca de 3% (deltoide) ou 7% (glúteo) das concentrações médias no estado de equilíbrio (bula EUA).
 - **Semestral:** pico mediano em 29 a 32 dias; meia-vida de 148 e 159 dias (1.092 e 1.560 mg); 18 meses após suspender 1.560 mg, resta cerca de 18% da concentração média do equilíbrio (bula EUA).
 - Por isso, o efeito persiste muito além da última injeção; a retirada de um depósito deve levar em conta essa cauda (bula EUA; bula BR).
 - Os injetáveis não são intercambiáveis por comparação direta de exposição; as quatro formulações têm perfis diferentes (bula EUA).
