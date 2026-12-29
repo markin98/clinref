@@ -103,8 +103,8 @@ nunca um arquivo novo.
 | Clopidogrel | emergencia | Antiagregante | — | [clopidogrel.md](clopidogrel.md) |
 | Cloreto de potássio (KCl) | emergencia | Repositor de potássio | — | [cloreto-potassio.md](cloreto-potassio.md) |
 | Cloreto de sódio hipertônico | emergencia | Salina hipertônica | — | [cloreto-sodio-hipertonico.md](cloreto-sodio-hipertonico.md) |
-| Clorpromazina | psicofarmaco | Típico | — | [clorpromazina.md](clorpromazina.md) |
-| Clozapina | psicofarmaco | Atípico | — | [clozapina.md](clozapina.md) |
+| Clorpromazina | psicofarmaco | Típico | sim | [clorpromazina.md](clorpromazina.md) |
+| Clozapina | psicofarmaco | Atípico | sim | [clozapina.md](clozapina.md) |
 | Dabigatrana | cronico | Anticoagulante oral direto | — | [dabigatrana.md](dabigatrana.md) |
 | Deslanosídeo | emergencia | Digitálico | — | [deslanosideo.md](deslanosideo.md) |
 | Desvenlafaxina | psicofarmaco | IRSN | sim | [desvenlafaxina.md](desvenlafaxina.md) |
@@ -131,7 +131,7 @@ nunca um arquivo novo.
 | Gabapentina | cronico | Gabapentinoide | — | [gabapentina.md](gabapentina.md) |
 | Glicose 50% | emergencia | Glicose hipertônica | — | [glicose-50.md](glicose-50.md) |
 | Gluconato de cálcio 10% | emergencia | Sal de cálcio | — | [gluconato-calcio.md](gluconato-calcio.md) |
-| Haloperidol | psicofarmaco | Típico | — | [haloperidol.md](haloperidol.md) |
+| Haloperidol | psicofarmaco | Típico | sim | [haloperidol.md](haloperidol.md) |
 | Heparina não fracionada | emergencia | Anticoagulante parenteral | — | [heparina.md](heparina.md) |
 | Hidralazina EV | emergencia | Vasodilatador | — | [hidralazina.md](hidralazina.md) |
 | Hidrocortisona | emergencia | Corticoide | — | [hidrocortisona.md](hidrocortisona.md) |
@@ -139,12 +139,12 @@ nunca um arquivo novo.
 | Imipramina | psicofarmaco | Tricíclico | sim | [imipramina.md](imipramina.md) |
 | Insulina regular | emergencia | Insulina | — | [insulina-regular.md](insulina-regular.md) |
 | Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
-| Levomepromazina | psicofarmaco | Típico | — | [levomepromazina.md](levomepromazina.md) |
+| Levomepromazina | psicofarmaco | Típico | sim | [levomepromazina.md](levomepromazina.md) |
 | Lidocaína (antiarrítmico) | emergencia | Antiarrítmico | — | [lidocaina.md](lidocaina.md) |
 | Lisdexanfetamina | psicofarmaco | Estimulante (pró-fármaco) | sim | [lisdexanfetamina.md](lisdexanfetamina.md) |
 | Lítio | psicofarmaco | Estabilizador | — | [litio.md](litio.md) |
 | Lorazepam | psicofarmaco | BZD | sim | [lorazepam.md](lorazepam.md) |
-| Lurasidona | psicofarmaco | Atípico | — | [lurasidona.md](lurasidona.md) |
+| Lurasidona | psicofarmaco | Atípico | sim | [lurasidona.md](lurasidona.md) |
 | Melatonina | psicofarmaco | Agonista de receptor de melatonina | — | [melatonina.md](melatonina.md) |
 | Metadona | psicofarmaco | Agonista µ total | — | [metadona.md](metadona.md) |
 | Metilfenidato | psicofarmaco | Estimulante | sim | [metilfenidato.md](metilfenidato.md) |
@@ -162,9 +162,9 @@ nunca um arquivo novo.
 | Nitroprussiato de sódio | emergencia | Vasodilatador | — | [nitroprussiato.md](nitroprussiato.md) |
 | Noradrenalina (norepinefrina) | emergencia | Vasopressor | — | [noradrenalina.md](noradrenalina.md) |
 | Nortriptilina | psicofarmaco | Tricíclico | sim | [nortriptilina.md](nortriptilina.md) |
-| Olanzapina | psicofarmaco | Atípico | — | [olanzapina.md](olanzapina.md) |
+| Olanzapina | psicofarmaco | Atípico | sim | [olanzapina.md](olanzapina.md) |
 | Ondansetrona | emergencia | Antiemético 5-HT3 | — | [ondansetrona.md](ondansetrona.md) |
-| Paliperidona | psicofarmaco | Atípico | — | [paliperidona.md](paliperidona.md) |
+| Paliperidona | psicofarmaco | Atípico | sim | [paliperidona.md](paliperidona.md) |
 | Paroxetina | psicofarmaco | ISRS | sim | [paroxetina.md](paroxetina.md) |
 | Prednisona | emergencia | Corticoide | — | [prednisona.md](prednisona.md) |
 | Pregabalina | psicofarmaco | Gabapentinoide | sim | [pregabalina.md](pregabalina.md) |
@@ -172,7 +172,7 @@ nunca um arquivo novo.
 | Propofol | emergencia | Hipnótico | — | [propofol.md](propofol.md) |
 | Propranolol | cronico | Betabloqueador não seletivo | — | [propranolol.md](propranolol.md) |
 | Quetiapina | psicofarmaco | Atípico | — | [quetiapina.md](quetiapina.md) |
-| Risperidona | psicofarmaco | Atípico | — | [risperidona.md](risperidona.md) |
+| Risperidona | psicofarmaco | Atípico | sim | [risperidona.md](risperidona.md) |
 | Rivaroxabana | cronico | Anticoagulante oral direto | — | [rivaroxabana.md](rivaroxabana.md) |
 | Rocurônio | emergencia | Bloqueador neuromuscular | — | [rocuronio.md](rocuronio.md) |
 | Sertralina | psicofarmaco | ISRS | sim | [sertralina.md](sertralina.md) |
