@@ -84,7 +84,7 @@ nunca um arquivo novo.
 | Amiodarona | emergencia | Antiarrítmico | — | [amiodarona.md](amiodarona.md) |
 | Amitriptilina | psicofarmaco | Tricíclico | sim | [amitriptilina.md](amitriptilina.md) |
 | Apixabana | cronico | Anticoagulante oral direto | — | [apixabana.md](apixabana.md) |
-| Aripiprazol | psicofarmaco | Atípico (agonista parcial) | — | [aripiprazol.md](aripiprazol.md) |
+| Aripiprazol | psicofarmaco | Atípico (agonista parcial) | sim | [aripiprazol.md](aripiprazol.md) |
 | Atomoxetina | psicofarmaco | Não estimulante | — | [atomoxetina.md](atomoxetina.md) |
 | Atropina | emergencia | Anticolinérgico | — | [atropina.md](atropina.md) |
 | Bicarbonato de sódio 8,4% | emergencia | Alcalinizante | — | [bicarbonato-sodio.md](bicarbonato-sodio.md) |
