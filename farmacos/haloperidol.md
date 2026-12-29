@@ -127,7 +127,7 @@ atualizado: 2026-12-21
 
 ### Hepático
 
-- **Reduzir a dose inicial pela metade** (VO e IM) e ajustar em incrementos menores e a intervalos maiores, porque o metabolismo é hepático e o efeito da insuficiência não foi avaliado (bula BR; CIMA).
+- **Bula BR:** recomenda ajuste de dose e cautela, sem dizer quanto. **CIMA:** reduzir a dose inicial pela metade; na forma oral, ajustar em incrementos menores e a intervalos maiores (o injetável espanhol diz só para ajustar conforme a resposta). O metabolismo é hepático e o efeito da insuficiência não foi avaliado.
 - **Decanoato:** na insuficiência hepática, considerar começar pelo limite inferior da faixa (bula EUA, decanoato).
 - Casos isolados de anormalidade da função hepática ou hepatite, mais frequentemente colestática, foram relatados (bula BR).
 
@@ -150,7 +150,7 @@ atualizado: 2026-12-21
 
 ### Lactação
 
-- **Brasil:** uso contraindicado durante a amamentação e na doação de leite (bula BR).
+- **Brasil:** uso contraindicado durante a amamentação e na doação de leite na bula do comprimido e das gotas (bula BR). A bula do decanoato só manda avisar o médico, que decide.
 - **EUA:** o haloperidol passa para o leite e a bula do injetável recomenda não amamentar durante o tratamento (bula EUA, injetável).
 - Dose relativa do lactente de 2–12%; houve relato de letargia, má alimentação e lentificação motora em um lactente; monitorar sedação, irritabilidade, alimentação e sintomas extrapiramidais, se houver uso (bula EUA, decanoato).
 
@@ -162,8 +162,9 @@ atualizado: 2026-12-21
 - **Doença de Parkinson** (bula EUA; bula BR; CIMA).
 - **Demência com corpos de Lewy**, nas bulas do injetável e do decanoato dos EUA, na brasileira e na espanhola (bula EUA, injetável; bula EUA, decanoato; bula BR; CIMA).
 - **Paralisia supranuclear progressiva** (bula BR; CIMA).
-- **Brasil:** aleitamento e doação de leite (bula BR).
-- **Espanha, injetável:** também antecedente de QTc prolongado ou QT longo congênito, infarto recente, insuficiência cardíaca descompensada, antecedente de arritmia ventricular ou torsades, hipopotassemia não corrigida e uso de fármacos que prolongam o QT (CIMA).
+- **Brasil:** aleitamento e doação de leite (bula BR do comprimido e das gotas; a do decanoato não contraindica).
+- **Brasil (comprimido e gotas):** síndrome congênita de QT longo e episódio anterior de ritmo cardíaco anormal (bula BR; a do decanoato não traz esse trecho).
+- **Espanha, oral e injetável:** também antecedente de QTc prolongado ou QT longo congênito, infarto recente, insuficiência cardíaca descompensada, antecedente de arritmia ventricular ou torsades, hipopotassemia não corrigida e uso de fármacos que prolongam o QT (CIMA).
 - **Brasil, comprimidos:** má absorção de glicose-galactose; o comprimido de 1 mg também contraindica a insuficiência de sacarase-isomaltase (bula BR).
 
 ### Alertas graves
@@ -269,7 +270,7 @@ atualizado: 2026-12-21
 - Em metanálise dose-resposta de estudos de dose fixa em esquizofrenia aguda, os sintomas extrapiramidais aumentaram com a dose de quase todos os antipsicóticos; o maior OR foi com o haloperidol, 7,56 (IC 95% 3,16–18,08) a 30 mg/dia (Siafis 2023).
 - Com o haloperidol, a relação foi crescente, com ORs grandes a partir de 10 mg/dia (Siafis 2023).
 - O risco de sintomas extrapiramidais subiu de forma substancial quando a ocupação de D2 passou de 75–85% (Siafis 2023).
-- Doses de haloperidol acima de 6 mg/dia não são, em média, mais eficazes, mas podem aumentar o risco de sintomas extrapiramidais (Siafis 2023).
+- Doses de haloperidol acima de 6 mg/dia não são, em média, mais eficazes, mas podem aumentar o risco de sintomas extrapiramidais (Siafis 2023, citando Leucht 2020; a frase é de contexto, não resultado da metanálise).
 
 ### Circuitos
 

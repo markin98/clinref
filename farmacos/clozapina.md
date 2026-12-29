@@ -178,6 +178,7 @@ atualizado: 2026-12-21
 - **Brasil, reexposição:** quem suspendeu por leucopenia ou neutropenia não deve voltar a usar clozapina (bula BR). Nos EUA, a retomada é possível conforme as regras acima (bula EUA).
 - **Brasil, pausa por outro motivo:** tratamento por mais de 18 semanas e pausa de mais de 3 dias e menos de 4 semanas, hemograma semanal por 6 semanas; pausa de 4 semanas ou mais, hemograma semanal por 18 semanas (bula BR).
 - **Divergência:** o limiar para iniciar e a frequência do hemograma diferem entre as bulas; a bula americana usa só o ANC, e a brasileira, leucócitos e neutrófilos.
+- **Inconsistência interna da bula brasileira:** as tabelas de limiares falam em "6 meses", mas o texto sobre contagem baixa de glóbulos brancos e a suspensão obrigatória falam em "18 semanas" (neutrófilos < 1.500/mm³ nas 18 primeiras semanas). A ficha segue as tabelas; na faixa entre 18 semanas e 6 meses, conferir a bula vigente antes de decidir (bula BR).
 - **REMS:** a bula americana consultada (DailyMed, versão de 2025) não menciona programa REMS nem registro obrigatório; a monitorização do ANC segue nas seções 2.1 a 2.4 (bula EUA). Não conferi o histórico dessa mudança.
 - **Cardíaco:** pesquisar sinais de miocardite, sobretudo nos 2 primeiros meses; considerar ECG e química sérica basais, com potássio e magnésio (bula EUA).
 - **Metabólico:** glicemia de jejum, lipídios e peso (bula EUA; bula BR).
@@ -225,7 +226,7 @@ atualizado: 2026-12-21
 
 - **Afinidade por D2 baixa:** a clozapina tem baixa afinidade por D2, comparável à da quetiapina, enquanto os outros antipsicóticos de uso comum têm afinidade muito maior; isso explica a falta de efeitos motores, mas não a maior eficácia, porque a clozapina supera a quetiapina em eficácia (Morrison 2025).
 - **Por que a clozapina ocupa outros receptores:** como o D2 é pouco afim, qualquer receptor com afinidade igual ou maior que a do D2 fica bastante ocupado nas doses clínicas; antipsicóticos com afinidade 10 a 100 vezes maior por D2 limitam a ação em receptores de baixa afinidade (Reynolds 2025).
-- **O que não se sustentou como explicação:** D4 e D1 (antagonistas seletivos falharam em ensaios, e outros antipsicóticos também os bloqueiam) e 5-HT2A (alta afinidade, mas não exclusiva, e antagonistas puros do 5-HT2A decepcionaram na esquizofrenia) (Morrison 2025; Reynolds 2025).
+- **O que não se sustentou como explicação:** D4 e D1 (antagonistas seletivos falharam em ensaios, e outros antipsicóticos também os bloqueiam) e 5-HT2A (alta afinidade, mas não exclusiva, e antagonistas puros do 5-HT2A decepcionaram na esquizofrenia) (Morrison 2025). Reynolds 2025 também considera que as hipóteses dopaminérgicas ligadas a D4 e D1 não se sustentaram.
 
 ### Do bloqueio ao efeito
 

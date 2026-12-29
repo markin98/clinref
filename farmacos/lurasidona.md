@@ -67,7 +67,7 @@ atualizado: 2026-12-21
 - **Inibidor forte** (cetoconazol, claritromicina, ritonavir, voriconazol; a bula brasileira cita ainda itraconazol, posaconazol, nefazodona e outros): **contraindicado** (bula EUA; bula BR).
 - **Inibidor moderado** (diltiazem, atazanavir, eritromicina, fluconazol, verapamil): se for acrescentado ao tratamento, **reduzir a lurasidona à metade**; se a lurasidona entrar num paciente que já o usa, começar com 20 mg e não passar de 80 mg (bula EUA).
 - **Com diltiazem, a bula brasileira diz que a dose de lurasidona não deve passar de 40 mg por dia** (bula BR).
-- **Indutor forte** (rifampicina, carbamazepina, fenitoína, fenobarbital, erva-de-são-joão): **contraindicado** (bula EUA; bula BR).
+- **Indutor forte** (rifampicina, carbamazepina, fenitoína, erva-de-são-joão; a bula BR cita também fenobarbital): **contraindicado** (bula EUA; bula BR).
 - **Indutor moderado** (bosentana, efavirenz, etravirina, modafinil, nafcilina): pode ser preciso aumentar a dose após 7 dias ou mais do indutor (bula EUA).
 - **Indutor fraco ou moderado, Brasil:** a exposição pode cair em menos de 2 vezes, e o efeito dura até 2 semanas após parar o indutor; acompanhar a eficácia e ajustar se preciso (bula BR).
 - Lítio e valproato: sem ajuste de dose (bula EUA; bula BR).
@@ -128,7 +128,7 @@ atualizado: 2026-12-21
 - **Peso:** variação média de +0,43 kg com lurasidona e de −0,02 kg com placebo na esquizofrenia; no mesmo programa, +4,15 kg com olanzapina e +2,09 kg com quetiapina XR; aumento de 7% ou mais em 4,8% com lurasidona e 3,3% com placebo (bula EUA).
 - **Glicose e lipídios:** as variações médias de glicemia, colesterol total e triglicérides nos estudos curtos foram pequenas, e o colesterol total e os triglicérides caíram em média (bula EUA).
 - **Prolactina (esquizofrenia):** a mediana subiu 3,3 ng/mL com 120 e 160 mg e caiu 1,9 ng/mL com placebo; elevação de 5 vezes ou mais do limite superior em 2,8% com lurasidona e 1,0% com placebo (5,7% × 2,0% nas mulheres) (bula EUA).
-- **Muito comuns na bula brasileira (10% ou mais):** acatisia, cefaleia, insônia, náusea, parkinsonismo e sonolência (bula BR).
+- **Muito comuns na bula brasileira (mais de 1 em 10), na esquizofrenia em adultos:** acatisia, cefaleia, insônia, náusea, parkinsonismo e sonolência (bula BR).
 - **Pós-comercialização:** urticária, edema de garganta e de língua, dispneia, erupção cutânea e hiponatremia (bula EUA).
 - **Também listados na bula brasileira:** angioedema, disfagia, ginecomastia, galactorreia, convulsões, rabdomiólise, falência renal aguda e morte súbita (bula BR).
 

@@ -71,7 +71,7 @@ atualizado: 2026-12-21
 - **Brasil:** Clopixol comprimidos revestidos de **10 e 25 mg** (dicloridrato; caixa com 2 cartelas de 10) (bula BR).
 - **Brasil:** Clopixol Acuphase **50 mg/mL** (acetato; ampola de 1 mL em óleo vegetal de triglicerídeos de cadeia média) e Clopixol Depot **200 mg/mL** (decanoato; ampola de 1 mL no mesmo veículo) (bula BR).
 - **Espanha:** comprimidos de 10 mg (30 ou 50) e de 25 mg (30); gotas orais de 20 mg/mL (frasco de 20 mL); Acufase 50 mg/mL (1 ou 10 ampolas de 1 mL); Depot 200 mg/mL (ampola de 1 mL) (CIMA).
-- Guardar entre 15 e 30 °C, ao abrigo da luz e do calor (bula BR).
+- Guardar entre 15 e 30 °C; injetáveis ao abrigo da luz e do calor, comprimido ao abrigo da umidade e do calor (bula BR).
 - Os comprimidos contêm lactose e óleo de mamona hidrogenado, que pode causar desconforto gástrico e diarreia (bula BR; CIMA).
 - **Não achei o zuclopentixol na RENAME 2024** (RENAME). As bulas brasileiras foram lidas em cópia de terceiros; não foi conferida a versão vigente no bulário da Anvisa.
 - **Sem bula nos EUA:** a busca por zuclopentixol e Clopixol no DailyMed e no openFDA não achou bula desse princípio ativo (DailyMed).

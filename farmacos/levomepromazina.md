@@ -67,12 +67,12 @@ atualizado: 2026-12-21
 
 ### Hepático
 
-- **Evitar na disfunção hepática**; na insuficiência grave, vigiar de perto pelo risco de acúmulo e de superdose (bula BR; CIMA).
+- **Evitar na disfunção hepática** (bula BR); na insuficiência grave, vigiar de perto pelo risco de acúmulo e de superdose (CIMA).
 - Fazer provas de função hepática no início e, no uso crônico, a cada 6 a 12 meses (bula BR; CIMA).
 
 ### Renal
 
-- **Evitar na disfunção renal**; na insuficiência grave, vigiar de perto pelo risco de acúmulo (bula BR; CIMA).
+- **Evitar na disfunção renal** (bula BR); na insuficiência grave, vigiar de perto pelo risco de acúmulo (CIMA).
 - Não há faixas de depuração de creatinina nas bulas.
 
 ### Idoso
@@ -202,7 +202,7 @@ atualizado: 2026-12-21
 - **Esquizofrenia:** a revisão Cochrane (4 estudos, 192 participantes) não permitiu julgar com confiança a eficácia; faltam estudos maiores e mais sólidos, inclusive contra a clozapina (Cochrane 2010).
 - Contra a clorpromazina, a levomepromazina deu melhores escores de CGI, BPRS e PANSS em um estudo de 38 pacientes, com menos acatisia (Cochrane 2010).
 - A risperidona superou a levomepromazina no CGI e na redução de 20% do BPRS, e a levomepromazina causou mais hipotensão (Cochrane 2010).
-- Contra o haloperidol, a levomepromazina causou menos tremor e exigiu menos antiparkinsoniano; a tontura foi comum (Cochrane 2010).
+- Contra o haloperidol, a levomepromazina causou menos tremor e exigiu menos antiparkinsoniano. A tontura foi comum em relação aos outros antipsicóticos em geral (Cochrane 2010).
 - **Náusea e vômito em paliativos:** a revisão Cochrane, com busca até fevereiro de 2015, não achou ensaio randomizado publicado; as evidências do uso eram insuficientes (Cochrane 2015).
 
 **Fontes:** anvisa-neozine, anvisa-neozine-gotas, cima-sinogan, cima-sinogan-inj, rename-2024, anvisa-rdc-985-2025, cochrane-levomepromazina-esquizofrenia-2010, cochrane-levomepromazina-nv-paliativo-2015

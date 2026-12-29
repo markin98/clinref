@@ -47,7 +47,7 @@ atualizado: 2026-12-29
 - **Brasil:** sem indicação pediátrica aprovada (bula BR).
 - **EUA, esquizofrenia de 13 a 17 anos:** 2 mg, 5 mg após 2 dias e 10 mg (alvo) após mais 2 dias; 30 mg não foi mais eficaz que 10 mg (bula EUA).
 - **EUA, mania de 10 a 17 anos:** mesmo esquema, em monoterapia ou adjuvante ao lítio ou valproato (bula EUA).
-- **Espanha:** esquizofrenia a partir de 15 anos, 10 mg/dia; mania do bipolar I a partir de 13 anos, 10 mg/dia por no máximo 12 semanas. Acima de 10 mg só em casos excepcionais (CIMA).
+- **Espanha:** esquizofrenia a partir de 15 anos, 10 mg/dia; mania do bipolar I a partir de 13 anos, 10 mg/dia por no máximo 12 semanas. Na mania, acima de 10 mg só em casos excepcionais e com monitorização estreita; na esquizofrenia do adolescente, alguns pacientes se beneficiam de doses maiores, até 30 mg (CIMA).
 
 ### Injetáveis de ação prolongada (EUA; bula brasileira do injetável não conferida)
 
@@ -87,7 +87,7 @@ atualizado: 2026-12-29
 - **Indutor forte de CYP3A4 (carbamazepina, rifampicina): dobrar a dose** em 1 a 2 semanas; ao retirar o indutor, voltar à dose original em 1 a 2 semanas (bula EUA).
 - Ao retirar um inibidor, voltar à dose original (bula EUA). Na depressão adjuvante, dá-se a dose sem esse ajuste (bula EUA).
 - **Maintena** (uso do inibidor por mais de 14 dias; sem mudança se menos de 14 dias): metabolizador lento ou inibidor forte de CYP2D6 ou de CYP3A4, 300 mg; os dois inibidores, ou lento mais inibidor de CYP3A4, evitar no esquema de 1 dia; **evitar indutor de CYP3A4** (bula EUA).
-- **Aristada** (modulador por mais de 2 semanas): inibidor forte de CYP3A4 ou de CYP2D6, reduzir à dose menor seguinte (sem mudança em 441 mg); metabolizador lento, reduzir a 441 mg; indutor de CYP3A4, subir 441 para 662 mg (bula EUA).
+- **Aristada** (modulador por mais de 2 semanas): inibidor forte de CYP3A4 ou de CYP2D6, reduzir à dose menor seguinte (sem mudança em 441 mg); inibidor forte de CYP3A4 e de CYP2D6 juntos, evitar em 662, 882 e 1.064 mg; metabolizador lento só precisa de 441 mg se usar inibidor forte de CYP3A4 (sem ajuste isolado nem com inibidor de CYP2D6); indutor de CYP3A4, subir 441 para 662 mg e sem ajuste em 662, 882 e 1.064 mg (bula EUA).
 
 ### Hepático
 

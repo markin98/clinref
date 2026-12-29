@@ -254,10 +254,10 @@ atualizado: 2026-12-21
 
 - Absorção oral rápida; a biodisponibilidade relativa em relação à via IM é, em média, de 50% (bula BR).
 - Metabolismo de primeira passagem e metabolização hepática intensa, com metabólitos ativos e inativos e reciclagem êntero-hepática; a biodisponibilidade é variável e não depende do alimento (bula BR; CIMA).
-- Ligação a proteínas de cerca de 90% ou mais; volume de distribuição de cerca de 20 L/kg; atravessa a barreira hematoencefálica e a placenta e passa para o leite (bula BR; CIMA).
+- Ligação a proteínas de cerca de 90% (bula BR), boa difusão em todos os tecidos (bula BR). Volume de distribuição de cerca de 20 L/kg; atravessa a barreira hematoencefálica e a placenta e passa para o leite (CIMA).
 - Há grande variação individual nas concentrações plasmáticas (bula BR).
 - A meia-vida plasmática é descrita como curta (algumas horas) pela bula brasileira, com eliminação lenta e prolongada (4 semanas ou mais); a ficha espanhola traz meia-vida variável, de cerca de 30 h (bula BR; CIMA).
-- Eliminação na urina e nas fezes, em geral como metabólitos; menos de 1% sai inalterado na urina (bula BR; CIMA).
+- Eliminação na urina e nas fezes, em geral como metabólitos (bula BR; CIMA); menos de 1% sai inalterado na urina (CIMA).
 - A duração da ação após a injeção IM pode chegar a 12 h (bula EUA).
 
 ### Nomes comerciais
