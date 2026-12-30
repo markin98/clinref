@@ -2,58 +2,120 @@
 titulo: Risco suicida e crises
 area: psiq
 ordem: 8
-tags: suicídio · psicose · personalidade
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · guia-plantao
-status: migrado
-atualizado: 2026-12-07
+tags: suicídio autolesão tentativa psicose personalidade borderline CVV notificação
+fontes: nice-ng225-autolesao, who-suicidio, dazzi-2014-perguntar, chung-2017-alta, nice-ng222-depressao, nice-cg78-borderline, nice-cg178, mckee-2016-mimicos, howes-2021-dup, fda-risperdal, fda-zyprexa, cem-2019, lei-13819-2019, sesa-pr-notificacao, cvv-188
+status: revisado
+atualizado: 2026-12-30
 ---
 
-## Avaliação de risco suicida
+Use diante de ideação ou tentativa de suicídio, autolesão, crise em transtorno de personalidade ou primeiro episódio psicótico.
 
-> [!aviso] **O risco clínico precede o psiquiátrico:** intoxicação medicamentosa, rebaixamento, lesões ou instabilidade exigem estabilização/encaminhamento à urgência clínica antes da conduta psiquiátrica.
+## Conduta
 
-> [!nota] **Perguntar sobre suicídio não induz suicídio.** Perguntar diretamente alivia e é a única forma de avaliar. A sequência é: ideação → planejamento → método → acesso ao meio → intenção → preparativos. Cada degrau aumenta o risco.
+### 1. Primeiro o corpo e a segurança
 
-| O que investigar | Perguntas que funcionam |
+> [!resumo] Estabilizar · não esperar para avaliar · não deixar sair sem olhar
+
+- **O risco clínico vem antes:** intoxicação, rebaixamento, lesão ou instabilidade → estabilizar ou encaminhar à urgência clínica.
+- Avaliação psicossocial **em paralelo** com o cuidado clínico, sem esperar o fim dele nem a alcoolemia baixar. Sem condição de conversar: reavaliar e completar assim que der.
+- Quer ir embora antes da avaliação → avaliar segurança e transtorno mental antes de liberar.
+- Perigo agora → observação próxima e psiquiatria no mesmo atendimento.
+- Agitação: [→ Agitação aguda](#tema-agitacao)
+
+### 2. Perguntar direto
+
+> [!resumo] Ideação · plano · meio · tentativa prévia · proteção
+
+**Perguntar sobre suicídio não induz ideação.** Conversar em lugar reservado.
+
+| O que investigar | Como perguntar |
 |---|---|
-| Ideação | "Tem pensado que não vale a pena viver?" · "Já pensou em acabar com a própria vida?" |
-| Planejamento e método | "Chegou a pensar em como faria?" · "Já pensou em quando?" |
-| Acesso ao meio | "Tem isso em casa?" — **o acesso é o fator mais modificável de todos** |
-| Tentativas prévias | "Já tentou antes? O que aconteceu?" — **tentativa prévia é o preditor isolado mais forte** |
-| Intenção e ambivalência | "O que te segura?" — a resposta mostra os fatores de proteção reais |
-| Fatores agravantes | Uso de álcool ou substância, desesperança, dor crônica, perda recente, isolamento, doença grave, agitação e insônia intensas |
+| Ideação | "Tem pensado que não vale a pena viver? Já pensou em se matar?" |
+| Plano e método | "Pensou em como faria? E quando?" |
+| Acesso ao meio | "Tem isso em casa ou ao alcance?" |
+| Tentativas prévias | "Já tentou antes? O que aconteceu?" (**fator de risco importante**) |
+| Proteção | "O que te segura?" |
+| Agravantes | Álcool ou outra substância, depressão, dor crônica, perda, conflito, problema financeiro |
 
-| Risco | Quadro | Conduta |
-|---|---|---|
-| **Baixo** | Ideação passiva, sem plano, crítica preservada, rede de apoio presente | Retorno ambulatorial em 1–2 semanas, plano de segurança, contato de emergência, envolver a família |
-| **Moderado** | Ideação ativa sem plano estruturado, com fatores de proteção | Retorno em 24–72h, plano de segurança escrito, **restrição de acesso ao meio**, acionar a rede, não sair sozinho |
-| **Alto** | Ideação ativa com plano e meio disponíveis, tentativa recente, desesperança intensa, sem rede | **Não deixar sozinho.** Hospitalidade noturna ou internação; vigilância; retirar meios; comunicar a família ainda que sem consentimento — risco de morte autoriza a quebra de sigilo |
+### 3. Formular o risco — sem escala
 
-- **Plano de segurança** — construir com o paciente, não para ele: sinais de alerta que ele reconhece, o que já funcionou antes, quem ele pode chamar, como restringir o acesso ao meio, para onde ir na crise (rede local — em BH, CERSAM/SUP — e **CVV 188**)
-- **Restrição de meios é a intervenção com maior efeito**: guardar medicação com terceiro, retirar arma da casa, reduzir estoque de comprimidos na receita
-- Tratar o que é tratável e agrava: insônia, dor, agitação, uso de substância, e o transtorno de base
-- **Período de maior risco:** as primeiras semanas após alta hospitalar e o início do tratamento antidepressivo em jovem — encurtar intervalos de retorno
-- Registrar em prontuário o que foi avaliado, a conclusão de risco e a conduta — inclusive a decisão de não internar
+> [!resumo] Sem baixo/médio/alto · descrever fatores · plano para cada um
 
-## Autolesão sem intenção suicida e crise em transtorno de personalidade
+- **Não usar escala nem a classificação em risco baixo, médio ou alto** para prever suicídio ou decidir quem trata, interna ou tem alta.
+- Fazer uma formulação: o que aconteceu antes (história), o que mudou agora, o que vem pela frente (datas, eventos) e o que protege.
+- Cada necessidade vira um item do plano de cuidado, combinado com a pessoa e a família.
 
-> [!aviso] **Autolesão não é sinônimo de tentativa de suicídio** — na maioria das vezes é regulação de afeto insuportável, não desejo de morrer. Tratar as duas como a mesma coisa leva a internar quem não precisa e a subestimar quem precisa. **Mas os dois coexistem**: quem se autolesiona tem risco aumentado de suicídio ao longo da vida. Avalie as duas coisas separadamente, na mesma consulta.
+### 4. Proteger antes de liberar
 
-| Eixo | Conduta |
+> [!resumo] Restringir meios · plano de segurança · retorno em 48 h
+
+- **Restringir o meio:** combinar quem guarda medicação e arma; receitar pensando na toxicidade em superdose (tricíclico, opioide) e em quantidade pequena se preciso.
+- **Plano de segurança** escrito com a pessoa: sinais de alerta, o que ajuda, contatos que distraem, quem chamar, serviços de urgência e como tirar o meio do alcance.
+- Rede local (em BH, CERSAM) e **CVV 188**.
+- **Preocupação com a segurança persiste → primeiro retorno em até 48 h** da avaliação.
+- **Os primeiros 3 meses após alta psiquiátrica** são de risco muito alto: marcar o seguimento antes da alta.
+- Antidepressivo iniciado em pessoa de 18–25 anos ou com risco de suicídio: rever em 1 semana.
+
+### 5. Família, sigilo, registro e notificação
+
+> [!resumo] Envolver família · sigilo com motivo justo · notificar
+
+- Pedir consentimento para falar com família e quem já cuida. Sem consentimento, ainda se pode **ouvir** o que eles sabem.
+- Revelar informação sem consentimento exige **motivo justo ou dever legal** (Código de Ética Médica, art. 73): em perigo iminente, informar o necessário para proteger.
+- Registrar o que foi avaliado, a formulação, a conduta e o porquê — inclusive de não internar.
+- **Notificar (compulsório e sigiloso):** violência autoprovocada; **tentativa de suicídio em até 24 h**. Criança ou adolescente: comunicar também o Conselho Tutelar.
+
+### 6. Autolesão e crise em transtorno de personalidade
+
+> [!resumo] Sem punição · sem remédio para a autolesão · internar pouco
+
+> [!aviso] Autolesão nem sempre é tentativa de suicídio, mas **as duas coisas podem coexistir**: avaliar o risco em todo episódio.
+
+| Situação | O que fazer |
 |---|---|
-| Postura | **Validar o sofrimento sem validar o comportamento.** Tom neutro, sem alarme e sem reprovação — reação intensa da equipe, para qualquer lado, reforça o ciclo |
-| Cuidar da lesão | Tratar o ferimento com o mesmo cuidado técnico de qualquer outro, com analgesia. Recusar analgesia como "lição" é iatrogenia |
-| Medicação | **O menos possível.** Crise de disregulação não responde a medicação e a benzodiazepinização crônica piora impulsividade e desinibição. Se indispensável, dose única e pontual |
-| Internação | **Evitar internação prolongada** — costuma agravar, por regressão e reforço. Reservar para risco de suicídio agudo, com prazo curto e objetivo claro |
-| O que muda o curso | Vínculo estável, plano de crise combinado antes, continuidade com o mesmo profissional e psicoterapia estruturada. **Medicação é adjuvante, não tratamento** |
-| Equipe | Combinar conduta única entre plantonistas — divergência entre profissionais alimenta o quadro. Levar para supervisão |
+| Postura | Tom neutro, entender o que aconteceu, não minimizar o motivo; consultar o plano de crise, se houver |
+| Lesão | Tratar com o cuidado de qualquer ferimento; nada de atitude punitiva |
+| Remédio para "parar de se cortar" | **Não usar**: não há fármaco específico para autolesão nem para borderline |
+| Crise intensa no borderline | Sedativo (ex.: anti-histamínico) por pouco tempo: um só fármaco, menor dose, poucos comprimidos; suspender em geral em até 1 semana |
+| Internação no borderline | Tentar antes equipe de crise ou alternativa; internar se **risco importante** que não se maneja fora, com prazo e objetivo combinados |
+| Depois da crise | Atualizar o plano de crise, suspender o que foi aberto, encaminhar à psicoterapia estruturada |
 
-## Primeiro episódio psicótico
+### 7. Primeiro episódio psicótico
 
-- **Antes de assumir psicose primária, descartar:** substância (maconha, estimulante, alucinógeno, abstinência de álcool ou BZD), **delirium**, causa orgânica (infecção, epilepsia, tumor, autoimune, tireoide, HIV, sífilis, B12), corticoide e outras drogas
-- **Pistas de organicidade:** início súbito, idade atípica, **alucinação visual** predominante, flutuação do nível de consciência, sinal neurológico focal, confusão, desorientação
-- **Investigação mínima:** hemograma, eletrólitos, glicemia, função renal e hepática, TSH, B12, VDRL, HIV, toxicológico; imagem de crânio e EEG conforme a suspeita
-- **Tratar cedo importa:** maior duração de psicose não tratada associa-se a pior resposta e pior funcionalidade
-- **Começar baixo:** paciente virgem de tratamento é muito mais sensível — risperidona 1–2mg/dia ou olanzapina 5mg/dia, subindo devagar. Dose alta de entrada gera extrapiramidal e perde a adesão logo no início
-- Preferir atípico pelo perfil de efeito; evitar depot na abordagem inicial
-- **Com a família:** explicar que é quadro tratável, orientar sobre adesão, reduzir crítica e hostilidade em casa, e combinar retorno próximo
+> [!resumo] Excluir causa orgânica e substância · dose baixa · família
+
+#### Excluir outra causa
+
+- Substância (intoxicação ou abstinência), **delirium**, medicamento (ex.: corticoide) e doença clínica.
+- **Desconfiar de causa orgânica:** idade atípica, início súbito, funcionamento antes normal, delirium, cefaleia, trauma, sinal focal.
+- **Pedir:** hemograma, eletrólitos, glicemia, função renal e hepática, TSH, VHS ou PCR, sífilis, HIV, urina e toxicológico. B12 se houver suspeita.
+- **TC de crânio** se quadro atípico, delirium, cefaleia, trauma ou sinal focal; não de rotina. Punção lombar se sinais meníngeos ou febre com cefaleia ou delirium.
+
+#### Tratar cedo
+
+- Encaminhar sem demora à psiquiatria: mais tempo de psicose sem tratamento associa-se a pior evolução.
+- Começar na **ponta baixa** da faixa, escolhendo com a pessoa pelo perfil de efeitos:
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Risperidona](#farmaco-risperidona) | 2 mg/dia na bula; começar com menos se sensível | Opção de 1ª linha | Sintomas extrapiramidais, sobretudo acima de 6 mg/dia |
+| [Olanzapina](#farmaco-olanzapina) | 5–10 mg/dia | Opção de 1ª linha | Ganho de peso e alteração metabólica |
+
+- Oferecer intervenção familiar e terapia cognitivo-comportamental junto.
+- Teste adequado: 4–6 semanas em dose otimizada. Ver [antipsicóticos](#tema-antipsicoticos).
+
+## Definição
+
+- **Autolesão:** autointoxicação ou ferimento provocado em si, qualquer que seja a intenção aparente.
+
+## Complicações e prognóstico
+
+- Tentativa prévia é fator de risco importante para suicídio.
+- A taxa de suicídio nos 3 meses após alta psiquiátrica chega a cerca de 100 vezes a da população geral, mais alta em quem internou por ideação ou tentativa.
+- Muitos suicídios são impulsivos, em momento de crise: por isso restringir meios protege.
+
+## Em outras condutas
+
+- [Agitação aguda](#tema-agitacao)
+- [Antidepressivos](#tema-antidepressivos)
+- [Antipsicóticos](#tema-antipsicoticos)

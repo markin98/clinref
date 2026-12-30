@@ -2,60 +2,86 @@
 titulo: Decisão terapêutica: troca e duração
 area: psiq
 ordem: 10
-tags: esperar · trocar · manter
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli
-status: migrado
-atualizado: 2026-12-07
+tags: esperar trocar manter washout desmame duração
+fontes: nice-ng222-depressao, canmat-depressao-2023, nice-cg31-toc, nice-cg113-tag, nice-cg178, nice-cg185, keks-2019, fda-clozaril, asam-bzd-tapering
+status: revisado
+atualizado: 2026-12-30
 ---
 
-> [!nota] **Quatro decisões, nesta ordem:** iniciar, esperar, ajustar ou não mexer. **Iniciar** quando há sofrimento significativo, risco ou diagnóstico estabelecido. **Esperar** quando o tempo mínimo de resposta ainda não passou. **Ajustar** diante de resposta parcial após tempo adequado, efeito intolerável ou nova fase. **Não mexer** em quem está estável há meses ou em esquema de especialista.
+Use na consulta de retorno para decidir entre esperar, ajustar, trocar, suspender ou manter.
 
-## Quanto tempo esperar antes de concluir que falhou
+## Conduta
 
-| Classe | Resposta inicial | Resposta plena | Só troque depois de |
-|---|---|---|---|
-| Antidepressivo | 3–4 semanas | 6–8 semanas | 4–6 semanas **em dose otimizada**, com adesão confirmada |
-| Antidepressivo no TOC | 4–6 semanas | 10–12 semanas | 12 semanas em dose alta |
-| Antipsicótico | 1–2 semanas (agitação responde antes) | 4–6 semanas | 4–6 semanas em dose adequada |
-| Lítio | 1–2 semanas em mania | Profilaxia: meses | Nível terapêutico confirmado por litemia |
-| Lamotrigina | — | Após atingir 200mg | Titulação completa |
+### 1. Decidir o que fazer
 
-> [!aviso] **Antes de trocar qualquer coisa, cheque as quatro:** ① adesão real, não a declarada; ② dose otimizada até o teto tolerado; ③ diagnóstico correto — descartar bipolaridade, uso de substância, hipotireoidismo, anemia, apneia; ④ contexto — nenhuma medicação trata desemprego, violência doméstica ou situação de rua.
+> [!resumo] Iniciar · esperar · ajustar · não mexer
 
-## Métodos de troca — vale para qualquer classe
-
-| Método | Como fazer | Quando usar |
-|---|---|---|
-| **Cruzada** (padrão) | Reduzir o primeiro enquanto sobe o segundo | Maioria das trocas |
-| Direta | Parar um e começar o outro no dia seguinte | Só entre fármacos muito semelhantes, em dose baixa |
-| Sobreposição com retirada lenta | Levar o novo à dose plena e só então retirar o antigo | Paciente **instável**, ou saindo de droga com rebote (clozapina, olanzapina, lítio) |
-| Com intervalo (*washout*) | Suspender e aguardar antes de iniciar | **Só é obrigatório com IMAO** — 14 dias, ou 5 semanas ao sair da fluoxetina |
-
-> [!nota] **Onde está o detalhe de cada classe:** troca e desmame de antidepressivo (seção 01) · antipsicótico (seção 02) · estabilizador (seção 03) · benzodiazepínico (seção 04). Cada uma tem as armadilhas próprias do mecanismo.
-
-## O que muda conforme a droga que sai
-
-| Ao retirar | Fenômeno esperado | Não confundir com |
-|---|---|---|
-| ISRS/IRSN de meia-vida curta | Síndrome de descontinuação (FINISH), em dias | Recaída depressiva — esta leva semanas |
-| Tricíclico | Rebote colinérgico: náusea, cólica, sudorese, insônia | Gastroenterite, ansiedade |
-| Olanzapina, quetiapina, clozapina | Rebote colinérgico e insônia intensa | Recaída psicótica — leva a reintroduzir sem necessidade |
-| Clozapina abruptamente | **Psicose de rebote grave** | "Piora natural da doença" |
-| Antipsicótico de uso longo | Discinesia de retirada; psicose de supersensibilidade | Discinesia tardia nova |
-| Lítio | **Mania de rebote precoce** | Ciclagem natural do transtorno |
-| Benzodiazepínico | Ansiedade de rebote, insônia; convulsão se abrupto | Retorno do transtorno de base |
-| Carbamazepina | Fim da indução em 2–4 semanas — **outros fármacos sobem** | Efeito adverso do fármaco novo |
-
-## Por quanto tempo manter
-
-| Situação | Duração após remissão |
+| Situação | O que fazer |
 |---|---|
-| 1º episódio depressivo ou ansioso | 6–12 meses |
-| 2º episódio | 2 anos |
-| ≥3 episódios, episódio grave, risco suicida, sintomas residuais ou história familiar forte | **Indefinida** |
-| Transtorno bipolar | Estabilizador em geral **indefinido** |
-| Esquizofrenia — 1º episódio | 1–2 anos no mínimo |
-| Esquizofrenia — múltiplos episódios | **Indefinida** |
-| Benzodiazepínico | **2–4 semanas** — com data de saída definida já na primeira receita |
+| Sofrimento importante, risco ou diagnóstico estabelecido sem tratamento | Iniciar |
+| Tempo mínimo de resposta ainda não passou | Esperar |
+| Resposta parcial após tempo adequado, efeito intolerável ou nova fase | Ajustar |
+| Estável há meses ou esquema de especialista | Não mexer |
 
-**Remissão não é cura.** A maior parte das recaídas evitáveis vem de suspensão precoce logo depois que o paciente melhora.
+### 2. Antes de trocar
+
+> [!resumo] Adesão · dose · diagnóstico · contexto
+
+- **Adesão real**, incluindo parada por efeito adverso.
+- Dose otimizada.
+- Diagnóstico: bipolaridade, uso de substância, causa clínica (ex.: hipotireoidismo).
+- Contexto de vida que mantém o sofrimento.
+
+### 3. Quanto esperar
+
+> [!resumo] Rever cedo · prazo muda com a classe e o diagnóstico
+
+| Situação | Quando concluir |
+|---|---|
+| Antidepressivo na depressão | Rever em 2–4 semanas; **sem nenhuma melhora em 4 semanas** em dose terapêutica → ajustar ou trocar |
+| ISRS no TOC | Sem resposta em 4–6 semanas → subir a dose; avaliar falha com 12 semanas |
+| Antipsicótico | 4–6 semanas em dose otimizada |
+| Lítio | Litemia 1 semana após iniciar e após cada ajuste, até estabilizar |
+| [Lamotrigina](#farmaco-lamotrigina) | Completar a titulação da ficha antes de julgar |
+
+### 4. Como trocar
+
+> [!resumo] Cruzada ou direta · IMAO exige intervalo
+
+| Método | Quando |
+|---|---|
+| Cruzada: reduz um enquanto sobe o outro | Há risco de recaída ou de sintomas de retirada |
+| Sobreposição: sobe o novo e só então retira o antigo | Antipsicótico em paciente instável |
+| Direta: para um e começa o outro | Fármacos parecidos; evitar ao sair da [clozapina](#farmaco-clozapina) |
+| Com intervalo | **IMAO: pelo menos 2 semanas; 5 semanas ao sair da [fluoxetina](#farmaco-fluoxetina)** |
+
+- Detalhe por classe: [antidepressivos](#tema-antidepressivos), [antipsicóticos](#tema-antipsicoticos), [estabilizadores](#tema-estabilizadores-humor), [desmame de benzodiazepínico](#tema-desmame-bzd).
+
+### 5. O que esperar ao retirar
+
+> [!resumo] Retirada começa cedo · recaída demora · reduzir aos poucos
+
+| Ao retirar | O que pode aparecer |
+|---|---|
+| Antidepressivo | Sintomas de retirada em dias, piores com paroxetina e venlafaxina; recaída não costuma ser imediata |
+| Olanzapina, quetiapina, clozapina | Rebote colinérgico (náusea, sudorese, insônia, inquietação), confundido com recaída |
+| Clozapina, parada brusca | **Psicose de rebote** e rebote colinérgico |
+| Antipsicótico de uso longo | Discinesia de retirada |
+| Lítio | Risco de recaída, inclusive mania: **reduzir em pelo menos 4 semanas, de preferência até 3 meses**, e vigiar por 3 meses |
+| Benzodiazepínico | Abstinência; **não parar de uma vez** quem usa há tempo |
+
+### 6. Por quanto tempo manter
+
+> [!resumo] Contar da remissão · fatores de risco alongam · decidir junto
+
+| Situação | Duração |
+|---|---|
+| Depressão em remissão | 6–12 meses após a remissão |
+| Depressão com risco de recorrência: sintomas residuais, episódios repetidos, graves ou crônicos, maus-tratos na infância, comorbidade, pouco apoio, estresse persistente | **2 anos ou mais** |
+| Ansiedade generalizada com boa resposta | Pelo menos 1 ano |
+| TOC | Pelo menos 12 meses, depois revisar |
+| Transtorno bipolar | Longo prazo (lítio é a 1ª linha) |
+| Esquizofrenia | **Alto risco de recaída se parar em 1–2 anos**; retirar gradualmente e acompanhar por mais 2 anos |
+| Benzodiazepínico na ansiedade generalizada | Só curto prazo, em crise; combinar a saída na primeira receita |
+
+**Remissão não é cura:** combinar desde o início quando e como rever.

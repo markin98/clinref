@@ -2,59 +2,115 @@
 titulo: Benzodiazepínicos e drogas Z
 area: psiq
 ordem: 4
-tags: meia-vida · dependência
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · fda-clonazepam
-status: migrado
-atualizado: 2026-12-07
+tags: meia-vida · dependência · abstinência · zolpidem zopiclona flumazenil
+fontes: asam-bzd-tapering, ashton-manual, nhs-equivalencia-bzd, engin-2022, fda-diazepam, cima-diazepam, fda-lorazepam, cima-lorazepam, fda-clonazepam, cima-clonazepam, fda-alprazolam, cima-alprazolam, cima-bromazepam, fda-midazolam, fda-ambien, anvisa-stilnox, anvisa-imovane, fda-lunesta, fda-flumazenil
+status: revisado
+atualizado: 2026-12-30
 ---
 
-> [!nota] **A escolha se faz pela meia-vida e pela via metabólica.** Meia-vida curta dá alívio rápido e abstinência intensa; meia-vida longa protege contra convulsão e permite desmame, mas acumula em idoso e hepatopata. **Regra de ouro: 2 a 4 semanas.** Prescrever sem data de saída é como se inicia a maioria das dependências iatrogênicas.
+Use antes de prescrever, renovar ou escolher um benzodiazepínico (BZD) ou droga Z.
 
-## Classificação por meia-vida
+## Conduta
 
-| Meia-vida | Fármacos | Consequência prática |
+### 1. Pode receitar?
+
+> [!resumo] Contraindicações · depressores junto · idoso · dependência
+
+| Situação | O que fazer |
+|---|---|
+| Miastenia grave, insuficiência respiratória ou hepática grave, apneia do sono | **Não usar** (fichas espanholas; a lista muda de um fármaco para outro: conferir a ficha) |
+| Glaucoma agudo de ângulo fechado | **Não usar** |
+| Opioide em uso | **Risco de depressão respiratória, coma e morte.** Só sem alternativa, menor dose e menor tempo; oferecer naloxona |
+| Álcool ou outro depressor do SNC | Evitar a combinação |
+| Idoso (≥ 65 anos) | Evitar; em quem já usa, planejar a retirada |
+| Transtorno por uso de substâncias ou transtorno bipolar | Reavaliar risco e benefício com mais frequência |
+| Depressão ou ansiedade com depressão | Não usar sozinho |
+
+### 2. Qual escolher
+
+> [!resumo] Pela situação, fígado, idade e meia-vida
+
+| Fármaco | Quando pensar | Cuidados |
 |---|---|---|
-| **Curta** (<6h) | Midazolam, triazolam | Início e fim rápidos — sedação de procedimento. Abstinência entre doses; alto potencial de dependência |
-| **Intermediária** (6–24h) | Alprazolam, lorazepam, oxazepam, bromazepam | Menor acúmulo; alprazolam é o de maior risco de dependência da classe |
-| **Longa** (>24h) | Diazepam, clonazepam, clordiazepóxido | Protegem contra convulsão e permitem desmame suave; **acumulam** em idoso e hepatopata |
+| [Diazepam](#farmaco-diazepam) | Abstinência alcoólica; ansiedade; base para desmame | Meia-vida longa e metabólitos ativos: **acumula no idoso e no hepatopata** |
+| [Lorazepam](#farmaco-lorazepam) | **Idoso e hepatopatia**; catatonia; estado de mal | Sem metabólito ativo; cautela na insuficiência renal e na encefalopatia |
+| [Clonazepam](#farmaco-clonazepam) | Pânico; epilepsia | Meia-vida longa; contraindicado na hepatopatia importante |
+| [Alprazolam](#farmaco-alprazolam) | Pânico; ansiedade, por pouco tempo | Curto: dependência física mais rápida e desmame difícil |
+| [Bromazepam](#farmaco-bromazepam) | Ansiedade, por pouco tempo | Fluvoxamina e cimetidina aumentam a exposição |
+| [Midazolam](#farmaco-midazolam) | Sedação para procedimento, intubação, agitação grave | **Depressão respiratória e apneia**: oximetria e material de via aérea |
 
-## Classificação pela via metabólica
+- Oxazepam: sem metabólito ativo; alternativa na hepatopatia.
+- Doses nas fichas. Condutas: [abstinência alcoólica](#tema-abstinencia-alcool), [agitação](#tema-agitacao), [crise convulsiva](#tema-crise-convulsiva).
 
-| Via | Fármacos | Quando importa |
-|---|---|---|
-| Oxidação hepática (CYP) + metabólitos ativos | Diazepam, clonazepam, midazolam, alprazolam | Acumulam em cirrose, idoso e uso de inibidores do CYP |
-| **Glicuronidação direta** (sem oxidação) | **Lorazepam, oxazepam, temazepam** | **Escolha no hepatopata e no idoso** — não dependem da função oxidativa nem geram metabólito ativo |
+### 3. Prescrever com data de saída
 
-> [!aviso] **Correção de um erro comum:** a vantagem de lorazepam e oxazepam no hepatopata é a **glicuronidação direta**, não "excreção renal". Isso importa nos dois sentidos: seguem seguros na insuficiência renal e são preferíveis ao diazepam na cirrose.
+> [!resumo] Menor dose · prazo curto · reavaliar · não parar de uma vez
 
-## Doses e nicho de cada um
-
-| Fármaco | Dose | Melhor escolha quando | Cuidados |
-|---|---|---|---|
-| **Diazepam** | VO 5–10mg 2–4×/dia · EV 5–10mg lento | **Abstinência alcoólica** (droga de escolha) e convulsão | Acúmulo em idoso e hepatopata. **Não fazer IM** — absorção errática |
-| **Clonazepam** | 0,25mg 2×/dia → 0,5–2mg/dia (máx 4) | Ponte ansiolítica enquanto o antidepressivo não age; pânico | Alta dependência; rebaixamento em etilista; queda no idoso |
-| **Midazolam** | IM 5–15mg · EV 2,5–5mg lento | **Sedação rápida** na agitação grave; início em 15–30min IM | O de maior risco de **depressão respiratória**. Amnésia. Perigoso em etilista |
-| **Alprazolam** | 0,25–0,5mg 2–3×/dia | Pânico com necessidade de alívio muito rápido | **Maior potencial de dependência da classe**; abstinência entre doses. Evitar iniciar |
-| **Lorazepam / oxazepam** | Lorazepam 1–2mg | **Idoso e hepatopata** | Nem sempre disponíveis na rede |
-
-## Hipnóticos não-benzodiazepínicos (drogas Z)
-
-Zolpidem, zopiclona e eszopiclona — agonistas seletivos da subunidade α1 do receptor GABA-A. Menos miorrelaxamento e menos anticonvulsivante, mas **a dependência e a abstinência são reais**, e não menores que as dos benzodiazepínicos.
-
-- Zolpidem 5–10mg à noite (5mg no idoso e na mulher)
-- **Comportamentos complexos do sono** — dirigir, comer e cozinhar dormindo, com amnésia: suspender definitivamente se ocorrer
-- Mesma regra de tempo curto; mesmo risco de queda no idoso
-- Alternativas sem dependência para insônia: trazodona 50–100mg, mirtazapina, higiene do sono e terapia cognitivo-comportamental
-
-## Quando NÃO prescrever
-
-- Ansiedade crônica sem tratamento de base instituído — o BZD vira o tratamento e o antidepressivo nunca começa
-- Uso ativo de álcool, opioide ou outro depressor — **sinergia respiratória**
-- Idoso: quedas, fratura de quadril, confusão e piora cognitiva
-- Apneia do sono e DPOC grave
-- História de dependência de qualquer substância — risco de transferência
-- Como sedativo de rotina na intoxicação alcoólica aguda — ali o problema é depressão do SNC, não abstinência
-
-## Troca e desmame
+- Combinar na primeira receita **o objetivo e a data de parar**.
+- Menor dose eficaz, pelo menor tempo. O manual de Ashton recomenda no máximo **2–4 semanas**; algumas fichas aceitam até 8–12 semanas, contando a retirada.
+- Orientar: sonolência, queda, amnésia, não dirigir sob efeito, não beber.
+- Uso contínuo: reavaliar risco e benefício **pelo menos a cada 3 meses** e a cada receita.
+- **Dependência física pode surgir em semanas**: não suspender de uma vez quem usa há tempo.
 
 [→ Desmame de benzodiazepínico e drogas Z](#tema-desmame-bzd)
+
+### 4. Droga Z (insônia)
+
+> [!resumo] Mesma cautela dos BZD · parar se comportamento complexo do sono
+
+| Fármaco | Quando usar | Cuidados |
+|---|---|---|
+| [Zolpidem](#farmaco-zolpidem) | Insônia, por curto prazo | Dose menor no idoso; sonolência no dia seguinte |
+| [Zopiclona](#farmaco-zopiclona) | Insônia, por curto prazo | Até 4 semanas, contando a retirada |
+| [Eszopiclona](#farmaco-eszopiclona) | Insônia | Ver ficha |
+
+- **Dormir andando, dirigir ou cozinhar dormindo: suspender e não usar mais.**
+- Dependência e abstinência acontecem; não trocar BZD por droga Z para “desmamar”.
+
+### 5. Sonolência ou intoxicação
+
+> [!resumo] Via aérea e ventilação primeiro · flumazenil só em caso selecionado
+
+- Suporte ventilatório resolve a maioria. Procurar outro depressor junto (álcool, opioide).
+- **[Flumazenil](#farmaco-flumazenil) pode causar convulsão**: cuidado no usuário crônico e na intoxicação mista (tricíclico). Ver a ficha antes.
+- [→ Toxíndromes e antídotos](#tema-toxindromes-antidotos)
+
+## Fisiopatologia
+
+- O BZD se liga entre as subunidades α e γ do receptor GABA-A e aumenta a frequência de abertura do canal de cloreto na presença de GABA.
+- α1: sedação e parte do efeito anticonvulsivante. α2: efeito ansiolítico.
+- A tolerância vem logo para a sedação, depois para o efeito anticonvulsivante; é pequena para o ansiolítico e quase nula para a amnésia.
+- As drogas Z agem no mesmo sítio; o zolpidem tem preferência por α1.
+
+## Meia-vida e metabolismo
+
+Meia-vida do manual de Ashton (as bulas podem trazer outros valores; entre colchetes, o metabólito ativo).
+
+| Fármaco | Meia-vida (h) |
+|---|---|
+| Triazolam | 2 |
+| Alprazolam | 6–12 |
+| Oxazepam | 4–15 |
+| Temazepam | 8–22 |
+| Lorazepam | 10–20 |
+| Bromazepam | 10–20 |
+| Nitrazepam | 15–38 |
+| Clonazepam | 18–50 |
+| Flunitrazepam | 18–26 [36–200] |
+| Clordiazepóxido | 5–30 [36–200] |
+| Diazepam | 20–100 [36–200] |
+
+- [Midazolam](#farmaco-midazolam): 1,8–6,4 h pela bula.
+- **Lorazepam** é conjugado direto a metabólito inativo, sem depender do CYP; o glicuronídeo pode se acumular na insuficiência renal.
+- Diazepam, alprazolam, clonazepam e midazolam passam pelo CYP3A4: conferir interações na ficha.
+
+## Complicações e prognóstico
+
+- Quedas, acidentes de trânsito, prejuízo cognitivo, delirium, overdose e morte, sobretudo com opioide ou álcool.
+- Abstinência pode dar **convulsão e delirium**: ver [desmame](#tema-desmame-bzd).
+
+## Em outras condutas
+
+- [Desmame de BZD e drogas Z](#tema-desmame-bzd)
+- [Abstinência alcoólica](#tema-abstinencia-alcool)
+- [Toxíndromes e antídotos](#tema-toxindromes-antidotos)

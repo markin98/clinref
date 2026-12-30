@@ -2,70 +2,148 @@
 titulo: Desmame de BZD e drogas Z
 area: psiq
 ordem: 5
-tags: clonazepam diazepam alprazolam zolpidem equivalência conversão redução gradual retirada
-fontes: Joint Clinical Practice Guideline on Benzodiazepine Tapering (2025) · Ashton Manual · NHS SPS
+tags: clonazepam diazepam alprazolam zolpidem equivalência conversão redução gradual retirada abstinência
+fontes: asam-bzd-tapering, ashton-manual, nhs-equivalencia-bzd, fda-ambien, anvisa-stilnox
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-30
 ---
 
-> [!nota] **Diretriz conjunta 2025 (ASAM + 9 sociedades):** reduzir **5–10% a cada 2–4 semanas**, sem passar de **25% a cada 2 semanas**. Desacelerar no fim; pode levar meses ou anos.
+Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem parou de repente.
+
+## Conduta
+
+### 1. Há dependência física?
+
+> [!resumo] Frequência · tempo · dose · abstinência ou convulsão prévias
+
+- **Não suspender de uma vez** quem provavelmente é dependente.
+
+| Uso | Risco de abstinência importante |
+|---|---|
+| Até 3 dias por semana | Não esperado |
+| 4 ou mais dias por semana, há menos de 1 mês | Menor, mas possível |
+| 4 ou mais dias por semana, 1–3 meses, dose baixa | Menor, mas possível |
+| 4 ou mais dias por semana, 1–3 meses, dose moderada ou alta | Sim |
+| 4 ou mais dias por semana, 3 meses ou mais | Sim |
+
+- Dose baixa: até o equivalente a 10 mg/dia de diazepam.
+- Alprazolam diário: considerar desmame mesmo após 2–4 semanas.
+- Perguntar: sintomas ao esquecer a dose, convulsão ou delirium prévios, álcool, outros depressores, remédios que baixam o limiar convulsivo.
+- Exame de urina para BZD falha muito: **vale o relato**, mesmo com resultado negativo.
+
+### 2. Onde desmamar
+
+> [!resumo] Ambulatório na maioria · internar se complicado ou inseguro
+
+| Situação | O que fazer |
+|---|---|
+| Maioria dos pacientes | Ambulatório |
+| Abstinência grave ou complicada (convulsão, delirium) | **Internação**, com sinais vitais e escala estruturada |
+| Convulsão ou delirium em retirada anterior | Pesar internação |
+| Risco que não se controla fora do hospital | Internação ou residência com suporte médico |
+
+### 3. Ritmo da redução
+
+> [!resumo] Percentual da dose atual · devagar · mais lento no fim
+
+- Começar com **5–10% a cada 2–4 semanas**.
+- Em geral, **não passar de 25% a cada 2 semanas**.
+- Reduzir sobre a **dose atual**, não sobre a inicial: os degraus encolhem no fim. Exemplo com 10% de diazepam: 10 → 9 → 8,1 → 7,2 → 6,5 mg.
+- Pouco tempo (menos de 3 meses) e dose baixa: pode ir mais rápido.
+- Uso de anos: pode levar **um ano ou mais**.
+- Usa mais de um BZD: juntar em um só, em dose equivalente, antes de começar.
+- Ansiedade com insônia: pode-se retirar primeiro a dose da manhã.
+
+### 4. Trocar por meia-vida longa?
+
+> [!resumo] Opcional · evitar no idoso e na hepatopatia
+
+| Situação | O que fazer |
+|---|---|
+| Adulto em BZD curto, sem contraindicação | Pode trocar por [diazepam](#farmaco-diazepam) ou [clonazepam](#farmaco-clonazepam), aos poucos, em 1–2 semanas |
+| [Alprazolam](#farmaco-alprazolam) | Costuma ser difícil de retirar; a troca ajuda alguns. Se a troca causar abstinência importante, voltar ao original |
+| Idoso | **Não trocar** por meia-vida longa |
+| Hepatopatia importante | Não usar diazepam nem clonazepam; [lorazepam](#farmaco-lorazepam) ou oxazepam |
+| Droga Z ou barbitúrico | Não usar como substituto do BZD |
 
 [→ Converter dose entre benzodiazepínicos](#ferramenta-conversor)
 
-## Tabela de conversão — equivalências aproximadas
+### 5. Se aparecerem sintomas
 
-Referência: **diazepam 10mg**. Servem para converter antes de um desmame, nunca para prescrição direta — variam entre indivíduos e entre fontes.
+> [!resumo] Desacelerar ou pausar · voltar dose só em último caso
 
-| Fármaco | ≈ diazepam 10mg | Meia-vida |
+- Perguntar e examinar a cada redução.
+- **Primeiro: reduzir menos, mais devagar ou pausar** na dose atual.
+- Voltar à dose anterior **só se** o sintoma for intolerável e isso não bastar.
+- Não conseguir zerar: manter dose menor pode ser um bom resultado.
+- Oferecer terapia cognitivo-comportamental (inclusive para insônia) e tratar o transtorno de base.
+- **Não usar flumazenil para desmamar** (convulsão refratária, arritmia).
+- Carbamazepina não tem evidência firme; gabapentina e pregabalina não são primeira opção.
+
+### 6. Droga Z
+
+> [!resumo] Mesma lógica · conversão pouco confiável
+
+- A diretriz de 2025 não cobre droga Z. Reduzir aos poucos (bulas do zolpidem).
+- Não usar droga Z para sair de um BZD (Ashton).
+- Avisar que a insônia pode piorar por um tempo (rebote).
+
+| Fármaco | ≈ diazepam 10 mg | Meia-vida (h) |
 |---|---|---|
-| Diazepam | 10mg | Longa |
-| Clonazepam | 0,5–1mg | Longa |
-| Clordiazepóxido | 25mg | Longa |
-| Alprazolam | 0,5–1mg | Intermediária |
-| Lorazepam | 1mg | Intermediária |
-| Bromazepam | 5–6mg | Intermediária |
-| Oxazepam | 20–30mg | Intermediária |
-| Temazepam | 20mg | Intermediária |
-| Nitrazepam | 10mg | Longa |
-| Flunitrazepam | 1mg | Longa |
-| Midazolam | 7,5mg | Curta |
-| Triazolam | 0,5mg | Curta |
+| [Zolpidem](#farmaco-zolpidem) | 20 mg | 2 |
+| [Zopiclona](#farmaco-zopiclona) | 15 mg | 5–6 |
+| [Eszopiclona](#farmaco-eszopiclona) | 3 mg | 6 (9 no idoso) |
+| Zaleplona | 20 mg | 2 |
 
-## Drogas Z — conversão e desmame
+### 7. Seguimento
 
-| Fármaco | Dose usual | ≈ diazepam |
-|---|---|---|
-| Zolpidem | 5–10mg à noite | 10mg ≈ **5–10mg** de diazepam |
-| Zopiclona | 3,75–7,5mg à noite | 7,5mg ≈ **5–10mg** de diazepam |
-| Eszopiclona | 1–3mg à noite | 3mg ≈ **5–10mg** de diazepam |
-| Zaleplona | 5–10mg à noite | 10mg ≈ **5mg** de diazepam |
+> [!resumo] Vigiar após zerar · sintomas podem durar meses
 
-> [!aviso] **A faixa larga acima é honesta, não imprecisão de redação.** As fontes divergem: parte da literatura equipara zolpidem 10mg a diazepam 5mg, parte a 10mg, e o manual clássico de desmame chega a 20mg de zolpidem para 10mg de diazepam. Conversão de droga Z para benzodiazepínico é **menos confiável** que a conversão entre benzodiazepínicos, porque a seletividade de receptor é diferente. Na prática: **comece pela extremidade menor** e ajuste pelos sintomas, em vez de confiar no número.
+- Acompanhar depois da última dose; checar recaída do transtorno de base e volta ao uso.
+- **Abstinência prolongada** pode durar meses ou anos: explicar, apoiar e evitar reiniciar o BZD.
+- Em uso de opioide junto: oferecer naloxona.
 
-- Duas rotas possíveis: **reduzir a própria droga Z** (mais simples quando a dose é baixa e o uso é curto) ou **converter para diazepam** e desmamar como benzodiazepínico (melhor no uso prolongado ou em dose alta)
-- A insônia de rebote nas primeiras noites é **esperada e transitória** — avisar antes, senão o paciente conclui que "precisa do remédio" e abandona a retirada
-- Iniciar terapia cognitivo-comportamental para insônia **antes** de começar a reduzir aumenta muito a chance de sucesso
-- Alternativas de transição sem dependência: trazodona 50–100mg, mirtazapina 7,5–15mg
+## Equivalências
 
-## Esquema prático de desmame — exemplo
+≈ **diazepam 10 mg**, por via oral (Ashton). São aproximações: a resposta varia; ajustar pelos sintomas.
 
-Paciente em **clonazepam 2mg/dia** há dois anos. Convertendo: 2mg ≈ **20–40mg de diazepam**; adote o valor menor e ajuste pelos sintomas. Exemplo partindo de 20mg/dia, dividido em duas tomadas:
+| Fármaco | Dose (mg) |
+|---|---|
+| Alprazolam | 0,5 |
+| Clonazepam | 0,5 |
+| Triazolam | 0,5 |
+| Flunitrazepam | 1 |
+| Lorazepam | 1 |
+| Bromazepam | 5–6 |
+| Nitrazepam | 10 |
+| Oxazepam | 20 |
+| Temazepam | 20 |
+| Clordiazepóxido | 25 |
 
-| Etapa | Dose diária de diazepam | Duração |
-|---|---|---|
-| 1 — conversão | 20mg | 1–2 semanas para estabilizar |
-| 2 | 18mg | 2 semanas |
-| 3 | 16mg | 2 semanas |
-| 4–7 | 14 → 12 → 10 → 8mg | 2 semanas cada |
-| 8–11 | 7 → 6 → 5 → 4mg | **2–4 semanas cada** — reduções menores |
-| 12 em diante | 3 → 2 → 1 → 0mg | **2–4 semanas cada** — a fase mais difícil |
+> [!aviso] **As tabelas divergem.** O NHS SPS (2025) confere com Ashton em alprazolam, clonazepam, lorazepam, nitrazepam, oxazepam, temazepam e clordiazepóxido. A diretriz de 2025 usa lorazepam 2 mg como dose baixa. Na dúvida, **converter para menos e ajustar pela clínica**, sobretudo no idoso e no hepatopata.
 
-> [!nota] **Três regras que fazem o desmame funcionar:** ① a redução é percentual, não fixa — 2mg saindo de 20mg é 10%, mas saindo de 4mg é 50%, por isso os degraus encolhem no fim; ② se o paciente descompensar numa etapa, **volte à dose anterior e espere**, não recomece do zero; ③ o ritmo é do paciente — um desmame de 6 a 12 meses concluído vale mais que um de 8 semanas abandonado.
+## Quadro clínico
 
-- **Converter para meia-vida longa** (diazepam) antes da retirada deixa a queda de nível suave. A diretriz de 2025 trata a troca como **opcional**: mais útil com meia-vida curta ou rebote entre doses
-- Reduzir **5–10% a cada 2–4 semanas**, sem passar de **25% a cada 2 semanas**; em uso prolongado leva meses ou anos (diretriz conjunta 2025)
-- Reavaliar risco/benefício do BZD **pelo menos a cada 3 meses** em uso contínuo
-- **A última parte é a mais difícil** — desacelerar perto do fim, com reduções menores
-- **Nunca suspender abruptamente**: risco de convulsão e delirium, comparável ao da abstinência alcoólica
-- Tratar o transtorno de base em paralelo, senão a retirada não se sustenta
-- Se o paciente descompensar numa etapa, voltar à dose anterior e esperar — não recomeçar do zero
+| Sistema | Abstinência |
+|---|---|
+| Sono e afeto | Insônia, pesadelos, ansiedade, pânico, irritabilidade, depressão |
+| Autonômico e gastrointestinal | Sudorese, hipertensão, taquicardia, náusea, diarreia, cólica |
+| Neurológico | Tremor, cefaleia, zumbido, parestesia, hipersensibilidade a luz e som, memória ruim |
+| Grave | **Convulsão, delirium, psicose** (sobretudo na parada brusca de dose alta), ideação suicida |
+
+## Diagnóstico diferencial
+
+- Abstinência, rebote e volta do transtorno de base se parecem (ansiedade, insônia, irritabilidade).
+- Dormir menos ao reduzir pode ser só o fim da sedação excessiva.
+
+## Gestação e lactação
+
+- Pesar risco da mãe e do feto antes de manter ou retirar; o desmame é possível na gestação.
+- Lorazepam costuma ser o preferido na gestação e na lactação; quem está estável em outro BZD não precisa trocar.
+- Exposição no fim da gestação: vigiar sedação, hipotonia e abstinência no recém-nascido.
+
+## Em outras condutas
+
+- [Benzodiazepínicos e drogas Z](#tema-benzodiazepinicos)
+- [Abstinência alcoólica](#tema-abstinencia-alcool)
+- [Toxíndromes e antídotos](#tema-toxindromes-antidotos)

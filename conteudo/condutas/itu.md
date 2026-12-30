@@ -2,43 +2,186 @@
 titulo: Infecção do trato urinário
 area: infecto
 ordem: 3
-tags: ITU cistite pielonefrite disúria polaciúria Giordano fosfomicina nitrofurantoína norfloxacino cefalexina ciprofloxacino levofloxacino ceftriaxona fenazopiridina profilaxia recorrente nefrolitíase cálculo tansulosina nifedipino
-fontes: Diretrizes brasileiras e internacionais por sistema (infecção do trato urinário) · IDSA (fosfomicina) · protocolos institucionais de antibioticoterapia empírica — ajustar ao perfil de resistência local
-status: migrado
-atualizado: 2026-12-07
+tags: ITU cistite pielonefrite disúria polaciúria Giordano bacteriúria assintomática gestante homem fosfomicina nitrofurantoína cefuroxima amoxicilina clavulanato cefalexina ciprofloxacino levofloxacino ceftriaxona fenazopiridina profilaxia recorrente urocultura sonda
+fontes: sbi-itu-2020, idsa-itu-complicada-2025, nice-itu-baixa, nice-pielonefrite, nice-itu-recorrente, idsa-bacteriuria-2019, fda-levofloxacino, flores-mireles-itu-2015
+status: revisado
+atualizado: 2026-12-30
 ---
 
-## ITU baixa (disúria, polaciúria)
+Use diante de sintoma urinário, febre de foco urinário ou urocultura positiva no adulto.
 
-| Droga | Dose |
+## Conduta
+
+### 1. Classificar — onde está e quão grave
+
+> [!resumo] Cistite · febre ou dor lombar · sepse · obstrução
+
+| Situação | O que fazer |
 |---|---|
-| **Fosfomicina trometamol** | 3 g VO, dose única — 1ª linha nas diretrizes atuais (IDSA) |
-| Nitrofurantoína | 100 mg 6/6 h por 3–7 dias |
-| Norfloxacino | 400 mg 12/12 h por 3 dias |
-| Amoxicilina | 250 mg 12/12 h por 5 dias |
-| Cefalexina | 500 mg 6/6 h por 5 dias |
-| Fenazopiridina (disúria intensa) | 200 mg VO 3×/dia por 2 dias |
+| Sintoma só da bexiga (disúria, polaciúria, urgência, dor suprapúbica), sem febre | Cistite: passo 2 (gestante: passo 4; homem: passo 5) |
+| Febre, calafrio, dor lombar, Giordano ou sintoma sistêmico | ITU complicada/pielonefrite: **urocultura antes do antibiótico** e passo 3 |
+| Sepse ou choque | [Pacote da 1ª hora](#tema-choque) e passo 3 |
+| Obstrução urinária junto com a infecção | **Desobstruir** (urologia). Cálculo: [Cólica nefrética](#tema-colica-nefretica-gota) |
+| Urocultura positiva sem sintoma | Só tratar gestante ou antes de procedimento urológico (passo 7) |
 
-## ITU alta (febre + Giordano positivo)
+- **Disúria com corrimento ou irritação vaginal:** pensar em vulvovaginite ou uretrite ([IST](#tema-ist)).
+- Urocultura também se: gestante, homem, ITU de repetição, quadro atípico, sem melhora em 48 h ou volta em até 4 semanas.
+- Na cistite típica da mulher não gestante, não precisa de fita urinária nem de urocultura.
 
-| Droga | Dose |
-|---|---|
-| Ciprofloxacino | 500 mg VO 12/12 h por 7 dias |
-| Levofloxacino | 500–750 mg EV/VO 24/24 h por 5–7 dias |
-| Ceftriaxona (grave ou internado) | 1 g EV/dia por 10–14 dias; passar para VO ao melhorar |
+### 2. Cistite na mulher não gestante
 
-> [!nota] **ITU alta: não usar SMX-TMP empírico** — a resistência local é frequentemente > 20%.
+> [!resumo] Fosfomicina ou nitrofurantoína · sem quinolona
 
-## ITU recorrente (≥ 2 em 6 meses) — profilaxia
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **Fosfomicina trometamol** | 3 g VO, dose única | 1ª escolha | Não serve para pielonefrite |
+| **Nitrofurantoína** | 100 mg VO 6/6 h por 5 dias | 1ª escolha | Não serve para pielonefrite. Evitar com TFG < 45 mL/min |
+| Cefuroxima | 250 mg VO 12/12 h por 7 dias | 2ª linha | Betalactâmico falha mais |
+| Amoxicilina + clavulanato | 500/125 mg VO 8/8 h ou 875/125 mg 12/12 h por 7 dias | 2ª linha | Idem |
+| Fenazopiridina | 200 mg VO 8/8 h por até 48 h | Disúria intensa | Só alivia o sintoma |
 
-| Droga | Dose |
-|---|---|
-| Nitrofurantoína | 100 mg à noite por 6 meses |
-| Cefalexina | 500 mg à noite por 6 meses |
+- **Não usar quinolona** (norfloxacino, ciprofloxacino, levofloxacino) na cistite, salvo sem outra opção.
+- **SMX-TMP e ampicilina:** resistência alta da *E. coli* no Brasil; não usar empírico.
+- **Reavaliar** se piorar ou não melhorar em 48 h: outro diagnóstico, pielonefrite, resistência (urocultura).
+- Melhorou: não repetir urocultura.
 
-## Nefrolitíase — terapia expulsiva
+### 3. Pielonefrite e ITU febril
 
-| Droga | Dose |
-|---|---|
-| Tansulosina | 0,4 mg/dia por 4–6 semanas |
-| Nifedipino | 10–20 mg 8/8 h |
+> [!resumo] Urocultura · EV se grave ou vômito · 5 a 7 dias
+
+#### Onde tratar
+
+- **Via oral** se consegue tomar e não está grave.
+- **Internar ou pedir avaliação:** sepse, desidratação, não tolera VO, gestante, alteração estrutural ou funcional do trato, imunossupressão ou diabetes.
+
+#### Escolha empírica
+
+- Olhar uroculturas anteriores: **evitar o antibiótico a que já houve resistência**.
+- **Evitar quinolona** se usou nos últimos 12 meses.
+- Sem sepse, via EV: cefalosporina de 3ª/4ª geração, piperacilina-tazobactam ou quinolona (guardar o carbapenêmico).
+- Com sepse: as mesmas ou carbapenêmico.
+- **Nitrofurantoína e fosfomicina oral não servem** (não atingem rim e sangue).
+
+#### Oral
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Ciprofloxacino | 500 mg VO 12/12 h por 7 dias | Sem outra opção adequada (restrição às quinolonas) | Tendão, neuropatia, aorta, sistema nervoso |
+| Levofloxacino | 750 mg VO 1×/dia por 5 dias | Idem | Idem |
+| Cefalexina | 500 mg–1 g VO 6/6 h por 7 dias | Alternativa sem quinolona | Betalactâmico oral falha mais |
+| Amoxicilina + clavulanato | 875/125 mg VO 8/8 ou 12/12 h por 7 dias | Alternativa, de preferência com cultura sensível | Idem |
+
+SMX-TMP 800/160 mg 12/12 h é opção **só com sensibilidade confirmada**.
+
+#### Endovenoso (função renal normal)
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **Ceftriaxona** | 1–2 g EV 1×/dia | Escolha usual | — |
+| Cefepima | 1–2 g EV 8/8 ou 12/12 h | Alternativa; 8/8 h se *Pseudomonas* | Ajustar à função renal |
+| Piperacilina-tazobactam | 4,5 g EV 8/8 h | Alternativa; grave | Ajustar à função renal |
+| Meropenem | 1 g EV 8/8 h | Sepse, resistência prévia (ESBL) | Ajustar à função renal |
+
+Outras doses e ajuste renal: [Antimicrobianos EV](#tema-antimicrobianos-ev).
+
+#### Seguimento
+
+- Rever com a urocultura e **estreitar** o antibiótico.
+- **Passar para VO** quando melhorar, tolerar VO e houver opção sensível (inclusive com bacteremia por Gram-negativo).
+- **Duração, se melhorando:** 5–7 dias com quinolona, 7 dias com os demais. Não vale sem ressalva para sonda, abscesso, imunossupressão, doença renal crônica, obstrução completa ou prostatite.
+- Sem melhora em 48 h: rever diagnóstico, cultura e complicação.
+
+### 4. Gestante
+
+> [!resumo] Tratar também a bacteriúria · sem quinolona · cultura
+
+- **Urocultura antes** do antibiótico e de controle 1–2 semanas depois.
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **Fosfomicina trometamol** | 3 g VO, dose única | Cistite e bacteriúria | — |
+| **Nitrofurantoína** | 100 mg VO 6/6 h por 5 dias | Cistite e bacteriúria | **Não usar após 37 semanas** |
+| Cefuroxima | 250 mg VO 12/12 h por 7 dias | Cistite e bacteriúria | — |
+| Amoxicilina + clavulanato | 500/125 mg VO 8/8 h ou 875/125 mg 12/12 h por 7 dias | Cistite | — |
+| Cefalexina | 500 mg VO 6/6 h por 7 dias | Bacteriúria; alternativa na cistite | Falha mais |
+| Amoxicilina | 500 mg VO 8/8 h por 7 dias | Só com cultura sensível; *Streptococcus* do grupo B e *E. faecalis* | — |
+
+- Fenazopiridina 200 mg 8/8 h por até 48 h se disúria intensa.
+- **Pielonefrite na gestante:** avaliar internação; EV com cefuroxima 750 mg–1,5 g 6/6 ou 8/8 h; se VO, cefalexina 500 mg 8/8 ou 12/12 h por 7–10 dias (grave: 1–1,5 g 6/6 ou 8/8 h).
+- **Profilaxia até o parto** após o 2º episódio (1º se já tinha ITU de repetição): nitrofurantoína 100 mg (não após 37 semanas) ou cefalexina 250–500 mg, contínua à noite ou pós-coito.
+
+### 5. Homem
+
+> [!resumo] Cultura antes · 7 dias · próstata muda a escolha
+
+- **Urocultura antes** do antibiótico.
+- **Com febre:** tratar como passo 3. Suspeita de prostatite aguda: considerar 10–14 dias.
+- **Cistite sem febre:** 7 dias. Nitrofurantoína 50 mg 6/6 h (ou 100 mg de liberação modificada 12/12 h), **só se não houver suspeita de próstata**.
+- Sem melhora em 48 h: rever diagnóstico (pielonefrite, prostatite) e guiar pela cultura.
+- ITU de repetição no homem: encaminhar para investigação.
+
+### 6. ITU de repetição — prevenir
+
+> [!resumo] Confirmar por cultura · estrogênio vaginal · profilaxia
+
+É de repetição com **≥ 2 episódios em 6 meses ou ≥ 3 em 1 ano**. Cada episódio se confirma com urocultura e se trata como acima.
+
+1. Rever fatores: espermicida, resíduo pós-miccional; hidratação, não segurar a urina, urinar após a relação.
+2. **Pós-menopausa:** estrogênio vaginal (estrogênio oral não).
+3. Se não bastar, profilaxia antimicrobiana:
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Nitrofurantoína | 50–100 mg VO à noite; ou 100 mg após o gatilho | Contínua ou pós-coito | Toxicidade pulmonar e hepática; TFG ≥ 45 |
+| Fosfomicina trometamol | 3 g VO a cada 10 dias | Contínua | — |
+| Cefalexina | 125 mg VO à noite; ou 500 mg após o gatilho | 2ª escolha | — |
+| Amoxicilina | 250 mg VO à noite; ou 500 mg após o gatilho | 2ª escolha | — |
+
+- **Rever pelo menos a cada 6 meses.** Não usar quinolona para profilaxia.
+- **Encaminhar:** pielonefrite de repetição, causa desconhecida, homem, gestante, suspeita de câncer.
+
+### 7. Bacteriúria assintomática
+
+> [!resumo] Não rastrear nem tratar, salvo gestante e urologia
+
+- **Tratar:** gestante (rastrear no início do pré-natal e no 3º trimestre; 4–7 dias, fármacos no passo 4) e antes de procedimento urológico com lesão de mucosa.
+- **Não tratar:** mulher não gestante, idoso (inclusive institucionalizado), diabético, sonda vesical, lesão medular, transplante renal há mais de 1 mês ou outro órgão sólido, cirurgia não urológica.
+- Urina turva, escura ou com cheiro, sozinha, não é motivo para urocultura nem antibiótico.
+
+## Definição
+
+- **Não complicada (classificação IDSA 2025):** infecção restrita à bexiga.
+- **Complicada:** passou da bexiga — febre ou outro sinal sistêmico, inclui a pielonefrite.
+- **Bacteriúria assintomática:** ≥ 10⁵ UFC/mL no jato médio (≥ 10² por cateter), sem sintomas, com ou sem piúria.
+
+## Fisiopatologia
+
+- Via ascendente: bactéria do intestino coloniza a região periuretral, sobe pela uretra, adere ao urotélio da bexiga e pode chegar ao rim.
+- ***E. coli*** uropatogênica é o principal agente; depois *Klebsiella*, *Staphylococcus saprophyticus*, *Enterococcus*, estreptococo do grupo B e *Proteus*.
+- Sonda vesical favorece biofilme e é a principal causa de ITU complicada.
+
+## Quadro clínico
+
+- **Cistite:** disúria, polaciúria, urgência, noctúria, dor suprapúbica, hematúria.
+- **Pielonefrite:** febre, calafrio, dor lombar, Giordano, náusea e vômito.
+- **Risco:** sexo feminino, ITU prévia, atividade sexual, diabetes, obesidade; na complicada, obstrução, retenção neurológica, imunossupressão, gestação e corpo estranho.
+
+## Diagnóstico
+
+- Na mulher, disúria com polaciúria e sem corrimento ou irritação vaginal: probabilidade de ITU > 90%.
+- Fita urinária acrescenta pouco no quadro típico e, negativa, não exclui.
+- Piúria sozinha não fecha diagnóstico.
+- Urocultura é o padrão (indicações no passo 1).
+
+## Diagnóstico diferencial
+
+- Uretrite (gonococo, clamídia, *Ureaplasma*), candidíase, herpes genital, vulvite irritativa ou alérgica.
+
+## Complicações e prognóstico
+
+- Recorrência, pielonefrite com sepse, lesão renal (crianças), parto prematuro.
+- Na gestação, bacteriúria não tratada evolui para pielonefrite com frequência.
+
+## Em outras condutas
+
+[Antimicrobianos EV](#tema-antimicrobianos-ev) | [Sepse e choque](#tema-choque) | [Cólica nefrética](#tema-colica-nefretica-gota) | [IST](#tema-ist)
