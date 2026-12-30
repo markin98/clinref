@@ -1,7 +1,7 @@
 ---
 tipo_ficha: psicofarmaco
 farmaco: Modafinil
-classe_app: TD
+classe_app: SV
 subclasse: Promotor de vigília (não anfetamínico)
 receituario: controle especial (B1)
 marcas: Stavigile (Provigil nos EUA)
