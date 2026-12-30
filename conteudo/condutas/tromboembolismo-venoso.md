@@ -1,7 +1,7 @@
 ---
 titulo: TVP e TEP
-area: resp
-ordem: 2
+area: cardio
+ordem: 11
 tags: TVP TEP trombose venosa profunda embolia pulmonar anticoagulação D-dímero Doppler angiotomografia Wells PERC heparina
 fontes: nice-tev, chest-hnf-2012, fda-rivaroxabana, fda-apixabana, fda-enoxaparina, fda-dabigatrana, fda-varfarina, fda-heparina
 status: revisado
