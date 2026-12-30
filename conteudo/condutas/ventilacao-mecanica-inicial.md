@@ -3,9 +3,9 @@ titulo: Ventilação mecânica inicial
 area: emerg
 ordem: 6
 tags: VM · ventilador · como configurar · pós-IOT · volume corrente · peso predito · PEEP · FiO2 · platô · driving pressure · autoPEEP · SDRA · asma · DPOC · prona · gasometria · DOPE · dessaturação
-fontes: amib-sbpt-vm-2024, ardsnet-2008, litfl-hipoxia-iot
+fontes: amib-sbpt-vm-2024, ardsnet-2008, litfl-hipoxia-iot, sdra-global-2024, vm-coracao-pulmao-2024, desmame-revisao-2008
 status: revisado
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 ---
 
 Use diante de adulto recém-intubado: ligar protegendo o pulmão, medir as pressões, colher gasometria e ajustar.
@@ -70,7 +70,7 @@ Com o paciente sem esforço, em VCV com fluxo quadrado: **pausa inspiratória** 
 
 > [!resumo] SDRA · asma e DPOC
 
-**SDRA** — em inglês e nos protocolos, ARDS. Suspeitar se: início em até 1 semana de um fator de risco, opacidades bilaterais e hipoxemia não explicada por insuficiência cardíaca ou volume.
+**SDRA** — em inglês e nos protocolos, ARDS. Suspeitar se: início em até 1 semana de um fator de risco, opacidades bilaterais e hipoxemia não explicada principalmente por insuficiência cardíaca, volume ou atelectasia (critérios em Diagnóstico).
 
 | FiO₂ | PEEP (tabela baixa) | PEEP (tabela alta) |
 |---|---|---|
@@ -121,7 +121,58 @@ Com o paciente sem esforço, em VCV com fluxo quadrado: **pausa inspiratória** 
 
 - **Peso predito:** homem 50 + 0,91 × (altura em cm − 152,4); mulher 45,5 + 0,91 × (altura em cm − 152,4).
 - **Volume-minuto** = volume corrente × frequência; no pulmão normal, começar com 5–8 L/min.
+- **SDRA:** lesão pulmonar aguda, difusa e inflamatória, provocada por um fator de risco (pneumonia, sepse não pulmonar, trauma, transfusão, queimadura, aspiração, choque).
+- **VILI:** lesão pulmonar causada pelo próprio ventilador.
 - Quando começar a tirar: [desmame e extubação](#tema-desmame-extubacao).
+
+## Fisiopatologia
+
+**SDRA:** a permeabilidade do endotélio e do epitélio aumenta → edema e atelectasia nas áreas dependentes → menos pulmão aerado: shunt, espaço morto maior e complacência baixa.
+
+| Mecanismo de VILI | O que provoca |
+|---|---|
+| Volutrauma e barotrauma | Estiramento excessivo para o tamanho do pulmão que sobrou |
+| Atelectrauma | PEEP baixa demais: alvéolos abrindo e fechando a cada ciclo |
+| Biotrauma | Mediadores inflamatórios que lesam o pulmão e outros órgãos |
+| Esforço do próprio paciente | Pressão total (ventilador + paciente) excessiva, mesmo com ajuste protetor |
+
+**Coração:** a pressão positiva eleva a pressão intratorácica.
+
+- Cai o retorno venoso e, com ele, o enchimento do ventrículo direito; PEEP maior pode derrubar o débito.
+- Hiperinsuflação aumenta a pós-carga do ventrículo direito (atenção na SDRA e no cor pulmonale).
+- No ventrículo esquerdo insuficiente, a PEEP pode ajudar.
+
+## Diagnóstico
+
+SDRA pela definição global (2024). Vale para todos: **início em até 1 semana** do fator de risco ou dos sintomas respiratórios, e **opacidades bilaterais** (radiografia ou TC; linhas B ou consolidações bilaterais no ultrassom).
+
+| Gravidade (intubado, PEEP ≥ 5) | PaO₂/FiO₂ (ou SpO₂/FiO₂) |
+|---|---|
+| Leve | 201–300 (SpO₂/FiO₂ 236–315) |
+| Moderada | 101–200 (SpO₂/FiO₂ 149–235) |
+| Grave | ≤ 100 (SpO₂/FiO₂ ≤ 148) |
+
+- SpO₂/FiO₂ só vale com **SpO₂ ≤ 97%**.
+- Sem intubação: também conta com cateter de alto fluxo ≥ 30 L/min ou VNI/CPAP ≥ 5 cmH₂O.
+- Medir em repouso, pelo menos 30 min depois de mudar posição, FiO₂ ou fluxo.
+
+## Diagnóstico diferencial
+
+Antes de chamar de SDRA, ver se o quadro não é principalmente:
+
+- edema cardiogênico ou sobrecarga de volume;
+- atelectasia;
+- derrame, nódulos ou massas explicando a imagem.
+
+Com fator de risco presente, essas condições **não excluem** SDRA.
+
+Piora súbita no ventilador: passo 5.
+
+## Complicações e prognóstico
+
+- **VILI**, instabilidade hemodinâmica (acima) e barotrauma com pneumotórax.
+- **Pneumonia associada à ventilação** e disfunção do diafragma; o risco cresce com o tempo de ventilação: testar a saída [todo dia](#tema-desmame-extubacao).
+- SDRA: quanto maior a gravidade pela oxigenação, maior a mortalidade.
 
 ## Em outras condutas
 

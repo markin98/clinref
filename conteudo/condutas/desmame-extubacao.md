@@ -3,9 +3,9 @@ titulo: Desmame e extubação
 area: emerg
 ordem: 8
 tags: desmame · extubação · TRE · teste de respiração espontânea · tubo T · PSV · cuff leak · vazamento do balonete · estridor · reintubação · VNI · cateter de alto fluxo · VM
-fontes: amib-sbpt-vm-2024
+fontes: amib-sbpt-vm-2024, desmame-abc-2010, estridor-pluijms-2015, desmame-revisao-2008, vm-coracao-pulmao-2024
 status: revisado
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 ---
 
 Use todo dia no paciente em ventilação mecânica há mais de 24 h: ver se já pode testar, testar, decidir o tubo e vigiar depois.
@@ -67,13 +67,18 @@ Os critérios indicam a possibilidade de testar; não precisam estar todos perfe
 
 ### 4. Depois de extubar
 
-> [!resumo] VNI preventiva · quando reintubar
+> [!resumo] VNI preventiva · estridor · quando reintubar
 
 | Situação | O que fazer |
 |---|---|
 | Risco alto de falha | **VNI preventiva logo após extubar**; se contraindicada ou não tolerada, cateter de alto fluxo |
 | Hipercápnico (DPOC, neuromuscular) que não passou no TRE | Extubar para VNI (facilitadora) |
 | Insuficiência respiratória já instalada depois de extubar | **Não usar VNI nem alto fluxo de resgate** para adiar a reintubação |
+
+**Estridor depois de extubar** (edema de laringe):
+
+- Corticoide EV + [adrenalina](#farmaco-adrenalina) nebulizada; não há esquema ótimo definido.
+- **Com insuficiência respiratória, reintubar sem demora.** VNI e heliox não melhoram o desfecho e atrasam o tubo.
 
 **Reintubar se:**
 
@@ -87,6 +92,9 @@ Os critérios indicam a possibilidade de testar; não precisam estar todos perfe
 
 ## Definição
 
+- **Desmame:** todo o processo de tirar o paciente do ventilador; em muitos é rápido, sem redução gradual.
+- **TRE:** período curto com suporte baixo ou nenhum, sob vigilância, para decidir a extubação.
+
 | Desmame | Como é |
 |---|---|
 | Simples | Termina no mesmo dia da 1ª tentativa |
@@ -95,7 +103,29 @@ Os critérios indicam a possibilidade de testar; não precisam estar todos perfe
 
 - **Sucesso:** 7 dias sem reintubação nem óbito (ou alta da UTI sem ventilação antes disso).
 
+## Fisiopatologia
+
+Falha-se quando a demanda ventilatória supera a capacidade dos músculos respiratórios, em geral por mais de uma causa.
+
+- **Coração:** sair da pressão positiva é um estresse cardiovascular; a pós-carga do ventrículo esquerdo sobe e pode haver isquemia (às vezes silenciosa) ou congestão.
+- **Edema de laringe:** trauma do tubo estreita a via aérea; aparece ao retirá-lo.
+
+## Quadro clínico
+
+- Falha no TRE e necessidade de reintubar: sinais nos passos 2 e 4.
+- Edema de laringe: estridor, desconforto respiratório ou os dois, logo após extubar; costuma indicar estreitamento de mais da metade da luz.
+
 ## Diagnóstico
+
+Falhou o TRE: procurar a causa, sistema por sistema.
+
+| Onde | O que procurar |
+|---|---|
+| Via aérea e pulmão | Broncoespasmo, secreção, autoPEEP, edema, pneumonia, atelectasia, derrame; estenose ou traqueomalácia na VM longa |
+| Coração | ECG no fim do TRE (isquemia), ecocardiograma antes e depois, BNP que sobe no teste |
+| Cérebro | Delirium (CAM-ICU), ansiedade, depressão, sedação |
+| Diafragma e músculos | Fraqueza adquirida na UTI, disfunção diafragmática pela ventilação |
+| Metabólico e endócrino | Fósforo e magnésio baixos, acidose, febre, desnutrição ou excesso de carboidrato, insuficiência adrenal |
 
 Em paciente selecionado, o ultrassom ajuda a prever a falha do TRE:
 
@@ -104,6 +134,20 @@ Em paciente selecionado, o ultrassom ajuda a prever a falha do TRE:
 | Coração | FE < 40% antes do teste; E/A > 2 ou E/e' > 13 |
 | Pulmão | Escore de ultrassom pulmonar > 17 ao fim; 6 ou mais linhas B anteriores |
 | Diafragma | Excursão < 10 mm no teste (ou máxima < 25 mm); espessamento de 20–36% |
+
+## Diagnóstico diferencial
+
+| Tipo de falha | O que costuma ser |
+|---|---|
+| Não respira sem o ventilador (falha do desmame) | Insuficiência respiratória, insuficiência cardíaca ou causa neurológica |
+| Não fica sem o tubo (falha da extubação) | Obstrução da via aérea alta ou secreção que não consegue eliminar |
+
+## Complicações e prognóstico
+
+- **Falha da extubação aumenta a mortalidade**, e tanto mais quanto mais demora a reintubação.
+- Na falha: hipoxemia, aspiração, atelectasia e pneumonia.
+- Ventilação prolongada sem necessidade soma lesão pulmonar, pneumonia e tempo de UTI.
+- Desmame prolongado: considerar traqueostomia, mobilização precoce e, se houver fraqueza inspiratória, treino muscular.
 
 ## Em outras condutas
 

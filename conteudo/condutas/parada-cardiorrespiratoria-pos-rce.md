@@ -3,7 +3,7 @@ titulo: Parada cardiorrespiratória — cuidados pós-RCE
 area: emerg
 ordem: 1
 tags: PCR · RCP · retorno da circulação espontânea · pós-parada · controle de temperatura · febre · neuroprognóstico · NSE · coronariografia · mioclonia
-fontes: rcuk-pos-rce-2025
+fontes: rcuk-pos-rce-2025, sandroni-pcabi-2021, kang-pcas-2019
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -84,8 +84,32 @@ Só em quem **não obedece comandos (Glasgow motor < 6) 72 h ou mais após o ret
 - TC inicial sem alterações e paciente ainda inconsciente: repetir entre 72 e 96 h.
 - A decisão de limitar suporte é uma conversa **separada** do prognóstico neurológico (idade, comorbidades, função dos órgãos, vontade do paciente).
 
+## Definição
+
+- **RCE:** retorno da circulação espontânea depois da parada.
+- **Síndrome pós-parada**, quatro componentes: lesão cerebral, disfunção miocárdica, resposta sistêmica de isquemia-reperfusão e a causa que persiste.
+
+## Fisiopatologia
+
+- **Cérebro:** lesão primária (isquemia) e secundária (reperfusão: cálcio intracelular, glutamato, inflamação). Hipotensão piora a perfusão cerebral.
+- **Coração:** disfunção global **transitória**, que costuma se recuperar em 48–72 h.
+- **Sistêmico:** ativação imune e da coagulação, com risco de disfunção de múltiplos órgãos e infecção.
+
+## Quadro clínico
+
+- Coma é a apresentação da lesão cerebral em quem vai para a UTI.
+- Choque (pela disfunção miocárdica, às vezes refratário), SDRA, lesão renal aguda e coagulação intravascular disseminada.
+- **Crises clínicas em cerca de um terço**, sobretudo mioclonias; também tônico-clônicas.
+
+## Diagnóstico diferencial
+
+- **Coma que não é só lesão anóxica:** efeito de sedativo, opioide ou bloqueador neuromuscular. Afastar antes de prognosticar.
+- **Movimentos que imitam crise** são comuns na UTI, e sedativo e bloqueador escondem crises: **confirmar com EEG**.
+
 ## Complicações e prognóstico
 
+- **Primeiras 48–72 h:** mata mais a instabilidade cardiovascular e a falência de múltiplos órgãos. Depois, a lesão cerebral responde por cerca de dois terços das mortes.
+- **Despertar** (obedecer comandos) pode demorar mais de uma semana; despertar depois de 4–5 dias se associa a mais sequela grave.
 - Parada sem causa definida: toxicológico e genético, dados de dispositivo cardíaco, ECG repetido e monitorização, RM cardíaca, teste com bloqueador de canal de sódio e ergometria; seguimento de longo prazo.
 - Antes da alta: avaliar sequelas físicas e não físicas e encaminhar à reabilitação; reavaliar em até 3 meses, incluindo familiares.
 - Quem evoluir para óbito deve ser avaliado para doação de órgãos.

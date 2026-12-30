@@ -33,6 +33,21 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | prepare-2-2022 | Russell et al. — Effect of Fluid Bolus Administration on Cardiovascular Collapse Among Critically Ill Patients Undergoing Tracheal Intubation (PREPARE II), JAMA 2022;328:270–279 | 2022 | vigente | https://doi.org/10.1001/jama.2022.9792 |
 | rsi-cetamina-etomidato-2026 | Casey et al. — Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults (RSI), N Engl J Med 2026;394:1608–1620 | 2026 | vigente | https://doi.org/10.1056/NEJMoa2511420 |
 | glasgow | Teasdale e Jennett — Assessment of coma and impaired consciousness (Escala de coma de Glasgow), Lancet | 1974 | vigente | https://doi.org/10.1016/S0140-6736(74)91639-0 |
+| puma-esofago-2022 | Chrimes N et al. — Preventing unrecognised oesophageal intubation: a consensus guideline from PUMA and international airway societies, Anaesthesia 2022 | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9804892/ |
+| via-aerea-fisiologica-2015 | Mosier JM et al. — The Physiologically Difficult Airway, West J Emerg Med 2015;16:1109–1117 | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4703154/ |
+| rsi-alto-risco-2026 | Boulos NM et al. — Rapid sequence intubation in high-risk patients: a narrative review, Anaesth Crit Care Pain Med 2026 | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13875246/ |
+| intube-2021 | Russotto V et al. — Intubation Practices and Adverse Peri-intubation Events in Critically Ill Patients From 29 Countries (INTUBE), JAMA 2021;325:1164–1172 (lido o resumo) | 2021 | vigente | https://pubmed.ncbi.nlm.nih.gov/33755076/ |
+| rcuk-bls-2025 | Resuscitation Council UK — 2025 Adult Basic Life Support Guidelines (reconhecimento da parada) | 2025 | vigente | https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines |
+| sandroni-pcabi-2021 | Sandroni C, Cronberg T, Sekhon M — Brain injury after cardiac arrest: pathophysiology, treatment, and prognosis, Intensive Care Med 2021;47:1393-1414 | 2021 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8548866/ |
+| kang-pcas-2019 | Kang Y — Management of post-cardiac arrest syndrome, Acute Crit Care 2019;34:173-178 | 2019 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6849015/ |
+| littmann-aesp-2014 | Littmann L et al. — A simplified and structured teaching tool for the evaluation and management of pulseless electrical activity, Med Princ Pract 2014;23:1-6 | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5586830/ |
+| murasaka-2021 | Murasaka K et al. — Seizure-like activity at the onset of emergency medical service-witnessed out-of-hospital cardiac arrest, Resusc Plus 2021;8:100168 | 2021 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8502955/ |
+| vanwijck-rcp-2024 | Van Wijck SFM et al. — Rib fractures and other injuries after cardiopulmonary resuscitation for non-traumatic cardiac arrest: systematic review and meta-analysis, Eur J Trauma Emerg Surg 2024;50:1331-1346 | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11458643/ |
+| trauma-preh-china-2026 | Li et al. — Chinese expert consensus on the prehospital management of major trauma, Chin J Traumatol | 2026 | vigente | https://doi.org/10.1016/j.cjtee.2026.01.002 |
+| diamante-letal-2026 | Popovich et al. — Hemorrhagic shock and the "lethal diamond", ATS Scholar | 2026 | vigente | https://doi.org/10.1093/atsscholar/aapag012 |
+| efast-2025 | Bella et al. — Extended Focused Assessment with Sonography for Trauma in the Emergency Department: a comprehensive review, J Clin Med | 2025 | vigente | https://doi.org/10.3390/jcm14103457 |
+| lesao-medular-cardiaco-2009 | Grigorean et al. — Cardiac dysfunctions following spinal cord injury, J Med Life | 2009 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3018985/ |
+| levantamento-terciario-2014 | Keijzers et al. — A prospective evaluation of missed injuries in trauma patients, before and after formalising the trauma tertiary survey, World J Surg | 2014 | vigente | https://doi.org/10.1007/s00268-013-2226-z |
 
 ## Choque e sepse
 
@@ -57,6 +72,14 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | qsofa-sepsis3 | Seymour et al. — Assessment of Clinical Criteria for Sepsis (qSOFA, Sepsis-3), JAMA | 2016 | ⚠ rastreio isolado por qSOFA desaconselhado pela Surviving Sepsis — usar como marcador de gravidade | https://doi.org/10.1001/jama.2016.0288 |
 | sepsis3 | Singer et al. — The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA (tabela 1: SOFA; quadro 1: SIRS) | 2016 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/ |
 | rcp-news2 | Royal College of Physicians — National Early Warning Score (NEWS) 2 (quadros 1 e 2) e orientação complementar | 2017; 2020 | vigente | https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/ |
+| scai-shock-2026 | Baran DA, Naidu SS, Jentzer JC et al. — 2026 SCAI SHOCK Classification Expert Consensus Update, JSCAI 2026;5:105736 | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13905000/ |
+| alkhunaizi-choque-2024 | Alkhunaizi FA, Smith N, Brusca SB, Furfaro D — The Management of Cardiogenic Shock From Diagnosis to Devices: A Narrative Review, CHEST Crit Care | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11238736/ |
+| deluca-choque-iam-2023 | De Luca L, Mistrulli R, Scirpa R, Thiele H et al. — Contemporary Management of Cardiogenic Shock Complicating Acute Myocardial Infarction, J Clin Med | 2023 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC10051785/ |
+| sepsis-3 | Singer et al. — The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA 2016;315:801–810 | 2016 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/ |
+| lactato-andersen-2013 | Andersen et al. — Etiology and therapeutic approach to elevated lactate levels, Mayo Clin Proc 2013;88:1127–1140 | 2013 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3975915/ |
+| mottling-dumas-2019 | Dumas et al. — Mottling score is a strong predictor of 14-day mortality in septic patients, Crit Care 2019;23:211 | 2019 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6558704/ |
+| trc-prognostico-2023 | Jacquet-Lagrèze et al. — Prognostic value of capillary refill time in adult patients: systematic review with meta-analysis, Crit Care 2023;27:473 | 2023 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC10693708/ |
+| choque-refratario-2025 | Gonçalves et al. — Insights into the pathophysiology of catecholamine-refractory shock: a narrative review, Cureus 2025;17:e86224 | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC12270036/ |
 
 ## Síndrome coronariana aguda e arritmias
 
@@ -148,7 +171,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
 | ardsnet-2008 | NIH NHLBI ARDS Clinical Network — Mechanical Ventilation Protocol Summary (peso predito, platô, pH e tabelas PEEP/FiO₂) | 2008 | vigente | http://www.ardsnet.org/files/ventilator_protocol_2008-07.pdf |
-| amib-sbpt-vm-2024 | AMIB e SBPT — Orientações práticas em ventilação mecânica (temas 4, 7, 11, 12, 14, 15 e 25) | 2024 | vigente | https://d1xe7tfg0uwul9.cloudfront.net/amib-portal/wp-content/uploads/2026/03/06155703/Orienta_es_pr_ticas_VM_AMIB_SBPT.pdf |
+| amib-sbpt-vm-2024 | AMIB e SBPT — Orientações práticas em ventilação mecânica (temas 4, 7, 11, 12, 14, 15, 16, 25 e 26) | 2024 | vigente | https://d1xe7tfg0uwul9.cloudfront.net/amib-portal/wp-content/uploads/2026/03/06155703/Orienta_es_pr_ticas_VM_AMIB_SBPT.pdf |
 | litfl-hipoxia-iot | Nickson — Post-intubation hypoxia (DOPES), LITFL; referência educacional, não é diretriz | 2019 | vigente | https://litfl.com/post-intubation-hypoxia/ |
 | amib-sbpt-vm | Diretrizes brasileiras de ventilação mecânica (AMIB/SBPT) | vigente | vigente | — |
 | padis | Society of Critical Care Medicine — PADIS Guidelines; escalas RASS e CAM-ICU | vigente | vigente | — |
@@ -159,6 +182,15 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | sccm-bnm-2016 | Murray et al. — Guideline for sustained neuromuscular blockade in the adult critically ill, Crit Care Med (resumo aberto) | 2016 | vigente | https://pubmed.ncbi.nlm.nih.gov/27755068/ |
 | esicm-sdra-2023 | Grasselli et al. — ESICM guidelines on acute respiratory distress syndrome, Intensive Care Med | 2023 | vigente | https://doi.org/10.1007/s00134-023-07050-7 |
 | bps-payen | Payen et al. — Behavioral Pain Scale (BPS), Crit Care Med | 2001 | vigente | https://doi.org/10.1097/00003246-200112000-00004 |
+| chevrolet-agitacao-2007 | Chevrolet JC, Jolliet P — Clinical review: agitation and delirium in the critically ill – significance and management, Crit Care | 2007 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC2206395/ |
+| choi-delirium-uti-2013 | Choi JG — Delirium in the intensive care unit, Korean J Anesthesiol | 2013 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3790029/ |
+| chanques-dor-2014 | Chanques G et al. — Psychometric comparison of three behavioural scales for the assessment of pain in critically ill patients unable to self-report, Crit Care | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4220092/ |
+| krajcova-pris-2015 | Krajčová A et al. — Propofol infusion syndrome: a structured review of experimental studies and 153 published case reports, Crit Care | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4642662/ |
+| sdra-global-2024 | Matthay MA et al. — A New Global Definition of Acute Respiratory Distress Syndrome, Am J Respir Crit Care Med 2024;209:37-47 | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/ |
+| vm-coracao-pulmao-2024 | Zakynthinos GE et al. — Navigating Heart-Lung Interactions in Mechanical Ventilation, J Clin Med 2024;13 | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11728210/ |
+| desmame-revisao-2008 | El-Khatib MF, Bou-Khalil P — Clinical review: liberation from mechanical ventilation, Crit Care 2008;12:221 | 2008 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC2575571/ |
+| desmame-abc-2010 | Heunks LM, van der Hoeven JG — Clinical review: the ABC of weaning failure, a structured approach, Crit Care 2010;14:245 | 2010 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3220047/ |
+| estridor-pluijms-2015 | Pluijms WA et al. — Postextubation laryngeal edema and stridor resulting in respiratory failure in critically ill adult patients: updated review, Crit Care 2015;19:295 | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4580147/ |
 
 ## Toxicologia
 
@@ -447,6 +479,15 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-tobradex | FDA — bula Tobradex ST (tobramicina + dexametasona) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b99dbb3-ac84-4d0d-b30f-a5db44fdc316 |
 | fda-valaciclovir | FDA — bula Valacyclovir | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=021ab9d0-7b75-40cf-afde-446942d64388 |
 | tomblyn-hct-2009 | Tomblyn M et al. — Guidelines for preventing infectious complications among hematopoietic cell transplantation recipients (CIBMTR, IDSA, ASBMT, CDC), Biol Blood Marrow Transplant 2009;15:1143–1238 | 2009 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3103296/ |
+| cristalia-portfolio | Cristália — portfólio de produtos no site do fabricante (apresentações injetáveis) | consultada em 2026-12 | vigente | https://www.cristalia.com.br/produtos |
+| hypofarma-portfolio | Hypofarma — páginas de produtos no site do fabricante (cuidados críticos, anestésicos, dor) | consultada em 2026-12 | vigente | https://hypofarma.com.br/produtos/cuidados-criticos/ |
+| hipolabor-catalogo | Hipolabor — Catálogo de produtos, Divisão Hospitalar (apresentações injetáveis) | consultada em 2026-12 | vigente | https://produtoshipolabor.com.br/ |
+| farmace-produtos | Farmace — páginas de produtos no site do fabricante (ampolas de eletrólitos, glicose, atropina) | consultada em 2026-12 | vigente | https://farmace.com.br/produtos/ |
+| samtec-catalogo | Samtec — catálogo de produtos do fabricante (eletrólitos e glicose em ampola) | consultada em 2026-12 | vigente | https://www.samtec.com.br/catalogo/ |
+| blau-atropina | Blau — Atropion (sulfato de atropina) 0,25 e 0,5 mg/mL: bula | consultada em 2026-12 | vigente | https://blau.com/media/leaflet/6b53f393-c181-4f0c-853b-61b25b2dfeae-a0724369-7542-4a0d-b25a-6714046be2d5/Atropi_plPaHO0.pdf |
+| blau-suxametonio | Blau — Succitrat (cloreto de suxametônio) 100 e 500 mg: bula | consultada em 2026-12 | vigente | https://www.blau.com/media/leaflet/53781999-1597-4219-9900-33b7624c86a5-a512246d-7d8b-44be-a186-3b7feebad45b/Succit_4h5rhGd.pdf |
+| halex-gluconato-calcio | Halex Istar (Isofarma) — Solução de gliconato de cálcio 10%: bula do profissional | consultada em 2026-12 | vigente | https://halexistar.com.br/wp-content/uploads/2025/10/2-13171300-1.pdf |
+| incor-deslanosideo-2021 | InCor-HCFMUSP — Nota técnica da Unidade de Farmácia nº 181: indisponibilidade de deslanosídeo 0,2 mg/mL | 2021 | vigente | https://www.incor.usp.br/onadocs/SFARM/SFARM-NTC-DSF-181.pdf |
 
 ## Bulas e consensos abertos (conferência de dose)
 

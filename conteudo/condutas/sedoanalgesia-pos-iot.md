@@ -3,7 +3,7 @@ titulo: Sedoanalgesia pós-intubação
 area: emerg
 ordem: 5
 tags: IOT ventilação mecânica analgesia sedação RASS BPS CPOT fentanil midazolam propofol bloqueio neuromuscular curare SDRA delirium
-fontes: padis-2018, padis-2025, amib-sedacao-2021, rass-tabela, sccm-bnm-2016, esicm-sdra-2023, fda-propofol, fda-midazolam, fda-dexmedetomidina, ema-dexmedetomidina, fda-cisatracurio, fda-rocuronio
+fontes: padis-2018, padis-2025, amib-sedacao-2021, rass-tabela, sccm-bnm-2016, esicm-sdra-2023, fda-propofol, fda-midazolam, fda-dexmedetomidina, ema-dexmedetomidina, fda-cisatracurio, fda-rocuronio, chevrolet-agitacao-2007, choi-delirium-uti-2013, chanques-dor-2014, krajcova-pris-2015
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -42,6 +42,7 @@ Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor 
 | [Midazolam](#farmaco-midazolam) | 0,02–0,1 mg/kg/h (máx. 0,2) | 20 mL + 80 mL de SF 0,9% (1 mg/mL): {peso:0.02-0.1:mL/h:1} | Preferir propofol ou dexmedetomidina; acumula em rim e fígado |
 | [Cetamina](#farmaco-cetamina) | 0,1–0,4 mg/kg/h (máx. 2) | 10 mL + 240 mL de SF 0,9% (2 mg/mL): {peso:0.05-0.2:mL/h:1} | Adjuvante, poupa opioide; alucinação |
 
+- **Agitado com a sedação correndo:** procurar a causa antes de subir a dose (diagnóstico diferencial, abaixo).
 - A atualização de 2025 da diretriz sugere **dexmedetomidina em vez de propofol**.
 
 ### 4. Bloqueio neuromuscular: não de rotina
@@ -75,10 +76,71 @@ Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor 
 | −4 | Sedação profunda; sem resposta à voz, move ao estímulo físico |
 | −5 | Não desperta à voz nem a estímulo físico |
 
+## Definição
+
+- **Analgossedação:** analgesia primeiro, sedativo só se ainda for preciso.
+- **Sedação leve:** paciente desperta e interage (RASS −2 a 0); é o padrão, salvo indicação de sedação profunda.
+- **Delirium:** disfunção cognitiva de início agudo ou curso flutuante, com desatenção. Pode ser hiperativo, hipoativo ou misto.
+
+## Fisiopatologia
+
+- Dor e ansiedade vêm da doença, da ventilação mecânica, da mobilização e dos procedimentos; dor não tratada se manifesta como agitação.
+- Agitação e delirium têm várias causas somadas: distúrbio metabólico, hipoxemia, hipotensão, sepse, drogas (benzodiazepínicos, anticolinérgicos), ruído, luz, sono interrompido e contenção.
+- Hipótese para o delirium: excesso de dopamina com depleção colinérgica; mecanismo não esclarecido.
+- **Acúmulo:** idoso e disfunção de órgão eliminam mais devagar; no obeso, o propofol em infusão se acumula.
+
+## Quadro clínico
+
+- **Dor** em quem não fala: expressão facial, movimentos dos membros, tensão muscular e briga com o ventilador.
+- **Agitação:** atividade motora e psíquica aumentada; pode vir com ansiedade ou delirium.
+- **Delirium hipoativo** é quieto e passa despercebido: procurar ativamente.
+- **Abstinência** ao suspender de repente um benzodiazepínico usado em dose alta por tempo prolongado: tremor, sudorese, vômitos, cólicas, alucinações e **convulsão**.
+
+## Diagnóstico
+
+| O que medir | Como |
+|---|---|
+| Profundidade | RASS (tabela acima), reavaliada com frequência |
+| Dor, se comunica | Perguntar; escala numérica de 0 a 10 |
+| Dor, se não comunica | [BPS](#ferramenta-bps): face, membros superiores e adaptação ao ventilador. CPOT: face, movimentos, ventilador ou vocalização e tensão muscular (0 a 2 cada; total 0–8) |
+| Delirium | CAM-ICU: (1) início agudo ou flutuação **e** (2) desatenção, **mais** (3) pensamento desorganizado **ou** (4) alteração do nível de consciência |
+
+- Escalas de dor por comportamento não servem sob bloqueio neuromuscular nem na sedação profunda (RASS −3 a −5).
+- Sob bloqueio neuromuscular o RASS também não informa; monitor de EEG processado, se houver, ajuda.
+
+## Diagnóstico diferencial
+
+Paciente agitado ou brigando com o ventilador: **procurar a causa antes de aumentar o sedativo**.
+
+| Pensar em | O que fazer |
+|---|---|
+| Tubo ou ventilador; pneumotórax | **Dessaturação ou queda de pressão:** [DOPES](#tema-ventilacao-mecanica-inicial) |
+| Dor | Escala de dor e analgesia primeiro |
+| Hipoxemia, hipotensão | Oximetria, gasometria, pressão |
+| Hipoglicemia, hiponatremia | Glicemia e eletrólitos |
+| Bexiga cheia, posição desconfortável | Examinar, desobstruir sonda, reposicionar |
+| Abstinência de álcool, benzodiazepínico ou barbitúrico | História de uso; aqui o benzodiazepínico é tratamento |
+| Sepse, droga que causa delirium | Rever foco e prescrição |
+
+## Complicações e prognóstico
+
+- **Sedação profunda sem indicação:** mais tempo de ventilação e de UTI, maior mortalidade, mais delirium e estresse pós-traumático.
+- **Sedação insuficiente:** autoextubação, retirada de cateteres, assincronia, maior consumo de oxigênio, piora de hipertensão intracraniana.
+- **Delirium:** preditor independente de mortalidade e de internação mais longa.
+- **Retirada:** depois de dose alta e prolongada, reduzir aos poucos, em dias.
+
+### Síndrome da infusão do propofol
+
+- Rara e potencialmente fatal: **acidose metabólica**, hipercalemia, lipemia, rabdomiólise, hepatomegalia, lesão renal, ECG tipo Brugada, insuficiência cardíaca.
+- Risco: infusão > 5 mg/kg/h (cerca de 83 mcg/kg/min) por > 48 h, baixa oferta de oxigênio aos tecidos, lesão neurológica grave, sepse, vasoconstritor, corticoide ou inotrópico em dose alta. **Também ocorre com dose habitual.**
+- **Apareceram os sinais: suspender o propofol.** Dose cada vez maior para o mesmo nível ou necessidade prolongada: considerar outro sedativo.
+
 ## Em outras condutas
 
 [→ Intubação em sequência rápida](#tema-intubacao-sequencia-rapida)
 
 [→ Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial)
+
+[→ Agitação aguda](#tema-agitacao)
 
 - **Sedação para cardioversão:** [arritmias](#tema-arritmias-ecg).

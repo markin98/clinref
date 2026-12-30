@@ -3,7 +3,7 @@ titulo: Avaliação inicial — XABCDE
 area: emerg
 ordem: 2
 tags: trauma · avaliação primária · paciente grave · ABCDE · ATLS · hemorragia · choque hemorrágico · torniquete · ácido tranexâmico · transfusão maciça · coluna cervical · pneumotórax
-fontes: eu-trauma-sangramento-2023, nice-trauma, nice-coluna, rcuk-abcde
+fontes: eu-trauma-sangramento-2023, nice-trauma, nice-coluna, rcuk-abcde, trauma-preh-china-2026, diamante-letal-2026, efast-2025, lesao-medular-cardiaco-2009, levantamento-terciario-2014
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -96,11 +96,49 @@ Passar a guiar por coagulograma, fibrinogênio, plaquetas ou tromboelastografia 
 - Analgesia: morfina EV titulada; cetamina em dose analgésica como segunda opção.
 - História: paciente, familiares, equipe de resgate, prontuário.
 
+## Definição
+
+- **Avaliação primária XABCDE:** exame em sequência em que cada ameaça à vida é tratada assim que é achada: X (hemorragia externa exsanguinante), A (via aérea), B (ventilação), C (circulação), D (neurológico), E (exposição e temperatura).
+- O ABCDE vale para qualquer paciente grave; o X na frente é do trauma.
+
+## Fisiopatologia
+
+- **Coagulopatia do trauma:** cerca de 1/3 dos traumatizados graves já chega ao hospital coagulopata.
+- **Hipotermia:** atrapalha plaquetas e fatores da coagulação; abaixo de 35 °C costuma vir com acidose, hipotensão e coagulopatia.
+- **Hipocalcemia:** comum já na chegada e agravada pelo citrato dos hemocomponentes; prejudica coagulação, contratilidade e tônus vascular.
+- **"Losango letal":** coagulopatia (também por diluição), acidose, hipotermia e hipocalcemia se somam e pioram o choque.
+
+## Quadro clínico
+
+- **Falar normalmente** indica via aérea pérvia e cérebro perfundido; frases curtas sugerem problema respiratório; não responder é sinal de doença crítica.
+- **PA pode estar normal no choque**, por compensação. Pressão de pulso estreita sugere hipovolemia ou causa cardíaca.
+- Sangramento pode ser oculto: tórax, abdome, pelve, retroperitônio, ossos longos.
+
 ## Diagnóstico
 
 - **Índice de choque** = FC ÷ PAS (normal 0,5–0,7). ≥ 0,9–1 sugere maior necessidade de transfusão. Olhar também a pressão de pulso.
 - [Classes de choque hemorrágico](#ferramenta-atls).
 - **Coluna cervical (regra canadense):** alto risco se ≥ 65 anos, mecanismo perigoso (queda > 1 m ou 5 degraus, carga axial, alta velocidade, capotamento, ejeção, bicicleta) ou parestesia nos membros. Sem isso, com um fator de baixo risco (colisão traseira leve, sentado confortável, deambulou, sem dor na linha média, dor tardia) e girando o pescoço 45° para os dois lados: sem risco.
+
+## Diagnóstico diferencial
+
+**No trauma com choque, pensar primeiro em sangramento**; procurar em paralelo o que não melhora com sangue.
+
+| Situação | O que fazer |
+|---|---|
+| Dispneia progressiva, hipotensão e murmúrio ausente de um lado | Pneumotórax hipertensivo: descomprimir (passo B) |
+| Trauma de tórax com hipotensão | Pensar em tamponamento: janela pericárdica no eFAST |
+| Lesão medular com hipotensão **e bradicardia** | Pensar em choque neurogênico, depois de procurar sangramento |
+| Rebaixamento | Antes de atribuir ao trauma: hipóxia, hipercapnia, hipoperfusão, hipoglicemia, sedativos |
+
+[Os quatro tipos de choque](#tema-choque).
+
+## Complicações e prognóstico
+
+- **Lactato ou excesso de base**, em série, estimam e acompanham sangramento e hipoperfusão.
+- **Acidose, hipotermia e coagulopatia** (com ou sem hipocalcemia) associam-se a mais mortalidade.
+- **Tromboembolismo venoso:** risco alto no politrauma. Compressão pneumática cedo enquanto imóvel e com risco de sangrar; **somar profilaxia farmacológica em até 24 h após controlar o sangramento**. No TCE o momento ideal é menos definido ([TEV](#tema-tromboembolismo-venoso)).
+- **Lesões despercebidas:** refazer o exame completo e rever imagens e exames em 24 h (levantamento terciário), e de novo quando o paciente estiver consciente, cooperativo e mobilizado.
 
 ## Em outras condutas
 

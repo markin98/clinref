@@ -3,9 +3,9 @@ titulo: Intubação em sequência rápida
 area: emerg
 ordem: 4
 tags: IOT · intubação orotraqueal · sequência rápida · via aérea difícil · MACOCHA · pré-oxigenação · videolaringoscópio · bougie · capnografia · etomidato · cetamina · rocurônio · succinilcolina · cricotireoidostomia
-fontes: das-2025, das-uti-2018, sccm-sri-2023, preoxi-2024, device-2023, prepare-2-2022, rsi-cetamina-etomidato-2026, fda-etomidato, fda-cetamina, fda-propofol, fda-midazolam, fda-fentanil, fda-rocuronio, fda-succinilcolina, fda-sugamadex
+fontes: das-2025, das-uti-2018, sccm-sri-2023, preoxi-2024, device-2023, prepare-2-2022, rsi-cetamina-etomidato-2026, fda-etomidato, fda-cetamina, fda-propofol, fda-midazolam, fda-fentanil, fda-rocuronio, fda-succinilcolina, fda-sugamadex, puma-esofago-2022, via-aerea-fisiologica-2015, rsi-alto-risco-2026, intube-2021
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigenar o tempo todo, induzir e paralisar juntos e acertar na 1ª tentativa.
@@ -82,7 +82,7 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 - Lâmina hiperangulada: sempre com fio-guia, bougie ou broncoscópio flexível (DAS 2025).
 - Visão ruim: manipulação laríngea externa — pressão para trás, para cima e para a direita na cartilagem tireoide (BURP) (DAS 2025).
 - **Não passar o bougie às cegas** (sem ver a glote, Cormack 3–4) **nem buscar o "sinal de parada"** ao avançá-lo: risco de trauma e perfuração (DAS 2025).
-- Pressão na cricoide: se usada, tirar quando a visão estiver ruim, ao colocar o supraglótico ou se vomitar (DAS 2025).
+- Pressão na cricoide: não de rotina — sem benefício consistente contra aspiração (revisão 2026). Se usada, tirar quando a visão estiver ruim, ao colocar o supraglótico ou se vomitar (DAS 2025).
 - **No máximo 3 tentativas + 1 de alguém mais experiente** (3 + 1), cada uma com uma mudança: posição, lâmina, introdutor, operador, BURP, aspiração, bloqueio (DAS 2025).
 - **Dessaturou: parar a tentativa e ventilar com máscara**; oxigenar entre as tentativas e manter a anestesia (DAS 2025).
 
@@ -91,6 +91,8 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 > [!resumo] capnografia · balonete · sedação
 
 - **Confirmar com CO₂ expirado sustentado na capnografia de onda** e vendo o tubo passar pelas cordas (DAS 2025).
+- CO₂ sustentado exige tudo: curva que sobe na expiração e cai na inspiração; amplitude estável ou crescente por ≥ 7 ventilações; pico > 7,5 mmHg acima da linha de base; valor compatível com o quadro (PUMA).
+- **Sem CO₂ sustentado: tirar o tubo** e ventilar com máscara ou supraglótico. Ausculta e exame clínico não excluem intubação esofágica; SpO₂ normal também não (PUMA).
 - O CO₂ exclui o esôfago, mas não o brônquio nem a faringe (DAS 2025). O RX de tórax mostra a profundidade e as complicações, não a posição na traqueia (DAS UTI).
 - Anotar a profundidade e conferir a cada turno; **balonete a 20–30 cmH₂O**; vazamento do balonete é extubação parcial até prova em contrário (DAS UTI).
 - Sedação e analgesia: [Sedoanalgesia pós-intubação](#tema-sedoanalgesia-pos-iot).
@@ -106,6 +108,54 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 - **Técnica (DAS 2025):** incisão vertical na linha média, de até 8 cm, de baixo para cima → dissecção romba com os dedos → achar a membrana cricotireóidea com o indicador → incisão transversal com o corte voltado para você → girar 90° (corte para os pés) e tracionar → deslizar o bougie ao lado da lâmina, 10–15 cm → tubo 6,0 com balonete sobre o bougie → insuflar e confirmar com capnografia.
 - Sugamadex não é estratégia confiável na falha: não garante via aérea pérvia e atrasa o plano (DAS 2025).
 - Obeso: falhou, não insistir em tentativas; ir cedo para a via cirúrgica (DAS UTI).
+
+## Definição
+
+- **Sequência rápida:** hipnótico e bloqueador neuromuscular para intubar, encurtando o intervalo entre a perda dos reflexos de via aérea e o tubo, para reduzir a aspiração (revisão 2026).
+- **Via aérea fisiologicamente difícil:** a alteração do paciente, não a anatomia, aumenta o risco de colapso na indução e na passagem para pressão positiva (Mosier).
+
+## Fisiopatologia
+
+- **Hipoxemia:** no shunt (pneumonia, SDRA, edema pulmonar), a reserva é curta e a dessaturação na apneia vem cedo. O oxigênio nasal na apneia prolonga o tempo seguro (Mosier).
+- **Hipotensão:** a pressão positiva eleva a pressão intratorácica e reduz o retorno venoso; hipovolemia e vasoplegia pioram o efeito. Propofol e benzodiazepínico ainda deprimem o miocárdio e o tônus vascular (Mosier).
+- **Falência de VD:** a pressão positiva aumenta a pós-carga e reduz a pré-carga do ventrículo direito, com risco de colapso (Mosier).
+- **Acidose metabólica grave:** o paciente compensa com ventilação-minuto muito alta. Uma apneia curta derruba o pH, e o ventilador pode não igualar a compensação (Mosier).
+
+## Quadro clínico
+
+- Motivos de intubação no paciente crítico: insuficiência respiratória (52,3%), causa neurológica (30,5%) e instabilidade cardiovascular (9,4%) (INTUBE).
+- Aumentam o risco de aspiração: falta de jejum, trauma, dor intensa, hérnia de hiato, refluxo sintomático, cirurgia bariátrica, gastroparesia diabética e agonista de GLP-1 (revisão 2026).
+- Ultrassom gástrico ajuda quando o risco de estômago cheio é incerto (revisão 2026).
+
+## Diagnóstico
+
+Procurar antes da indução a via aérea fisiologicamente difícil (Mosier); a anatômica está no passo 1.
+
+| Situação | O que fazer |
+|---|---|
+| Hipoxemia por shunt | VNI para pré-oxigenar e oxigênio nasal na apneia |
+| PA baixa ou índice de choque (FC ÷ PAS) > 0,8 | Otimizar antes: volume se responsivo, vasopressor |
+| Disfunção ou falência de VD (ecocardiograma à beira-leito) | Volume pode piorar; noradrenalina antes da indução no hipotenso |
+| Acidose metabólica grave (cetoacidose, salicilato, acidose láctica) | Evitar intubar se der para corrigir antes; se intubar, preservar a ventilação espontânea ou encurtar a apneia e repor a ventilação-minuto |
+
+## Diagnóstico diferencial
+
+Depois do tubo, com CO₂ ausente ou SpO₂ baixa:
+
+| Situação | O que fazer |
+|---|---|
+| CO₂ abaixo de 7,5 mmHg | Procurar pulso: sem pulso, compressões. Excluir tubo no esôfago (PUMA) |
+| Suspeita de broncoespasmo | Raramente abole o CO₂: não usar como explicação sem excluir o esôfago (PUMA) |
+| CO₂ presente e SpO₂ baixa | Tubo no brônquio ou acima das cordas (PUMA) |
+
+Hipoxemia ou hipotensão já no ventilador: DOPES em [Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial).
+
+## Complicações e prognóstico
+
+- No paciente crítico, **45,2% têm um evento grave até 30 min:** instabilidade cardiovascular 42,6%, SpO₂ < 80% 9,3% e parada cardíaca 3,1% (INTUBE).
+- Intubação esofágica: 1 a cada 18 intubações de emergência no crítico; não reconhecida, causa lesão cerebral e morte (PUMA).
+- O risco sobe quando é preciso mais de uma tentativa (Mosier).
+- Mortalidade na UTI de 32,8% entre os intubados do estudo (INTUBE).
 
 ## Em outras condutas
 
