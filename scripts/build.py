@@ -62,6 +62,7 @@ FERRAMENTAS = (
     'gotejamento',
     'qtc',
     'pam',
+    'prevent',
 )
 
 TIPOS = {'aviso': 'warn', 'info': 'info', 'nota': 'cl', 'ok': 'ok'}

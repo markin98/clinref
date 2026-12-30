@@ -489,6 +489,9 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | samhsa-dsm5 | SAMHSA — Impact of the DSM-IV to DSM-5 Changes on the National Survey on Drug Use and Health, cap. 3 (critérios do DSM-5: tabelas 3.4, 3.6, 3.10 e 3.15) | 2016 | vigente | https://www.ncbi.nlm.nih.gov/books/NBK519704/ |
 | niddk-tfg | NIDDK — Glomerular filtration rate equations, adults (CKD-EPI 2021; Inker et al., NEJM 2021) | revisada em 2025 | vigente | https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults |
 | nkf-estagios-drc | National Kidney Foundation — Stages of chronic kidney disease (G1–G5) | consultada em 2026 | vigente | https://www.kidney.org/kidney-topics/stages-chronic-kidney-disease-ckd |
+| khan-prevent-2024 | Khan et al. — Development and Validation of the American Heart Association's PREVENT Equations, Circulation (texto aberto; os coeficientes estão na tabela suplementar S12, não lida) | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC10910659/ |
+| preventr | Mayer — pacote R `preventr` (implementação aberta, MIT): coeficientes e faixas do PREVENT; conferida com o exemplo do artigo | consultado em 2026 | vigente | https://github.com/martingmayer/preventr |
+| sbc-dislipidemia-2025 | SBC — Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (Arq Bras Cardiol): PREVENT e categorias de risco | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/ |
 | cockcroft-gault | Cockcroft e Gault — Prediction of creatinine clearance from serum creatinine, Nephron | 1976 | vigente | https://pubmed.ncbi.nlm.nih.gov/1244564/ |
 | statpearls-qt | QT Prolonging Drugs — StatPearls (NCBI Bookshelf) | consultada em 2026 | vigente | https://www.ncbi.nlm.nih.gov/books/NBK534864/ |
 
