@@ -72,9 +72,9 @@ Use diante de cefaleia súbita e intensa ou de hemorragia subaracnóidea já vis
 
 > [!resumo] nimodipina · fechar o aneurisma cedo · evitar PA muito alta
 
-| Fármaco | Dose | Quando usar | Cuidados |
-|---|---|---|---|
-| Nimodipina | **60 mg VO ou SNG de 4/4 h por 21 dias**; na cirrose, 30 mg de 4/4 h | HSA aneurismática; começar em até 96 h | **Nunca injetar o conteúdo da cápsula na veia**; hipotensão pode obrigar a reduzir ou parar; evitar inibidor forte e indutor de CYP3A4 |
+| Fármaco | Quando usar | Cuidados |
+|---|---|---|
+| [Nimodipina](#farmaco-nimodipina) | HSA aneurismática; começar em até 96 h | **Nunca administrar por via parenteral**; na cirrose reduzir dose e monitorar; interações por CYP3A4 |
 
 - **Ocluir o aneurisma o mais cedo possível** (ideal em 24 h): mola (endovascular); clipagem se a mola não servir.
 - PA antes de ocluir: sem alvo definido; tratar hipertensão grave (PAS > 160 se associa a ressangramento), **sem queda brusca**.

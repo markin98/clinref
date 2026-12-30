@@ -18,11 +18,11 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 |---|---|
 | Agitação aguda | [Agitação](#tema-agitacao) |
 | Antes de iniciar e no seguimento | [Monitorização](#tema-monitorizacao-interacoes) |
-| Peso, diabetes, dislipidemia | Preferir aripiprazol, lurasidona, ziprasidona ou cariprazina; **olanzapina e clozapina são as piores** |
+| Peso, diabetes, dislipidemia | Preferir aripiprazol, lurasidona, [ziprasidona](#farmaco-ziprasidona) ou [cariprazina](#farmaco-cariprazina); **olanzapina e clozapina são as piores** |
 | Sintomas extrapiramidais | Clozapina, quetiapina, olanzapina em dose baixa ou aripiprazol |
-| Hiperprolactinemia | Aripiprazol, asenapina ou quetiapina |
-| Risco de QT longo | Lurasidona ou aripiprazol; evitar ziprasidona |
-| Depressão bipolar | [Quetiapina](#farmaco-quetiapina), [lurasidona](#farmaco-lurasidona) ou cariprazina |
+| Hiperprolactinemia | Aripiprazol, [asenapina](#farmaco-asenapina) ou quetiapina |
+| Risco de QT longo | Lurasidona ou aripiprazol; evitar [ziprasidona](#farmaco-ziprasidona) |
+| Depressão bipolar | [Quetiapina](#farmaco-quetiapina), [lurasidona](#farmaco-lurasidona) ou [cariprazina](#farmaco-cariprazina) |
 | Má adesão ou preferência do paciente | Injetável de ação prolongada |
 | Falha de 2 antipsicóticos em dose e tempo adequados | **Oferecer clozapina** (ao menos um dos dois sendo de 2ª geração) |
 | Idoso com demência | **Aumenta a mortalidade**; ver o alerta de cada ficha |
@@ -48,13 +48,13 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 | [Lurasidona](#farmaco-lurasidona) | Metabólico baixo; depressão bipolar | Acatisia; **tomar com ≥ 350 kcal** |
 | [Clozapina](#farmaco-clozapina) | **Refratariedade** e comportamento suicida recorrente | Neutropenia, miocardite, convulsão, **hipomotilidade intestinal que pode matar**, metabólico |
 
-**Sem ficha no app** (dose de adulto na esquizofrenia, bula dos EUA):
+**Outros antipsicóticos:**
 
-| Fármaco | Dose | Quando usar | Cuidados |
+| Fármaco | Pesa a favor | Cuidados |
 |---|---|---|---|
-| Ziprasidona | 20 mg 2×/dia, até 80 mg 2×/dia | Evitar ganho de peso | **Contraindicada com QT longo, IAM recente, IC descompensada ou outro fármaco que alonga o QT**; tomar com comida |
-| Asenapina (sublingual) | 5 mg 2×/dia, até 10 mg 2×/dia | Quando a via sublingual ajuda | Não engolir; 10 min sem comer nem beber; hipoestesia oral |
-| Cariprazina | 1,5–6 mg 1×/dia | Evitar ganho de peso; depressão bipolar (1,5–3 mg) | Acatisia; metabólito com meia-vida de 1–3 semanas |
+| [Ziprasidona](#farmaco-ziprasidona) | Baixo impacto metabólico | **QT, IAM recente ou IC descompensada: evitar**; tomar com alimento |
+| [Asenapina](#farmaco-asenapina) (sublingual) | A via sublingual pode ajudar | Não engolir; 10 min sem comer nem beber; hipoestesia oral |
+| [Cariprazina](#farmaco-cariprazina) | Baixo impacto metabólico; opção na depressão bipolar | Acatisia; metabólito de meia-vida longa |
 
 ## 3ª geração (agonista parcial)
 
@@ -62,7 +62,7 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 |---|---|---|
 | [Aripiprazol](#farmaco-aripiprazol) | Pouco peso e prolactina; há depot | Acatisia |
 
-A cariprazina (tabela acima) também é agonista parcial.
+Cariprazina também é agonista parcial; ver a [ficha](#farmaco-cariprazina).
 
 > [!aviso] **Clozapina:** perguntar sobre evacuação em toda consulta, tratar constipação sem demora, considerar laxativo profilático no alto risco e evitar anticolinérgicos. Hemograma: regras na [ficha](#farmaco-clozapina).
 
