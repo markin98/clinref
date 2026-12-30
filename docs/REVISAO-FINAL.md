@@ -173,6 +173,7 @@ do registro, falta ver se o trecho está nela; **decidir** = há fonte, mas dive
 | Psiquiatria | Hipomania e transtorno de pânico; zonas I–IV do AUDIT | DSM-5-TR não aberto; manual da OMS (AUDIT) | aberto |
 | Todo o repositório | 11 referências citadas sem link; 57 condutas e 44 fichas com fonte fora do registro | Lista no fim do `python scripts/build.py` | aberto |
 | `avaliacao-inicial-xabcde` | Saíram sem fonte aberta: SpO₂ ≥ 94% no trauma; 2º/5º espaço intercostal na punção; toracotomia no hemotórax > 1.500 mL ou 200 mL/h; tórax instável; lesão inalatória; tamponamento e pericardiocentese; 1 L de cristaloide em bolus; cabeceira a 30° e NaCl 20%/manitol (ficam na conduta de HIC); avaliação secundária AMPLA; tríade letal; tabela de choque indiferenciado (repetia a conduta de choque) | ATLS (pago); diretriz aberta de trauma torácico | aberto |
+| `sedoanalgesia-pos-iot` | Saíram sem fonte aberta: esquema sem peso (4 ampolas de fentanil e de midazolam + 160 mL); dexmedetomidina e propofol reduzem tempo de VM; midazolam na instabilidade; cisatracúrio no nefro/hepatopata; bloqueio por 24–48 h pós-IOT; etomidato e propofol em bolus para cardioversão (o restante fica em arritmias). Mudou: fentanil 1–2 → 0,7–2,5 mcg/kg/h; midazolam até 0,2 → 0,02–0,1 (máx. 0,2); cetamina de ~26 mL/h → 0,1–0,4 mg/kg/h | Texto completo da PADIS; dose de cardioversão | aberto |
 
 Decidido pelo Markim em 2026-12-30: tiamina no Wernicke fica em 500 mg EV 8/8 h (`msd-wernicke`), apesar de a EFNS 2010
 (`efns-wernicke`) dar 200 mg 3×/dia.

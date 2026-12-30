@@ -2,73 +2,75 @@
 titulo: Sedoanalgesia pós-intubação
 area: emerg
 ordem: 5
-tags: IOT ventilação mecânica analgesia sedação RASS BPS CPOT bloqueio neuromuscular cardioversão
-fontes: Society of Critical Care Medicine — PADIS Guidelines · Diretrizes brasileiras de ventilação mecânica (AMIB/SBPT) · fda-dexmedetomidina · ema-dexmedetomidina · fda-cisatracurio
-status: migrado
-atualizado: 2026-12-08
+tags: IOT ventilação mecânica analgesia sedação RASS BPS CPOT fentanil midazolam propofol bloqueio neuromuscular curare SDRA delirium
+fontes: padis-2018, padis-2025, amib-sedacao-2021, rass-tabela, sccm-bnm-2016, esicm-sdra-2023, fda-propofol, fda-midazolam, fda-dexmedetomidina, ema-dexmedetomidina, fda-cisatracurio, fda-rocuronio
+status: revisado
+atualizado: 2026-12-30
 ---
 
-## Metas e monitorização
+Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor profundidade possível.
 
-1. **Analgesia primeiro** (*analgesia-first*): a analgesia é a base do esquema; associe sedação só conforme a necessidade.
-2. Meta padrão: sedação leve, RASS −2 a 0.
-3. Sedação profunda apenas se SDRA grave, hipertensão intracraniana ou bloqueio neuromuscular concomitante.
-4. Monitore RASS e [BPS](#ferramenta-bps)/CPOT a cada turno.
-5. Despertar diário quando possível.
+## Conduta
 
-## Analgesia
+### 1. Meta e medida
 
-- [Fentanil](#farmaco-fentanil) (50 mcg/mL), 1ª linha: 1–2 mcg/kg/h. 50 mL + 50 mL de SF 0,9% (25 mcg/mL) → {peso:0.04-0.08:mL/h:1}. Ajustar pela BPS/CPOT.
-- Remifentanil: {peso:0.05-0.2:mcg/min:1}. Meia-vida curta; ideal se extubação precoce prevista.
-- [Morfina](#farmaco-morfina) (10 mg/mL), alternativa: 2 ampolas + 98 mL de SF 0,9%; iniciar a 5 mL/h e titular pela resposta.
+- **Sedação leve: RASS −2 a 0** (escala abaixo).
+- Profunda (RASS −4 a −5) quando a situação exigir: SDRA moderada a grave na fase inicial ou bloqueio neuromuscular.
+- Dor em quem não fala: [BPS](#ferramenta-bps) ou CPOT; **manter BPS < 5 ou CPOT < 3**.
+- Interromper a sedação diariamente quando o quadro permitir ([desmame](#tema-desmame-extubacao)).
 
-## Sedação
+### 2. Analgesia
 
-Associar conforme a meta de RASS.
+| Fármaco | Dose | Diluição e bomba | Cuidados |
+|---|---|---|---|
+| [Fentanil](#farmaco-fentanil) | 0,7–2,5 mcg/kg/h | 50 mL + 50 mL de SF 0,9% (25 mcg/mL): {peso:0.028-0.1:mL/h:1} | Hipotensão, depressão respiratória |
+| [Morfina](#farmaco-morfina) | 0,07–0,5 mg/kg/h | 20 mg em 100 mL de SF 0,9% (0,2 mg/mL): {peso:0.35-2.5:mL/h:1} | Acumula na disfunção renal; evitar na hepática |
+| Remifentanil | 0,5–15 mcg/kg/h | Bomba de infusão, pela apresentação local | Sem ajuste renal ou hepático; hiperalgesia ao parar |
 
-- [Propofol](#farmaco-propofol) 1% (10 mg/mL): 5–50 mcg/kg/min = {peso:0.03-0.3:mL/h:1}. Despertar rápido e previsível; hipotensão e síndrome da infusão em doses altas ou prolongadas.
-- [Midazolam](#farmaco-midazolam) (5 mg/mL): 0,02–0,2 mg/kg/h. 20 mL + 80 mL de SF 0,9% (1 mg/mL) → {peso:0.02-0.2:mL/h:1}. Acumula na disfunção hepática ou renal; maior risco de delirium.
-- [Dexmedetomidina](#farmaco-dexmedetomidina) (100 mcg/mL, ampola de 2 mL): 0,2–0,7 mcg/kg/h (até 1,4 pela bula europeia), sem ataque na UTI. 2 mL + 48 mL de SF 0,9% (4 mcg/mL) → {peso:0.05-0.175:mL/h:1} para 0,2–0,7. Menos delirium; não serve como sedação profunda isolada.
-- [Cetamina](#farmaco-cetamina) (50 mg/mL), adjuvante na sedação difícil: 10 mL + 240 mL de SF 0,9% (2 mg/mL); iniciar a ~26 mL/h e titular pela resposta.
+### 3. Sedação, se ainda precisar
 
-> [!nota] **Esquema simples, sem cálculo por peso:** fentanil 4 ampolas + 160 mL de SF 0,9% e midazolam 4 ampolas + 160 mL de SF 0,9%, cada um iniciando a 5–8 mL/h.
+| Fármaco | Dose | Diluição e bomba | Quando e cuidados |
+|---|---|---|---|
+| [Propofol](#farmaco-propofol) 1% | 5–50 mcg/kg/min | Puro (10 mg/mL): {peso:0.03-0.3:mL/h:1} | **Preferir a benzodiazepínico**; hipotensão, triglicérides, síndrome da infusão |
+| [Dexmedetomidina](#farmaco-dexmedetomidina) | 0,2–0,7 mcg/kg/h (até 1,4) | 2 mL + 48 mL de SF 0,9% (4 mcg/mL): {peso:0.05-0.175:mL/h:1} | Sedação leve; bradicardia, hipotensão. Sem ataque |
+| [Midazolam](#farmaco-midazolam) | 0,02–0,1 mg/kg/h (máx. 0,2) | 20 mL + 80 mL de SF 0,9% (1 mg/mL): {peso:0.02-0.1:mL/h:1} | Preferir propofol ou dexmedetomidina; acumula em rim e fígado |
+| [Cetamina](#farmaco-cetamina) | 0,1–0,4 mg/kg/h (máx. 2) | 10 mL + 240 mL de SF 0,9% (2 mg/mL): {peso:0.05-0.2:mL/h:1} | Adjuvante, poupa opioide; alucinação |
 
-## Situações especiais
+- A atualização de 2025 da diretriz sugere **dexmedetomidina em vez de propofol**.
 
-- Instabilidade hemodinâmica: midazolam ainda é comum na prática; cautela com propofol (hipotensão).
-- VM prolongada prevista: propofol e dexmedetomidina reduzem o tempo de VM e o delirium.
-- Insuficiência hepática ou renal: evitar acúmulo de midazolam; preferir propofol e remifentanil.
+### 4. Bloqueio neuromuscular: não de rotina
 
-## Bloqueio neuromuscular contínuo
+> [!aviso] **Analgesia e sedação profunda antes e durante o bloqueio:** o bloqueador não seda nem tira a dor.
 
-Pós-IOT, por 24–48 h.
+- **SDRA:** não usar infusão contínua de rotina para reduzir mortalidade (ESICM 2023). A diretriz SCCM admite no início, com PaO₂/FiO₂ < 150.
+- Também: tentativa na hipoxemia, acidose respiratória ou instabilidade que ameaçam a vida. **Não de rotina no mal asmático.**
 
-> [!aviso] **Sedação profunda obrigatória antes de bloquear** e durante o bloqueio: o bloqueador não seda nem tira a dor.
+| Fármaco | Infusão | Diluição e bomba |
+|---|---|---|
+| [Cisatracúrio](#farmaco-cisatracurio) | 3 mcg/kg/min (0,5–10) | 50 mL + 50 mL de SF 0,9% (1 mg/mL): {peso:0.18:mL/h:1} |
+| [Rocurônio](#farmaco-rocuronio) | 10–12 mcg/kg/min | 10 mL + 90 mL de SF 0,9% (1 mg/mL): {peso:0.6-0.72:mL/h:1} |
 
-- [Cisatracúrio](#farmaco-cisatracurio) (2 mg/mL), opção no nefro ou hepatopata: 50 mL + 50 mL de SF 0,9% (1 mg/mL) → {peso:0.18:mL/h:1} para 3 mcg/kg/min; ajustar pelo TOF (0,5–10 mcg/kg/min).
-- [Rocurônio](#farmaco-rocuronio) (10 mg/mL): 10 mL + 90 mL de SF 0,9% (1 mg/mL) → {peso:0.48-0.72:mL/h:1}.
+- **Proteger os olhos** (lubrificante e pálpebras fechadas). Não titular só pelo TOF. No obeso, peso ideal ou ajustado.
 
 ## RASS — Richmond Agitation-Sedation Scale
 
 | Escore | Descrição |
 |---|---|
-| +4 | Combativo, violento |
-| +3 | Muito agitado; puxa tubo ou cateteres |
-| +2 | Agitado; movimentos frequentes sem propósito |
+| +4 | Combativo, violento; perigo imediato |
+| +3 | Muito agitado; puxa tubo ou cateteres, agressivo |
+| +2 | Agitado; movimentos sem propósito, briga com o ventilador |
 | +1 | Inquieto, ansioso, sem agressividade |
 | 0 | Alerta e calmo |
 | −1 | Sonolento; acorda à voz e mantém contato ocular > 10 s |
-| −2 | Sedação leve; acorda à voz com contato ocular < 10 s |
-| −3 | Sedação moderada; movimento ou abertura ocular à voz, sem contato ocular |
-| −4 | Sedação profunda; sem resposta à voz, responde a estímulo físico |
-| −5 | Não desperta; sem resposta à voz nem a estímulo físico |
+| −2 | Sedação leve; contato ocular < 10 s à voz |
+| −3 | Sedação moderada; movimento à voz, sem contato ocular |
+| −4 | Sedação profunda; sem resposta à voz, move ao estímulo físico |
+| −5 | Não desperta à voz nem a estímulo físico |
 
-## Sedação para cardioversão elétrica
+## Em outras condutas
 
-Doses fixas, em bolus:
+[→ Intubação em sequência rápida](#tema-intubacao-sequencia-rapida)
 
-- Etomidato (2 mg/mL): 20 mg (10 mL), 2 min depois de pré-medicar com fentanil 2 mL (50 mcg/mL).
-- Propofol: 30–50 mg.
-- [Midazolam](#farmaco-midazolam): 3–5 mg; repetir até sedação adequada.
+[→ Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial)
 
-Etomidato: sem broncoespasmo nem depressão cardiovascular. Midazolam: efeito prolongado, revertido em parte pelo flumazenil.
+- **Sedação para cardioversão:** [arritmias](#tema-arritmias-ecg).
