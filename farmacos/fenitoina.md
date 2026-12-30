@@ -6,7 +6,7 @@ via_principal: EV lenta
 inicio_acao: durante a infusão (pico no fim do ataque)
 duracao_efeito: longa (meia-vida 10–15 h após EV; manutenção a cada 6–8 h)
 antidoto_ou_reversor: nenhum
-classe_app: NA
+classe_app: AC
 subclasse: Hidantoína (bloqueador de canal de sódio)
 marcas: Hidantal; genéricos
 uso: Segunda fase do estado de mal epiléptico, depois do benzodiazepínico; manutenção EV quando a via oral não dá. **Não trata convulsão da abstinência alcoólica.**

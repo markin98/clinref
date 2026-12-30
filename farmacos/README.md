@@ -45,7 +45,7 @@ Aprofundar), como títulos `##`, nesta ordem; cada seção é um `###`, com uma 
 
 `classe_app` usa os códigos do filtro do app: `AD` antidepressivos, `AN` ansiolíticos e hipnóticos,
 `EH` estabilizadores, `AP` antipsicóticos, `TD` TDAH, `SV` sono e vigília, `DQ` dependência; e, para as fichas de emergência, `CV` cardiovasculares, `SB` sedação,
-analgesia e bloqueio, `NA` neurológicos e antídotos, `EN` corticoides e endócrinos, `AT` coagulação, `ED` eletrólitos e diversos. Para outras áreas, acrescentar
+analgesia e bloqueio, `TX` antídotos, `AC` anticonvulsivantes, `IN` insulinas, `AB` antimicrobianos, `SX` sintomáticos, `EN` corticoides, `AT` coagulação, `ED` reposição e eletrólitos. Para outras áreas, acrescentar
 o código no objeto `C` de `app/index.html`.
 
 Origem: da molécula ao desfecho clínico. Pasta
@@ -53,16 +53,21 @@ compartilhada entre todos os guias em `arquivo/` — presentes (paciente crític
 psiquiatria) e futuros (cardiologia, gastro etc.) — um fármaco citado em mais de um guia
 tem uma única ficha aqui, nunca uma cópia por guia.
 
-**Cinco padrões de página, definidos pela classe** (`classe_app`); não há outro campo de tipo.
+**Oito padrões de página, definidos pela classe** (`classe_app`); não há outro campo de tipo.
 As quatro abas são as mesmas; muda o eixo da aba Dose.
 
-| Molde | `classe_app` | Aba Dose |
+| Molde (`TEMPLATE-…`) | `classe_app` | Aba Dose |
 |---|---|---|
-| `TEMPLATE-uso-continuo.md` | AD, AP, AN, EH, TD, SV, DQ | por indicação: início, usual, máxima; troca e suspensão |
-| `TEMPLATE-critico.md` | CV, SB | por situação: dose, preparo, velocidade, titulação |
-| `TEMPLATE-coagulacao.md` | AT (coagulação) | profilaxia e tratamento; dose esquecida e troca |
-| `TEMPLATE-antimicrobiano.md` | AB | por foco, adulto e criança |
-| `TEMPLATE-antidoto-reposicao.md` | NA, ED, EN, SX | por toxina, déficit ou sintoma; quando repetir |
+| `uso-continuo` | AD, AP, AN, EH, TD, SV, DQ | por indicação: início, usual, máxima; troca e suspensão |
+| `critico` | CV, SB, AC, IN | por situação: dose, preparo, velocidade, titulação |
+| `coagulacao` | AT | profilaxia e tratamento; dose esquecida e troca |
+| `antimicrobiano` | AB | por foco, adulto e criança |
+| `antidoto` | TX | por tóxico; repetição e observação |
+| `reposicao` | ED | déficit, diluição, velocidade máxima, novo exame |
+| `corticoide` | EN | por indicação; equivalência; desmame |
+| `sintomatico` | SX | dose, intervalo, máximo diário |
+
+Tabela usada por várias fichas mora em `farmacos/_tabelas/<nome>.md` e entra com `{{tabela:<nome>}}`.
 
 - **Nomes de seção fixos:** usar os do molde (ex.: "Alertas graves", nunca "Alertas" ou "Alertas e interações").
 - **Pílula** (`> [!dose] …`): resumo da dose no topo da seção, com a fonte; só quando há número. Sem dose com
@@ -223,7 +228,10 @@ nunca um arquivo novo.
 ├── TEMPLATE-critico.md
 ├── TEMPLATE-coagulacao.md
 ├── TEMPLATE-antimicrobiano.md
-├── TEMPLATE-antidoto-reposicao.md
+├── TEMPLATE-antidoto.md
+├── TEMPLATE-reposicao.md
+├── TEMPLATE-corticoide.md
+├── TEMPLATE-sintomatico.md
 └── <nome-generico>.md     # uma por fármaco
 ```
 

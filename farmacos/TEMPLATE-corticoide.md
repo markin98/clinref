@@ -1,5 +1,5 @@
 ---
-# Molde: antídotos, neurológicos, eletrólitos, endócrinos e sintomáticos
+# Molde: corticoides
 # Apagar as seções sem fonte aberta. Pílula só com dose numérica; sem ela, escrever uma linha de texto.
 farmaco: 
 classe_app: 
@@ -13,13 +13,17 @@ atualizado: AAAA-MM-DD
 
 ## Dose
 
-### Toxina, déficit ou sintoma — adulto
+### Indicação — adulto
 
-> [!dose] 0 mg/kg EV em 0 min (fonte)
+> [!dose] 0 mg 1×/dia por 0 dias (fonte)
 
 - Condições, limites e link para a conduta (fonte).
 
-### Quando repetir e quando parar
+### Equivalência
+
+{{tabela:corticoides}}
+
+### Duração e desmame
 
 - Condições, limites e link para a conduta (fonte).
 
@@ -74,10 +78,6 @@ atualizado: AAAA-MM-DD
 ### Monitorização
 
 - O que medir e quando (fonte).
-
-### Superdose e reversão
-
-- Sinais e antídoto (fonte).
 
 ## Sobre
 

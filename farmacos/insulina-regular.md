@@ -6,7 +6,7 @@ via_principal: EV em infusão (crise hiperglicêmica, hipercalemia) ou SC
 inicio_acao: EV 10–15 min; SC ~30 min (10–75)
 duracao_efeito: EV ~4 h (2–6); SC ~8 h (3–14), pico em ~3 h
 antidoto_ou_reversor: glicose (ver Glicose 50%)
-classe_app: EN
+classe_app: IN
 subclasse: Insulina humana regular (U-100)
 marcas: Humulin R, Novolin R; genéricos (insulina humana regular)
 uso: Cetoacidose diabética e estado hiperglicêmico hiperosmolar; hipercalemia (com glicose); hiperglicemia no hospital; intoxicação por betabloqueador ou bloqueador de canal de cálcio (dose alta).

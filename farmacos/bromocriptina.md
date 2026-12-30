@@ -1,7 +1,7 @@
 ---
 farmaco: Bromocriptina
 guias_relacionados: [psiquiatria]
-classe_app: NA
+classe_app: TX
 subclasse: Agonista dopaminérgico D2
 marcas:
 uso: Síndrome neuroléptica maligna como tratamento adjuvante em casos selecionados.

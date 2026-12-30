@@ -222,6 +222,12 @@ def farmacos(R):
             ERROS.append(f'farmacos/{f.name}: {{peso…}} só funciona nas abas da ficha completa e em condutas — aqui, escreva a dose por kg')
         for k in ('farmaco', 'classe_app', 'subclasse', 'uso', 'alertas') + (() if completa else ('dose',)):
             if not meta.get(k): ERROS.append(f'farmacos/{f.name}: falta "{k}" (camada de uso)')
+        def tabela(m):
+            p = RAIZ / 'farmacos/_tabelas' / f'{m[1]}.md'
+            if p.exists(): return p.read_text(encoding='utf-8').strip()
+            ERROS.append(f'farmacos/{f.name}: tabela "{m[1]}" não existe em farmacos/_tabelas/')
+            return ''
+        corpo = re.sub(r'\{\{tabela:([a-z0-9-]+)\}\}', tabela, corpo)
         d = {'id': f.stem, 'n': meta.get('farmaco', f.stem), 'k': meta.get('classe_app', ''), 's': meta.get('subclasse', ''),
              'b': meta.get('marcas', ''), 'st': meta.get('status', ''), 'up': meta.get('atualizado', ''), 'f': chaves, 'src': livre}
         for k, v in USO: d[v] = meta.get(k, '')

@@ -6,7 +6,7 @@ via_principal: EV
 inicio_acao: 1–2 min
 duracao_efeito: curta (meia-vida ≈ 54 min) — menor que a da maioria dos BZD
 antidoto_ou_reversor: é o antagonista dos benzodiazepínicos
-classe_app: NA
+classe_app: TX
 subclasse: Antagonista competitivo do receptor benzodiazepínico (GABA-A)
 marcas: Lanexat; genéricos
 uso: Reverter sedação por benzodiazepínico (procedimento, anestesia); intoxicação por BZD só em casos selecionados — na maioria, suporte ventilatório resolve.

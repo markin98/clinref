@@ -6,7 +6,7 @@ via_principal: EV (IM ou SC se não houver acesso)
 inicio_acao: até 2 min EV
 duracao_efeito: curta (meia-vida 30–81 min) — menor que a de muitos opioides
 antidoto_ou_reversor: é o antídoto dos opioides
-classe_app: NA
+classe_app: TX
 subclasse: Antagonista puro dos receptores opioides
 marcas: Narcan; genéricos
 uso: Depressão respiratória por opioide (overdose ou efeito de tratamento).

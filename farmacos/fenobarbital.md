@@ -6,7 +6,7 @@ via_principal: EV lenta ou IM profunda
 inicio_acao: 5 min EV (pico no cérebro em ≥ 15 min)
 duracao_efeito: longa (meia-vida de 53–118 h no adulto)
 antidoto_ou_reversor: nenhum (suporte)
-classe_app: NA
+classe_app: AC
 subclasse: Barbitúrico de ação longa
 marcas: Gardenal; genéricos
 uso: Estado de mal epiléptico: alternativa na fase inicial se não houver benzodiazepínico, ou na segunda fase se não houver fenitoína, valproato ou levetiracetam (AES 2016); sedação.

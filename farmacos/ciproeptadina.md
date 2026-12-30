@@ -1,7 +1,7 @@
 ---
 farmaco: Cipro-heptadina
 guias_relacionados: [psiquiatria]
-classe_app: NA
+classe_app: TX
 subclasse: Anti-histamínico H1 e antisserotoninérgico
 marcas:
 uso: Anti-histamínico; uso adjuvante descrito em síndrome serotoninérgica.

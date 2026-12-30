@@ -6,7 +6,7 @@ via_principal: IM ou EV lenta; VO na continuação
 inicio_acao: sintomas podem sumir durante a injeção
 duracao_efeito: —
 antidoto_ou_reversor: —
-classe_app: NA
+classe_app: TX
 subclasse: Anticolinérgico central (antimuscarínico)
 marcas: Akineton; genéricos
 uso: Sintomas extrapiramidais por medicamento (distonia aguda, parkinsonismo por antipsicótico); síndromes parkinsonianas.

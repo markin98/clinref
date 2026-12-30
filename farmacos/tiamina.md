@@ -6,7 +6,7 @@ via_principal: EV ou IM
 inicio_acao: —
 duracao_efeito: —
 antidoto_ou_reversor: —
-classe_app: NA
+classe_app: ED
 subclasse: Vitamina B1
 marcas: Benerva; genéricos
 uso: Encefalopatia de Wernicke suspeita ou confirmada; prevenção no etilista, desnutrido ou com vômito prolongado; antes da glicose em quem tem risco de deficiência; beribéri.
