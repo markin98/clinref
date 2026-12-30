@@ -1,5 +1,5 @@
 ---
-# Molde: antiagregantes, anticoagulantes, trombolíticos e hemostáticos
+# Molde: coagulação (antiagregantes, anticoagulantes, trombolíticos e hemostáticos)
 # Apagar as seções sem fonte aberta. Pílula só com dose numérica; sem ela, escrever uma linha de texto.
 farmaco: 
 classe_app: 

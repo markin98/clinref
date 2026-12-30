@@ -373,7 +373,7 @@ const TOOLS_POR_AREA={
  renal:'sodio potassio calcio-corrigido bicarbonato osmolaridade anion-gap tfg',
  infecto:'dengue'};
 function areaForTool(id){return Object.keys(TOOLS_POR_AREA).find(a=>TOOLS_POR_AREA[a].split(' ').includes(id))}
-const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',SV:'Sono e vigília',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',EN:'Corticoides e endócrinos',AT:'Antitrombóticos',AB:'Antimicrobianos',ED:'Eletrólitos e diversos',SX:'Sintomáticos: dor, febre e náusea'};
+const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',SV:'Sono e vigília',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',EN:'Corticoides e endócrinos',AT:'Coagulação',AB:'Antimicrobianos',ED:'Eletrólitos e diversos',SX:'Sintomáticos: dor, febre e náusea'};
 const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
 const QUICK_DEFAULTS=['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-opioides','tema-desmame-bzd','tema-fissura'];
 const QUICK_ICON={'tema-agitacao':I.alert,'tema-abstinencia-alcool':I.bottle,'ferramenta-ciwa':I.calc,'tema-opioides':I.list,'tema-desmame-bzd':I.swap,'tema-fissura':I.bolt};

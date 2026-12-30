@@ -45,7 +45,7 @@ Aprofundar), como títulos `##`, nesta ordem; cada seção é um `###`, com uma 
 
 `classe_app` usa os códigos do filtro do app: `AD` antidepressivos, `AN` ansiolíticos e hipnóticos,
 `EH` estabilizadores, `AP` antipsicóticos, `TD` TDAH, `SV` sono e vigília, `DQ` dependência; e, para as fichas de emergência, `CV` cardiovasculares, `SB` sedação,
-analgesia e bloqueio, `NA` neurológicos e antídotos, `EN` corticoides e endócrinos, `AT` antitrombóticos, `ED` eletrólitos e diversos. Para outras áreas, acrescentar
+analgesia e bloqueio, `NA` neurológicos e antídotos, `EN` corticoides e endócrinos, `AT` coagulação, `ED` eletrólitos e diversos. Para outras áreas, acrescentar
 o código no objeto `C` de `app/index.html`.
 
 Origem: da molécula ao desfecho clínico. Pasta
@@ -60,7 +60,7 @@ As quatro abas são as mesmas; muda o eixo da aba Dose.
 |---|---|---|
 | `TEMPLATE-uso-continuo.md` | AD, AP, AN, EH, TD, SV, DQ | por indicação: início, usual, máxima; troca e suspensão |
 | `TEMPLATE-critico.md` | CV, SB | por situação: dose, preparo, velocidade, titulação |
-| `TEMPLATE-antitrombotico.md` | AT | profilaxia e tratamento; dose esquecida e troca |
+| `TEMPLATE-coagulacao.md` | AT (coagulação) | profilaxia e tratamento; dose esquecida e troca |
 | `TEMPLATE-antimicrobiano.md` | AB | por foco, adulto e criança |
 | `TEMPLATE-antidoto-reposicao.md` | NA, ED, EN, SX | por toxina, déficit ou sintoma; quando repetir |
 
@@ -221,7 +221,7 @@ nunca um arquivo novo.
 ├── README.md                  # este arquivo — índice e convenções
 ├── TEMPLATE-uso-continuo.md
 ├── TEMPLATE-critico.md
-├── TEMPLATE-antitrombotico.md
+├── TEMPLATE-coagulacao.md
 ├── TEMPLATE-antimicrobiano.md
 ├── TEMPLATE-antidoto-reposicao.md
 └── <nome-generico>.md     # uma por fármaco
