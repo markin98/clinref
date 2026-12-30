@@ -89,6 +89,12 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | litfl-hipoxia-iot | Nickson — Post-intubation hypoxia (DOPES), LITFL; referência educacional, não é diretriz | 2019 | vigente | https://litfl.com/post-intubation-hypoxia/ |
 | amib-sbpt-vm | Diretrizes brasileiras de ventilação mecânica (AMIB/SBPT) | vigente | vigente | — |
 | padis | Society of Critical Care Medicine — PADIS Guidelines; escalas RASS e CAM-ICU | vigente | vigente | — |
+| padis-2018 | Devlin et al. — PADIS guideline, Crit Care Med (resumo aberto; recomendações resumidas em revisão aberta, Intensive Care Med 2022) | 2018 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9334735/ |
+| padis-2025 | SCCM — Focused update to the PADIS guideline, Crit Care Med (resumo aberto) | 2025 | vigente | https://pubmed.ncbi.nlm.nih.gov/39982143/ |
+| amib-sedacao-2021 | Consenso brasileiro (AMIB) de analgesia, sedação e delirium na SDRA por COVID-19, Rev Bras Ter Intensiva | 2021 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8075332/ |
+| rass-tabela | Richmond Agitation-Sedation Scale (tabela 1 de artigo aberto) | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13308569/ |
+| sccm-bnm-2016 | Murray et al. — Guideline for sustained neuromuscular blockade in the adult critically ill, Crit Care Med (resumo aberto) | 2016 | vigente | https://pubmed.ncbi.nlm.nih.gov/27755068/ |
+| esicm-sdra-2023 | Grasselli et al. — ESICM guidelines on acute respiratory distress syndrome, Intensive Care Med | 2023 | vigente | https://doi.org/10.1007/s00134-023-07050-7 |
 | bps-payen | Payen et al. — Behavioral Pain Scale (BPS), Crit Care Med | 2001 | vigente | https://doi.org/10.1097/00003246-200112000-00004 |
 
 ## Toxicologia
