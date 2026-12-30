@@ -155,6 +155,7 @@ nunca um arquivo novo.
 | Mirtazapina | psicofarmaco | NaSSA | sim | [mirtazapina.md](mirtazapina.md) |
 | Moclobemida | psicofarmaco | IMAO-A reversível | sim | [moclobemida.md](moclobemida.md) |
 | Modafinil | psicofarmaco | Promotor de vigília | — | [modafinil.md](modafinil.md) |
+| Lemborexante | psicofarmaco | Antagonista da orexina | — | [lemborexante.md](lemborexante.md) |
 | Morfina | emergencia | Opioide | — | [morfina.md](morfina.md) |
 | Naloxona | emergencia | Antagonista opioide | — | [naloxona.md](naloxona.md) |
 | Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
