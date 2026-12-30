@@ -2,20 +2,88 @@
 titulo: Olho vermelho — o que não pode passar
 area: infecto
 ordem: 12
-tags: olho vermelho conjuntivite glaucoma agudo ângulo fechado uveíte ceratite úlcera de córnea lente de contato hemorragia subconjuntival oftalmologia fotofobia acetazolamida
-fontes: Diretrizes de emergências oftalmológicas
-status: migrado
-atualizado: 2026-12-07
+tags: olho vermelho conjuntivite glaucoma agudo ângulo fechado uveíte irite ceratite úlcera de córnea esclerite episclerite lente de contato hemorragia subconjuntival oftalmologia fotofobia acetazolamida fluoresceína
+fontes: westjem-olho-vermelho, see-angulo-fechado, azari-conjuntivite, tarlan-hsa
+status: revisado
+atualizado: 2026-12-30
 ---
 
-> [!aviso] **Três sinais que tiram o caso do balcão:** **dor ocular verdadeira** (não ardor), **baixa de acuidade visual** e **fotofobia**. Com qualquer um deles, não é conjuntivite — é avaliação oftalmológica.
+Use diante de olho vermelho, para separar o que pode ser tratado no plantão do que precisa de oftalmologista.
 
-| Quadro | Reconhecer | Conduta |
-|---|---|---|
-| Conjuntivite | Hiperemia difusa, secreção, sem dor nem baixa visual; pupila normal | Viral: suporte e higiene · bacteriana: colírio antibiótico · alérgica: anti-histamínico |
-| **Glaucoma agudo de ângulo fechado** | **Dor intensa, náusea e vômito** (chega parecendo abdome agudo ou enxaqueca), visão turva com halos, olho endurecido, **pupila média fixa**, córnea embaçada | **Emergência** — oftalmologia imediata. Enquanto isso: acetazolamida, colírio hipotensor, analgesia e antiemético. **Não dilatar a pupila**; suspender anticolinérgico |
-| Uveíte anterior | Dor, fotofobia, hiperemia **perilímbica**, pupila miótica e irregular | Oftalmologia; investigar doença sistêmica associada |
-| Ceratite / úlcera de córnea | Dor forte, sensação de corpo estranho, uso de lente de contato, fluoresceína captante | Oftalmologia. **Nunca prescrever colírio com corticoide** sem exame — em herpes ou úlcera, agrava e pode perfurar |
-| Hemorragia subconjuntival | Mancha vermelha bem delimitada, indolor, visão normal | Benigna; medir PA e revisar anticoagulação se recorrente |
+## Conduta
 
-[→ Doses: conjuntivite, otite, sinusite e herpes](#tema-orl-oftalmo-pele)
+### 1. Examinar e procurar sinais de alarme
+
+> [!resumo] acuidade · dor · fotofobia · pupila · fluoresceína
+
+- **Acuidade visual em todos**, pupilas, fluoresceína e pressão intraocular se disponível.
+- Perguntar: trauma, produto químico, lente de contato, cirurgia ocular recente.
+
+> [!aviso] **Dor moderada ou forte, baixa de visão, fotofobia, defeito na córnea com infiltrado ou pressão alta:** não é conjuntivite; oftalmologista com urgência.
+
+| Situação | O que fazer |
+|---|---|
+| Produto químico no olho ou trauma com suspeita de perfuração | Emergência oftalmológica |
+| Cirurgia ocular recente com dor e baixa de visão | Suspeitar de endoftalmite: emergência |
+| Dor, vômito, halos e pupila média fixa | Glaucoma agudo (passo 2) |
+| Dor, fotofobia, córnea alterada ou hiperemia em volta dela | Passo 3 |
+| Sem dor, visão e pupila normais | Passo 4 |
+
+### 2. Glaucoma agudo de ângulo fechado
+
+> [!resumo] emergência · baixar a pressão · não dilatar
+
+Dor intensa, náusea e vômito (simula abdome agudo ou enxaqueca), visão turva com halos, córnea embaçada, olho duro e **pupila média ou dilatada, sem reação**.
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Acetazolamida | 500 mg EV (sem EV: VO, 5–10 mg/kg) | De imediato | Evitar na anemia falciforme, alergia a sulfa, K ou Na baixos, doença renal ou hepática grave |
+| Timolol 0,5% colírio | Colírio | De imediato | Evitar em asma, DPOC e bloqueio cardíaco |
+| Brimonidina colírio | Colírio | De imediato | Evitar com IMAO |
+| Pilocarpina 2% colírio | Colírio | Depois que a pressão começar a cair | Não usar concentração maior; evitar se o ângulo fecha por causa do cristalino |
+
+- Analgesia e antiemético. **Não usar fenilefrina nem dilatar.**
+- Rever medicamento desencadeante (ex.: topiramato).
+- **Oftalmologista imediatamente:** o tratamento definitivo costuma ser iridotomia a laser.
+
+### 3. Outros que ameaçam a visão
+
+> [!resumo] ceratite, uveíte, esclerite e herpes: encaminhar
+
+| Quadro | Reconhecer e conduzir |
+|---|---|
+| **Ceratite ou úlcera de córnea** | Dor, fotofobia, lente de contato ou trauma, infiltrado que cora. Oftalmologista no mesmo dia |
+| **Ceratite por herpes** | Lesão ramificada na fluoresceína; vesículas na pele. Antiviral e oftalmologista |
+| **Uveíte anterior** | Dor, hiperemia **perilímbica**, fotofobia também com luz no outro olho, visão pode cair. Oftalmologista; investigar doença sistêmica e infecção |
+| **Esclerite** | Dor profunda, pior à noite e ao mover o olho; a vermelhidão não some com vasoconstritor. Oftalmologista com urgência |
+| Abrasão ou corpo estranho | Everter a pálpebra. Com lente de contato, rever em 24–48 h |
+
+> [!aviso] **Não prescrever colírio com corticoide** sem exame oftalmológico: piora herpes, prolonga a infecção e sobe a pressão. Também não dar colírio anestésico para casa.
+
+### 4. Benignos — conjuntivite, hemorragia subconjuntival, episclerite
+
+> [!resumo] sem dor e visão normal · quando voltar
+
+| Quadro | Reconhecer e conduzir |
+|---|---|
+| Conjuntivite viral | Lacrimejamento, sintomas de resfriado. Lágrima artificial, compressa fria, higiene das mãos (muito contagiosa) |
+| Conjuntivite bacteriana | Pálpebras grudadas, secreção purulenta, sem coceira. Autolimitada; antibiótico tópico encurta o curso |
+| Conjuntivite alérgica | Coceira. Colírio anti-histamínico |
+| Secreção purulenta abundante e de início muito rápido | Pensar em **gonococo**: tratamento sistêmico (e clamídia junto) e oftalmologista |
+| Hemorragia subconjuntival | Mancha bem delimitada, indolor. Lubrificante; medir PA; INR se usa varfarina; recorrente: investigar |
+| Episclerite | Vermelhidão em setor, desconforto leve. Lubrificante, anti-inflamatório oral se precisar |
+
+- Usuário de lente com "conjuntivite": suspender a lente e rever cedo (pode ser ceratite).
+- Voltar se surgir dor, fotofobia ou baixa de visão.
+
+## Definição
+
+Olho vermelho agudo é a hiperemia da conjuntiva ou da esclera; vai da hemorragia sem importância à perda de visão em horas.
+
+## Fisiopatologia
+
+No glaucoma agudo, o fechamento do ângulo impede a drenagem do humor aquoso, a pressão sobe e lesa o nervo óptico.
+
+## Em outras condutas
+
+[→ Otite, sinusite, conjuntivite e herpes](#tema-orl-oftalmo-pele)

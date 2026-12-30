@@ -2,66 +2,203 @@
 titulo: IST — abordagem sindrômica e tratamento
 area: infecto
 ordem: 4
-tags: IST DST uretrite gonorreia gonococo clamídia corrimento uretral vaginal vaginose candidíase tricomoníase DIP doença inflamatória pélvica epididimite úlcera genital herpes genital condiloma HPV cancro mole LGV donovanose violência sexual ceftriaxona doxiciclina azitromicina metronidazol fluconazol aciclovir
-fontes: Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas para IST (abordagem sindrômica, sífilis, seguimento sorológico) · CDC (gonorreia, 2020+)
-status: migrado
-atualizado: 2026-12-07
+tags: IST DST uretrite gonorreia gonococo clamídia corrimento uretral vaginal cervicite vaginose candidíase tricomoníase DIP doença inflamatória pélvica epididimite úlcera genital herpes genital condiloma HPV cancroide cancro mole LGV donovanose violência sexual ceftriaxona doxiciclina azitromicina metronidazol fluconazol miconazol aciclovir
+fontes: ms-pcdt-ist-2022, ms-pcdt-pep-2024, ms-nt14-sifilis-2023, cdc-ist-2021
+status: revisado
+atualizado: 2026-12-30
 ---
 
-> [!aviso] **O que não pode faltar em toda consulta de IST:** testar **HIV, sífilis, hepatite B e C** · tratar a **parceria sexual** dos últimos 60 dias, ainda que assintomática · oferecer **PEP ou PrEP** conforme o caso · vacinar para hepatite B e HPV se indicado · orientar abstinência sexual até 7 dias após o tratamento de ambos · notificar sífilis, HIV e hepatites.
+Use diante de corrimento, úlcera genital, verruga, dor pélvica ou testicular com suspeita de IST, e na profilaxia após violência sexual. Doses para adultos e adolescentes; esquemas pelo PCDT do Ministério da Saúde, salvo onde indicado.
 
-## Corrimento uretral
+## Conduta
 
-Gonococo (abundante, purulento, incubação curta) × clamídia (mucoide, mais discreto) — na prática não se separa clinicamente. Cobrir **os dois** empiricamente: ceftriaxona + doxiciclina.
+### 1. Em toda consulta de IST
+> [!resumo] Testar · tratar parcerias · abstinência · prevenir · notificar
 
-| Quadro | Droga e dose |
+- Testar **HIV, sífilis, hepatite B e C**; biologia molecular para clamídia e gonococo, se houver.
+- **Tratar sem esperar exame** quando o quadro indicar e não houver teste rápido.
+- **Parcerias:** convocar, testar e tratar com o esquema da condição (exceções em cada passo).
+- Sem relação sexual desprotegida até todos terminarem o tratamento (7 dias, se dose única).
+- Oferecer vacinas (hepatites A e B, HPV) quando indicadas e prevenção combinada (preservativo, PrEP, PEP).
+- Notificar o que for de notificação compulsória (sífilis, HIV, hepatites B e C).
+
+### 2. Corrimento uretral
+> [!resumo] Cobrir gonococo e clamídia · rever se persistir
+
+- Com microscopia: diplococo Gram-negativo intracelular = tratar gonorreia **e** clamídia; sem diplococo, tratar clamídia.
+- Sem laboratório: tratar os dois.
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Ceftriaxona | 500 mg IM, dose única | Gonorreia (uretra, colo, reto, faringe) e uretrite sem agente | **Sempre com azitromicina** na gonorreia |
+| Azitromicina | 1 g VO, dose única | Junto da ceftriaxona; clamídia; *M. genitalium* | Alergia grave a cefalosporina: 2 g sozinha |
+| Doxiciclina | 100 mg VO 12/12 h por 7 dias | Alternativa à azitromicina na clamídia, na uretrite não gonocócica e na sem agente identificado | Não usar na gestação |
+
+| Situação | O que fazer |
 |---|---|
-| Uretrite gonocócica | **Ceftriaxona 500 mg IM, dose única** (monoterapia — padrão CDC 2020+; 1 g se ≥ 150 kg). Associar azitromicina 1 g VO dose única **somente se** clamídia não descartada |
-| Uretrite não gonocócica (clamídia) | **Doxiciclina 100 mg VO 12/12 h por 7 dias** (1ª linha) · alternativa, ou se adesão for problema: azitromicina 1 g VO dose única |
+| Sintomas após 7 dias | Rever adesão, reexposição e resistência; tratar o que não foi tratado e tricomoníase (metronidazol 500 mg 12/12 h por 7 dias) |
+| Sintomas após 14 dias | Encaminhar ao especializado |
+| Falha no tratamento da gonorreia | Ceftriaxona 500 mg IM + azitromicina 2 g; alternativa: gentamicina 240 mg IM + azitromicina 2 g |
+| Infecção gonocócica disseminada | Ceftriaxona 1 g IM/EV por dia, no mínimo 7 dias, + azitromicina 1 g (exceto meningite e endocardite) |
+| Conjuntivite gonocócica no adulto | Ceftriaxona 1 g IM + azitromicina 1 g |
 
-## Corrimento vaginal
+### 3. Corrimento vaginal e cervicite
+> [!resumo] Cervicite: cobrir os dois · vaginites: pH, aminas e microscopia
 
-Vaginose — odor de peixe, pH > 4,5, teste das aminas positivo · candidíase — grumoso, prurido, pH normal · tricomoníase — amarelo-esverdeado bolhoso, colo em framboesa. Tricomoníase é IST e exige tratar a parceria.
+- **Muco-pus, colo friável, sangramento ao swab ou dor à mobilização:** tratar gonorreia e clamídia (passo 2) e procurar DIP.
+- pH > 4,5 ou teste das aminas positivo: vaginose ou tricomoníase. pH < 4,5 com corrimento grumoso ou eritema vulvar: candidíase.
+- Sem microscopia nem pH: tratar vaginose, tricomoníase e/ou candidíase conforme a clínica.
 
-| Quadro | Droga e dose |
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Metronidazol | 500 mg VO 12/12 h por 7 dias | Vaginose (inclusive gestante); tricomoníase | Sem álcool; vaginose não trata parceria |
+| Metronidazol dose única | 2 g VO | Tricomoníase (inclusive gestante) | **Tratar a parceria** com o mesmo esquema |
+| Metronidazol gel vaginal 100 mg/g | 1 aplicador à noite por 5 dias | Vaginose, via tópica | 2ª opção geral: clindamicina 300 mg 12/12 h por 7 dias |
+| Miconazol creme 2% (ou outro imidazólico) | 1 aplicador à noite por 7 dias | Candidíase (1ª opção) | **Gestante e lactante: só via vaginal**; nistatina 100.000 UI por 14 dias como alternativa |
+| Fluconazol | 150 mg VO, dose única | Candidíase, 2ª opção | Complicada ou recorrente: dias 1, 4 e 7, depois semanal por 6 meses |
+
+Candidíase só exige tratar a parceria sintomática.
+
+### 4. Doença inflamatória pélvica
+> [!resumo] Dor pélvica: limiar baixo para tratar · rever em 3 dias
+
+- Diagnóstico: os 3 maiores (dor no hipogástrio, nos anexos e à mobilização do colo) + 1 menor, ou 1 critério elaborado (ver Diagnóstico). **Na dúvida, tratar.**
+- Teste de gravidez sempre.
+- **Internar:** abscesso tubo-ovariano, gravidez, sem resposta em 72 h, intolerância oral ou seguimento difícil, febre com estado geral grave e vômitos, emergência cirúrgica não excluída.
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Ceftriaxona + doxiciclina + metronidazol | 500 mg IM dose única + 100 mg 12/12 h por 14 dias + 500 mg 12/12 h por 14 dias | Ambulatorial | Rever em 3 dias |
+| Ceftriaxona + doxiciclina + metronidazol | 1 g EV/dia + 100 mg VO 12/12 h + 400 mg EV 12/12 h | Internada | EV até 24 h sem sintomas, depois VO até completar 14 dias; doxiciclina não em gestante |
+| Clindamicina + gentamicina | 900 mg EV 8/8 h + {peso:3-5:mg:0} 1×/dia | Internada, 2ª opção | Completar 14 dias |
+
+- **Parcerias dos últimos 2 meses:** ceftriaxona 500 mg IM + azitromicina 1 g.
+- **DIU:** não precisa retirar; se for retirar, só após duas doses do antibiótico.
+- Gestante: internar e tratar EV; sem doxiciclina e sem quinolona.
+
+### 5. Úlcera genital
+> [!resumo] Na dúvida, tratar como IST · vesícula é herpes · rever em 14 dias
+
+A clínica acerta pouco o agente. Sem laboratório:
+
+| Situação | O que fazer |
 |---|---|
-| Candidíase | Clotrimazol creme 1–2% intravaginal por 3–7 noites · alternativa: fluconazol 150 mg VO dose única |
-| Vaginose bacteriana | Metronidazol 500 mg 12/12 h por 7 dias |
-| Tricomoníase | Metronidazol 500 mg 12/12 h por 7 dias, ou 2 g dose única |
+| Vesículas ativas | Tratar herpes |
+| Sem vesícula, até 4 semanas | Tratar sífilis e cancroide |
+| Sem vesícula, mais de 4 semanas | Tratar sífilis e cancroide, investigar LGV e donovanose e biopsiar |
+| Persiste após 14 dias | Encaminhar |
 
-## Doença inflamatória pélvica (DIP)
+Sífilis: dose em [Sífilis](#tema-sifilis).
 
-Dor à mobilização do colo, anexial ou hipogástrica em mulher sexualmente ativa — **o limiar para tratar é baixo**, a sequela é infertilidade. Internar se gravidez, abscesso, sepse, falha oral ou dúvida cirúrgica.
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Aciclovir | 400 mg VO 8/8 h por 7–10 dias | Herpes, primeiro episódio (inclusive gestante) | Começar cedo; estender se não cicatrizar |
+| Aciclovir | 400 mg VO 8/8 h ou 800 mg 12/12 h por 5 dias | Recidiva | Iniciar no pródromo |
+| Aciclovir | 400 mg VO 12/12 h por até 6 meses (até 2 anos) | Supressão, mais de 6 episódios/ano | Avaliar função renal e hepática; na gestação, 400 mg 8/8 h a partir de 36 semanas |
+| Aciclovir EV | {peso:5-10:mg:0} 8/8 h por 5–7 dias | Lesão extensa no imunossuprimido | Até resolução clínica |
+| Azitromicina | 1 g VO, dose única | Cancroide | Tratar parceria mesmo sem sintomas; alternativa: ceftriaxona 250 mg IM |
+| Doxiciclina | 100 mg VO 12/12 h por 21 dias | LGV | Gestante: azitromicina 1 g por semana, 21 dias; parceria sem sintomas: azitromicina 1 g única |
+| Azitromicina semanal | 1 g VO 1×/semana, no mínimo 3 semanas | Donovanose, até cicatrizar | Alternativa: doxiciclina 100 mg 12/12 h ≥ 21 dias; não exige tratar parceria |
 
-| Droga e dose |
-|---|
-| Ceftriaxona 500 mg IM + doxiciclina 100 mg 12/12 h por 14 dias + metronidazol 500 mg 12/12 h por 14 dias |
+Gestante com lesão herpética ativa no parto: cesariana. Bubão flutuante: aspirar, **não incisar**.
 
-## Úlcera genital
+### 6. Verruga anogenital (HPV)
+> [!resumo] Diagnóstico clínico · destruir a lesão · recidiva é comum
 
-**Sífilis:** única, indolor, fundo limpo, base endurecida · **herpes:** vesículas agrupadas, dolorosas, recorrentes · **cancro mole:** múltiplas, dolorosas, fundo sujo, adenite que fistuliza · **LGV:** úlcera fugaz + adenopatia volumosa · **donovanose:** crônica, vegetante, indolor. Sem laboratório imediato: benzatina + azitromicina 1 g; associar aciclovir se houver vesícula.
+- Biópsia se dúvida, lesão atípica, sem resposta ou imunodeficiência. Mulher: conferir o preventivo.
+- Encaminhar: gestante, criança, imunossuprimido, lesão volumosa ou doença disseminada.
 
-| Quadro | Conduta |
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Ácido tricloroacético 80–90% | Aplicação semanal no serviço | Ambulatorial; pode na gestação | Poupar pele sã |
+| Imiquimode 50 mg/g | 3×/semana em dias alternados, lavar após 6–10 h, até 16 semanas | Domiciliar | Não usar em mucosa interna nem na gestação |
+| Podofilotoxina | 2×/dia por 3 dias, 4 dias sem; até 4 ciclos | Domiciliar | Irritação local; lavar a pele sã atingida |
+| Podofilina 10–25% | Semanal, máx. 0,5 mL e 10 cm² por sessão | Ambulatorial | **Contraindicada na gestação** (toxicidade sistêmica) |
+
+- Também: crioterapia (pode na gestação), eletrocauterização ou exérese.
+- Trocar de método se não melhorar em 3 sessões ou não sumir em 6. Examinar parcerias.
+
+### 7. Dor testicular — epididimite
+> [!resumo] Excluir torção · cobrir gonococo e clamídia · ver enterobactéria
+
+> [!aviso] Dor **súbita e intensa** ou dúvida: torção até prova em contrário — urologista na hora. Ultrassom normal não exclui epididimite, e torção parcial pode confundir.
+
+Esquemas do CDC (o PCDT não traz epididimite):
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Ceftriaxona + doxiciclina | 500 mg IM única (1 g se ≥ 150 kg) + 100 mg 12/12 h por 10 dias | Provável gonococo ou clamídia | Tratar parcerias |
+| Ceftriaxona + levofloxacino | 500 mg IM única + 500 mg 1×/dia por 10 dias | Homem com sexo anal insertivo | Cobre enterobactérias |
+| Levofloxacino | 500 mg 1×/dia por 10 dias | Só enterobactéria provável | Gonorreia afastada pela coloração |
+
+### 8. Violência sexual
+> [!resumo] Urgência · PEP HIV · IST · hepatite B · gravidez · notificar
+
+- Atender sem exigir boletim de ocorrência. **Notificar em até 24 h**; criança, adolescente e idoso: acionar o órgão de proteção.
+- Colher sífilis, HIV, hepatites B e C, clamídia e gonorreia; marcar retorno.
+- **PEP HIV em até 72 h**, por 28 dias: ver [Acidente perfurocortante e PEP](#tema-acidente-perfurocortante).
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Penicilina benzatina | 2,4 milhões UI IM (1,2 em cada glúteo) | Sífilis | Mesmo com teste não reagente; gestante também |
+| Ceftriaxona | 500 mg IM | Gonorreia | Junto com azitromicina |
+| Azitromicina | 1 g VO | Gonorreia e clamídia | Dose única |
+| Metronidazol | 2 g VO | Tricomoníase | **Adiar** se houver PEP ou contracepção de emergência, ou intolerância; não no 1º trimestre |
+| Levonorgestrel | 1,5 mg VO, dose única | Contracepção de emergência | Até 5 dias; quanto antes, melhor |
+| Imunoglobulina anti-hepatite B | {peso:0.06:mL:1:5} IM | Suscetível com agressor HBsAg+ ou de alto risco | Preferir nas primeiras 24 h, até 14 dias; nos CRIE |
+
+Suscetível ou vacinação incompleta: vacinar contra hepatite B (em outro local se houver imunoglobulina).
+
+Abaixo de 45 kg as doses mudam: consultar o PCDT.
+
+## Definição
+
+IST sintomáticas se agrupam em síndromes — corrimento (uretral ou vaginal), úlcera anogenital e verruga —, o que permite tratar pelos agentes prováveis. Vaginose bacteriana e candidíase causam corrimento mas não são consideradas IST.
+
+## Fisiopatologia
+
+- DIP: ascensão de microrganismos do trato genital inferior a endométrio, tubas e anexos; gonococo, clamídia e germes da vaginose, com infecção polimicrobiana.
+- Vaginose: perda de lactobacilos, pH alto e crescimento de anaeróbios.
+- Herpes: o vírus fica latente no gânglio sensitivo e reativa.
+
+## Quadro clínico
+
+| Situação | O que sugere |
 |---|---|
-| Sífilis | Ver [Sífilis](#tema-sifilis) |
-| Herpes genital — primeiro episódio | Aciclovir 400 mg VO 8/8 h por 7–10 dias · recorrência: 5 dias · supressão se ≥ 6 episódios/ano: 400 mg 12/12 h |
-| Condiloma acuminado (HPV) | Ácido tricloroacético 80–90% em consultório, semanal · crioterapia · imiquimode domiciliar. Não trata o vírus, trata a lesão |
-| Cancro mole | Azitromicina 1 g VO dose única ou ceftriaxona 500 mg IM |
-| LGV | Doxiciclina 100 mg 12/12 h por 21 dias |
-| Donovanose | Doxiciclina ou azitromicina por no mínimo 21 dias, até epitelização completa |
+| Gonorreia | Corrimento purulento, incubação de 2–5 dias; na mulher, muitas vezes assintomática |
+| Clamídia | Corrimento mucoide e discreto, disúria leve; incubação de 14–21 dias |
+| Vaginose | Corrimento perolado e bolhoso, odor fétido |
+| Candidíase | Prurido, ardor, placas grumosas brancas, sem odor |
+| Tricomoníase | Corrimento amarelo-esverdeado bolhoso, colo em framboesa |
+| Sífilis primária | Úlcera em geral única, indolor, base endurecida e fundo limpo |
+| Herpes | Vesículas agrupadas dolorosas que viram pequenas úlceras; recorre |
+| Cancroide | Úlceras múltiplas, dolorosas, fundo sujo; bubão que fistuliza por um orifício |
+| LGV | Lesão inicial fugaz e adenopatia inguinal; fístulas em vários orifícios; proctite |
+| Donovanose | Úlcera crônica, vermelho-viva, que sangra fácil, sem adenite |
 
-## Epididimite
+## Diagnóstico
 
-Dor e edema testicular de instalação subaguda — **excluir torção**, que é súbita e cirúrgica. Ceftriaxona + doxiciclina 10 dias; se prática anal, cobrir enterobactérias.
+- Clamídia e gonococo: biologia molecular (escolha). Gram de secreção uretral serve no homem; no colo detecta só 40–60%.
+- Vaginose (Amsel, 3 de 4): corrimento homogêneo, pH > 4,5, *clue cells*, teste das aminas positivo.
+- Úlcera: campo escuro (*T. pallidum*), Gram (*H. ducreyi*); herpes, LGV e donovanose por clínica e exclusão.
+- DIP, critérios menores: temperatura axilar > 37,5 °C, secreção anormal, massa pélvica, leucócitos na endocérvice, leucocitose, PCR ou VHS altos, gonococo, clamídia ou micoplasma no colo.
+- DIP, critérios elaborados: endometrite na histologia, abscesso tubo-ovariano ou de fundo de saco na imagem, laparoscopia compatível.
 
-## Violência sexual
+## Diagnóstico diferencial
 
-Profilaxia combinada:
+- Uretrite persistente: ITU, prostatite, estenose, trauma, irritação química.
+- Úlcera genital: aftas, trauma, erupção fixa por droga, dermatoses bolhosas, carcinoma.
+- DIP: gravidez ectópica, apendicite, ITU, cálculo ureteral, torção ou rotura de cisto, endometriose, diverticulite.
 
-- **Sífilis:** penicilina benzatina ([dose em Sífilis](#tema-sifilis))
-- **Tricomoníase:** metronidazol 2 g
-- **Gonorreia:** ceftriaxona 500 mg
-- **Clamídia:** azitromicina 1 g
-- **HIV:** PEP — ver [Acidente perfurocortante e PEP](#tema-acidente-perfurocortante)
-- **Contracepção de emergência:** levonorgestrel 1,5 mg
-- **Hepatite B, se sem vacinação:** imunoglobulina 12–50 U/kg IM + esquema vacinal
+## Complicações e prognóstico
+
+- Cervicite não tratada: DIP, gravidez ectópica, infertilidade, dor pélvica crônica.
+- Uretrite: orquiepididimite, prostatite, estenose.
+- Vaginose e tricomoníase na gestação: rotura prematura de membranas; vaginose também prematuridade.
+- Úlcera genital aumenta o risco de adquirir e transmitir HIV.
+
+## Em outras condutas
+
+- [Sífilis](#tema-sifilis)
+- [HIV](#tema-hiv)
+- [Acidente perfurocortante e PEP](#tema-acidente-perfurocortante)

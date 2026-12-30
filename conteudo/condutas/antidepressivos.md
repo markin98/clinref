@@ -2,108 +2,124 @@
 titulo: Antidepressivos
 area: psiq
 ordem: 1
-tags: escolha por perfil
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · fda-desvenlafaxina · fda-trazodona · fda-amitriptilina · fda-imipramina
-status: migrado
-atualizado: 2026-12-07
+tags: escolha por perfil · troca · desmame · descontinuação · washout · ISRS · IRSN · tricíclico · IMAO
+fontes: canmat-depressao-2023, nice-depressao, keks-2016, canmat-bipolar-2018, jalal-2023, sansone-2014, fda-sertralina, fda-escitalopram, cima-escitalopram, fda-citalopram, fda-fluoxetina, fda-paroxetina, fda-fluvoxamina, fda-venlafaxina, fda-desvenlafaxina, fda-duloxetina, fda-mirtazapina, fda-bupropiona, fda-trazodona, cuomo-2026, fda-vortioxetina, cima-agomelatina, cima-amitriptilina, fda-nortriptilina, cima-clomipramina, fda-imipramina, fda-tranilcipromina, cima-moclobemida
+status: revisado
+atualizado: 2026-12-30
 ---
 
-> [!nota] **A escolha não é por potência, é por perfil.** Todos os antidepressivos têm eficácia média semelhante na depressão maior. O que decide é qual sintoma-alvo acompanha o quadro (dor, insônia, baixo peso, fadiga), qual efeito colateral o paciente tolera a longo prazo e quais comorbidades e interações existem.
+Use para escolher, trocar ou retirar antidepressivo. **Escolha por perfil**: a diferença de eficácia entre eles é pequena; pesam sintoma dominante, efeito adverso, comorbidade e interação. Doses nas fichas.
 
-## ISRS — inibidores seletivos da recaptação de serotonina
+## Escolha pelo sintoma dominante
 
-Mecanismo: bloqueio do transportador de serotonina (SERT). **Primeira linha** em depressão, TAG, pânico, TEPT, fobia social e TOC (em dose alta).
+| Situação | Pensar em |
+|---|---|
+| Insônia, perda de apetite ou de peso | [Mirtazapina](#farmaco-mirtazapina) (dá sono, apetite e peso) |
+| Dor crônica | [Duloxetina](#farmaco-duloxetina) ou outro IRSN; [amitriptilina](#farmaco-amitriptilina) |
+| Fadiga, falta de energia | IRSN |
+| Queixa cognitiva | [Vortioxetina](#farmaco-vortioxetina), [bupropiona](#farmaco-bupropiona) ou IRSN |
+| Disfunção sexual limitante | Bupropiona, mirtazapina, vortioxetina, [agomelatina](#farmaco-agomelatina) ou [desvenlafaxina](#farmaco-desvenlafaxina) |
+| Tabagismo | Bupropiona |
+| Polifarmácia | [Sertralina](#farmaco-sertralina) ou [escitalopram](#farmaco-escitalopram); fluoxetina, paroxetina e fluvoxamina interagem muito |
+| QT longo ou risco | **Não usar citalopram nem escitalopram se QT longo**; olhar o QT também em trazodona e tricíclicos |
+| Gestação e lactação | Ver [gestação e lactação](#tema-gestacao-lactacao) |
+| TOC | ISRS; [clomipramina](#farmaco-clomipramina) se não responder |
 
-| Fármaco | Faixa | Quando é a melhor escolha | Cuidados |
-|---|---|---|---|
-| **Sertralina** | 50–200mg/dia | Perfil mais limpo e escolha padrão na dúvida. **Gestação, lactação, idoso, cardiopata, polifarmácia** | Diarreia inicial; leve ação dopaminérgica em dose alta |
-| **Escitalopram** | 10–20mg/dia | Melhor tolerabilidade da classe; resposta rápida em **ansiedade** | **QTc** acima de 20mg; máx 10mg no idoso |
-| **Fluoxetina** | 20–80mg/dia | Má adesão (meia-vida longa faz autodesmame); paciente **apático ou lentificado**; adolescente | Ativadora — dar pela manhã; inibe CYP2D6; interage por semanas após suspensa |
-| **Paroxetina** | 20–50mg/dia | Nicho estreito — ansiedade com insônia marcada | Pior da classe em descontinuação, anticolinérgicos, peso e disfunção sexual. **Evitar em gestante e idoso** |
-| **Citalopram** | 20–40mg/dia | Alternativa ao escitalopram | Máx 40mg; **20mg se >60 anos** — alerta formal de QTc |
-| **Fluvoxamina** | 50–300mg/dia | Nicho em **TOC** | Inibidor potente do CYP1A2 — eleva muito clozapina e teofilina |
+## ISRS
 
-> [!nota] **No TOC a dose é outra.** Todos os ISRS exigem doses mais altas e espera maior (10–12 semanas). Subdosar e trocar cedo é o erro clássico.
+Primeira linha em depressão e nos transtornos de ansiedade e TOC (a indicação de bula varia: ver a ficha).
 
-## IRSN — duais (inibidores de serotonina e noradrenalina)
+| Fármaco | Quando lembrar | Cuidados |
+|---|---|---|
+| [Sertralina](#farmaco-sertralina) | Escolha comum na dúvida | Diarreia, náusea |
+| [Escitalopram](#farmaco-escitalopram) | Poucas interações | **QT**, dose-dependente |
+| [Fluoxetina](#farmaco-fluoxetina) | Meia-vida longa: quase não dá descontinuação | Inibe CYP2D6; interage por semanas depois de parar |
+| [Paroxetina](#farmaco-paroxetina) | Só com motivo claro | **Muita descontinuação**; inibe forte o CYP2D6; evitar no 1º trimestre |
+| [Citalopram](#farmaco-citalopram) | Alternativa ao escitalopram | **QT**: teto de dose menor acima de 60 anos (ficha) |
+| [Fluvoxamina](#farmaco-fluvoxamina) | TOC | Inibidor forte do CYP1A2: sobe clozapina e teofilina; contraindicada com tizanidina |
 
-Mecanismo: bloqueio de SERT e NET. O componente noradrenérgico é o que trata **dor** e sustenta a resposta em quadros refratários.
+## IRSN
 
-| Fármaco | Faixa | Quando é a melhor escolha | Cuidados |
-|---|---|---|---|
-| **Venlafaxina** | 75–225mg/dia | Depressão refratária, TAG, dor neuropática. Ação noradrenérgica só **a partir de 150mg** — abaixo disso comporta-se como ISRS | **Eleva PA** em dose alta — medir a cada consulta. Descontinuação difícil |
-| **Desvenlafaxina** | 50mg/dia | Metabólito ativo da venlafaxina; menos interação e sem necessidade de titulação | Mesmo cuidado com PA |
-| **Duloxetina** | 30–120mg/dia | **Depressão com dor crônica**, fibromialgia, neuropatia diabética — dual desde doses baixas | Náusea inicial; evitar em hepatopatia e etilismo ativo |
+Serotonina e noradrenalina. Na venlafaxina e na duloxetina, o efeito noradrenérgico cresce com a dose.
 
-## Atípicos — mecanismos distintos, um a um
+| Fármaco | Quando lembrar | Cuidados |
+|---|---|---|
+| [Venlafaxina](#farmaco-venlafaxina) | Depressão e ansiedade | **Sobe a PA** conforme a dose; muita descontinuação |
+| [Desvenlafaxina](#farmaco-desvenlafaxina) | Dose inicial já é a terapêutica | Sobe a PA |
+| [Duloxetina](#farmaco-duloxetina) | **Depressão com dor**, neuropatia diabética, fibromialgia | **Evitar em hepatopatia e uso pesado de álcool** |
 
-| Fármaco | Subclasse e mecanismo | Faixa | Melhor escolha quando |
-|---|---|---|---|
-| **Mirtazapina** | **NaSSA** — antagonista α₂ + 5HT2/5HT3, agonista H1 | 15–45mg à noite | **Insônia + baixo peso + náusea**. Sem disfunção sexual. Sedação e apetite são **maiores em doses baixas** |
-| **Bupropiona** | **IRDN** — inibe recaptação de dopamina e noradrenalina; sem ação serotoninérgica | 150–300mg/dia (XR) | **Fadiga, apatia, disfunção sexual** e tabagismo. **Contraindicada** em risco convulsivo, abstinência alcoólica e transtorno alimentar |
-| **Trazodona** | **SARI** — antagonista 5HT2A com inibição fraca de recaptação; forte bloqueio H1 e α₁ | 50–100mg (sono) · 300–400mg (antidepressiva; internado até 600) | **Insônia**, como alternativa ao benzodiazepínico — uso principal hoje. Hipotensão postural; **priapismo** é urgência |
-| **Vortioxetina** | **Multimodal** — inibe SERT e modula vários receptores 5HT | 5–20mg/dia | Queixa **cognitiva** proeminente na depressão; baixa disfunção sexual |
-| **Agomelatina** | **Melatoninérgico** — agonista MT1/MT2 + antagonista 5HT2C | 25–50mg à noite | Depressão com **ritmo circadiano desorganizado**; sem disfunção sexual nem ganho de peso. **Monitorar transaminases** |
+## Outros mecanismos
 
-> [!nota] Bupropiona e mirtazapina não são serotoninérgicas puras — por isso são as duas mais usadas **em associação** a um ISRS quando falta resposta parcial, e as escolhas quando a disfunção sexual é o fator limitante.
+| Fármaco | Quando lembrar | Cuidados |
+|---|---|---|
+| [Mirtazapina](#farmaco-mirtazapina) | Insônia, inapetência; sem efeito sexual | Sonolência, ganho de peso; agranulocitose (rara) |
+| [Bupropiona](#farmaco-bupropiona) | Tabagismo, disfunção sexual | **Contraindicada em epilepsia, bulimia ou anorexia e retirada brusca de álcool ou benzodiazepínico** |
+| [Trazodona](#farmaco-trazodona) | Insônia (fora da bula, dose baixa) | Sonolência, hipotensão ortostática, QT; **priapismo é emergência** |
+| [Vortioxetina](#farmaco-vortioxetina) | Cognição, função sexual | Metade da dose com inibidor forte do CYP2D6 |
+| [Agomelatina](#farmaco-agomelatina) | Sono; sem disfunção sexual nos estudos | **TGO/TGP antes e durante**; contraindicada na insuficiência hepática e com fluvoxamina ou ciprofloxacino |
 
-## Tricíclicos (ADT)
+## Tricíclicos
 
-Mecanismo dual (SERT + NET) somado a bloqueio H1, muscarínico e α₁ — daí todo o perfil de efeitos adversos. **Nicho atual é a dor**, em dose baixa, e o TOC refratário.
+Segunda escolha: depressão resistente, dor (amitriptilina) e TOC (clomipramina).
 
-| Fármaco | Faixa | Melhor escolha quando | Cuidados |
-|---|---|---|---|
-| **Amitriptilina** | Dor 25–75mg à noite · depressão 75–150mg/dia | Dor neuropática, enxaqueca, insônia — em **dose baixa** | A mais anticolinérgica e sedativa da classe; ganho de peso |
-| **Nortriptilina** | 25–150mg/dia | Quando se quer tricíclico com **menos anticolinérgico e menos hipotensão** — preferida no idoso, se for inevitável usar ADT | Permite dosagem sérica |
-| **Clomipramina** | 75–250mg/dia | **TOC refratário** — o tricíclico mais serotoninérgico | Anticolinérgico proeminente, convulsão em dose alta, disfunção sexual |
-| **Imipramina** | 75–200mg/dia | Pânico, enurese | Ansiedade paradoxal inicial — começar baixo |
+| Fármaco | Quando lembrar | Cuidados |
+|---|---|---|
+| [Amitriptilina](#farmaco-amitriptilina) | Dor neuropática, profilaxia de enxaqueca | Sedação, anticolinérgico |
+| [Nortriptilina](#farmaco-nortriptilina) | Depressão, com dosagem de nível sérico | Arritmia e confusão no idoso |
+| [Clomipramina](#farmaco-clomipramina) | TOC | Convulsão conforme a dose |
+| [Imipramina](#farmaco-imipramina) | Pânico, dor crônica, enurese | Nível sobe com inibidor do CYP2D6 |
 
-> [!aviso] **O limitante da classe é a overdose.** Tricíclico é cardiotóxico em superdosagem — QRS alargado por bloqueio de canal de sódio. Evitar em paciente com risco suicida, e nunca fornecer receita de grande quantidade. Evitar no idoso pelo perfil anticolinérgico (confusão, retenção urinária, queda).
+> [!aviso] **Superdose é cardiotóxica e pode matar.** Com risco suicida, evitar e, se usar, dar pouco comprimido por vez. Não usar no pós-IAM recente.
 
 ## IMAO
 
-Inibidores da monoaminoxidase — tranilcipromina e fenelzina (irreversíveis), moclobemida (reversível, RIMA). Uso restrito a depressão refratária e atípica, em serviço especializado.
+[Tranilcipromina](#farmaco-tranilcipromina) (irreversível) e [moclobemida](#farmaco-moclobemida) (reversível). Tranilcipromina é para quem não respondeu a outros.
 
-- **Dieta pobre em tiramina** obrigatória com os irreversíveis — queijos curados, embutidos, fermentados: risco de crise hipertensiva
-- **Intervalo obrigatório em qualquer troca:** 14 dias ao entrar ou sair de um IMAO — e **5 semanas ao sair da fluoxetina**
-- Combinação com serotoninérgico, tramadol, linezolida ou triptano: síndrome serotoninérgica grave
+- **Dieta sem tiramina** com a tranilcipromina, até 2 semanas depois de parar (lista na ficha): risco de crise hipertensiva
+- **Não associar** com serotoninérgicos (ISRS, IRSN, tricíclicos, triptanos, meperidina, linezolida): [síndrome serotoninérgica](#tema-emergencias-neuropsiquiatricas)
+- Intervalos de troca abaixo, em "Trocar"
 
-## Escolha rápida pelo sintoma dominante
+## Começar e acompanhar
 
-| Situação | 1ª escolha | Classe |
-|---|---|---|
-| Insônia e perda de peso | Mirtazapina | Atípico (NaSSA) |
-| Dor crônica, enxaqueca, fibromialgia | Duloxetina ou venlafaxina; ADT em dose baixa | IRSN ou tricíclico |
-| Fadiga, apatia, hipersonia | Bupropiona ou fluoxetina | IRDN ou ISRS ativador |
-| Disfunção sexual limitante | Bupropiona, mirtazapina, vortioxetina, agomelatina | Atípicos |
-| Tabagismo concomitante | Bupropiona | IRDN |
-| Idoso, polifarmácia, cardiopata | Sertralina ou escitalopram | ISRS |
-| Gestação e lactação | Sertralina — seção 11 | ISRS |
-| TOC | ISRS em dose alta; clomipramina se refratário | ISRS ou tricíclico |
-| Queixa cognitiva marcante | Vortioxetina | Atípico multimodal |
-| Ansiedade com insônia inicial | ISRS + trazodona à noite | ISRS + SARI |
+- **Antes: rastrear mania ou hipomania**, pessoal e familiar. No bipolar, **não usar antidepressivo sozinho**
+- **Menores de 25 anos:** vigiar ideação e comportamento suicida no início e a cada mudança de dose
+- Ansiedade e pânico: começar com dose menor (ficha)
+- Sem melhora inicial (menos de 20% na escala) em 2–4 semanas em dose adequada: conferir adesão e diagnóstico, otimizar a dose ou trocar
+- TOC: esperar 8–12 semanas, 4–6 delas na dose máxima tolerada
+- Depois da remissão, manter **6–12 meses**; com fatores de risco de recorrência (sintomas residuais, maus-tratos na infância, episódios graves ou repetidos), **2 anos ou mais**
 
-## Troca e desmame de antidepressivo
+## Trocar
 
-| De → Para | Método | Armadilha |
-|---|---|---|
-| ISRS → ISRS | **Direta** em dose baixa; cruzada rápida (3–7 dias) em dose alta | Sair da paroxetina exige cruzamento — descontinuação intensa |
-| ISRS → IRSN | Cruzada em 1–2 semanas | Medir PA ao subir a venlafaxina acima de 150mg |
-| ISRS/IRSN → mirtazapina ou bupropiona | Pode **sobrepor** — mecanismos distintos, sem somar serotonina | Bupropiona: confirmar ausência de risco convulsivo antes |
-| Fluoxetina → qualquer | Suspender e iniciar o próximo em dose baixa | Meia-vida longa mantém sobreposição real por semanas — vigiar síndrome serotoninérgica |
-| Qualquer → tricíclico | Cruzada lenta, começando o ADT em dose baixa | Fluoxetina e paroxetina inibem o CYP2D6 e **elevam o nível do tricíclico** → cardiotoxicidade |
-| Qualquer ↔ IMAO | **Intervalo obrigatório** de 14 dias (5 semanas saindo da fluoxetina) | Não existe cruzamento aqui — é a única troca com *washout* inegociável |
+Não vale para IMAO (tabela seguinte). O mais seguro para interação é retirar um e deixar 2–5 dias sem nada antes do outro (mais para a fluoxetina); a troca cruzada é com cautela, vigiando síndrome serotoninérgica e retirada.
 
-- **Desmame:** reduzir ~25% a cada 2–4 semanas; em uso >1 ano, 10% a cada 4 semanas
-- Síndrome de descontinuação — **FINISH**: sintomas gripais, Insônia, Náusea, desequilíbrio (*Imbalance*), distúrbios Sensoriais ("choques") e Hiperestimulação
-- Pior com **paroxetina e venlafaxina**; raro com fluoxetina, que se autodesmama
-- **Tricíclico exige retirada mais lenta** — rebote colinérgico (náusea, cólica, sudorese, insônia) além da descontinuação serotoninérgica
-- **Descontinuação × recaída:** a primeira começa em dias e melhora em horas com a dose de volta; a recaída leva semanas e não responde tão rápido
+| De → para | Como |
+|---|---|
+| ISRS → outro ISRS, IRSN ou mirtazapina | Reduzir o primeiro e começar o novo em dose baixa |
+| ISRS → fluoxetina | Retirar o primeiro, depois começar a fluoxetina |
+| Fluoxetina → ISRS, IRSN ou vortioxetina | Parar (reduzir se acima de 40 mg), **esperar 7 dias**, começar baixo |
+| Fluoxetina → tricíclico ou fluvoxamina | Parar, **esperar 14 dias**; a fluoxetina segue elevando o nível do tricíclico por semanas |
+| ISRS → tricíclico | Começar o tricíclico em dose baixa; fluoxetina, paroxetina e fluvoxamina sobem o nível dele |
+| Clomipramina → ISRS ou IRSN | **Retirar antes** de começar o novo |
 
-## Erros que aparecem toda semana
+| Com IMAO | Intervalo mínimo |
+|---|---|
+| IMAO irreversível → antidepressivo | **14 dias** |
+| ISRS, IRSN, mirtazapina, bupropiona ou tricíclico → IMAO | **14 dias** (clomipramina e imipramina: 21) |
+| Fluoxetina → IMAO | **5 semanas** |
+| Vortioxetina → IMAO | **21 dias** |
+| Desvenlafaxina → IMAO | 7 dias (bula) |
 
-- **Trocar antes de 4 semanas em dose adequada.** Resposta inicial em 3–4 semanas, plena em 6–8
-- **Antidepressivo isolado em bipolar** — risco de virada maníaca. Rastrear euforia prévia, irritabilidade e insônia sem cansaço antes de prescrever
-- **Começar em dose plena no paciente ansioso** — a piora inicial derruba a adesão. Metade da dose por 3–7 dias
-- Subdosar no TOC e concluir que "não funcionou"
-- Manter bupropiona em quem tem risco convulsivo, inclusive abstinência alcoólica em curso
+## Suspender
+
+- **Reduzir aos poucos**, em passos de uma proporção da dose anterior (ex.: 50%), mais espaçados no fim; só avançar quando os sintomas do passo estiverem toleráveis
+- Fluoxetina em geral não precisa de redução. Uso de menos de 4 semanas: retirar em até 2 semanas
+- **Maior risco de descontinuação: paroxetina e venlafaxina.** Baixo: fluoxetina, mirtazapina, bupropiona, vortioxetina, agomelatina. Os demais, intermediário
+- Sintomas (**FINISH**): gripais, Insônia, Náusea, desequilíbrio (*Imbalance*), Sensoriais ("choques"), Hiperexcitação
+- **Descontinuação × recaída:** a descontinuação começa em dias, tem sintomas físicos e melhora rápido ao voltar a dose
+- Sintomas fortes: voltar à dose anterior e descer mais devagar
+
+## Em outras condutas
+
+- [Estabilizadores de humor](#tema-estabilizadores-humor)
+- [Emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas)
+- [Gestação e lactação](#tema-gestacao-lactacao)

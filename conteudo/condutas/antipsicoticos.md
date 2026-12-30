@@ -2,73 +2,101 @@
 titulo: Antipsicóticos
 area: psiq
 ordem: 2
-tags: metabólico · EPS
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli · fda-olanzapina
-status: migrado
-atualizado: 2026-12-07
+tags: metabólico · EPS · prolactina · QT · troca · desmame · depot · clozapina
+fontes: nice-cg178, huhn-2019, pillinger-2020, keks-2019, horowitz-2021, fda-clozaril, fda-haloperidol-inj, fda-zyprexa, fda-risperdal, fda-abilify, fda-seroquel, fda-lurasidona, anvisa-neozine, fda-clorpromazina, fda-trifluoperazina, anvisa-clopixol-cp, fda-geodon, fda-saphris, fda-vraylar
+status: revisado
+atualizado: 2026-12-30
 ---
 
-> [!nota] **A escolha se faz por efeito colateral, não por eficácia.** Fora a clozapina na refratariedade, os antipsicóticos têm eficácia semelhante entre si. O que muda é o preço a pagar: ganho de peso e síndrome metabólica de um lado, sintomas extrapiramidais e prolactina do outro, sedação e QTc no meio.
+Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e interações estão na ficha de cada fármaco.**
 
-## Típicos (1ª geração) — separados por potência
+> [!nota] **Escolher principalmente pelo efeito adverso.** Os antipsicóticos diferem mais em efeitos adversos que em eficácia. A clozapina é a exceção clara; amissulprida, olanzapina e risperidona também superaram vários outros em sintomas totais.
 
-Antagonistas D2 puros. A **potência** define o perfil de efeitos: alta potência dá mais extrapiramidal e menos sedação; baixa potência faz o inverso.
+## Escolha pelo contexto
 
-| Fármaco | Subclasse | Faixa | Perfil |
-|---|---|---|---|
-| **Haloperidol** | Butirofenona — **alta potência** | VO 5–20mg/dia · IM 5mg · decanoato 1–4 amp/mês | Muito EPS; **pouca** sedação, hipotensão e efeito metabólico. **Não usar EV** — Torsades |
-| **Flufenazina** | Fenotiazina piperazínica — alta potência | Decanoato 12,5–50mg/mês | Alternativa depot; mesmo perfil extrapiramidal |
-| **Clorpromazina** | Fenotiazina alifática — **baixa potência** | 25–100mg 2–4×/dia | Muita **sedação, hipotensão ortostática e anticolinérgico**; menos EPS. Cautela em etilista e idoso |
-| **Levomepromazina** | Fenotiazina — baixa potência | 25–100mg/dia | A mais sedativa; usada quando o alvo é sedação |
-
-## Atípicos (2ª geração)
-
-Antagonismo D2 associado a bloqueio 5HT2A — menos extrapiramidal, mais custo metabólico.
-
-| Fármaco | Faixa | Melhor escolha quando | Preço a pagar |
-|---|---|---|---|
-| **Risperidona** | 1–6mg/dia | Sintomas positivos; **impulsividade e agressividade** (TEA; TPB e tiques são uso fora da bula) em dose baixa | A partir de **4mg**: EPS e a **maior hiperprolactinemia** entre os atípicos |
-| **Paliperidona** | 3–12mg/dia · depot mensal a semestral | Metabólito ativo da risperidona; **má adesão** — a melhor opção depot | Mesmo perfil de prolactina |
-| **Olanzapina** | 5–20mg/dia · IM 10mg | Mania e agitação aguda; paciente que **precisa ganhar peso** | **Risco metabólico alto.** Nunca IM junto de BZD parenteral |
-| **Quetiapina** | 25–800mg/dia | **Depressão bipolar** (300mg XR), sintomas negativos (sem indicação em bula). Dose sedativa (25–100mg) ≠ dose antipsicótica (400–800mg); **não usar dose baixa só para insônia** (risco metabólico sem benefício demonstrado) | Sedação intensa, hipotensão, peso, QTc |
-| **Ziprasidona** | 80–160mg/dia | Neutralidade metabólica | **QTc**; exige **tomar com refeição** — em jejum a absorção cai pela metade |
-| **Lurasidona** | 40–160mg/dia | Depressão bipolar com neutralidade metabólica | Acatisia; exige refeição de ≥350 kcal |
-| **Asenapina** | 5–10mg 2×/dia SL | **Sublingual** — útil na recusa da via oral | Hipoestesia oral; não engolir nem beber por 10min |
-| **Clozapina** | 12,5–25mg → 200–600mg/dia | **Esquizofrenia refratária** (≥2 falhas adequadas) e **redução de suicidalidade** — única com essa evidência | Agranulocitose (~1%), miocardite precoce, convulsão, sialorreia, **constipação com risco de íleo**, síndrome metabólica |
-
-> [!aviso] **A constipação da clozapina mata mais que a agranulocitose.** O íleo paralítico é a complicação fatal mais frequente e não há hemograma que o rastreie. Perguntar sobre evacuação em toda consulta e prescrever laxante profilático.
-
-## Agonistas parciais (3ª geração)
-
-Agonismo parcial D2 — estabilizam o tônus dopaminérgico em vez de bloqueá-lo. Isso muda a forma de introduzir a droga, e não só o perfil de efeitos.
-
-| Fármaco | Faixa | Melhor escolha quando | Preço a pagar |
-|---|---|---|---|
-| **Aripiprazol** | 10–30mg/dia · 2–5mg como adjuvante | **Síndrome metabólica ou risco cardiovascular**; hiperprolactinemia (reduz prolactina); potencialização em depressão refratária | **Acatisia** — principal causa de abandono |
-| **Cariprazina** | 1,5–6mg/dia | Sintomas negativos predominantes; depressão bipolar | Acatisia; meia-vida muito longa |
-
-## Escolha rápida pelo contexto
-
-| Situação | Escolha |
+| Situação | O que fazer |
 |---|---|
-| Agitação aguda | Haloperidol ± prometazina, ou olanzapina — seção 06 |
-| Diabetes, obesidade, dislipidemia | Aripiprazol, ziprasidona ou lurasidona |
-| Paciente desnutrido | Olanzapina — o ganho de peso vira aliado |
-| Insônia grave associada | Antipsicótico sedativo à noite (quetiapina, olanzapina) **em dose antipsicótica** — não acrescentar quetiapina baixa só para dormir |
-| Depressão bipolar | Quetiapina, lurasidona ou cariprazina |
-| Sintomas negativos | Aripiprazol ou cariprazina; evitar típico em dose alta |
-| Hiperprolactinemia sintomática | Trocar para aripiprazol |
-| Má adesão recorrente | Depot — paliperidona mensal, haloperidol decanoato |
-| Refratariedade (≥2 falhas) | Clozapina — não adiar |
-| Idoso com demência | **Evitar** — aumento de mortalidade. Se inevitável, menor dose e menor tempo |
+| Agitação aguda | [Agitação](#tema-agitacao) |
+| Antes de iniciar e no seguimento | [Monitorização](#tema-monitorizacao-interacoes) |
+| Peso, diabetes, dislipidemia | Preferir aripiprazol, lurasidona, ziprasidona ou cariprazina; **olanzapina e clozapina são as piores** |
+| Sintomas extrapiramidais | Clozapina, quetiapina, olanzapina em dose baixa ou aripiprazol |
+| Hiperprolactinemia | Aripiprazol, asenapina ou quetiapina |
+| Risco de QT longo | Lurasidona ou aripiprazol; evitar ziprasidona |
+| Depressão bipolar | [Quetiapina](#farmaco-quetiapina), [lurasidona](#farmaco-lurasidona) ou cariprazina |
+| Má adesão ou preferência do paciente | Injetável de ação prolongada |
+| Falha de 2 antipsicóticos em dose e tempo adequados | **Oferecer clozapina** (ao menos um dos dois sendo de 2ª geração) |
+| Idoso com demência | **Aumenta a mortalidade**; ver o alerta de cada ficha |
 
-## Troca e desmame de antipsicótico
+## 1ª geração (típicos)
 
-| Cenário | Método | Armadilha específica |
+| Fármaco | Perfil | Cuidados |
 |---|---|---|
-| Troca padrão | **Cruzada em 2–4 semanas**: subir o novo até dose eficaz antes de retirar o antigo | Trocar rápido em paciente instável é a principal causa de reinternação |
-| Saindo de olanzapina, quetiapina ou clozapina | Retirada **lenta** | **Sintomas de descontinuação** — as bulas de olanzapina citam sudorese, náusea e vômito (muito raros no Brasil); a explicação por rebote colinérgico e o quadro completo (cólica, insônia, agitação) vêm de consenso, não de bula. Costuma ser confundido com recaída e leva a reintroduzir sem necessidade |
-| Saindo de um sedativo → entrando em aripiprazol | Sobreposição mais longa, aripiprazol em dose baixa | Insônia e **acatisia** nas primeiras semanas; o agonista parcial pode dar **piora psicótica transitória** ao substituir um antagonista pleno |
-| **Retirada de clozapina** | Reduzir **25mg por semana**; nunca abruptamente | Suspensão abrupta causa **psicose de rebote grave** e quadro colinérgico. Exceção: agranulocitose e miocardite, onde se suspende na hora e se cobre com outro antipsicótico |
-| Oral → depot | Manter o oral até o depot atingir nível estável | Tempo até o platô varia por formulação — retirar o oral cedo demais causa recaída semanas depois |
-| Descontinuação definitiva | Reduzir ao longo de **meses**, com plano de recaída pactuado | **Discinesia de retirada** e psicose de supersensibilidade podem surgir na redução; não confundir com falha da decisão |
+| [Haloperidol](#farmaco-haloperidol) | Alta potência; há decanoato mensal | Muito extrapiramidal e prolactina, pouco metabólico. **EV não é aprovado nos EUA**: QT e torsades |
+| [Trifluoperazina](#farmaco-trifluoperazina) | Fenotiazina de alta potência | Extrapiramidal |
+| [Zuclopentixol](#farmaco-zuclopentixol) | Oral, Acuphase (2–3 dias) e depot | Extrapiramidal e sedação |
+| [Clorpromazina](#farmaco-clorpromazina) | Baixa potência, sedativa | Hipotensão postural, anticolinérgico, fotossensibilidade |
+| [Levomepromazina](#farmaco-levomepromazina) | Fenotiazina sedativa | Hipotensão: deitado 1 h após as primeiras doses |
+
+## 2ª geração (atípicos)
+
+| Fármaco | Pesa a favor | Preço a pagar |
+|---|---|---|
+| [Risperidona](#farmaco-risperidona) | Esquizofrenia, mania, irritabilidade no autismo | Prolactina alta; **acima de 6 mg/dia** mais extrapiramidal sem ganho |
+| [Paliperidona](#farmaco-paliperidona) | Depot mensal, trimestral ou semestral | Prolactina alta; soma com risperidona |
+| [Olanzapina](#farmaco-olanzapina) | Esquizofrenia e mania; tem IM | **Metabólico alto**; IM não associar a benzodiazepínico parenteral |
+| [Quetiapina](#farmaco-quetiapina) | Depressão e mania bipolar; pouco extrapiramidal | Sedação, hipotensão, peso, QT. Insônia não é indicação de bula |
+| [Lurasidona](#farmaco-lurasidona) | Metabólico baixo; depressão bipolar | Acatisia; **tomar com ≥ 350 kcal** |
+| [Clozapina](#farmaco-clozapina) | **Refratariedade** e comportamento suicida recorrente | Neutropenia, miocardite, convulsão, **hipomotilidade intestinal que pode matar**, metabólico |
+
+**Sem ficha no app** (dose de adulto na esquizofrenia, bula dos EUA):
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Ziprasidona | 20 mg 2×/dia, até 80 mg 2×/dia | Evitar ganho de peso | **Contraindicada com QT longo, IAM recente, IC descompensada ou outro fármaco que alonga o QT**; tomar com comida |
+| Asenapina (sublingual) | 5 mg 2×/dia, até 10 mg 2×/dia | Quando a via sublingual ajuda | Não engolir; 10 min sem comer nem beber; hipoestesia oral |
+| Cariprazina | 1,5–6 mg 1×/dia | Evitar ganho de peso; depressão bipolar (1,5–3 mg) | Acatisia; metabólito com meia-vida de 1–3 semanas |
+
+## 3ª geração (agonista parcial)
+
+| Fármaco | Pesa a favor | Preço a pagar |
+|---|---|---|
+| [Aripiprazol](#farmaco-aripiprazol) | Pouco peso e prolactina; há depot | Acatisia |
+
+A cariprazina (tabela acima) também é agonista parcial.
+
+> [!aviso] **Clozapina:** perguntar sobre evacuação em toda consulta, tratar constipação sem demora, considerar laxativo profilático no alto risco e evitar anticolinérgicos. Hemograma: regras na [ficha](#farmaco-clozapina).
+
+## Como prescrever
+
+- Começar na faixa baixa e subir aos poucos; um teste vale **4 a 6 semanas na dose ótima**.
+- **Não fazer dose de ataque** (doses altas, repetidas ou escaladas depressa) para o episódio psicótico.
+- Não combinar dois antipsicóticos de rotina; só por pouco tempo, como na troca.
+- "Se necessário": revisar toda semana e somar ao fixo para não passar da dose máxima.
+- Sem resposta: rever diagnóstico, adesão, dose, duração e uso de substâncias antes de trocar.
+
+## Troca
+
+| Método | Quando e cuidado |
+|---|---|
+| Cruzada (reduz um enquanto sobe o outro) | A mais usada |
+| Manter o atual, subir o novo e só depois retirar | Alto risco de recaída; mais efeitos somados e risco de nunca completar |
+| Direta (para um e começa o outro no dia seguinte) | Possível saindo de aripiprazol; **evitar saindo de clozapina** |
+| Depot para oral | Começar o oral na data da próxima injeção (clozapina: titular devagar) |
+| Oral para depot | Seguir a [ficha](#farmaco-paliperidona) do depot: alguns exigem manter o oral |
+
+- Não deixar intervalo sem antipsicótico entre um e outro.
+- Entrando em aripiprazol ou quetiapina, a bula manda **encurtar a sobreposição**; saindo para risperidona, retirar o anterior aos poucos.
+- Saindo de clorpromazina, clozapina, olanzapina ou quetiapina: **rebote colinérgico** (náusea, vômito, sudorese, cefaleia, insônia, inquietação). Não confundir com recaída.
+
+## Retirada
+
+- Primeiro episódio: considerar só com recuperação completa e ao menos 12 meses bem. Vários episódios: em geral manter.
+- **Reduzir devagar, ao longo de meses a anos.** Um estudo pequeno usou cortes de 25% da dose atual a cada 6 meses; observar 3–6 meses após cada passo.
+- Parada abrupta: psicose de rebote, discinesia de retirada e sintomas colinérgicos.
+- **Clozapina:** nunca parar de repente sem motivo; reduzir conforme a [ficha](#farmaco-clozapina). Neutropenia e miocardite exigem parar na hora.
+
+## Em outras condutas
+
+[→ Agitação aguda](#tema-agitacao)
+
+[→ Monitorização e interações](#tema-monitorizacao-interacoes)

@@ -2,60 +2,128 @@
 titulo: Gestação e lactação
 area: psiq
 ordem: 11
-tags: risco por classe
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli
-status: migrado
-atualizado: 2026-12-07
+tags: risco por classe · grávida · puérpera · amamentação · valproato · lítio · ISRS
+fontes: nice-cg192, mhra-valproato, fda-valproato, fda-carbamazepina, fda-litio, fda-lamictal, patorno-2017, molenaar-2018, kittel-schneider-2022, fda-sertralina, fda-escitalopram, fda-citalopram, fda-fluoxetina, fda-paroxetina, fda-venlafaxina, fda-duloxetina, fda-bupropiona, cima-bupropiona, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, fda-seroquel, anvisa-seroquel, fda-zyprexa, anvisa-zyprexa, fda-risperdal, anvisa-risperdal, fda-clozaril, anvisa-leponex, fda-diazepam, fda-lorazepam
+status: revisado
+atualizado: 2026-12-30
 ---
 
-> [!nota] **O erro mais comum é suspender tudo ao descobrir a gestação.** Transtorno psiquiátrico não tratado na gestação tem risco próprio — prematuridade, baixo peso, pior vínculo, uso de substâncias, suicídio (causa importante de morte materna). A decisão é sempre **risco do fármaco × risco da doença não tratada**, e não "na dúvida, suspender".
+Use diante de gestante, puérpera ou lactante que usa ou precisa começar um psicofármaco.
 
-## Princípios
+## Conduta
 
-- **Monoterapia sempre que possível**, na menor dose eficaz — melhor uma droga em dose plena que duas em dose baixa
-- Se a gestação for descoberta com o paciente estável, **em geral se mantém o esquema** — trocar expõe o feto a duas drogas e arrisca recaída. **Exceções: valproato e carbamazepina**, que devem ser reavaliados com urgência
-- Preferir droga com maior histórico de uso, e não a mais nova
-- **Volume plasmático sobe ~30% no 3º trimestre** — níveis séricos caem e a dose frequentemente precisa subir; reavaliar no pós-parto para evitar intoxicação
-- Ácido fólico em toda mulher em idade fértil em uso de anticonvulsivante
-- **Puerpério é o período de maior risco de recaída** no bipolar — planejar antes do parto
+### 1. Não suspender de reflexo
+
+> [!resumo] doença sem tratamento tem risco · parar pode não desfazer o dano
+
+- Pesar o risco do fármaco contra o da **doença não tratada**: recaída, internação, suicídio; na depressão, parto prematuro e baixo peso.
+- Parar ou trocar depois de confirmada a gestação **pode não remover o risco de malformação** (NICE).
+- Se for manter ou começar: o fármaco de menor risco, considerando a resposta prévia, em **monoterapia e na menor dose eficaz**; dose subterapêutica também expõe o feto e não trata (NICE).
+- **Exceções que não esperam: valproato e carbamazepina** (passo 2).
+
+### 2. Valproato e carbamazepina
+
+> [!resumo] valproato sai · carbamazepina: discutir parar · checar contracepção
+
+| Situação | O que fazer |
+|---|---|
+| Valproato para transtorno mental, já grávida | **Suspender** (NICE), com especialista, já |
+| Valproato para transtorno mental, planejando engravidar | Retirar gradualmente (NICE) |
+| Valproato para epilepsia | **Não parar por conta própria**: especialista com urgência (MHRA) |
+| Mulher que pode engravidar | Não começar valproato; só sem alternativa e com programa de prevenção de gravidez |
+| Carbamazepina para transtorno mental | Discutir a suspensão: malformação (inclusive espinha bífida) e interações |
+| Carbamazepina + anticoncepcional hormonal | **A contracepção pode falhar**: usar outro método ou reforço |
+
+- Valproato: malformações em cerca de 11% dos expostos (MHRA), sobretudo de tubo neural, com risco dependente da dose; QI menor, autismo e TDAH (bula).
+- Ácido fólico antes da concepção e no 1º trimestre em quem pode engravidar e usa valproato (bula); não se sabe se reduz o risco causado por ele.
+
+### 3. Acompanhar e ajustar
+
+> [!resumo] nível de lítio e lamotrigina · diabetes no antipsicótico
+
+| Em uso de | O que fazer |
+|---|---|
+| Lítio | Litemia a cada 4 semanas e **semanal a partir da 36ª**; ecocardiograma fetal entre 16 e 20 semanas se houve exposição no 1º trimestre |
+| Lamotrigina | Nível antes, durante e depois da gestação: **cai na gravidez e volta a subir depois do parto** |
+| Lamotrigina + anticoncepcional com estrogênio | O estrogênio baixa o nível: a dose de manutenção precisa de ajuste ao começar ou parar |
+| Antipsicótico | Vigiar ganho de peso e fazer teste de tolerância à glicose (diabetes gestacional) |
+
+### 4. Agitação e convulsão
+
+> [!resumo] antipsicótico ou BZD curto · convulsão: pensar em eclâmpsia
+
+- Tranquilização rápida: antipsicótico na menor dose eficaz (sintomas extrapiramidais no recém-nascido) ou benzodiazepínico de meia-vida curta (hipotonia neonatal); não isolar depois (NICE). Esquema: [agitação aguda](#tema-agitacao).
+- **Valproato está fora.**
+- Convulsão na gestação ou no puerpério: [pré-eclâmpsia e eclâmpsia](#tema-pre-eclampsia-eclampsia).
+
+### 5. Parto e puerpério
+
+> [!resumo] ajustar lítio no parto · vigiar o bebê · psicose puerperal
+
+| Situação | O que fazer |
+|---|---|
+| Lítio no parto | **Suspender no trabalho de parto e dosar 12 h após a última dose** (NICE); a bula dos EUA manda reduzir ou suspender 2–3 dias antes. Vigiar hidratação |
+| Lítio depois do parto | Religar na dose de antes da gestação, com litemia próxima (bula) |
+| Lamotrigina depois do parto | Se a dose subiu na gestação, **reduzir**, senão há toxicidade na mãe e no lactente |
+| Antidepressivo perto do parto | Avisar a maternidade: o bebê pode ter síndrome de adaptação neonatal (mais citadas: paroxetina e venlafaxina) |
+| Início súbito de sintomas psicóticos no puerpério | **Avaliação psiquiátrica em até 4 h** (NICE); atenção nas 2 primeiras semanas em quem tem doença mental grave ou história familiar de doença perinatal grave |
 
 ## Antidepressivos
 
 | Fármaco | Gestação | Lactação |
 |---|---|---|
-| **Sertralina** | **1ª escolha** — maior volume de dados, sem sinal consistente de malformação | **Preferida** — das mais baixas transferências para o leite |
-| Escitalopram / citalopram | Alternativa aceitável | Compatível |
-| Fluoxetina | Aceitável; muitos dados | Meia-vida longa — maior acúmulo no lactente que a sertralina |
-| **Paroxetina** | **Evitar** — sinal de malformação cardíaca no 1º trimestre | Baixa transferência, mas evitar iniciar |
-| Venlafaxina / duloxetina | Usar se houve resposta prévia; menos dados que os ISRS | Aceitável com monitorização do lactente |
-| Tricíclicos | Nortriptilina é a preferida da classe | Compatível |
-| Bupropiona | Reservar para indicação específica (tabagismo) | Relatos de convulsão no lactente — cautela |
+| [Sertralina](#farmaco-sertralina) | **Preferida** nas diretrizes | **Preferida**: níveis baixos no leite e no lactente |
+| [Citalopram](#farmaco-citalopram) / [escitalopram](#farmaco-escitalopram) | Alternativa; sem aumento de malformação maior (bula) | Vigiar sedação, mamada e peso |
+| [Fluoxetina](#farmaco-fluoxetina) | Sem aumento de malformação maior; sinal cardíaco sem causa provada (bula) | Evitar começar: meia-vida longa, acumula no lactente |
+| [Paroxetina](#farmaco-paroxetina) | **Evitar começar**: malformação cardiovascular no 1º trimestre | Aceita em várias diretrizes se já em uso; vigiar o lactente |
+| [Venlafaxina](#farmaco-venlafaxina) | Pré-eclâmpsia mais frequente com dose ≥ 75 mg/dia (bula) | Vigiar o lactente |
+| [Duloxetina](#farmaco-duloxetina) | Sem aumento relevante de malformação maior (bula) | Vigiar sedação, mamada e peso |
+| [Bupropiona](#farmaco-bupropiona) | No tabagismo, não usar (ficha europeia) | Há relatos de convulsão no lactente |
 
-> [!nota] Uso de ISRS no 3º trimestre associa-se à **síndrome de má adaptação neonatal** — irritabilidade, tremor, taquipneia e dificuldade alimentar, autolimitada em poucos dias. Isso **não é indicação de suspender** o antidepressivo antes do parto: a retirada aumenta a recaída materna sem benefício neonatal demonstrado. Avisar a equipe da maternidade basta.
+- Todo ISRS ou dual no mês antes do parto pode aumentar a hemorragia pós-parto (bulas).
 
-## Estabilizadores — a decisão mais difícil
+## Estabilizadores
 
-| Fármaco | Risco | Conduta |
+| Fármaco | Gestação | Lactação |
 |---|---|---|
-| **Valproato** | **O mais teratogênico da psiquiatria**: defeitos de tubo neural, malformações múltiplas (~9–11%), redução de QI e maior risco de autismo e TDAH | **Contraindicado.** Não prescrever a mulher em idade fértil sem contracepção eficaz e discussão registrada |
-| **Carbamazepina** | Espinha bífida, deficiência de vitamina K tardia; teratogenicidade próxima à do valproato | Evitar; se mantida, folato e vitamina K no fim da gestação |
-| **Lítio** | Malformação cardíaca — risco **bem menor do que se pensava**. Cardiopatia em ~2,4% dos expostos contra 1,15% dos não expostos; anomalia de Ebstein em torno de 0,6% contra 0,18%. O risco é **dose-dependente** e não apareceu com doses ≤600mg/dia | Pode ser mantido quando o benefício é claro (bipolar grave, boa resposta prévia, risco suicida). Menor dose eficaz, litemia frequente, **ecocardiograma fetal** e ultrassom morfológico. Hidratação no periparto; suspender 24–48h antes do parto |
-| **Lamotrigina** | Perfil favorável — **sem aumento consistente de malformação** | Preferida na prevenção de depressão bipolar. O **clearance sobe muito na gestação**: monitorar e ajustar, reduzindo rápido no pós-parto |
-| **Quetiapina** | Alternativa ao valproato em mulher em idade fértil (opinião de consenso; a bula não traz recomendação de preferência) | Entre os antipsicóticos, costuma ser a mais usada nesse cenário (consenso, não bula) |
+| [Lítio](#farmaco-litio) | Não oferecer, salvo se antipsicótico não funcionou (NICE) | **Não recomendado**: níveis altos no lactente |
+| [Lamotrigina](#farmaco-lamotrigina) | Registros não mostram mais malformação maior (bula) | Passa para o leite: vigiar exantema, apneia, sonolência e sucção |
+| [Valproato](#farmaco-valproato-divalproato) | **Não usar** | Não recomendado para transtorno mental |
+| [Carbamazepina](#farmaco-carbamazepina) | Não oferecer para transtorno mental | NICE desaconselha amamentar em uso |
 
-> [!aviso] **A conversa que precisa acontecer antes:** toda mulher em idade fértil que recebe valproato ou carbamazepina precisa de contracepção eficaz e de registro da discussão em prontuário. Lembrar que a **carbamazepina reduz a eficácia do anticoncepcional hormonal** por indução enzimática — a combinação "carbamazepina + pílula" é uma armadilha frequente.
+**Lítio e coração** (coorte de 663 expostos no 1º trimestre):
 
-## Antipsicóticos e benzodiazepínicos
+- Malformação cardíaca em 2,41% contra 1,15%; obstrução da via de saída do ventrículo direito (inclui Ebstein) em 0,60% contra 0,18%.
+- Risco **dependente da dose**: até 600 mg/dia, sem aumento significativo (RR 1,11; IC 0,46–2,64); acima de 900 mg/dia, RR 3,22.
 
-| Classe | Gestação | Lactação |
+**Grávida em uso de lítio e estável:** considerar retirada gradual em 4 semanas. Com alto risco de recaída: trocar por antipsicótico, religar no 2º trimestre ou manter (NICE).
+
+## Antipsicóticos
+
+| Fármaco | Gestação | Lactação |
 |---|---|---|
-| Haloperidol | Longa experiência de uso; opção em agitação aguda na gestante | Bula BR do comprimido e das gotas **contraindica**; bula EUA do injetável recomenda não amamentar. Se amamentar, decisão individual com monitorização do lactente |
-| Quetiapina / olanzapina | Base de dados ampla; olanzapina soma risco metabólico | Bulas BR mandam **não amamentar** (olanzapina; quetiapina contraindica na versão AstraZeneca e manda evitar na outra). Bula EUA manda pesar benefício e monitorar o lactente. A transferência da quetiapina é baixa na literatura de consenso |
-| Risperidona | Aceitável; hiperprolactinemia pode dificultar a concepção | Bula BR: **não deve amamentar**; bula EUA: pesar o benefício e monitorar sedação, ganho de peso e sintomas extrapiramidais do lactente |
-| Clozapina | Manter apenas se refratariedade justificar; risco de agranulocitose neonatal | **Evitar** (bula BR: não amamentar) |
-| Benzodiazepínicos | Cautela. Perto do parto: **hipotonia neonatal e abstinência no recém-nascido**. Uso pontual é diferente de uso contínuo | Preferir meia-vida curta e dose única; vigiar sedação e ganho de peso do lactente |
-| Lítio | Ver acima | Passagem significativa ao leite — se amamentar, monitorar o lactente e manter hidratação |
+| [Haloperidol](#farmaco-haloperidol) | Sem risco de malformação estabelecido (bula) | Bula BR do comprimido e das gotas **contraindica**; bula EUA do injetável recomenda não amamentar |
+| [Quetiapina](#farmaco-quetiapina) | Sem risco de malformação estabelecido (bula) | Bula EUA: menos de 1% da dose no leite; bulas BR contraindicam ou mandam evitar |
+| [Olanzapina](#farmaco-olanzapina) | Sem aumento de malformação maior (bula); atenção à glicemia | Bula BR: **não amamentar**; bula EUA: pesar e vigiar |
+| [Risperidona](#farmaco-risperidona) | Sem risco estabelecido na bula EUA; a BR cita pequeno aumento num estudo | Bula BR: **não amamentar**; bula EUA: pesar e vigiar |
+| [Clozapina](#farmaco-clozapina) | Só se o benefício superar claramente o risco | **Não amamentar** (NICE, bula BR) |
 
-> [!nota] **Agitação aguda na gestante:** haloperidol ± prometazina é o esquema de escolha. **Valproato está fora.** Preferir via oral, decúbito lateral esquerdo a partir do 2º trimestre e monitorização materna e fetal. Convulsão em gestante ≥20 semanas é eclâmpsia até prova em contrário.
+- Todos, no 3º trimestre: sintomas extrapiramidais ou de abstinência no recém-nascido.
+- Depot: não começar em quem planeja engravidar, está grávida ou pensa em amamentar, salvo boa resposta prévia e má adesão ao oral (NICE).
+- Onde as bulas brasileira e americana divergem sobre amamentar, a decisão é individual.
 
-> [!aviso] **Lactação e bula:** as bulas brasileiras de haloperidol (comprimido e gotas), risperidona, olanzapina, clozapina e quetiapina (AstraZeneca) não aceitam a amamentação; as americanas mandam pesar o benefício e monitorar o lactente. A linha da tabela segue esta divergência; detalhes em cada ficha de fármaco.
+## Benzodiazepínicos
+
+- Só para ansiedade grave e agitação, por pouco tempo; considerar retirada gradual em quem planeja engravidar, está grávida ou vai amamentar (NICE).
+- Fim da gestação: hipotonia, dificuldade para respirar e sugar, abstinência no recém-nascido (bula).
+- Lactação: [diazepam](#farmaco-diazepam) não é recomendado; com [lorazepam](#farmaco-lorazepam), vigiar sedação, mamada e peso.
+
+## Em outras condutas
+
+[→ Pré-eclâmpsia grave e eclâmpsia](#tema-pre-eclampsia-eclampsia)
+
+[→ Agitação aguda](#tema-agitacao)
+
+[→ Estabilizadores de humor](#tema-estabilizadores-humor)
+
+[→ Antidepressivos](#tema-antidepressivos)

@@ -2,30 +2,78 @@
 titulo: IVAS e faringoamigdalite
 area: infecto
 ordem: 2
-tags: IVAS amigdalite faringite dor de garganta Centor estreptococo penicilina benzatina amoxicilina azitromicina
-fontes: Diretrizes brasileiras e internacionais por sistema · protocolos institucionais de antibioticoterapia empírica
-status: migrado
-atualizado: 2026-12-08
+tags: IVAS amigdalite faringite dor de garganta Centor estreptococo penicilina benzatina amoxicilina cefalexina azitromicina alergia a penicilina escarlatina abscesso periamigdaliano
+fontes: cdc-faringite, nice-faringite, centor-2021, idsa-faringite-2025, bmj-corticoide-garganta, fda-ibuprofeno, fda-amoxicilina, sbc-valvopatias-2026
+status: revisado
+atualizado: 2026-12-30
 ---
 
-## Quando dar antibiótico (Centor)
+Use diante de dor de garganta aguda, para decidir se precisa de antibiótico.
 
-Considerar antibiótico se houver **≥ 3** de:
+## Conduta
 
-- exsudato amigdaliano;
-- adenopatia cervical anterior dolorosa;
-- febre;
-- ausência de tosse.
+### 1. Afastar o que é grave
 
-## Antibiótico — uma das opções
+> [!resumo] abscesso e sepse vão ao hospital · tosse e coriza falam por vírus
 
-| Droga | Dose |
+| Situação | O que fazer |
 |---|---|
-| Penicilina benzatina | 1,2 milhão UI IM, dose única |
-| Amoxicilina | 500 mg 8/8 h ou 875 mg 12/12 h por 10 dias |
-| Azitromicina | 500 mg 1×/dia por 5 dias |
+| Sepse, abscesso periamigdaliano, para ou retrofaríngeo, celulite cervical, síndrome de Lemierre | **Encaminhar ao hospital** |
+| Exantema em lixa | Pensar em escarlatina: tratar o estreptococo |
+| **Tosse, coriza, rouquidão, úlcera oral ou conjuntivite** | Viral: **sem teste e sem antibiótico** |
+| Sem sinal de vírus | Passo 2 |
 
-## Sintomáticos
+### 2. Decidir o antibiótico
 
-- [Prednisona](#farmaco-prednisona) 60 mg 1×/dia por 1–3 dias
-- ± Ibuprofeno 600 mg 8/8 h
+> [!resumo] escore de Centor · teste rápido ou cultura quando houver
+
+**Centor** (1 ponto cada): exsudato amigdaliano · adenopatia cervical anterior dolorosa · febre > 38 °C · ausência de tosse.
+
+A IDSA (2025) sugere usar um escore para escolher quem testar. O exame clínico sozinho não separa vírus de estreptococo.
+
+| Situação | O que fazer |
+|---|---|
+| Teste rápido ou cultura **positivos** | Tratar |
+| Teste rápido negativo | Adulto: não precisa de cultura. **Criança > 3 anos: confirmar com cultura** |
+| Sem teste disponível, Centor 0–2 | Sem antibiótico; voltar se piorar ou não melhorar em 1 semana |
+| Sem teste disponível, Centor 3–4 | Antibiótico imediato, ou receita para usar se não melhorar em 3–5 dias (NICE) |
+| Muito doente ou alto risco de complicação | Antibiótico imediato |
+
+### 3. Antibiótico — uma das opções
+
+> [!resumo] penicilina ou amoxicilina · na alergia, ver o tipo de reação
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **Penicilina G benzatina** | **1.200.000 UI IM, dose única** (> 27 kg) | Primeira escolha; garante a adesão | **Só IM.** Criança menor: faixa de peso em [febre reumática](#tema-febre-reumatica) |
+| **Amoxicilina** | 500 mg VO 12/12 h por 10 dias | Primeira escolha oral | **Evitar se suspeita de mononucleose** (exantema) |
+| Penicilina V | 500 mg VO 12/12 h por 10 dias | Primeira escolha oral | — |
+| Cefalexina | 500 mg VO 12/12 h por 10 dias | Alergia sem reação imediata | **Não usar se anafilaxia ou reação imediata à penicilina** |
+| Azitromicina | 500 mg no 1º dia, depois 250 mg/dia do 2º ao 5º | Alergia com reação imediata | Há resistência do estreptococo |
+| Clindamicina | 300 mg VO 8/8 h por 10 dias | Alergia com reação imediata | Há resistência |
+| Claritromicina | 250 mg VO 12/12 h por 10 dias | Alergia com reação imediata | Há resistência |
+
+- **Completar os 10 dias** (exceto benzatina e azitromicina). Iniciar até 9 dias dos sintomas ainda previne [febre reumática](#tema-febre-reumatica).
+- Volta à escola ou ao trabalho: sem febre e após 12–24 h de antibiótico.
+
+### 4. Sintomas, alta e retorno
+
+> [!resumo] analgésico e líquidos · corticoide não é rotina
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **Paracetamol** ou [dipirona](#farmaco-dipirona) | Ver ficha ou bula | Dor e febre | — |
+| Ibuprofeno | 400 mg VO a cada 4–6 h, se precisar (máx. 3,2 g/dia) | Dor e febre | Evitar em úlcera, doença renal, fim da gestação |
+| [Dexametasona](#farmaco-dexametasona) | 10 mg, dose única, VO ou IM | Só em dor intensa, decisão compartilhada | **Não é rotina** (recomendação fraca). Não vale para imunossuprimido, dor recorrente ou menor de 5 anos |
+
+- Líquidos e repouso relativo. A dor costuma durar até 1 semana; antibiótico encurta pouco.
+- **Voltar** se piorar rápido, se não melhorar em 1 semana, ou com dificuldade de engolir saliva, abrir a boca ou respirar.
+
+## Complicações e prognóstico
+
+- Supurativas: adenite cervical, abscesso periamigdaliano ou retrofaríngeo, mastoidite.
+- Não supurativas: [febre reumática](#tema-febre-reumatica) e glomerulonefrite pós-estreptocócica.
+
+## Em outras condutas
+
+[Febre reumática](#tema-febre-reumatica) | [Otite, sinusite, conjuntivite e herpes](#tema-orl-oftalmo-pele)

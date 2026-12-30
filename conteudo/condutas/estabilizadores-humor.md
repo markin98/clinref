@@ -2,74 +2,103 @@
 titulo: Estabilizadores de humor
 area: psiq
 ordem: 3
-tags: polaridade · litemia
-fontes: Guia de psiquiatria ClinRef v2.1 · Maudsley · Stahl · Cordioli
-status: migrado
-atualizado: 2026-12-07
+tags: polaridade · litemia · bipolar · lítio · valproato · lamotrigina · titulação · intoxicação por lítio
+fontes: canmat-bipolar-2018, nice-bipolar, fda-litio, fda-lamotrigina, fda-valproato, fda-carbamazepina, fda-olanzapina, fda-lurasidona
+status: revisado
+atualizado: 2026-12-30
 ---
 
-> [!nota] **A escolha se faz pela polaridade dominante** — qual polo domina o curso da doença e qual polo você precisa prevenir. Mania eufórica clássica e risco suicida puxam para lítio; mania mista, ciclagem rápida e irritabilidade puxam para valproato; predomínio depressivo puxa para lamotrigina ou quetiapina.
+Use para escolher, monitorar, titular ou retirar estabilizador no transtorno bipolar. **Escolha pela fase atual, pelo polo que mais se repete e pela resposta prévia.**
+
+## Escolha pela fase
+
+| Situação | Pensar em (1ª linha) |
+|---|---|
+| Mania aguda | Lítio, valproato ou antipsicótico (quetiapina, aripiprazol, risperidona); combinar se precisar de resposta rápida |
+| Mania eufórica clássica, poucos episódios, família que responde a lítio | Lítio |
+| Mania com sintomas depressivos (misto) | Antipsicótico atípico ou valproato |
+| Depressão do bipolar I | Quetiapina; lítio, lamotrigina ou lurasidona. **Antidepressivo sozinho: não** |
+| Manutenção | Lítio, quetiapina, valproato ou lamotrigina; aripiprazol |
+| Predomínio depressivo | Lamotrigina (pouco útil contra mania) |
+| Ciclagem rápida (4 ou mais episódios no ano) | Tirar antidepressivo e estimulante, tratar hipotireoidismo; muitas vezes precisa combinar |
+
+> [!aviso] **Valproato: evitar em mulher que pode engravidar** (malformação e perda de QI). O NICE pede que não se inicie abaixo de 55 anos, em qualquer sexo, sem dois especialistas concordarem. Ver [gestação e lactação](#tema-gestacao-lactacao).
 
 ## Lítio
 
-| Item | Detalhe |
+[Ficha](#farmaco-litio). Trata mania, previne recaídas e parece reduzir suicídio.
+
+| Item | O que fazer |
 |---|---|
-| Faixa e alvo | 300–1200mg/dia · litemia 0,6–1,2mEq/L (manutenção 0,6–0,8; mania aguda 0,8–1,2) |
-| Melhor escolha quando | **Padrão-ouro no bipolar I clássico.** Previne mania **e** depressão; **única medicação psiquiátrica com evidência sólida de redução de suicídio**; reduz mortalidade global |
-| Coleta | Litemia **12h após a última dose** |
-| Cuidados | Janela estreita; tremor fino é esperado, tremor grosseiro é alerta. Monitorar função renal, TSH e cálcio |
+| Antes de começar | Função renal, eletrólitos, tireoide, PA, outros remédios, β-hCG |
+| Coleta | **12 h após a última dose**, ~5 dias após cada ajuste (NICE: 1 semana) |
+| Alvo na mania aguda | 0,8–1,2 mEq/L |
+| Alvo na manutenção | 0,6–0,8 no primeiro uso; até 1,0 se recaiu ou tem sintomas residuais |
+| Idoso | Alvo menor (0,4–0,8 no agudo) |
+| Seguimento | Litemia a cada 3 meses no 1º ano, depois a cada 6 (3 se idoso, risco ou nível ≥ 0,8); rim, tireoide e cálcio |
+| Sobem o nível | **AINE, tiazídico, IECA/BRA**, metronidazol, desidratação, febre, diarreia, dieta sem sal |
 
-## Anticonvulsivantes estabilizadores
+## Anticonvulsivantes
 
-| Fármaco | Faixa / nível | Melhor escolha quando | Cuidados |
-|---|---|---|---|
-| **Valproato** | 500–2000mg/dia · mania 20–30mg/kg/dia = 1.400–2.100mg · nível 50–125µg/mL | **Mania mista, ciclagem rápida, irritabilidade e impulsividade.** Resposta mais rápida que a do lítio | **Teratogênico**; plaquetopenia, hepatotoxicidade, hiperamonemia, SOP, peso |
-| **Lamotrigina** | 25 → 200mg/dia | **Prevenção da depressão bipolar** — o estabilizador do polo depressivo. Neutra em peso | Pouco eficaz em mania aguda. **Titulação lenta obrigatória** |
-| **Carbamazepina** | 400–1200mg/dia | Alternativa em mania, agressividade e impulsividade | **Indutor potente do CYP3A4**; hiponatremia, leucopenia, Stevens-Johnson; autoindução exige reajuste em 2–4 semanas |
-| **Oxcarbazepina** | 600–1800mg/dia | Melhor tolerabilidade que a carbamazepina | **Maior risco de hiponatremia**; menos indução enzimática |
+| Fármaco | Quando lembrar | Cuidados |
+|---|---|---|
+| [Valproato](#farmaco-valproato-divalproato) | Mania, inclusive mista; manutenção. Nível 50–125 µg/mL | **Teratogênico**; hepatotoxicidade, pancreatite, plaquetopenia, hiperamonemia |
+| [Lamotrigina](#farmaco-lamotrigina) | Depressão bipolar e manutenção | **Rash grave: titular devagar** |
+| [Carbamazepina](#farmaco-carbamazepina) | 2ª linha na mania | **Indutor forte** (corta anticoncepcional); hiponatremia, agranulocitose, Stevens-Johnson (testar HLA-B*1502 em asiáticos) |
 
-## Antipsicóticos com ação estabilizadora
+Oxcarbazepina: evidência fraca no bipolar.
 
-Não são "estabilizadores" por classe química, mas ocupam o mesmo lugar terapêutico — perfil completo na seção 02.
+## Antipsicóticos
 
 | Fármaco | Papel no bipolar |
 |---|---|
-| Quetiapina | Depressão bipolar e manutenção; 300mg XR |
-| Olanzapina | Mania aguda; manutenção com custo metabólico |
-| Aripiprazol | Mania e manutenção com neutralidade metabólica |
-| Lurasidona / cariprazina | Depressão bipolar |
+| [Quetiapina](#farmaco-quetiapina) | Mania, depressão e manutenção |
+| [Olanzapina](#farmaco-olanzapina) | Mania (2ª linha pelo custo metabólico); com fluoxetina na depressão |
+| [Aripiprazol](#farmaco-aripiprazol) | Mania e manutenção |
+| [Lurasidona](#farmaco-lurasidona) | Depressão bipolar; não estabelecida na mania |
 
-> [!nota] **Escolha pela polaridade dominante:** mania eufórica clássica e risco suicida → lítio. Mania mista, ciclagem rápida e irritabilidade → valproato. Predomínio depressivo → lamotrigina, quetiapina ou lurasidona. Mulher em idade fértil → lítio ou lamotrigina, nunca valproato.
+## Titular a lamotrigina (bipolar, adulto)
 
-## Titulação da lamotrigina — o esquema não é negociável
-
-| Semana | Dose padrão | Com valproato (metade) | Com carbamazepina (dobro) |
+| Semana | Sem interação | Com valproato | Com carbamazepina ou outro indutor, sem valproato |
 |---|---|---|---|
-| 1–2 | 25mg/dia | 25mg em dias alternados | 50mg/dia |
-| 3–4 | 50mg/dia | 25mg/dia | 100mg/dia |
-| 5 | 100mg/dia | 50mg/dia | 200mg/dia |
-| 6 em diante | 200mg/dia | 100mg/dia | 300–400mg/dia |
+| 1–2 | 25 mg/dia | 25 mg em dias alternados | 50 mg/dia |
+| 3–4 | 50 mg/dia | 25 mg/dia | 100 mg/dia (dividido) |
+| 5 | 100 mg/dia | 50 mg/dia | 200 mg/dia (dividido) |
+| 6 | 200 mg/dia | 100 mg/dia | 300 mg/dia (dividido) |
+| 7 | 200 mg/dia | 100 mg/dia | até 400 mg/dia (dividido) |
 
-> [!aviso] **Valproato dobra o nível da lamotrigina; carbamazepina reduz pela metade.** Errar esse ajuste é a principal causa evitável de Stevens-Johnson. Qualquer rash nas primeiras 8 semanas: **suspender imediatamente**. Se o paciente perder mais de 5 dias de dose, **recomeçar a titulação do zero**.
+> [!aviso] **Rash: suspender ao primeiro sinal** (salvo se claramente não for do remédio); os graves quase sempre surgem em 2–8 semanas. **Valproato mais que dobra a meia-vida da lamotrigina.**
 
-## Troca e desmame de estabilizador
+- Parou por mais de 5 meias-vidas (cerca de 5 dias; mais com valproato): **titular do zero**
+- Anticoncepcional com estrogênio baixa o nível: rever a dose de manutenção ao começar ou parar
 
-| Cenário | Método | Armadilha específica |
-|---|---|---|
-| **Retirada de lítio** | Reduzir ao longo de **no mínimo 4 semanas**, idealmente 3 meses | Suspensão abrupta causa **mania de rebote precoce**, e há risco de a resposta não retornar se o lítio for reintroduzido depois |
-| Valproato → lamotrigina | Introduzir lamotrigina com **metade** da titulação; ao retirar o valproato, **dobrar** a lamotrigina | Esquecer o ajuste na saída faz a lamotrigina cair para nível subterapêutico e o paciente recair |
-| Retirada de carbamazepina | Retirada gradual, revisando todas as outras doses | A indução enzimática leva **2–4 semanas para desaparecer** — o nível dos outros fármacos **sobe** depois da retirada, inclusive lamotrigina e anticoncepcional |
-| Retirada de lamotrigina | Reduzir ~25% por semana | Se voltar a introduzir depois de >5 dias parada, recomeçar a titulação lenta |
-| Troca por antipsicótico | Sobrepor até o novo atingir dose eficaz | Fase de troca é a de maior risco de recaída — encurtar intervalos de consulta |
+## Trocar e retirar
+
+| Cenário | Como |
+|---|---|
+| Retirar lítio | Em **no mínimo 4 semanas, de preferência 3 meses**; vigiar mania e depressão durante e 3 meses depois |
+| Retirar lamotrigina | Em pelo menos 2 semanas (~50% por semana), salvo rash |
+| Tirar o valproato de quem usa lamotrigina 100 mg | Lamotrigina 150 mg na semana 1 e 200 mg da semana 2 em diante |
+| Tirar a carbamazepina de quem usa lamotrigina 400 mg | 400 mg na semana 1, 300 mg na 2, 200 mg da 3 em diante |
+| Retirar carbamazepina | A indução passa aos poucos: **o nível dos outros fármacos sobe**; rever as doses |
 
 ## Intoxicação por lítio
 
-| Litemia | Quadro | Conduta |
-|---|---|---|
-| 1,5–2,0 | Tremor grosseiro, náusea, vômito, diarreia, fraqueza | Suspender, hidratar com SF 0,9%, litemia seriada |
-| 2,0–2,5 | Ataxia, disartria, confusão, fasciculação, nistagmo | Suspender, hidratação vigorosa, monitorização; discutir diálise |
-| >2,5 | Convulsão, rebaixamento, arritmia, insuficiência renal | **Hemodiálise** |
+| Gravidade | Sinais |
+|---|---|
+| Leve | Tremor fino, fraqueza, tontura, incoordenação |
+| Moderada | Sonolência, apatia, hiper-reflexia, abalos, ataxia, disartria, visão turva |
+| Grave | Clônus, confusão, convulsão, coma |
 
-> [!nota] **Critérios de diálise não dependem só do número**: indicada se litemia >4,0mEq/L com disfunção renal, **ou** se houver rebaixamento, convulsão ou arritmia grave **independentemente do nível**. **Carvão ativado não adsorve lítio.**
+- Suspeitar no paciente estável que começou AINE, tiazídico ou IECA/BRA, ou que desidratou
+- Tóxico a partir de 1,5 mEq/L, mas há quem intoxique em faixa terapêutica; na ingestão aguda os sintomas podem atrasar até 24 h
+- Suspender, corrigir volume e sódio, repetir litemia; **carvão ativado não adsorve lítio**
+- **Hemodiálise:** critérios em [toxíndromes e antídotos](#tema-toxindromes-antidotos)
 
-> [!aviso] **Gatilhos a procurar sempre:** AINE (exceto AAS e sulindaco), tiazídico, IECA/BRA, desidratação, diarreia, vômito, dieta hipossódica, febre e insuficiência renal. Na prática, o paciente estável que intoxica quase sempre começou um AINE ou desidratou.
+## Em outras condutas
+
+- [Antidepressivos](#tema-antidepressivos)
+- [Antipsicóticos](#tema-antipsicoticos)
+- [Gestação e lactação](#tema-gestacao-lactacao)
+- [Farmacodermia grave](#tema-farmacodermia-grave)
+- [Toxíndromes e antídotos](#tema-toxindromes-antidotos)

@@ -2,31 +2,115 @@
 titulo: Cefaleia aguda
 area: neuro
 ordem: 9
-tags: cefaleia enxaqueca tensional salvas sumatriptano
-fontes: guia-plantao, ema-metoclopramida-2013
-status: migrado
-atualizado: 2026-12-08
+tags: cefaleia enxaqueca tensional salvas sumatriptano SNNOOP10 dipirona status migranoso
+fontes: nice-cefaleia, snnoop10, ichd-3, ahs-enxaqueca-2025, ahs-enxaqueca-2016, friedman-dexametasona-2007, colman-dexametasona-2008, bigal-dipirona-2002, cima-sumatriptano, fda-sumatriptano, cima-paracetamol, cima-amitriptilina, sbce-profilaxia-2022, predch-2021, ema-dipirona-2024, ema-metoclopramida-2013
+status: revisado
+atualizado: 2026-12-30
 ---
 
-Use esta conduta para consultar os esquemas de cefaleia registrados no Guia de Plantão.
+Use diante de cefaleia no plantão: primeiro excluir causa secundária, depois tratar pelo tipo.
 
-## Enxaqueca — abortivo
+## Conduta
 
-| Agente | Esquema do guia |
+### 1. Sinais de alarme
+
+> [!resumo] Súbita · déficit · febre · > 65 anos · mudança de padrão
+
+Investigar antes de rotular como primária (SNNOOP10 e NICE):
+
+| Sinal | Pensar em / fazer |
 |---|---|
-| Sumatriptano (Sumax) | 25–50 mg VO ou 6 mg SC; repetir apenas se houver recorrência, máximo 12 mg/dia. |
-| [Dipirona](#farmaco-dipirona) 500 mg/mL | 4 mL + 16 mL de SF 0,9% EV. |
-| [Metoclopramida](#farmaco-metoclopramida) (Plasil) | 1 ampola + 18 mL de AD EV lento (≥ 3 min). |
-| [Dexametasona](#farmaco-dexametasona) 10 mg/2,5 mL | 2,5 mL + 17,5 mL de SF 0,9% EV; o guia registra redução de recorrência. |
+| Súbita, máxima em até 5 min | [Hemorragia subaracnóidea](#tema-hemorragia-subaracnoidea) |
+| Febre ou sintoma sistêmico, piora progressiva com febre | Infecção do SNC — [meningite](#tema-meningite) |
+| Déficit neurológico, confusão, rebaixamento, mudança de personalidade | [AVE](#tema-ave-referencia), lesão com efeito de massa |
+| Câncer, HIV ou imunossupressão | Metástase, infecção oportunista |
+| Início depois dos 65 anos, sintomas de arterite temporal | Arterite de células gigantes e outras causas secundárias |
+| Padrão novo ou que mudou muito | Investigar |
+| Piora ao ficar em pé ou deitar; com tosse, Valsalva ou esforço | Hipotensão ou hipertensão liquórica, lesão de fossa posterior |
+| Papiledema | Hipertensão intracraniana |
+| Gestação ou puerpério | Causa secundária (vascular, hipertensiva) |
+| Olho vermelho doloroso | Glaucoma agudo; com sinais autonômicos, também salvas |
+| Trauma de crânio recente (até 3 meses) | Lesão traumática |
+| Analgésico em excesso ou fármaco novo | Cefaleia por uso de medicamento |
 
-## Outros tipos
+- **Sem alarme e com quadro típico, não pedir imagem só para tranquilizar.**
 
-| Quadro | Conduta descrita no guia |
-|---|---|
-| Enxaqueca — profilaxia | Betabloqueador (atenolol/propranolol), amitriptilina/venlafaxina, flunarizina, valproato/topiramato. |
-| Tensional | Abortivo: analgésicos/AINE. Profilaxia: amitriptilina 25 mg. |
-| Em salvas | Dor unilateral periorbitária em facadas (15–180 min). Abortivo: O₂ + triptano SC. Profilaxia: verapamil + prednisona. |
+### 2. Enxaqueca — crise
+
+> [!resumo] Antiemético EV ou triptano · analgésico · corticoide · sem opioide
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Metoclopramida](#farmaco-metoclopramida) | 10 mg EV lento (≥ 3 min) | Crise que precisa de via parenteral, com ou sem náusea | Acatisia e distonia; ver ficha |
+| [Dipirona](#farmaco-dipirona) | 1 g EV lento | Analgesia associada | Hipotensão, agranulocitose; contraindicada no 3º trimestre |
+| Sumatriptano | 6 mg SC; 2ª dose só se respondeu e voltou (≥ 1 h), máximo 12 mg/24 h | Crise moderada a forte, sem contraindicação vascular | Ver abaixo |
+| Sumatriptano VO | 50–100 mg; 2ª dose só se respondeu e voltou (≥ 2 h), máximo 200 mg/24 h | Tolera via oral | Melhor com AINE ou paracetamol |
+| [AAS](#farmaco-acido-acetilsalicilico) VO | 900 mg | Monoterapia oral, se não usar triptano | Não dar a menores de 16 anos |
+| [Dexametasona](#farmaco-dexametasona) | 10 mg EV, dose única | Junto do abortivo, para **reduzir recorrência** em 72 h | Não melhora a dor na hora |
+
+- **Triptano contraindicado:** doença coronariana, AVE ou AIT prévios, doença arterial periférica, HAS moderada/grave ou não controlada, hepatopatia grave, uso de ergotamínico ou IMAO (até 2 semanas antes). Acima de 65 anos, evitar.
+- Cetorolaco EV e bloqueio do nervo occipital maior também são recomendados na emergência (AHS 2025).
+- **Não usar opioide nem ergotamínico.** Paracetamol EV não é recomendado na emergência.
+- Gestante: paracetamol; triptano ou AINE só depois de discutir riscos.
+
+### 3. Tensional e salvas
+
+> [!resumo] Tensional: analgésico · Salvas: O₂ e triptano SC
+
+#### Tensional
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Paracetamol | 0,5–1 g VO a cada 6–8 h, máximo 4 g/dia | Crise | Hepatopatia: máximo 2 g/dia |
+| [AAS](#farmaco-acido-acetilsalicilico) ou outro AINE | Dose analgésica usual | Crise | Úlcera, rim, anticoagulação |
+| [Dipirona](#farmaco-dipirona) | Ver ficha | Crise | Agranulocitose |
+
+- **Não usar opioide.**
+
+#### Em salvas
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Oxigênio 100% | ≥ 12 L/min, máscara não reinalante com reservatório | Toda crise | Cautela se houver risco de retenção de CO₂ |
+| Sumatriptano | 6 mg SC, máximo 12 mg/24 h (≥ 1 h entre doses) | Toda crise | Mesmas contraindicações da enxaqueca |
+
+- Não tratar a crise com analgésico comum, AINE, opioide, ergotamínico ou triptano oral.
+- Prevenção no surto: verapamil, com ECG e, de preferência, com especialista.
+- Ponte com [prednisona](#farmaco-prednisona) 100 mg/dia por 5 dias e redução de 20 mg a cada 3 dias, junto do verapamil (ensaio PredCH, surto episódico).
+
+### 4. Alta e prevenção
+
+> [!resumo] Orientar retorno · limitar analgésico · profilaxia se recorrente
+
+- Voltar se: dor súbita e muito forte, febre, déficit, confusão, desmaio ou padrão diferente.
+- **Cefaleia por uso excessivo:** suspender de uma vez o analgésico em excesso por pelo menos 1 mês; avisar que piora antes de melhorar.
+- Profilaxia: iniciar no ambulatório ou encaminhar quando as crises são frequentes ou incapacitantes; reavaliar em 3 a 6 meses.
+
+| Fármaco (enxaqueca) | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Propranolol](#farmaco-propranolol) | 40–240 mg/dia, em 2–3 tomadas | 1ª linha (nível A) | Asma, bradicardia; risco em intoxicação |
+| [Amitriptilina](#farmaco-amitriptilina) | 10–150 mg/dia | 1ª linha (nível A); insônia, dor associada | Anticolinérgico, QT |
+| [Topiramato](#farmaco-topiramato) | 50–200 mg/dia, em 2 tomadas | 1ª linha (nível A) | **Evitar em quem pode engravidar** sem contracepção |
+| [Valproato](#farmaco-valproato-divalproato) | 250–1.000 mg/dia | Nível A | Teratogênico |
+| [Venlafaxina](#farmaco-venlafaxina) | 37,5–150 mg/dia | Alternativa (nível B) | PA, retirada |
+| Flunarizina | 5–10 mg à noite | Alternativa (nível B) | Sonolência, ganho de peso, depressão, parkinsonismo |
+
+- **Tensional crônica:** [amitriptilina](#farmaco-amitriptilina) 10–25 mg à noite no início, até 25–75 mg.
+
+## Definição
+
+- **Enxaqueca sem aura (ICHD-3):** ≥ 5 crises de 4–72 h, com 2 ou mais de: unilateral, pulsátil, moderada ou forte, piora com atividade física; e náusea/vômito ou foto e fonofobia.
+- **Tensional (ICHD-3):** 30 min a 7 dias, com 2 ou mais de: bilateral, em aperto, leve a moderada, sem piora com atividade; sem náusea ou vômito e no máximo um entre foto e fonofobia.
+- **Em salvas (ICHD-3):** dor forte a muito forte, unilateral, orbital, supraorbital ou temporal, por 15–180 min, de 1 a cada 2 dias até 8 por dia, com sinal autonômico do mesmo lado (lacrimejamento, hiperemia, coriza, ptose, miose) ou agitação.
+
+## Diagnóstico diferencial
+
+Ver os sinais de alarme no passo 1. Aura atípica, primeira crise ou crise diferente das anteriores pedem investigação antes de chamar de enxaqueca.
 
 ## Em outras condutas
 
 [→ Hemorragia subaracnóidea](#tema-hemorragia-subaracnoidea)
+
+[→ Meningite](#tema-meningite)
+
+[→ AVE — NIHSS, territórios vasculares e mimics](#tema-ave-referencia)

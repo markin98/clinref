@@ -2,61 +2,126 @@
 titulo: Agitação aguda
 area: psiq
 ordem: 6
-tags: contenção química HF haldol fenergan midazolam olanzapina contenção mecânica
-fontes: Guia de psiquiatria ClinRef · ABP — Emergências psiquiátricas · abp-agitacao-2019 · guia-plantao
+tags: agitação psicomotora contenção química tranquilização rápida HF haldol fenergan midazolam olanzapina risperidona contenção mecânica desescalada
+fontes: abp-agitacao-2019, abp-agitacao-nao-farm-2019, beta-psicofarmaco-2012, beta-avaliacao-2012, beta-desescalada-2012, nice-ng10, trec-hf-2007, fda-haloperidol-inj, cima-haloperidol-inj, fda-prometazina, fda-zyprexa, fda-flumazenil
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-30
 ---
 
-> [!info] Contenção química é conforto e segurança, nunca punição. O objetivo é acalmar a ponto de permitir avaliação, não derrubar: sedação excessiva esconde o exame neurológico.
+Use diante de adulto agitado ou agressivo, depois de garantir a segurança de quem atende. O objetivo é **acalmar sem derrubar**, para conseguir avaliar.
 
-## Antes de medicar
+## Conduta
 
-1. **Causa provável:** psicose, mania, intoxicação, abstinência, delirium, dor
-2. **Glicemia, sinais vitais e oximetria:** hipoglicemia imita agitação psiquiátrica
-3. **Desescalada verbal:** ambiente calmo, distância segura, voz firme e não confrontativa
-4. **VO se aceitar** (resposta em 30–60 min); **IM** se recusa ou risco iminente (15–30 min)
-5. **Monitorar** sinais vitais e consciência a cada 15 min
+### 1. Segurança e desescalada verbal
 
-> [!nota] **Regra que organiza a escolha:** abstinência → BZD. Psicose ou mania → antipsicótico. Intoxicação por estimulante → BZD. Intoxicação por depressor → não sedar mais; suporte.
+> [!resumo] equipe · saída livre · um interlocutor · ouvir · oferecer
 
-## Medicações isoladas
+- Saída livre e desobstruída para quem atende; chamar equipe; uma pessoa conversa.
+- Respeitar o espaço pessoal, não provocar, frases curtas, identificar o que a pessoa quer e escutar.
+- Concordar no que der (ou concordar em discordar), dar limites claros, oferecer escolhas e otimismo.
+- Depois do episódio, conversar com paciente e equipe.
+- Medicar só se a abordagem não farmacológica falhar; **agitação grave não espera**.
 
-| Medicação | Dose | Melhor para | Atenção |
+### 2. Procurar causa clínica
+
+> [!resumo] sinais vitais · glicemia · oximetria · delirium · intoxicação
+
+- **Sinais vitais, glicemia capilar e oximetria** assim que possível (obrigatório se precisar conter).
+- Exame mínimo: nível de consciência, orientação, pupilas, movimento dos membros, sinais de trauma.
+
+| Achado | O que sugere |
+|---|---|
+| Início súbito, desorientação, atenção flutuante | Delirium: tratar a causa |
+| Sinais vitais ou exame alterados | Causa clínica: investigar antes de rotular como psiquiátrica |
+| Primeiro episódio depois dos 45 anos, sem história psiquiátrica | Causa clínica até prova em contrário |
+| Alucinação visual, olfativa ou tátil; fala arrastada; trauma | Causa clínica ou neurológica |
+| Intoxicação ou abstinência de álcool e drogas | Escolher o fármaco pelo passo 3 |
+
+### 3. Escolher pela situação
+
+> [!resumo] psicose · abstinência · intoxicação · delirium · idoso · gestante
+
+| Situação | O que fazer |
+|---|---|
+| Psicose ou mania | Antipsicótico, VO se aceitar; se faltar efeito, somar benzodiazepínico em vez de acumular antipsicótico |
+| Causa indefinida ou intoxicação por estimulante | Benzodiazepínico |
+| Abstinência alcoólica | [Benzodiazepínico](#tema-abstinencia-alcool); não usar antipsicótico isolado |
+| Intoxicação por álcool | Evitar medicar; se preciso, haloperidol. **Evitar benzodiazepínico** |
+| Intoxicação por cocaína | Ver [toxíndromes e antídotos](#tema-toxindromes-antidotos) |
+| Delirium (fora de abstinência) | Tratar a causa; antipsicótico em dose baixa só se preciso; evitar benzodiazepínico |
+| Idoso | Presumir delirium; não farmacológico primeiro; dose baixa e subir devagar; risco de queda e sedação |
+| Gestante | Verbal sempre que possível; menor dose eficaz; haloperidol é a 1ª escolha (2ª linha: benzodiazepínico ou risperidona). Ver [gestação e lactação](#tema-gestacao-lactacao) |
+| Sem ECG, cardiopatia ou QT longo | Evitar haloperidol (e via parenteral de antipsicótico); preferir benzodiazepínico |
+
+### 4. Medicar
+
+> [!resumo] VO primeiro · IM se não der · evitar EV
+
+**Via:** oral se a pessoa aceita e pode esperar (cerca de 1 h); IM se não der. **Evitar EV.** Não misturar VO e IM na mesma rodada. Fazer uma dose e **reavaliar antes de repetir**.
+
+#### Via oral
+
+| Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Haloperidol | IM 5 mg (amp 5 mg/mL) · VO 25–50 gotas (2 mg/mL) | Agitação psicótica | Distonia; repetir em 30–60 min. Não fazer EV |
-| [Prometazina](#farmaco-prometazina) | IM 25–50 mg (amp 50 mg/2 mL) · VO 25–50 mg | Sedação; prevenir distonia | Anticolinérgico, hipotensão |
-| Midazolam | IM 7,5–15 mg (amp 15 mg/3 mL) | Intoxicação por estimulante | **Depressão respiratória:** oximetria obrigatória; risco alto em etilista |
-| Olanzapina | IM 10 mg | Mania e psicose | **Nunca com BZD parenteral** |
-| Clorpromazina | VO 25–50 gotas (40 mg/mL) | Agitação | Hipotensão; baixa o limiar convulsivo |
-| Diazepam | VO 10 mg | Abstinência alcoólica | Não fazer IM |
+| [Risperidona](#farmaco-risperidona) | 2–3 mg; máx. 8 mg/dia | Psicose ou mania; melhor evidência oral | Pode somar lorazepam 2 mg ou clonazepam 2 mg VO |
+| [Olanzapina](#farmaco-olanzapina) | 10 mg (comum ou orodispersível); máx. 30 mg/dia | Psicose ou mania | Hipotensão, sedação |
+| [Haloperidol](#farmaco-haloperidol) | 5 mg (50 gotas); máx. 15 mg/dia | Psicose ou mania | Sintomas extrapiramidais, QT |
+| [Diazepam](#farmaco-diazepam) | 10 mg; máx. 60 mg/dia | Abstinência alcoólica, cocaína | Acumula, sobretudo no idoso |
+| [Lorazepam](#farmaco-lorazepam) | 2–4 mg; máx. 4 mg/dia | Agitação leve a moderada por abstinência ou cocaína | Sedação, reação paradoxal |
+| [Clonazepam](#farmaco-clonazepam) | 2 mg (20 gotas); máx. 8 mg/dia | Agitação leve a moderada por abstinência ou cocaína | Sedação, ataxia |
 
-## Combinações
+#### Intramuscular
 
-| Esquema | Composição | Indicação | Atenção |
+| Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| HF | Haloperidol 5 mg IM + prometazina 50 mg IM | Agitação psicótica ou maníaca grave — referência | Prometazina reduz a distonia e soma sedação |
-| HF oral | Haloperidol 25–50 gotas + prometazina 25–50 mg VO — ou haloperidol + [clonazepam](#farmaco-clonazepam) 10–20 gotas no lugar da prometazina | Mesma indicação, se aceitar | Preferir sempre que possível. Reavaliar em 30–60 min; repetir uma vez se necessário |
-| Haloperidol + midazolam | Haloperidol 5 mg IM + midazolam 7,5–15 mg IM | Agitação intensa | Maior risco respiratório; sinais vitais a cada 15 min |
+| **HF:** [haloperidol](#farmaco-haloperidol) + [prometazina](#farmaco-prometazina) | Haloperidol 5 mg + prometazina 25–50 mg IM; prometazina máx. 100 mg/dia | Agitação psicótica ou maníaca grave | Tranquiliza mais rápido que o haloperidol sozinho e protege contra distonia |
+| [Haloperidol](#farmaco-haloperidol) | 5 mg IM; repetir em 30–60 min; **máx. 20 mg/dia** | Psicose; intoxicação por álcool | Distonia; não fazer EV |
+| [Midazolam](#farmaco-midazolam) | 7,5–15 mg IM; repetir em 30 min se preciso | Agitação intensa, sozinho ou com haloperidol | **Depressão respiratória:** oximetria e via aérea à mão |
+| [Olanzapina](#farmaco-olanzapina) | 10 mg IM (5 mg ou 7,5 mg se o quadro pedir) | Psicose ou mania | **Não associar a benzodiazepínico parenteral** |
 
-> [!aviso] **[Flumazenil](#farmaco-flumazenil) não é o plano.** Na depressão respiratória por midazolam a conduta é suporte ventilatório: o flumazenil pode precipitar convulsão refratária em usuário crônico de BZD. O antídoto de verdade é a bolsa-válvula-máscara.
+> [!aviso] **[Clorpromazina](#farmaco-clorpromazina) injetável: evitar** na tranquilização rápida (hipotensão súbita e convulsão).
 
-## Situações que mudam a escolha
+> [!aviso] **[Flumazenil](#farmaco-flumazenil) não é o plano** na depressão respiratória pós-midazolam: suporte ventilatório primeiro; o flumazenil pode provocar convulsão, sobretudo no usuário crônico de benzodiazepínico.
 
-| Contexto | Fazer | Evitar |
-|---|---|---|
-| Abstinência alcoólica | BZD como base | Antipsicótico isolado (baixa o limiar convulsivo) |
-| Intoxicação alcoólica | Haloperidol em dose baixa; contenção verbal | BZD adicional |
-| Cocaína/crack | BZD; TV ou QRS largo: bicarbonato | Betabloqueador; haloperidol se hipertermia |
-| Psicose primária/mania | Antipsicótico VO se aceitar; HF IM se recusar | Investigar o 1º episódio: excluir causa orgânica |
-| Delirium | Tratar a causa; haloperidol dose baixa | BZD, salvo abstinência |
-| Idoso | Metade da dose | BZD e anticolinérgicos |
-| Gestante | Haloperidol ± prometazina | Valproato |
+### 5. Monitorar
 
-## Contenção mecânica
+> [!resumo] sinais vitais e consciência · mais perto se sedado
 
-- Só após desescalada, oferta de medicação oral e manejo ambiental — nunca por conveniência ou punição
-- Equipe de 4–5, **uma voz só**; decúbito dorsal com cabeceira elevada, **nunca prona**
-- Medicar em seguida: a contenção é ponte para a sedação
-- Checar a cada 15–30 min (sinais vitais, perfusão, via aérea, faixas); reavaliar de hora em hora
-- Registrar motivo, o que foi tentado, horários, equipe e medicação
+- Depois do IM: pulso, PA, respiração, temperatura, hidratação e consciência **pelo menos de hora em hora** até estabilizar.
+- **A cada 15 min** se: dormindo ou sedado, álcool ou droga, doença clínica, dose acima do máximo ou lesão na contenção. Manter à vista.
+- ECG ao usar antipsicótico parenteral em cardiopata ou em quem não se conhece a história.
+
+### 6. Contenção mecânica
+
+> [!resumo] último recurso · equipe treinada · prescrição · registro
+
+- Só depois de falhar a desescalada; **nunca como punição** ou por conveniência. Com prescrição médica e **sempre com medicação**.
+- Equipe de 5 (um por membro e um chefe, que cuida de cabeça e via aérea); explicar ao paciente e à família.
+- No leito, decúbito dorsal, cabeceira elevada, braços ao longo do corpo, 4 ou 5 pontos. **Evitar prona**; não comprimir tórax, pescoço ou abdome; nada sob as axilas; sem algema ou atadura.
+- Monitorar sinais vitais, perfusão e local das faixas a cada **15 min na 1ª hora**, depois a cada 30 min por 4 h ou até acordar.
+- Prazo curto (em princípio até 2 h); retirar assim que possível. Registrar motivo, o que foi tentado, horários e medicação.
+
+## Definição
+
+- **Tranquilização rápida:** acalmar sem sedar, de modo que a pessoa ainda participe do cuidado e possa ser avaliada.
+- **Contenção mecânica:** meio físico preso ao corpo para conter, que a pessoa não remove com facilidade.
+
+## Quadro clínico
+
+- A agitação é dinâmica e pode escalar rápido para agressividade e violência.
+
+## Diagnóstico diferencial
+
+- Clínicas: hipoglicemia, hipóxia, trauma craniano, hemorragia, hiper ou hipotermia, meningite, sepse, AVC, hemorragia subaracnóidea, estado de mal, tumor, doença da tireoide.
+- Toxicológicas: intoxicação e abstinência.
+- Psiquiátricas: psicose, mania, ansiedade, transtorno de personalidade. Só depois de afastadas as anteriores, quando for quadro novo.
+
+## Complicações e prognóstico
+
+- Sedação excessiva atrapalha o exame e atrasa o diagnóstico e a alta.
+- Contenção mecânica tem risco físico e psicológico e pode ser fatal; quanto antes retirar, melhor.
+
+## Em outras condutas
+
+- [Emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas): distonia, síndrome neuroléptica maligna, catatonia.
+- [Abstinência alcoólica](#tema-abstinencia-alcool) · [Toxíndromes e antídotos](#tema-toxindromes-antidotos) · [Antipsicóticos](#tema-antipsicoticos)
