@@ -146,7 +146,6 @@ do registro, falta ver se o trecho está nela; **decidir** = há fonte, mas dive
 | `hipertensao-intracraniana` | Manitol 20% 0,25–1 g/kg até 6/6 h; NaCl 20% 0,7 mL/kg (equivalência calculada) | `ncs-edema-cerebral` | conferir |
 | `crise-tireotoxica-mixedema` | Levotiroxina por SNG ao passar de EV para enteral | `ata-hipotireoidismo` | conferir |
 | `pre-eclampsia-eclampsia` | Hidralazina 5 mg EV a cada 20 min, máximo 30 mg | `ms-gestacao-alto-risco` | conferir |
-| `emergencias-neuropsiquiatricas`, `vitaminas-suplementacao` | Tiamina no Wernicke 500 mg EV 8/8 h × 2 dias (`msd-wernicke`) | EFNS 2010 dá 200 mg 3×/dia (`efns-wernicke`) | decidir |
 | `sindrome-coronariana-aguda` | "Metade da dose de TNK se ≥ 75 anos" | Não está na bula (`fda-tenecteplase`); tentar o STREAM-2 | aberto |
 | `sindrome-coronariana-aguda` | Fontes em texto livre: ACC/AHA 2025, SBC IAM | Registrar ACC/AHA 2025 com link | aberto |
 | `reversao-anticoagulacao` | CCP 4F 50 U/kg para anti-Xa; idarucizumabe 5 g; ingestão < 2 h → carvão | Fonte "Guia de Plantão" (texto livre); tentar bula do Praxbind e diretriz de reversão aberta | aberto |
@@ -172,6 +171,9 @@ do registro, falta ver se o trecho está nela; **decidir** = há fonte, mas dive
 | `cefaleia`, `crise-convulsiva`, `disturbi-calcio-magnesio`, `disturbi-potasio`, `hipertensao-intracraniana`, `meningite`, `vertigem` | Tabelas "Esquema do guia" (doses vindas só do guia antigo) | Conferir dose a dose | aberto |
 | Psiquiatria | Hipomania e transtorno de pânico; zonas I–IV do AUDIT | DSM-5-TR não aberto; manual da OMS (AUDIT) | aberto |
 | Todo o repositório | 11 referências citadas sem link; 57 condutas e 44 fichas com fonte fora do registro | Lista no fim do `python scripts/build.py` | aberto |
+
+Decidido pelo Markim em 2026-12-30: tiamina no Wernicke fica em 500 mg EV 8/8 h (`msd-wernicke`), apesar de a EFNS 2010
+(`efns-wernicke`) dar 200 mg 3×/dia.
 
 Já resolvidos antes deste levantamento (não voltar à lista): succinilcolina 1,5 mg/kg (`das-2025`), heparina por
 peso no TEV (CHEST 2012), adrenalina na PCR (AHA 2025), emulsão lipídica (`cmaj-last`), diluente da noradrenalina

@@ -43,7 +43,7 @@ Aprofundar), como títulos `##`, nesta ordem; cada seção é um `###`, com uma 
 - Sem `## Dose` no corpo, a ficha continua no formato antigo (campos do cabeçalho + "Aprofundar").
 
 `classe_app` usa os códigos do filtro do app: `AD` antidepressivos, `AN` ansiolíticos e hipnóticos,
-`EH` estabilizadores, `AP` antipsicóticos, `TD` TDAH, `DQ` dependência; e, para as fichas de emergência, `CV` cardiovasculares, `SB` sedação,
+`EH` estabilizadores, `AP` antipsicóticos, `TD` TDAH, `SV` sono e vigília, `DQ` dependência; e, para as fichas de emergência, `CV` cardiovasculares, `SB` sedação,
 analgesia e bloqueio, `NA` neurológicos e antídotos, `EN` corticoides e endócrinos, `AT` antitrombóticos, `ED` eletrólitos e diversos. Para outras áreas, acrescentar
 o código no objeto `C` de `app/index.html`.
 
@@ -155,6 +155,7 @@ nunca um arquivo novo.
 | Mirtazapina | psicofarmaco | NaSSA | sim | [mirtazapina.md](mirtazapina.md) |
 | Moclobemida | psicofarmaco | IMAO-A reversível | sim | [moclobemida.md](moclobemida.md) |
 | Modafinil | psicofarmaco | Promotor de vigília | — | [modafinil.md](modafinil.md) |
+| Lemborexante | psicofarmaco | Antagonista da orexina | — | [lemborexante.md](lemborexante.md) |
 | Morfina | emergencia | Opioide | — | [morfina.md](morfina.md) |
 | Naloxona | emergencia | Antagonista opioide | — | [naloxona.md](naloxona.md) |
 | Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
