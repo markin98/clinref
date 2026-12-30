@@ -14,6 +14,8 @@ Use diante de adulto que recuperou a circulação após a parada: estabilizar em
 
 ### 1. Via aérea e ventilação
 
+> [!resumo] intubar o comatoso · evitar hipóxia e hiperóxia
+
 | Item | O que fazer |
 |---|---|
 | Via aérea | Comatoso ou com outra indicação de sedação: **intubar** (operador experiente) e **confirmar com capnografia em onda**. Sem quem intube: dispositivo supraglótico |
@@ -26,6 +28,8 @@ Ajustes do ventilador: [ventilação mecânica inicial](#tema-ventilacao-mecanic
 
 ### 2. Circulação
 
+> [!resumo] PAM · ECG · eco
+
 - **PAM > 60–65 mmHg** (ou PAS > 100 mmHg); linha arterial para medir de forma contínua.
 - Manter a perfusão com volume, [noradrenalina](#farmaco-noradrenalina) e/ou [dobutamina](#farmaco-dobutamina), conforme falte volume, tônus ou inotropismo.
 - **ECG de 12 derivações** e **ecocardiograma o quanto antes**.
@@ -36,6 +40,8 @@ Ajustes do ventilador: [ventilação mecânica inicial](#tema-ventilacao-mecanic
 
 ### 3. Achar a causa
 
+> [!resumo] quando cateterizar e quando fazer TC
+
 | Situação | Conduta |
 |---|---|
 | **Supra de ST persistente** ou forte suspeita de oclusão (instabilidade hemodinâmica ou elétrica) | **Cateterismo imediato** ([síndrome coronariana aguda](#tema-sindrome-coronariana-aguda)) |
@@ -44,6 +50,8 @@ Ajustes do ventilador: [ventilação mecânica inicial](#tema-ventilacao-mecanic
 | Pistas de causa não coronária (cefaleia, convulsão, déficit, dispneia, hipoxemia em pneumopata, dor abdominal) | TC de corpo inteiro (cabeça, pescoço, tórax, abdome, pelve) em duas fases, com angio-TC de pulmão |
 
 ### 4. Temperatura, convulsão e cuidados de UTI
+
+> [!resumo] evitar febre · tratar convulsão
 
 - **Comatoso: prevenir febre, temperatura ≤ 37,5 °C por 36–72 h.**
 - Se chegou com hipotermia leve (32–36 °C), **não aquecer ativamente**.
@@ -56,6 +64,8 @@ Ajustes do ventilador: [ventilação mecânica inicial](#tema-ventilacao-mecanic
 - Parada não traumática fora do hospital: considerar transferir para centro de referência em parada.
 
 ### 5. Prognóstico neurológico — só a partir de 72 h
+
+> [!resumo] vários exames, nunca um só
 
 Só em quem **não obedece comandos (Glasgow motor < 6) 72 h ou mais após o retorno**, depois de afastar efeito de sedativo, opioide e bloqueador.
 

@@ -14,6 +14,8 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 
 ### 1. Avaliar e planejar
 
+> [!resumo] via aérea difícil · plano A–D · material
+
 - Avaliar a via aérea antes da indução, incluindo a fisiologia: hipoxemia e instabilidade tornam difícil uma via aérea anatomicamente normal (DAS 2025).
 
 | MACOCHA | Pontos |
@@ -35,6 +37,8 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 
 ### 2. Posicionar e pré-oxigenar
 
+> [!resumo] cabeceira alta · pré-oxigenar · VNI se hipoxemia grave
+
 - **Cabeceira elevada** (semi-Fowler); no obeso e na sequência rápida, ≥ 30° (SCCM; DAS 2025).
 - Pré-oxigenar todos, de preferência com pressão positiva; com máscara, alvo de O₂ expirado (ETO₂) ≥ 0,9 se houver monitor (DAS 2025).
 - **Hipoxemia grave (PaO₂/FiO₂ < 150): VNI** (SCCM). Comparada à máscara, a VNI reduziu a hipoxemia na intubação (9,1% contra 18,5%) (PREOXI). Oxigenação prejudicada: CPAP 5–10 cmH₂O (DAS UTI).
@@ -46,12 +50,16 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 
 ### 3. Hemodinâmica antes da indução
 
+> [!resumo] vasopressor pronto · volume não de rotina
+
 - **Instabilidade é a complicação grave mais comum** da intubação do paciente crítico: otimizar antes de induzir e deixar uma pessoa só para a PA (DAS 2025; DAS UTI).
 - [Vasopressor](#farmaco-noradrenalina) pronto para bolus e infusão; no choque, considerar começar antes da indução (DAS UTI).
 - **Volume conforme a volemia, não de rotina:** 500 mL de cristaloide para todos não reduziu o colapso cardiovascular (21,0% contra 18,2%) (PREPARE II).
 - Depois do tubo, no instável: sem volumes correntes e frequências altos, sem PEEP alta e sem manobra de recrutamento (DAS UTI).
 
 ### 4. Induzir e paralisar — fármacos
+
+> [!resumo] indutor + bloqueador juntos · doses
 
 - **Indutor e bloqueador juntos, sem intervalo** (DAS 2025). Indutor sempre com bloqueador, e bloqueador sempre com indutor (SCCM).
 - Não esperar ventilar sob máscara para dar o bloqueador (DAS 2025).
@@ -68,6 +76,8 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 
 ### 5. Intubar — plano A
 
+> [!resumo] videolaringoscópio · no máximo 3 + 1 tentativas
+
 - **Videolaringoscópio sempre que possível** (DAS 2025): sucesso na 1ª tentativa de 85,1% contra 70,8% com o laringoscópio direto (DEVICE). Tela visível para toda a equipe (DAS UTI).
 - Lâmina hiperangulada: sempre com fio-guia, bougie ou broncoscópio flexível (DAS 2025).
 - Visão ruim: manipulação laríngea externa — pressão para trás, para cima e para a direita na cartilagem tireoide (BURP) (DAS 2025).
@@ -78,12 +88,16 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 
 ### 6. Confirmar e cuidar do tubo
 
+> [!resumo] capnografia · balonete · sedação
+
 - **Confirmar com CO₂ expirado sustentado na capnografia de onda** e vendo o tubo passar pelas cordas (DAS 2025).
 - O CO₂ exclui o esôfago, mas não o brônquio nem a faringe (DAS 2025). O RX de tórax mostra a profundidade e as complicações, não a posição na traqueia (DAS UTI).
 - Anotar a profundidade e conferir a cada turno; **balonete a 20–30 cmH₂O**; vazamento do balonete é extubação parcial até prova em contrário (DAS UTI).
 - Sedação e analgesia: [Sedoanalgesia pós-intubação](#tema-sedoanalgesia-pos-iot).
 
 ### 7. Falhou — planos B, C e D
+
+> [!resumo] supraglótico · máscara · cricotireoidostomia
 
 1. **B — supraglótico de 2ª geração**, até 3 tentativas, sem pressão na cricoide (DAS 2025; DAS UTI). Oxigenou: parar e combinar o próximo passo — acordar se o tubo não for essencial; se for, uma tentativa pelo supraglótico com broncoscópio ou via cirúrgica. **Não intubar às cegas pelo supraglótico** (DAS 2025).
 2. **C — última tentativa com máscara:** bloqueio adequado, melhor posição, cânulas, técnica a quatro mãos e anestesia adequada (DAS 2025).

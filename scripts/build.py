@@ -66,7 +66,7 @@ FERRAMENTAS = (
     'vc',
 )
 
-TIPOS = {'aviso': 'warn', 'info': 'info', 'nota': 'cl', 'ok': 'ok'}
+TIPOS = {'aviso': 'warn', 'info': 'info', 'nota': 'cl', 'ok': 'ok', 'resumo': 'resumo'}
 
 def blocos(md, arq):
     out, linhas, i = [], md.strip('\n').split('\n'), 0
@@ -74,6 +74,7 @@ def blocos(md, arq):
         l = linhas[i]
         if not l.strip(): i += 1; continue
         if l.startswith('# '): i += 1; continue
+        if l.startswith('#### '): out.append({'t': 'h4', 'x': l[5:].strip()}); i += 1; continue
         if l.startswith('### '): out.append({'t': 'h3', 'x': l[4:].strip()}); i += 1; continue
         if l.startswith('## '): out.append({'t': 'h', 'x': l[3:].strip()}); i += 1; continue
         # agrupa linhas contíguas
@@ -169,9 +170,14 @@ def condutas(R):
         for k in ('titulo', 'area', 'ordem'):
             if k not in meta: ERROS.append(f'condutas/{f.name}: falta "{k}"')
         chaves, livre = citar(meta.get('fontes', ''), f'condutas/{f.name}', R)
+        bs = blocos(corpo, f.name)
+        for i, b in enumerate(bs):
+            if b['t'] != 'resumo': continue
+            if i == 0 or bs[i-1]['t'] != 'h3': ERROS.append(f'condutas/{f.name}: [!resumo] só logo abaixo de um passo (###): {b["x"][:40]}')
+            if len(b['x']) > 70: ERROS.append(f'condutas/{f.name}: [!resumo] com mais de 70 caracteres: {b["x"][:40]}')
         T[f.stem] = {'t': meta.get('titulo', f.stem), 'a': meta.get('area', ''), 'o': int(meta.get('ordem', 99) or 99),
                      'tags': meta.get('tags', ''), 'f': chaves, 'src': livre, 'st': meta.get('status', ''),
-                     'up': meta.get('atualizado', ''), 'b': blocos(corpo, f.name)}
+                     'up': meta.get('atualizado', ''), 'b': bs}
     return T
 
 USO = [('uso', 'u'), ('dose', 'd'), ('apresentacoes', 'a'), ('farmacocinetica', 'p'), ('alertas', 'al'),

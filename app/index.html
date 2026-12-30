@@ -77,13 +77,13 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .quick-head .ib{width:44px;height:44px;color:var(--mut)}
 .quick-head .ib:hover{color:var(--acc)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.tile{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:108px;padding:12px;border-radius:24px;border:1px solid var(--line);background:var(--card2);text-decoration:none;color:var(--ink)}
+.tile{display:flex;align-items:center;gap:10px;min-height:64px;padding:10px;border-radius:18px;border:1px solid var(--line);background:var(--card2);text-decoration:none;color:var(--ink)}
 .tile[data-tone]{background:var(--cat-s);border-color:var(--cat)}
 .tile[data-tone] .ic{background:var(--cat-s);color:var(--cat);border:1px solid var(--cat)}
 .tile[data-tone]{transition:border-color .15s ease}
 .tile[data-tone]:hover{border-color:var(--mut);background:color-mix(in srgb,var(--cat-s) 82%,var(--cat))}
-.tile .ic{width:36px;height:36px;border-radius:11px;background:var(--line);display:grid;place-items:center;color:var(--ink)}
-.tile .lb{background:var(--card);border-radius:14px;padding:9px 12px;font-weight:500;line-height:1.3;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.tile .ic{flex:none;width:36px;height:36px;border-radius:11px;background:var(--line);display:grid;place-items:center;color:var(--ink)}
+.tile .lb{min-width:0;font-size:14.5px;font-weight:500;line-height:1.25;overflow-wrap:anywhere}
 .tile:hover{border-color:var(--mut)}
 .tile .ic svg.i{width:20px;height:20px}
 .quick-editor{width:min(560px,calc(100vw - 24px));max-height:min(84vh,760px);padding:0;border:1px solid var(--line);border-radius:24px;background:var(--card);color:var(--ink);box-shadow:0 16px 48px rgba(0,0,0,.28)}
@@ -130,6 +130,22 @@ details.conduta-section>summary .cv{margin-left:auto;color:var(--cat);transition
 details.conduta-section[open]>summary .cv{transform:rotate(180deg)}
 details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
 .conduta-section-body{padding:4px 14px 14px}
+.conduta-section .selo{flex:none;width:32px;height:32px;border-radius:10px;background:var(--cat-s,var(--acc-s));color:var(--cat,var(--acc));display:grid;place-items:center;font-weight:700;font-size:15px}
+.conduta-section.passo>summary h2{border:0;padding-left:0}
+.conduta-section .tit{flex:1;min-width:0}
+.conduta-section .resumo{display:block;margin-top:2px;font-size:13px;line-height:1.35;color:var(--mut)}
+.conduta-section[open] .resumo{display:none}
+.conduta-section h4{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin:18px 2px 6px}
+.passos-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 2px 0}
+.passos-hd .divisa{margin:0}
+.abrir{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--card);color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.sa thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sa table,.sa tbody,.sa tr,.sa tbody th,.sa td{display:block}
+.sa tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+.sa tr:last-child{border-bottom:0}
+.mt.sa tbody th,.mt.sa td{padding:0;border:0}
+.sa td{margin-top:3px;font-size:15px}
+.mt.sa tbody th{font-size:13.5px;color:var(--mut)}
 .mt{border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:10px 0;background:var(--card)}
 .mt table{width:100%;border-collapse:collapse;font-size:14.5px}
 .mt th,.mt td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -161,7 +177,7 @@ details.ar summary{list-style:none;display:flex;align-items:center;gap:14px;min-
 details.ar summary .area-icon{width:36px;height:36px;border-radius:11px;background:var(--cat-s);color:var(--cat);display:grid;place-items:center;flex:none}
 details.ar summary .area-name{color:var(--cat)}
 details.ar summary::-webkit-details-marker{display:none}
-details.ar summary .n{margin-left:auto;font-size:13px;color:var(--mut);font-weight:400}
+details.ar summary .n{white-space:nowrap;margin-left:auto;font-size:13px;color:var(--mut);font-weight:400}
 details.ar summary .cv{transition:transform .2s}
 details.ar[open] summary .cv{transform:rotate(180deg)}
 details.ar .rows{padding:0 0 10px 38px}
@@ -517,12 +533,13 @@ function ferramentas(){
 function blocks(b){return b.map(x=>{
  if(x.t==='h')return`<h2>${md(x.x)}</h2>`;
  if(x.t==='h3')return`<h3>${md(x.x)}</h3>`;
+ if(x.t==='h4')return`<h4>${md(x.x)}</h4>`;
  if(x.t==='p')return`<p>${md(x.x)}</p>`;
  if(x.t==='ul')return`<ul>${x.x.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`;
  if(x.t==='steps')return`<ol class="steps">${x.x.map(i=>`<li><span>${md(i)}</span></li>`).join('')}</ol>`;
  if(x.t==='warn'||x.t==='info'||x.t==='cl'||x.t==='ok')return`<div class="cl ${x.t}">${md(x.x)}</div>`;
  if(x.t==='go')return`<a class="go" href="#${x.to}">${esc(x.x)}${I.chev}</a>`;
- if(x.t==='tbl'&&x.h.length<=3&&x.r.every(r=>r.every(c=>c.length<=42)))return`<div class="mt"><table><thead><tr>${x.h.map(h=>`<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${x.r.map(r=>`<tr>${r.map((c,i)=>i?`<td>${md(c)}</td>`:`<th scope="row">${md(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+ if(x.t==='tbl'&&(x.h.length===2||x.h.length===3&&x.r.every(r=>r.every(c=>c.length<=42))))return`<div class="mt${x.h.length===2&&x.r.some(r=>r.some(c=>c.length>42))?' sa':''}"><table><thead><tr>${x.h.map(h=>`<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${x.r.map(r=>`<tr>${r.map((c,i)=>i?`<td>${md(c)}</td>`:`<th scope="row">${md(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
  if(x.t==='tbl')return x.r.map(r=>`<div class="tc"><div class="k">${md(r[0])}</div><dl>${r.slice(1).map((c,i)=>`<dt>${esc(x.h[i+1])}</dt><dd>${md(c)}</dd>`).join('')}</dl></div>`).join('');
  return''}).join('')}
 const ABORDAGEM=['Definição','Fisiopatologia','Quadro clínico','Diagnóstico','Diagnóstico diferencial','Complicações e prognóstico'];
@@ -530,14 +547,25 @@ function condutaBlocks(b){
  const before=[],sections=[];let current=null;
  for(const x of b){if(x.t==='h'){current={title:x.x,blocks:[]};sections.push(current)}else if(current)current.blocks.push(x);else before.push(x)}
  const ab=sections.findIndex(s=>ABORDAGEM.includes(s.title));
- return blocks(before)+sections.map((s,i)=>`${i===ab?'<p class="divisa">Abordagem completa</p>':''}<details class="conduta-section"${i===0?' open':''}><summary><h2>${md(s.title)}</h2><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(s.blocks)}</div></details>`).join('')
+ // "1. Título" ou "X — Título" viram selo + título.
+ const card=(titulo,corpo,aberto,passo)=>{const res=corpo[0]?.t==='resumo'?corpo[0].x:'';if(res)corpo=corpo.slice(1);const m=passo&&titulo.match(/^(?:(\d{1,2})\.|([A-Z])\s+—)\s+(.*)$/);return`<details class="conduta-section${passo?' passo':''}"${aberto?' open':''}><summary>${m?`<span class="selo">${m[1]||m[2]}</span>`:''}<span class="tit"><h2>${md(m?m[3]:titulo)}</h2>${res?`<small class="resumo">${md(res)}</small>`:''}</span><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`};
+ return blocks(before)+sections.map((s,i)=>{
+  const div=i===ab?'<p class="divisa">Abordagem completa</p>':'';
+  // Conduta em passos (###): um card por passo, o primeiro aberto.
+  if(s.title==='Conduta'&&s.blocks.some(x=>x.t==='h3')){
+   const intro=[],passos=[];
+   for(const x of s.blocks){if(x.t==='h3')passos.push({title:x.x,blocks:[]});else(passos.length?passos[passos.length-1].blocks:intro).push(x)}
+   return div+`<div class="passos-hd"><p class="divisa">Conduta</p>${passos.length>2?'<button type="button" class="abrir">Abrir tudo</button>':''}</div>`+blocks(intro)+passos.map((p,j)=>card(p.title,p.blocks,i===0&&j===0,true)).join('');
+  }
+  return div+card(s.title,s.blocks,i===0);
+ }).join('')
 }
 function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,tone:paletteForArea(t.a),html:`<div class="tema-head"><div class="meta"><span class="tag">${esc(areaName(t.a))}</span></div>${temPeso?pesoCampo():''}</div>${condutaBlocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
 /* ---------- REFERÊNCIAS (registro central: referencias/fontes.md) ---------- */
 function fontes(f,src,up){f=(f||[]).filter(k=>R[k]);const p=[];
  if(src)p.push(esc(src));else if(!f.length)p.push('Fontes ainda não registradas.');
  if(up)p.push('Atualizado em '+esc(up.split('-').reverse().join('/'))+'.');
- return`<h2>Fontes</h2>${f.length?`<div class="rows">${f.map(k=>row('referencia-'+k,{t:R[k].n,s:R[k].v&&R[k].v!=='—'?R[k].v:R[k].g,ic:I.book})).join('')}</div>`:''}<p class="src">${p.join(' ')}</p>`}
+ return`${f.length?`<details class="conduta-section fontes"><summary><h2>Fontes (${f.length})</h2><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body"><div class="rows">${f.map(k=>row('referencia-'+k,{t:R[k].n,s:R[k].v&&R[k].v!=='—'?R[k].v:R[k].g,ic:I.book})).join('')}</div></div></details>`:'<h2>Fontes</h2>'}<p class="src">${p.join(' ')}</p>`}
 function referencia(k){const r=R[k];if(!r)return null;const d=(l,v)=>v&&v!=='—'?`<dt>${l}</dt><dd>${esc(v)}</dd>`:'';
  return{title:r.n,html:`<div class="meta"><span class="tag">${esc(r.g)}</span></div><div class="tc"><dl>${d('Fonte',r.n)}${d('Versão',r.v)}${d('Situação',r.s)}</dl></div>${r.u?`<a class="go" href="${esc(r.u)}" target="_blank" rel="noopener">Abrir a fonte original ↗${I.chev}</a>`:'<p class="src">Link ainda não registrado.</p>'}<h2>Citada em</h2>${r.c.length?`<div class="rows">${r.c.map(h=>{const o=ref(h);return o?row(h,o):''}).join('')}</div>`:'<p class="src">Ainda não citada em nenhuma conduta ou ficha.</p>'}`}}
 function referencias(){const G={};Object.entries(R).forEach(([k,r])=>(G[r.g]=G[r.g]||[]).push([k,r]));
@@ -857,10 +885,19 @@ $('quick-auto').addEventListener('click',()=>{
 const TABS=['inicio','condutas','farmacos','ferramentas'],TT={inicio:'Início',condutas:'Condutas',farmacos:'Fármacos',ferramentas:'Escalas e cálculos'};
 let last='inicio';
 let rotaFeita=false;
+const vistas={};let telaAtual='';
+history.scrollRestoration='manual';
+function rotuloAbrir(d){const b=d.querySelector('.abrir');if(b)b.textContent=d.querySelector('.passo:not([open])')?'Abrir tudo':'Fechar tudo'}
+function guardarTela(){if(!telaAtual)return;const d=$('v-det'),aba=d.querySelector('[data-aba][aria-selected=true]');
+ vistas[telaAtual]={abertos:[...d.querySelectorAll('details.conduta-section')].map(x=>x.open),aba:aba&&aba.dataset.aba,y:window.scrollY}}
+function voltarTela(v){const d=$('v-det');d.querySelectorAll('details.conduta-section').forEach((x,i)=>x.open=!!v.abertos[i]);
+ if(v.aba)d.querySelector(`[data-aba="${v.aba}"]`)?.click();rotuloAbrir(d);window.scrollTo(0,v.y)}
 function route(){
  const inicial=!rotaFeita;rotaFeita=true;
  let h=location.hash.slice(1)||'inicio';
  if(h==='busca'){openS();return}closeS(true);
+ guardarTela();telaAtual='';
+ const volta=!!history.state?.visto;if(!volta)history.replaceState({visto:1},'');
  const det=$('v-det');document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
  const top=$('top');let parent=null;
  if(TABS.includes(h)){last=h;$('v-'+h).classList.add('on');$('ttl').textContent=TT[h];top.classList.remove('sub');$('back').hidden=true;$('fav').hidden=true;({inicio,condutas,farmacos,ferramentas})[h]()}
@@ -876,15 +913,18 @@ function route(){
   recs=[h,...recs.filter(x=>x!==h)].slice(0,8);LS.set('recs',recs);}
  document.querySelectorAll('.nav a').forEach(a=>{const on=a.dataset.tab===(parent||h);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
  window.scrollTo(0,0);document.title=$('ttl').textContent+' · ClinRef';
+ if(!TABS.includes(h)){telaAtual=h;if(volta&&vistas[h])voltarTela(vistas[h])}
 }
 $('back').addEventListener('click',()=>{history.length>1?history.back():location.hash=last});
 $('fav').addEventListener('click',()=>{const h=location.hash.slice(1);favs=favs.includes(h)?favs.filter(x=>x!==h):[h,...favs];LS.set('favs',favs);route()});
 document.addEventListener('click',e=>{const ab=e.target.closest('[data-aba]');if(ab){const d=ab.closest('.doc')||document;d.querySelectorAll('[data-aba]').forEach(b=>b.setAttribute('aria-selected',b===ab));d.querySelectorAll('.aba').forEach((p,i)=>p.hidden=String(i)!==ab.dataset.aba);return}
  const g=e.target.closest('[data-go=busca]');if(g){e.preventDefault();openS()}
+ const ab2=e.target.closest('.abrir');if(ab2){const d=ab2.closest('.doc'),abrir=!!d.querySelector('.passo:not([open])');d.querySelectorAll('.passo').forEach(x=>x.open=abrir);rotuloAbrir(d);return}
  const c=e.target.closest('#fchips button');if(c){fcls=c.dataset.k;farmacos()}});
 document.addEventListener('keydown',e=>{const ab=e.target.closest('[data-aba]');if(!ab||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
  const bs=[...ab.parentElement.querySelectorAll('[data-aba]')],i=bs.indexOf(ab),n=bs.length,k={ArrowLeft:(i+n-1)%n,ArrowRight:(i+1)%n,Home:0,End:n-1}[e.key];e.preventDefault();bs[k].focus();bs[k].click()});
 $('fq').addEventListener('input',farmacos);
+document.addEventListener('toggle',e=>{if(e.target.classList?.contains('passo'))rotuloAbrir(e.target.closest('.doc'))},true);
 
 /* ---------- BUSCA ---------- */
 const IDX=[...Object.entries(T).map(([id,t])=>({h:'tema-'+id,t:t.t,s:areaName(t.a),g:'Condutas',x:norm(t.t+' '+t.tags+' '+JSON.stringify(t.b))})),

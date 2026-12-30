@@ -14,6 +14,8 @@ Use como referência de exames e manejo medicamentoso perioperatório descritos 
 
 ### Exames pré-operatórios
 
+> [!resumo] o que pedir por perfil
+
 | Perfil do paciente | Exames |
 |---|---|
 | <40a, sem comorbidades, cirurgia pequeno porte | Hemograma, Coagulograma |
@@ -23,6 +25,8 @@ Use como referência de exames e manejo medicamentoso perioperatório descritos 
 | Mulher em idade fértil | + BhCG no dia |
 
 ### Suspensão de anticoagulantes/antiagregantes antes da cirurgia
+
+> [!resumo] quanto tempo antes, por fármaco
 
 | Fármaco | Suspender antes da cirurgia |
 |---|---|
@@ -42,6 +46,8 @@ Use como referência de exames e manejo medicamentoso perioperatório descritos 
 > [!aviso] **Atenção Varfarina:** uma fonte institucional cita "suspender 48h", mas isso diverge da literatura padrão (ASRA 2018, ESAIC 2022) — 48h é insuficiente para normalizar o INR na maioria dos pacientes, dada a meia-vida longa da varfarina. Use 5 dias como referência segura e confirme o protocolo da sua instituição.
 
 ### Hemotransfusão
+
+> [!resumo] gatilho por contexto
 
 | Contexto | Gatilho |
 |---|---|

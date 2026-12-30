@@ -14,6 +14,8 @@ Use diante de adulto recém-intubado: ligar protegendo o pulmão, medir as press
 
 ### 1. Ligar o ventilador
 
+> [!resumo] modo e ajustes por situação
+
 Calcular o volume pela **altura e sexo, nunca pelo peso real** (AMIB/SBPT; ARDSNet).
 
 [→ Calcular o volume corrente](#ferramenta-vc)
@@ -34,6 +36,8 @@ Modo volume (VCV) ou pressão controlada (PCV); escolher o que a equipe domina. 
 
 ### 2. Medir as pressões
 
+> [!resumo] platô · driving pressure · autoPEEP
+
 Com o paciente sem esforço, em VCV com fluxo quadrado: **pausa inspiratória** de 0,5–2 s mede o platô; **pausa expiratória** de 0,5–2 s mede a autoPEEP.
 
 | Medida | Conta | Alvo |
@@ -46,6 +50,8 @@ Com o paciente sem esforço, em VCV com fluxo quadrado: **pausa inspiratória** 
 **Platô > 30: reduzir o volume de 1 em 1 mL/kg**, até o mínimo de 4 (ARDSNet).
 
 ### 3. Gasometria e o que mexer
+
+> [!resumo] o que mudar em cada resultado
 
 **Colher 20 minutos depois de estabilizar** e 20 minutos após mudança importante (AMIB/SBPT).
 
@@ -61,6 +67,8 @@ Com o paciente sem esforço, em VCV com fluxo quadrado: **pausa inspiratória** 
 > [!aviso] **Hipercapnia permissiva é contraindicada na hipertensão intracraniana e na gestante**; cuidado na isquemia miocárdica (AMIB/SBPT).
 
 ### 4. Situações especiais
+
+> [!resumo] SDRA · asma e DPOC
 
 **SDRA** — em inglês e nos protocolos, ARDS. Suspeitar se: início em até 1 semana de um fator de risco, opacidades bilaterais e hipoxemia não explicada por insuficiência cardíaca ou volume.
 
@@ -89,6 +97,8 @@ Com o paciente sem esforço, em VCV com fluxo quadrado: **pausa inspiratória** 
 > [!aviso] **Hipotensão com hiperinsuflação na asma ou DPOC:** **desconectar do ventilador e comprimir suavemente o tórax** por 30–60 s; excluir pneumotórax (AMIB/SBPT).
 
 ### 5. Alarmou, dessaturou ou instabilizou
+
+> [!resumo] desconectar e ventilar · DOPES
 
 1. **Desconectar e ventilar com bolsa-máscara e O₂ 100%.** Ficou fácil e melhorou: o problema é o ventilador, o circuito ou o ajuste.
 2. Difícil de ventilar: o problema é o tubo ou o paciente. Procurar pelo **DOPES**.

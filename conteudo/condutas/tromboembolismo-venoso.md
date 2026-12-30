@@ -14,6 +14,8 @@ Use diante de suspeita de trombose venosa profunda (TVP) ou tromboembolismo pulm
 
 ### 1. Suspeita de TVP — escolher o exame
 
+> [!resumo] Wells · Doppler e D-dímero
+
 Calcule o [Wells para TVP](#ferramenta-wells-tvp) (2 níveis).
 
 | Wells TVP | O que fazer |
@@ -26,6 +28,8 @@ Calcule o [Wells para TVP](#ferramenta-wells-tvp) (2 níveis).
 - **Doppler e D-dímero negativos:** suspender a anticoagulação interina, pensar em outro diagnóstico e orientar quando voltar.
 
 ### 2. Suspeita de TEP — escolher o exame
+
+> [!resumo] PERC · Wells · angiotomografia
 
 - História, exame e **radiografia de tórax** para afastar outras causas.
 - Suspeita baixa pela impressão clínica e outro diagnóstico possível: considerar o **PERC** para decidir se precisa investigar (não validado na COVID-19).
@@ -41,10 +45,14 @@ Calcule o [Wells para TVP](#ferramenta-wells-tvp) (2 níveis).
 
 ### 3. Anticoagulação interina (enquanto investiga)
 
+> [!resumo] colher exames sem atrasar o anticoagulante
+
 - Colher hemograma, função renal e hepática, TP e TTPa, **sem esperar o resultado** para anticoagular; rever os exames em 24 h.
 - Preferir um anticoagulante que possa continuar se o diagnóstico se confirmar.
 
 ### 4. Tratamento, seguimento e alta
+
+> [!resumo] anticoagulante, dose, seguimento e alta
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|

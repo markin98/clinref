@@ -14,6 +14,8 @@ Use todo dia no paciente em ventilação mecânica há mais de 24 h: ver se já 
 
 ### 1. Pode testar hoje?
 
+> [!resumo] critérios, todo dia
+
 Perguntar **diariamente**, com protocolo de sedação (interrupção diária ou ajuste por alvo).
 
 | Critério | Precisa ter |
@@ -28,6 +30,8 @@ Perguntar **diariamente**, com protocolo de sedação (interrupção diária ou 
 Os critérios indicam a possibilidade de testar; não precisam estar todos perfeitos ao mesmo tempo.
 
 ### 2. Teste de respiração espontânea (TRE)
+
+> [!resumo] PSV ou tubo T · sinais de falha
 
 - **PSV 5–7 cmH₂O, PEEP 0–5, por 30–60 min.**
 - Alternativa: tubo T por 30–60 min.
@@ -46,6 +50,8 @@ Os critérios indicam a possibilidade de testar; não precisam estar todos perfe
 
 ### 3. Antes de tirar o tubo
 
+> [!resumo] risco de falha e de estridor
+
 **Risco alto de falha:**
 
 - Idade > 65 anos; IMC > 30; duas ou mais comorbidades.
@@ -60,6 +66,8 @@ Os critérios indicam a possibilidade de testar; não precisam estar todos perfe
 - **Passou no TRE e falhou no vazamento:** corticoide antes de extubar — um esquema é [metilprednisolona](#farmaco-metilprednisolona) **20 mg EV 4/4 h nas 12 h antes**.
 
 ### 4. Depois de extubar
+
+> [!resumo] VNI preventiva · quando reintubar
 
 | Situação | O que fazer |
 |---|---|
