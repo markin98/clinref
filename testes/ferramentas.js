@@ -106,6 +106,8 @@ const DOMINIOS = {
     const lista = await page.$$eval('#tools a.row', l => l.map(a => a.getAttribute('href')));
     for (const id of [...Object.keys(MARCAR), ...Object.keys(DOMINIOS), 'killip', 'atls'])
       ok(lista.includes('#ferramenta-' + id), `lista de escalas tem ${id}`);
+    ok(await page.locator('#tools details[data-a="outros"]').count() === 0, 'toda escala e calculadora tem categoria');
+    ok(await page.locator('#tools details[open]').count() === 1 && await page.isVisible('#tools a.row[href="#ferramenta-glasgow"]'), 'categorias recolhidas, emergência aberta');
     ok(!lista.some(h => /#escalas$/.test(h)), 'lista de escalas não aponta mais para o guia anterior (#escalas)');
     ok(!lista.some(h => /guia_bolso_plantao\.html#calc$/.test(h)), 'calculadoras do Plantão não apontam mais para o guia anterior');
 
