@@ -85,6 +85,7 @@ nunca um arquivo novo.
 | Amitriptilina | psicofarmaco | Tricíclico | sim | [amitriptilina.md](amitriptilina.md) |
 | Apixabana | cronico | Anticoagulante oral direto | — | [apixabana.md](apixabana.md) |
 | Aripiprazol | psicofarmaco | Atípico (agonista parcial) | sim | [aripiprazol.md](aripiprazol.md) |
+| Asenapina | psicofarmaco | Atípico | — | [asenapina.md](asenapina.md) |
 | Atomoxetina | psicofarmaco | Não estimulante | — | [atomoxetina.md](atomoxetina.md) |
 | Atropina | emergencia | Anticolinérgico | — | [atropina.md](atropina.md) |
 | Bicarbonato de sódio 8,4% | emergencia | Alcalinizante | — | [bicarbonato-sodio.md](bicarbonato-sodio.md) |
@@ -94,6 +95,7 @@ nunca um arquivo novo.
 | Bupropiona | psicofarmaco | IRDN | sim | [bupropiona.md](bupropiona.md) |
 | Buspirona | psicofarmaco | Azapirona | — | [buspirona.md](buspirona.md) |
 | Carbamazepina | psicofarmaco | Estabilizador | — | [carbamazepina.md](carbamazepina.md) |
+| Cariprazina | psicofarmaco | Atípico (agonista parcial) | — | [cariprazina.md](cariprazina.md) |
 | Cetamina | emergencia | Anestésico dissociativo | — | [cetamina.md](cetamina.md) |
 | Cisatracúrio | emergencia | Bloqueador neuromuscular | — | [cisatracurio.md](cisatracurio.md) |
 | Citalopram | psicofarmaco | ISRS | sim | [citalopram.md](citalopram.md) |
@@ -159,6 +161,7 @@ nunca um arquivo novo.
 | Morfina | emergencia | Opioide | — | [morfina.md](morfina.md) |
 | Naloxona | emergencia | Antagonista opioide | — | [naloxona.md](naloxona.md) |
 | Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
+| Nimodipina | emergencia | Bloqueador de canal de cálcio | — | [nimodipina.md](nimodipina.md) |
 | Nitroglicerina EV | emergencia | Nitrato | — | [nitroglicerina.md](nitroglicerina.md) |
 | Nitroprussiato de sódio | emergencia | Vasodilatador | — | [nitroprussiato.md](nitroprussiato.md) |
 | Noradrenalina (norepinefrina) | emergencia | Vasopressor | — | [noradrenalina.md](noradrenalina.md) |
@@ -190,6 +193,7 @@ nunca um arquivo novo.
 | Vortioxetina | psicofarmaco | Multimodal | sim | [vortioxetina.md](vortioxetina.md) |
 | Zolpidem | psicofarmaco | Hipnótico Z | sim | [zolpidem.md](zolpidem.md) |
 | Zopiclona | psicofarmaco | Hipnótico Z | sim | [zopiclona.md](zopiclona.md) |
+| Ziprasidona | psicofarmaco | Atípico | — | [ziprasidona.md](ziprasidona.md) |
 | Zuclopentixol | psicofarmaco | Típico (tioxanteno) | — | [zuclopentixol.md](zuclopentixol.md) |
 
 ## Estrutura
