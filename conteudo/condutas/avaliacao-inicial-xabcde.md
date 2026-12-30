@@ -2,100 +2,88 @@
 titulo: Avaliação inicial — XABCDE
 area: emerg
 ordem: 2
-tags: trauma · avaliação primária · paciente grave · ABCDE · ATLS · hemorragia · choque indiferenciado
-fontes: American College of Surgeons, ATLS — Advanced Trauma Life Support · CRASH-2 e CRASH-3 (ácido tranexâmico) · Protocolo RUSH
-status: migrado
-atualizado: 2026-12-07
+tags: trauma · avaliação primária · paciente grave · ABCDE · ATLS · hemorragia · choque hemorrágico · torniquete · ácido tranexâmico · transfusão maciça · coluna cervical · pneumotórax
+fontes: eu-trauma-sangramento-2023, nice-trauma, nice-coluna, rcuk-abcde
+status: revisado
+atualizado: 2026-12-30
 ---
 
-> [!nota] **Princípio:** avaliar e tratar na ordem — só passar para a próxima letra depois de corrigir o que encontrou. Reavaliar do início a cada deterioração clínica.
+Use diante de trauma ou paciente grave: avaliar em ordem, tratar o que achar antes de passar adiante e recomeçar a cada piora. Sem sangramento externo exsanguinante, começar no A.
 
-1. **X — Exsanguinação:** hemorragia exsanguinante.
-2. **A — Via aérea:** via aérea e coluna cervical.
-3. **B — Respiração:** ventilação e oxigenação.
-4. **C — Circulação:** circulação e controle do sangramento.
-5. **D — Neurológico:** estado neurológico.
-6. **E — Exposição:** exposição e controle térmico.
+## Conduta
 
-## X — Hemorragia exsanguinante
+### 1. X — Sangramento que mata agora
 
-O X vem antes do A porque hemorragia exsanguinante mata em minutos — precede até a via aérea. Em contexto não traumático, começar direto no A.
-
-| Avaliar | Conduta |
+| Situação | O que fazer |
 |---|---|
-| Sangramento externo maciço visível | Compressão direta firme; se em membro e refratário: **torniquete** proximal à lesão, anotar o horário |
-| Sangramento em junção (axila, virilha, pescoço) | Compressão + curativo hemostático (gaze com agente hemostático), empacotamento da ferida |
-| Antifibrinolítico | [Ácido tranexâmico](#farmaco-acido-tranexamico) 1 g EV em 10 min + 1 g em 8 h — iniciar em até 3 h do trauma |
+| Sangramento externo | **Compressão direta** com curativo |
+| Membro, compressão falhou e há risco de vida | **Torniquete** |
+| Suspeita de fratura de pelve (trauma fechado de alta energia) | **Cinta pélvica** (improvisar só se a própria não servir) |
+| Sangramento ativo ou suspeito | **[Ácido tranexâmico](#farmaco-acido-tranexamico) 1 g EV em 10 min + 1 g em 8 h, o quanto antes e só até 3 h do trauma** |
 
-## A — Via aérea e proteção cervical
+### 2. A — Via aérea com proteção cervical
 
-| Avaliar | Conduta |
+- Obstrução, **Glasgow ≤ 8**, hipoventilação ou hipoxemia: **via aérea definitiva sem demora** ([intubação em sequência rápida](#tema-intubacao-sequencia-rapida)). Se falhar: manobras básicas e supraglótico até via cirúrgica.
+- **Estabilizar a coluna cervical com as mãos**, sobretudo na manipulação da via aérea, e não mobilizar o resto da coluna.
+- Imobilização completa se houver: outra lesão dolorosa que distraia, álcool ou droga, confusão, rebaixamento, dor na coluna, fraqueza ou alteração de sensibilidade em mãos ou pés, priapismo, doença ou cirurgia prévia da coluna.
+
+### 3. B — Ventilação
+
+- Evitar hipoxemia e, fora da exsanguinação iminente, hiperóxia. **Normoventilar.**
+- Examinar: expansão, percussão, ausculta, posição da traqueia, enfisema de subcutâneo, FR e SpO₂.
+
+| Achado | O que fazer |
 |---|---|
-| Fala normalmente? | Via aérea pérvia — seguir para o B |
-| Estridor, rouquidão, gorgolejo, agitação | Obstrução iminente — aspirar, elevação do mento ou tração da mandíbula (*jaw thrust* se trauma), cânula orofaríngea (Guedel) ou nasofaríngea |
-| Glasgow ≤8, incapacidade de proteger a via aérea, queimadura de via aérea, trauma facial grave | **Via aérea definitiva (IOT)** — ver «Intubação e sequência rápida» nesta área |
-| Suspeita de lesão cervical | Estabilização manual em linha durante toda a manipulação; colar cervical |
+| **Pneumotórax hipertensivo** com instabilidade ou desconforto respiratório grave | **Descomprimir antes da imagem**: toracostomia aberta seguida de dreno (se não houver quem faça, por agulha) |
+| Pneumotórax aberto | Curativo oclusivo simples e vigiar hipertensão |
+| Depois de descomprimir | Vigiar recorrência |
 
-> [!aviso] Sinais de lesão inalatória (queimadura de face, vibrissas chamuscadas, escarro carbonáceo, rouquidão) → intubar **precocemente**, antes de o edema fechar a via aérea.
+eFAST negativo **não** exclui pneumotórax.
 
-## B — Ventilação e oxigenação
+### 4. C — Circulação e hemorragia
 
-| Avaliar | Conduta |
+- Acesso venoso periférico calibroso (14–16 G); se falhar, **intraósseo**.
+- **Reposição restritiva até controlar o sangramento: PAS 80–90 mmHg** (PAM 50–60).
+- **TCE grave (Glasgow ≤ 8): PAM ≥ 80 mmHg.** TCE ou lesão medular: não fazer hipotensão permissiva. Cuidado no idoso.
+- **Sangramento ativo no hospital: hemocomponentes, não cristaloide** (NICE). Sem hemocomponente disponível e hipotenso: SF 0,9% ou cristaloide balanceado; evitar Ringer lactato no TCE grave e coloides.
+- Não atingiu a pressão-alvo: **[noradrenalina](#farmaco-noradrenalina)**; disfunção miocárdica: [dobutamina](#farmaco-dobutamina).
+- **Procurar a fonte**: tórax, abdome, pelve, retroperitônio, ossos longos.
+
+| Hemocomponentes e coagulação | Alvo ou dose |
 |---|---|
-| Inspeção, palpação, percussão, ausculta; FR, SpO₂, expansibilidade | O₂ suplementar para SpO₂ ≥94%; considerar VNI se indicada |
-| **Pneumotórax hipertensivo** — MV abolido, hipertimpanismo, turgência jugular, desvio da traqueia, hipotensão | Diagnóstico **clínico** (não esperar RX) — descompressão imediata com agulha no 2º EIC na linha hemiclavicular ou no 5º EIC na linha axilar média → dreno torácico |
-| **Pneumotórax aberto** (ferida soprante) | Curativo de 3 pontas (valvulado) → dreno torácico em local separado da ferida |
-| **Hemotórax maciço** — MV abolido + macicez + choque | Dreno torácico + reposição volêmica; toracotomia se drenagem inicial >1.500 mL ou >200 mL/h por 2–4 h |
-| **Tórax instável** (retalho costal) ou contusão pulmonar | Analgesia adequada, O₂, suporte ventilatório se insuficiência respiratória |
+| Transfusão maciça | Plasma : hemácias **1:1** (NICE); a europeia aceita no mínimo 1:2, com plaquetas em proporção alta |
+| Hemoglobina | 7–9 g/dL |
+| Plaquetas | > 50 mil; **> 100 mil no TCE** |
+| Fibrinogênio ≤ 1,5 g/L | [Fibrinogênio](#farmaco-fibrinogenio) 3–4 g ou crioprecipitado |
+| Cálcio ionizado | Manter normal; repor ([gluconato](#farmaco-gluconato-calcio) ou cloreto de cálcio) |
+| Em varfarina e sangrando | **[Complexo protrombínico](#farmaco-complexo-protrombinico) + [vitamina K](#farmaco-vitamina-k) 5–10 mg EV**; não usar plasma para reverter |
 
-## C — Circulação e controle da hemorragia
+Passar a guiar por coagulograma, fibrinogênio, plaquetas ou tromboelastografia assim que houver.
 
-| Avaliar | Conduta |
-|---|---|
-| PA, FC, pulsos, perfusão periférica (TEC), nível de consciência, diurese | 2 acessos venosos calibrosos (14–16 G); se falhar, acesso intraósseo |
-| Reposição volêmica inicial | Cristaloide aquecido 1 L (adulto) em bolus, reavaliando a resposta — evitar sobrecarga |
-| Choque hemorrágico persistente | Hemotransfusão precoce; protocolo de transfusão maciça (concentrado de hemácias : plasma : plaquetas ≈ 1:1:1) |
-| Sangramento oculto ("*on the floor and four more*") | Tórax, abdome, retroperitônio/pelve, ossos longos — além do sangramento externo |
-| Tamponamento cardíaco (tríade de Beck: hipotensão, turgência jugular, bulhas abafadas) | USG/FAST; pericardiocentese ou toracotomia |
-| Fratura de pelve instável | Cinta pélvica ou lençol amarrado ao nível dos trocânteres |
+Instável que não responde: **cirurgia de controle de danos** ou radiologia intervencionista, sem atrasar com exames.
 
-> [!nota] **Hipotensão permissiva** (PAS-alvo ~90 mmHg) até o controle cirúrgico do sangramento, **exceto no TCE** — nele a hipotensão piora a lesão secundária e a PA deve ser mantida normal.
+### 5. D — Neurológico
 
-## D — Avaliação neurológica
+- [Glasgow](#ferramenta-glasgow) e pupilas (tamanho, simetria, fotorreação), em série.
+- **Glicemia capilar sempre**: < 72 mg/dL, tratar ([glicose](#farmaco-glicose-50)).
+- Antes de atribuir ao cérebro, corrigir hipóxia e hipotensão; rever sedativos e opioides.
+- Sinais de herniação: hiperventilar como medida de resgate ([hipertensão intracraniana](#tema-hipertensao-intracraniana)).
 
-| Avaliar | Conduta |
-|---|---|
-| [Escala de coma de Glasgow](#ferramenta-glasgow) (ocular 4 + verbal 5 + motor 6) | Glasgow ≤8 → via aérea definitiva |
-| Pupilas (tamanho, simetria, fotorreação) | Anisocoria ou midríase fixa → suspeitar de herniação; TC de crânio urgente |
-| **Glicemia capilar — sempre** | Hipoglicemia é causa reversível de rebaixamento: [glicose 50%](#farmaco-glicose-50) 4 ampolas EV |
-| Déficit focal, sinais de hipertensão intracraniana | Cabeceira a 30°, normocapnia, evitar hipotensão e hipóxia; NaCl 20% ou manitol (ver [Hipertensão intracraniana](#tema-hipertensao-intracraniana)) |
+### 6. E — Exposição, temperatura e exames
 
-Reavaliar o Glasgow em série — a tendência (melhora ou piora) importa mais que o valor isolado.
+- Despir e examinar tudo, **evitando perda de calor**; aquecer para manter normotermia.
+- Instável: só a imagem que muda a conduta (radiografia de tórax e pelve, FAST). **FAST negativo não exclui sangramento.**
+- Estável ou respondendo: **TC de corpo inteiro** direto, sem FAST antes (trauma fechado com múltiplas lesões).
+- Lactato (ou excesso de base), hemoglobina seriada (a primeira pode vir normal), coagulograma, fibrinogênio, tipagem.
+- Analgesia: morfina EV titulada; cetamina em dose analgésica como segunda opção.
+- História: paciente, familiares, equipe de resgate, prontuário.
 
-## E — Exposição e controle térmico
+## Diagnóstico
 
-| Avaliar | Conduta |
-|---|---|
-| Despir completamente; examinar o dorso com rolamento em bloco | Procurar lesões ocultas, ferimentos por arma, deformidades |
-| Temperatura | **Prevenir hipotermia ativamente** — cobertores ou manta térmica, fluidos e hemoderivados aquecidos, ambiente aquecido |
+- **Índice de choque** = FC ÷ PAS (normal 0,5–0,7). ≥ 0,9–1 sugere maior necessidade de transfusão. Olhar também a pressão de pulso.
+- [Classes de choque hemorrágico](#ferramenta-atls).
+- **Coluna cervical (regra canadense):** alto risco se ≥ 65 anos, mecanismo perigoso (queda > 1 m ou 5 degraus, carga axial, alta velocidade, capotamento, ejeção, bicicleta) ou parestesia nos membros. Sem isso, com um fator de baixo risco (colisão traseira leve, sentado confortável, deambulou, sem dor na linha média, dor tardia) e girando o pescoço 45° para os dois lados: sem risco.
 
-> [!aviso] **Tríade letal do trauma:** hipotermia + acidose + coagulopatia — cada uma agrava as outras. Prevenir a hipotermia desde o início é parte do tratamento do choque, não detalhe de conforto.
+## Em outras condutas
 
-## Depois do XABCDE
-
-- Reavaliar do início (X → E) a cada mudança clínica ou após cada intervenção.
-- Monitorização contínua: ECG, oximetria, PA, capnografia se intubado.
-- Exames conforme a suspeita: gasometria, hemograma, tipagem, lactato, FAST ou outra imagem.
-- Avaliação secundária: história AMPLA (alergias, medicações, passado médico, líquidos/última refeição, ambiente/evento) + exame da cabeça aos pés.
-- Analgesia adequada e definição do destino (centro cirúrgico, UTI, transferência).
-
-## Choque indiferenciado — tipo e droga de escolha
-
-| Tipo | Pistas | Conduta |
-|---|---|---|
-| **Hipovolêmico ou hemorrágico** | Contexto (perda, trauma), jugulares colabadas; USG: VCI colabada | Volume e hemocomponentes; vasopressor só como ponte |
-| **Cardiogênico** | Congestão, B3; eco: disfunção de VE | Noradrenalina (ampola de 4 mL = 4 mg de base; o rótulo "2 mg/mL" é do sal) para PAM ≥65 + dobutamina {peso:2-20:mcg/min:0} (12,5 mg/mL, ampola de 20 mL = 250 mg); tratar a causa (IAM → cateterismo) |
-| **Obstrutivo** | TEP maciço, tamponamento, pneumotórax hipertensivo | Tratar o mecanismo: trombólise, pericardiocentese ou descompressão |
-| **Distributivo** | Extremidades quentes, vasodilatação | Séptico: {peso:30:mL:0} + noradrenalina (ampola de 4 mL = 4 mg de base; o rótulo "2 mg/mL" é do sal) em 1ª linha ± vasopressina 0,03 U/min (20 U/mL, ampola de 1 mL) · Anafilático: adrenalina IM · Neurogênico: volume + noradrenalina |
-
-> [!nota] **Noradrenalina é a 1ª escolha no choque indiferenciado** — iniciar {peso:0.05-0.1:mcg/min:1} e titular (diluições em [Aminas vasoativas](#tema-aminas-vasoativas)). USG à beira-leito (protocolo RUSH) diferencia rápido. Refratário: pensar em insuficiência adrenal (hidrocortisona 50 mg 6/6 h), acidose e hipocalcemia.
+[Choque](#tema-choque) · [Hemocomponentes](#tema-hemocomponentes) · [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria) · [Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial)

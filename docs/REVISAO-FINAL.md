@@ -172,6 +172,7 @@ do registro, falta ver se o trecho está nela; **decidir** = há fonte, mas dive
 | `cefaleia`, `crise-convulsiva`, `disturbi-calcio-magnesio`, `disturbi-potasio`, `hipertensao-intracraniana`, `meningite`, `vertigem` | Tabelas "Esquema do guia" (doses vindas só do guia antigo) | Conferir dose a dose | aberto |
 | Psiquiatria | Hipomania e transtorno de pânico; zonas I–IV do AUDIT | DSM-5-TR não aberto; manual da OMS (AUDIT) | aberto |
 | Todo o repositório | 11 referências citadas sem link; 57 condutas e 44 fichas com fonte fora do registro | Lista no fim do `python scripts/build.py` | aberto |
+| `avaliacao-inicial-xabcde` | Saíram sem fonte aberta: SpO₂ ≥ 94% no trauma; 2º/5º espaço intercostal na punção; toracotomia no hemotórax > 1.500 mL ou 200 mL/h; tórax instável; lesão inalatória; tamponamento e pericardiocentese; 1 L de cristaloide em bolus; cabeceira a 30° e NaCl 20%/manitol (ficam na conduta de HIC); avaliação secundária AMPLA; tríade letal; tabela de choque indiferenciado (repetia a conduta de choque) | ATLS (pago); diretriz aberta de trauma torácico | aberto |
 
 Decidido pelo Markim em 2026-12-30: tiamina no Wernicke fica em 500 mg EV 8/8 h (`msd-wernicke`), apesar de a EFNS 2010
 (`efns-wernicke`) dar 200 mg 3×/dia.
