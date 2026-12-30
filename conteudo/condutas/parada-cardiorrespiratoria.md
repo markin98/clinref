@@ -14,12 +14,16 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 
 ### 1. Começar a RCP e monitorar
 
+> [!resumo] compressões · ventilação · monitor
+
 - Começar as compressões, ventilar com bolsa-valva-máscara com oxigênio e ligar o monitor ou desfibrilador (AHA).
 - **Compressões:** ≥ 5 cm de profundidade, **100–120/min**, deixando o tórax voltar; mínimo de pausas; trocar o compressor **a cada 2 min** ou antes, se cansar (AHA).
 - **Sem via aérea avançada: 30:2.** Não hiperventilar (AHA).
 - Checar o ritmo a cada 2 min.
 
 ### 2. Ritmo chocável — FV ou TV sem pulso
+
+> [!resumo] choque · RCP · adrenalina · antiarrítmico
 
 1. **Choque** → RCP 2 min; acesso venoso (AHA).
 2. Ainda chocável: **choque** → RCP 2 min + **adrenalina 1 mg** e a cada 3–5 min; considerar via aérea avançada e capnografia (AHA).
@@ -32,11 +36,15 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 
 ### 3. Ritmo não chocável — assistolia ou AESP
 
+> [!resumo] não chocar · adrenalina cedo
+
 1. **Não chocar.**
 2. **Adrenalina 1 mg o quanto antes** → RCP 2 min; adrenalina a cada 3–5 min; considerar via aérea avançada e capnografia (AHA).
 3. Checar o ritmo: virou chocável, ir para o passo 2; não, RCP 2 min e tratar as causas reversíveis (AHA).
 
 ### 4. Fármacos na PCR
+
+> [!resumo] adrenalina · amiodarona · lidocaína
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
@@ -48,6 +56,8 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 
 ### 5. Acesso, via aérea e oxigênio
 
+> [!resumo] acesso venoso ou IO · capnografia
+
 - **Acesso venoso primeiro**; **intraósseo** se o venoso falhar ou não for possível; central só se os dois falharem, com quem saiba (AHA). A RCUK passa para o IO depois de 2 tentativas venosas (RCUK).
 - **Oxigênio na maior concentração possível** durante a RCP (AHA).
 - **Via aérea:** bolsa-valva-máscara ou via aérea avançada (tubo ou supraglótico), conforme a situação e a experiência de quem faz. Se intubar vai parar as compressões, adiar até falharem a RCP e os primeiros choques, ou até o RCE (AHA). Ver [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
@@ -56,11 +66,15 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 
 ### 6. Monitorar a RCP e reconhecer o RCE
 
+> [!resumo] ETCO₂ guia a qualidade e avisa o retorno
+
 - Usar ETCO₂ (ou pressão arterial invasiva) para ajustar a qualidade da RCP. **ETCO₂ < 10 mmHg** se associa a desfecho ruim; mirar **≥ 10 e de preferência ≥ 20 mmHg** (AHA).
 - **Subida abrupta do ETCO₂** (em geral > 10 mmHg) ou onda arterial com ritmo organizado sugerem RCE — confirmar o pulso (AHA).
 - Ultrassom à beira do leito: só sem prolongar as pausas (AHA).
 
 ### 7. Causas reversíveis — 5 H e 5 T
+
+> [!resumo] 5 H e 5 T
 
 | 5 H | 5 T |
 |---|---|
@@ -77,6 +91,8 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 - Hipercalemia: [Distúrbios do potássio](#tema-disturbi-potasio). Tóxicos: [Toxíndromes e antídotos](#tema-toxindromes-antidotos). IAM: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda). Hipotermia: [Emergências de temperatura](#tema-emergencias-temperatura).
 
 ### 8. Quando parar
+
+> [!resumo] decisão multimodal, nunca só o ETCO₂
 
 - Decisão **multimodal**. Intubado com **ETCO₂ que não passa de 10 mmHg depois de 20 min** de suporte avançado: pode compor a decisão de parar — **nunca sozinho** (AHA).
 - **Não intubado: não usar nenhum corte de ETCO₂** para parar (AHA).

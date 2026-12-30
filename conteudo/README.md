@@ -73,6 +73,8 @@ Exemplo: `condutas/avaliacao-inicial-xabcde.md`. O app cuida do resto (selo, "Ab
 uma ficha no mesmo ponto, Fontes recolhidas).
 
 - Um `###` por decisão ou etapa, com título curto. `### 1. Título` ou `### X — Título` vira selo.
+- Logo abaixo de cada `###`, `> [!resumo] …` (até 70 caracteres, separado por `·`): aparece com o card
+  fechado. Só o que o passo já diz, sem doses.
 - Passo longo se divide com `####` (ex.: `#### Acesso e pressão`).
 - "Situação → o que fazer" em tabela de **duas** colunas (vira lista compacta). Fármaco com dose,
   indicação e cuidados em tabela de três ou quatro colunas (vira um cartão por fármaco).

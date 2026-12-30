@@ -14,6 +14,8 @@ Use diante de trauma ou paciente grave: avaliar em ordem, tratar o que achar ant
 
 ### X — Sangramento que mata agora
 
+> [!resumo] compressão · torniquete · cinta pélvica · tranexâmico
+
 | Situação | O que fazer |
 |---|---|
 | Sangramento externo | **Compressão direta** com curativo |
@@ -23,11 +25,15 @@ Use diante de trauma ou paciente grave: avaliar em ordem, tratar o que achar ant
 
 ### A — Via aérea com proteção cervical
 
+> [!resumo] intubar se Glasgow ≤ 8 · proteger a coluna
+
 - Obstrução, **Glasgow ≤ 8**, hipoventilação ou hipoxemia: **via aérea definitiva sem demora** ([intubação em sequência rápida](#tema-intubacao-sequencia-rapida)). Se falhar: manobras básicas e supraglótico até via cirúrgica.
 - **Estabilizar a coluna cervical com as mãos**, sobretudo na manipulação da via aérea, e não mobilizar o resto da coluna.
 - Imobilização completa se houver: outra lesão dolorosa que distraia, álcool ou droga, confusão, rebaixamento, dor na coluna, fraqueza ou alteração de sensibilidade em mãos ou pés, priapismo, doença ou cirurgia prévia da coluna.
 
 ### B — Ventilação
+
+> [!resumo] normoventilar · descomprimir pneumotórax hipertensivo
 
 - Evitar hipoxemia e, fora da exsanguinação iminente, hiperóxia. **Normoventilar.**
 - Examinar: expansão, percussão, ausculta, posição da traqueia, enfisema de subcutâneo, FR e SpO₂.
@@ -41,6 +47,8 @@ Use diante de trauma ou paciente grave: avaliar em ordem, tratar o que achar ant
 eFAST negativo **não** exclui pneumotórax.
 
 ### C — Circulação e hemorragia
+
+> [!resumo] acesso · PA-alvo · hemocomponentes · achar a fonte
 
 #### Acesso e pressão
 
@@ -70,12 +78,16 @@ Passar a guiar por coagulograma, fibrinogênio, plaquetas ou tromboelastografia 
 
 ### D — Neurológico
 
+> [!resumo] Glasgow · pupilas · glicemia
+
 - [Glasgow](#ferramenta-glasgow) e pupilas (tamanho, simetria, fotorreação), em série.
 - **Glicemia capilar sempre**: < 72 mg/dL, tratar ([glicose](#farmaco-glicose-50)).
 - Antes de atribuir ao cérebro, corrigir hipóxia e hipotensão; rever sedativos e opioides.
 - Sinais de herniação: hiperventilar como medida de resgate ([hipertensão intracraniana](#tema-hipertensao-intracraniana)).
 
 ### E — Exposição, temperatura e exames
+
+> [!resumo] despir · aquecer · imagem · exames
 
 - Despir e examinar tudo, **evitando perda de calor**; aquecer para manter normotermia.
 - Instável: só a imagem que muda a conduta (radiografia de tórax e pelve, FAST). **FAST negativo não exclui sangramento.**

@@ -14,6 +14,8 @@ Use diante de hipoperfusão por falha da bomba: pele fria, congestão, lactato �
 
 ### 1. Estagiar pelo SCAI e repetir
 
+> [!resumo] A (sob risco) a E (extremo), em série
+
 | Estágio | Quadro |
 |---|---|
 | A — sob risco | Sem sinal de choque; PAS ≥ 100 mmHg, pulmão limpo, lactato normal |
@@ -26,10 +28,14 @@ Reclassificar em série. Parada com possível lesão neurológica: anotar o modi
 
 ### 2. Tratar a causa
 
+> [!resumo] IAM: revascularizar cedo · ECG e eco
+
 - **IAM: revascularização precoce** ([síndrome coronariana aguda](#tema-sindrome-coronariana-aguda)).
 - ECG e ecocardiograma; corrigir [arritmia](#tema-arritmias-ecg) e procurar complicação mecânica.
 
 ### 3. Sustentar
+
+> [!resumo] noradrenalina · dobutamina · transferir cedo
 
 - **[Noradrenalina](#farmaco-noradrenalina) primeiro**; com dopamina houve mais arritmia e, no cardiogênico, mais morte.
 - **[Dobutamina](#farmaco-dobutamina)** se a hipoperfusão persiste com volume e PA corrigidos.
@@ -37,6 +43,8 @@ Reclassificar em série. Parada com possível lesão neurológica: anotar o modi
 - **Transferir cedo** para centro de choque quem não estabiliza.
 
 ### 4. Suporte mecânico no IAM
+
+> [!resumo] balão, ECMO e Impella: o que mostraram
 
 | Dispositivo | O que os ensaios mostraram |
 |---|---|

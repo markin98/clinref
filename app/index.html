@@ -77,13 +77,13 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .quick-head .ib{width:44px;height:44px;color:var(--mut)}
 .quick-head .ib:hover{color:var(--acc)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.tile{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:108px;padding:12px;border-radius:24px;border:1px solid var(--line);background:var(--card2);text-decoration:none;color:var(--ink)}
+.tile{display:flex;align-items:center;gap:10px;min-height:64px;padding:10px;border-radius:18px;border:1px solid var(--line);background:var(--card2);text-decoration:none;color:var(--ink)}
 .tile[data-tone]{background:var(--cat-s);border-color:var(--cat)}
 .tile[data-tone] .ic{background:var(--cat-s);color:var(--cat);border:1px solid var(--cat)}
 .tile[data-tone]{transition:border-color .15s ease}
 .tile[data-tone]:hover{border-color:var(--mut);background:color-mix(in srgb,var(--cat-s) 82%,var(--cat))}
-.tile .ic{width:36px;height:36px;border-radius:11px;background:var(--line);display:grid;place-items:center;color:var(--ink)}
-.tile .lb{background:var(--card);border-radius:14px;padding:9px 12px;font-weight:500;line-height:1.3;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.tile .ic{flex:none;width:36px;height:36px;border-radius:11px;background:var(--line);display:grid;place-items:center;color:var(--ink)}
+.tile .lb{min-width:0;font-size:14.5px;font-weight:500;line-height:1.25;overflow-wrap:anywhere}
 .tile:hover{border-color:var(--mut)}
 .tile .ic svg.i{width:20px;height:20px}
 .quick-editor{width:min(560px,calc(100vw - 24px));max-height:min(84vh,760px);padding:0;border:1px solid var(--line);border-radius:24px;background:var(--card);color:var(--ink);box-shadow:0 16px 48px rgba(0,0,0,.28)}
@@ -132,6 +132,9 @@ details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
 .conduta-section-body{padding:4px 14px 14px}
 .conduta-section .selo{flex:none;width:32px;height:32px;border-radius:10px;background:var(--cat-s,var(--acc-s));color:var(--cat,var(--acc));display:grid;place-items:center;font-weight:700;font-size:15px}
 .conduta-section.passo>summary h2{border:0;padding-left:0}
+.conduta-section .tit{flex:1;min-width:0}
+.conduta-section .resumo{display:block;margin-top:2px;font-size:13px;line-height:1.35;color:var(--mut)}
+.conduta-section[open] .resumo{display:none}
 .conduta-section h4{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin:18px 2px 6px}
 .passos-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 2px 0}
 .passos-hd .divisa{margin:0}
@@ -545,7 +548,7 @@ function condutaBlocks(b){
  for(const x of b){if(x.t==='h'){current={title:x.x,blocks:[]};sections.push(current)}else if(current)current.blocks.push(x);else before.push(x)}
  const ab=sections.findIndex(s=>ABORDAGEM.includes(s.title));
  // "1. Título" ou "X — Título" viram selo + título.
- const card=(titulo,corpo,aberto,passo)=>{const m=passo&&titulo.match(/^(?:(\d{1,2})\.|([A-Z])\s+—)\s+(.*)$/);return`<details class="conduta-section${passo?' passo':''}"${aberto?' open':''}><summary>${m?`<span class="selo">${m[1]||m[2]}</span>`:''}<h2>${md(m?m[3]:titulo)}</h2><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`};
+ const card=(titulo,corpo,aberto,passo)=>{const res=corpo[0]?.t==='resumo'?corpo[0].x:'';if(res)corpo=corpo.slice(1);const m=passo&&titulo.match(/^(?:(\d{1,2})\.|([A-Z])\s+—)\s+(.*)$/);return`<details class="conduta-section${passo?' passo':''}"${aberto?' open':''}><summary>${m?`<span class="selo">${m[1]||m[2]}</span>`:''}<span class="tit"><h2>${md(m?m[3]:titulo)}</h2>${res?`<small class="resumo">${md(res)}</small>`:''}</span><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`};
  return blocks(before)+sections.map((s,i)=>{
   const div=i===ab?'<p class="divisa">Abordagem completa</p>':'';
   // Conduta em passos (###): um card por passo, o primeiro aberto.

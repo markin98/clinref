@@ -14,6 +14,8 @@ Use para avaliar e reavaliar a perfusão no choque. Nenhum marcador vale sozinho
 
 ### 1. Enchimento capilar
 
+> [!resumo] dedo indicador · alterado acima de 3 s
+
 1. Face ventral da **falange distal do indicador direito**.
 2. Comprimir com lâmina de vidro até empalidecer e manter **10 segundos**.
 3. Soltar e cronometrar o retorno da cor. **Alterado: > 3 s.**
@@ -22,6 +24,8 @@ Use para avaliar e reavaliar a perfusão no choque. Nenhum marcador vale sozinho
 - Guiar a ressuscitação precoce do séptico pelo TEC, junto com pressão de pulso, PAD, teste de volume e eco, deu melhor resultado composto (morte, tempo de suporte e de internação) que o cuidado usual.
 
 ### 2. Pressão de pulso e diastólica
+
+> [!resumo] débito baixo ou vasodilatação?
 
 | Achado | Sugere | O que fazer |
 |---|---|---|
@@ -33,6 +37,8 @@ Os cortes são os do algoritmo do ANDROMEDA-SHOCK-2, no choque séptico.
 
 ### 3. Lactato e gasometria venosa central
 
+> [!resumo] lactato seriado · delta pCO₂ · SvcO₂
+
 | Marcador | Leitura | Limite |
 |---|---|---|
 | Lactato | > 2 mmol/L acompanha o choque; **dosar em série** | Cai devagar e sobe por outras causas: não é meta isolada |
@@ -40,6 +46,8 @@ Os cortes são os do algoritmo do ANDROMEDA-SHOCK-2, no choque séptico.
 | SvcO₂ | < 70% com lactato alto: oferta insuficiente | Normal ou alta não exclui hipoperfusão |
 
 ### 4. Ultrassom no choque sem causa clara (RUSH)
+
+> [!resumo] coração · VCI e pulmão · vasos
 
 | Onde | Olhar | Achado |
 |---|---|---|

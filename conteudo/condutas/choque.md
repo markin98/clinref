@@ -14,6 +14,8 @@ Use diante de adulto com sinais de má perfusão, **mesmo com pressão normal**:
 
 ### 1. Reconhecer
 
+> [!resumo] pele · rim · cérebro · lactato
+
 | Janela | Alterado quando |
 |---|---|
 | Pele | Fria e pegajosa, pálida ou cianótica, moteada; enchimento capilar (TEC) > 3 s |
@@ -24,6 +26,8 @@ Use diante de adulto com sinais de má perfusão, **mesmo com pressão normal**:
 - [Como medir e interpretar cada sinal](#tema-choque-perfusao).
 
 ### 2. Qual dos quatro tipos
+
+> [!resumo] hipovolêmico · cardiogênico · obstrutivo · distributivo
 
 | Tipo | Débito e pele | Jugulares / VCI | Pensar em |
 |---|---|---|---|
@@ -36,6 +40,8 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 
 ### 3. Volume
 
+> [!resumo] prova de volume e reavaliar
+
 - **Prova de volume:** cristaloide, no mínimo {peso:4:mL:0} (cerca de 250 mL), e **reavaliar em seguida** (TEC, moteamento, PA, débito, lactato).
 - Antes de repetir, testar se responde a volume (manobras dinâmicas; PVC isolada não serve).
 - **Elevação passiva das pernas:** partir do semissentado, deitar o tronco e elevar as pernas; **débito ou VTI sobe ≥ 10%** = responde. Medir o débito, não só a PA; voltar à posição inicial e confirmar o retorno.
@@ -44,6 +50,8 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 > [!aviso] **Parar o volume** se a prova não trouxe ganho ou apareceram linhas B ou piora da oxigenação. Responder a volume não basta: pesar o benefício contra a sobrecarga.
 
 ### 4. Vasopressor e inotrópico
+
+> [!resumo] noradrenalina primeiro · o que somar
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
@@ -57,6 +65,8 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 - Linha arterial em quem precisa de vasopressor. Preparo: [aminas vasoativas](#tema-aminas-vasoativas).
 
 ### 5. Choque séptico
+
+> [!resumo] antimicrobiano cedo · fluido · PAM · corticoide
 
 | Item | O que fazer |
 |---|---|
@@ -72,6 +82,8 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 | UTI | Em até 6 h quando indicada |
 
 ### 6. Não respondeu
+
+> [!resumo] rever o tipo, o volume e o foco
 
 - Refazer o diagnóstico do tipo: ecocardiograma e débito cardíaco.
 - **Tamponamento, pneumotórax hipertensivo ou TEP** não vistos.

@@ -73,6 +73,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     const letras = await page.$$eval('.passo .selo', s => s.map(x => x.textContent));
     ok(letras.slice(0, 6).join('') === 'XABCDE', 'XABCDE: um card por letra', letras);
     ok(await page.$$eval('.conduta-section[open]', d => d.length) === 1, 'só o primeiro passo abre sozinho');
+    ok(await page.locator('.passo:not([open]) .resumo').first().isVisible() && !await page.locator('.passo[open] .resumo').isVisible(), 'resumo aparece só no card fechado');
     await page.click('.abrir');
     ok(await page.$$eval('.passo:not([open])', d => d.length) === 0, '"Abrir tudo" abre todos os passos');
     ok(await page.textContent('.abrir') === 'Fechar tudo', 'e o botão passa a fechar');
