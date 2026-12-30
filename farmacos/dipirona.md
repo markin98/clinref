@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: analgesico-antipiretico
 farmaco: Dipirona (metamizol)
 classe: Analgésico e antitérmico (pirazolona)
 guias_relacionados: [paciente_critico, plantao]

@@ -110,7 +110,7 @@ Cianose que **não melhora com O₂**, sangue achocolatado, SpO₂ travada em ~8
 
 ## Síndrome serotoninérgica
 
-Suspender o agente e usar benzodiazepínico. Tríade: alteração mental, hiperatividade autonômica e **hiper-reflexia com clônus de predomínio em membros inferiores** — o clônus é o que a separa da síndrome neuroléptica maligna (que é rígida e de instalação lenta). Resfriamento; ciproeptadina 12 mg VO de ataque, depois 2 mg de 2/2 h nos casos moderados; casos graves podem exigir bloqueio neuromuscular.
+Suspender o agente e usar benzodiazepínico. Tríade: alteração mental, hiperatividade autonômica e **hiper-reflexia com clônus de predomínio em membros inferiores** — o clônus é o que a separa da síndrome neuroléptica maligna (que é rígida e de instalação lenta). Resfriamento; [ciproeptadina](#farmaco-ciproeptadina) 12 mg VO de ataque, depois 2 mg de 2/2 h nos casos moderados; casos graves podem exigir bloqueio neuromuscular.
 
 ## Pistas laboratoriais e de ECG
 

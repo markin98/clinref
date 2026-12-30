@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: antiagregante
 farmaco: AAS (ácido acetilsalicílico)
 classe: Antiagregante plaquetário (inibidor da COX)
 guias_relacionados: [paciente_critico, plantao]

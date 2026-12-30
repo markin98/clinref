@@ -1,5 +1,5 @@
 ---
-tipo_ficha: psicofarmaco
+tipo_ficha: dependencia
 farmaco: Metadona
 classe_app: DQ
 subclasse: Agonista µ total

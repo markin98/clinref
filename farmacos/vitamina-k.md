@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: hemostasia
 farmaco: Vitamina K (fitomenadiona)
 classe: Vitamina
 guias_relacionados: [paciente_critico, plantao]

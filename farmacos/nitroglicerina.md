@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: hemodinamico
 farmaco: Nitroglicerina EV
 classe: Nitrato
 guias_relacionados: [paciente_critico, plantao]

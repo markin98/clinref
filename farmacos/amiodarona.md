@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: antiarritmico
 farmaco: Amiodarona
 classe: Antiarrítmico
 guias_relacionados: [paciente_critico, plantao]

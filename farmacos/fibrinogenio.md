@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: hemostasia
 farmaco: Fibrinogênio (concentrado)
 classe: Hemostático
 guias_relacionados: [paciente_critico, plantao]

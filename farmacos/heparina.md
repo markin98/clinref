@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: anticoagulante
 farmaco: Heparina não fracionada
 classe: Anticoagulante parenteral
 guias_relacionados: [paciente_critico, plantao]

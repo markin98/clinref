@@ -19,7 +19,7 @@ GASA≥1,1 = transudato (cirrose/IC); <1,1 = exsudato.
 | Situação | Conduta |
 |---|---|
 | Ascite (geral) | Restrição de Na 2g/dia + espironolactona/furosemida, meta perda 0,5kg/dia |
-| PBE (PMN>250 + cultura monobacteriana) | Cefotaxima 2g 8/8h ×5d, ou Ceftriaxona 1g 12/12h ×5–7d |
+| PBE (PMN>250 + cultura monobacteriana) | Cefotaxima 2g 8/8h ×5d, ou [Ceftriaxona](#farmaco-ceftriaxona) 1g 12/12h ×5–7d |
 | Profilaxia 2ária de PBE | Norfloxacino 400mg/dia |
 | Peritonite bacteriana secundária | + Metronidazol, avaliar cirurgia |
 | Profilaxia de SHR na PBE (Albumina) | D1: 1,5g/kg EV 6h; D3: 1g/kg EV 6h |

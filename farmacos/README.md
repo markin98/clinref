@@ -38,6 +38,7 @@ Aprofundar), como títulos `##`, nesta ordem; cada seção é um `###`, com uma 
   `alta_vigilancia: sim` (lista do ISMP), `receituario:` (ex.: `controle especial (C1)`, `B1 (azul)`,
   `antimicrobiano`). Cada selo precisa de fonte na linha `**Fontes:**`.
 - **Dose por peso:** nas abas, `{peso:…}` funciona como nas condutas (`conteudo/README.md`) e a ficha ganha o campo de peso no topo. No cabeçalho e na ficha antiga, não: o build recusa.
+- **Dose em destaque:** no topo de cada indicação, use `> [!dose] dose curta`. O app mostra a dose como uma pílula; abaixo ficam a explicação, os limites e o contexto clínico.
 - **"Usado nas condutas"** é montado pelo build: toda conduta que liga para `#farmaco-<id>` aparece no fim
   da aba Dose (e no fim da ficha antiga). Não escrever essa lista à mão.
 - Sem `## Dose` no corpo, a ficha continua no formato antigo (campos do cabeçalho + "Aprofundar").
@@ -52,19 +53,38 @@ compartilhada entre todos os guias em `arquivo/` — presentes (paciente crític
 psiquiatria) e futuros (cardiologia, gastro etc.) — um fármaco citado em mais de um guia
 tem uma única ficha aqui, nunca uma cópia por guia.
 
-**Três moldes, conforme o perfil de uso do fármaco:**
+**Modelos por perfil de consulta, alinhados aproximadamente às áreas das condutas:**
 
-- **`TEMPLATE-psicofarmaco.md`** — molécula → receptor → circuito → sintoma → efeito
-  adverso, farmacocinética definindo o *timing*. Uso contínuo em psiquiatria.
-- **`TEMPLATE-cronico.md`** — uso contínuo fora de psiquiatria (anti-hipertensivo,
-  anticoagulante oral, hipoglicemiante...). Mecanismo consolidado, sem a profundidade
-  de receptor/circuito.
-- **`TEMPLATE-emergencia.md`** — uso agudo (vasopressor, indução, antídoto). Eixo
-  organizador é dose por contexto/indicação, não receptor — a mesma droga pode ter
-  doses bem diferentes a depender da situação clínica.
+| Área mais próxima | `tipo_ficha` | Estrutura que orienta |
+|---|---|---|
+| Psiquiatria | `psicofarmaco` | Receptor, circuito, titulação, efeitos adversos e farmacocinética. |
+| Dependências | `dependencia` | Indução, manutenção, abstinência, recaída e seguimento. |
+| Infectologia | `antimicrobiano` | Dose por foco, duração, espectro, via e ajuste; separar adulto/pediatria quando a fonte diferenciar. |
+| Cardiologia / emergência | `anticoagulante` | Profilaxia, tratamento, rim/peso, monitorização, reversão e pausa perioperatória. |
+| Cardiologia / emergência | `antiagregante` | Ataque/manutenção, indicação, sangramento e pausa para procedimento. |
+| Cardiologia / neurologia / emergência | `trombolitico` | Janela, dose/teto, cointervenções e contraindicações de sangramento. |
+| Cardiologia / emergência | `hemostasia` | Reposição/reversão, alvo laboratorial, repetição e risco trombótico. |
+| Cardiologia / emergência | `antiarritmico` | Ritmo-alvo, carga/manutenção, ECG, pressão e pró-arritmia. |
+| Cardiologia / emergência | `hemodinamico` | Estado hemodinâmico, titulação, alvo, diluição, acesso e desmame. |
+| Cardiologia / renal | `diuretico` | Indicação, resposta diurética, balanço, eletrólitos e escalonamento. |
+| Respiratório / via aérea / emergência | `anestesia-inducao` | Indução, coindução, via aérea, hemodinâmica e recuperação. |
+| Respiratório / via aérea / emergência | `sedoanalgesia` | Sedação/analgesia por objetivo, bolus/infusão, ventilação e despertar. |
+| Respiratório / via aérea / emergência | `bloqueador-neuromuscular` | Intubação, manutenção, reversão e monitorização do bloqueio. |
+| Toxicologia | `antidoto` | Dose por tóxico/síndrome, repetição, resposta e observação após reversão. |
+| Neurologia / emergência | `anticonvulsivante-agudo` | Carga, repetição, velocidade, nível sérico e transição à manutenção. |
+| Renal / metabólico / emergência | `reposicao-metabolica` | Cálculo, concentração, acesso, velocidade, meta e rechecagem laboratorial. |
+| Renal / metabólico / emergência | `glicemia` | Bolus/infusão, ajuste por glicemia, potássio e transição entre esquemas. |
+| Renal / metabólico / respiratório | `corticoide` | Indicação, duração, equivalência, desmame e efeitos metabólicos. |
+| Gastro / emergência | `antiemetico` | Causa, profilaxia/resgate, repetição, QT e efeitos extrapiramidais. |
+| Dor / paliativos / emergência | `analgesico-antipiretico` | Sintoma, repetição, limite diário, segurança e sinais para reavaliação. |
 
-O front matter de cada ficha declara `tipo_ficha:` (`psicofarmaco`, `cronico` ou
-`emergencia`) e `guias_relacionados:` (lista de guias que citam o fármaco).
+As abas principais (`Dose`, `Ajustes`, `Segurança`, `Sobre`) permanecem estáveis no app;
+cada perfil define subseções mais próximas do uso clínico. As áreas são uma referência, não
+uma regra rígida: `classe_app` continua definindo o filtro farmacológico do app, e a ficha
+única acompanha o papel dominante do fármaco nas condutas.
+
+O front matter declara `tipo_ficha:` (um dos perfis acima) e `guias_relacionados:` (lista de
+guias que citam o fármaco).
 
 Fármaco de uso duplo (ex.: midazolam — indução aguda e ansiolítico crônico) ganha **uma
 ficha só**, no molde do uso dominante; o uso secundário vira seção extra dentro dela,
@@ -76,124 +96,140 @@ nunca um arquivo novo.
 
 | Fármaco | Tipo | Classe | Aprofundar | Ficha |
 |---|---|---|---|---|
-| AAS (ácido acetilsalicílico) | emergencia | Antiagregante | — | [acido-acetilsalicilico.md](acido-acetilsalicilico.md) |
-| Adenosina | emergencia | Antiarrítmico | — | [adenosina.md](adenosina.md) |
-| Adrenalina (epinefrina) | emergencia | Catecolamina | — | [adrenalina.md](adrenalina.md) |
+| AAS (ácido acetilsalicílico) | antiagregante | Antiagregante plaquetário | — | [acido-acetilsalicilico.md](acido-acetilsalicilico.md) |
+| Aciclovir | antimicrobiano | Análogo de nucleosídeo antiviral | — | [aciclovir.md](aciclovir.md) |
+| Ácido tranexâmico | hemostasia | Antifibrinolítico (análogo da lisina) | — | [acido-tranexamico.md](acido-tranexamico.md) |
+| Adenosina | antiarritmico | Antiarrítmico de ação ultracurta no nó AV | — | [adenosina.md](adenosina.md) |
+| Adrenalina (epinefrina) | hemodinamico | Catecolamina (agonista α e β) | — | [adrenalina.md](adrenalina.md) |
 | Agomelatina | psicofarmaco | Melatoninérgico | sim | [agomelatina.md](agomelatina.md) |
 | Alprazolam | psicofarmaco | BZD | sim | [alprazolam.md](alprazolam.md) |
-| Amiodarona | emergencia | Antiarrítmico | — | [amiodarona.md](amiodarona.md) |
+| Alteplase | trombolitico | Trombolítico (ativador do plasminogênio tecidual recombinante, rt-PA) | — | [alteplase.md](alteplase.md) |
+| Amiodarona | antiarritmico | Antiarrítmico (classe III) | — | [amiodarona.md](amiodarona.md) |
 | Amitriptilina | psicofarmaco | Tricíclico | sim | [amitriptilina.md](amitriptilina.md) |
-| Apixabana | cronico | Anticoagulante oral direto | — | [apixabana.md](apixabana.md) |
+| Amoxicilina | antimicrobiano | Aminopenicilina | — | [amoxicilina.md](amoxicilina.md) |
+| Ampicilina | antimicrobiano | Aminopenicilina | — | [ampicilina.md](ampicilina.md) |
+| Apixabana | anticoagulante | Inibidor direto do fator Xa | — | [apixabana.md](apixabana.md) |
 | Aripiprazol | psicofarmaco | Atípico (agonista parcial) | sim | [aripiprazol.md](aripiprazol.md) |
-| Asenapina | psicofarmaco | Atípico | — | [asenapina.md](asenapina.md) |
-| Atomoxetina | psicofarmaco | Não estimulante | — | [atomoxetina.md](atomoxetina.md) |
-| Atropina | emergencia | Anticolinérgico | — | [atropina.md](atropina.md) |
-| Bicarbonato de sódio 8,4% | emergencia | Alcalinizante | — | [bicarbonato-sodio.md](bicarbonato-sodio.md) |
-| Biperideno | emergencia | Anticolinérgico | — | [biperideno.md](biperideno.md) |
+| Asenapina | psicofarmaco | Antagonista D2/5-HT | sim | [asenapina.md](asenapina.md) |
+| Atomoxetina | psicofarmaco | Não estimulante (inibidor seletivo da recaptação de noradrenalina) | — | [atomoxetina.md](atomoxetina.md) |
+| Atropina | antiarritmico | Anticolinérgico (antimuscarínico) | — | [atropina.md](atropina.md) |
+| Bicarbonato de sódio 8,4% | reposicao-metabolica | Alcalinizante (solução hipertônica de sódio) | — | [bicarbonato-sodio.md](bicarbonato-sodio.md) |
+| Biperideno | antidoto | Anticolinérgico central (antimuscarínico) | — | [biperideno.md](biperideno.md) |
 | Bromazepam | psicofarmaco | BZD | sim | [bromazepam.md](bromazepam.md) |
-| Buprenorfina | psicofarmaco | Agonista parcial µ | — | [buprenorfina.md](buprenorfina.md) |
+| Bromocriptina | antidoto | Agonista dopaminérgico D2 | — | [bromocriptina.md](bromocriptina.md) |
+| Buprenorfina | dependencia | Agonista parcial µ | — | [buprenorfina.md](buprenorfina.md) |
 | Bupropiona | psicofarmaco | IRDN | sim | [bupropiona.md](bupropiona.md) |
 | Buspirona | psicofarmaco | Azapirona | — | [buspirona.md](buspirona.md) |
 | Carbamazepina | psicofarmaco | Estabilizador | — | [carbamazepina.md](carbamazepina.md) |
-| Cariprazina | psicofarmaco | Atípico (agonista parcial) | — | [cariprazina.md](cariprazina.md) |
-| Cetamina | emergencia | Anestésico dissociativo | — | [cetamina.md](cetamina.md) |
-| Cisatracúrio | emergencia | Bloqueador neuromuscular | — | [cisatracurio.md](cisatracurio.md) |
+| Cariprazina | psicofarmaco | Agonista parcial D2/D3 | sim | [cariprazina.md](cariprazina.md) |
+| Ceftriaxona | antimicrobiano | Cefalosporina de 3ª geração | — | [ceftriaxona.md](ceftriaxona.md) |
+| Cetamina | anestesia-inducao | Anestésico dissociativo (antagonista NMDA) | — | [cetamina.md](cetamina.md) |
+| Cipro-heptadina | antidoto | Anti-histamínico H1 e antisserotoninérgico | — | [ciproeptadina.md](ciproeptadina.md) |
+| Ciprofloxacino | antimicrobiano | Fluoroquinolona | — | [ciprofloxacino.md](ciprofloxacino.md) |
+| Cisatracúrio | bloqueador-neuromuscular | Bloqueador neuromuscular não despolarizante (benzilisoquinolina) | — | [cisatracurio.md](cisatracurio.md) |
 | Citalopram | psicofarmaco | ISRS | sim | [citalopram.md](citalopram.md) |
 | Clomipramina | psicofarmaco | Tricíclico | sim | [clomipramina.md](clomipramina.md) |
 | Clonazepam | psicofarmaco | BZD | sim | [clonazepam.md](clonazepam.md) |
-| Clonidina | cronico | Agonista α2 | — | [clonidina.md](clonidina.md) |
-| Clopidogrel | emergencia | Antiagregante | — | [clopidogrel.md](clopidogrel.md) |
-| Cloreto de potássio (KCl) | emergencia | Repositor de potássio | — | [cloreto-potassio.md](cloreto-potassio.md) |
-| Cloreto de sódio hipertônico | emergencia | Salina hipertônica | — | [cloreto-sodio-hipertonico.md](cloreto-sodio-hipertonico.md) |
+| Clonidina | dependencia | Agonista α2 | — | [clonidina.md](clonidina.md) |
+| Clopidogrel | antiagregante | Tienopiridina, pró-fármaco | — | [clopidogrel.md](clopidogrel.md) |
+| Cloranfenicol | antimicrobiano | Anfenicol | — | [cloranfenicol.md](cloranfenicol.md) |
+| Cloreto de potássio (KCl) | reposicao-metabolica | Repositor de potássio | — | [cloreto-potassio.md](cloreto-potassio.md) |
+| Cloreto de sódio hipertônico | reposicao-metabolica | Solução salina hipertônica | — | [cloreto-sodio-hipertonico.md](cloreto-sodio-hipertonico.md) |
 | Clorpromazina | psicofarmaco | Típico | sim | [clorpromazina.md](clorpromazina.md) |
 | Clozapina | psicofarmaco | Atípico | sim | [clozapina.md](clozapina.md) |
-| Dabigatrana | cronico | Anticoagulante oral direto | — | [dabigatrana.md](dabigatrana.md) |
-| Deslanosídeo | emergencia | Digitálico | — | [deslanosideo.md](deslanosideo.md) |
+| Complexo protrombínico | hemostasia | Concentrado de complexo protrombínico de 4 fatores (II, VII, IX e X, com proteínas C e S), não ativado | — | [complexo-protrombinico.md](complexo-protrombinico.md) |
+| Dabigatrana | anticoagulante | Inibidor direto da trombina | — | [dabigatrana.md](dabigatrana.md) |
+| Deslanosídeo | antiarritmico | Digitálico injetável (Digitalis lanata) | — | [deslanosideo.md](deslanosideo.md) |
 | Desvenlafaxina | psicofarmaco | IRSN | sim | [desvenlafaxina.md](desvenlafaxina.md) |
-| Dexametasona | emergencia | Corticoide | — | [dexametasona.md](dexametasona.md) |
-| Dexmedetomidina | emergencia | Agonista α2 | — | [dexmedetomidina.md](dexmedetomidina.md) |
+| Dexametasona | corticoide | Corticoide de ação longa, sem efeito mineralocorticoide | — | [dexametasona.md](dexametasona.md) |
+| Dexmedetomidina | psicofarmaco | Agonista alfa-2 adrenérgico | — | [dexmedetomidina.md](dexmedetomidina.md) |
 | Diazepam | psicofarmaco | BZD | sim | [diazepam.md](diazepam.md) |
-| Dipirona (metamizol) | emergencia | Analgésico e antitérmico | — | [dipirona.md](dipirona.md) |
-| Dissulfiram | psicofarmaco | Aversivo | — | [dissulfiram.md](dissulfiram.md) |
-| Dobutamina | emergencia | Inotrópico β1 | — | [dobutamina.md](dobutamina.md) |
-| Dopamina | emergencia | Catecolamina | — | [dopamina.md](dopamina.md) |
+| Dipirona (metamizol) | analgesico-antipiretico | Analgésico e antitérmico não opioide (pirazolona) | — | [dipirona.md](dipirona.md) |
+| Dissulfiram | dependencia | Aversivo | — | [dissulfiram.md](dissulfiram.md) |
+| Dobutamina | hemodinamico | Inotrópico (agonista β1) | — | [dobutamina.md](dobutamina.md) |
+| Dopamina | hemodinamico | Catecolamina (efeito dose-dependente: D1, β1 e α1) | — | [dopamina.md](dopamina.md) |
+| Doxiciclina | antimicrobiano | Tetraciclina | — | [doxiciclina.md](doxiciclina.md) |
 | Duloxetina | psicofarmaco | IRSN | sim | [duloxetina.md](duloxetina.md) |
-| Enoxaparina | emergencia | Heparina de baixo peso molecular | — | [enoxaparina.md](enoxaparina.md) |
+| Enoxaparina | anticoagulante | Heparina de baixo peso molecular | — | [enoxaparina.md](enoxaparina.md) |
 | Escetamina (spray nasal) | psicofarmaco | Antagonista NMDA | sim | [escetamina.md](escetamina.md) |
 | Escitalopram | psicofarmaco | ISRS | sim | [escitalopram.md](escitalopram.md) |
 | Eszopiclona | psicofarmaco | Hipnótico Z | sim | [eszopiclona.md](eszopiclona.md) |
-| Etomidato | emergencia | Hipnótico | — | [etomidato.md](etomidato.md) |
-| Fenitoína | emergencia | Anticonvulsivante | — | [fenitoina.md](fenitoina.md) |
-| Fenobarbital | emergencia | Barbitúrico | — | [fenobarbital.md](fenobarbital.md) |
-| Fentanil | emergencia | Opioide | — | [fentanil.md](fentanil.md) |
-| Flumazenil | emergencia | Antagonista benzodiazepínico | — | [flumazenil.md](flumazenil.md) |
+| Etomidato | anestesia-inducao | Hipnótico de indução (sem analgesia) | — | [etomidato.md](etomidato.md) |
+| Fenitoína | anticonvulsivante-agudo | Hidantoína (bloqueador de canal de sódio) | — | [fenitoina.md](fenitoina.md) |
+| Fenobarbital | anticonvulsivante-agudo | Barbitúrico de ação longa | — | [fenobarbital.md](fenobarbital.md) |
+| Fentanil | psicofarmaco | Opioide agonista µ (curta ação) | — | [fentanil.md](fentanil.md) |
+| Fibrinogênio (concentrado) | hemostasia | Concentrado de fibrinogênio humano (fator I) | — | [fibrinogenio.md](fibrinogenio.md) |
+| Flumazenil | antidoto | Antagonista competitivo do receptor benzodiazepínico (GABA-A) | — | [flumazenil.md](flumazenil.md) |
 | Fluoxetina | psicofarmaco | ISRS | sim | [fluoxetina.md](fluoxetina.md) |
 | Fluvoxamina | psicofarmaco | ISRS | sim | [fluvoxamina.md](fluvoxamina.md) |
-| Furosemida EV | emergencia | Diurético de alça | — | [furosemida.md](furosemida.md) |
-| Gabapentina | cronico | Gabapentinoide | — | [gabapentina.md](gabapentina.md) |
-| Glicose 50% | emergencia | Glicose hipertônica | — | [glicose-50.md](glicose-50.md) |
-| Gluconato de cálcio 10% | emergencia | Sal de cálcio | — | [gluconato-calcio.md](gluconato-calcio.md) |
+| Furosemida EV | diuretico | Diurético de alça | — | [furosemida.md](furosemida.md) |
+| Gabapentina | dependencia | Gabapentinoide | — | [gabapentina.md](gabapentina.md) |
+| Glicose 50% | glicemia | Glicose hipertônica | — | [glicose-50.md](glicose-50.md) |
+| Gluconato de cálcio 10% | reposicao-metabolica | Sal de cálcio (repositor; estabilizador de membrana) | — | [gluconato-calcio.md](gluconato-calcio.md) |
 | Haloperidol | psicofarmaco | Típico | sim | [haloperidol.md](haloperidol.md) |
-| Heparina não fracionada | emergencia | Anticoagulante parenteral | — | [heparina.md](heparina.md) |
-| Hidralazina EV | emergencia | Vasodilatador | — | [hidralazina.md](hidralazina.md) |
-| Hidrocortisona | emergencia | Corticoide | — | [hidrocortisona.md](hidrocortisona.md) |
+| Heparina não fracionada | anticoagulante | Heparina não fracionada | — | [heparina.md](heparina.md) |
+| Hidralazina EV | hemodinamico | Vasodilatador arteriolar direto | — | [hidralazina.md](hidralazina.md) |
+| Hidrocortisona | corticoide | Corticoide de ação curta, com efeito mineralocorticoide | — | [hidrocortisona.md](hidrocortisona.md) |
 | Hidroxizina | psicofarmaco | Anti-histamínico ansiolítico | — | [hidroxizina.md](hidroxizina.md) |
 | Imipramina | psicofarmaco | Tricíclico | sim | [imipramina.md](imipramina.md) |
-| Insulina regular | emergencia | Insulina | — | [insulina-regular.md](insulina-regular.md) |
+| Insulina regular | glicemia | Insulina humana regular (U-100) | — | [insulina-regular.md](insulina-regular.md) |
 | Lamotrigina | psicofarmaco | Estabilizador | — | [lamotrigina.md](lamotrigina.md) |
+| Lemborexante | psicofarmaco | Antagonista duplo da orexina (OX1R e OX2R) | — | [lemborexante.md](lemborexante.md) |
 | Levomepromazina | psicofarmaco | Típico | sim | [levomepromazina.md](levomepromazina.md) |
-| Lidocaína (antiarrítmico) | emergencia | Antiarrítmico | — | [lidocaina.md](lidocaina.md) |
-| Lisdexanfetamina | psicofarmaco | Estimulante (pró-fármaco) | sim | [lisdexanfetamina.md](lisdexanfetamina.md) |
+| Lidocaína (antiarrítmico) | antiarritmico | Antiarrítmico (classe IB) | — | [lidocaina.md](lidocaina.md) |
+| Lisdexanfetamina | psicofarmaco | Estimulante (pró-fármaco da dextroanfetamina) | sim | [lisdexanfetamina.md](lisdexanfetamina.md) |
 | Lítio | psicofarmaco | Estabilizador | — | [litio.md](litio.md) |
 | Lorazepam | psicofarmaco | BZD | sim | [lorazepam.md](lorazepam.md) |
 | Lurasidona | psicofarmaco | Atípico | sim | [lurasidona.md](lurasidona.md) |
 | Melatonina | psicofarmaco | Agonista de receptor de melatonina | — | [melatonina.md](melatonina.md) |
-| Metadona | psicofarmaco | Agonista µ total | — | [metadona.md](metadona.md) |
+| Metadona | dependencia | Agonista µ total | — | [metadona.md](metadona.md) |
 | Metilfenidato | psicofarmaco | Estimulante | sim | [metilfenidato.md](metilfenidato.md) |
-| Metilprednisolona | emergencia | Corticoide | — | [metilprednisolona.md](metilprednisolona.md) |
-| Metoclopramida | emergencia | Antiemético D2 | — | [metoclopramida.md](metoclopramida.md) |
-| Metoprolol EV | emergencia | Betabloqueador | — | [metoprolol.md](metoprolol.md) |
-| Midazolam | psicofarmaco | BZD | — | [midazolam.md](midazolam.md) |
+| Metilprednisolona | corticoide | Corticoide de ação intermediária, efeito mineralocorticoide mínimo | — | [metilprednisolona.md](metilprednisolona.md) |
+| Metoclopramida | antiemetico | Antiemético antagonista dopaminérgico D2, procinético | — | [metoclopramida.md](metoclopramida.md) |
+| Metoprolol EV | antiarritmico | Betabloqueador β1-seletivo | — | [metoprolol.md](metoprolol.md) |
+| Midazolam | psicofarmaco | Benzodiazepínico de ação curta | — | [midazolam.md](midazolam.md) |
 | Mirtazapina | psicofarmaco | NaSSA | sim | [mirtazapina.md](mirtazapina.md) |
-| Moclobemida | psicofarmaco | IMAO-A reversível | sim | [moclobemida.md](moclobemida.md) |
-| Modafinil | psicofarmaco | Promotor de vigília | — | [modafinil.md](modafinil.md) |
-| Lemborexante | psicofarmaco | Antagonista da orexina | — | [lemborexante.md](lemborexante.md) |
-| Morfina | emergencia | Opioide | — | [morfina.md](morfina.md) |
-| Naloxona | emergencia | Antagonista opioide | — | [naloxona.md](naloxona.md) |
-| Naltrexona | psicofarmaco | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
-| Nimodipina | emergencia | Bloqueador de canal de cálcio | — | [nimodipina.md](nimodipina.md) |
-| Nitroglicerina EV | emergencia | Nitrato | — | [nitroglicerina.md](nitroglicerina.md) |
-| Nitroprussiato de sódio | emergencia | Vasodilatador | — | [nitroprussiato.md](nitroprussiato.md) |
-| Noradrenalina (norepinefrina) | emergencia | Vasopressor | — | [noradrenalina.md](noradrenalina.md) |
+| Moclobemida | psicofarmaco | IMAO-A reversível (RIMA) | sim | [moclobemida.md](moclobemida.md) |
+| Modafinil | psicofarmaco | Promotor de vigília (não anfetamínico) | — | [modafinil.md](modafinil.md) |
+| Morfina | psicofarmaco | Opioide agonista µ pleno | — | [morfina.md](morfina.md) |
+| Naloxona | antidoto | Antagonista puro dos receptores opioides | — | [naloxona.md](naloxona.md) |
+| Naltrexona | dependencia | Antagonista opioide | — | [naltrexona.md](naltrexona.md) |
+| Nimodipina | hemodinamico | Di-hidropiridina com ação cerebral | — | [nimodipina.md](nimodipina.md) |
+| Nitroglicerina EV | hemodinamico | Nitrato (venodilatador) | — | [nitroglicerina.md](nitroglicerina.md) |
+| Nitroprussiato de sódio | hemodinamico | Vasodilatador arterial e venoso | — | [nitroprussiato.md](nitroprussiato.md) |
+| Noradrenalina (norepinefrina) | hemodinamico | Vasopressor (agonista α1 > β1) | — | [noradrenalina.md](noradrenalina.md) |
 | Nortriptilina | psicofarmaco | Tricíclico | sim | [nortriptilina.md](nortriptilina.md) |
 | Olanzapina | psicofarmaco | Atípico | sim | [olanzapina.md](olanzapina.md) |
-| Ondansetrona | emergencia | Antiemético 5-HT3 | — | [ondansetrona.md](ondansetrona.md) |
+| Ondansetrona | antiemetico | Antiemético antagonista 5-HT3 | — | [ondansetrona.md](ondansetrona.md) |
 | Paliperidona | psicofarmaco | Atípico | sim | [paliperidona.md](paliperidona.md) |
 | Paroxetina | psicofarmaco | ISRS | sim | [paroxetina.md](paroxetina.md) |
-| Prednisona | emergencia | Corticoide | — | [prednisona.md](prednisona.md) |
+| Prednisona | corticoide | Corticoide de ação intermediária | — | [prednisona.md](prednisona.md) |
 | Pregabalina | psicofarmaco | Gabapentinoide | sim | [pregabalina.md](pregabalina.md) |
-| Prometazina | emergencia | Anti-histamínico fenotiazínico | — | [prometazina.md](prometazina.md) |
-| Propofol | emergencia | Hipnótico | — | [propofol.md](propofol.md) |
-| Propranolol | cronico | Betabloqueador não seletivo | — | [propranolol.md](propranolol.md) |
+| Prometazina | antiemetico | Anti-histamínico H1 fenotiazínico (sedativo, antiemético, anticolinérgico) | — | [prometazina.md](prometazina.md) |
+| Propofol | anestesia-inducao | Hipnótico (emulsão lipídica) | — | [propofol.md](propofol.md) |
+| Propranolol | hemodinamico | Betabloqueador não seletivo | — | [propranolol.md](propranolol.md) |
 | Quetiapina | psicofarmaco | Atípico | — | [quetiapina.md](quetiapina.md) |
 | Risperidona | psicofarmaco | Atípico | sim | [risperidona.md](risperidona.md) |
-| Rivaroxabana | cronico | Anticoagulante oral direto | — | [rivaroxabana.md](rivaroxabana.md) |
-| Rocurônio | emergencia | Bloqueador neuromuscular | — | [rocuronio.md](rocuronio.md) |
+| Rivaroxabana | anticoagulante | Inibidor direto do fator Xa | — | [rivaroxabana.md](rivaroxabana.md) |
+| Rocurônio | bloqueador-neuromuscular | Bloqueador neuromuscular não despolarizante (aminoesteroide) | — | [rocuronio.md](rocuronio.md) |
 | Sertralina | psicofarmaco | ISRS | sim | [sertralina.md](sertralina.md) |
-| Succinilcolina (suxametônio) | emergencia | Bloqueador neuromuscular | — | [succinilcolina.md](succinilcolina.md) |
-| Sulfato de magnésio | emergencia | Sal de magnésio | — | [sulfato-magnesio.md](sulfato-magnesio.md) |
-| Tiamina (vitamina B1) | emergencia | Vitamina | — | [tiamina.md](tiamina.md) |
+| Succinilcolina (suxametônio) | bloqueador-neuromuscular | Bloqueador neuromuscular despolarizante | — | [succinilcolina.md](succinilcolina.md) |
+| Sulfato de magnésio | reposicao-metabolica | Repositor de magnésio; anticonvulsivante na eclâmpsia | — | [sulfato-magnesio.md](sulfato-magnesio.md) |
+| Tenecteplase | trombolitico | Trombolítico (ativador do plasminogênio tecidual modificado, TNK) | — | [tenecteplase.md](tenecteplase.md) |
+| Tiamina (vitamina B1) | reposicao-metabolica | Vitamina B1 | — | [tiamina.md](tiamina.md) |
 | Topiramato | psicofarmaco | Anticonvulsivante | — | [topiramato.md](topiramato.md) |
 | Tranilcipromina | psicofarmaco | IMAO irreversível | sim | [tranilcipromina.md](tranilcipromina.md) |
 | Trazodona | psicofarmaco | SARI | sim | [trazodona.md](trazodona.md) |
 | Trifluoperazina | psicofarmaco | Típico | — | [trifluoperazina.md](trifluoperazina.md) |
 | Valproato / divalproato | psicofarmaco | Estabilizador | — | [valproato-divalproato.md](valproato-divalproato.md) |
-| Varfarina | cronico | Antagonista da vitamina K | — | [varfarina.md](varfarina.md) |
+| Vancomicina | antimicrobiano | Glicopeptídeo | — | [vancomicina.md](vancomicina.md) |
+| Varfarina | anticoagulante | Antagonista da vitamina K | — | [varfarina.md](varfarina.md) |
 | Venlafaxina | psicofarmaco | IRSN | sim | [venlafaxina.md](venlafaxina.md) |
+| Vitamina K (fitomenadiona) | hemostasia | Vitamina K1 — antídoto da varfarina | — | [vitamina-k.md](vitamina-k.md) |
 | Vortioxetina | psicofarmaco | Multimodal | sim | [vortioxetina.md](vortioxetina.md) |
+| Ziprasidona | psicofarmaco | Antagonista D2/5-HT2 | sim | [ziprasidona.md](ziprasidona.md) |
 | Zolpidem | psicofarmaco | Hipnótico Z | sim | [zolpidem.md](zolpidem.md) |
 | Zopiclona | psicofarmaco | Hipnótico Z | sim | [zopiclona.md](zopiclona.md) |
-| Ziprasidona | psicofarmaco | Atípico | — | [ziprasidona.md](ziprasidona.md) |
 | Zuclopentixol | psicofarmaco | Típico (tioxanteno) | — | [zuclopentixol.md](zuclopentixol.md) |
 
 ## Estrutura
@@ -202,14 +238,31 @@ nunca um arquivo novo.
 .
 ├── README.md                  # este arquivo — índice e convenções
 ├── TEMPLATE-psicofarmaco.md
-├── TEMPLATE-cronico.md
-├── TEMPLATE-emergencia.md
-└── <nome-generico>.md     # uma por fármaco (68 hoje)
+├── TEMPLATE-dependencia.md
+├── TEMPLATE-antimicrobiano.md
+├── TEMPLATE-anticoagulante.md
+├── TEMPLATE-antiagregante.md
+├── TEMPLATE-trombolitico.md
+├── TEMPLATE-hemostasia.md
+├── TEMPLATE-antiarritmico.md
+├── TEMPLATE-hemodinamico.md
+├── TEMPLATE-diuretico.md
+├── TEMPLATE-anestesia-inducao.md
+├── TEMPLATE-sedoanalgesia.md
+├── TEMPLATE-bloqueador-neuromuscular.md
+├── TEMPLATE-antidoto.md
+├── TEMPLATE-anticonvulsivante-agudo.md
+├── TEMPLATE-reposicao-metabolica.md
+├── TEMPLATE-glicemia.md
+├── TEMPLATE-corticoide.md
+├── TEMPLATE-antiemetico.md
+├── TEMPLATE-analgesico-antipiretico.md
+└── <nome-generico>.md     # uma por fármaco
 ```
 
 ## Como adicionar um fármaco
 
-1. Escolher o molde certo (psicofarmaco / cronico / emergencia) e copiá-lo para
+1. Escolher o molde certo conforme o perfil dominante e copiá-lo para
    `<nome-generico>.md`, em minúsculas e sem acento (`acido-valproico.md`).
 2. Preencher o *front matter* YAML — é o que alimenta o índice e qualquer parsing futuro.
 3. Preencher os blocos do molde escolhido. Bloco sem dado confiável fica com `—`, nunca

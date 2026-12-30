@@ -1,5 +1,5 @@
 ---
-tipo_ficha: psicofarmaco
+tipo_ficha: dependencia
 farmaco: Naltrexona
 classe_app: DQ
 subclasse: Antagonista opioide

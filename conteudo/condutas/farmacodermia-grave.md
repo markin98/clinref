@@ -24,7 +24,7 @@ Use diante de exantema associado a medicamento com sinais de gravidade ou suspei
 
 | Drogas mais implicadas |
 |---|
-| **Anticonvulsivantes** — carbamazepina, **lamotrigina**, fenitoína, fenobarbital · **alopurinol** · sulfas (SMX-TMP) · **nevirapina** · AINEs oxicam · antibióticos betalactâmicos · dapsona · vancomicina (DRESS) |
+| **Anticonvulsivantes** — carbamazepina, **lamotrigina**, fenitoína, fenobarbital · **alopurinol** · sulfas (SMX-TMP) · **nevirapina** · AINEs oxicam · antibióticos betalactâmicos · dapsona · [vancomicina](#farmaco-vancomicina) (DRESS) |
 
 > [!aviso] **Cruzada com [Estabilizadores de humor](#tema-estabilizadores-humor):** a titulação lenta da lamotrigina existe por causa disso, e a associação com valproato dobra o risco. **Rash nas primeiras 8 semanas de lamotrigina: suspender e não reintroduzir.** Registrar a alergia em prontuário e orientar o paciente a nunca mais usar a classe.
 ## Em outras condutas

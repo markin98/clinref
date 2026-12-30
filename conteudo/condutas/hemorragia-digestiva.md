@@ -17,7 +17,7 @@ Use na abordagem inicial de hemorragia digestiva, distinguindo sangramento varic
 | Omeprazol | 40mg EV 12/12h |
 | Terlipressina 1mg/mL | 2mg EV bolus + 1mg a cada 4h (varizes) |
 | Octreotide 0,5mg/mL | 1amp+250mL SF0,9%, 25mL/h |
-| Ceftriaxona (profilaxia PBE, 1ª opção) | 1g/24h ×7d |
+| [Ceftriaxona](#farmaco-ceftriaxona) (profilaxia PBE, 1ª opção) | 1g/24h ×7d |
 | Norfloxacino (profilaxia PBE, alternativa) | 400mg 12/12h×7d |
 
 ## Tratamento definitivo

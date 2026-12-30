@@ -1,5 +1,5 @@
 ---
-tipo_ficha: cronico
+tipo_ficha: hemodinamico
 farmaco: Propranolol
 classe_app: CV
 sus: RENAME

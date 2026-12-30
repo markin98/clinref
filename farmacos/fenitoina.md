@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: anticonvulsivante-agudo
 farmaco: Fenitoína
 classe: Anticonvulsivante
 guias_relacionados: [paciente_critico, plantao]

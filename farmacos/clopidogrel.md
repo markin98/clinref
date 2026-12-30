@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: antiagregante
 farmaco: Clopidogrel
 classe: Antiagregante plaquetário (inibidor de P2Y12)
 guias_relacionados: [paciente_critico, plantao]

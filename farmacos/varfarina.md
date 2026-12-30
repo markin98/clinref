@@ -1,5 +1,5 @@
 ---
-tipo_ficha: cronico
+tipo_ficha: anticoagulante
 farmaco: Varfarina
 classe: Anticoagulante oral (antagonista da vitamina K)
 guias_relacionados: [paciente_critico, plantao]

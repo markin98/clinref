@@ -1,5 +1,5 @@
 ---
-tipo_ficha: psicofarmaco
+tipo_ficha: dependencia
 farmaco: Buprenorfina
 classe_app: DQ
 subclasse: Agonista parcial µ

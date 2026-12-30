@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: hemodinamico
 farmaco: Dopamina
 classe: Catecolamina
 guias_relacionados: [paciente_critico, plantao]

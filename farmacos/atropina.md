@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: antiarritmico
 farmaco: Atropina
 classe: Anticolinérgico
 guias_relacionados: [paciente_critico, plantao]

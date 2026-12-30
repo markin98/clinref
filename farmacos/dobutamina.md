@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: hemodinamico
 farmaco: Dobutamina
 classe: Inotrópico β1
 guias_relacionados: [paciente_critico, plantao]

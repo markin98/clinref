@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: bloqueador-neuromuscular
 farmaco: Succinilcolina
 classe: Bloqueador neuromuscular
 guias_relacionados: [paciente_critico, plantao]

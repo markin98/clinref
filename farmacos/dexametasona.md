@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: corticoide
 farmaco: Dexametasona
 classe: Corticoide (glicocorticoide sem efeito mineralocorticoide)
 guias_relacionados: [paciente_critico, plantao]

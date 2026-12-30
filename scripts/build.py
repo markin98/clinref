@@ -66,7 +66,7 @@ FERRAMENTAS = (
     'vc',
 )
 
-TIPOS = {'aviso': 'warn', 'info': 'info', 'nota': 'cl', 'ok': 'ok', 'resumo': 'resumo'}
+TIPOS = {'aviso': 'warn', 'info': 'info', 'nota': 'cl', 'ok': 'ok', 'resumo': 'resumo', 'dose': 'dose'}
 
 def blocos(md, arq):
     out, linhas, i = [], md.strip('\n').split('\n'), 0
@@ -188,6 +188,13 @@ USO = [('uso', 'u'), ('dose', 'd'), ('apresentacoes', 'a'), ('farmacocinetica', 
 # front matter + Aprofundar). `## Aprofundar` (opcional, por último) é a camada de estudo: alvos e
 # mecanismo além da bula.
 ABAS = ('Dose', 'Ajustes', 'Segurança', 'Sobre', 'Aprofundar')
+# Cada tipo aponta para um perfil de estrutura descrito em farmacos/TEMPLATE-<tipo>.md.
+TIPOS_FICHA = {'psicofarmaco', 'dependencia', 'antimicrobiano', 'anticoagulante',
+               'antiagregante', 'trombolitico', 'hemostasia', 'antiarritmico',
+               'hemodinamico', 'diuretico', 'anestesia-inducao', 'sedoanalgesia',
+               'bloqueador-neuromuscular', 'antidoto', 'anticonvulsivante-agudo',
+               'reposicao-metabolica', 'glicemia', 'corticoide', 'antiemetico',
+               'analgesico-antipiretico'}
 # Selos do cabeçalho: campo do front matter → rótulo. O valor diz o que mostrar ("sim" mostra só o rótulo).
 SELOS = (('sus', 'SUS'), ('farmacia_popular', 'Farmácia Popular'), ('alta_vigilancia', 'Alta vigilância'),
          ('receituario', 'Receita'))
@@ -222,6 +229,11 @@ def farmacos(R):
             ERROS.append(f'farmacos/{f.name}: {{peso…}} só funciona nas abas da ficha completa e em condutas — aqui, escreva a dose por kg')
         for k in ('farmaco', 'classe_app', 'subclasse', 'uso', 'alertas') + (() if completa else ('dose',)):
             if not meta.get(k): ERROS.append(f'farmacos/{f.name}: falta "{k}" (camada de uso)')
+        tipo = meta.get('tipo_ficha', '')
+        if tipo not in TIPOS_FICHA:
+            ERROS.append(f'farmacos/{f.name}: tipo_ficha inválido ou ausente: {tipo!r}')
+        elif not (RAIZ / 'farmacos' / f'TEMPLATE-{tipo}.md').exists():
+            ERROS.append(f'farmacos/{f.name}: falta farmacos/TEMPLATE-{tipo}.md')
         d = {'id': f.stem, 'n': meta.get('farmaco', f.stem), 'k': meta.get('classe_app', ''), 's': meta.get('subclasse', ''),
              'b': meta.get('marcas', ''), 'st': meta.get('status', ''), 'up': meta.get('atualizado', ''), 'f': chaves, 'src': livre}
         for k, v in USO: d[v] = meta.get(k, '')

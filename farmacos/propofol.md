@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: anestesia-inducao
 farmaco: Propofol
 classe: Hipnótico
 guias_relacionados: [paciente_critico, plantao]

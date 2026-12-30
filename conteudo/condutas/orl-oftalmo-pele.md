@@ -17,8 +17,8 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Amoxicilina** | 500 mg VO 8/8 h por 5–7 dias | Primeira escolha | Duração tirada da diretriz infantil |
-| **Amoxicilina + clavulanato** | 875 + 125 mg VO 12/12 h por 5–7 dias | Piora após 2–3 dias da primeira escolha | Tomar no início da refeição |
+| **[Amoxicilina](#farmaco-amoxicilina)** | 500 mg VO 8/8 h por 5–7 dias | Primeira escolha | Duração tirada da diretriz infantil |
+| **[Amoxicilina](#farmaco-amoxicilina) + clavulanato** | 875 + 125 mg VO 12/12 h por 5–7 dias | Piora após 2–3 dias da primeira escolha | Tomar no início da refeição |
 | Claritromicina | 500 mg VO 12/12 h por 5–7 dias | Alergia a penicilina | Fora da gestação |
 
 ## Otite externa
@@ -29,7 +29,7 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Ciprofloxacino + hidrocortisona** (gotas) | 3 gotas 12/12 h por 7 dias | Tímpano íntegro | **Não usar com perfuração** (ou suspeita), tubo de ventilação ou infecção viral |
+| **[Ciprofloxacino](#farmaco-ciprofloxacino) + hidrocortisona** (gotas) | 3 gotas 12/12 h por 7 dias | Tímpano íntegro | **Não usar com perfuração** (ou suspeita), tubo de ventilação ou infecção viral |
 | **Ofloxacino 0,3%** (gotas) | 10 gotas 1×/dia por 7 dias | **Perfuração ou suspeita** (preparação não ototóxica) | Ficar deitado 5 min com o ouvido para cima |
 
 ## Sinusite
@@ -42,9 +42,9 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Amoxicilina** | 500 mg 8/8 h ou 875 mg 12/12 h por 5–10 dias | Primeira escolha | — |
-| **Amoxicilina + clavulanato** | 875 + 125 mg 12/12 h por 5–10 dias | Primeira escolha alternativa; muito doente, alto risco ou falha | Reavaliar se piorar ou não melhorar em 7 dias |
-| Doxiciclina | 200 mg no 1º dia, depois 100 mg/dia (5 dias no total) | Alergia a penicilina | Não usar na gestação |
+| **[Amoxicilina](#farmaco-amoxicilina)** | 500 mg 8/8 h ou 875 mg 12/12 h por 5–10 dias | Primeira escolha | — |
+| **[Amoxicilina](#farmaco-amoxicilina) + clavulanato** | 875 + 125 mg 12/12 h por 5–10 dias | Primeira escolha alternativa; muito doente, alto risco ou falha | Reavaliar se piorar ou não melhorar em 7 dias |
+| [Doxiciclina](#farmaco-doxiciclina) | 200 mg no 1º dia, depois 100 mg/dia (5 dias no total) | Alergia a penicilina | Não usar na gestação |
 | Claritromicina | 500 mg 12/12 h por 5 dias | Alergia a penicilina | Fora da gestação |
 
 ## Conjuntivite
@@ -71,11 +71,11 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 
 - Começar **em até 72 h** do exantema (melhor nas primeiras 48 h).
 - **Lesão na ponta do nariz (Hutchinson), pálpebra ou olho: oftalmologista.**
-- Imunossuprimido com doença extensa: aciclovir EV, internado.
+- Imunossuprimido com doença extensa: [aciclovir](#farmaco-aciclovir) EV, internado.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Aciclovir** | **800 mg VO 5×/dia** (a cada 4 h acordado) por 7–10 dias | Zóster | ClCr 10–25: 800 mg 8/8 h; < 10: 12/12 h |
+| **[Aciclovir](#farmaco-aciclovir)** | **800 mg VO 5×/dia** (a cada 4 h acordado) por 7–10 dias | Zóster | ClCr 10–25: 800 mg 8/8 h; < 10: 12/12 h |
 | Valaciclovir | 1 g VO 8/8 h por 7 dias | Zóster; menos tomadas | ClCr 30–49: 1 g 12/12 h; 10–29: 1 g/dia; < 10: 500 mg/dia |
 
 ## Herpes simples

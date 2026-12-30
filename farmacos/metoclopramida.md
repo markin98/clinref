@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: antiemetico
 farmaco: Metoclopramida
 classe: Antiemético antagonista D2 (procinético)
 guias_relacionados: [paciente_critico, plantao]

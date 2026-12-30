@@ -1,5 +1,5 @@
 ---
-tipo_ficha: cronico
+tipo_ficha: anticoagulante
 farmaco: Rivaroxabana
 classe: Anticoagulante oral direto (inibidor do fator Xa)
 guias_relacionados: [paciente_critico, plantao]

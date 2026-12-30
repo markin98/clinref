@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: psicofarmaco
 farmaco: Dexmedetomidina
 classe: Sedativo
 guias_relacionados: [paciente_critico, plantao]

@@ -56,7 +56,7 @@ Serotonina e noradrenalina. Na venlafaxina e na duloxetina, o efeito noradrenér
 | [Bupropiona](#farmaco-bupropiona) | Tabagismo, disfunção sexual | **Contraindicada em epilepsia, bulimia ou anorexia e retirada brusca de álcool ou benzodiazepínico** |
 | [Trazodona](#farmaco-trazodona) | Insônia (fora da bula, dose baixa) | Sonolência, hipotensão ortostática, QT; **priapismo é emergência** |
 | [Vortioxetina](#farmaco-vortioxetina) | Cognição, função sexual | Metade da dose com inibidor forte do CYP2D6 |
-| [Agomelatina](#farmaco-agomelatina) | Sono; sem disfunção sexual nos estudos | **TGO/TGP antes e durante**; contraindicada na insuficiência hepática e com fluvoxamina ou ciprofloxacino |
+| [Agomelatina](#farmaco-agomelatina) | Sono; sem disfunção sexual nos estudos | **TGO/TGP antes e durante**; contraindicada na insuficiência hepática e com fluvoxamina ou [ciprofloxacino](#farmaco-ciprofloxacino) |
 
 ## Tricíclicos
 

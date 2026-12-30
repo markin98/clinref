@@ -47,22 +47,15 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 | [Quetiapina](#farmaco-quetiapina) | Depressão e mania bipolar; pouco extrapiramidal | Sedação, hipotensão, peso, QT. Insônia não é indicação de bula |
 | [Lurasidona](#farmaco-lurasidona) | Metabólico baixo; depressão bipolar | Acatisia; **tomar com ≥ 350 kcal** |
 | [Clozapina](#farmaco-clozapina) | **Refratariedade** e comportamento suicida recorrente | Neutropenia, miocardite, convulsão, **hipomotilidade intestinal que pode matar**, metabólico |
-
-**Outros antipsicóticos:**
-
-| Fármaco | Pesa a favor | Cuidados |
-|---|---|---|---|
 | [Ziprasidona](#farmaco-ziprasidona) | Baixo impacto metabólico | **QT, IAM recente ou IC descompensada: evitar**; tomar com alimento |
 | [Asenapina](#farmaco-asenapina) (sublingual) | A via sublingual pode ajudar | Não engolir; 10 min sem comer nem beber; hipoestesia oral |
-| [Cariprazina](#farmaco-cariprazina) | Baixo impacto metabólico; opção na depressão bipolar | Acatisia; metabólito de meia-vida longa |
 
 ## 3ª geração (agonista parcial)
 
 | Fármaco | Pesa a favor | Preço a pagar |
 |---|---|---|
 | [Aripiprazol](#farmaco-aripiprazol) | Pouco peso e prolactina; há depot | Acatisia |
-
-Cariprazina também é agonista parcial; ver a [ficha](#farmaco-cariprazina).
+| [Cariprazina](#farmaco-cariprazina) | Depressão bipolar; baixo impacto metabólico | Acatisia; metabólito de meia-vida longa |
 
 > [!aviso] **Clozapina:** perguntar sobre evacuação em toda consulta, tratar constipação sem demora, considerar laxativo profilático no alto risco e evitar anticolinérgicos. Hemograma: regras na [ficha](#farmaco-clozapina).
 

@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: trombolitico
 farmaco: Alteplase
 classe: Trombolítico
 guias_relacionados: [paciente_critico, plantao]

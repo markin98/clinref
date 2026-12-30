@@ -66,7 +66,7 @@ Use para pedir exames de quem toma psicofármaco e checar combinações perigosa
 | **Lítio + AINE, diurético, IECA/BRA ou metronidazol** | Sobe a litemia: intoxicação. Dosar mais vezes |
 | **Valproato + lamotrigina** | Lamotrigina mais que dobra: Stevens-Johnson. [Titular com dose reduzida](#farmaco-lamotrigina) |
 | **Carbamazepina** | Indutor: reduz anticoncepcional hormonal, varfarina, lamotrigina, metadona, vários antipsicóticos e antidepressivos |
-| **Fluvoxamina ou ciprofloxacino + clozapina** | Nível da clozapina dispara: usar **1/3 da dose** |
+| **Fluvoxamina ou [ciprofloxacino](#farmaco-ciprofloxacino) + clozapina** | Nível da clozapina dispara: usar **1/3 da dose** |
 | **Parar de fumar** em uso de clozapina ou olanzapina | Nível sobe em dias: vigiar toxicidade e rever a dose |
 | **ISRS + IMAO ou linezolida** | **Contraindicado:** síndrome serotoninérgica (intervalo de 14 dias para o IMAO) |
 | ISRS + tramadol, triptano, lítio ou outro serotoninérgico | Risco de síndrome serotoninérgica |

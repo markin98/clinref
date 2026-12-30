@@ -16,7 +16,21 @@ atualizado: 2026-12-30
 
 ### Esquizofrenia — adulto
 
-- Iniciar 20 mg VO 2 vezes ao dia, com alimento; ajustar conforme resposta até 80 mg 2 vezes ao dia (bula).
+> [!dose] 20 mg VO 12/12 h com alimento; usual até 80 mg 12/12 h
+
+- Começar em 20 mg 2 vezes ao dia e ajustar conforme resposta, com intervalos de pelo menos 2 dias. Usar a menor dose eficaz (bula).
+
+### Mania ou episódio misto bipolar I — adulto
+
+> [!dose] 40 mg VO 12/12 h no dia 1; 60–80 mg 12/12 h a partir do dia 2
+
+- Depois do aumento inicial, ajustar dentro de 40–80 mg 2 vezes ao dia conforme resposta e tolerância (bula).
+
+### Manutenção bipolar I — adulto
+
+> [!dose] 40–80 mg VO 12/12 h com lítio ou valproato
+
+- Manter a dose em que o paciente estabilizou e reavaliar periodicamente a necessidade do tratamento (bula).
 - Para depressão bipolar não há indicação na bula consultada; não extrapolar a dose de esquizofrenia (bula).
 
 ### Apresentações e administração
@@ -58,5 +72,24 @@ atualizado: 2026-12-30
 ### Farmacocinética
 
 - Alimento aumenta a absorção em até cerca de 2 vezes (bula).
+
+## Aprofundar
+
+### Alvos
+
+| Alvo | Afinidade aproximada | Ação descrita na bula |
+|---|---:|---|
+| D₂ | 4,8 nM | Antagonista |
+| 5-HT₂A | 0,4 nM | Antagonista |
+| 5-HT₁A | 3,4 nM | Agonista |
+| SERT/NET | — | Inibe recaptação de serotonina e noradrenalina |
+
+Ki e perfil de ação vêm de ensaios in vitro; não predizem sozinhos resposta clínica (bula).
+
+### Do receptor ao plantão
+
+- A bula propõe antagonismo D₂ e 5-HT₂ como parte do mecanismo antipsicótico, mas declara que o mecanismo clínico não está estabelecido (bula).
+- A afinidade por 5-HT₂A não elimina a ação em D₂: sintomas extrapiramidais continuam possíveis (bula).
+- A diferença prática mais forte do perfil é a decisão cardiovascular: o prolongamento do QT pode tornar outra opção mais adequada (bula).
 
 **Fontes:** fda-geodon

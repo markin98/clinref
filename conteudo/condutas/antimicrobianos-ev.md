@@ -18,9 +18,9 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 
 | Fármaco | Dose | Quando usar mais | Ajuste renal |
 |---|---|---|---|
-| Ampicilina | 1–1,5 g EV 6/6 h | Grave ou *Listeria*: 8–16 g/dia (ex.: 2 g 4/4 h) | ClCr ≤ 30 |
-| Amoxicilina + clavulanato | 1.000/200 mg EV 8/8 h | — | ClCr ≤ 30 |
-| Ceftriaxona | 1–2 g EV 1×/dia (ou dividido de 12/12 h); máx. 4 g/dia | Meningite: ver [Meningite](#tema-meningite) | Sem ajuste até 2 g/dia |
+| [Ampicilina](#farmaco-ampicilina) | 1–1,5 g EV 6/6 h | Grave ou *Listeria*: 8–16 g/dia (ex.: 2 g 4/4 h) | ClCr ≤ 30 |
+| [Amoxicilina](#farmaco-amoxicilina) + clavulanato | 1.000/200 mg EV 8/8 h | — | ClCr ≤ 30 |
+| [Ceftriaxona](#farmaco-ceftriaxona) | 1–2 g EV 1×/dia (ou dividido de 12/12 h); máx. 4 g/dia | Meningite: ver [Meningite](#tema-meningite) | Sem ajuste até 2 g/dia |
 | Cefepima | 1–2 g EV 8/8 ou 12/12 h | *Pseudomonas*: 2 g 8/8 h. [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral) | ClCr ≤ 60 |
 | Piperacilina + tazobactam | 4,5 g EV 8/8 h | Pneumonia hospitalar ou grave: 4,5 g 6/6 h | ClCr ≤ 40 |
 | Meropenem | 1 g EV 8/8 h | Meningite ou germe menos sensível: 2 g 8/8 h | ClCr ≤ 50 |
@@ -29,12 +29,12 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 
 | Fármaco | Dose | Quando usar mais | Ajuste renal |
 |---|---|---|---|
-| Vancomicina | {peso:15-20:mg:0} EV 8/8 ou 12/12 h | Grave: **ataque** {peso:20-35:mg:0:3000} | **Sim**, guiado por nível |
+| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0} EV 8/8 ou 12/12 h | Grave: **ataque** {peso:20-35:mg:0:3000} | **Sim**, guiado por nível |
 | Polimixina B | Ataque {peso:20000-25000:U:0}; depois {peso:12500-15000:U:0} 12/12 h | Gram-negativo multirresistente | **Não ajustar** |
-| Ciprofloxacino | 400 mg EV 12/12 h | Pneumonia hospitalar: 8/8 h | ClCr < 30 |
+| [Ciprofloxacino](#farmaco-ciprofloxacino) | 400 mg EV 12/12 h | Pneumonia hospitalar: 8/8 h | ClCr < 30 |
 | Levofloxacino | 750 mg EV 1×/dia | — | ClCr < 50 |
 
-## Vancomicina — nível sérico
+## [Vancomicina](#farmaco-vancomicina) — nível sérico
 
 - **Infecção grave por MRSA:** alvo de **AUC 400–600** mg·h/L. **Vale em vez do vale isolado de 15–20**, que não é mais recomendado.
 - Ataque pelo peso real, no máximo 3 g.
@@ -47,9 +47,9 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 
 ## Cuidados
 
-- **Ceftriaxona não vai junto com solução de cálcio** (Ringer) na mesma linha ou frasco.
+- **[Ceftriaxona](#farmaco-ceftriaxona) não vai junto com solução de cálcio** (Ringer) na mesma linha ou frasco.
 - Quinolonas: efeitos adversos graves; reservar.
-- Infundir: levofloxacino 750 mg em 90 min; vancomicina em pelo menos 60 min, até 10 mg/min.
+- Infundir: levofloxacino 750 mg em 90 min; [vancomicina](#farmaco-vancomicina) em pelo menos 60 min, até 10 mg/min.
 
 ## Em outras condutas
 

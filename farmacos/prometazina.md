@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: antiemetico
 farmaco: Prometazina
 classe: Anti-histamínico fenotiazínico
 guias_relacionados: [paciente_critico, plantao, psiquiatria]

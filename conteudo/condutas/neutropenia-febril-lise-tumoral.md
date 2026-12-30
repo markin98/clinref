@@ -33,9 +33,9 @@ Use no paciente em quimioterapia com febre ou sinais de sepse, e diante de alter
 | Cefepima | 2 g EV 8/8 h | 1ª linha | Ajustar à função renal |
 | Piperacilina-tazobactam | 4,5 g EV 6/6 h | 1ª linha | Cobre anaeróbio |
 | Meropenem | 1 g EV 8/8 h | 1ª linha; risco de germe resistente | Ajustar à função renal |
-| Vancomicina | {peso:15-20:mg:0} EV 8/8 a 12/12 h | Cateter, pele, pneumonia ou **instabilidade**; MRSA | Linezolida é alternativa (não em infecção de cateter). Suspender em 48 h se não confirmar gram-positivo |
+| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0} EV 8/8 a 12/12 h | Cateter, pele, pneumonia ou **instabilidade**; MRSA | Linezolida é alternativa (não em infecção de cateter). Suspender em 48 h se não confirmar gram-positivo |
 | Metronidazol | 500 mg EV 6/6 h | Enterocolite (tiflite) ou infecção perirretal | Somar ao betalactâmico |
-| Aztreonam | 1 g EV 8/8 h + vancomicina | Alergia a penicilina | Somar amicacina se grave ou suspeita de *Pseudomonas* |
+| Aztreonam | 1 g EV 8/8 h + [vancomicina](#farmaco-vancomicina) | Alergia a penicilina | Somar amicacina se grave ou suspeita de *Pseudomonas* |
 
 [→ Outras doses de antimicrobianos EV](#tema-antimicrobianos-ev)
 
@@ -49,7 +49,7 @@ Use no paciente em quimioterapia com febre ou sinais de sepse, e diante de alter
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Amoxicilina-clavulanato + ciprofloxacino | 875 mg 8/8 h + 750 mg 12/12 h VO (ou levofloxacino 750 mg/dia no lugar do cipro) | Baixo risco, **sem quinolona profilática** | Alergia a penicilina: clindamicina 300 mg 8/8 h no lugar da amoxicilina. Alergia a betalactâmico: não há boa opção oral |
+| [Amoxicilina](#farmaco-amoxicilina)-clavulanato + [ciprofloxacino](#farmaco-ciprofloxacino) | 875 mg 8/8 h + 750 mg 12/12 h VO (ou levofloxacino 750 mg/dia no lugar do cipro) | Baixo risco, **sem quinolona profilática** | Alergia a penicilina: clindamicina 300 mg 8/8 h no lugar da [amoxicilina](#farmaco-amoxicilina). Alergia a betalactâmico: não há boa opção oral |
 
 - G-CSF (filgrastim 5 mcg/kg/dia SC) se alto risco: neutrófilos < 100, > 65 anos, instável ou infecção grave.
 

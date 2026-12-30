@@ -86,10 +86,10 @@ Reavaliar PFE, SpO₂ e sinais de gravidade em 15–20 min e em 1 h.
 | Salbutamol spray | 1–2 jatos de hora em hora por 2–3 doses, depois a cada 2–4 h | Alternativa à nebulização | Espaçador; evitar dose alta |
 | Ipratrópio nebulizado | 0,5 mg junto do salbutamol | Somar na moderada ou grave | Acima de 2 mg/dia só sob supervisão |
 | [Prednisona](#farmaco-prednisona) | **40 mg VO 1×/dia por 5 dias** | Moderada ou grave | VO equivale à EV; não prolongar |
-| Amoxicilina | 500 mg VO 8/8 h por 5 dias | Antibiótico indicado, 1ª escolha | Ajustar pela cultura e resistência local |
-| Doxiciclina | 200 mg no 1º dia, depois 100 mg/dia (5 dias no total) | Alternativa de 1ª escolha | |
+| [Amoxicilina](#farmaco-amoxicilina) | 500 mg VO 8/8 h por 5 dias | Antibiótico indicado, 1ª escolha | Ajustar pela cultura e resistência local |
+| [Doxiciclina](#farmaco-doxiciclina) | 200 mg no 1º dia, depois 100 mg/dia (5 dias no total) | Alternativa de 1ª escolha | |
 | Claritromicina | 500 mg VO 12/12 h por 5 dias | Alternativa de 1ª escolha | Conferir interações |
-| Amoxicilina-clavulanato | 500/125 mg VO 8/8 h por 5 dias; EV 1,2 g 8/8 h | Maior risco de falha; EV se grave ou sem VO | Rever a via EV em 48 h |
+| [Amoxicilina](#farmaco-amoxicilina)-clavulanato | 500/125 mg VO 8/8 h por 5 dias; EV 1,2 g 8/8 h | Maior risco de falha; EV se grave ou sem VO | Rever a via EV em 48 h |
 
 - **Antibiótico quando:** escarro purulento somado a outro sintoma (mais dispneia, mais volume ou febre), cultura positiva em crise anterior, ou necessidade de VNI ou ventilação invasiva.
 - **Aminofilina/teofilina:** não de rotina.

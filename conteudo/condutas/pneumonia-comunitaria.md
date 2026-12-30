@@ -61,10 +61,10 @@ Pesam também: hipoxemia, via oral, comorbidade descompensada e condição socia
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Amoxicilina** | **1 g VO 8/8 h** | Sem comorbidade, sem antibiótico recente e sem risco de resistência | Não cobre atípicos |
-| **Doxiciclina** | 100 mg VO 12/12 h | Alternativa no mesmo perfil; ou associada ao betalactâmico | — |
+| **[Amoxicilina](#farmaco-amoxicilina)** | **1 g VO 8/8 h** | Sem comorbidade, sem antibiótico recente e sem risco de resistência | Não cobre atípicos |
+| **[Doxiciclina](#farmaco-doxiciclina)** | 100 mg VO 12/12 h | Alternativa no mesmo perfil; ou associada ao betalactâmico | — |
 | **Azitromicina** | 500 mg VO 1×/dia | Alternativa no mesmo perfil; ou associada ao betalactâmico | Pneumococo resistente a macrolídeo existe no Brasil. QT longo |
-| **Amoxicilina + clavulanato** | **875/125 mg VO 12/12 h**, junto com azitromicina ou doxiciclina | Com comorbidade, antibiótico nos últimos 3 meses ou quadro mais grave | Comorbidade: DPOC, doença hepática ou renal, câncer, diabetes, IC, etilismo, imunossupressão |
+| **[Amoxicilina](#farmaco-amoxicilina) + clavulanato** | **875/125 mg VO 12/12 h**, junto com azitromicina ou [doxiciclina](#farmaco-doxiciclina) | Com comorbidade, antibiótico nos últimos 3 meses ou quadro mais grave | Comorbidade: DPOC, doença hepática ou renal, câncer, diabetes, IC, etilismo, imunossupressão |
 | **Levofloxacino** | 750 mg VO 1×/dia, sozinho | Alergia a betalactâmico ou macrolídeo; alternativa na comorbidade | **Reservar**: efeitos adversos graves das quinolonas |
 | **Moxifloxacino** | 400 mg VO 1×/dia, sozinho | Mesmas do levofloxacino | Idem |
 
@@ -79,8 +79,8 @@ Pesam também: hipoxemia, via oral, comorbidade descompensada e condição socia
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Ceftriaxona** | **1–2 g EV 1×/dia** | Betalactâmico de escolha, enfermaria e UTI | Com macrolídeo ou quinolona |
-| **Ampicilina + sulbactam** | 1,5–3 g EV 6/6 h | Outra opção de betalactâmico | Com macrolídeo ou quinolona |
+| **[Ceftriaxona](#farmaco-ceftriaxona)** | **1–2 g EV 1×/dia** | Betalactâmico de escolha, enfermaria e UTI | Com macrolídeo ou quinolona |
+| **[Ampicilina](#farmaco-ampicilina) + sulbactam** | 1,5–3 g EV 6/6 h | Outra opção de betalactâmico | Com macrolídeo ou quinolona |
 | **Azitromicina** | **500 mg EV ou VO 1×/dia** | Junto do betalactâmico | QT longo |
 | **Claritromicina** | 500 mg 12/12 h | Alternativa à azitromicina | QT e interações |
 | **Levofloxacino** | 750 mg EV 1×/dia | Sozinho na enfermaria; com betalactâmico na UTI | — |
@@ -103,7 +103,7 @@ Cobrir só com fator de risco.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Vancomicina** | {peso:15:mg:0} EV 12/12 h | MRSA | Ajustar por nível sérico |
+| **[Vancomicina](#farmaco-vancomicina)** | {peso:15:mg:0} EV 12/12 h | MRSA | Ajustar por nível sérico |
 | **Linezolida** | 600 mg EV ou VO 12/12 h | MRSA | — |
 | **Piperacilina + tazobactam** | 4,5 g EV 6/6 h | *Pseudomonas*: entra no lugar do betalactâmico | Manter cobertura de atípicos |
 | **Cefepime** | 2 g EV 8/8 h | Idem | Idem |

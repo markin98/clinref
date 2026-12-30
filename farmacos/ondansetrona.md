@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: antiemetico
 farmaco: Ondansetrona
 classe: Antiemético antagonista 5-HT3
 guias_relacionados: [paciente_critico, plantao]

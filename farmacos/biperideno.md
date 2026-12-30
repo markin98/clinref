@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: antidoto
 farmaco: Biperideno
 classe: Anticolinérgico antiparkinsoniano
 guias_relacionados: [plantao, psiquiatria]

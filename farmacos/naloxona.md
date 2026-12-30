@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: antidoto
 farmaco: Naloxona
 classe: Antagonista opioide
 guias_relacionados: [paciente_critico, plantao]

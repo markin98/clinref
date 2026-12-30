@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: glicemia
 farmaco: Insulina regular (humana)
 classe: Insulina de ação rápida
 guias_relacionados: [paciente_critico, plantao]

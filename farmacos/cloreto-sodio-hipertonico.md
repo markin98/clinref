@@ -1,5 +1,5 @@
 ---
-tipo_ficha: emergencia
+tipo_ficha: reposicao-metabolica
 farmaco: Cloreto de sódio hipertônico (NaCl 20% e 3%)
 classe: Solução salina hipertônica
 guias_relacionados: [paciente_critico, plantao]
