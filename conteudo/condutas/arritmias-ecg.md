@@ -2,91 +2,217 @@
 titulo: Arritmias e ECG
 area: cardio
 ordem: 1
-tags: taquicardia bradicardia FA flutter TSV TV torsades cardioversão desfibrilação OSACO adenosina amiodarona atropina
-fontes: aha-acls · acc-aha-fa-2023 · fda-amiodarona · fda-adenosina · SBC, Diretriz de Fibrilação Atrial · Bulas registradas na ANVISA (apresentações)
-status: migrado
-atualizado: 2026-12-08
+tags: taquicardia bradicardia FA flutter TSV TV torsades cardioversão desfibrilação OSACO adenosina amiodarona atropina WPW pré-excitação
+fontes: rcuk-als-2025, acc-aha-fa-2023, esc-fa-2024, sg-acls-2026, fda-adenosina, fda-amiodarona, fda-atropina, fda-lidocaina, fda-metoprolol, fda-diazepam-inj, fda-midazolam, fda-fentanil, abedin-wct-2021, khatib-qt-2021, hoevelmann-2018, cinier-bradi-2021
+status: revisado
+atualizado: 2026-12-30
 ---
 
-## Taquicardia instável — sequência OSACO
+Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria).
+
+## Conduta
+
+### 1. Avaliar — há sinal de instabilidade?
+
+> [!resumo] monitor · ECG de 12 derivações · sinais de gravidade
+
+- ABCDE, monitor, PA, SpO₂, **ECG de 12 derivações**, acesso venoso; O₂ se SpO₂ < 94%.
+- Procurar e tratar causa reversível (ex.: distúrbio eletrolítico).
+
+| Sinal de gravidade | O que conta |
+|---|---|
+| Choque | Hipotensão com má perfusão |
+| Síncope | Ou hipotensão grave ou persistente |
+| Isquemia miocárdica | Dor torácica ou alteração no ECG |
+| Insuficiência cardíaca grave | Edema agudo de pulmão ou turgência jugular |
+| Pós-retorno da circulação | Logo depois de uma PCR |
+
+- **Taquicardia com sinal de gravidade:** cardioversão (passo 2).
+- **Bradicardia com sinal de gravidade:** passo 8.
+- **Taquicardia sinusal não é arritmia a reverter:** tratar a causa; não usar antiarrítmico nem cardioversão.
+
+### 2. Taquicardia instável — cardioversão sincronizada
+
+> [!resumo] sedar · sincronizar · chocar até 3 vezes
 
 1. **Orientar** o paciente.
-2. **Sedoanalgesiar:** com uma das opções da tabela de sedação abaixo.
+2. **Sedoanalgesiar** se consciente.
 3. **Ambuzar:** bolsa-válvula-máscara pronta.
-4. **Sincronizar:** apertar **SYNC** e conferir a marcação sobre cada R antes de carregar.
-5. **Cardioverter** com a energia da tabela de choque.
+4. **Sincronizar:** apertar **SYNC** e conferir a marcação sobre cada R.
+5. **Cardioverter** — até 3 tentativas.
 6. **Observar** ritmo e perfusão.
 
-### Energia por ritmo
+#### Energia (bifásico)
 
-| Ritmo | Energia | Modo |
-|---|---|---|
-| Fibrilação atrial (FA) | 120–200 J bifásico · 200 J monofásico | Sincronizado |
-| Flutter atrial | 50–100 J bifásico | Sincronizado |
-| TSV paroxística instável | 50–100 J bifásico | Sincronizado |
-| TV monomórfica com pulso, instável | 100 J bifásico | Sincronizado |
-| TV polimórfica (torsades) ou sem pulso | 200 J bifásico · 360 J monofásico | **Não sincronizado** (desfibrilação) |
-
-> [!aviso] **TV polimórfica: desfibrilar, não sincronizar** — o QRS polimórfico impede a sincronização. Sem pulso, seguir o protocolo de PCR.
-
-FA instável: [heparina não fracionada](#farmaco-heparina) em bolus {peso:60-80:UI:0} (5.000 UI/mL; frasco de 5 mL = 25.000 UI) junto com a cardioversão. Flutter instável: anticoagulação como na FA.
-
-### Sedação para cardioversão
-
-| Fármaco | Dose |
+| Ritmo | 1º choque |
 |---|---|
-| [Diazepam](#farmaco-diazepam) | 5 mg + 10 mL de SF 0,9% EV lento |
-| [Midazolam](#farmaco-midazolam) | 3–5 mg + 10 mL de SF 0,9% EV lento |
-| Fentanil 50 mcg/mL | {peso:1-2:mcg:0} ({peso:0.02-0.04:mL:1}) |
-| Morfina | 2,5–10 mg + 5 mL de água destilada |
+| Fibrilação atrial | **≥ 200 J** ou a carga máxima do aparelho |
+| Flutter e TSV | **70–120 J**, subindo se falhar |
+| TV com pulso | **120–150 J**, subindo se falhar |
 
-## Taquicardia estável — árvore diagnóstica
+> [!aviso] **TV polimórfica ou sem pulso: desfibrilar, sem sincronizar** — energia na [PCR](#tema-parada-cardiorrespiratoria).
 
-1. **Existe taquicardia?** R-R <1,5 cm (menos de 3 quadradões).
-2. **Existe onda P?** Olhar em DII. Se sim: P positiva em DII/DI = sinusal · P diferente ou negativa = atrial · ≥3 morfologias de P = atrial multifocal.
-3. **Sem P: existe onda F de flutter?** Olhar em DII, DIII, aVF e V1.
-4. **Sem F: QRS estreito ou largo?** Largo = **TV**: complexos idênticos = monomórfica · diferentes = polimórfica · >30 s ou instável = sustentada.
-5. **QRS estreito: R-R regular ou irregular?** Irregular = **fibrilação atrial**. Regular: FC >120 = TSV paroxística · FC <120 = juncional não paroxística (pensar em intoxicação digitálica).
+#### Sedação
 
-[→ Intervalos, bloqueios, critérios de Brugada e CHA₂DS₂-VA](#tema-arritmias-ecg-referencia)
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **[Midazolam](#farmaco-midazolam)** | Até **2,5 mg EV em 2 min**, titulando; ≥ 60 anos ou debilitado: até 1,5 mg | Sedação | Depressão respiratória e hipotensão |
+| **[Diazepam](#farmaco-diazepam)** | **5–15 mg EV**, 5–10 min antes | Alternativa | EV lento; vigiar apneia |
+| **[Fentanil](#farmaco-fentanil)** | **50–100 mcg EV** em 1–2 min | Analgesia junto do sedativo | Soma depressão respiratória com o benzodiazepínico |
 
-## Manejo da taquicardia estável por ritmo
+#### Se não reverter e seguir instável
 
-### TSV paroxística (QRS estreito)
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **[Amiodarona](#farmaco-amiodarona)** | **300 mg EV em 10–20 min**; depois pode 900 mg em 24 h | Antes de novo choque | Hipotensão |
+| Procainamida | {peso:10-15:mg:0:1000} EV em 20 min | Alternativa à amiodarona | Hipotensão, QT longo |
 
-1. Manobra vagal (Valsalva modificada).
-2. [Adenosina](#farmaco-adenosina) **6 mg** (2 mL da ampola de 6 mg/2 mL) em bolus EV rápido, com flush de 20 mL de SF 0,9% e braço elevado.
-3. Sem resposta em 1–2 min: **12 mg** (4 mL); repetir 12 mg se preciso.
+- **FA ou flutter:** anticoagular **sem atrasar o choque** (passo 5) e manter **≥ 4 semanas** depois.
 
-Adenosina: **metade da dose** em transplantado cardíaco ou por acesso central; evitar na asma descompensada.
+### 3. Estável — QRS estreito ou largo? Regular?
 
-### Fibrilação atrial e flutter
+> [!resumo] QRS < ou ≥ 0,12 s · depois a regularidade
 
-- **Controle de FC:** [metoprolol](#farmaco-metoprolol) 2,5–5 mg EV em bolus de 2 min (ampola de 5 mg/5 mL), **até 3 doses**. Flutter: mesmas drogas e doses.
-- **Controle de ritmo (FA):** [amiodarona](#farmaco-amiodarona) 300 mg (2 ampolas de 150 mg/3 mL) ou 5–7 mg/kg EV de ataque, sem passar de 30 mg/min; depois 1.200–3.000 mg em infusão contínua nas 24 h. A reversão costuma vir em 8–12 h. Acima de 2.100 mg/dia, mais hipotensão. Diluir em SG 5%; em veia periférica, no máximo 2 mg/mL.
-- Anticoagulação pelo [CHA₂DS₂-VA](#tema-arritmias-ecg-referencia).
+- Estável: ECG de 12 derivações antes de tratar e chamar especialista.
 
-### TV monomórfica sustentada (QRS largo)
+| Traçado | Ir para |
+|---|---|
+| QRS estreito e regular | TSV ou flutter — passo 4 (flutter: passo 5) |
+| QRS estreito e irregular | Provável fibrilação atrial — passo 5 |
+| QRS largo e regular | **Tratar como TV** — passo 6 |
+| QRS largo e irregular | FA pré-excitada ou TV polimórfica — passo 7 |
 
-ECG de 12 derivações e avaliação especializada.
+[→ Ondas, intervalos e critérios de Brugada](#tema-arritmias-ecg-referencia)
 
-- **[Amiodarona](#farmaco-amiodarona) 150 mg** (1 ampola de 150 mg/3 mL em 100 mL de SG 5%) EV em 10 min; repetir se a TV voltar. Depois, 1 mg/min por 6 h e 0,5 mg/min nas 18 h seguintes: 6 ampolas (900 mg) em 500 mL de SG 5% (1,8 mg/mL) a 33 mL/h por 6 h, depois 17 mL/h. Em veia periférica, no máximo 2 mg/mL.
-- Alternativas: sotalol {peso:1-1.5:mg:1} EV em 5 min · [lidocaína](#farmaco-lidocaina) {peso:1-1.5:mg:1} EV em bolus (também em TV/FV) · procainamida 20–50 mg/min EV até resposta, arritmia suprimida, hipotensão ou QRS alargar >50%, **máx. {peso:17:mg:0}**.
+### 4. QRS estreito e regular
 
-> [!aviso] **TV monomórfica por cocaína: não usar betabloqueador.** Bicarbonato de sódio {peso:1-2:mEq:0} (8,4%: 1 mL = 1 mEq).
+> [!resumo] manobra vagal · adenosina · bloquear o nó AV · choque
 
-### Torsades de pointes (TV polimórfica)
+1. **Valsalva modificada:** semissentado, soprar por 15 s (≈ 40 mmHg), deitar em seguida com as pernas elevadas a 45°.
+2. **Adenosina** em bolus rápido com flush, **se não houver pré-excitação**.
+3. Falhou: verapamil ou betabloqueador.
+4. Falhou: **cardioversão sincronizada** (passo 2).
 
-**[Sulfato de magnésio](#farmaco-sulfato-magnesio) 1–2 g** EV em 5–20 min = 2–4 mL da ampola a 50% (10 mL = 5 g). Corrigir K⁺ (alvo 4,5–5,5 mEq/L) e Mg²⁺ e suspender drogas que alargam o QT. QT longo congênito: betabloqueador. Instável: desfibrilação não sincronizada (tabela acima).
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **[Adenosina](#farmaco-adenosina)** | **6 mg** → sem resposta em 1–2 min: **12 mg**, que pode repetir | 1ª escolha depois da manobra vagal | **Evitar na asma ou broncoespasmo**; dipiridamol potencializa. A RCUK sobe até 18 mg (acima de 12 mg a bula não recomenda) |
+| Verapamil | **5–10 mg EV em ≥ 2 min** | Adenosina falhou | **Não usar na FE reduzida** nem na pré-excitação |
+| **[Metoprolol](#farmaco-metoprolol)** | **2,5–5 mg EV em 2 min**, até 3 doses | Adenosina falhou | Contraindicações na ficha |
 
-Causas: QT longo congênito ou adquirido ([haloperidol](#farmaco-haloperidol), tricíclicos, cloroquina, cocaína), hipocalemia, hipomagnesemia, hipocalcemia, bradiarritmias malignas.
+- A adenosina pode só lentificar a resposta e **revelar ondas de flutter**: seguir o passo 5.
 
-## Bradicardia sintomática instável
+### 5. Fibrilação atrial e flutter
 
-Sinais de instabilidade: rebaixamento de consciência, hipotensão, hipoperfusão, dor torácica, dispneia.
+> [!resumo] frequência ou ritmo · anticoagulação
 
-1. **[Atropina](#farmaco-atropina) 1 mg** EV a cada 3–5 min (ampola de 0,5 mg/mL: 2 mL), **máx. 3 mg**.
-2. **BAV 2º grau Mobitz II ou BAV total:** a atropina não tem efeito — o marca-passo transcutâneo vem junto, não depois.
-3. Segunda linha: dopamina {peso:5-20:mcg/min:0} ou adrenalina 2–10 mcg/min em BIC; marca-passo transvenoso se refratário.
+- Flutter: mesmo raciocínio e mesma anticoagulação da FA.
+
+#### Controle da frequência
+
+- **FE > 40%:** betabloqueador, diltiazem ou verapamil. **FE ≤ 40%:** betabloqueador ou digoxina (amiodarona ou digoxina se instável).
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **[Metoprolol](#farmaco-metoprolol)** | **2,5–5 mg EV em 2 min**, até 3 doses | 1ª linha | Contraindicações na ficha |
+| Diltiazem | {peso:0.25:mg:0} EV em 2 min; repetir com {peso:0.35:mg:0}; depois 5–15 mg/h | FE > 40% | **Não usar na FE reduzida** |
+| Verapamil | **5–10 mg EV em ≥ 2 min** (pode repetir 2 vezes); depois 5 mg/h, até 20 mg/h | FE > 40% | **Não usar na FE reduzida** |
+| Esmolol | {peso:500:mcg:0} em 1 min; depois {peso:50-300:mcg/min:0} | Quando se quer meia-vida curta (9 min) | Hipotensão |
+| **[Amiodarona](#farmaco-amiodarona)** | **150–300 mg EV em 1 h**; depois 10–50 mg/h por 24 h | Paciente crítico ou outras falharam | Pode cardioverter: considerar anticoagulação |
+
+#### Controle do ritmo
+
+- **FA ≥ 48 h ou de duração desconhecida:** antes de cardioverter eletivamente, **3 semanas de anticoagulação** ou imagem sem trombo. A RCUK já anticoagula acima de 24 h.
+- Anticoagular antes da cardioversão e manter **≥ 4 semanas sem interromper**.
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **[Amiodarona](#farmaco-amiodarona)** | {peso:5-7:mg:0} ou 300 mg EV de ataque; depois 1.200–3.000 mg em infusão nas 24 h | Cardioversão química no estável | Reverte em 8–12 h; hipotensão, bradicardia, QT longo |
+
+#### Anticoagulação
+
+- De longo prazo: pelo [CHA₂DS₂-VA](#ferramenta-cha2ds2-va) ([critérios](#tema-arritmias-ecg-referencia)).
+- Fármacos e doses: [apixabana](#farmaco-apixabana) e [rivaroxabana](#farmaco-rivaroxabana) (dose de FA na ficha); parenteral: [heparina](#farmaco-heparina) ou [enoxaparina](#farmaco-enoxaparina).
+
+### 6. QRS largo e regular — TV até prova em contrário
+
+> [!resumo] tratar como TV · antiarrítmico ou cardioversão
+
+- Na dúvida entre TV e TSV com aberrância, **tratar como TV**.
+- **Cardiopatia estrutural (ou dúvida): preferir cardioversão** (passo 2).
+- TSV com aberrância **já conhecida**: tratar como o passo 4.
+- Suspeita de aberrância, sem certeza: adenosina EV; sem resposta, tratar como TV.
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Procainamida | {peso:10-15:mg:0:1000} EV em 20 min | 1ª opção da RCUK | Hipotensão, QT longo; evitar somar com amiodarona |
+| **[Amiodarona](#farmaco-amiodarona)** | **150 mg EV em 10 min**, repetir se voltar; depois 1 mg/min por 6 h e 0,5 mg/min por 18 h | Procainamida indisponível ou contraindicada | A RCUK usa 300 mg em 10–60 min e 900 mg em 24 h; **não usar com QT longo** |
+| **[Lidocaína](#farmaco-lidocaina)** | {peso:1-1.5:mg:0} EV em bolus (25–50 mg/min) | Alternativa (ex.: QT longo) | Parar se PR ou QRS alargarem |
+
+> [!aviso] **Cocaína:** sem betabloqueador; QRS largo pede bicarbonato ([toxíndromes](#tema-toxindromes-antidotos)).
+
+### 7. QRS largo e irregular
+
+> [!resumo] pré-excitação ou torsades · cuidado com os bloqueadores do nó AV
+
+#### FA com pré-excitação (WPW)
+
+> [!aviso] **Não dar adenosina, betabloqueador, diltiazem, verapamil, digoxina nem amiodarona:** podem levar a FV.
+
+- Instável: cardioversão. Estável: procainamida (dose do passo 6) ou cardioversão.
+
+#### TV polimórfica com QT longo (torsades)
+
+- Instável, sustentada ou sem pulso: **desfibrilar** (sem sincronizar).
+- **[Sulfato de magnésio](#farmaco-sulfato-magnesio) 2 g EV em 10 min** (4 mL da ampola a 50%, diluídos).
+- Corrigir K⁺ (no limite alto do normal), Mg²⁺ e hipóxia; **suspender o que alonga o QT**.
+- Recorrente: aumentar a FC com isoprenalina ou marca-passo.
+- **Evitar amiodarona.**
+
+#### TV polimórfica com QT normal
+
+- Amiodarona 150 mg em 15 min ou lidocaína {peso:1-1.5:mg:0}; instável: desfibrilar.
+
+### 8. Bradicardia com sinal de gravidade
+
+> [!resumo] atropina · infusão · marca-passo
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **[Atropina](#farmaco-atropina)** | **0,5–1 mg EV a cada 3–5 min, máx. 3 mg** | 1ª linha | **Não usar** no BAV de alto grau com QRS largo nem no transplantado cardíaco |
+| **[Adrenalina](#farmaco-adrenalina)** | **2–10 mcg/min** em infusão | Atropina falhou | Arritmia, isquemia |
+| Isoprenalina | 5 mcg/min em infusão (dose inicial) | Atropina falhou | Arritmia |
+| **[Dopamina](#farmaco-dopamina)** | {peso:5-20:mcg/min:0} | Alternativa | Arritmia; extravasamento |
+| Aminofilina | 100–200 mg EV lento | Transplante cardíaco ou lesão medular | — |
+| Glucagon | Ver [toxíndromes](#tema-toxindromes-antidotos) | Causa por betabloqueador ou bloqueador de canal de cálcio | — |
+
+- **Marca-passo** se refratário: transcutâneo como ponte, transvenoso assim que possível.
+- **Mobitz II ou BAV total com QRS largo:** não esperar pela atropina para preparar o marca-passo.
+
+| Risco de assistolia (mesmo se respondeu) | O que fazer |
+|---|---|
+| Assistolia recente · BAV Mobitz II · BAV total com QRS largo · pausa > 3 s | Manter infusão ou marca-passo, chamar especialista, considerar marca-passo transvenoso |
+| Nenhum desses | Observar |
 
 > [!info] **Calcular:** [QT corrigido](#ferramenta-qtc) — Bazett e Fridericia.
+
+## Definição
+
+- **Taquicardia:** FC > 100. **Bradicardia:** FC < 50 nas diretrizes atuais.
+- **QRS largo:** ≥ 0,12 s.
+
+## Diagnóstico
+
+- Ritmo, intervalos, Brugada, bloqueios e CHA₂DS₂-VA: [ECG — referência](#tema-arritmias-ecg-referencia).
+
+## Complicações e prognóstico
+
+- FA e flutter: AVC e tromboembolismo, inclusive em torno da cardioversão.
+- FA com pré-excitação e torsades: podem degenerar em FV.
+
+## Em outras condutas
+
+- [ECG — intervalos, bloqueios e risco de AVC](#tema-arritmias-ecg-referencia)
+- [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria)
+- [Síncope](#tema-sincope)
+- [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda)
+- [Toxíndromes e antídotos](#tema-toxindromes-antidotos)
