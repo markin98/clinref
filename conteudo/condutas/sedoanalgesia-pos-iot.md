@@ -14,12 +14,16 @@ Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor 
 
 ### 1. Meta e medida
 
+> [!resumo] sedação leve por RASS · dor por BPS ou CPOT
+
 - **Sedação leve: RASS −2 a 0** (escala abaixo).
 - Profunda (RASS −4 a −5) quando a situação exigir: SDRA moderada a grave na fase inicial ou bloqueio neuromuscular.
 - Dor em quem não fala: [BPS](#ferramenta-bps) ou CPOT; **manter BPS < 5 ou CPOT < 3**.
 - Interromper a sedação diariamente quando o quadro permitir ([desmame](#tema-desmame-extubacao)).
 
 ### 2. Analgesia
+
+> [!resumo] fentanil · morfina · remifentanil
 
 | Fármaco | Dose | Diluição e bomba | Cuidados |
 |---|---|---|---|
@@ -28,6 +32,8 @@ Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor 
 | Remifentanil | 0,5–15 mcg/kg/h | Bomba de infusão, pela apresentação local | Sem ajuste renal ou hepático; hiperalgesia ao parar |
 
 ### 3. Sedação, se ainda precisar
+
+> [!resumo] propofol · dexmedetomidina · midazolam · cetamina
 
 | Fármaco | Dose | Diluição e bomba | Quando e cuidados |
 |---|---|---|---|
@@ -39,6 +45,8 @@ Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor 
 - A atualização de 2025 da diretriz sugere **dexmedetomidina em vez de propofol**.
 
 ### 4. Bloqueio neuromuscular: não de rotina
+
+> [!resumo] só em casos selecionados · sedar antes
 
 > [!aviso] **Analgesia e sedação profunda antes e durante o bloqueio:** o bloqueador não seda nem tira a dor.
 
