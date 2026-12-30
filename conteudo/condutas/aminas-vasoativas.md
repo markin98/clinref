@@ -17,6 +17,7 @@ Use para **preparar a solução e acertar a bomba**. Qual droga, quando e quanto
 | Droga | Preparo (volume final) | Concentração |
 |---|---|---|
 | [Noradrenalina](#farmaco-noradrenalina) 4 mg/4 mL (base), padrão | 4 ampolas (16 mL) + 234 mL de SG 5% (250 mL) | 64 mcg/mL |
+| [Noradrenalina](#farmaco-noradrenalina) 4 mg/4 mL (base), 100 mcg/mL | 5 ampolas (20 mL) + 180 mL de SG 5% (200 mL) | 100 mcg/mL |
 | Noradrenalina concentrada (restrição de volume) | 8 ampolas (32 mL) + 218 mL de SG 5% ou SF 0,9% (250 mL) | 128 mcg/mL |
 | Noradrenalina diluída | 1 ampola (4 mL) em 250 mL de SG 5% ou SF 0,9% | 16 mcg/mL |
 | [Adrenalina](#farmaco-adrenalina) 1 mg/mL | 1 ampola em 250 mL de SG 5% | 4 mcg/mL |
@@ -25,6 +26,7 @@ Use para **preparar a solução e acertar a bomba**. Qual droga, quando e quanto
 | Vasopressina 20 U/mL | 1 mL (20 U) em 200 mL de SG 5% ou SF 0,9% | 0,1 U/mL |
 | Vasopressina concentrada | 1 mL (20 U) em 100 mL de SG 5% ou SF 0,9% | 0,2 U/mL |
 
+- **Há duas diluições usuais (64 e 100 mcg/mL):** conferir no rótulo da solução qual está correndo antes de mudar a vazão. A mesma vazão entrega cerca de 56% mais noradrenalina na de 100.
 - **Noradrenalina — diluente:** a bula americana usa glicosado e não recomenda SF 0,9% puro (oxidação); um estudo de estabilidade não achou diferença entre SF 0,9% e SG 5%. **Proteger da luz.**
 
 ## Inotrópico
@@ -50,6 +52,7 @@ Dose inicial, titulação e teto de cada um: na ficha do fármaco. Indicações:
 | Solução | Conversão |
 |---|---|
 | Noradrenalina 64 mcg/mL | 0,1 mcg/kg/min = {peso:0.094:mL/h:1} |
+| Noradrenalina 100 mcg/mL | 0,1 mcg/kg/min = {peso:0.06:mL/h:1} |
 | Noradrenalina 128 mcg/mL | 0,1 mcg/kg/min = {peso:0.047:mL/h:1} |
 | Noradrenalina 16 mcg/mL | 0,1 mcg/kg/min = {peso:0.375:mL/h:1} |
 | Adrenalina 4 mcg/mL | 0,1 mcg/kg/min = {peso:1.5:mL/h:0} |
