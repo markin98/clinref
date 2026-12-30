@@ -353,7 +353,7 @@ function areaForTool(id,name='',group=''){
  if(/^(sodio|potassio|calcio-corrigido|bicarbonato|osmolaridade|anion-gap|tfg)$/.test(id))return'renal';
  if(id==='dengue')return'infecto';
  if(id==='cha2ds2-va')return'cardio';
- if(/^(infusao|qtc|pam)$/.test(id))return'cardio';
+ if(/^(infusao|qtc|pam|prevent)$/.test(id))return'cardio';
  if(id==='gotejamento')return'emerg';
 }
 const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',EN:'Corticoides e endócrinos',AT:'Antitrombóticos',ED:'Eletrólitos e diversos'};
@@ -410,7 +410,8 @@ const TOOLS=[
  ['infusao','Infusão contínua — dose e mL/h','mcg/kg/min ⇄ mL/h'],
  ['gotejamento','Gotejamento','mL/h e gotas/min'],
  ['qtc','QT corrigido','Bazett e Fridericia'],
- ['pam','Pressão arterial média','PAS e PAD']
+ ['pam','Pressão arterial média','PAS e PAD'],
+ ['prevent','PREVENT — risco cardiovascular','Aterosclerótico em 10 anos, 30–79 anos']
 ]]];
 
 /* ---------- ESTADO ---------- */
@@ -598,6 +599,16 @@ const ATLS=[['Classe I','&lt; 15% (&lt; 750 mL)','Normal','Normal','14–20','&g
  ['Classe IV','&gt; 40% (&gt; 2.000 mL)','↑↑↑ (&gt; 140)','↓↓','&gt; 35','Desprezível','Confuso ou letárgico','<b>Sangue + hemostasia urgente</b>']];
 
 function stepper(i,n,max,v,dica,grau){return`<div class="item"><div class="q">${esc(n)}</div>${dica?`<p class="dica">${esc(dica)}</p>`:''}<div class="step"><button type="button" data-d="-1" data-i="${i}" aria-label="Diminuir ${esc(n)}">−</button><output id="o${i}" aria-live="polite">${v}</output><button type="button" data-d="1" data-i="${i}" aria-label="Aumentar ${esc(n)}">+</button><small>0 a ${max}</small></div>${grau===undefined?'':`<p class="grau" id="a${i}" aria-live="polite">${esc(grau)}</p>`}</div>`}
+/* PREVENT, modelo base, DCVA em 10 anos (Khan et al., 2024). Ordem: idade, não-HDL, HDL, PAS < 110, PAS ≥ 110, DM,
+   tabagismo, IMC < 30, IMC ≥ 30, TFG < 60, TFG ≥ 60, anti-hipertensivo, estatina, PAS tratada, não-HDL tratado,
+   idade × (não-HDL, HDL, PAS, DM, tabagismo, IMC, TFG < 60), constante. O IMC não entra na DCVA (zeros omitidos). */
+const PREVENT={f:[.719883,.1176967,-.151185,-.0835358,.3592852,.8348585,.4831078,.4864619,.0397779,.2265309,-.0592374,-.0395762,.0844423,-.0567839,.0325692,-.1035985,-.2417542,-.0791142,-.1671492,-3.819975],
+ m:[.7099847,.1658663,-.1144285,-.2837212,.3239977,.7189597,.3956973,.3690075,.0203619,.2036522,-.0865581,-.0322916,.114563,-.0300005,.0232747,-.0927024,-.2018525,-.0970527,-.1217081,-3.500655]};
+const PREVENT_FAIXA=[['idade','idade',30,79],['ct','colesterol total',130,320],['hdl','HDL',20,100],['pas','PAS',90,180],['tfg','TFG',15,140]];
+function prevent(v){const a=(v.idade-55)/10,n=(v.ct-v.hdl)*.02586-3.5,h=(v.hdl*.02586-1.3)/.3,sb=(Math.min(v.pas,110)-110)/20,sa=(Math.max(v.pas,110)-130)/20,
+ tb=(Math.min(v.tfg,60)-60)/-15,ta=(Math.max(v.tfg,60)-90)/-15,d=+v.dm,f=+v.fuma,t=+v.antiHas,e=+v.estatina;
+ const x=[a,n,h,sb,sa,d,f,tb,ta,t,e,t*sa,e*n,a*n,a*h,a*sa,a*d,a*f,a*tb,1],z=x.reduce((s,xi,i)=>s+xi*PREVENT[v.sexo][i],0);return 100/(1+Math.exp(-z))}
+const SIMNAO=[['0','Não'],['1','Sim']];
 const TOOL={
 ciwa:{t:'CIWA-Ar',render(){const s=LS.get('ciwa',CIWA.map(()=>0));return`<p>Pontue cada item conforme a observação. Meta: manter abaixo de 8.</p>${CIWA.map(([n,m,q],i)=>stepper(i,n,m,s[i],q,ciwaGrau(i,s[i]))).join('')}<div class="res" aria-live="polite"><span class="sc" id="sc"></span><span class="lv" id="lv"></span></div><button class="sbox" type="button" id="zero" style="justify-content:center">Zerar</button><p class="src">Fonte: ${lnk('Sullivan et al., 1989 — formulário da CIWA-Ar (VA)','https://www.ci2i.research.va.gov/paws/pdfs/CIWA-Ar.pdf')}. Escore máximo 67. Abaixo de 10, em geral não precisa de medicação adicional.</p>`},
  bind(el){const s=LS.get('ciwa',CIWA.map(()=>0));const up=()=>{CIWA.forEach((_,i)=>{el.querySelector('#o'+i).textContent=s[i];el.querySelector('#a'+i).textContent=ciwaGrau(i,s[i])});const t=s.reduce((a,b)=>a+b,0);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=t<8?'<b>Leve</b><br>Suporte e observação':t<=15?'<b>Moderada</b><br>Diazepam 10 mg a cada 1–2 h enquanto ≥ 8':'<b>Grave</b><br>BZD agressivo, vigiar DT, considerar internação';LS.set('ciwa',s)};
@@ -699,6 +710,15 @@ infusao:calcular({t:'Infusão contínua — dose e mL/h',intro:'Converte dose em
   return['—','Informe a dose ou a vazão']},
  depois:`<div class="cl info">mL/h = dose × peso × 60 ÷ concentração. Concentração = mg da droga × 1000 ÷ mL da solução (ex.: 4 mg em 250 mL = 16 mcg/mL). Preenchida a dose, a vazão é ignorada.</div><a class="go" href="#tema-aminas-vasoativas">Aminas vasoativas${I.chev}</a>`,
  fonte:'conversão de unidades.'}),
+prevent:calcular({t:'PREVENT — risco cardiovascular',intro:'Risco de evento cardiovascular aterosclerótico em 10 anos. Para 30 a 79 anos, sem doença cardiovascular conhecida.',
+ campos:[['sexo','Sexo',SEXO],['idade','Idade (anos)'],['ct','Colesterol total (mg/dL)'],['hdl','HDL (mg/dL)'],['pas','PAS (mmHg)'],['tfg','TFG estimada (mL/min/1,73 m²)'],['antiHas','Em uso de anti-hipertensivo',SIMNAO],['estatina','Em uso de estatina',SIMNAO],['dm','Diabetes',SIMNAO],['fuma','Tabagismo atual',SIMNAO]],
+ conta(v){if(PREVENT_FAIXA.some(([id])=>v[id]==null))return null;
+  const fora=PREVENT_FAIXA.filter(([id,,de,ate])=>v[id]<de||v[id]>ate);
+  if(fora.length)return['—','Fora da faixa da equação: '+fora.map(([,n,de,ate])=>`${n} (${de} a ${ate})`).join(', ')+'.'];
+  const r=prevent(v),cat=r<5?'baixo':r<20?'intermediário':'alto';
+  return[nf(r,1)+'%',`em 10 anos · <b>risco ${cat}</b> pelo escore${+v.dm?'<br><b>Com diabetes, a categoria não sai só do escore</b>':''}`]},
+ depois:`<div class="cl warn">Categoria pelo escore (SBC 2025): baixo &lt; 5% · intermediário 5 a &lt; 20% · alto ≥ 20%. <b>Não vale sozinho</b> com diabetes, LDL ≥ 160 mg/dL (≥ 190 é alto), aterosclerose em exame de imagem ou agravantes (Lp(a) elevada, doença inflamatória crônica, história familiar), que reclassificam para cima.</div><a class="go" href="#ferramenta-tfg">Calcular a TFG${I.chev}</a>`,
+ fonte:lnk('Khan et al. — equações PREVENT, Circulation 2024','https://pmc.ncbi.nlm.nih.gov/articles/PMC10910659/')+' · coeficientes pela implementação '+lnk('preventr','https://github.com/martingmayer/preventr')+' · '+lnk('Diretriz Brasileira de Dislipidemias, SBC 2025','https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/')+'.'}),
 gotejamento:calcular({t:'Gotejamento',intro:'Vazão em mL/h e gotas por minuto para um volume num tempo.',
  campos:[['vol','Volume (mL)'],['h','Tempo (horas)']],
  conta(v){if(v.vol==null||v.h==null||v.h<=0)return null;const m=v.vol/v.h;return[nf(m,0)+' mL/h',`${nf(m/3,0)} gotas/min (macrogotas) · ${nf(m,0)} microgotas/min`]},

@@ -31,6 +31,10 @@ const CASOS = [
   ['qtc', { qt: 400, fc: 90 }, '490 ms', ['Fridericia 458 ms']],
   // RR 0,6 s: 440/0,7746 = 568; 440/0,8434 = 522
   ['qtc', { qt: 440, fc: 100 }, '568 ms', ['Fridericia 522 ms', 'Acima de 500 ms']],
+  // exemplo do próprio artigo do PREVENT: mulher de 50 anos, DCVA em 10 anos = 3,6% (IMC não entra nesta equação)
+  ['prevent', { sexo: 'f', idade: 50, ct: 240, hdl: 55, pas: 160, tfg: 90, antiHas: 1 }, '3,6%', ['risco baixo']],
+  ['prevent', { sexo: 'm', idade: 70, ct: 260, hdl: 35, pas: 170, tfg: 45, fuma: 1, dm: 1 }, '31,3%', ['risco alto', 'Com diabetes']],
+  ['prevent', { sexo: 'm', idade: 80, ct: 200, hdl: 50, pas: 120, tfg: 90 }, '—', ['idade (30 a 79)']],
   ['pam', { pas: 120, pad: 80 }, '93 mmHg', ['PAS + 2 × PAD']],
   ['pam', { pas: 80, pad: 50 }, '60 mmHg', ['abaixo de 65']],
 ];
