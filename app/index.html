@@ -361,17 +361,17 @@ const AREAS=CR.areas.map(a=>[a.id,a.nome,I[a.icone]||I.list,Object.keys(T).filte
 /* Mapeamento das seções antigas para as categorias novas. IDs futuros usam hash estável. */
 const AREA_TONE={emerg:0,cardio:1,resp:2,neuro:3,psiq:5,dep:9,tox:4,infecto:6,gi:7,renal:10,pal:8};
 function paletteForArea(id){if(AREA_TONE[id]!==undefined)return AREA_TONE[id];let hash=0;for(const c of String(id))hash=(hash*31+c.charCodeAt(0))>>>0;return hash%11}
-function areaForTool(id,name='',group=''){
- if(id==='ciwa'||id==='tus'||/cows|audit|assist/.test(norm(name)))return'dep';
- if(id==='phq9'||id==='conversor'||group==='Checklists diagnósticos')return'psiq';
- if(/nihss/.test(norm(name))||id.includes('#ave'))return'neuro';
- if(/glasgow|escalas do crítico/.test(norm(name))||id.includes('#escalas'))return'emerg';
- if(/^(sodio|potassio|calcio-corrigido|bicarbonato|osmolaridade|anion-gap|tfg)$/.test(id))return'renal';
- if(id==='dengue')return'infecto';
- if(id==='cha2ds2-va')return'cardio';
- if(/^(infusao|qtc|pam|prevent)$/.test(id))return'cardio';
- if(/^(gotejamento|vc)$/.test(id))return'emerg';
-}
+/* Categoria de cada escala, checklist e calculadora (ids das áreas de conteudo/areas.json). */
+const TOOLS_POR_AREA={
+ emerg:'glasgow news2 news2-escala2 qsofa sirs sofa atls bps pam infusao gotejamento',
+ cardio:'cha2ds2-va has-bled killip qtc prevent',
+ resp:'wells-tvp wells-tep vc',
+ neuro:'nihss',
+ psiq:'phq9 depressao mania tag panico conversor',
+ dep:'ciwa cows audit assist tus',
+ renal:'sodio potassio calcio-corrigido bicarbonato osmolaridade anion-gap tfg',
+ infecto:'dengue'};
+function areaForTool(id){return Object.keys(TOOLS_POR_AREA).find(a=>TOOLS_POR_AREA[a].split(' ').includes(id))}
 const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',SV:'Sono e vigília',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',EN:'Corticoides e endócrinos',AT:'Antitrombóticos',ED:'Eletrólitos e diversos'};
 const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
 const QUICK_DEFAULTS=['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-opioides','tema-desmame-bzd','tema-fissura'];
@@ -527,8 +527,11 @@ function farmacos(){
  $('flist').innerHTML=`<div class="rows">${o||'<p class="empty">Nenhum fármaco com esse filtro.</p>'}</div>`;
 }
 function ferramentas(){
- $('tools').innerHTML=TOOLS.map(([g,l])=>`<h2 class="sh">${esc(g)}</h2><div class="rows">${l.map(([id,n,s])=>{const area=areaForTool(id,n,g),tone=area===undefined?undefined:paletteForArea(area);return id.startsWith('@')?oldrow(id.slice(1),n,s,tone):id?row('ferramenta-'+id,{t:n,s,ic:I.calc},'',tone):`<div class="row off"${tone===undefined?'':` data-tone="${tone}"`}><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(n)}</span><small>${esc(s)}</small></span><span class="tag">em migração</span></div>`}).join('')}</div>`).join('')
+ const todas=TOOLS.flatMap(([,l])=>l),open=LS.get('tools-areas',['emerg']);
+ const grupos=[...AREAS.map(([id,n,ic])=>[id,n,ic,todas.filter(x=>areaForTool(x[0])===id)]),['outros','Outras',I.calc,todas.filter(x=>!areaForTool(x[0]))]].filter(g=>g[3].length);
+ $('tools').innerHTML=grupos.map(([id,n,ic,l])=>`<details class="ar" data-a="${id}" data-tone="${paletteForArea(id)}"${open.includes(id)?' open':''}><summary><span class="area-icon" aria-hidden="true">${ic}</span><span class="area-name">${esc(n)}</span><span class="n">${l.length}</span><span aria-hidden="true">${I.down}</span></summary><div class="rows">${l.map(([t,nome,s])=>row('ferramenta-'+t,{t:nome,s,ic:I.calc},'',paletteForArea(id))).join('')}</div></details>`).join('')
   +`<h2 class="sh">Referências</h2><div class="rows">${row('referencias',{t:'Todas as referências',s:'Link para cada fonte e onde ela é citada',ic:I.book})}</div>`;
+ $('tools').querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>LS.set('tools-areas',[...$('tools').querySelectorAll('details[open]')].map(x=>x.dataset.a))));
 }
 function blocks(b){return b.map(x=>{
  if(x.t==='h')return`<h2>${md(x.x)}</h2>`;
