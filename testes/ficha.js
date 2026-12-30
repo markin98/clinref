@@ -67,12 +67,21 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     await page.goto(BASE + '/app/#tema-tromboembolismo-venoso'); await page.waitForTimeout(400);
     ok(await page.isVisible('.divisa >> text=Abordagem completa'), 'conduta mostra o separador "Abordagem completa"');
     const ordem = await page.$$eval('.conduta-section summary h2', hs => hs.map(h => h.textContent));
-    ok(/^1\. /.test(ordem[0]) && ordem.indexOf('Definição') > 0, 'passos da conduta primeiro, abordagem depois', ordem);
+    ok(await page.locator('.conduta-section').first().evaluate(d => d.classList.contains('passo')) && ordem.indexOf('Definição') > 0, 'passos da conduta primeiro, abordagem depois', ordem);
 
     await page.goto(BASE + '/app/#tema-avaliacao-inicial-xabcde'); await page.waitForTimeout(400);
-    const letras = await page.$$eval('.conduta-section summary h2', hs => hs.map(h => h.textContent[0]));
+    const letras = await page.$$eval('.passo .selo', s => s.map(x => x.textContent));
     ok(letras.slice(0, 6).join('') === 'XABCDE', 'XABCDE: um card por letra', letras);
     ok(await page.$$eval('.conduta-section[open]', d => d.length) === 1, 'só o primeiro passo abre sozinho');
+    await page.click('.abrir');
+    ok(await page.$$eval('.passo:not([open])', d => d.length) === 0, '"Abrir tudo" abre todos os passos');
+    ok(await page.textContent('.abrir') === 'Fechar tudo', 'e o botão passa a fechar');
+    await page.click('.abrir');
+    await page.click('.passo:nth-of-type(4) > summary');
+    await page.click('.passo[open] a[href="#farmaco-noradrenalina"]'); await page.waitForTimeout(400);
+    await page.goBack(); await page.waitForTimeout(400);
+    const abertos = await page.$$eval('.passo', d => d.map(x => x.open));
+    ok(!abertos[0] && abertos[3] && await page.evaluate(() => scrollY) > 0, 'voltar da ficha mantém o passo aberto e a posição', abertos);
     ok(erros.length === 0, 'sem erro de JavaScript', erros);
   } finally {
     await browser.close(); srv.kill();

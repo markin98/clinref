@@ -67,6 +67,17 @@ Cada outro `## Título` vira um card recolhível na conduta: o primeiro começa 
 a pessoa pode abrir vários. Todo conteúdo até o próximo `##` fica dentro do card. Use `### Subtítulo`
 para dividir uma seção sem criar outro card. Condutas novas seguem esse comportamento automaticamente.
 
+### Modelo para replicar
+
+Exemplo: `condutas/avaliacao-inicial-xabcde.md`. O app cuida do resto (selo, "Abrir tudo", voltar de
+uma ficha no mesmo ponto, Fontes recolhidas).
+
+- Um `###` por decisão ou etapa, com título curto. `### 1. Título` ou `### X — Título` vira selo.
+- Passo longo se divide com `####` (ex.: `#### Acesso e pressão`).
+- "Situação → o que fazer" em tabela de **duas** colunas (vira lista compacta). Fármaco com dose,
+  indicação e cuidados em tabela de três ou quatro colunas (vira um cartão por fármaco).
+- Frases curtas em lista; negrito só no que muda conduta.
+
 Endereços possíveis: `#tema-<arquivo>`, `#farmaco-<arquivo da ficha>` e `#ferramenta-<id>`, com
 `<id>` da lista `FERRAMENTAS` de `scripts/build.py` (`ciwa`, `phq9`, `glasgow`, `qsofa`, `wells-tep`,
 `killip`, `atls`…). O build falha se um link apontar para algo que não existe.

@@ -74,6 +74,7 @@ def blocos(md, arq):
         l = linhas[i]
         if not l.strip(): i += 1; continue
         if l.startswith('# '): i += 1; continue
+        if l.startswith('#### '): out.append({'t': 'h4', 'x': l[5:].strip()}); i += 1; continue
         if l.startswith('### '): out.append({'t': 'h3', 'x': l[4:].strip()}); i += 1; continue
         if l.startswith('## '): out.append({'t': 'h', 'x': l[3:].strip()}); i += 1; continue
         # agrupa linhas contíguas

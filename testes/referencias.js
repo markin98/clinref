@@ -39,6 +39,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     const ext = page.locator('#v-det p a[href="https://example.org/diretriz"]');
     ok(await ext.getAttribute('target') === '_blank' && /noopener/.test(await ext.getAttribute('rel')), 'conduta: link externo no corpo abre fora do app');
 
+    await page.click('#v-det details.fontes > summary');
     await page.click('#v-det a.row[href="#referencia-ref-teste"]');
     await page.waitForFunction(() => location.hash === '#referencia-ref-teste');
     await page.waitForFunction(t => document.getElementById('ttl').textContent === t, 'Diretriz de teste', { timeout: 3000 }).catch(() => {});

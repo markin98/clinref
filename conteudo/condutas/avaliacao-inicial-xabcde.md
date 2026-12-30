@@ -42,12 +42,15 @@ eFAST negativo **não** exclui pneumotórax.
 
 ### C — Circulação e hemorragia
 
+#### Acesso e pressão
+
 - Acesso venoso periférico calibroso (14–16 G); se falhar, **intraósseo**.
 - **Reposição restritiva até controlar o sangramento: PAS 80–90 mmHg** (PAM 50–60).
 - **TCE grave (Glasgow ≤ 8): PAM ≥ 80 mmHg.** TCE ou lesão medular: não fazer hipotensão permissiva. Cuidado no idoso.
 - **Sangramento ativo no hospital: hemocomponentes, não cristaloide** (NICE). Sem hemocomponente disponível e hipotenso: SF 0,9% ou cristaloide balanceado; evitar Ringer lactato no TCE grave e coloides.
 - Não atingiu a pressão-alvo: **[noradrenalina](#farmaco-noradrenalina)**; disfunção miocárdica: [dobutamina](#farmaco-dobutamina).
-- **Procurar a fonte**: tórax, abdome, pelve, retroperitônio, ossos longos.
+
+#### Hemocomponentes e coagulação
 
 | Hemocomponentes e coagulação | Alvo ou dose |
 |---|---|
@@ -60,7 +63,10 @@ eFAST negativo **não** exclui pneumotórax.
 
 Passar a guiar por coagulograma, fibrinogênio, plaquetas ou tromboelastografia assim que houver.
 
-Instável que não responde: **cirurgia de controle de danos** ou radiologia intervencionista, sem atrasar com exames.
+#### Fonte do sangramento
+
+- **Procurar**: tórax, abdome, pelve, retroperitônio, ossos longos.
+- Instável que não responde: **cirurgia de controle de danos** ou radiologia intervencionista, sem atrasar com exames.
 
 ### D — Neurológico
 
