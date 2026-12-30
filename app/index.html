@@ -530,7 +530,17 @@ function condutaBlocks(b){
  const before=[],sections=[];let current=null;
  for(const x of b){if(x.t==='h'){current={title:x.x,blocks:[]};sections.push(current)}else if(current)current.blocks.push(x);else before.push(x)}
  const ab=sections.findIndex(s=>ABORDAGEM.includes(s.title));
- return blocks(before)+sections.map((s,i)=>`${i===ab?'<p class="divisa">Abordagem completa</p>':''}<details class="conduta-section"${i===0?' open':''}><summary><h2>${md(s.title)}</h2><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(s.blocks)}</div></details>`).join('')
+ const card=(titulo,corpo,aberto)=>`<details class="conduta-section"${aberto?' open':''}><summary><h2>${md(titulo)}</h2><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`;
+ return blocks(before)+sections.map((s,i)=>{
+  const div=i===ab?'<p class="divisa">Abordagem completa</p>':'';
+  // Conduta em passos (###): um card por passo, o primeiro aberto.
+  if(s.title==='Conduta'&&s.blocks.some(x=>x.t==='h3')){
+   const intro=[],passos=[];
+   for(const x of s.blocks){if(x.t==='h3')passos.push({title:x.x,blocks:[]});else(passos.length?passos[passos.length-1].blocks:intro).push(x)}
+   return div+'<p class="divisa">Conduta</p>'+blocks(intro)+passos.map((p,j)=>card(p.title,p.blocks,i===0&&j===0)).join('');
+  }
+  return div+card(s.title,s.blocks,i===0);
+ }).join('')
 }
 function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,tone:paletteForArea(t.a),html:`<div class="tema-head"><div class="meta"><span class="tag">${esc(areaName(t.a))}</span></div>${temPeso?pesoCampo():''}</div>${condutaBlocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
 /* ---------- REFERÊNCIAS (registro central: referencias/fontes.md) ---------- */

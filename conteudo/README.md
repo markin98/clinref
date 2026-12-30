@@ -62,7 +62,8 @@ Exemplo: `condutas/tromboembolismo-venoso.md`.
 | `**negrito**` | negrito — reservar ao que muda conduta |
 | `{peso:1-1.5:mg}` | dose por peso — ver abaixo |
 
-Cada `## Título` vira um card recolhível na conduta: o primeiro começa aberto e os demais fechados;
+Na `## Conduta` em passos, cada `###` vira um card próprio (o primeiro aberto).
+Cada outro `## Título` vira um card recolhível na conduta: o primeiro começa aberto e os demais fechados;
 a pessoa pode abrir vários. Todo conteúdo até o próximo `##` fica dentro do card. Use `### Subtítulo`
 para dividir uma seção sem criar outro card. Condutas novas seguem esse comportamento automaticamente.
 

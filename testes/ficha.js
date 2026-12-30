@@ -67,7 +67,12 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     await page.goto(BASE + '/app/#tema-tromboembolismo-venoso'); await page.waitForTimeout(400);
     ok(await page.isVisible('.divisa >> text=Abordagem completa'), 'conduta mostra o separador "Abordagem completa"');
     const ordem = await page.$$eval('.conduta-section summary h2', hs => hs.map(h => h.textContent));
-    ok(ordem[0] === 'Conduta' && ordem.indexOf('Definição') > 0, 'Conduta primeiro, abordagem depois', ordem);
+    ok(/^1\. /.test(ordem[0]) && ordem.indexOf('Definição') > 0, 'passos da conduta primeiro, abordagem depois', ordem);
+
+    await page.goto(BASE + '/app/#tema-avaliacao-inicial-xabcde'); await page.waitForTimeout(400);
+    const letras = await page.$$eval('.conduta-section summary h2', hs => hs.map(h => h.textContent[0]));
+    ok(letras.slice(0, 6).join('') === 'XABCDE', 'XABCDE: um card por letra', letras);
+    ok(await page.$$eval('.conduta-section[open]', d => d.length) === 1, 'só o primeiro passo abre sozinho');
     ok(erros.length === 0, 'sem erro de JavaScript', erros);
   } finally {
     await browser.close(); srv.kill();

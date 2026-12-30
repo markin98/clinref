@@ -12,7 +12,7 @@ Use diante de trauma ou paciente grave: avaliar em ordem, tratar o que achar ant
 
 ## Conduta
 
-### 1. X — Sangramento que mata agora
+### X — Sangramento que mata agora
 
 | Situação | O que fazer |
 |---|---|
@@ -21,13 +21,13 @@ Use diante de trauma ou paciente grave: avaliar em ordem, tratar o que achar ant
 | Suspeita de fratura de pelve (trauma fechado de alta energia) | **Cinta pélvica** (improvisar só se a própria não servir) |
 | Sangramento ativo ou suspeito | **[Ácido tranexâmico](#farmaco-acido-tranexamico) 1 g EV em 10 min + 1 g em 8 h, o quanto antes e só até 3 h do trauma** |
 
-### 2. A — Via aérea com proteção cervical
+### A — Via aérea com proteção cervical
 
 - Obstrução, **Glasgow ≤ 8**, hipoventilação ou hipoxemia: **via aérea definitiva sem demora** ([intubação em sequência rápida](#tema-intubacao-sequencia-rapida)). Se falhar: manobras básicas e supraglótico até via cirúrgica.
 - **Estabilizar a coluna cervical com as mãos**, sobretudo na manipulação da via aérea, e não mobilizar o resto da coluna.
 - Imobilização completa se houver: outra lesão dolorosa que distraia, álcool ou droga, confusão, rebaixamento, dor na coluna, fraqueza ou alteração de sensibilidade em mãos ou pés, priapismo, doença ou cirurgia prévia da coluna.
 
-### 3. B — Ventilação
+### B — Ventilação
 
 - Evitar hipoxemia e, fora da exsanguinação iminente, hiperóxia. **Normoventilar.**
 - Examinar: expansão, percussão, ausculta, posição da traqueia, enfisema de subcutâneo, FR e SpO₂.
@@ -40,7 +40,7 @@ Use diante de trauma ou paciente grave: avaliar em ordem, tratar o que achar ant
 
 eFAST negativo **não** exclui pneumotórax.
 
-### 4. C — Circulação e hemorragia
+### C — Circulação e hemorragia
 
 - Acesso venoso periférico calibroso (14–16 G); se falhar, **intraósseo**.
 - **Reposição restritiva até controlar o sangramento: PAS 80–90 mmHg** (PAM 50–60).
@@ -62,14 +62,14 @@ Passar a guiar por coagulograma, fibrinogênio, plaquetas ou tromboelastografia 
 
 Instável que não responde: **cirurgia de controle de danos** ou radiologia intervencionista, sem atrasar com exames.
 
-### 5. D — Neurológico
+### D — Neurológico
 
 - [Glasgow](#ferramenta-glasgow) e pupilas (tamanho, simetria, fotorreação), em série.
 - **Glicemia capilar sempre**: < 72 mg/dL, tratar ([glicose](#farmaco-glicose-50)).
 - Antes de atribuir ao cérebro, corrigir hipóxia e hipotensão; rever sedativos e opioides.
 - Sinais de herniação: hiperventilar como medida de resgate ([hipertensão intracraniana](#tema-hipertensao-intracraniana)).
 
-### 6. E — Exposição, temperatura e exames
+### E — Exposição, temperatura e exames
 
 - Despir e examinar tudo, **evitando perda de calor**; aquecer para manter normotermia.
 - Instável: só a imagem que muda a conduta (radiografia de tórax e pelve, FAST). **FAST negativo não exclui sangramento.**
