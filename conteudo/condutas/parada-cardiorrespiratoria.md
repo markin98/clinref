@@ -3,9 +3,9 @@ titulo: Parada cardiorrespiratória
 area: emerg
 ordem: 1
 tags: PCR · RCP · FV · TV sem pulso · AESP · assistolia · ACLS · adrenalina · amiodarona · lidocaína · desfibrilação
-fontes: aha-acls, rcuk-als-2025
+fontes: aha-acls, rcuk-als-2025, rcuk-bls-2025, sandroni-pcabi-2021, littmann-aesp-2014, murasaka-2021, vanwijck-rcp-2024
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 Use diante de paciente sem resposta, sem respiração normal e sem pulso: começar a RCP e seguir o ritmo.
@@ -48,7 +48,7 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Adrenalina](#farmaco-adrenalina)** | **1 mg EV ou IO a cada 3–5 min** | Não chocável: o quanto antes. Chocável: depois que os primeiros choques falharam (2º choque) | Dose alta não é recomendada; vasopressina não acrescenta (AHA) |
+| **[Adrenalina](#farmaco-adrenalina)** | **1 mg EV ou IO a cada 3–5 min** | Não chocável: o quanto antes. Chocável: depois que os primeiros choques falharam (2º choque na AHA; após o 3º na RCUK) | Dose alta não é recomendada; vasopressina não acrescenta (AHA) |
 | **[Amiodarona](#farmaco-amiodarona)** | **300 mg EV ou IO em bolus**; 2ª dose **150 mg** | FV ou TV sem pulso que não responde ao choque (depois do 3º) | Ou lidocaína; nenhuma das duas mostrou ganho de sobrevida até a alta (AHA) |
 | **[Lidocaína](#farmaco-lidocaina)** | **{peso:1-1.5:mg:0} EV ou IO**; 2ª dose {peso:0.5-0.75:mg:0} | Alternativa à amiodarona | (AHA) |
 
@@ -99,6 +99,47 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 - ETCO₂ > 20 mmHg tardio, isolado, não justifica continuar se o resto for desfavorável (AHA).
 
 [→ Cuidados pós-RCE](#tema-parada-cardiorrespiratoria-pos-rce)
+
+## Definição
+
+- Parada: cessam o débito cardíaco e a entrega de oxigênio aos órgãos. Na prática, **não responde e não respira normalmente**: trate como PCR.
+- **Chocáveis:** fibrilação ventricular (FV) e taquicardia ventricular (TV) sem pulso. **Não chocáveis:** assistolia e atividade elétrica sem pulso (AESP: há ritmo, sem pulso palpável).
+
+## Fisiopatologia
+
+- **Sem fluxo:** do colapso até a RCP. **Com a RCP** a reperfusão é só parcial. A lesão cerebral começa na isquemia e continua na reperfusão ([pós-RCE](#tema-parada-cardiorrespiratoria-pos-rce)).
+- Morte súbita cardíaca: a doença coronariana é a principal causa (80%), sobretudo em idosos; cardiomiopatias não isquêmicas, 10–15%. No jovem: doenças hereditárias, cardiopatia congênita, miocardite e uso de substâncias.
+- **AESP:** obstrução ao enchimento ou à ejeção do ventrículo direito (tamponamento, pneumotórax hipertensivo, hiperinsuflação, TEP) ou falência grave da bomba (ex.: hipercalemia, bloqueador de canal de sódio, isquemia).
+
+## Quadro clínico
+
+- Sem resposta, com respiração ausente, lenta, difícil, ofegante ou em **gasping** (agônica). Respiração anormal não afasta PCR.
+- **Abalos ou crise curta no início** podem ser a própria parada: quando cessarem, avaliar a respiração. Numa série extra-hospitalar presenciada pela equipe, ocorreram em 13%, mais em ritmo chocável.
+- Em paciente monitorizado, **queda súbita do ETCO₂** pode indicar parada ou débito muito baixo.
+
+## Diagnóstico
+
+- É clínico e imediato; o ritmo no monitor define o braço do algoritmo.
+- **Assistolia:** procurar **ondas P** no traçado; se houver, o marca-passo tem mais chance de funcionar.
+- **AESP, pista pelo QRS** (roteiro proposto, sem validação prospectiva; não vale no trauma):
+
+| Na AESP | Pensar em |
+|---|---|
+| QRS estreito (< 0,12 s) | Causa mecânica: tamponamento, pneumotórax hipertensivo, hiperinsuflação, TEP |
+| QRS largo (≥ 0,12 s) | Causa metabólica ou de bomba: hipercalemia, bloqueador de canal de sódio, isquemia |
+
+- **Ultrassom:** ajuda a achar tamponamento e pneumotórax hipertensivo, só por quem domina e sem prolongar pausas. **VD dilatado isolado não diagnostica TEP** na PCR; contratilidade sozinha não encerra a reanimação.
+
+## Diagnóstico diferencial
+
+- **Crise convulsiva ou síncope:** reavaliar resposta e respiração assim que os abalos cessam.
+- **Pseudo-AESP:** há contração cardíaca, mas pressão baixa demais para gerar pulso; o eco costuma mostrar ventrículo esquerdo contraindo — procurar causa mecânica.
+
+## Complicações e prognóstico
+
+- **Lesões pela RCP** são comuns (cerca de 60%): fratura de costelas (55%) e de esterno (24%); menos vezes pneumotórax e lesão de fígado. São mais frequentes com compressor mecânico. Examinar o tórax e o abdome depois do retorno.
+- AESP tem sobrevida bem pior que os ritmos chocáveis.
+- Depois do retorno: [cuidados pós-RCE](#tema-parada-cardiorrespiratoria-pos-rce).
 
 ## Em outras condutas
 
