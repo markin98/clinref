@@ -2,62 +2,117 @@
 titulo: Ventilação mecânica inicial
 area: emerg
 ordem: 6
-tags: VM ventilador pós-IOT volume corrente peso predito PEEP FiO2 platô driving pressure SDRA asma DPOC auto-PEEP DOPE dessaturação
-fontes: ARDSnet e diretrizes de ventilação protetora · Diretrizes brasileiras de ventilação mecânica (AMIB/SBPT)
-status: migrado
-atualizado: 2026-12-07
+tags: VM · ventilador · como configurar · pós-IOT · volume corrente · peso predito · PEEP · FiO2 · platô · driving pressure · autoPEEP · SDRA · asma · DPOC · prona · gasometria · DOPE · dessaturação
+fontes: amib-sbpt-vm-2024, ardsnet-2008, litfl-hipoxia-iot
+status: revisado
+atualizado: 2026-12-29
 ---
 
-## Ajuste inicial (adulto)
+Use diante de adulto recém-intubado: ligar protegendo o pulmão, medir as pressões, colher gasometria e ajustar.
 
-- **Modo:** VCV ou PCV, assisto-controlado (A/C). O que protege é o volume-alvo, não o modo.
-- **Volume corrente:** 6–8 mL/kg de **peso predito** (fórmula abaixo).
-- **FR:** 12–20 irpm. Ajustar por pH/pCO₂; gasometria em ~30 min.
-- **PEEP:** 5 cmH₂O. Titular conforme a oxigenação.
-- **FiO₂:** 100% na conexão, depois reduzir. Alvo de SpO₂ 92–96% (DPOC: 88–92%).
-- **I:E:** 1:2. No obstrutivo, alongar a expiração (abaixo).
+## Conduta
 
-> [!aviso] **Use o peso PREDITO (pela altura), não o real.** Em obesos, VC pelo peso real gera volutrauma. Metas: **Pplatô < 30 cmH₂O** · **driving pressure (Pplatô − PEEP) < 15**.
+### 1. Ligar o ventilador
 
-### Peso predito
+Calcular o volume pela **altura e sexo, nunca pelo peso real** (AMIB/SBPT; ARDSNet).
 
-| Sexo | Fórmula | Exemplo → VC 6–8 mL/kg |
+[→ Calcular o volume corrente](#ferramenta-vc)
+
+Modo volume (VCV) ou pressão controlada (PCV); escolher o que a equipe domina. Em PCV o volume não é garantido: conferir o que está saindo.
+
+| Situação | Volume (mL/kg predito) | Frequência (irpm) | PEEP (cmH₂O) | I:E | Fluxo em VCV (L/min) |
+|---|---|---|---|---|---|
+| **Pulmão normal** | 6–8 | 12–16 | 3–5 | 1:2 a 1:3 | 40–60 |
+| **SDRA** | **6** (4–8) | 20–30 | **≥ 5** (tabela no passo 4) | 1:2 a 1:3 | 40–60 |
+| **Asma** | 6–8 | **8–10** | 3–5 | **1:3 ou mais de expiração** | 60–100 |
+| **DPOC** | 6–8 | **8–10** | ver passo 4 | **1:3 a 1:6** | 60–100 |
+
+- **FiO₂ 100% ao conectar**; depois reduzir até **SpO₂ 92–96%** (DPOC: 88–92%).
+- Sensibilidade de disparo: fluxo 2–6 L/min ou pressão −1 a −2 cmH₂O.
+- Ajustar os alarmes e [a sedoanalgesia](#tema-sedoanalgesia-pos-iot).
+- No hemodinamicamente instável, a pressão positiva pode derrubar a PA: reavaliar volume e vasopressor.
+
+### 2. Medir as pressões
+
+Com o paciente sem esforço, em VCV com fluxo quadrado: **pausa inspiratória** de 0,5–2 s mede o platô; **pausa expiratória** de 0,5–2 s mede a autoPEEP.
+
+| Medida | Conta | Alvo |
 |---|---|---|
-| ♂ | 50 + 0,91 × (altura em cm − 152,4) | 1,70 m ≈ 66 kg → 400–530 mL |
-| ♀ | 45,5 + 0,91 × (altura em cm − 152,4) | 1,60 m ≈ 52 kg → 310–420 mL |
+| Platô | pausa inspiratória | **≤ 30 cmH₂O** |
+| Driving pressure | platô − PEEP total | **≤ 15 cmH₂O** |
+| Pico | direto na tela | ≤ 40 cmH₂O (asma: < 50) |
+| AutoPEEP | pausa expiratória − PEEP ajustada | idealmente 0 (asma: < 10) |
 
-## Ajustes por cenário
+**Platô > 30: reduzir o volume de 1 em 1 mL/kg**, até o mínimo de 4 (ARDSNet).
 
-### SDRA
+### 3. Gasometria e o que mexer
 
-- VC **4–6 mL/kg de peso predito**.
-- PEEP pela tabela PEEP–FiO₂.
-- Pplatô < 30 cmH₂O e driving pressure < 15.
-- P/F < 150 → considerar **prona por 16 h** ± bloqueador neuromuscular.
+**Colher 20 minutos depois de estabilizar** e 20 minutos após mudança importante (AMIB/SBPT).
 
-### Obstrutivo (asma, DPOC)
+| O que veio | O que fazer |
+|---|---|
+| SpO₂ ou PaO₂ baixa | Subir FiO₂ e PEEP juntos |
+| SpO₂ acima do alvo | Reduzir a FiO₂ |
+| pH 7,15–7,30 (SDRA) | **Subir a frequência** até pH > 7,30 ou PaCO₂ < 25 (máximo 35 irpm) |
+| pH < 7,15 (SDRA) | Frequência 35; se persistir, subir o volume de 1 em 1 mL/kg (o platô pode passar de 30) e considerar bicarbonato |
+| pH > 7,45 | Reduzir a frequência |
+| CO₂ alto na asma ou DPOC | **Tolerar** se pH > 7,20 e PaCO₂ < 80; subir a frequência piora o aprisionamento de ar |
 
-- FR baixa (8–12 irpm), I:E 1:3 a 1:5, fluxo alto, VC 6–8 mL/kg.
-- Tolerar hipercapnia (pH > 7,2); vigiar auto-PEEP.
+> [!aviso] **Hipercapnia permissiva é contraindicada na hipertensão intracraniana e na gestante**; cuidado na isquemia miocárdica (AMIB/SBPT).
 
-> [!aviso] **Hipotensão súbita no obstrutivo:** **desconecte do ventilador e comprima o tórax** (esvazia o auto-PEEP) e exclua pneumotórax hipertensivo.
+### 4. Situações especiais
 
-## Pressões — Ppico × Pplatô (pausa inspiratória)
+**SDRA** — em inglês e nos protocolos, ARDS. Suspeitar se: início em até 1 semana de um fator de risco, opacidades bilaterais e hipoxemia não explicada por insuficiência cardíaca ou volume.
 
-| Padrão | Significado | Causas e conduta |
+| FiO₂ | PEEP (tabela baixa) | PEEP (tabela alta) |
 |---|---|---|
-| Ppico ↑ + Pplatô normal | Problema de **resistência** | Broncoespasmo, rolha/secreção, tubo dobrado ou mordido → aspirar, broncodilatador, checar o tubo |
-| Ppico ↑ + Pplatô ↑ | Problema de **complacência** | Pneumotórax, SDRA/congestão, auto-PEEP, IOT seletiva, distensão abdominal |
+| 0,3 | 5 | 5–14 |
+| 0,4 | 5–8 | 14–16 |
+| 0,5 | 8–10 | 16–20 |
+| 0,6 | 10 | 20 |
+| 0,7 | 10–14 | 20 |
+| 0,8 | 14 | 20–22 |
+| 0,9 | 14–18 | 22 |
+| 1,0 | 18–24 | 22–24 |
 
-## Dessaturação no intubado — DOPE
+- Tabelas do ARDSNet: nenhuma é melhor que a outra; evitar na SDRA leve e na covid (AMIB/SBPT).
+- Oxigenação: AMIB/SBPT usa SpO₂ 92–96%; o ARDSNet aceita 88–95% (PaO₂ 55–80).
+- **PaO₂/FiO₂ ≤ 150** (com FiO₂ > 60% e PEEP ≥ 5): **posição prona por 16–20 h**, de preferência nas primeiras 12 h. Não pronar com coluna instável, instabilidade torácica, cirurgia torácica ou traqueostomia há menos de 15 dias, ou síndrome compartimental.
+- Bloqueador neuromuscular contínuo não é de rotina; não fazer recrutamento prolongado nem alta frequência.
 
-1. **Desconecte do ventilador.**
-2. **Ventile com bolsa-válvula-máscara (BVM) e FiO₂ 100%.**
-3. Avalie o DOPE. Ppico e Pplatô ajudam a localizar o problema.
+**Asma e DPOC**
+
+- Objetivo é dar **tempo para expirar**: frequência baixa, fluxo alto, inspiração curta.
+- AutoPEEP: fluxo expiratório que não volta a zero antes do próximo ciclo.
+- DPOC com disparos ineficazes: PEEP um pouco abaixo da autoPEEP pode reduzir o esforço.
+
+> [!aviso] **Hipotensão com hiperinsuflação na asma ou DPOC:** **desconectar do ventilador e comprimir suavemente o tórax** por 30–60 s; excluir pneumotórax (AMIB/SBPT).
+
+### 5. Alarmou, dessaturou ou instabilizou
+
+1. **Desconectar e ventilar com bolsa-máscara e O₂ 100%.** Ficou fácil e melhorou: o problema é o ventilador, o circuito ou o ajuste.
+2. Difícil de ventilar: o problema é o tubo ou o paciente. Procurar pelo **DOPES**.
+3. Na dúvida sobre o tubo, sem melhora rápida: **retirar e reintubar**.
 
 | Letra | Causa | Como checar |
 |---|---|---|
-| **D** | Deslocamento do tubo (extubação ou seletiva) | Ausculta, capnografia, laringoscopia |
-| **O** | Obstrução (rolha, dobra, mordida) | Aspirar; trocar o tubo se necessário |
-| **P** | Pneumotórax (hipertensivo) | Clínica → descompressão imediata |
-| **E** | Equipamento (ventilador, circuito, fonte de O₂) | Se melhora com a BVM, o problema era o equipamento |
+| **D** | Deslocamento do tubo | Capnografia, laringoscopia, radiografia (seletiva) |
+| **O** | Obstrução (rolha, dobra, mordida) | Passar sonda de aspiração ou bougie |
+| **P** | Paciente: **pneumotórax**, embolia, edema, atelectasia, broncoespasmo | Exame do tórax, ultrassom; pneumotórax hipertensivo descomprime sem esperar imagem |
+| **E** | Equipamento | Melhorou com a bolsa |
+| **S** | Ar aprisionado (autoPEEP) | Curva de fluxo; melhora ao desconectar |
+
+| Pressões | Significado | Procurar |
+|---|---|---|
+| Pico alto, platô normal | Resistência | Broncoespasmo, secreção, tubo dobrado ou mordido |
+| Pico e platô altos | Complacência | Pneumotórax, SDRA, edema, autoPEEP, intubação seletiva, abdome distendido |
+
+## Definição
+
+- **Peso predito:** homem 50 + 0,91 × (altura em cm − 152,4); mulher 45,5 + 0,91 × (altura em cm − 152,4).
+- **Volume-minuto** = volume corrente × frequência; no pulmão normal, começar com 5–8 L/min.
+- Desmame e extubação não estão nesta conduta.
+
+## Em outras condutas
+
+[Intubação em sequência rápida](#tema-intubacao-sequencia-rapida) · [Sedoanalgesia pós-IOT](#tema-sedoanalgesia-pos-iot) · [Crise de asma e DPOC](#tema-asma-dpoc-crise)

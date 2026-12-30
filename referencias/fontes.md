@@ -68,7 +68,9 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
-| ardsnet | ARDSnet e diretrizes de ventilação protetora | — | vigente | — |
+| ardsnet-2008 | NIH NHLBI ARDS Clinical Network — Mechanical Ventilation Protocol Summary (peso predito, platô, pH e tabelas PEEP/FiO₂) | 2008 | vigente | http://www.ardsnet.org/files/ventilator_protocol_2008-07.pdf |
+| amib-sbpt-vm-2024 | AMIB e SBPT — Orientações práticas em ventilação mecânica (temas 6, 7, 11, 12, 14 e 15) | 2024 | vigente | https://d1xe7tfg0uwul9.cloudfront.net/amib-portal/wp-content/uploads/2026/03/06155703/Orienta_es_pr_ticas_VM_AMIB_SBPT.pdf |
+| litfl-hipoxia-iot | Nickson — Post-intubation hypoxia (DOPES), LITFL; referência educacional, não é diretriz | 2019 | vigente | https://litfl.com/post-intubation-hypoxia/ |
 | amib-sbpt-vm | Diretrizes brasileiras de ventilação mecânica (AMIB/SBPT) | vigente | vigente | — |
 | padis | Society of Critical Care Medicine — PADIS Guidelines; escalas RASS e CAM-ICU | vigente | vigente | — |
 | bps-payen | Payen et al. — Behavioral Pain Scale (BPS), Crit Care Med | 2001 | vigente | https://doi.org/10.1097/00003246-200112000-00004 |

@@ -354,7 +354,7 @@ function areaForTool(id,name='',group=''){
  if(id==='dengue')return'infecto';
  if(id==='cha2ds2-va')return'cardio';
  if(/^(infusao|qtc|pam|prevent)$/.test(id))return'cardio';
- if(id==='gotejamento')return'emerg';
+ if(/^(gotejamento|vc)$/.test(id))return'emerg';
 }
 const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',EN:'Corticoides e endócrinos',AT:'Antitrombóticos',ED:'Eletrólitos e diversos'};
 const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
@@ -411,6 +411,7 @@ const TOOLS=[
  ['gotejamento','Gotejamento','mL/h e gotas/min'],
  ['qtc','QT corrigido','Bazett e Fridericia'],
  ['pam','Pressão arterial média','PAS e PAD'],
+ ['vc','Volume corrente — ventilador','Peso predito pela altura'],
  ['prevent','PREVENT — risco cardiovascular','Aterosclerótico em 10 anos, 30–79 anos']
 ]]];
 
@@ -719,6 +720,12 @@ prevent:calcular({t:'PREVENT — risco cardiovascular',intro:'Risco de evento ca
   return[nf(r,1)+'%',`em 10 anos · <b>risco ${cat}</b> pelo escore${+v.dm?'<br><b>Com diabetes, a categoria não sai só do escore</b>':''}`]},
  depois:`<div class="cl warn">Categoria pelo escore (SBC 2025): baixo &lt; 5% · intermediário 5 a &lt; 20% · alto ≥ 20%. <b>Não vale sozinho</b> com diabetes, LDL ≥ 160 mg/dL (≥ 190 é alto), aterosclerose em exame de imagem ou agravantes (Lp(a) elevada, doença inflamatória crônica, história familiar), que reclassificam para cima.</div><a class="go" href="#ferramenta-tfg">Calcular a TFG${I.chev}</a>`,
  fonte:lnk('Khan et al. — equações PREVENT, Circulation 2024','https://pmc.ncbi.nlm.nih.gov/articles/PMC10910659/')+' · coeficientes pela implementação '+lnk('preventr','https://github.com/martingmayer/preventr')+' · '+lnk('Diretriz Brasileira de Dislipidemias, SBC 2025','https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/')+'.'}),
+vc:calcular({t:'Volume corrente — peso predito',intro:'Volume corrente inicial do ventilador pelo sexo e pela altura do adulto. O peso real não entra.',
+ campos:[['sexo','Sexo',SEXO],['alt','Altura (cm)']],
+ conta(v){if(v.alt==null)return null;if(v.alt<130||v.alt>230)return['—','Informe a altura em centímetros (130 a 230).'];
+  const p=(v.sexo==='f'?45.5:50)+.91*(v.alt-152.4),ml=k=>nf(k*p,0);return[ml(6)+' mL',`6 mL/kg · peso predito ${nf(p,1)} kg<br>SDRA: ${ml(4)}–${ml(8)} mL (4–8) · pulmão normal, asma e DPOC: ${ml(6)}–${ml(8)} mL (6–8)`]},
+ depois:`<a class="go" href="#tema-ventilacao-mecanica-inicial">Ventilação mecânica inicial${I.chev}</a>`,
+ fonte:lnk('AMIB/SBPT — Orientações práticas em ventilação mecânica, 2024','https://d1xe7tfg0uwul9.cloudfront.net/amib-portal/wp-content/uploads/2026/03/06155703/Orienta_es_pr_ticas_VM_AMIB_SBPT.pdf')+' · '+lnk('ARDSNet — protocolo de ventilação','http://www.ardsnet.org/files/ventilator_protocol_2008-07.pdf')+'.'}),
 gotejamento:calcular({t:'Gotejamento',intro:'Vazão em mL/h e gotas por minuto para um volume num tempo.',
  campos:[['vol','Volume (mL)'],['h','Tempo (horas)']],
  conta(v){if(v.vol==null||v.h==null||v.h<=0)return null;const m=v.vol/v.h;return[nf(m,0)+' mL/h',`${nf(m/3,0)} gotas/min (macrogotas) · ${nf(m,0)} microgotas/min`]},
