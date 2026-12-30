@@ -39,10 +39,21 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
 | surviving-sepsis | Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026, Intensive Care Med | edição 2026 | vigente | https://doi.org/10.1007/s00134-026-08361-1 |
-| andromeda-shock | ANDROMEDA-SHOCK e ANDROMEDA-SHOCK-2 | — | vigente | — |
-| acc-choque-cardiogenico | American College of Cardiology — Consenso de choque cardiogênico + classificação SCAI SHOCK | 2025 | vigente | — |
-| ecls-shock | ECLS-SHOCK, IABP-SHOCK II, DanGer Shock | — | vigente | — |
-| rush-pocus | Protocolo RUSH (POCUS no choque indiferenciado) + literatura de fluidorresponsividade | — | vigente | — |
+| andromeda-shock | ANDROMEDA-SHOCK-2 — ressuscitação personalizada guiada pelo enchimento capilar no choque séptico precoce, JAMA | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC12573117/ |
+| andromeda-protocolo | Protocolo do ANDROMEDA-SHOCK-2 (técnica do enchimento capilar, pressão de pulso e diastólica), Rev Bras Ter Intensiva | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9345585/ |
+| esicm-choque-2025 | Monnet et al. — ESICM guidelines on circulatory shock and hemodynamic monitoring 2025, Intensive Care Med | 2025 | vigente | https://doi.org/10.1007/s00134-025-08137-z |
+| esicm-choque-2014 | Cecconi et al. — Consensus on circulatory shock and hemodynamic monitoring (ESICM), Intensive Care Med | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/ |
+| monnet-plr-2015 | Monnet e Teboul — Passive leg raising: five rules, Crit Care | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4293822/ |
+| monnet-fluidos-2016 | Monnet, Marik e Teboul — Prediction of fluid responsiveness: an update, Ann Intensive Care | 2016 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5114218/ |
+| cima-noradrenalina-sun | Ficha técnica Noradrenalina SUN 0,5 mg/mL (AEMPS/CIMA), posologia por kg | — | vigente | https://cima.aemps.es/cima/dochtml/ft/86179/FT_86179.html |
+| fda-vasopressina | Vasopressin injection — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04e0c406-6b49-4c0b-abc5-9a1a75532485 |
+| soap2-dopamina | De Backer et al. — Comparison of dopamine and norepinephrine in the treatment of shock, N Engl J Med (resumo aberto) | 2010 | vigente | https://pubmed.ncbi.nlm.nih.gov/20200382/ |
+| scai-shock-2022 | Naidu et al. — SCAI SHOCK Stage Classification Expert Consensus Update, JSCAI | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11308837/ |
+| shock-trial | Hochman et al. — Early revascularization in acute myocardial infarction complicated by cardiogenic shock, N Engl J Med (resumo aberto) | 1999 | vigente | https://pubmed.ncbi.nlm.nih.gov/10460813/ |
+| ecls-shock | Thiele et al. — ECLS-SHOCK, N Engl J Med (resumo aberto) | 2023 | vigente | https://pubmed.ncbi.nlm.nih.gov/37634145/ |
+| danger-shock | Møller et al. — DanGer Shock (bomba microaxial), N Engl J Med (resumo aberto) | 2024 | vigente | https://pubmed.ncbi.nlm.nih.gov/38587239/ |
+| iabp-cochrane | Unverzagt et al. — Intra-aortic balloon pump for myocardial infarction complicated by cardiogenic shock, Cochrane | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8454261/ |
+| rush-pocus | Keikha et al. — Diagnostic accuracy of the RUSH exam: systematic review, Bull Emerg Trauma | 2018 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6215077/ |
 | qsofa-sepsis3 | Seymour et al. — Assessment of Clinical Criteria for Sepsis (qSOFA, Sepsis-3), JAMA | 2016 | ⚠ rastreio isolado por qSOFA desaconselhado pela Surviving Sepsis — usar como marcador de gravidade | https://doi.org/10.1001/jama.2016.0288 |
 | sepsis3 | Singer et al. — The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA (tabela 1: SOFA; quadro 1: SIRS) | 2016 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/ |
 | rcp-news2 | Royal College of Physicians — National Early Warning Score (NEWS) 2 (quadros 1 e 2) e orientação complementar | 2017; 2020 | vigente | https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/ |

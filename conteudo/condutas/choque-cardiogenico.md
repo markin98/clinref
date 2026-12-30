@@ -3,31 +3,49 @@ titulo: Choque cardiogênico
 area: emerg
 ordem: 3
 tags: SCAI SHOCK IAM revascularização noradrenalina dobutamina inotrópico balão intra-aórtico ECMO bomba microaxial Impella suporte circulatório mecânico
-fontes: American College of Cardiology — consenso de choque cardiogênico (2025) e classificação SCAI SHOCK · ECLS-SHOCK, IABP-SHOCK II e DanGer Shock
-status: migrado
-atualizado: 2026-12-07
+fontes: scai-shock-2022, shock-trial, soap2-dopamina, fda-dobutamina, ecls-shock, iabp-cochrane, danger-shock
+status: revisado
+atualizado: 2026-12-30
 ---
+
+Use diante de hipoperfusão por falha da bomba: pele fria, congestão, lactato ≥ 2 mmol/L, com ou sem hipotensão.
 
 ## Conduta
 
-- **Noradrenalina é o vasopressor de 1ª linha**; dopamina não deve ser usada, salvo indisponibilidade absoluta.
-- **Inotrópico** (dobutamina) quando persiste hipoperfusão com a PA já corrigida — não antes. Doses de noradrenalina e dobutamina na conduta Choque.
-- **Revascularização precoce** é o pilar quando a causa é isquêmica: ver [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
-- Classificar pelo **SCAI SHOCK (A a E)** e reclassificar de forma seriada: choque cardiogênico é diagnóstico dinâmico, não estático.
-- Transferência precoce para centro de referência nos casos refratários.
+### 1. Estagiar pelo SCAI e repetir
 
-[→ Choque: doses de vasopressor e inotrópico](#tema-choque)
+| Estágio | Quadro |
+|---|---|
+| A — sob risco | Sem sinal de choque; PAS ≥ 100 mmHg, pulmão limpo, lactato normal |
+| B — começando | Hipotensão ou taquicardia **sem** hipoperfusão |
+| C — clássico | **Hipoperfusão** (lactato ≥ 2, diurese < 30 mL/h) que pede droga ou dispositivo além de volume |
+| D — piorando | Sem melhora com o suporte inicial: doses subindo ou mais de um fármaco ou dispositivo |
+| E — extremo | Colapso circulatório ou PCR; lactato ≥ 8, pH < 7,2 |
 
-## Estágios SCAI SHOCK
+Reclassificar em série. Parada com possível lesão neurológica: anotar o modificador "A" ao lado da letra.
 
-| SCAI | Estágio | Tradução clínica |
-|---|---|---|
-| A | At risk | Sob risco, sem sinal de choque |
-| B | Beginning | Taquicardia ou hipotensão relativa, **sem** hipoperfusão |
-| C | Classic | Hipoperfusão exigindo suporte farmacológico ou mecânico |
-| D | Deteriorating | Sem resposta ao suporte inicial; precisa escalonar |
-| E | Extremis | Colapso circulatório, PCR em curso ou recente |
+### 2. Tratar a causa
 
-## Suporte circulatório mecânico
+- **IAM: revascularização precoce** ([síndrome coronariana aguda](#tema-sindrome-coronariana-aguda)).
+- ECG e ecocardiograma; corrigir [arritmia](#tema-arritmias-ecg) e procurar complicação mecânica.
 
-> [!nota] **O que a evidência recente mostrou:** a ECMO venoarterial precoce de rotina **não** trouxe benefício no choque pós-IAM, e o balão intra-aórtico também não. A bomba microaxial mostrou ganho de sobrevida em pacientes **selecionados** com choque relacionado a IAM com supra de ST; por isso a recomendação da bomba subiu e a do balão e da ECMO-VA caiu. Conclusão de plantão: nenhum dispositivo substitui reperfusão precoce, noradrenalina e transferência para centro capacitado.
+### 3. Sustentar
+
+- **[Noradrenalina](#farmaco-noradrenalina) primeiro**; com dopamina houve mais arritmia e, no cardiogênico, mais morte.
+- **[Dobutamina](#farmaco-dobutamina)** se a hipoperfusão persiste com volume e PA corrigidos.
+- Doses: [Choque, vasopressor e inotrópico](#tema-choque).
+- **Transferir cedo** para centro de choque quem não estabiliza.
+
+### 4. Suporte mecânico no IAM
+
+| Dispositivo | O que os ensaios mostraram |
+|---|---|
+| Balão intra-aórtico | Sem ganho de sobrevida comprovado |
+| ECMO venoarterial precoce de rotina | Sem queda da morte em 30 dias; mais sangramento e lesão vascular |
+| Bomba microaxial (Impella) | **Menos morte em 180 dias no IAM com supra** em pacientes selecionados; mais sangramento, isquemia e diálise |
+
+Suporte mecânico é decisão de centro especializado e não substitui a reperfusão.
+
+## Em outras condutas
+
+[→ Choque: tipos, volume e vasopressor](#tema-choque)
