@@ -111,8 +111,8 @@ Com o paciente sem esforço, em VCV com fluxo quadrado: **pausa inspiratória** 
 
 - **Peso predito:** homem 50 + 0,91 × (altura em cm − 152,4); mulher 45,5 + 0,91 × (altura em cm − 152,4).
 - **Volume-minuto** = volume corrente × frequência; no pulmão normal, começar com 5–8 L/min.
-- Desmame e extubação não estão nesta conduta.
+- Quando começar a tirar: [desmame e extubação](#tema-desmame-extubacao).
 
 ## Em outras condutas
 
-[Intubação em sequência rápida](#tema-intubacao-sequencia-rapida) · [Sedoanalgesia pós-IOT](#tema-sedoanalgesia-pos-iot) · [Crise de asma e DPOC](#tema-asma-dpoc-crise)
+[Intubação em sequência rápida](#tema-intubacao-sequencia-rapida) · [Desmame e extubação](#tema-desmame-extubacao) · [Sedoanalgesia pós-IOT](#tema-sedoanalgesia-pos-iot) · [Crise de asma e DPOC](#tema-asma-dpoc-crise)
