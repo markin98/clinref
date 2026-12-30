@@ -605,7 +605,7 @@ function stepper(i,n,max,v,dica,grau){return`<div class="item"><div class="q">${
    idade × (não-HDL, HDL, PAS, DM, tabagismo, IMC, TFG < 60), constante. O IMC não entra na DCVA (zeros omitidos). */
 const PREVENT={f:[.719883,.1176967,-.151185,-.0835358,.3592852,.8348585,.4831078,.4864619,.0397779,.2265309,-.0592374,-.0395762,.0844423,-.0567839,.0325692,-.1035985,-.2417542,-.0791142,-.1671492,-3.819975],
  m:[.7099847,.1658663,-.1144285,-.2837212,.3239977,.7189597,.3956973,.3690075,.0203619,.2036522,-.0865581,-.0322916,.114563,-.0300005,.0232747,-.0927024,-.2018525,-.0970527,-.1217081,-3.500655]};
-const PREVENT_FAIXA=[['idade','idade',30,79],['ct','colesterol total',130,320],['hdl','HDL',20,100],['pas','PAS',90,180],['tfg','TFG',15,140]];
+const PREVENT_FAIXA=[['idade','idade',30,79],['ct','colesterol total',130,320],['hdl','HDL',20,100],['pas','PAS',90,200],['tfg','TFG',15,150]];
 function prevent(v){const a=(v.idade-55)/10,n=(v.ct-v.hdl)*.02586-3.5,h=(v.hdl*.02586-1.3)/.3,sb=(Math.min(v.pas,110)-110)/20,sa=(Math.max(v.pas,110)-130)/20,
  tb=(Math.min(v.tfg,60)-60)/-15,ta=(Math.max(v.tfg,60)-90)/-15,d=+v.dm,f=+v.fuma,t=+v.antiHas,e=+v.estatina;
  const x=[a,n,h,sb,sa,d,f,tb,ta,t,e,t*sa,e*n,a*n,a*h,a*sa,a*d,a*f,a*tb,1],z=x.reduce((s,xi,i)=>s+xi*PREVENT[v.sexo][i],0);return 100/(1+Math.exp(-z))}
@@ -719,7 +719,7 @@ prevent:calcular({t:'PREVENT — risco cardiovascular',intro:'Risco de evento ca
   const r=prevent(v),cat=r<5?'baixo':r<20?'intermediário':'alto';
   return[nf(r,1)+'%',`em 10 anos · <b>risco ${cat}</b> pelo escore${+v.dm?'<br><b>Com diabetes, a categoria não sai só do escore</b>':''}`]},
  depois:`<div class="cl warn">Categoria pelo escore (SBC 2025): baixo &lt; 5% · intermediário 5 a &lt; 20% · alto ≥ 20%. <b>Não vale sozinho</b> com diabetes, LDL ≥ 160 mg/dL (≥ 190 é alto), aterosclerose em exame de imagem ou agravantes (Lp(a) elevada, doença inflamatória crônica, história familiar), que reclassificam para cima.</div><a class="go" href="#ferramenta-tfg">Calcular a TFG${I.chev}</a>`,
- fonte:lnk('Khan et al. — equações PREVENT, Circulation 2024','https://pmc.ncbi.nlm.nih.gov/articles/PMC10910659/')+' · coeficientes pela implementação '+lnk('preventr','https://github.com/martingmayer/preventr')+' · '+lnk('Diretriz Brasileira de Dislipidemias, SBC 2025','https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/')+'.'}),
+ fonte:lnk('Khan et al. — equações PREVENT, Circulation 2024','https://pmc.ncbi.nlm.nih.gov/articles/PMC10910659/')+' (tabela S12A) · '+lnk('Diretriz Brasileira de Dislipidemias, SBC 2025','https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/')+'.'}),
 vc:calcular({t:'Volume corrente — peso predito',intro:'Volume corrente inicial do ventilador pelo sexo e pela altura do adulto. O peso real não entra.',
  campos:[['sexo','Sexo',SEXO],['alt','Altura (cm)']],
  conta(v){if(v.alt==null)return null;if(v.alt<130||v.alt>230)return['—','Informe a altura em centímetros (130 a 230).'];

@@ -133,7 +133,6 @@ do registro, falta ver se o trecho está nela; **decidir** = há fonte, mas dive
 
 | Onde | Trecho | O que já se tentou ou onde procurar | Situação |
 |---|---|---|---|
-| calculadora `prevent` | Coeficientes e faixas de entrada vêm do pacote `preventr`, não da tabela S12 do artigo (conferido: exemplo do artigo, 3,6%) | Baixar as tabelas suplementares de PMC10910659 (o PMC pede reCAPTCHA) e comparar | conferir |
 | `arritmias-ecg` | Adenosina: metade da dose em transplantado cardíaco ou por acesso central | AHA bloqueia leitura automática; tentar ficha técnica espanhola (Adenocor, CIMA) | aberto |
 | `arritmias-ecg` | Heparina 60–80 UI/kg em bolus na FA instável com cardioversão | A ficha da heparina tem 80 UI/kg do CHEST 2012, mas para TEV | aberto |
 | `arritmias-ecg` | Metoprolol 2,5–5 mg EV até 3 doses; amiodarona 300 mg ou 5–7 mg/kg na FA | `acc-aha-fa-2023` | conferir |

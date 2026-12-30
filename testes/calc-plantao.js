@@ -35,6 +35,10 @@ const CASOS = [
   ['prevent', { sexo: 'f', idade: 50, ct: 240, hdl: 55, pas: 160, tfg: 90, antiHas: 1 }, '3,6%', ['risco baixo']],
   ['prevent', { sexo: 'm', idade: 70, ct: 260, hdl: 35, pas: 170, tfg: 45, fuma: 1, dm: 1 }, '31,3%', ['risco alto', 'Com diabetes']],
   ['prevent', { sexo: 'm', idade: 80, ct: 200, hdl: 50, pas: 120, tfg: 90 }, '—', ['idade (30 a 79)']],
+  // exemplo da tabela S12A: 50 anos, CT 200, HDL 45, PAS 160 tratada, diabetes, TFG 90 → DCVA 9,2% (mulher) e 10,2% (homem)
+  ['prevent', { sexo: 'f', idade: 50, ct: 200, hdl: 45, pas: 160, tfg: 90, antiHas: 1, dm: 1 }, '9,2%', ['Com diabetes']],
+  ['prevent', { sexo: 'm', idade: 50, ct: 200, hdl: 45, pas: 160, tfg: 90, antiHas: 1, dm: 1 }, '10,2%', ['risco intermediário']],
+  ['prevent', { sexo: 'm', idade: 50, ct: 200, hdl: 45, pas: 201, tfg: 151 }, '—', ['PAS (90 a 200)', 'TFG (15 a 150)']],
   // homem 170 cm: 50 + 0,91 × 17,6 = 66,0 kg; mulher 160 cm: 45,5 + 0,91 × 7,6 = 52,4 kg
   ['vc', { sexo: 'm', alt: 170 }, '396 mL', ['66 kg', '264–528 mL', '396–528 mL']],
   ['vc', { sexo: 'f', alt: 160 }, '314 mL', ['52,4 kg', '210–419 mL']],
