@@ -77,7 +77,7 @@ atualizado: 2026-12-10
 
 - **AVC e IAM:** sangramento interno ativo; cirurgia ou trauma intracraniano ou raquimedular há < 2 meses; diátese hemorrágica; hipertensão grave não controlada; tumor, malformação arteriovenosa ou aneurisma intracraniano (bula).
 - **Também no AVC:** hemorragia intracraniana ativa (bula).
-- **Também no IAM:** hemorragia intracraniana prévia; AVC isquêmico há < 3 meses (bula).
+- **Também no IAM:** hemorragia intracraniana prévia; **qualquer AVC prévio** (bula dos EUA, 2025).
 
 ### Alertas graves
 
