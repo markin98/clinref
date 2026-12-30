@@ -2,56 +2,84 @@
 titulo: Parada cardiorrespiratória — cuidados pós-RCE
 area: emerg
 ordem: 1
-tags: PCR · RCP · retorno da circulação espontânea · pós-parada · controle de temperatura
-fontes: American Heart Association, Guidelines for CPR and Emergency Cardiovascular Care · Sociedade Brasileira de Cardiologia, Diretriz de Ressuscitação Cardiopulmonar e Cuidados de Emergência
-status: migrado
-atualizado: 2026-12-08
+tags: PCR · RCP · retorno da circulação espontânea · pós-parada · controle de temperatura · febre · neuroprognóstico · NSE · coronariografia · mioclonia
+fontes: rcuk-pos-rce-2025
+status: revisado
+atualizado: 2026-12-30
 ---
 
-## Estabilização — A, B, C, D
+Use diante de adulto que recuperou a circulação após a parada: estabilizar em ABC, achar a causa, não deixar ter febre e não prognosticar cedo.
 
-1. **A — Via aérea:** confirmar ou realizar a IOT e fixar o tubo.
-2. **B — Ventilação:** SpO₂ 94–98%, FR 10–12 irpm, VC protetor de 6–8 mL/kg de **peso predito** (~420–560 mL), ETCO₂ 35–40 mmHg.
-3. **C — Circulação:** PAS ≥90 mmHg e PAM >65 mmHg, com cristaloide (1–2 L) e noradrenalina {peso:0.1-1:mcg/min:0} (ampola de 4 mL = 4 mg de base; o rótulo "2 mg/mL" é do sal); ECG de 12 derivações imediato.
-4. **D — Neurológico:** [Glasgow](#ferramenta-glasgow) e pupilas; evitar hipo e hiperglicemia (140–180 mg/dL); se comatoso, controle de temperatura em 32–37,5 °C por ≥24 h — o essencial é prevenir febre.
+## Conduta
 
-**Exames urgentes:** gasometria, eletrólitos, lactato, troponina, hemograma, coagulograma, função renal, ECG de 12 derivações, ecocardiograma, RX de tórax.
+### 1. Via aérea e ventilação
 
-## Medicações pós-RCE
-
-| Indicação | Droga e dose |
+| Item | O que fazer |
 |---|---|
-| Suporte hemodinâmico (1ª escolha) | Noradrenalina {peso:0.1-1:mcg/min:0} (ampola de 4 mL = 4 mg de base; o rótulo "2 mg/mL" é do sal) |
-| Disfunção de VE | Dobutamina {peso:2-20:mcg/min:0} (12,5 mg/mL, ampola de 20 mL = 250 mg) |
-| Vasopressor adjuvante | Vasopressina 0,03 U/min (20 U/mL, ampola de 1 mL) |
-| FV/TV recorrente pós-RCE | Amiodarona em infusão (50 mg/mL, ampola de 3 mL = 150 mg): 900 mg/24 h — 1 mg/min por 6 h, depois 0,5 mg/min |
-| SCA como causa (IAM com supra) | [AAS](#farmaco-acido-acetilsalicilico) 300 mg VO/SNG + [clopidogrel](#farmaco-clopidogrel) 300–600 mg + heparina se indicada |
-| Convulsão pós-RCE | 1ª linha: midazolam {peso:0.1-0.2:mg:1} IV (5 mg/mL, ampola de 3 mL = 15 mg) → 2ª linha: [fenitoína](#farmaco-fenitoina) {peso:15-20:mg:0} IV (50 mg/mL, ampola de 5 mL = 250 mg) |
+| Via aérea | Comatoso ou com outra indicação de sedação: **intubar** (operador experiente) e **confirmar com capnografia em onda**. Sem quem intube: dispositivo supraglótico |
+| Acordado e respirando bem | Máscara de O₂ se SpO₂ < 94% |
+| Oxigênio | FiO₂ 100% até ter medida confiável; depois **SpO₂ 94–98%** (PaO₂ 75–100 mmHg). Evitar PaO₂ < 60 e também a hiperóxia |
+| Gás carbônico | **PaCO₂ 35–45 mmHg**, com gasometria e capnografia |
+| Volume corrente | 6–8 mL/kg de peso predito ([calcular](#ferramenta-vc)) |
 
-## Investigação da causa da PCR
+Ajustes do ventilador: [ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial).
 
-| Exame | Objetivo |
+### 2. Circulação
+
+- **PAM > 60–65 mmHg** (ou PAS > 100 mmHg); linha arterial para medir de forma contínua.
+- Manter a perfusão com volume, [noradrenalina](#farmaco-noradrenalina) e/ou [dobutamina](#farmaco-dobutamina), conforme falte volume, tônus ou inotropismo.
+- **ECG de 12 derivações** e **ecocardiograma o quanto antes**.
+- Evitar hipo e hipercalemia.
+- **Não** dar corticoide de rotina. **Não** fazer antiarrítmico profilático em quem está sem arritmia.
+- Arritmia após o retorno: tratar a causa (coronária, eletrólitos) e seguir [arritmias](#tema-arritmias-ecg).
+- Choque cardiogênico que não responde a volume, inotrópico e vasoativo: considerar suporte circulatório mecânico em casos selecionados (ex.: Glasgow ≥ 8 na chegada, IAM com supra e parada < 10 min).
+
+### 3. Achar a causa
+
+| Situação | Conduta |
 |---|---|
-| ECG de 12 derivações | Supra de ST → cateterismo urgente |
-| Ecocardiograma | Função de VE, tamponamento, valvopatia, sinais de TEP |
-| RX de tórax | Pneumotórax, posição do tubo, congestão |
-| TC de crânio | Se trauma ou déficit neurológico focal |
-| Angio-TC de tórax | Suspeita de TEP ou dissecção de aorta |
-| USG FAST | Sangramento intra-abdominal (trauma) |
+| **Supra de ST persistente** ou forte suspeita de oclusão (instabilidade hemodinâmica ou elétrica) | **Cateterismo imediato** ([síndrome coronariana aguda](#tema-sindrome-coronariana-aguda)) |
+| Parada fora do hospital, sem supra | Adiar o cateterismo, salvo alta probabilidade de oclusão aguda |
+| Cateterismo sem lesão que explique | TC da cabeça à pelve, com angio-TC de pulmão |
+| Pistas de causa não coronária (cefaleia, convulsão, déficit, dispneia, hipoxemia em pneumopata, dor abdominal) | TC de corpo inteiro (cabeça, pescoço, tórax, abdome, pelve) em duas fases, com angio-TC de pulmão |
 
-## Controle de temperatura
+### 4. Temperatura, convulsão e cuidados de UTI
 
-| Fase | Meta e método |
+- **Comatoso: prevenir febre, temperatura ≤ 37,5 °C por 36–72 h.**
+- Se chegou com hipotermia leve (32–36 °C), **não aquecer ativamente**.
+- **Não** fazer infusão rápida de grande volume de líquido gelado no pré-hospitalar.
+- Se usar método de resfriamento (superfície ou endovascular), preferir aparelho com medida contínua da temperatura.
+- **Convulsão:** EEG para confirmar e acompanhar; primeira linha **levetiracetam ou [valproato](#farmaco-valproato-divalproato)**, junto da sedação (dose do levetiracetam em [crise convulsiva](#tema-crise-convulsiva)). **Sem profilaxia.**
+- Sedativos de curta ação, com interrupção diária. Bloqueador neuromuscular não é de rotina (considerar na SDRA com hipoxemia crítica).
+- Cabeceira a 30°, dieta enteral trófica, profilaxia de úlcera de estresse, controle glicêmico habitual de UTI.
+- Antibiótico **não** é profilático, mas ter limiar baixo se suspeitar de pneumonia.
+- Parada não traumática fora do hospital: considerar transferir para centro de referência em parada.
+
+### 5. Prognóstico neurológico — só a partir de 72 h
+
+Só em quem **não obedece comandos (Glasgow motor < 6) 72 h ou mais após o retorno**, depois de afastar efeito de sedativo, opioide e bloqueador.
+
+**Dois ou mais** achados abaixo indicam provável desfecho ruim; **nenhum isolado basta**.
+
+| Exame | Sinal de mau prognóstico |
 |---|---|
-| Controle de temperatura | 32–37,5 °C por ≥24 h — prevenir e tratar febre ativamente; hipotermia de 32–34 °C é opção, não exigência. Manta térmica, bolsas de gelo em axilas e virilhas, ou SF 0,9% gelado EV |
-| Reaquecimento | Gradual, 0,25–0,5 °C/h |
-| Normotermia | 36–37,5 °C — evitar febre ativamente por 72 h |
-| **Indicação** | Comatoso (Glasgow ≤8) após RCE — benefício maior se o ritmo inicial era chocável |
-| **Cautela** | Instabilidade hemodinâmica grave, sangramento ativo, infecção grave |
+| Exame neurológico | Ausência bilateral de reflexo pupilar e corneano (≥ 72 h) |
+| Mioclonia | Estado mioclônico nas primeiras 72 h |
+| EEG (> 24 h) | Padrão altamente maligno: fundo suprimido ou surto-supressão |
+| Potencial somatossensitivo | N20 ausente dos dois lados (≥ 24 h) |
+| NSE | > 60 mcg/L em 48 e/ou 72 h |
+| TC ou RM | Lesão anóxica difusa e extensa |
 
-## Sedação e destino
+- EEG desde o 1º dia. NSE em dosagens seriadas.
+- TC inicial sem alterações e paciente ainda inconsciente: repetir entre 72 e 96 h.
+- A decisão de limitar suporte é uma conversa **separada** do prognóstico neurológico (idade, comorbidades, função dos órgãos, vontade do paciente).
 
-- **Sedação:** mesmo esquema da sedoanalgesia pós-IOT.
-- **Destino:** UTI se precisar de VM, droga vasoativa ou estiver em coma; hemodinâmica urgente se IAM com supra; transferir para centro terciário se faltar recurso.
+## Complicações e prognóstico
 
-[→ Algoritmo da PCR](#tema-parada-cardiorrespiratoria)
+- Parada sem causa definida: toxicológico e genético, dados de dispositivo cardíaco, ECG repetido e monitorização, RM cardíaca, teste com bloqueador de canal de sódio e ergometria; seguimento de longo prazo.
+- Antes da alta: avaliar sequelas físicas e não físicas e encaminhar à reabilitação; reavaliar em até 3 meses, incluindo familiares.
+- Quem evoluir para óbito deve ser avaliado para doação de órgãos.
+
+## Em outras condutas
+
+[Algoritmo da PCR](#tema-parada-cardiorrespiratoria) · [Sedoanalgesia pós-IOT](#tema-sedoanalgesia-pos-iot) · [Choque cardiogênico](#tema-choque-cardiogenico)
