@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Pregabalina
 classe_app: AN
 subclasse: Gabapentinoide

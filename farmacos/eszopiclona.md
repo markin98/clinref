@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Eszopiclona
 classe_app: AN
 subclasse: Hipnótico Z

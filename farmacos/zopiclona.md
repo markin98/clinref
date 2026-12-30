@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Zopiclona
 classe_app: AN
 subclasse: Hipnótico Z

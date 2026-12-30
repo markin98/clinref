@@ -1,5 +1,4 @@
 ---
-tipo_ficha: reposicao-metabolica
 farmaco: Gluconato de cálcio 10%
 classe: Sal de cálcio
 guias_relacionados: [paciente_critico, plantao]

@@ -1,5 +1,4 @@
 ---
-tipo_ficha: hemodinamico
 farmaco: Nitroprussiato de sódio
 classe: Vasodilatador
 guias_relacionados: [paciente_critico, plantao]

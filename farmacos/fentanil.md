@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Fentanil
 classe: Opioide
 guias_relacionados: [paciente_critico, plantao]

@@ -1,5 +1,4 @@
 ---
-tipo_ficha: antiemetico
 farmaco: Metoclopramida
 classe: Antiemético antagonista D2 (procinético)
 guias_relacionados: [paciente_critico, plantao]
@@ -7,7 +6,7 @@ via_principal: EV lenta, IM ou VO
 inicio_acao: —
 duracao_efeito: —
 antidoto_ou_reversor: distonia aguda — difenidramina
-classe_app: ED
+classe_app: SX
 subclasse: Antiemético antagonista dopaminérgico D2, procinético
 marcas: Plasil; genéricos
 uso: Náusea e vômito (quimioterapia, radioterapia, pós-operatório, enxaqueca — ver Cefaleia); gastroparesia diabética. Só uso curto, até 5 dias (EMA 2013).

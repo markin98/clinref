@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Modafinil
 classe_app: SV
 subclasse: Promotor de vigília (não anfetamínico)

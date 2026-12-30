@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Metilfenidato
 classe_app: TD
 subclasse: Estimulante

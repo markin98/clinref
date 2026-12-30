@@ -1,5 +1,4 @@
 ---
-tipo_ficha: glicemia
 farmaco: Glicose 50%
 classe: Solução de glicose hipertônica
 guias_relacionados: [paciente_critico, plantao]

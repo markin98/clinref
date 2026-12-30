@@ -1,5 +1,4 @@
 ---
-tipo_ficha: corticoide
 farmaco: Prednisona
 classe: Corticoide oral
 guias_relacionados: [paciente_critico, plantao]

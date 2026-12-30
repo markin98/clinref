@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Quetiapina
 classe_app: AP
 subclasse: Atípico

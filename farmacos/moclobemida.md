@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Moclobemida
 classe_app: AD
 subclasse: IMAO-A reversível (RIMA)

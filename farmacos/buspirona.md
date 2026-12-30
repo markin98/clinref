@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Buspirona
 classe_app: AN
 subclasse: Azapirona

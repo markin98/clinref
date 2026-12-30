@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Zolpidem
 classe_app: AN
 subclasse: Hipnótico Z

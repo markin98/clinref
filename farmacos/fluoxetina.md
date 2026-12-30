@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Fluoxetina
 classe_app: AD
 subclasse: ISRS

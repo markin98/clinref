@@ -1,5 +1,4 @@
 ---
-tipo_ficha: hemodinamico
 farmaco: Adrenalina (epinefrina)
 classe: Catecolamina
 guias_relacionados: [paciente_critico, plantao]

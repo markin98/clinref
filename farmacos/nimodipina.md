@@ -1,5 +1,4 @@
 ---
-tipo_ficha: hemodinamico
 farmaco: Nimodipina
 classe: Bloqueador de canal de cálcio
 guias_relacionados: [plantao]

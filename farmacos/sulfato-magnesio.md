@@ -1,5 +1,4 @@
 ---
-tipo_ficha: reposicao-metabolica
 farmaco: Sulfato de magnésio
 classe: Sal de magnésio
 guias_relacionados: [paciente_critico, plantao]

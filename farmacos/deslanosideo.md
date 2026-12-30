@@ -1,5 +1,4 @@
 ---
-tipo_ficha: antiarritmico
 farmaco: Deslanosídeo
 classe: Glicosídeo cardíaco (digitálico)
 guias_relacionados: [plantao]

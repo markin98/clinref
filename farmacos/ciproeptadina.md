@@ -1,10 +1,9 @@
 ---
-tipo_ficha: antidoto
 farmaco: Cipro-heptadina
 guias_relacionados: [psiquiatria]
 classe_app: NA
 subclasse: Anti-histamínico H1 e antisserotoninérgico
-marcas: —
+marcas:
 uso: Anti-histamínico; uso adjuvante descrito em síndrome serotoninérgica.
 alertas: Sedação e efeitos anticolinérgicos; pode causar confusão e retenção urinária (bula).
 status: revisado
@@ -22,7 +21,7 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] Não há esquema validado para síndrome serotoninérgica pediátrica
+- Não há esquema validado para síndrome serotoninérgica pediátrica.
 
 - A fonte de toxicologia consultada não estabelece esquema pediátrico; discutir com toxicologia/centro de informação toxicológica. Não extrapolar dose adulta.
 

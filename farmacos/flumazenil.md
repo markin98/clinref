@@ -1,5 +1,4 @@
 ---
-tipo_ficha: antidoto
 farmaco: Flumazenil
 classe: Antagonista benzodiazepínico
 guias_relacionados: [paciente_critico, plantao]

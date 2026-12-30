@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Escitalopram
 classe_app: AD
 subclasse: ISRS

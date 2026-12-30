@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Lemborexante
 classe_app: SV
 subclasse: Antagonista duplo da orexina (OX1R e OX2R)

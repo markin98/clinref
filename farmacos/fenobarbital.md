@@ -1,5 +1,4 @@
 ---
-tipo_ficha: anticonvulsivante-agudo
 farmaco: Fenobarbital
 classe: Barbitúrico
 guias_relacionados: [paciente_critico, plantao]

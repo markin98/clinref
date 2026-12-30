@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Bromazepam
 classe_app: AN
 subclasse: BZD

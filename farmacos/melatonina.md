@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Melatonina
 classe_app: AN
 subclasse: Agonista de receptor de melatonina

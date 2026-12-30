@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Valproato / divalproato
 classe_app: EH
 subclasse: Estabilizador

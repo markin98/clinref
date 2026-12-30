@@ -1,5 +1,4 @@
 ---
-tipo_ficha: analgesico-antipiretico
 farmaco: Dipirona (metamizol)
 classe: Analgésico e antitérmico (pirazolona)
 guias_relacionados: [paciente_critico, plantao]
@@ -7,7 +6,7 @@ via_principal: EV muito lenta, IM ou VO
 inicio_acao: ~30 min após a injeção
 duracao_efeito: —
 antidoto_ou_reversor: nenhum
-classe_app: ED
+classe_app: SX
 subclasse: Analgésico e antitérmico não opioide (pirazolona)
 marcas: Novalgina; genéricos
 uso: Dor e febre; enxaqueca (ver Cefaleia); adjuvante na cólica nefrética e na dor da doença falciforme.

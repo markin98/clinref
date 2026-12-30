@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Haloperidol
 classe_app: AP
 subclasse: Típico

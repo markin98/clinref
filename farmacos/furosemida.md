@@ -1,5 +1,4 @@
 ---
-tipo_ficha: diuretico
 farmaco: Furosemida EV
 classe: Diurético
 guias_relacionados: [paciente_critico, plantao]

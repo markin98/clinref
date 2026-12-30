@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Lurasidona
 classe_app: AP
 subclasse: Atípico

@@ -1,5 +1,4 @@
 ---
-tipo_ficha: corticoide
 farmaco: Metilprednisolona
 classe: Corticoide parenteral
 guias_relacionados: [paciente_critico, plantao]

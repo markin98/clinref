@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Tranilcipromina
 classe_app: AD
 subclasse: IMAO irreversível

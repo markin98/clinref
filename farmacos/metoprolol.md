@@ -1,5 +1,4 @@
 ---
-tipo_ficha: antiarritmico
 farmaco: Metoprolol EV
 classe: Betabloqueador
 guias_relacionados: [paciente_critico, plantao]

@@ -1,10 +1,9 @@
 ---
-tipo_ficha: antimicrobiano
 farmaco: Vancomicina
 guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Glicopeptídeo
-marcas: —
+marcas:
 uso: Infecções graves por bactérias Gram-positivas suscetíveis, incluindo MRSA.
 alertas: Nefrotoxicidade; dose e intervalo precisam de individualização e monitorização terapêutica (bula).
 status: revisado
@@ -22,7 +21,7 @@ atualizado: 2026-12-30
 
 ### Pediatria — intravenosa
 
-> [!dose] Dose por peso e idade; individualizar com monitorização
+- Dose por peso e idade; individualizar com monitorização.
 
 - A bula apresenta faixas pediátricas por idade. Neonatos e lactentes exigem intervalos próprios; usar protocolo pediátrico e monitorização, sem copiar o esquema adulto (bula).
 

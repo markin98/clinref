@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Duloxetina
 classe_app: AD
 subclasse: IRSN

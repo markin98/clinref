@@ -1,10 +1,9 @@
 ---
-tipo_ficha: antimicrobiano
 farmaco: Aciclovir
 guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Análogo de nucleosídeo antiviral
-marcas: —
+marcas:
 uso: Infecções por herpesvírus; via e dose dependem do foco e da gravidade.
 alertas: Aciclovir EV pode causar cristalúria e lesão renal; hidratar e infundir por pelo menos 1 hora (bula).
 status: revisado
@@ -21,13 +20,13 @@ atualizado: 2026-12-30
 
 ### Pediatria — encefalite herpética, EV
 
-> [!dose] Dose por idade/peso; usar protocolo pediátrico específico
+- Dose por idade/peso; usar protocolo pediátrico específico.
 
 - O esquema adulto acima não deve ser extrapolado para neonatos ou crianças. A dose pediátrica depende da idade, foco e estado imune; consultar protocolo pediátrico e bula correspondente.
 
 ### Herpes genital — adulto, oral
 
-> [!dose] Esquema oral depende de primeiro episódio, recorrência ou supressão
+- Esquema oral depende de primeiro episódio, recorrência ou supressão.
 
 - A bula oral consultada descreve doses e durações distintas por cenário; as condutas locais podem usar esquemas diferentes. Seguir a indicação e a fonte do protocolo específico (bula).
 

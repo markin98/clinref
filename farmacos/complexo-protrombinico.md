@@ -1,5 +1,4 @@
 ---
-tipo_ficha: hemostasia
 farmaco: Complexo protrombínico
 classe: Hemostático
 guias_relacionados: [paciente_critico, plantao]

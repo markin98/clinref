@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Topiramato
 classe_app: EH
 subclasse: Anticonvulsivante

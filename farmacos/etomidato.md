@@ -1,5 +1,4 @@
 ---
-tipo_ficha: anestesia-inducao
 farmaco: Etomidato
 classe: Hipnótico
 guias_relacionados: [paciente_critico, plantao]

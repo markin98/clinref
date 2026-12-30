@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Agomelatina
 classe_app: AD
 subclasse: Melatoninérgico

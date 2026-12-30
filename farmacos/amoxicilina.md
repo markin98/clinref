@@ -1,10 +1,9 @@
 ---
-tipo_ficha: antimicrobiano
 farmaco: Amoxicilina
 guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Aminopenicilina
-marcas: —
+marcas:
 uso: Infecções bacterianas suscetíveis.
 alertas: Anafilaxia e reações cutâneas graves são possíveis; confirmar alergia a betalactâmicos (bula).
 status: revisado

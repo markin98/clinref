@@ -1,10 +1,9 @@
 ---
-tipo_ficha: antidoto
 farmaco: Bromocriptina
 guias_relacionados: [psiquiatria]
 classe_app: NA
 subclasse: Agonista dopaminérgico D2
-marcas: —
+marcas:
 uso: Síndrome neuroléptica maligna como tratamento adjuvante em casos selecionados.
 alertas: Pode causar hipotensão e piora cardiovascular; não substitui suporte, resfriamento e tratamento da causa (monografia CIUSSS).
 status: revisado
@@ -22,7 +21,7 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] Sem esquema pediátrico definido na fonte consultada
+- Sem esquema pediátrico definido na fonte consultada.
 
 - A monografia consultada oferece esquema adulto. Não extrapolar para criança; discutir com toxicologia e especialista.
 

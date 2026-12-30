@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Cariprazina
 classe: Antipsicótico atípico
 guias_relacionados: [psiquiatria]

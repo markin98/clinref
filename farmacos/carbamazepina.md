@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Carbamazepina
 classe_app: EH
 subclasse: Estabilizador

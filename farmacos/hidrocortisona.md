@@ -1,5 +1,4 @@
 ---
-tipo_ficha: corticoide
 farmaco: Hidrocortisona
 classe: Corticoide (glicocorticoide com efeito mineralocorticoide)
 guias_relacionados: [paciente_critico, plantao]

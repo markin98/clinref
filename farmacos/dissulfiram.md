@@ -1,5 +1,4 @@
 ---
-tipo_ficha: dependencia
 farmaco: Dissulfiram
 classe_app: DQ
 subclasse: Aversivo

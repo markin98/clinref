@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Lorazepam
 classe_app: AN
 subclasse: BZD

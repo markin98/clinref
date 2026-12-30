@@ -1,10 +1,9 @@
 ---
-tipo_ficha: antimicrobiano
 farmaco: Ampicilina
 guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Aminopenicilina
-marcas: —
+marcas:
 uso: Infecções suscetíveis, incluindo cobertura de Listeria em esquemas selecionados.
 alertas: Anafilaxia e reações cutâneas graves são possíveis; confirmar alergia a betalactâmicos.
 status: revisado
@@ -21,7 +20,7 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] Dose por peso, dividida conforme foco e idade
+- Dose por peso, dividida conforme foco e idade.
 
 - A ficha técnica inclui esquemas pediátricos distintos; consultar dose específica por indicação e faixa etária. Não converter automaticamente a dose adulta (ficha técnica CIMA).
 

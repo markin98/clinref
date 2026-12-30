@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Hidroxizina
 classe_app: AN
 subclasse: Anti-histamínico ansiolítico

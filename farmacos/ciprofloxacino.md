@@ -1,10 +1,9 @@
 ---
-tipo_ficha: antimicrobiano
 farmaco: Ciprofloxacino
 guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Fluoroquinolona
-marcas: —
+marcas:
 uso: Infecções bacterianas suscetíveis quando a indicação e a resistência local justificam fluoroquinolona.
 alertas: Tendinite/ruptura de tendão, neuropatia periférica e efeitos no sistema nervoso central podem ser graves e incapacitantes (bula).
 status: revisado
@@ -22,13 +21,13 @@ atualizado: 2026-12-30
 
 ### Adulto — formulação oral
 
-> [!dose] Ver esquema específico da infecção e função renal
+- Ver esquema específico da infecção e função renal.
 
 - A dose oral não é intercambiável miligrama por miligrama com a formulação EV; selecionar pela indicação, gravidade e bula do produto oral.
 
 ### Pediatria
 
-> [!dose] Uso restrito a indicações pediátricas específicas
+- Uso restrito a indicações pediátricas específicas.
 
 - A segurança e eficácia não estão estabelecidas para uso pediátrico geral; reservar a situações em que o benefício clínico justifique os riscos e consultar bula/protocolo pediátrico (bula).
 

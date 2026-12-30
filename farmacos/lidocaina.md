@@ -1,5 +1,4 @@
 ---
-tipo_ficha: antiarritmico
 farmaco: Lidocaína (antiarrítmico)
 classe: Antiarrítmico
 guias_relacionados: [paciente_critico, plantao]

@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Trazodona
 classe_app: AD
 subclasse: SARI

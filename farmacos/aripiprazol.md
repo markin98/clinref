@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Aripiprazol
 classe_app: AP
 subclasse: Atípico (agonista parcial)

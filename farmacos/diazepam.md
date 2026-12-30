@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Diazepam
 classe_app: AN
 subclasse: BZD

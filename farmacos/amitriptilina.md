@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Amitriptilina
 classe_app: AD
 subclasse: Tricíclico

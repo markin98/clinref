@@ -1,5 +1,4 @@
 ---
-tipo_ficha: dependencia
 farmaco: Clonidina
 classe_app: DQ
 subclasse: Agonista α2

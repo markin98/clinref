@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Clonazepam
 classe_app: AN
 subclasse: BZD

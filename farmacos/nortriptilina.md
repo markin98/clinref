@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Nortriptilina
 classe_app: AD
 subclasse: Tricíclico

@@ -1,10 +1,9 @@
 ---
-tipo_ficha: antimicrobiano
 farmaco: Doxiciclina
 guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Tetraciclina
-marcas: —
+marcas:
 uso: Infecções bacterianas suscetíveis, incluindo usos descritos nas condutas.
 alertas: Pode causar lesão esofágica e fotossensibilidade; evitar na gestação e avaliar idade pediátrica conforme indicação (bula).
 status: revisado

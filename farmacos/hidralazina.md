@@ -1,5 +1,4 @@
 ---
-tipo_ficha: hemodinamico
 farmaco: Hidralazina EV
 classe: Vasodilatador
 guias_relacionados: [paciente_critico, plantao]

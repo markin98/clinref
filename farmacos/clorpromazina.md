@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Clorpromazina
 classe_app: AP
 subclasse: Típico

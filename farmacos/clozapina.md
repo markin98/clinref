@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Clozapina
 classe_app: AP
 subclasse: Atípico

@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Mirtazapina
 classe_app: AD
 subclasse: NaSSA

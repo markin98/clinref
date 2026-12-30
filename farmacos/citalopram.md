@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Citalopram
 classe_app: AD
 subclasse: ISRS

@@ -1,5 +1,4 @@
 ---
-tipo_ficha: hemostasia
 farmaco: Ácido tranexâmico
 classe: Antifibrinolítico
 guias_relacionados: [paciente_critico, plantao]

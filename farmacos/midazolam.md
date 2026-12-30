@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Midazolam
 classe_app: AN
 subclasse: Benzodiazepínico de ação curta

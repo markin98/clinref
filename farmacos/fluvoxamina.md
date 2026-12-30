@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Fluvoxamina
 classe_app: AD
 subclasse: ISRS

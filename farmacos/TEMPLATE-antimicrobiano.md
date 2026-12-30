@@ -1,54 +1,86 @@
 ---
-tipo_ficha: antimicrobiano
-farmaco: Nome genérico
-guias_relacionados: [clinica]
-classe_app: AB
-subclasse: Classe farmacológica
-marcas: —
-uso: Infecções-alvo resumidas, sem substituir indicação guiada por protocolo.
-alertas: Principal alerta grave e acionável.
+# Molde: antibióticos e antivirais
+# Apagar as seções sem fonte aberta. Pílula só com dose numérica; sem ela, escrever uma linha de texto.
+farmaco: 
+classe_app: 
+subclasse: 
+marcas: 
+uso: 
+alertas: 
 status: rascunho
 atualizado: AAAA-MM-DD
 ---
 
 ## Dose
 
-### Infecção — adulto
+### Foco — adulto
 
-> [!dose] Dose curta, via, intervalo
+> [!dose] 0 g EV a cada 0 h por 0 dias (fonte)
 
-- Indicação, duração e limites sustentados pela fonte.
+- Condições, limites e link para a conduta (fonte).
 
-### Infecção — pediatria
+### Foco — criança
 
-> [!dose] Dose por idade/peso ou informar que não há esquema validado
+> [!dose] 0 mg/kg/dia, a cada 0 h (máx. 0 g) (fonte)
 
-- Separar de adulto quando a fonte trouxer esquema distinto; nunca extrapolar sem fonte.
+- Condições, limites e link para a conduta (fonte).
 
-### Administração
+### Apresentações e preparo
 
-- Apresentação, preparo, infusão e troca de via quando disponíveis.
+- Condições, limites e link para a conduta (fonte).
 
 ## Ajustes
 
-### Renal e hepático
+### Renal
 
-- Faixas de função e ajuste/intervalo conforme fonte.
+- Tabela por ClCr (fonte).
 
-### Populações especiais
+### Hepático
 
-- Idoso, peso extremo, gestação e lactação quando a fonte trouxer orientação.
+- Ajuste (fonte).
+
+### Gestação
+
+- Risco e conduta (fonte).
+
+### Lactação
+
+- Risco e conduta (fonte).
 
 ## Segurança
 
-### Contraindicações e alertas
+### Contraindicações
 
-- Alergias, reações graves, interações e monitorização.
+- O que impede o uso (fonte).
+
+### Alertas graves
+
+- O que mata ou deixa sequela (fonte).
+
+### Efeitos adversos
+
+- Os comuns e os que mudam conduta (fonte).
+
+### Interações
+
+- As que mudam conduta (fonte).
+
+### Monitorização
+
+- O que medir e quando (fonte).
 
 ## Sobre
 
-### Espectro e farmacocinética
+### Espectro
 
-- Resumo prático do espectro, distribuição e eliminação, com fonte.
+- O que cobre e o que não cobre (fonte).
 
-**Fontes:** chave-da-fonte
+### Farmacocinética
+
+- Início, pico, meia-vida, eliminação (fonte).
+
+### Nomes comerciais
+
+- No Brasil (fonte).
+
+**Fontes:** 

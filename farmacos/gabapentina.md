@@ -1,5 +1,4 @@
 ---
-tipo_ficha: dependencia
 farmaco: Gabapentina
 classe_app: DQ
 subclasse: Gabapentinoide

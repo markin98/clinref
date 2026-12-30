@@ -1,5 +1,4 @@
 ---
-tipo_ficha: anticoagulante
 farmaco: Enoxaparina
 classe: Heparina de baixo peso molecular
 guias_relacionados: [paciente_critico, plantao]

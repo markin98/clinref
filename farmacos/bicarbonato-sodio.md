@@ -1,5 +1,4 @@
 ---
-tipo_ficha: reposicao-metabolica
 farmaco: Bicarbonato de sódio 8,4%
 classe: Alcalinizante
 guias_relacionados: [paciente_critico, plantao]

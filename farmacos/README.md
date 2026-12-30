@@ -53,38 +53,20 @@ compartilhada entre todos os guias em `arquivo/` — presentes (paciente crític
 psiquiatria) e futuros (cardiologia, gastro etc.) — um fármaco citado em mais de um guia
 tem uma única ficha aqui, nunca uma cópia por guia.
 
-**Modelos por perfil de consulta, alinhados aproximadamente às áreas das condutas:**
+**Cinco padrões de página, definidos pela classe** (`classe_app`); não há outro campo de tipo.
+As quatro abas são as mesmas; muda o eixo da aba Dose.
 
-| Área mais próxima | `tipo_ficha` | Estrutura que orienta |
+| Molde | `classe_app` | Aba Dose |
 |---|---|---|
-| Psiquiatria | `psicofarmaco` | Receptor, circuito, titulação, efeitos adversos e farmacocinética. |
-| Dependências | `dependencia` | Indução, manutenção, abstinência, recaída e seguimento. |
-| Infectologia | `antimicrobiano` | Dose por foco, duração, espectro, via e ajuste; separar adulto/pediatria quando a fonte diferenciar. |
-| Cardiologia / emergência | `anticoagulante` | Profilaxia, tratamento, rim/peso, monitorização, reversão e pausa perioperatória. |
-| Cardiologia / emergência | `antiagregante` | Ataque/manutenção, indicação, sangramento e pausa para procedimento. |
-| Cardiologia / neurologia / emergência | `trombolitico` | Janela, dose/teto, cointervenções e contraindicações de sangramento. |
-| Cardiologia / emergência | `hemostasia` | Reposição/reversão, alvo laboratorial, repetição e risco trombótico. |
-| Cardiologia / emergência | `antiarritmico` | Ritmo-alvo, carga/manutenção, ECG, pressão e pró-arritmia. |
-| Cardiologia / emergência | `hemodinamico` | Estado hemodinâmico, titulação, alvo, diluição, acesso e desmame. |
-| Cardiologia / renal | `diuretico` | Indicação, resposta diurética, balanço, eletrólitos e escalonamento. |
-| Respiratório / via aérea / emergência | `anestesia-inducao` | Indução, coindução, via aérea, hemodinâmica e recuperação. |
-| Respiratório / via aérea / emergência | `sedoanalgesia` | Sedação/analgesia por objetivo, bolus/infusão, ventilação e despertar. |
-| Respiratório / via aérea / emergência | `bloqueador-neuromuscular` | Intubação, manutenção, reversão e monitorização do bloqueio. |
-| Toxicologia | `antidoto` | Dose por tóxico/síndrome, repetição, resposta e observação após reversão. |
-| Neurologia / emergência | `anticonvulsivante-agudo` | Carga, repetição, velocidade, nível sérico e transição à manutenção. |
-| Renal / metabólico / emergência | `reposicao-metabolica` | Cálculo, concentração, acesso, velocidade, meta e rechecagem laboratorial. |
-| Renal / metabólico / emergência | `glicemia` | Bolus/infusão, ajuste por glicemia, potássio e transição entre esquemas. |
-| Renal / metabólico / respiratório | `corticoide` | Indicação, duração, equivalência, desmame e efeitos metabólicos. |
-| Gastro / emergência | `antiemetico` | Causa, profilaxia/resgate, repetição, QT e efeitos extrapiramidais. |
-| Dor / paliativos / emergência | `analgesico-antipiretico` | Sintoma, repetição, limite diário, segurança e sinais para reavaliação. |
+| `TEMPLATE-uso-continuo.md` | AD, AP, AN, EH, TD, SV, DQ | por indicação: início, usual, máxima; troca e suspensão |
+| `TEMPLATE-critico.md` | CV, SB | por situação: dose, preparo, velocidade, titulação |
+| `TEMPLATE-antitrombotico.md` | AT | profilaxia e tratamento; dose esquecida e troca |
+| `TEMPLATE-antimicrobiano.md` | AB | por foco, adulto e criança |
+| `TEMPLATE-antidoto-reposicao.md` | NA, ED, EN, SX | por toxina, déficit ou sintoma; quando repetir |
 
-As abas principais (`Dose`, `Ajustes`, `Segurança`, `Sobre`) permanecem estáveis no app;
-cada perfil define subseções mais próximas do uso clínico. As áreas são uma referência, não
-uma regra rígida: `classe_app` continua definindo o filtro farmacológico do app, e a ficha
-única acompanha o papel dominante do fármaco nas condutas.
-
-O front matter declara `tipo_ficha:` (um dos perfis acima) e `guias_relacionados:` (lista de
-guias que citam o fármaco).
+- **Nomes de seção fixos:** usar os do molde (ex.: "Alertas graves", nunca "Alertas" ou "Alertas e interações").
+- **Pílula** (`> [!dose] …`): resumo da dose no topo da seção, com a fonte; só quando há número. Sem dose com
+  fonte, escrever uma linha de texto.
 
 Fármaco de uso duplo (ex.: midazolam — indução aguda e ansiolítico crônico) ganha **uma
 ficha só**, no molde do uso dominante; o uso secundário vira seção extra dentro dela,
@@ -237,26 +219,11 @@ nunca um arquivo novo.
 ```
 .
 ├── README.md                  # este arquivo — índice e convenções
-├── TEMPLATE-psicofarmaco.md
-├── TEMPLATE-dependencia.md
+├── TEMPLATE-uso-continuo.md
+├── TEMPLATE-critico.md
+├── TEMPLATE-antitrombotico.md
 ├── TEMPLATE-antimicrobiano.md
-├── TEMPLATE-anticoagulante.md
-├── TEMPLATE-antiagregante.md
-├── TEMPLATE-trombolitico.md
-├── TEMPLATE-hemostasia.md
-├── TEMPLATE-antiarritmico.md
-├── TEMPLATE-hemodinamico.md
-├── TEMPLATE-diuretico.md
-├── TEMPLATE-anestesia-inducao.md
-├── TEMPLATE-sedoanalgesia.md
-├── TEMPLATE-bloqueador-neuromuscular.md
-├── TEMPLATE-antidoto.md
-├── TEMPLATE-anticonvulsivante-agudo.md
-├── TEMPLATE-reposicao-metabolica.md
-├── TEMPLATE-glicemia.md
-├── TEMPLATE-corticoide.md
-├── TEMPLATE-antiemetico.md
-├── TEMPLATE-analgesico-antipiretico.md
+├── TEMPLATE-antidoto-reposicao.md
 └── <nome-generico>.md     # uma por fármaco
 ```
 

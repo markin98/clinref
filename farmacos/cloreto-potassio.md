@@ -1,5 +1,4 @@
 ---
-tipo_ficha: reposicao-metabolica
 farmaco: Cloreto de potássio (KCl)
 classe: Repositor de potássio
 guias_relacionados: [paciente_critico, plantao]

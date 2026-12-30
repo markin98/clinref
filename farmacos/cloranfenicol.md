@@ -1,10 +1,9 @@
 ---
-tipo_ficha: antimicrobiano
 farmaco: Cloranfenicol
 guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Anfenicol
-marcas: —
+marcas:
 uso: Infecções graves selecionadas quando alternativas mais seguras não são adequadas.
 alertas: Pode causar supressão medular reversível e anemia aplástica idiossincrática, potencialmente fatal (monografia OUH).
 status: revisado
@@ -22,7 +21,7 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] Dose pediátrica deve ser definida por especialista
+- Dose pediátrica deve ser definida por especialista.
 
 - A fonte consultada é uma monografia de adultos e não fornece esquema pediátrico; não extrapolar a dose adulta. A toxicidade neonatal exige atenção especial.
 

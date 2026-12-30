@@ -1,5 +1,4 @@
 ---
-tipo_ficha: antiarritmico
 farmaco: Amiodarona
 classe: Antiarrítmico
 guias_relacionados: [paciente_critico, plantao]
@@ -18,21 +17,28 @@ atualizado: 2026-12-11
 
 ### Parada cardiorrespiratória (FV ou TV sem pulso)
 
-- **300 mg EV ou IO em bolus; 2ª dose de 150 mg** (AHA).
+> [!dose] 300 mg EV ou IO em bolus · 2ª dose 150 mg (AHA)
+
 - RCUK: 300 mg depois do 3º choque e 150 mg depois do 5º, seja a FV refratária ou recorrente.
 - Lidocaína é a alternativa (AHA; RCUK) — ver [Lidocaína](#farmaco-lidocaina).
 - Conduta: [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria).
 
 ### TV com pulso, estável
 
-- **150 mg EV em 10 min**, repetir se a TV voltar; depois 1 mg/min por 6 h (AHA).
+> [!dose] 150 mg EV em 10 min · depois 1 mg/min por 6 h (AHA)
+
+- Repetir o bolus se a TV voltar (AHA).
 - Conduta: [Arritmias e ECG](#tema-arritmias-ecg).
 
 ### TV instável em que a cardioversão falhou
 
-- **300 mg EV em 10–20 min** e nova cardioversão; depois pode seguir 900 mg em 24 h (RCUK).
+> [!dose] 300 mg EV em 10–20 min · nova cardioversão (RCUK)
+
+- Depois pode seguir 900 mg em 24 h (RCUK).
 
 ### FV ou TV instável recorrente — esquema da bula para 24 h (~1.000 mg)
+
+> [!dose] 150 mg em 10 min → 1 mg/min por 6 h → 0,5 mg/min por 18 h (bula)
 
 - **150 mg em 10 min (15 mg/min):** 3 mL em 100 mL de SG 5% (1,5 mg/mL), correr os 100 mL em 10 min (bula).
 - **Depois 360 mg em 6 h (1 mg/min):** 18 mL (900 mg) em 500 mL de SG 5% (1,8 mg/mL), a 33,3 mL/h (bula).

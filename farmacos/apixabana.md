@@ -1,5 +1,4 @@
 ---
-tipo_ficha: anticoagulante
 farmaco: Apixabana
 classe: Anticoagulante oral direto (inibidor do fator Xa)
 guias_relacionados: [paciente_critico, plantao]

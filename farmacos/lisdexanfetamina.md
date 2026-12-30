@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Lisdexanfetamina
 classe_app: TD
 subclasse: Estimulante (pró-fármaco da dextroanfetamina)

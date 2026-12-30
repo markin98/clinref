@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Atomoxetina
 classe_app: TD
 subclasse: Não estimulante (inibidor seletivo da recaptação de noradrenalina)

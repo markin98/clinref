@@ -1,5 +1,4 @@
 ---
-tipo_ficha: trombolitico
 farmaco: Tenecteplase
 classe: Trombolítico
 guias_relacionados: [paciente_critico, plantao]

@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Lamotrigina
 classe_app: EH
 subclasse: Estabilizador

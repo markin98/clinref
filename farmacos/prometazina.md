@@ -1,5 +1,4 @@
 ---
-tipo_ficha: antiemetico
 farmaco: Prometazina
 classe: Anti-histamínico fenotiazínico
 guias_relacionados: [paciente_critico, plantao, psiquiatria]
@@ -7,7 +6,7 @@ via_principal: IM profunda
 inicio_acao: 5 min EV · 20 min IM
 duracao_efeito: 4–6 h (pode durar até 12 h)
 antidoto_ou_reversor: nenhum específico
-classe_app: NA
+classe_app: SX
 subclasse: Anti-histamínico H1 fenotiazínico (sedativo, antiemético, anticolinérgico)
 marcas: Fenergan; genéricos
 uso: Sedação (agitação, junto com haloperidol — ver Agitação); alergia aguda quando a via oral não dá; adjuvante na anafilaxia depois da adrenalina e do controle do quadro agudo; náusea e vômito.

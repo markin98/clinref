@@ -1,5 +1,4 @@
 ---
-tipo_ficha: reposicao-metabolica
 farmaco: Tiamina (vitamina B1)
 classe: Vitamina
 guias_relacionados: [paciente_critico, plantao, psiquiatria]

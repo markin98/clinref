@@ -1,5 +1,4 @@
 ---
-tipo_ficha: hemodinamico
 farmaco: Noradrenalina (norepinefrina)
 classe: Vasopressor
 guias_relacionados: [paciente_critico, plantao]

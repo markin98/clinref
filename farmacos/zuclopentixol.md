@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Zuclopentixol
 classe_app: AP
 subclasse: Típico (tioxanteno)

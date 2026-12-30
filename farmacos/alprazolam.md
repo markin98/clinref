@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Alprazolam
 classe_app: AN
 subclasse: BZD

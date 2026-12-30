@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Imipramina
 classe_app: AD
 subclasse: Tricíclico

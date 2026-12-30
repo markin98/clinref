@@ -1,5 +1,4 @@
 ---
-tipo_ficha: anticoagulante
 farmaco: Dabigatrana
 classe: Anticoagulante oral direto (inibidor da trombina)
 guias_relacionados: [paciente_critico, plantao]

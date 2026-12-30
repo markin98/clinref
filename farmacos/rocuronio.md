@@ -1,5 +1,4 @@
 ---
-tipo_ficha: bloqueador-neuromuscular
 farmaco: Rocurônio
 classe: Bloqueador neuromuscular
 guias_relacionados: [paciente_critico, plantao]

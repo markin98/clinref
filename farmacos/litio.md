@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Lítio
 classe_app: EH
 subclasse: Estabilizador

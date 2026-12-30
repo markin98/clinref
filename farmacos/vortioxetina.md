@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Vortioxetina
 classe_app: AD
 subclasse: Multimodal

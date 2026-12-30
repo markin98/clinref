@@ -1,5 +1,4 @@
 ---
-tipo_ficha: antiemetico
 farmaco: Ondansetrona
 classe: Antiemético antagonista 5-HT3
 guias_relacionados: [paciente_critico, plantao]
@@ -7,7 +6,7 @@ via_principal: EV lenta ou IM
 inicio_acao: —
 duracao_efeito: —
 antidoto_ou_reversor: nenhum
-classe_app: ED
+classe_app: SX
 subclasse: Antiemético antagonista 5-HT3
 marcas: Zofran; genéricos
 uso: Náusea e vômito. Na bula: prevenção na quimioterapia e no pós-operatório; no pronto-socorro, o uso em náusea de outras causas é fora da bula.

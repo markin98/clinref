@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Escetamina (spray nasal)
 classe_app: AD
 subclasse: Antagonista NMDA

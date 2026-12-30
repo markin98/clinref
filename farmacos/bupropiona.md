@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Bupropiona
 classe_app: AD
 subclasse: IRDN
