@@ -35,6 +35,7 @@ Use antes de prescrever, renovar ou escolher um benzodiazepínico (BZD) ou droga
 | [Diazepam](#farmaco-diazepam) | Abstinência alcoólica; ansiedade; base para desmame | Meia-vida longa e metabólitos ativos: **acumula no idoso e no hepatopata** |
 | [Lorazepam](#farmaco-lorazepam) | **Idoso e hepatopatia**; catatonia; estado de mal | Sem metabólito ativo; cautela na insuficiência renal e na encefalopatia |
 | [Clonazepam](#farmaco-clonazepam) | Pânico; epilepsia | Meia-vida longa; contraindicado na hepatopatia importante |
+| [Clobazam](#farmaco-clobazam) | Associado na epilepsia; ansiedade por curto prazo | A bula brasileira contraindica na gestação e lactação |
 | [Alprazolam](#farmaco-alprazolam) | Pânico; ansiedade, por pouco tempo | Curto: dependência física mais rápida e desmame difícil |
 | [Bromazepam](#farmaco-bromazepam) | Ansiedade, por pouco tempo | Fluvoxamina e cimetidina aumentam a exposição |
 | [Midazolam](#farmaco-midazolam) | Sedação para procedimento, intubação, agitação grave | **Depressão respiratória e apneia**: oximetria e material de via aérea |

@@ -3,7 +3,7 @@ titulo: Lombalgia
 area: pal
 ordem: 2
 tags: dor lombar lombociatalgia cetoprofeno diclofenaco sedilax dexa-citoneurin relaxante muscular
-fontes: ms-linha-dor-lombar, anvisa-voltaren-inj, anvisa-sedilax, anvisa-citobe-dexa
+fontes: ms-linha-dor-lombar, anvisa-voltaren-inj, anvisa-sedilax, anvisa-citobe-dexa, bula-sirdalud, bula-dorflex, bula-tylex, bula-ultracet
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -45,8 +45,10 @@ Use diante de dor lombar aguda no plantão: primeiro os sinais de alarme, depois
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Cafeína 30 + carisoprodol 125 + diclofenaco 50 + paracetamol 300 mg (Sedilax) | 1 comprimido; intervalo usual de referência 12 h | Dor com contratura, ≥ 14 anos | **Até 10 dias.** Sonolência; fora em HAS grave, IC, rim ou fígado graves. |
+| [Cafeína 30 + carisoprodol 125 + diclofenaco 50 + paracetamol 300 mg](#farmaco-diclofenaco-carisoprodol-paracetamol-cafeina) (Sedilax) | 1 comprimido; intervalo usual de referência 12 h | Dor com contratura, ≥ 14 anos | **Até 10 dias.** Sonolência; fora em HAS grave, IC, rim ou fígado graves. |
 
+- Outras opções de relaxante: [tizanidina](#farmaco-tizanidina) (espasmo doloroso no adulto; contraindicada com ciprofloxacino ou fluvoxamina) ou [dipirona + orfenadrina + cafeína](#farmaco-dipirona-orfenadrina-cafeina). Um só por vez.
+- Dor que não cede ao analgésico simples: [paracetamol + codeína](#farmaco-paracetamol-codeina) ou [paracetamol + tramadol](#farmaco-paracetamol-tramadol), por poucos dias.
 - AINE oral isolado: doses em [Analgésicos e AINEs](#tema-analgesicos-aine). Não somar com o Sedilax (já tem diclofenaco).
 
 ## Em outras condutas

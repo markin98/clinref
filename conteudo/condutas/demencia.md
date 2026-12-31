@@ -3,7 +3,7 @@ titulo: Declínio cognitivo e demência
 area: neuro
 ordem: 11
 tags: demência Alzheimer vascular corpos de Lewy Parkinson frontotemporal memória esquecimento MEEM MoCA comprometimento cognitivo leve donepezila galantamina rivastigmina memantina
-fontes: abn-demencia-2022, abn-demencia-tratamento-2022, abn-demencia-vascular-2022, abn-demencia-lewy-2022, abn-demencia-frontotemporal-2022, abn-demencia-grave-2022, pcdt-alzheimer-2025, bula-eranz, bula-regressa, bula-exelon, bula-exelon-patch, bula-vie
+fontes: abn-demencia-2022, abn-demencia-tratamento-2022, abn-demencia-vascular-2022, abn-demencia-lewy-2022, abn-demencia-frontotemporal-2022, abn-demencia-grave-2022, pcdt-alzheimer-2025, bula-eranz, bula-regressa, bula-exelon, bula-exelon-patch, cochrane-ginkgo-2009, br-tebonin, bula-vie
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -72,6 +72,8 @@ No SUS, a indicação depende de MEEM, escolaridade e CDR. Não muda o curso da 
 - Reavaliar 3–4 meses após iniciar e depois a cada 6 meses, com MEEM, CDR e efeitos adversos.
 - Antes do anticolinesterásico: **FC e condução**; bradicardia ou bloqueio AV acima de 1º grau contraindicam pela ABN (pelo PCDT, BAV de 2º ou 3º grau).
 - Sem benefício ou mal tolerado: trocar de anticolinesterásico, reduzir ou suspender, sem parada abrupta. Na demência grave, considerar retirar se não houver benefício claro.
+- **[Ginkgo biloba](#farmaco-ginkgo): benefício não comprovado** (resultados inconsistentes na revisão Cochrane, 2009); se o paciente usa, vigiar sangramento com anticoagulante ou antiagregante.
+- [Citicolina](#farmaco-citicolina): não faz parte do tratamento das demências acima.
 
 ### 5. Outras demências — reconhecer e conduzir
 

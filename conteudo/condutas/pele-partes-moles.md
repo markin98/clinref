@@ -3,7 +3,7 @@ titulo: Pele e partes moles
 area: infecto
 ordem: 13
 tags: celulite erisipela impetigo ectima abscesso furúnculo carbúnculo mordedura cão gato humana raiva tétano pé diabético infectado fasciite necrosante MRSA cefalexina amoxicilina clavulanato clindamicina sulfametoxazol trimetoprima doxiciclina cefazolina oxacilina vancomicina
-fontes: idsa-pele-2014, oms-aware-2022, nice-mordedura, iwgdf-idsa-pe-2023, ms-raiva
+fontes: idsa-pele-2014, oms-aware-2022, nice-mordedura, iwgdf-idsa-pe-2023, ms-raiva, fda-cefadroxila, bula-bactroban, br-verutex
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -40,6 +40,7 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 | [Oxacilina](#farmaco-oxacilina) | Adulto: 1–2 g EV 4/4–6/6 h. Criança: {peso:100:mg:0:12000}/dia (bula) | Alternativa EV | Flebite |
 
 - **Cobrir MRSA** se: trauma penetrante, droga injetável, secreção purulenta, MRSA conhecido (colonização ou outra infecção) ou SIRS. VO: clindamicina sozinha, ou [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) / [doxiciclina](#farmaco-doxiciclina) **junto** com o betalactâmico. EV: [vancomicina](#farmaco-vancomicina).
+- [Cefadroxila](#farmaco-cefadroxila): cefalosporina oral de 1–2 tomadas para pele e partes moles (bula), quando a adesão à cefalexina é problema.
 - Elevar o membro; tratar edema e micose interdigital (porta de entrada).
 - Recorrência (3–4 por ano apesar de tratar os fatores): considerar profilaxia com penicilina.
 
@@ -49,7 +50,8 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **Mupirocina 2%** | 1 aplicação 12/12 h | Localizado, não bolhoso | 5 dias |
+| **[Mupirocina 2%](#farmaco-mupirocina)** | 1 aplicação 12/12 h | Localizado, não bolhoso | 5 dias |
+| [Ácido fusídico](#farmaco-acido-fusidico) creme | Ver ficha | Alternativa tópica no quadro localizado (bula) | Uso longo ou repetido gera resistência |
 | **[Cefalexina](#farmaco-cefalexina)** | Adulto: 500 mg VO 8/8 h. Criança: {peso:25:mg:0:625} 12/12 h | Muitas lesões, ectima ou surto | 5 dias (OMS); a IDSA usa 7 |
 | [Clindamicina](#farmaco-clindamicina) | Adulto: 300–450 mg VO 6/6 h. Criança: {peso:8-20:mg:0:1800}/dia em 3–4 doses (bula) | Alergia ou MRSA | 7 dias |
 | [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) | Adulto: 800/160 mg VO 12/12 h. Criança: trimetoprima {peso:8:mg:0:320}/dia, 12/12 h | Alergia ou MRSA | 7 dias |

@@ -48,10 +48,13 @@ Já avisado no próprio texto, é forma ou é conteúdo novo.
 
 ### Conteúdo novo
 
+- [ ] **Divergências achadas ao linkar fichas:** praziquantel na himenolepíase (25 × 15–25 mg/kg); descongestionante nasal (rinite 5 dias × bula da oximetazolina 3); aciclovir na varicela (guia do MS com máximo de 800 mg/dia, provável erro).
+- [ ] **Fontes fracas da leva de 31/12:** dose na pericoronarite (página arquivada do NHS); hiperêmese só com protocolos de hospital universitário; pentoxifilina na DAP só pela bula; várias bulas por cópia de terceiros.
+- [ ] **Conferir na fonte:** Lei 15.516/2026 (comunicação à polícia na violência sexual), RDC 1.046/2026 (receita eletrônica) e os artigos de lei lidos só em resumo.
+- [ ] **Condutas que ainda não existem:** epilepsia ambulatorial, doença inflamatória intestinal, alopecia, catarata, aftas, trabalho de parto prematuro.
 - [ ] C-SSRS: só com autorização escrita da Columbia; PANSS fora (comercial).
 - [ ] Hepatite C: retratamento e sachê infantil; hanseníase: clofazimina no eritema nodoso da criança.
 - [ ] Choque elétrico, torção testicular e priapismo apoiados só no MSD; diretrizes de abdome (WSES) lidas em trechos.
-- [ ] Fichas sem conduta que as use (cerca de 100).
 
 ### App e arrumação
 

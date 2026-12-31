@@ -3,7 +3,7 @@ titulo: Osteoartrite
 area: reumato
 ordem: 5
 tags: artrose joelho quadril mão dor crônica exercício paracetamol AINE
-fontes: pcdt-dor-cronica-2024, sbr-oa-joelho-2025
+fontes: pcdt-dor-cronica-2024, sbr-oa-joelho-2025, bula-arcoxia
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -39,6 +39,8 @@ Use diante de dor articular mecânica crônica de joelho, quadril ou mão, ou de
 | [Dipirona](#farmaco-dipirona) | 500 mg–1 g, até 4×/dia | 1ª linha alternativa | |
 | [Ibuprofeno](#farmaco-ibuprofeno) | 400 mg 6/6–8/8 h | Sem alívio: trocar ou associar | Curto; > 5 dias com história digestiva: omeprazol |
 | [Naproxeno](#farmaco-naproxeno) | 250–500 mg 12/12 h | Risco cardiovascular | Menor dose e tempo |
+| [Meloxicam](#farmaco-meloxicam) | Ver ficha | AINE em tomada única diária | Mesmos riscos de AINE |
+| [Etoricoxibe](#farmaco-etoricoxibe) | Ver ficha | Risco digestivo | **Fora na IC, cardiopatia isquêmica e doença arterial ou cerebrovascular** |
 
 - Em uso de AAS em dose baixa: ficar no paracetamol ou dipirona, **evitar AINE**.
 - AINE tópico é opção na dor musculoesquelética.

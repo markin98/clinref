@@ -3,7 +3,7 @@ titulo: Lúpus e nefrite lúpica
 area: reumato
 ordem: 2
 tags: LES lupus eritematoso sistêmico FAN anti-DNA complemento nefrite proteinúria hidroxicloroquina ciclofosfamida micofenolato belimumabe asa de borboleta
-fontes: pcdt-lupus-2022, sbr-nefrite-lupica-2024
+fontes: pcdt-lupus-2022, sbr-nefrite-lupica-2024, br-omcilon-orabase
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -69,11 +69,12 @@ Use diante de suspeita de lúpus (pele, articulação, serosa, sangue, rim ou si
 | Situação | O que fazer |
 |---|---|
 | Pele localizada | Fotoproteção, corticoide tópico, hidroxicloroquina |
+| Úlcera na boca | [Triancinolona em orabase](#farmaco-triancinolona-orabase); afastar infecção (contraindica); sem reparo em 7 dias, investigar |
 | Pele refratária | [Metotrexato](#farmaco-metotrexato) 10–25 mg/semana ou [azatioprina](#farmaco-azatioprina); [talidomida](#farmaco-talidomida) só sem chance de gravidez |
 | Artrite | AINE (sem nefrite), antimalárico ou corticoide; refratária: metotrexato |
 | Pleurite e pericardite | AINE; se não responde, corticoide em dose moderada e azatioprina |
 | Miocardite | Corticoide em dose alta ou pulso; azatioprina ou [ciclofosfamida](#farmaco-ciclofosfamida) |
-| Hemólise ou plaquetopenia | Corticoide; refratária: azatioprina, ciclosporina ou danazol |
+| Hemólise ou plaquetopenia | Corticoide; refratária: azatioprina, [ciclosporina](#farmaco-ciclosporina) ou danazol |
 | Neurológico grave | Corticoide imunossupressor; sem resposta: ciclofosfamida |
 | Não consegue baixar a prednisona a 7,5 mg | Somar azatioprina ou metotrexato |
 

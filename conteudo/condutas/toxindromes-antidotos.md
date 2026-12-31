@@ -83,7 +83,7 @@ Use diante de suspeita de intoxicação ou rebaixamento sem causa clara. **Metad
 | [Insulina regular](#farmaco-insulina-regular) em alta dose | {peso:1:U:0} em bolus + {peso:1:U/h:0}; titular até {peso:10:U/h:0} — sem máx. definido; titular pela resposta | Choque, sobretudo com disfunção do VE | Glicose junto; vigiar glicemia e potássio; efeito em 30–60 min. |
 
 - Primeira linha no choque: volume com cautela, cálcio, **noradrenalina ou adrenalina** e insulina. Atropina se bradicardia.
-- Glucagon no betabloqueador: só depois de discutir com o toxicologista.
+- [Glucagon](#farmaco-glucagon) no betabloqueador: só depois de discutir com o toxicologista.
 - Refratário: emulsão lipídica, marca-passo, ECMO. Atenolol e sotalol saem na diálise.
 - Tricíclico: convulsão → benzodiazepínico; **evitar fenitoína e antiarrítmicos IA e IC**.
 

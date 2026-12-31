@@ -3,7 +3,7 @@ titulo: Dermatites e eczema
 area: derm
 ordem: 1
 tags: dermatite atópica eczema de contato coceira pomada corticoide tópico hidratante assadura
-fontes: pcdt-dermatite-atopica-2025, br-psorex, br-desonida, br-verutex-b, br-betagenta, br-nistatina-zinco, br-bepantriz
+fontes: pcdt-dermatite-atopica-2025, br-psorex, br-desonida, br-verutex-b, br-betagenta, br-nistatina-zinco, br-bepantriz, br-betacortazol
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -50,6 +50,9 @@ Use diante de eczema (pele seca, vermelha e que coça), sobretudo a dermatite at
 | [Ácido fusídico + betametasona](#farmaco-acido-fusidico-betametasona) | 2–3×/dia, até 2 semanas | Eczema com infecção bacteriana |
 | [Betametasona + gentamicina](#farmaco-betametasona-gentamicina) | 12/12 h | A partir de 2 anos; infecção por germe sensível |
 | [Nistatina + óxido de zinco](#farmaco-oxido-zinco) | A cada troca de fralda | Assadura com Candida |
+| [Cetoconazol + betametasona + neomicina](#farmaco-cetoconazol-betametasona-neomicina) | Ver ficha; máx. 2 semanas | Só com inflamação, bactéria e fungo juntos; a neomicina sensibiliza |
+
+- Assadura sem infecção e fissuras: [dexpantenol](#farmaco-dexpantenol) como barreira.
 
 - Herpes sobre eczema não se trata com corticoide: ver [aciclovir](#farmaco-aciclovir).
 
@@ -58,7 +61,7 @@ Use diante de eczema (pele seca, vermelha e que coça), sobretudo a dermatite at
 > [!resumo] Proativo 2×/semana · grave ou refratária: especialista
 
 - Áreas que recidivam: [tacrolimo](#farmaco-tacrolimo) ou corticoide 2 vezes por semana (pcdt-dermatite-atopica-2025).
-- Moderada a grave sem resposta ao tópico: fototerapia ou sistêmico (ciclosporina, metotrexato, dupilumabe, upadacitinibe) com especialista, pelos critérios do PCDT (pcdt-dermatite-atopica-2025).
+- Moderada a grave sem resposta ao tópico: fototerapia ou sistêmico ([ciclosporina](#farmaco-ciclosporina), metotrexato, dupilumabe, upadacitinibe) com especialista, pelos critérios do PCDT (pcdt-dermatite-atopica-2025).
 
 ## Em outras condutas
 

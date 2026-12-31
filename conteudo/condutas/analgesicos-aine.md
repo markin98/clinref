@@ -3,7 +3,7 @@ titulo: Analgésicos e AINEs
 area: pal
 ordem: 1
 tags: dor analgesia anti-inflamatório dipirona paracetamol tramadol morfina cetoprofeno diclofenaco tenoxicam ibuprofeno nimesulida celecoxibe codeína
-fontes: ms-cp-2023, anvisa-voltaren-cp, anvisa-voltaren-inj, anvisa-tylex, anvisa-tilatil, anvisa-buscopan-composto-inj
+fontes: ms-cp-2023, anvisa-voltaren-cp, anvisa-voltaren-inj, anvisa-tylex, anvisa-tilatil, anvisa-buscopan-composto-inj, bula-arcoxia, bula-ultracet, bula-tylex, bula-dorflex, bula-torsilax
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -52,7 +52,12 @@ Use diante de dor aguda no plantão, para escolher analgésico e anti-inflamató
 | [Nimesulida](#farmaco-nimesulida) | 100 mg 12/12 h | Segunda linha | **No máximo 15 dias**; fora na hepatopatia e em < 12 anos. |
 | [Celecoxibe](#farmaco-celecoxibe) | 400 mg (+200 mg no dia 1 se preciso), depois 200 mg 12/12 h | Risco digestivo | Mantém o risco cardiovascular. |
 | Tenoxicam 20 mg comprimido (Tilatil) | 20 mg 1×/dia | Alternativa, ≥ 18 anos | Inteiro, com a refeição. |
-| Codeína 30 mg + paracetamol 500 mg (Tylex) | 1 comprimido a cada 4 h; dor intensa: 2 a cada 6 h (máx. 8/dia) | Dor moderada a intensa | Somar o paracetamol das outras apresentações; constipação. |
+| [Meloxicam](#farmaco-meloxicam) | Ver ficha | Dor e inflamação de osteoartrite ou artrite reumatoide, 1×/dia | Ver passo 1. |
+| [Etoricoxibe](#farmaco-etoricoxibe) | Ver ficha | Risco digestivo, tomada única | **Contraindicado na IC, cardiopatia isquêmica e doença arterial ou cerebrovascular.** |
+| [Paracetamol + tramadol](#farmaco-paracetamol-tramadol) | Ver ficha | Dor moderada a intensa | Convulsão e serotonina; somar o paracetamol do dia. |
+| [Codeína 30 mg + paracetamol 500 mg](#farmaco-paracetamol-codeina) (Tylex) | 1 comprimido a cada 4 h; dor intensa: 2 a cada 6 h (máx. 8/dia) | Dor moderada a intensa | Somar o paracetamol das outras apresentações; constipação. |
+
+- **Contratura muscular:** há associações com relaxante — [dipirona + orfenadrina + cafeína](#farmaco-dipirona-orfenadrina-cafeina) ou [diclofenaco + carisoprodol + paracetamol + cafeína](#farmaco-diclofenaco-carisoprodol-paracetamol-cafeina); evitar no idoso.
 
 ## Em outras condutas
 

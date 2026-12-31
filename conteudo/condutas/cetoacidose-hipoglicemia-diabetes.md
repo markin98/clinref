@@ -20,7 +20,7 @@ Use diante de glicemia capilar alterada: hipoglicemia, cetoacidose (CAD), estado
 |---|---|---|---|
 | Glicose oral | **15–30 g** | Acordado e com via oral ou enteral | Glicemia a cada 15 min; repetir até > 100 mg/dL (SBD) |
 | [Glicose 50%](#farmaco-glicose-50) | **20–50 mL (10–25 g) EV lento** | Alteração de consciência ou sem via oral | Reavaliar em 15 min. A SBD aceita até 30 g. Etilista ou desnutrido: [tiamina](#farmaco-tiamina) antes |
-| Glucagon | **1 mg IM ou SC** | Rebaixado e sem acesso venoso | Puncionar acesso em seguida (SBD) |
+| [Glucagon](#farmaco-glucagon) | **1 mg IM ou SC** | Rebaixado e sem acesso venoso | Puncionar acesso em seguida (SBD) |
 
 - Depois da correção, procurar a causa (insulina, sulfonilureia, jejum, rim) e rever a prescrição.
 - Após excesso de insulina a hipoglicemia **pode voltar**: manter carboidrato e observar ([ficha](#farmaco-insulina-regular)).

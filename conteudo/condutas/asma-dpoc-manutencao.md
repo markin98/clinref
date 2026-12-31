@@ -3,7 +3,7 @@ titulo: Asma e DPOC — manutenção
 area: resp
 ordem: 5
 tags: asma DPOC bombinha inalador GINA GOLD PCDT AIR MART formoterol budesonida beclometasona salmeterol fluticasona tiotrópio olodaterol umeclidínio vilanterol LAMA LABA montelucaste roflumilaste azitromicina espirometria plano de ação vacina oxigênio reabilitação
-fontes: pcdt-asma-2026, pcdt-dpoc-2025, gina-2026, gold-2027, sbpt-asma-2020, bula-busonid-caps, bula-alenia, bula-clenil-hfa, bula-seretide-diskus, bula-singulair, bula-aerolin-spray, cima-spiriva-respimat, cima-spiolto, cima-anoro, cima-trelegy, cima-daxas
+fontes: pcdt-asma-2026, pcdt-dpoc-2025, gina-2026, gold-2027, sbpt-asma-2020, bula-busonid-caps, bula-alenia, bula-clenil-hfa, bula-seretide-diskus, bula-singulair, bula-aerolin-spray, cima-spiriva-respimat, cima-spiolto, cima-anoro, cima-trelegy, cima-daxas, bula-fostair, bula-relvar, bula-fenoterol-teuto, bula-duovent-n
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -60,6 +60,7 @@ Nas últimas 4 semanas: sintoma de dia mais de 2×/semana · despertar noturno �
 
 - Passou do máximo diário: procurar atendimento.
 - ICS-formoterol de resgate **não** se usa com manutenção de outro LABA (como salmeterol).
+- Alternativa de ICS-formoterol no adulto (≥ 18 anos), também em manutenção e alívio: [formoterol + beclometasona](#farmaco-formoterol-beclometasona).
 - Degrau 5: asma sem controle com dose média → especialista em asma grave.
 
 ### 4. Asma ≥ 12 anos — alternativa e adicionais
@@ -81,7 +82,9 @@ Use se a trilha preferida não for viável, ou se estável, aderente e sem exace
 | **[Beclometasona](#farmaco-beclometasona)** | 200 mcg 12/12 h (spray) | Degrau 2 | Lavar a boca |
 | **[Budesonida](#farmaco-budesonida)** | 200–400 mcg 12/12 h (cápsula) | Degrau 2; dose maior se preciso | Lavar a boca |
 | [Salmeterol + fluticasona](#farmaco-salmeterol-fluticasona) | Pó 50/100, 50/250 ou 50/500: 1 inalação 12/12 h | Degraus 3–4 | Não é resgate |
+| [Vilanterol + fluticasona](#farmaco-vilanterol-fluticasona) | Ver ficha (1×/dia) | Degraus 3–4, quando a tomada única ajuda a adesão | Não é resgate |
 | [Salbutamol](#farmaco-salbutamol) | Spray 100–200 mcg se precisar, até 4×/dia | Resgate desta trilha | Uso crescente = descontrole |
+| [Fenoterol](#farmaco-fenoterol) | Ver ficha | Alternativa ao salbutamol no resgate | Taquicardia e hipocalemia em dose alta |
 | [Montelucaste](#farmaco-montelucaste) | 10 mg à noite | Opção menor ou adicional; rinite junto | Menos eficaz que corticoide; **efeitos neuropsiquiátricos** |
 | [Tiotrópio](#farmaco-tiotropio) | Respimat 2 jatos de 2,5 mcg 1×/dia | Adicional na asma grave | Nunca sem corticoide; **não incorporado ao SUS para asma** |
 
@@ -170,6 +173,9 @@ Alívio sempre com [salbutamol](#farmaco-salbutamol) se necessário.
 | Todos | Broncodilatador de curta ação para alívio |
 
 **LABA + corticoide sem LAMA não é recomendado.** Corticoide inalatório sozinho também não.
+
+- Alívio também com [fenoterol](#farmaco-fenoterol) ou [ipratrópio + fenoterol](#farmaco-ipratropio-fenoterol).
+- [Vilanterol + fluticasona](#farmaco-vilanterol-fluticasona) e [formoterol + beclometasona](#farmaco-formoterol-beclometasona) têm DPOC em bula, mas são LABA + corticoide: só com asma junto ou em quem já usa e está bem (passo 10).
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|

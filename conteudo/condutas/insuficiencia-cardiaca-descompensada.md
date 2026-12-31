@@ -3,7 +3,7 @@ titulo: Insuficiência cardíaca descompensada — perfis
 area: cardio
 ordem: 6
 tags: IC ICC ICD edema agudo de pulmão EAP congestão perfil hemodinâmico Stevenson quente úmido frio seco furosemida diurético acetazolamida hidroclorotiazida dobutamina nitroglicerina inotrópico VNI
-fontes: dbic-2026, nice-cg187, cochrane-vni-eap, ksshf-ic-aguda-2023, fda-furosemida, fda-nitroglicerina, fda-nitroprussiato, fda-dobutamina, fda-acetazolamida, fda-hidroclorotiazida
+fontes: dbic-2026, nice-cg187, cochrane-vni-eap, ksshf-ic-aguda-2023, fda-furosemida, fda-nitroglicerina, fda-nitroprussiato, fda-dobutamina, fda-acetazolamida, fda-hidroclorotiazida, bula-vastarel
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -113,7 +113,15 @@ Metas iniciais: menos dispneia, estabilidade hemodinâmica e **diurese ≥ {peso
 - Hemodinamicamente estável: **manter** a terapia da IC. Rever se disfunção renal grave ou hipercalemia.
 - **Betabloqueador: manter**, salvo FC < 50, bloqueio AV de 2º ou 3º grau ou choque.
 - Começar o que falta (inclusive iSGLT2) só depois de estabilizar: sem droga EV vasoativa e já euvolêmico ou com diurético em dose estável.
-- IC com fração de ejeção reduzida e deficiência de ferro: ferro EV (carboximaltose ou derisomaltose) antes da alta.
+- IC com fração de ejeção reduzida e deficiência de ferro: ferro EV ([carboximaltose](#farmaco-ferro-carboximaltose) ou derisomaltose) antes da alta.
+
+Acréscimos na IC com fração de ejeção reduzida já estabilizada (DBIC 2026):
+
+| Situação | O que fazer |
+|---|---|
+| Ritmo sinusal, FC ≥ 70 e sintomas apesar da terapia otimizada com betabloqueador na dose máxima tolerada, FEVE < 35% | [Ivabradina](#farmaco-ivabradina); não serve na fibrilação atrial |
+| Não tolera IECA, BRA ou INRA (inclusive por rim ou potássio) | Hidralazina + [dinitrato de isossorbida](#farmaco-isossorbida) |
+| Angina que persiste apesar de betabloqueador e/ou ivabradina | [Trimetazidina](#farmaco-trimetazidina) (recomendação fraca); **não** com Parkinson ou ClCr < 30 |
 
 ### 8. Alta e retorno
 

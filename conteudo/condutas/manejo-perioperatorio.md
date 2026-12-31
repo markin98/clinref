@@ -40,8 +40,8 @@ Use na avaliação pré-operatória de **cirurgia não cardíaca**: o que pedir 
 | [AAS](#farmaco-acido-acetilsalicilico), prevenção **primária** | Suspender 7 dias |
 | AAS, prevenção **secundária** | **Manter** 100 mg/dia; suspender 7 dias só em neurocirurgia, ressecção transuretral de próstata ou sangramento proibitivo |
 | [Clopidogrel](#farmaco-clopidogrel) | 5 dias (em monoterapia, pode manter se o sangramento for de baixo risco) |
-| Ticagrelor | 5 dias |
-| Prasugrel | 7 dias |
+| [Ticagrelor](#farmaco-ticagrelor) | 5 dias |
+| [Prasugrel](#farmaco-prasugrel) | 7 dias |
 
 - Em dupla antiagregação: manter o AAS e suspender o inibidor de P2Y12 nos prazos acima; **não fazer ponte com heparina de baixo peso**.
 

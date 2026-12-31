@@ -3,7 +3,7 @@ titulo: Vertigem aguda
 area: neuro
 ordem: 10
 tags: vertigem tontura VPPB HINTS Dix-Hallpike Epley neurite vestibular dimenidrinato meclizina Menière
-fontes: edlow-titrate-2018, grace-3, nice-neuro, aao-vppb-2017, cochrane-epley-2014, vppb-manejo-2019, cochrane-neurite-2011, neurite-manejo-2023, aao-meniere-2020, bemed-2016, cima-dimenidrinato, fda-dimenidrinato, fda-meclizina, cima-betaistina, cima-domperidona, cosmed-dramin-dl
+fontes: edlow-titrate-2018, grace-3, nice-neuro, aao-vppb-2017, cochrane-epley-2014, vppb-manejo-2019, cochrane-neurite-2011, neurite-manejo-2023, aao-meniere-2020, bemed-2016, cima-dimenidrinato, fda-dimenidrinato, fda-meclizina, cima-betaistina, cima-domperidona, cosmed-dramin-dl, bula-vertix, cima-flurpax, bula-stugeron
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -73,9 +73,10 @@ Para sintomas intensos (neurite, Menière em crise), pelo menor tempo possível:
 |---|---|---|---|
 | Dimenidrinato VO | 50–100 mg a cada 4–6 h, máximo 400 mg/dia | Crise, tolera via oral | Sedação, retenção urinária, glaucoma; cautela no idoso |
 | Dimenidrinato EV | 30 mg em 10 mL de SF 0,9%, em ≥ 2 min, a cada 4–6 h (bula BR; a ampola americana de 50 mg/mL usa 50 mg) | Não tolera via oral | Mesmos; conferir se a ampola do serviço é de uso EV |
-| Meclizina VO | 25–100 mg/dia, divididos | Alternativa oral | Sonolência, quedas, glaucoma, próstata |
+| [Meclizina](#farmaco-meclizina) VO | 25–100 mg/dia, divididos | Alternativa oral | Sonolência, quedas, glaucoma, próstata |
 | [Ondansetrona](#farmaco-ondansetrona) | Ver ficha | Vômitos (uso fora da bula) | QT |
-| Domperidona VO | 10 mg até 3×/dia, máximo 30 mg/dia, até 1 semana | Vômitos | **Contraindicada com QT longo, cardiopatia, distúrbio eletrolítico** ou fármacos que alongam o QT |
+| [Flunarizina](#farmaco-flunarizina) ou [cinarizina](#farmaco-cinarizina) VO | Ver ficha | Vertigem vestibular persistente, curso limitado (bula) | Sonolência, depressão, parkinsonismo; evitar no idoso |
+| [Domperidona](#farmaco-domperidona) VO | 10 mg até 3×/dia, máximo 30 mg/dia, até 1 semana | Vômitos | **Contraindicada com QT longo, cardiopatia, distúrbio eletrolítico** ou fármacos que alongam o QT |
 
 - **Neurite vestibular:** corticoide em curso curto pode ser considerado (GRACE-3); a evidência de benefício nos sintomas é fraca (Cochrane). Reabilitação vestibular e voltar a se mover cedo.
 - Alta: com diagnóstico periférico, andando sem apoio. Voltar se surgir déficit, fala enrolada, visão dupla, cefaleia forte, surdez ou incapacidade de andar.
@@ -83,7 +84,7 @@ Para sintomas intensos (neurite, Menière em crise), pelo menor tempo possível:
 #### Menière
 
 - Encaminhar ao otorrino (audiometria).
-- Betaistina 8–16 mg 3×/dia (24–48 mg/dia) na manutenção; o ensaio BEMED não mostrou redução de crises em relação ao placebo. Contraindicada no feocromocitoma.
+- [Betaistina](#farmaco-betaistina) 8–16 mg 3×/dia (24–48 mg/dia) na manutenção; o ensaio BEMED não mostrou redução de crises em relação ao placebo. Contraindicada no feocromocitoma.
 
 ## Definição
 

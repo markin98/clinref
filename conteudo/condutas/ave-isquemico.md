@@ -3,7 +3,7 @@ titulo: AVE isquêmico — reconhecimento e reperfusão
 area: neuro
 ordem: 1
 tags: AVC acidente vascular encefálico cerebral déficit focal trombólise trombolítico alteplase rt-PA tenecteplase TNK trombectomia oclusão de grande vaso janela porta-agulha hipertensão permissiva pressão arterial
-fontes: nice-avc, eso-trombolise-2021, eso-tenecteplase-2023, aemps-actilyse, eso-pa-2021, eso-pa-2025, eso-trombectomia-2019, eso-esmint-ponte-2022, eso-basilar-2024, aha-ave-2026-resumo, coverdell-porta-agulha-2018, murphy-avc-2020
+fontes: nice-avc, eso-trombolise-2021, eso-tenecteplase-2023, aemps-actilyse, eso-pa-2021, eso-pa-2025, eso-trombectomia-2019, eso-esmint-ponte-2022, eso-basilar-2024, aha-ave-2026-resumo, coverdell-porta-agulha-2018, murphy-avc-2020, ictus-citicolina-2012
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -102,6 +102,7 @@ Da bula europeia da alteplase. Ficha: [alteplase](#farmaco-alteplase) · [tenect
 
 - Infarto extenso ou NIHSS baixo com oclusão: discutir com o centro; há casos com benefício.
 - Passou de 4,5 h: encerra a trombólise habitual, **não** a reperfusão.
+- **Neuroprotetor não é rotina:** a [citicolina](#farmaco-citicolina) não mostrou benefício no AVE isquêmico moderado a grave (ICTUS, 2012).
 
 ## Definição
 

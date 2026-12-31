@@ -3,7 +3,7 @@ titulo: Otite, sinusite, conjuntivite e herpes
 area: infecto
 ordem: 11
 tags: ORL otite média otite externa sinusite rinossinusite conjuntivite colírio herpes zoster cobreiro herpes simples labial aciclovir valaciclovir amoxicilina clavulanato claritromicina doxiciclina ciprofloxacino ofloxacino tobramicina
-fontes: nice-otite-media, fda-amoxicilina, fda-amoxicilina-clavulanato, aao-hns-otite-externa, fda-cipro-hc, fda-ofloxacino-otico, nice-sinusite, aao-hns-sinusite, azari-conjuntivite-2013, fda-tobramicina-oftalmica, fda-tobradex, fda-aciclovir-oral, fda-valaciclovir
+fontes: nice-otite-media, fda-amoxicilina, fda-amoxicilina-clavulanato, aao-hns-otite-externa, fda-cipro-hc, fda-ofloxacino-otico, nice-sinusite, aao-hns-sinusite, azari-conjuntivite-2013, fda-tobramicina-oftalmica, fda-tobradex, fda-aciclovir-oral, fda-valaciclovir, bula-ciloxan-oto, bula-oflox, bula-tobrex
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -31,6 +31,7 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 |---|---|---|---|
 | **[Ciprofloxacino](#farmaco-ciprofloxacino) + hidrocortisona** (gotas) | 3 gotas 12/12 h por 7 dias | Tímpano íntegro | **Não usar com perfuração** (ou suspeita), tubo de ventilação ou infecção viral |
 | **Ofloxacino 0,3%** (gotas) | 10 gotas 1×/dia por 7 dias | **Perfuração ou suspeita** (preparação não ototóxica) | Ficar deitado 5 min com o ouvido para cima |
+| [Ciprofloxacino otológico](#farmaco-ciprofloxacino-otologico) (gotas) | Ver ficha | Quando se quer quinolona sem corticoide | A partir de 1 ano |
 
 ## Sinusite
 
@@ -67,9 +68,10 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Tobramicina 0,3%** colírio (ou outro de amplo espectro) | 1–2 gotas a cada 4–6 h por 5–7 dias | Bacteriana | — |
+| **[Tobramicina 0,3%](#farmaco-tobramicina)** colírio (ou outro de amplo espectro) | 1–2 gotas a cada 4–6 h por 5–7 dias | Bacteriana | — |
+| [Ofloxacino colírio](#farmaco-ofloxacino-oftalmico) | Ver ficha | Alternativa na bacteriana | Segurança não determinada abaixo de 1 ano |
 
-**Não prescrever colírio com corticoide** (ex.: tobramicina + dexametasona) sem exame oftalmológico: piora infecção viral e é contraindicado no herpes da córnea.
+**Não prescrever colírio com corticoide** (ex.: [tobramicina + dexametasona](#farmaco-tobramicina-dexametasona)) sem exame oftalmológico: piora infecção viral e é contraindicado no herpes da córnea.
 
 ## Herpes-zóster
 
@@ -80,13 +82,13 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Aciclovir](#farmaco-aciclovir)** | **800 mg VO 5×/dia** (a cada 4 h acordado) por 7–10 dias | Zóster | ClCr 10–25: 800 mg 8/8 h; < 10: 12/12 h |
-| Valaciclovir | 1 g VO 8/8 h por 7 dias | Zóster; menos tomadas | ClCr 30–49: 1 g 12/12 h; 10–29: 1 g/dia; < 10: 500 mg/dia |
+| [Valaciclovir](#farmaco-valaciclovir) | 1 g VO 8/8 h por 7 dias | Zóster; menos tomadas | ClCr 30–49: 1 g 12/12 h; 10–29: 1 g/dia; < 10: 500 mg/dia |
 
 ## Herpes simples
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Valaciclovir | 2 g VO 12/12 h por 1 dia | Labial, no primeiro sinal (formigamento) | Reduzir na insuficiência renal (bula) |
+| [Valaciclovir](#farmaco-valaciclovir) | 2 g VO 12/12 h por 1 dia | Labial, no primeiro sinal (formigamento) | Reduzir na insuficiência renal (bula) |
 
 Herpes genital: ver [IST](#tema-ist).
 

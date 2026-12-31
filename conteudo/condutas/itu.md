@@ -3,7 +3,7 @@ titulo: Infecção do trato urinário
 area: infecto
 ordem: 3
 tags: ITU cistite pielonefrite disúria polaciúria Giordano bacteriúria assintomática gestante homem fosfomicina nitrofurantoína cefuroxima amoxicilina clavulanato cefalexina ciprofloxacino levofloxacino ceftriaxona fenazopiridina profilaxia recorrente urocultura sonda
-fontes: anvisa-macrodantina, sbi-itu-2020, idsa-itu-complicada-2025, nice-itu-baixa, nice-pielonefrite, nice-itu-recorrente, idsa-bacteriuria-2019, fda-levofloxacino, flores-mireles-itu-2015
+fontes: anvisa-macrodantina, sbi-itu-2020, idsa-itu-complicada-2025, nice-itu-baixa, nice-pielonefrite, nice-itu-recorrente, idsa-bacteriuria-2019, fda-levofloxacino, flores-mireles-itu-2015, br-cefuroxima-abl, fda-cefadroxila, bula-norxacin
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -36,11 +36,12 @@ Use diante de sintoma urinário, febre de foco urinário ou urocultura positiva 
 |---|---|---|---|
 | **Fosfomicina trometamol** | 3 g VO, dose única | 1ª escolha | Não serve para pielonefrite |
 | **Nitrofurantoína** | 100 mg VO 6/6 h por 5 dias | 1ª escolha | Não serve para pielonefrite. Bula brasileira: contraindicada com ClCr < 60; o NICE evita só abaixo de 45 |
-| Cefuroxima | 250 mg VO 12/12 h por 7 dias | 2ª linha | Betalactâmico falha mais |
+| [Cefuroxima](#farmaco-cefuroxima) | 250 mg VO 12/12 h por 7 dias | 2ª linha | Betalactâmico falha mais |
+| [Cefadroxila](#farmaco-cefadroxila) | Ver ficha | 2ª linha (indicação de bula) | Idem |
 | [Amoxicilina](#farmaco-amoxicilina) + clavulanato | 500/125 mg VO 8/8 h ou 875/125 mg 12/12 h por 7 dias | 2ª linha | Idem |
-| Fenazopiridina | 200 mg VO 8/8 h por até 48 h | Disúria intensa | Só alivia o sintoma |
+| [Fenazopiridina](#farmaco-fenazopiridina) | 200 mg VO 8/8 h por até 48 h | Disúria intensa | Só alivia o sintoma |
 
-- **Não usar quinolona** (norfloxacino, [ciprofloxacino](#farmaco-ciprofloxacino), levofloxacino) na cistite, salvo sem outra opção.
+- **Não usar quinolona** ([norfloxacino](#farmaco-norfloxacino), [ciprofloxacino](#farmaco-ciprofloxacino), levofloxacino) na cistite, salvo sem outra opção.
 - **SMX-TMP e [ampicilina](#farmaco-ampicilina):** resistência alta da *E. coli* no Brasil; não usar empírico.
 - **Reavaliar** se piorar ou não melhorar em 48 h: outro diagnóstico, pielonefrite, resistência (urocultura).
 - Melhorou: não repetir urocultura.

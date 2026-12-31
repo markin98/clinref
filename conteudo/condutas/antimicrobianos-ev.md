@@ -3,7 +3,7 @@ titulo: Antimicrobianos EV — doses gerais
 area: infecto
 ordem: 1
 tags: antibiótico ATB antimicrobiano endovenoso meropenem vancomicina piperacilina tazobactam polimixina cefepime cefepima ampicilina ceftriaxona ciprofloxacino levofloxacino amoxicilina clavulanato ajuste renal ataque sepse
-fontes: cima-meropenem, fda-meropenem, fda-piptazo, fda-cefepima-2025, fda-ceftriaxona, cima-ampicilina, cima-amoxiclav-ev, fda-vancomicina, vancomicina-2020, polimixinas-2019, fda-ciprofloxacino, fda-levofloxacino, idsa-itu-complicada-2025
+fontes: cima-meropenem, fda-meropenem, fda-piptazo, fda-cefepima-2025, fda-ceftriaxona, cima-ampicilina, cima-amoxiclav-ev, fda-vancomicina, vancomicina-2020, polimixinas-2019, fda-ciprofloxacino, fda-levofloxacino, idsa-itu-complicada-2025, br-amicacina-blau, br-cefuroxima-abl
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -24,6 +24,7 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 | Cefepima | 1–2 g EV 8/8 ou 12/12 h | *Pseudomonas*: 2 g 8/8 h. [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral) | ClCr ≤ 50 |
 | Piperacilina + tazobactam | 4,5 g EV 8/8 h | Pneumonia hospitalar ou grave: 4,5 g 6/6 h | ClCr ≤ 40 |
 | Meropenem | 1 g EV 8/8 h | Meningite ou germe menos sensível: 2 g 8/8 h | ClCr ≤ 50 |
+| [Cefuroxima](#farmaco-cefuroxima) | Ver ficha | Respiratória, urinária, pele e osso por germe suscetível; profilaxia cirúrgica | Sim (ficha) |
 
 ### Outros
 
@@ -33,6 +34,7 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 | Polimixina B | Ataque {peso:20000-25000:U:0}; depois {peso:12500-15000:U:0} 12/12 h — sem máx. definido na fonte | Gram-negativo multirresistente | **Não ajustar** |
 | [Ciprofloxacino](#farmaco-ciprofloxacino) | 400 mg EV 12/12 h | Pneumonia hospitalar: 8/8 h | ClCr < 30 |
 | Levofloxacino | 750 mg EV 1×/dia | — | ClCr < 50 |
+| [Amicacina](#farmaco-amicacina) | Ver ficha (por peso) | Gram-negativo grave, inclusive *Pseudomonas*, em curso curto; ouvido e rim em risco | **Sim** |
 
 ## [Vancomicina](#farmaco-vancomicina) — nível sérico
 

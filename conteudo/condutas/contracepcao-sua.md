@@ -50,7 +50,7 @@ Categoria 1: sem restrição; 2: benefício supera risco; 3: evitar, salvo sem a
 - Fumante ≥ 35 anos com < 15 cigarros/dia; PA 140–159×90–99 ou hipertensão controlada.
 - Amamentando de 6 semanas a 6 meses; sem amamentar, < 21 dias do parto sem outro fator.
 - Câncer de mama tratado há mais de 5 anos sem doença.
-- **Lamotrigina** sozinha; [rifampicina](#farmaco-rifampicina); fenitoína, carbamazepina, barbitúricos, primidona, topiramato, oxcarbazepina.
+- **Lamotrigina** sozinha; [rifampicina](#farmaco-rifampicina); fenitoína, carbamazepina, barbitúricos, primidona, topiramato, [oxcarbazepina](#farmaco-oxcarbazepina).
 - Doença de vesícula em tratamento clínico ou atual.
 
 #### Progestagênio só e DIU

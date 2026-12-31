@@ -3,7 +3,7 @@ titulo: HPB, sintomas urinários e retenção
 area: uro
 ordem: 1
 tags: hiperplasia prostática benigna próstata LUTS prostatismo IPSS jato fraco noctúria urgência bexiga hiperativa retenção urinária aguda sonda vesical PSA tansulosina doxazosina finasterida dutasterida oxibutinina mirabegrona tadalafila RTU
-fontes: eau-luts, cochrane-rua-alfa-2014, msd-retencao-urinaria, wikem-rua, br-tadalafila-cimed, bula-avodart, fda-mirabegrona
+fontes: eau-luts, cochrane-rua-alfa-2014, msd-retencao-urinaria, wikem-rua, br-tadalafila-cimed, bula-avodart, fda-mirabegrona, bula-combodart
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -66,7 +66,7 @@ Use diante de homem com jato fraco, hesitação, urgência, frequência ou noct�
 | [Doxazosina](#farmaco-doxazosina) | Início 1 mg 1×/dia; subir a cada 1–2 semanas; máx. 8 mg | Alternativa, sobretudo se também há hipertensão | Hipotensão postural, atenção no idoso |
 | **[Finasterida](#farmaco-finasterida)** | 5 mg 1×/dia | Moderado a grave com risco de progressão (**próstata > 40 mL**) | Benefício após 6 meses; reduz retenção e cirurgia. **PSA cai à metade** |
 | [Dutasterida](#farmaco-dutasterida) | 0,5 mg 1×/dia | Mesma indicação; só ou com tansulosina | Idem |
-| **Alfabloqueador + inibidor da 5-alfa** | Doses acima | Moderado a grave com próstata > 40 mL | Só se for tratar por mais de 12 meses |
+| **Alfabloqueador + inibidor da 5-alfa** (há [dutasterida + tansulosina](#farmaco-dutasterida-tansulosina) numa cápsula) | Doses acima | Moderado a grave com próstata > 40 mL | Só se for tratar por mais de 12 meses |
 | [Oxibutinina](#farmaco-oxibutinina) (antimuscarínico) | 5 mg 2–3×/dia (idoso frágil: 2,5 mg); ver ficha | Predomínio de armazenamento (urgência, frequência), só ou com alfabloqueador | **Não usar se resíduo > 150 mL**; rever resíduo; boca seca, constipação, confusão no idoso |
 | Mirabegrona | 25 mg 1×/dia; após 4–8 semanas, até 50 mg (bula) | Armazenamento; ou somar ao alfabloqueador | Não usar com hipertensão grave descontrolada; ajuste renal e hepático na bula |
 | Tadalafila | 5 mg 1×/dia | Moderado a grave, com ou sem disfunção erétil | **Contraindicada com nitrato**; evitar com riociguate e na insuficiência renal grave (bula BR); não usar para noctúria |

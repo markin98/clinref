@@ -3,7 +3,7 @@ titulo: Parasitoses, escabiose, piolho e micoses
 area: infecto
 ordem: 15
 tags: verminose parasitose oxiúro lombriga áscaris ancilostomíase estrongiloidíase giardíase amebíase teníase larva migrans bicho geográfico escabiose sarna pediculose piolho micose tinha dermatofitose onicomicose pitiríase versicolor candidíase albendazol mebendazol ivermectina nitazoxanida secnidazol permetrina terbinafina itraconazol fluconazol
-fontes: ms-geohelmintiases-2018, sbp-parasitoses-2020, sbp-ectoparasitoses-2025, sbp-micoses-2020, fda-albendazol, aemps-mebendazol, fda-mebendazol, fda-ivermectina, cima-ivermectina, bula-annita, bula-secnidal, fda-permetrina-creme, fda-permetrina-locao, bula-lamisil, bula-sporanox, aemps-miconazol-creme
+fontes: ms-geohelmintiases-2018, sbp-parasitoses-2020, sbp-ectoparasitoses-2025, sbp-micoses-2020, fda-albendazol, aemps-mebendazol, fda-mebendazol, fda-ivermectina, cima-ivermectina, bula-annita, bula-secnidal, fda-permetrina-creme, fda-permetrina-locao, bula-lamisil, bula-sporanox, aemps-miconazol-creme, bula-cestox, bula-pletil, bula-canesten-creme, br-cetoconazol-creme
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -33,7 +33,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | [Mebendazol](#farmaco-mebendazol) | 100 mg 12/12 h por 3 dias (≥ 2 anos); oxiúro 100 mg dose única, repetir em 2 e 4 semanas | Alternativa, tricuríase | **Não associar a metronidazol**; não usar < 1 ano |
 | **[Ivermectina](#farmaco-ivermectina)** | {peso:200:mcg:0} dose única, em jejum — sem máx. definido na fonte | **Estrongiloidíase** | SBP usa 2 dias; evitar < 15 kg e gestante |
 | [Nitazoxanida](#farmaco-nitazoxanida) | 500 mg 12/12 h por 3 dias; criança ≥ 1 ano {peso:7.5:mg:0:500} 12/12 h | Alternativa; várias parasitoses juntas | Com alimento; contraindicada em hepato ou nefropata |
-| Praziquantel | {peso:5-10:mg:0} dose única; himenolepíase {peso:25:mg:0} — sem máx. definido na fonte | Teníase e *Hymenolepis* | Teníase: fezes 1 e 3 meses depois |
+| [Praziquantel](#farmaco-praziquantel) | {peso:5-10:mg:0} dose única; himenolepíase {peso:25:mg:0} — sem máx. definido na fonte | Teníase e *Hymenolepis* | Teníase: fezes 1 e 3 meses depois |
 
 - **Enterobíase:** tratar quem mora junto (> 6 meses), unhas curtas, lavar roupa de cama em água quente.
 - **Neurocisticercose e hidatidose:** albendazol prolongado com avaliação especializada (ficha); examinar a retina antes.
@@ -46,6 +46,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Secnidazol](#farmaco-secnidazol)** | Adulto: 2 g dose única | Giardíase, amebíase intestinal | **Sem álcool até 4 dias**; não na gestação nem amamentação |
+| [Tinidazol](#farmaco-tinidazol) | Ver ficha | Alternativa na giardíase e na amebíase | Sem amamentação; potencializa anticoagulante |
 | [Nitazoxanida](#farmaco-nitazoxanida) | 500 mg 12/12 h por 3 dias; criança {peso:7.5:mg:0:500} 12/12 h | Giardíase, ameba, *Cryptosporidium* | Imunodeprimido: curso longo (ficha) |
 | [Metronidazol](#farmaco-metronidazol) | Amebíase: 750 mg 8/8 h por 5–10 dias | Ameba invasiva ou extraintestinal | Seguir com amebicida de luz (teclosan ou etofamida) |
 
@@ -104,10 +105,12 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 |---|---|---|---|
 | **[Terbinafina 1% creme](#farmaco-terbinafina)** | 1–2×/dia | Tinha localizada | Corpo e virilha 1–2 semanas; pé 2–4 |
 | [Miconazol 2% creme](#farmaco-miconazol) | 2×/dia | Tinha ou candidíase | 2–6 semanas, +1 após a cura |
+| [Clotrimazol 1% creme](#farmaco-clotrimazol) | Ver ficha | Tinha, candidíase de dobras, versicolor, vulvite e balanite | Sem melhora em 4 semanas, reavaliar |
+| [Cetoconazol 2% creme](#farmaco-cetoconazol) | Ver ficha | Micose de pele, frieira e pano branco | Alternativa tópica |
 | [Terbinafina oral](#farmaco-terbinafina) | 250 mg/dia | Extensa, inflamatória, imunossuprimido, falha do tópico | 2–4 semanas (pé 2–6); vigiar fígado |
 | [Itraconazol](#farmaco-itraconazol) | 200 mg/dia 7 dias, ou 100 mg/dia 15 dias | Alternativa oral (adulto) | **Insuficiência cardíaca: não**; muitas interações |
 
-- Não usar creme com corticoide potente junto. **Cetoconazol oral: não.**
+- Não usar creme com corticoide potente junto. **[Cetoconazol](#farmaco-cetoconazol) oral: não.**
 - Candidíase oral: [nistatina](#farmaco-nistatina) ou [miconazol gel](#farmaco-miconazol); vaginal: [IST](#tema-ist).
 
 ### 8. Tinha do couro cabeludo

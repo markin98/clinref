@@ -75,7 +75,7 @@ Faixas do consenso da ABN para demência de Alzheimer grave.
 | [Trazodona](#farmaco-trazodona) | 50 mg à noite (estudo de 2 semanas) | Alzheimer moderada a grave; efeito modesto | Sedação, queda, hipotensão |
 | [Zolpidem](#farmaco-zolpidem) ou [zopiclona](#farmaco-zopiclona) | Dose de idoso na ficha | Só curto prazo (até 14 dias) | Queda, confusão |
 
-- Melatonina até 10 mg não melhorou o sono na Alzheimer.
+- [Melatonina](#farmaco-melatonina) até 10 mg não melhorou o sono na Alzheimer.
 
 #### O que não usar de rotina
 

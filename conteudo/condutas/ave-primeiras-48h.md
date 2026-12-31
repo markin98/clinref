@@ -3,7 +3,7 @@ titulo: AVE — complicações da trombólise e primeiras 48 h
 area: neuro
 ordem: 2
 tags: AVC acidente vascular encefálico pós-trombólise sangramento angioedema disfagia deglutição glicemia antiagregação AAS clopidogrel profilaxia TEV transformação hemorrágica edema maligno craniectomia
-fontes: nice-avc, aemps-actilyse, eso-pa-2021, eso-dapt-2021, eso-glicemia-2018, eso-tev-2016, eso-prevencao-2022, eso-infarto-expansivo-2021, qi-angioedema-2022, wrotek-febre-2011, sookdeo-mimicos-2024, murphy-avc-2020
+fontes: nice-avc, aemps-actilyse, eso-pa-2021, eso-dapt-2021, eso-glicemia-2018, eso-tev-2016, eso-prevencao-2022, eso-infarto-expansivo-2021, qi-angioedema-2022, wrotek-febre-2011, sookdeo-mimicos-2024, murphy-avc-2020, bula-artag
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -29,7 +29,7 @@ Use depois da reperfusão, ou no AVE isquêmico internado sem ela.
 |---|---|
 | Cefaleia intensa, vômito, piora do NIHSS, PA súbita alta, rebaixamento | **Parar a infusão** · TC urgente · hemograma, coagulação, fibrinogênio |
 | Hemorragia intracraniana confirmada | [Reverter](#tema-reversao-anticoagulacao) · neurocirurgia |
-| Recebeu heparina nas últimas 4 h | Considerar protamina |
+| Recebeu heparina nas últimas 4 h | Considerar [protamina](#farmaco-protamina) |
 | Sangramento compressível | Compressão; grave: parar e repor volume |
 | Piora sem sangramento | Glicemia, crise convulsiva, edema, nova oclusão |
 
@@ -63,6 +63,7 @@ Use depois da reperfusão, ou no AVE isquêmico internado sem ela.
 |---|---|---|---|
 | [AAS](#farmaco-acido-acetilsalicilico) | Na ficha (AVC isquêmico agudo) | AVE isquêmico, hemorragia excluída, nas primeiras 24 h | **Trombolisado: só após 24 h e imagem**; disfagia: sonda ou retal |
 | [Clopidogrel](#farmaco-clopidogrel) + AAS | Ataque de 300 mg; depois a dose da ficha; **21 dias**, seguir com um só | AVE leve não cardioembólico (NIHSS ≤ 3) ou AIT de alto risco (ABCD2 ≥ 4), até 24 h | Não usar se cardioembólico; trombolisado, nada antes de 24 h |
+| [Ticagrelor](#farmaco-ticagrelor) + AAS | Na ficha; **30 dias**, seguir com um só | Alternativa ao clopidogrel: AVE não cardioembólico com NIHSS ≤ 5 ou AIT de alto risco (ABCD2 ≥ 6, aterosclerose intracraniana ou carótida ≥ 50%), até 24 h (ESO, recomendação fraca) | Imagem antes; não usar com hemorragia intracraniana prévia; trombolisado, nada antes de 24 h |
 
 - Fibrilação atrial: o momento de anticoagular é decisão da neurologia; não coberto aqui.
 

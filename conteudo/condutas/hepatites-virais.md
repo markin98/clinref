@@ -3,7 +3,7 @@ titulo: Hepatites virais
 area: infecto
 ordem: 19
 tags: hepatite A B C D HBsAg anti-HBs anti-HBc HBV-DNA anti-HCV HCV-RNA APRI sofosbuvir daclatasvir velpatasvir icterícia vacina
-fontes: ms-guia-hepatites-2025, conitec-pcdt-hepc-2026
+fontes: ms-guia-hepatites-2025, conitec-pcdt-hepc-2026, bula-maviret, fda-vosevi
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -69,6 +69,7 @@ APRI = (AST ÷ limite superior da AST) × 100 ÷ plaquetas (mil/mm³). Também: 
 | [Sofosbuvir/velpatasvir](#farmaco-sofosbuvir-velpatasvir) 400/100 mg | 1×/dia por 24 semanas | Cirrose descompensada | Especialista |
 
 - Gestante, retratamento ou plaquetas < 150 mil: especialista.
+- Retratamento (especialista, sem cirrose descompensada): [sofosbuvir/velpatasvir/voxilaprevir](#farmaco-sofosbuvir-velpatasvir-voxilaprevir) após falha de antiviral de ação direta; [glecaprevir/pibrentasvir](#farmaco-glecaprevir-pibrentasvir) com sofosbuvir nas falhas múltiplas.
 - **Cura:** HCV-RNA indetectável 12–24 semanas após o fim.
 - **F3 ou cirrose:** ultrassom a cada 6 meses mesmo curado; na cirrose, endoscopia a cada 1–2 anos.
 

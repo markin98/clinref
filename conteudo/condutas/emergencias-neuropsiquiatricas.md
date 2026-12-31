@@ -130,7 +130,7 @@ Três ou mais sinais fazem o diagnóstico. Paciente "negativista", "sem colabora
 | Febre ou dor de garganta com [clozapina](#farmaco-clozapina) | Hemograma com neutrófilos na hora; suspender conforme a ficha |
 | Constipação ou distensão com [clozapina](#farmaco-clozapina) | Tratar sem demora; íleo, megacólon e isquemia matam: avaliação cirúrgica |
 | Qualquer exantema com [lamotrigina](#farmaco-lamotrigina) (risco maior em 2–8 semanas) | **Suspender** e avaliar [farmacodermia grave](#tema-farmacodermia-grave) |
-| Confusão, cefaleia ou convulsão com [carbamazepina](#farmaco-carbamazepina) ou oxcarbazepina | Dosar sódio; se hiponatremia sintomática, considerar suspender e [corrigir](#tema-disturbi-sodio) |
+| Confusão, cefaleia ou convulsão com [carbamazepina](#farmaco-carbamazepina) ou [oxcarbazepina](#farmaco-oxcarbazepina) | Dosar sódio; se hiponatremia sintomática, considerar suspender e [corrigir](#tema-disturbi-sodio) |
 | Ereção por mais de 4 h com [trazodona](#farmaco-trazodona) | **Urgência urológica**; suspender |
 
 ## Definição

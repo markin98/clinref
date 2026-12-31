@@ -37,7 +37,7 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 |---|---|---|---|
 | **[AAS](#farmaco-acido-acetilsalicilico)** | **300 mg mastigado**, depois 100 mg/dia | Todos, o quanto antes | Só não dar com alergia verdadeira ou sangramento ativo |
 | **Oxigênio** | 2–4 L/min | **SpO₂ < 90%** ou desconforto respiratório | Não passar de 96% |
-| **Dinitrato de isossorbida SL** | 5 mg a cada 5 min, até 3 doses | Dor anginosa | **Não dar** com PAS < 100, IAM de VD, sildenafila nas últimas 24 h ou tadalafila nas últimas 48 h |
+| **[Dinitrato de isossorbida SL](#farmaco-isossorbida)** | 5 mg a cada 5 min, até 3 doses | Dor anginosa | **Não dar** com PAS < 100, IAM de VD, sildenafila nas últimas 24 h ou tadalafila nas últimas 48 h |
 | **[Nitroglicerina EV](#farmaco-nitroglicerina)** | Titulação na ficha | Dor persistente, hipertensão ou congestão | Mesmas contraindicações; não derrubar a PAS mais de 30% |
 | **[Morfina](#farmaco-morfina)** | 2–4 mg EV diluída a cada 5 min (máx. 25 mg) | Só dor refratária ao anti-isquêmico | Atrasa o efeito dos inibidores de P2Y12; evitar no IAM de VD |
 
@@ -93,8 +93,8 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Prasugrel** | 60 mg, depois 10 mg/dia (**5 mg se ≥ 75 anos ou < 60 kg**) | Preferido do NICE na ICP primária, sem anticoagulante oral | **Contraindicado com AVC ou AIT prévio.** ≥ 75 anos: em geral evitar |
-| **Ticagrelor** | 180 mg, depois 90 mg 12/12 h | Alternativa, inclusive no idoso | Contraindicado com hemorragia intracraniana prévia; AAS de manutenção até 100 mg (a bula brasileira aceita 75–150); dispneia é efeito comum |
+| **[Prasugrel](#farmaco-prasugrel)** | 60 mg, depois 10 mg/dia (**5 mg se ≥ 75 anos ou < 60 kg**) | Preferido do NICE na ICP primária, sem anticoagulante oral | **Contraindicado com AVC ou AIT prévio.** ≥ 75 anos: em geral evitar |
+| **[Ticagrelor](#farmaco-ticagrelor)** | 180 mg, depois 90 mg 12/12 h | Alternativa, inclusive no idoso | Contraindicado com hemorragia intracraniana prévia; AAS de manutenção até 100 mg (a bula brasileira aceita 75–150); dispneia é efeito comum |
 | **[Clopidogrel](#farmaco-clopidogrel)** | 300 mg (600 mg se baixo risco de sangramento), depois 75 mg/dia | Anticoagulante oral, ou sem os outros dois | Menos potente |
 | **[Heparina não fracionada](#farmaco-heparina)** | {peso:70-100:UI:0} EV na sala — sem máx. definido na fonte | Todos na ICP | Menos se usar inibidor de GP IIb/IIIa (não é rotina) |
 
@@ -230,6 +230,7 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 
 ## Em outras condutas
 
+- [Angina estável (coronariopatia crônica)](#tema-angina-estavel)
 - [ECG na SCA](#tema-sindrome-coronariana-aguda-ecg)
 - [Choque cardiogênico](#tema-choque-cardiogenico)
 - [Arritmias e ECG](#tema-arritmias-ecg)

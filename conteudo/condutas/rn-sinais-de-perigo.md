@@ -68,7 +68,7 @@ Medir se houver sintoma (tremor, irritabilidade, letargia, apneia, convulsão, h
 | **Glicose 10% EV** | {peso:2-4:mL:0:20} (0,2–0,4 g/kg) | Sintomático ou abaixo dos limites | Seguir com infusão contínua |
 | Glicose em infusão | {peso:5-8:mg/min:0:40} | Depois do bolus | 80–100 mL/kg/dia; ajustar pela glicemia |
 | Gel de glicose 40% | {peso:200:mg:0:1000}, na mucosa oral | Assintomático, antes da mamada | Junto com o leite materno |
-| Glucagon IM ou SC | {peso:0.03:mg:2:0.15} | Sem acesso venoso | Providenciar o acesso |
+| [Glucagon](#farmaco-glucagon) IM ou SC | {peso:0.03:mg:2:0.15} | Sem acesso venoso | Providenciar o acesso |
 
 - Os tetos são os de um RN de 5 kg.
 - Precisa de mais de 10 mg/kg/min ou persiste: UTI neonatal e investigar hiperinsulinismo.

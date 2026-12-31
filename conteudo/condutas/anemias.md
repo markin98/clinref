@@ -38,7 +38,7 @@ Use diante de hemoglobina baixa no ambulatório.
 |---|---|---|---|
 | **[Sulfato ferroso](#farmaco-sulfato-ferroso)** | Adulto: 120 mg/dia de ferro elementar. Idoso: 15 mg/dia. Criança: 3–6 mg/kg/dia, máx. 60 mg | 1ª escolha | Longe de antiácido, leite, café e chá; controlar hemograma e ferritina; repor o estoque |
 
-- Intolerância, falha ou má absorção: ferro parenteral (encaminhar).
+- Intolerância, falha ou má absorção: ferro parenteral (encaminhar): [sacarato](#farmaco-ferro-sacarato) ou [carboximaltose férrica](#farmaco-ferro-carboximaltose).
 
 ### 3. B12 e folato
 

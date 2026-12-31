@@ -3,7 +3,7 @@ titulo: Olho vermelho — o que não pode passar
 area: oftalmo
 ordem: 1
 tags: olho vermelho conjuntivite glaucoma agudo ângulo fechado uveíte irite ceratite úlcera de córnea esclerite episclerite lente de contato hemorragia subconjuntival oftalmologia fotofobia acetazolamida fluoresceína
-fontes: westjem-olho-vermelho, see-angulo-fechado, azari-conjuntivite, tarlan-hsa
+fontes: westjem-olho-vermelho, see-angulo-fechado, azari-conjuntivite, tarlan-hsa, bula-tobrex, bula-oflox, bula-tobradex, bula-mydriacyl, ema-nevanac
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -24,7 +24,7 @@ Use diante de olho vermelho, para separar o que pode ser tratado no plantão do 
 | Situação | O que fazer |
 |---|---|
 | Produto químico no olho ou trauma com suspeita de perfuração | Emergência oftalmológica |
-| Cirurgia ocular recente com dor e baixa de visão | Suspeitar de endoftalmite: emergência |
+| Cirurgia ocular recente com dor e baixa de visão | Suspeitar de endoftalmite: emergência. Se usa [nepafenaco](#farmaco-nepafenaco) após catarata: suspender se houver defeito epitelial (risco de úlcera e perfuração) |
 | Dor, vômito, halos e pupila média fixa | Glaucoma agudo (passo 2) |
 | Dor, fotofobia, córnea alterada ou hiperemia em volta dela | Passo 3 |
 | Sem dor, visão e pupila normais | Passo 4 |
@@ -42,7 +42,7 @@ Dor intensa, náusea e vômito (simula abdome agudo ou enxaqueca), visão turva 
 | Brimonidina colírio | Colírio | De imediato | Evitar com IMAO |
 | Pilocarpina 2% colírio | Colírio | Depois que a pressão começar a cair | Não usar concentração maior; evitar se o ângulo fecha por causa do cristalino |
 
-- Analgesia e antiemético. **Não usar fenilefrina nem dilatar.**
+- Analgesia e antiemético. **Não usar fenilefrina nem dilatar** ([tropicamida](#farmaco-tropicamida) é contraindicada).
 - Rever medicamento desencadeante (ex.: topiramato).
 - **Oftalmologista imediatamente:** o tratamento definitivo costuma ser iridotomia a laser.
 - Doses e esquema brasileiro: [glaucoma](#tema-glaucoma).
@@ -59,7 +59,7 @@ Dor intensa, náusea e vômito (simula abdome agudo ou enxaqueca), visão turva 
 | **Esclerite** | Dor profunda, pior à noite e ao mover o olho; a vermelhidão não some com vasoconstritor. Oftalmologista com urgência |
 | Abrasão ou corpo estranho | Everter a pálpebra. Com lente de contato, rever em 24–48 h |
 
-> [!aviso] **Não prescrever colírio com corticoide** sem exame oftalmológico: piora herpes, prolonga a infecção e sobe a pressão. Também não dar colírio anestésico para casa.
+> [!aviso] **Não prescrever colírio com corticoide** (ex.: [tobramicina + dexametasona](#farmaco-tobramicina-dexametasona)) sem exame oftalmológico: piora herpes, prolonga a infecção e sobe a pressão. Também não dar colírio anestésico para casa.
 
 ### 4. Benignos — conjuntivite, hemorragia subconjuntival, episclerite
 
@@ -68,7 +68,7 @@ Dor intensa, náusea e vômito (simula abdome agudo ou enxaqueca), visão turva 
 | Quadro | Reconhecer e conduzir |
 |---|---|
 | Conjuntivite viral | Lacrimejamento, sintomas de resfriado. Lágrima artificial, compressa fria, higiene das mãos (muito contagiosa) |
-| Conjuntivite bacteriana | Pálpebras grudadas, secreção purulenta, sem coceira. Autolimitada; antibiótico tópico encurta o curso |
+| Conjuntivite bacteriana | Pálpebras grudadas, secreção purulenta, sem coceira. Autolimitada; antibiótico tópico ([tobramicina](#farmaco-tobramicina) ou [ofloxacino](#farmaco-ofloxacino-oftalmico)) encurta o curso |
 | Conjuntivite alérgica | Coceira. Colírio anti-histamínico ([mais](#tema-olho-seco-alergia)) |
 | Secreção purulenta abundante e de início muito rápido | Pensar em **gonococo**: tratamento sistêmico (e clamídia junto) e oftalmologista |
 | Hemorragia subconjuntival | Mancha bem delimitada, indolor. Lubrificante; medir PA; INR se usa varfarina; recorrente: investigar |

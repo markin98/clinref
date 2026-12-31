@@ -3,7 +3,7 @@ titulo: Diarreia e desidratação na criança
 area: ped
 ordem: 5
 tags: gastroenterite SRO soro reidratação oral plano A B C zinco disenteria vômito AIDPI
-fontes: ms-aidpi-2017, ms-manejo-diarreia
+fontes: ms-aidpi-2017, ms-manejo-diarreia, cima-tiorfan-ninos, bula-floratil-po
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -36,6 +36,7 @@ Perguntar sempre: há quantos dias e se há sangue.
 
 - Vomitou: esperar 10 min e recomeçar mais devagar; [ondansetrona](#farmaco-ondansetrona) se persistir (dose oral na conduta de diarreia).
 - Quer mais SRO: dar mais.
+- [Racecadotrila](#farmaco-racecadotrila) e [Saccharomyces boulardii](#farmaco-saccharomyces) têm dose infantil em bula, mas são adjuvantes: não substituem SRO e zinco.
 - **Zinco** em todos (dose na conduta de diarreia). **Sem antidiarreico.**
 
 ### 3. Sangue, 14 dias ou mais

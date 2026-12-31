@@ -3,7 +3,7 @@ titulo: Dislipidemia e risco cardiovascular
 area: cardio
 ordem: 13
 tags: colesterol LDL não-HDL triglicérides ApoB lipoproteína(a) PREVENT estatina atorvastatina rosuvastatina sinvastatina ezetimiba fenofibrato PCSK9 ácido bempedoico hipercolesterolemia familiar mialgia CK prevenção primária secundária
-fontes: sbc-dislipidemia-2025
+fontes: sbc-dislipidemia-2025, cima-pravastatina
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -103,6 +103,7 @@ Sem doença conhecida, 30–79 anos: escore **PREVENT** (10 anos). Idoso, jovem 
 |---|---|---|---|
 | **[Atorvastatina](#farmaco-atorvastatina)** | Alta: 40–80 mg 1×/dia · moderada: 10–20 mg | 1ª linha | Interage com claritromicina, azólicos e antirretrovirais |
 | [Pitavastatina](#farmaco-pitavastatina) · [lovastatina](#farmaco-lovastatina) | Pitavastatina 2–4 mg · lovastatina 10–80 mg | Alternativas quando a meta não pede alta intensidade | Ciclosporina (pitavastatina); CYP3A4 (lovastatina) |
+| [Pravastatina](#farmaco-pravastatina) | Ver a ficha | Menos interação: HIV ou sintoma muscular com outra estatina | Ciclosporina aumenta a exposição; não com ácido fusídico sistêmico |
 | [Sinvastatina + ezetimiba](#farmaco-sinvastatina-ezetimiba) · [rosuvastatina + ezetimiba](#farmaco-rosuvastatina-ezetimiba) | Ver a ficha | Combinação em um comprimido | Miopatia |
 | **[Rosuvastatina](#farmaco-rosuvastatina)** | Alta: 20–40 mg 1×/dia · moderada: 5–10 mg | 1ª linha; menos interações | ClCr grave: máx. 10 mg; ciclosporina: máx. 5 mg |
 | [Sinvastatina](#farmaco-sinvastatina) | 20–40 mg à noite | Moderada intensidade | **Máx. 20 mg** com anlodipino, verapamil ou amiodarona; não com claritromicina, eritromicina, azólico, genfibrozila; não iniciar 80 mg |
@@ -110,7 +111,7 @@ Sem doença conhecida, 30–79 anos: escore **PREVENT** (10 anos). Idoso, jovem 
 | [Fenofibrato](#farmaco-fenofibrato) | 160 mg (comprimido) ou 200 mg (cápsula) 1×/dia | **TG ≥ 500** persistente; retinopatia diabética leve | Não em doença renal grave, hepatopatia ou doença da vesícula |
 | [Semaglutida](#farmaco-semaglutida) | Ver ficha | Obesidade ou diabetes com dislipidemia | Reduz eventos; não é hipolipemiante |
 
-Sem ficha: pitavastatina e pravastatina (opções com menos interação); evolocumabe e alirocumabe (anti-PCSK9); inclisirana; ácido bempedoico (intolerantes); evinacumabe (forma homozigótica).
+Sem ficha: evolocumabe e alirocumabe (anti-PCSK9); inclisirana; ácido bempedoico (intolerantes); evinacumabe (forma homozigótica).
 
 > [!aviso] **Genfibrozila com estatina: não.** Se precisar de fibrato junto, fenofibrato.
 
@@ -183,4 +184,4 @@ Doença coronariana, AVE, doença arterial periférica e pancreatite. Cada 39 mg
 
 ## Em outras condutas
 
-[Hipertensão no ambulatório](#tema-hipertensao-ambulatorio) | [Diabetes tipo 2](#tema-diabetes-tipo-2) | [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda) | [Pancreatite](#tema-pancreatite-aguda)
+[Angina estável](#tema-angina-estavel) | [Hipertensão no ambulatório](#tema-hipertensao-ambulatorio) | [Diabetes tipo 2](#tema-diabetes-tipo-2) | [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda) | [Pancreatite](#tema-pancreatite-aguda)

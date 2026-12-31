@@ -46,7 +46,7 @@ Use para escolher, monitorar, titular ou retirar estabilizador no transtorno bip
 | [Lamotrigina](#farmaco-lamotrigina) | Depressão bipolar e manutenção | **Rash grave: titular devagar** |
 | [Carbamazepina](#farmaco-carbamazepina) | 2ª linha na mania | **Indutor forte** (corta anticoncepcional); hiponatremia, agranulocitose, Stevens-Johnson (testar HLA-B*1502 em asiáticos) |
 
-Oxcarbazepina: evidência fraca no bipolar.
+[Oxcarbazepina](#farmaco-oxcarbazepina): evidência fraca no bipolar.
 
 ## Antipsicóticos
 

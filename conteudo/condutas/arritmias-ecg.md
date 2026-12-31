@@ -182,8 +182,8 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 | **[Adrenalina](#farmaco-adrenalina)** | **2–10 mcg/min** em infusão | Atropina falhou | Arritmia, isquemia |
 | Isoprenalina | 5 mcg/min em infusão (dose inicial) | Atropina falhou | Arritmia |
 | **[Dopamina](#farmaco-dopamina)** | {peso:5-20:mcg/min:0} — sem máx. definido; titular pela resposta | Alternativa | Arritmia; extravasamento |
-| Aminofilina | 100–200 mg EV lento | Transplante cardíaco ou lesão medular | — |
-| Glucagon | Ver [toxíndromes](#tema-toxindromes-antidotos) | Causa por betabloqueador ou bloqueador de canal de cálcio | — |
+| [Aminofilina](#farmaco-aminofilina) | 100–200 mg EV lento | Transplante cardíaco ou lesão medular | — |
+| [Glucagon](#farmaco-glucagon) | Ver [toxíndromes](#tema-toxindromes-antidotos) | Causa por betabloqueador ou bloqueador de canal de cálcio | — |
 
 - **Marca-passo** se refratário: transcutâneo como ponte, transvenoso assim que possível.
 - **Mobitz II ou BAV total com QRS largo:** não esperar pela atropina para preparar o marca-passo.

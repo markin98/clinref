@@ -3,7 +3,7 @@ titulo: Síndrome do intestino irritável
 area: gi
 ordem: 13
 tags: SII intestino irritável cólon dor abdominal distensão diarreia constipação FODMAP mebeverina pinavério trimebutina
-fontes: nice-cg61-sii
+fontes: nice-cg61-sii, bula-simeticona-ache
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -41,6 +41,7 @@ Use diante de dor abdominal, distensão ou mudança do hábito intestinal há 6 
 | [Macrogol](#farmaco-macrogol) | 1–2 sachês/dia | Constipação | Evitar lactulose |
 | [Amitriptilina](#farmaco-amitriptilina) | 5–10 mg à noite; em geral até 30 mg | 2ª linha, dor | Rever em 4 semanas; depois a cada 6–12 meses |
 
+- Gases como queixa: [simeticona](#farmaco-simeticona) só como sintomático (bula).
 - ISRS só se o tricíclico não funcionar.
 - Sem resposta após 12 meses de remédio: terapia psicológica (TCC, hipnoterapia).
 

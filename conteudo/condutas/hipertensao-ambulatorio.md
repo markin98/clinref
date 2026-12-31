@@ -114,6 +114,8 @@ Perguntar sempre por medicamentos, hormônios e drogas que sobem a PA.
 - Reavaliar e ajustar em geral a cada **4 semanas**. Manhã ou noite têm eficácia parecida.
 - No SUS não há comprimido combinado: usar os componentes separados.
 - Combinados em um comprimido: [losartana + anlodipino](#farmaco-losartana-anlodipino), [candesartana + HCTZ](#farmaco-candesartana-hidroclorotiazida), [atenolol + clortalidona](#farmaco-atenolol-clortalidona).
+  - BRA + tiazídico: [losartana](#farmaco-losartana-hidroclorotiazida), [valsartana](#farmaco-valsartana-hidroclorotiazida) ou [olmesartana](#farmaco-olmesartana-hidroclorotiazida) + HCTZ.
+  - BRA + BCC: [valsartana](#farmaco-valsartana-anlodipino) ou [olmesartana](#farmaco-olmesartana-anlodipino) + anlodipino.
 
 ### 7. Fármacos de primeira linha
 

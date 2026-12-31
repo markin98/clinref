@@ -3,7 +3,7 @@ titulo: Urgências oculares
 area: oftalmo
 ordem: 5
 tags: trauma ocular queimadura química corpo estranho abrasão córnea úlcera ceratite uveíte perda visual súbita descolamento de retina perfuração hifema solda
-fontes: msd-queimadura-ocular, msd-corpo-estranho-olho, msd-globo-ocular, msd-ulcera-cornea, msd-perda-visual, hcufmg-ceratite-fungica, es-oftalmo, goiania-urg-oftalmo, westjem-olho-vermelho, bula-anestalcon
+fontes: msd-queimadura-ocular, msd-corpo-estranho-olho, msd-globo-ocular, msd-ulcera-cornea, msd-perda-visual, hcufmg-ceratite-fungica, es-oftalmo, goiania-urg-oftalmo, westjem-olho-vermelho, bula-anestalcon, bula-mydriacyl
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -84,6 +84,7 @@ Dor, fotofobia, mancha branca ou opacidade que cora, às vezes hipópio. Fatores
 | Com dor | Glaucoma agudo, úlcera, uveíte, endoftalmite, neurite óptica (dor ao mover) |
 
 - Acuidade, pupilas (defeito aferente = retina ou nervo), campo por confrontação, fluoresceína, pressão, fundo de olho, PA, glicemia e exame neurológico.
+- Para o fundo de olho, [tropicamida](#farmaco-tropicamida): **não usar com ângulo estreito ou suspeita** (glaucoma); avaliar a câmara anterior no idoso.
 - **Moscas volantes, flashes ou cortina:** descolamento de retina, urgência.
 - **Idoso com cefaleia temporal, claudicação da mandíbula ou dor proximal:** arterite de células gigantes; VHS, PCR, plaquetas e corticoide sem esperar biópsia, pelo protocolo local.
 - **Oclusão arterial ou amaurose fugaz:** tratar como AVC, encaminhar a centro de AVC ([AVC](#tema-ave-isquemico)).

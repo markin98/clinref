@@ -3,7 +3,7 @@ titulo: Antipsicóticos
 area: psiq
 ordem: 2
 tags: metabólico · EPS · prolactina · QT · troca · desmame · depot · clozapina
-fontes: nice-cg178, huhn-2019, pillinger-2020, keks-2019, horowitz-2021, fda-clozaril, fda-haloperidol-inj, fda-zyprexa, fda-risperdal, fda-abilify, fda-seroquel, fda-lurasidona, anvisa-neozine, fda-clorpromazina, fda-trifluoperazina, anvisa-clopixol-cp, fda-geodon, fda-saphris, fda-vraylar
+fontes: nice-cg178, huhn-2019, pillinger-2020, keks-2019, horowitz-2021, fda-clozaril, fda-haloperidol-inj, fda-zyprexa, fda-risperdal, fda-abilify, fda-seroquel, fda-lurasidona, anvisa-neozine, fda-clorpromazina, fda-trifluoperazina, anvisa-clopixol-cp, fda-geodon, fda-saphris, fda-vraylar, br-neuleptil
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -36,6 +36,7 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 | [Zuclopentixol](#farmaco-zuclopentixol) | Oral, Acuphase (2–3 dias) e depot | Extrapiramidal e sedação |
 | [Clorpromazina](#farmaco-clorpromazina) | Baixa potência, sedativa | Hipotensão postural, anticolinérgico, fotossensibilidade |
 | [Levomepromazina](#farmaco-levomepromazina) | Fenotiazina sedativa | Hipotensão: deitado 1 h após as primeiras doses |
+| [Periciazina](#farmaco-periciazina) | Fenotiazina; usada em distúrbios de comportamento, há em gotas | Glaucoma de ângulo fechado, retenção urinária, agranulocitose prévia |
 
 ## 2ª geração (atípicos)
 

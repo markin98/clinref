@@ -35,7 +35,7 @@ Use no paciente em quimioterapia com febre ou sinais de sepse, e diante de alter
 | Meropenem | 1 g EV 8/8 h | 1ª linha; risco de germe resistente | Ajustar à função renal |
 | [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 a 12/12 h — máx. 4,5 g/dia | Cateter, pele, pneumonia ou **instabilidade**; MRSA | Linezolida é alternativa (não em infecção de cateter). Suspender em 48 h se não confirmar gram-positivo |
 | Metronidazol | 500 mg EV 6/6 h | Enterocolite (tiflite) ou infecção perirretal | Somar ao betalactâmico |
-| Aztreonam | 1 g EV 8/8 h + [vancomicina](#farmaco-vancomicina) | Alergia a penicilina | Somar amicacina se grave ou suspeita de *Pseudomonas* |
+| Aztreonam | 1 g EV 8/8 h + [vancomicina](#farmaco-vancomicina) | Alergia a penicilina | Somar [amicacina](#farmaco-amicacina) se grave ou suspeita de *Pseudomonas* |
 
 [→ Outras doses de antimicrobianos EV](#tema-antimicrobianos-ev)
 

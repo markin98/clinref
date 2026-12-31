@@ -3,7 +3,7 @@ titulo: Cefaleia aguda
 area: neuro
 ordem: 9
 tags: cefaleia enxaqueca tensional salvas sumatriptano SNNOOP10 dipirona status migranoso
-fontes: nice-cefaleia, snnoop10, ichd-3, ahs-enxaqueca-2025, ahs-enxaqueca-2016, friedman-dexametasona-2007, colman-dexametasona-2008, bigal-dipirona-2002, cima-sumatriptano, fda-sumatriptano, cima-paracetamol, cima-amitriptilina, sbce-profilaxia-2022, predch-2021, abn-cefaleia-urgencia-2018, ema-dipirona-2024, ema-metoclopramida-2013
+fontes: nice-cefaleia, snnoop10, ichd-3, ahs-enxaqueca-2025, ahs-enxaqueca-2016, friedman-dexametasona-2007, colman-dexametasona-2008, bigal-dipirona-2002, cima-sumatriptano, fda-sumatriptano, cima-paracetamol, cima-amitriptilina, sbce-profilaxia-2022, predch-2021, abn-cefaleia-urgencia-2018, ema-dipirona-2024, ema-metoclopramida-2013, bula-naramig, bula-dorflex, bula-stugeron
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -43,8 +43,9 @@ Investigar antes de rotular como primária (SNNOOP10 e NICE):
 |---|---|---|---|
 | [Metoclopramida](#farmaco-metoclopramida) | 10 mg EV lento (≥ 3 min) | Crise que precisa de via parenteral, com ou sem náusea | Acatisia e distonia; ver ficha |
 | [Dipirona](#farmaco-dipirona) | 1 g EV lento | Analgesia associada | Hipotensão, agranulocitose; contraindicada no 3º trimestre |
-| Sumatriptano | 6 mg SC; 2ª dose só se respondeu e voltou (≥ 1 h), máximo 12 mg/24 h | Crise moderada a forte, sem contraindicação vascular | Ver abaixo |
-| Sumatriptano VO | 50–100 mg; 2ª dose só se respondeu e voltou (≥ 2 h), máximo 200 mg/24 h | Tolera via oral | Melhor com AINE ou paracetamol |
+| [Sumatriptano](#farmaco-sumatriptano) | 6 mg SC; 2ª dose só se respondeu e voltou (≥ 1 h), máximo 12 mg/24 h | Crise moderada a forte, sem contraindicação vascular | Ver abaixo |
+| [Sumatriptano](#farmaco-sumatriptano) VO | 50–100 mg; 2ª dose só se respondeu e voltou (≥ 2 h), máximo 200 mg/24 h | Tolera via oral | Melhor com AINE ou paracetamol |
+| [Naratriptana](#farmaco-naratriptana) VO | Ver ficha | Alternativa oral de triptano | Mesmas contraindicações; não associar a outro triptano |
 | [AAS](#farmaco-acido-acetilsalicilico) VO | 900 mg | Monoterapia oral, se não usar triptano | Não dar a menores de 16 anos |
 | [Dexametasona](#farmaco-dexametasona) | 10 mg EV, dose única | Junto do abortivo, para **reduzir recorrência** em 72 h | Não melhora a dor na hora |
 
@@ -69,6 +70,7 @@ Investigar antes de rotular como primária (SNNOOP10 e NICE):
 | [Cetoprofeno](#farmaco-cetoprofeno) | 50 mg VO até 6/6 h | Crise | Os mesmos |
 | [Diclofenaco](#farmaco-diclofenaco) | 50 mg VO até 8/8 h | Crise | Os mesmos; evitar no cardiopata |
 
+- Com contratura muscular: [dipirona + orfenadrina + cafeína](#farmaco-dipirona-orfenadrina-cafeina) (conta como analgésico combinado).
 - Sem resposta em 1–2 h, pode trocar por outro. Associação com cafeína aumenta o efeito (e conta como analgésico combinado no uso excessivo).
 - Sono regular, menos álcool, manejo de estresse e atividade física; sem exame nem especialista no quadro típico; seguir na UBS.
 - Pode durar de 30 min a 7 dias; sem náusea nem vômito. **Crônica:** mais de 15 dias por mês.
@@ -113,7 +115,8 @@ Investigar antes de rotular como primária (SNNOOP10 e NICE):
 | [Topiramato](#farmaco-topiramato) | 50–200 mg/dia, em 2 tomadas | 1ª linha (nível A) | **Evitar em quem pode engravidar** sem contracepção |
 | [Valproato](#farmaco-valproato-divalproato) | 250–1.000 mg/dia | Nível A | Teratogênico |
 | [Venlafaxina](#farmaco-venlafaxina) | 37,5–150 mg/dia | Alternativa (nível B) | PA, retirada |
-| Flunarizina | 5–10 mg à noite | Alternativa (nível B) | Sonolência, ganho de peso, depressão, parkinsonismo |
+| [Flunarizina](#farmaco-flunarizina) | 5–10 mg à noite | Alternativa (nível B) | Sonolência, ganho de peso, depressão, parkinsonismo |
+| [Cinarizina](#farmaco-cinarizina) | Ver ficha | Profilaxia em bula; menos estudada que as acima | Sonolência, parkinsonismo |
 
 - **Tensional crônica:** [amitriptilina](#farmaco-amitriptilina) 10–25 mg à noite no início, até 25–75 mg.
 

@@ -3,7 +3,7 @@ titulo: Medicamentos na gestação e amamentação
 area: gine
 ordem: 6
 tags: grávida lactante teratogênico analgésico náusea azia antibiótico leite materno contraindicado
-fontes: ms-amamentacao-medicamentos, ms-cab32-prenatal, ms-gestacao-alto-risco, sbp-amamentacao-2017
+fontes: ms-amamentacao-medicamentos, ms-cab32-prenatal, ms-gestacao-alto-risco, sbp-amamentacao-2017, bula-luftagastro
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -20,7 +20,7 @@ Use antes de prescrever para gestante ou lactante. Conferir a ficha do fármaco;
 |---|---|---|
 | Dor e febre | [Paracetamol](#farmaco-paracetamol) | **Evitar** [dipirona](#farmaco-dipirona) (bula contraindica) e [AINE](#farmaco-ibuprofeno) (proibido no 3º trimestre) |
 | Náusea e vômito | Refeições pequenas; [metoclopramida](#farmaco-metoclopramida), [dimenidrinato](#farmaco-dimenidrinato) ou [bromoprida](#farmaco-bromoprida), com ou sem vitamina B6 | Vômito refratário, desidratação ou perda de peso: alto risco |
-| Azia | Fracionar, sem deitar após comer; antiácido | |
+| Azia | Fracionar, sem deitar após comer; [antiácido](#farmaco-antiacido-aluminio-magnesio) ou [alginato](#farmaco-alginato), com orientação médica | |
 | Infecção urinária | Ver [ITU](#tema-itu) | |
 
 ### 2. Evitar na gestação

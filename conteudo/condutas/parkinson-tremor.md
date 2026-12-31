@@ -32,7 +32,7 @@ Use diante de tremor ou lentidão de movimentos no ambulatório.
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Levodopa + carbidopa](#farmaco-levodopa-carbidopa) 250+25 | ½ comprimido 1–2×/dia, subir aos poucos; máximo 8 comprimidos/dia | O mais eficaz | Tomar 1 h antes ou depois das refeições; discinesia e flutuação com o tempo |
-| Pramipexol | Ver PCDT | Fase inicial (adia a levodopa) ou associado | **Perguntar por jogo, compras, comportamento sexual e alimentar compulsivos**, alucinação e sono súbito |
+| [Pramipexol](#farmaco-pramipexol) | Ver ficha | Fase inicial (adia a levodopa) ou associado | **Perguntar por jogo, compras, comportamento sexual e alimentar compulsivos**, alucinação e sono súbito |
 
 - Outras opções no PCDT: rasagilina e, nas flutuações, entacapona.
 - Fisioterapia faz parte do tratamento.

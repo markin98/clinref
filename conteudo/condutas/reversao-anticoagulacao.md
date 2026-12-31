@@ -52,7 +52,7 @@ Use diante de sangramento grave em quem usa anticoagulante, antiagregante ou rec
 
 > [!resumo] protamina · parcial na enoxaparina
 
-| Em uso de | Dose de protamina | Cuidados |
+| Em uso de | Dose de [protamina](#farmaco-protamina) | Cuidados |
 |---|---|---|
 | **[Heparina não fracionada](#farmaco-heparina)** | **1 mg para cada ~100 UI** (1 mL = 10 mg = 1.000 UI) | Máximo **50 mg em 10 min**. A meia-vida da heparina é de ~30 min: a necessidade cai com o tempo |
 | **[Enoxaparina](#farmaco-enoxaparina)** há < 8 h | **1 mg para cada 1 mg** | Reverte só ~60% do anti-Xa |
@@ -65,7 +65,7 @@ Use diante de sangramento grave em quem usa anticoagulante, antiagregante ou rec
 > [!resumo] parar · fibrinogênio · plasma · plaquetas
 
 - **Parar o trombolítico e a heparina**; repor volume e comprimir.
-- Heparina nas últimas 4 h: considerar protamina.
+- Heparina nas últimas 4 h: considerar [protamina](#farmaco-protamina).
 - Sem controle: **crioprecipitado** (dose em [Hemocomponentes](#tema-hemocomponentes)) com alvo de **fibrinogênio ≥ 100 mg/dL**, ou [concentrado de fibrinogênio](#farmaco-fibrinogenio); plasma e plaquetas pela reavaliação clínica e laboratorial.
 - Antifibrinolítico ([ácido tranexâmico](#farmaco-acido-tranexamico)): **última alternativa**.
 

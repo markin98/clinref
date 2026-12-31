@@ -105,7 +105,7 @@ Use para rastrear, diagnosticar e acompanhar o adulto com diabetes tipo 2. Segue
 | [Saxagliptina](#farmaco-saxagliptina) · [alogliptina](#farmaco-alogliptina) (iDPP4) | 2,5–5 mg · 25 mg, 1×/dia; ajustar ao rim | Idem | Insuficiência cardíaca |
 | [Dulaglutida](#farmaco-dulaglutida) · [tirzepatida](#farmaco-tirzepatida) | Semanal SC; ver a ficha | Peso e glicemia | Não com carcinoma medular de tireoide ou NEM 2 |
 | [Acarbose](#farmaco-acarbose) | 25–100 mg 3×/dia na primeira garfada | Glicemia pós-prandial | Gases; não na cirrose ou doença intestinal |
-| Combinados: [glibenclamida](#farmaco-glibenclamida-metformina), [glimepirida](#farmaco-glimepirida-metformina), [vildagliptina](#farmaco-vildagliptina-metformina) ou [linagliptina](#farmaco-linagliptina-metformina) + metformina; [empagliflozina + linagliptina](#farmaco-linagliptina-empagliflozina) | Ver a ficha | Menos comprimidos | Os dos componentes |
+| Combinados: [glibenclamida](#farmaco-glibenclamida-metformina), [glimepirida](#farmaco-glimepirida-metformina), [vildagliptina](#farmaco-vildagliptina-metformina) ou [linagliptina](#farmaco-linagliptina-metformina) + metformina; [empagliflozina + linagliptina](#farmaco-linagliptina-empagliflozina); metformina + [dapagliflozina](#farmaco-metformina-dapagliflozina), [empagliflozina](#farmaco-metformina-empagliflozina) (iSGLT2) ou [sitagliptina](#farmaco-metformina-sitagliptina) (iDPP4) | Ver a ficha | Menos comprimidos | Os dos componentes |
 
 Outros com ficha: [glimepirida](#farmaco-glimepirida), [linagliptina](#farmaco-linagliptina), [vildagliptina](#farmaco-vildagliptina), [pioglitazona](#farmaco-pioglitazona) (não na IC; ganho de peso), [liraglutida](#farmaco-liraglutida). Sem ficha: canagliflozina.
 

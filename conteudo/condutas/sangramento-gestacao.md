@@ -52,7 +52,7 @@ Use diante de gestante com sangramento vaginal, em qualquer idade gestacional.
 | Fatores | Cesárea ou cirurgia uterina, > 35 anos, tabagismo | Hipertensão, trauma, cocaína, tabagismo, DPP prévio |
 
 - **DPP é emergência:** 2 acessos, exames e coagulação (coágulo que não firma em 7 min = coagulopatia), cristaloide 1.000 mL se instável, sonda (diurese > 30 mL/h) e chamar o obstetra (amniotomia; parto imediato com feto viável em sofrimento).
-- **Prévia:** repouso e observação; pouco sangramento e prematuro: expectante, corticoide se < 34 semanas; hemorragia grave: parto. Não há indicação de tocólise.
+- **Prévia:** repouso e observação; pouco sangramento e prematuro: expectante, corticoide para o pulmão fetal ([betametasona](#farmaco-betametasona)) se < 34 semanas; hemorragia grave: parto. Não há indicação de tocólise.
 
 ## Em outras condutas
 

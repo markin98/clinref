@@ -3,7 +3,7 @@ titulo: Pré-eclâmpsia grave e eclâmpsia
 area: neuro
 ordem: 7
 tags: gestação puerpério convulsão sulfato de magnésio hipertensão hidralazina nifedipino HELLP
-fontes: ms-gestacao-alto-risco · nice-ng133 · phipps-pre-eclampsia · fda-magnesio · anvisa-hypomagne · sbc-has-2025 · cristalia-nitroprus
+fontes: ms-gestacao-alto-risco · nice-ng133 · phipps-pre-eclampsia · fda-magnesio · anvisa-hypomagne · sbc-has-2025 · cristalia-nitroprus · bula-celestone
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -116,7 +116,7 @@ O tratamento definitivo é a retirada do feto e da placenta.
 |---|---|
 | Eclâmpsia | Parto em qualquer idade gestacional, **depois de estabilizar** (recuperar sensório e controlar PA; em geral 4–6 h). **Não fazer cesárea durante ou logo após a crise** |
 | HELLP, edema pulmonar, insuficiência renal, descolamento de placenta, PA refratária a 3 drogas, piora laboratorial ou alteração da vitalidade fetal | Indicar o parto |
-| Grave, estável e < 34 semanas | Conduta expectante internada pela obstetrícia; corticoide para o pulmão fetal |
+| Grave, estável e < 34 semanas | Conduta expectante internada pela obstetrícia; corticoide para o pulmão fetal ([betametasona](#farmaco-betametasona) ou dexametasona; a bula da betametasona a desaconselha na pré-eclâmpsia) |
 | Via | Vaginal preferida, se mãe e feto permitirem |
 
 **Puerpério:** ainda pode haver eclâmpsia e HELLP. Magnésio em geral por 24 h; a PA pode piorar do 3º ao 6º dia; **evitar AINE**; alta com sinais de alarme.

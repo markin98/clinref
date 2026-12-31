@@ -3,7 +3,7 @@ titulo: Diarreia aguda
 area: gi
 ordem: 8
 tags: diarreia disenteria desidratação soro de reidratação oral SRO plano A B C gastroenterite
-fontes: ms-manejo-diarreia, bula-imosec
+fontes: ms-manejo-diarreia, bula-imosec, bula-tiorfan, cima-hidrasec, bula-floratil-po, cima-saccharomyces
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -59,6 +59,8 @@ Use na diarreia aguda (até 14 dias): hidratar pelo grau de desidratação; anti
 > [!resumo] sem antidiarreico · sinais de alerta
 
 - **Antidiarreicos não devem ser usados** (Ministério da Saúde). A [loperamida](#farmaco-loperamida) é contraindicada na disenteria e em criança.
+- **Adjuvantes da hidratação**, fora da orientação do Ministério (não substituem o SRO): [racecadotrila](#farmaco-racecadotrila) (não na disenteria nem na gestação) e [Saccharomyces boulardii](#farmaco-saccharomyces) (**não com cateter central, imunossupressão ou paciente crítico**).
+- Diarreia crônica ou com sangue que se repete: investigar doença inflamatória intestinal. Retocolite confirmada: [mesalazina](#farmaco-mesalazina), com gastroenterologista.
 - Voltar se: piora, sangue nas fezes, menos diurese, muita sede, vômitos repetidos, recusa alimentar ou sem melhora em 2 dias.
 - Mais de 14 dias: investigar.
 

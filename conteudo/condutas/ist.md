@@ -3,7 +3,7 @@ titulo: IST — abordagem sindrômica e tratamento
 area: infecto
 ordem: 4
 tags: IST DST uretrite gonorreia gonococo clamídia corrimento uretral vaginal cervicite vaginose candidíase tricomoníase DIP doença inflamatória pélvica epididimite úlcera genital herpes genital condiloma HPV cancroide cancro mole LGV donovanose violência sexual ceftriaxona doxiciclina azitromicina metronidazol fluconazol miconazol aciclovir
-fontes: ms-pcdt-ist-2022, ms-pcdt-pep-2024, ms-nt14-sifilis-2023, cdc-ist-2021
+fontes: ms-pcdt-ist-2022, ms-pcdt-pep-2024, ms-nt14-sifilis-2023, cdc-ist-2021, bula-pletil, fda-valtrex, bula-canesten-creme, br-flogo-rosa
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -53,11 +53,15 @@ Use diante de corrimento, úlcera genital, verruga, dor pélvica ou testicular c
 |---|---|---|---|
 | Metronidazol | 500 mg VO 12/12 h por 7 dias | Vaginose (inclusive gestante); tricomoníase | Sem álcool; vaginose não trata parceria |
 | Metronidazol dose única | 2 g VO | Tricomoníase (inclusive gestante) | **Tratar a parceria** com o mesmo esquema |
+| [Tinidazol](#farmaco-tinidazol) | Ver ficha (dose única) | Alternativa na tricomoníase | Tratar a parceria; não na amamentação |
 | Metronidazol gel vaginal 100 mg/g | 1 aplicador à noite por 5 dias | Vaginose, via tópica | 2ª opção geral: clindamicina 300 mg 12/12 h por 7 dias |
 | Miconazol creme 2% (ou outro imidazólico) | 1 aplicador à noite por 7 dias | Candidíase (1ª opção) | **Gestante e lactante: só via vaginal**; nistatina 100.000 UI por 14 dias como alternativa |
 | Fluconazol | 150 mg VO, dose única | Candidíase, 2ª opção | Complicada ou recorrente: dias 1, 4 e 7, depois semanal por 6 meses |
 
 Candidíase só exige tratar a parceria sintomática.
+
+- Vulvite ou balanite por Candida: [clotrimazol](#farmaco-clotrimazol) creme (bula).
+- [Benzidamina](#farmaco-benzidamina) em lavagem vaginal: só alívio; não trata candidíase nem tricomoníase.
 
 ### 4. Doença inflamatória pélvica
 > [!resumo] Dor pélvica: limiar baixo para tratar · rever em 3 dias
@@ -96,6 +100,7 @@ Sífilis: dose em [Sífilis](#tema-sifilis).
 | [Aciclovir](#farmaco-aciclovir) | 400 mg VO 8/8 h ou 800 mg 12/12 h por 5 dias | Recidiva | Iniciar no pródromo |
 | [Aciclovir](#farmaco-aciclovir) | 400 mg VO 12/12 h por até 6 meses (até 2 anos) | Supressão, mais de 6 episódios/ano | Avaliar função renal e hepática; na gestação, 400 mg 8/8 h a partir de 36 semanas |
 | [Aciclovir](#farmaco-aciclovir) EV | {peso:5-10:mg:0} 8/8 h por 5–7 dias — sem máx. definido na fonte | Lesão extensa no imunossuprimido | Até resolução clínica |
+| [Valaciclovir](#farmaco-valaciclovir) | Ver ficha | Alternativa com menos tomadas: 1º episódio, recorrência e supressão | Ajustar à função renal |
 | Azitromicina | 1 g VO, dose única | Cancroide | Tratar parceria mesmo sem sintomas; alternativa: [ceftriaxona](#farmaco-ceftriaxona) 250 mg IM |
 | [Doxiciclina](#farmaco-doxiciclina) | 100 mg VO 12/12 h por 21 dias | LGV | Gestante: azitromicina 1 g por semana, 21 dias; parceria sem sintomas: azitromicina 1 g única |
 | Azitromicina semanal | 1 g VO 1×/semana, no mínimo 3 semanas | Donovanose, até cicatrizar | Alternativa: [doxiciclina](#farmaco-doxiciclina) 100 mg 12/12 h ≥ 21 dias; não exige tratar parceria |

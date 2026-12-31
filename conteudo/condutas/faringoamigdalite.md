@@ -3,7 +3,7 @@ titulo: IVAS e faringoamigdalite
 area: infecto
 ordem: 2
 tags: IVAS amigdalite faringite dor de garganta Centor estreptococo penicilina benzatina amoxicilina cefalexina azitromicina alergia a penicilina escarlatina abscesso periamigdaliano
-fontes: cdc-faringite, nice-faringite, centor-2021, idsa-faringite-2025, bmj-corticoide-garganta, fda-ibuprofeno, fda-amoxicilina, sbc-valvopatias-2026
+fontes: cdc-faringite, nice-faringite, centor-2021, idsa-faringite-2025, bmj-corticoide-garganta, fda-ibuprofeno, fda-amoxicilina, sbc-valvopatias-2026, fda-cefadroxila, br-ciflogex
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -53,6 +53,7 @@ A IDSA (2025) sugere usar um escore para escolher quem testar. O exame clínico 
 | Clindamicina | 300 mg VO 8/8 h por 10 dias | Alergia com reação imediata | Há resistência |
 | Claritromicina | 250 mg VO 12/12 h por 10 dias | Alergia com reação imediata | Há resistência |
 
+- [Cefadroxila](#farmaco-cefadroxila): opção de bula em 1 tomada por dia, mesma restrição da cefalexina na alergia; a bula não garante prevenção de febre reumática.
 - **Completar os 10 dias** (exceto benzatina e azitromicina). Iniciar até 9 dias dos sintomas ainda previne [febre reumática](#tema-febre-reumatica).
 - Volta à escola ou ao trabalho: sem febre e após 12–24 h de antibiótico.
 
@@ -66,6 +67,7 @@ A IDSA (2025) sugere usar um escore para escolher quem testar. O exame clínico 
 | Ibuprofeno | 400 mg VO a cada 4–6 h, se precisar (máx. 3,2 g/dia) | Dor e febre | Evitar em úlcera, doença renal, fim da gestação |
 | [Dexametasona](#farmaco-dexametasona) | 10 mg, dose única, VO ou IM | Só em dor intensa, decisão compartilhada | **Não é rotina** (recomendação fraca). Não vale para imunossuprimido, dor recorrente ou menor de 5 anos |
 
+- [Benzidamina](#farmaco-benzidamina) (pastilha ou spray, a partir de 6 anos): alívio local, não trata a infecção.
 - Líquidos e repouso relativo. A dor costuma durar até 1 semana; antibiótico encurta pouco.
 - **Voltar** se piorar rápido, se não melhorar em 1 semana, ou com dificuldade de engolir saliva, abrir a boca ou respirar.
 

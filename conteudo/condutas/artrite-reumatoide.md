@@ -83,6 +83,7 @@ Use diante de artrite de pequenas articulações, simétrica, com rigidez matina
 | Remissão sustentada por 6 a 12 meses | Retirada gradual do biológico, mantendo o sintético |
 
 - Hidroxicloroquina sozinha é pouco efetiva.
+- [Ciclosporina](#farmaco-ciclosporina): opção do PCDT, com o especialista (dose na ficha; vigiar rim e PA).
 - Biológicos: anti-TNF ([adalimumabe](#farmaco-adalimumabe), [etanercepte](#farmaco-etanercepte), [infliximabe](#farmaco-infliximabe), [golimumabe](#farmaco-golimumabe), [certolizumabe](#farmaco-certolizumabe)), [abatacepte](#farmaco-abatacepte), [tocilizumabe](#farmaco-tocilizumabe); [rituximabe](#farmaco-rituximabe) só se não puder ou falharem os outros.
 - JAK: [tofacitinibe](#farmaco-tofacitinibe), [baricitinibe](#farmaco-baricitinibe), [upadacitinibe](#farmaco-upadacitinibe).
 - Sem exercício e reabilitação o tratamento fica incompleto; parar de fumar; atualizar vacinas.

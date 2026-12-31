@@ -55,7 +55,7 @@ Manter a PQT-U se ainda em tratamento; após a alta, não reintroduzir só pela 
 |---|---|---|---|
 | [Prednisona](#farmaco-prednisona) | {peso:1:mg/dia:0:80} — máx. 80 mg/dia (teto da febre reumática, SBC) | Reação tipo 1 (reversa) e neurite; tipo 2 com neurite, orquite ou episclerite | Reduzir 10 mg a cada 15 dias até 20; 5 mg a cada 15 dias até 5; 5 mg/dia por 15 dias e em dias alternados por 15. Em média ≥ 6 meses |
 | [Talidomida](#farmaco-talidomida) | 100–400 mg/dia | Reação tipo 2 (eritema nodoso), **só a partir de 18 anos** (PCDT) | **Teratogênica: proibida na gestante**; controle especial. Com corticoide, somar AAS 100 mg/dia |
-| Pentoxifilina | Ver protocolo | Tipo 2 sem poder usar talidomida e sem indicação de corticoide | — |
+| [Pentoxifilina](#farmaco-pentoxifilina) | Ver protocolo | Tipo 2 sem poder usar talidomida e sem indicação de corticoide | — |
 
 - Antes do corticoide, tratar estrongiloides: [albendazol](#farmaco-albendazol) 400 mg/dia por 3 dias ou [ivermectina](#farmaco-ivermectina) 200 mcg/kg em dose única.
 

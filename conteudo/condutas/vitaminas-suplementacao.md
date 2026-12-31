@@ -36,7 +36,7 @@ Use para escolher a reposição de vitaminas e ferro. A dose fica na ficha; só 
 
 | Fármaco | Dose | Quando | Preparo e cuidados |
 |---|---|---|---|
-| Sacarato de hidróxido férrico EV (Noripurum, ampola 100 mg/5 mL) | 100–200 mg de ferro por vez, 1–3×/semana, com 48 h entre elas; **máx. 300 mg por infusão**. Total: (Hb alvo − Hb atual) × peso × 2,4 + 500 mg | Indicações acima; gestante só a partir do 2º trimestre | Diluir 1 mL em 20 mL de SF 0,9%; 100 mg em ≥ 15 min, 200 mg em ≥ 30 min; em serviço com suporte para reação anafilactoide |
+| [Sacarato de hidróxido férrico](#farmaco-ferro-sacarato) EV (Noripurum, ampola 100 mg/5 mL) | 100–200 mg de ferro por vez, 1–3×/semana, com 48 h entre elas; **máx. 300 mg por infusão**. Total: (Hb alvo − Hb atual) × peso × 2,4 + 500 mg | Indicações acima; gestante só a partir do 2º trimestre | Diluir 1 mL em 20 mL de SF 0,9%; 100 mg em ≥ 15 min, 200 mg em ≥ 30 min; em serviço com suporte para reação anafilactoide |
 
 - Vigiar durante a infusão e nos primeiros 30 minutos: hipotensão, febre, náusea, reação no local; extravasamento mancha a pele.
 - Dose-teste: o PCDT diz que não é necessária; há protocolo hospitalar que a faz (1 mL do diluído em 15 min). Seguir o do serviço.
