@@ -51,7 +51,7 @@ Use diante de dor aguda no plantão, para escolher analgésico e anti-inflamató
 | [Diclofenaco](#farmaco-diclofenaco) | 100–150 mg/dia em 2–3 tomadas | Dor inflamatória | Máx. 150 mg/dia. |
 | [Nimesulida](#farmaco-nimesulida) | 100 mg 12/12 h | Segunda linha | **No máximo 15 dias**; fora na hepatopatia e em < 12 anos. |
 | [Celecoxibe](#farmaco-celecoxibe) | 400 mg (+200 mg no dia 1 se preciso), depois 200 mg 12/12 h | Risco digestivo | Mantém o risco cardiovascular. |
-| Tenoxicam 20 mg comprimido (Tilatil) | 20 mg 1×/dia | Alternativa, ≥ 18 anos | Inteiro, com a refeição. |
+| [Tenoxicam](#farmaco-tenoxicam) 20 mg comprimido (Tilatil) | 20 mg 1×/dia | Alternativa, ≥ 18 anos | Inteiro, com a refeição. |
 | [Meloxicam](#farmaco-meloxicam) | Ver ficha | Dor e inflamação de osteoartrite ou artrite reumatoide, 1×/dia | Ver passo 1. |
 | [Etoricoxibe](#farmaco-etoricoxibe) | Ver ficha | Risco digestivo, tomada única | **Contraindicado na IC, cardiopatia isquêmica e doença arterial ou cerebrovascular.** |
 | [Paracetamol + tramadol](#farmaco-paracetamol-tramadol) | Ver ficha | Dor moderada a intensa | Convulsão e serotonina; somar o [paracetamol](#farmaco-paracetamol) do dia. |

@@ -23,7 +23,7 @@ Use diante de dormência, formigamento, queimação ou fraqueza de nervo perifé
 | Suspeita de Guillain-Barré | Internar; capacidade vital forçada a cada 6–8 h |
 | Capacidade vital < 15 mL/kg | **Intubar** |
 | Não consegue erguer a cabeça do travesseiro, disautonomia | Sinal de gravidade |
-| Tratamento (com o especialista) | Imunoglobulina IV ou plasmaférese; **não usar corticoide** |
+| Tratamento (com o especialista) | [Imunoglobulina IV](#farmaco-imunoglobulina-humana) ou plasmaférese; **não usar corticoide** |
 | Início agudo ou rápido, assimétrico, predomínio motor ou autonômico | Neurologia com urgência e ENMG |
 | Alteração de fala, visão, ataxia, pares cranianos ou esfíncteres | Pensar em lesão do sistema nervoso central |
 

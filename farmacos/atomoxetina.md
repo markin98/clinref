@@ -6,7 +6,7 @@ marcas: Atentah
 uso: TDAH em adultos e crianças a partir de 6 anos.
 alertas: **Aumenta a ideação suicida em crianças e adolescentes a partir de 6 anos** (alerta em destaque da bula, o boxed warning): observar de perto nos primeiros meses e a cada mudança de dose (bula). **Lesão hepática grave rara**: suspender e não reintroduzir se houver icterícia ou prova hepática alterada (bula). **Contraindicada com IMAO ou até 14 dias depois, no glaucoma de ângulo fechado e no feocromocitoma** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -120,4 +120,32 @@ Doses pela bula americana do Strattera. A marca brasileira (Atentah) e as aprese
 - Mais de 80% sai na urina como glicuronídeo do 4-hidroxi, e menos de 3% inalterado (bula).
 - Prevalência de metabolizador lento: cerca de 7% em brancos e 2% em asiáticos e em negros (bula).
 
-**Fontes:** fda-strattera, rename-2024
+## Aprofundar
+
+### Alvos
+
+- Transportadores humanos clonados: NET com Ki de 5 nM, SERT de 77 nM e DAT de 1.451 nM, ou seja, seletividade de cerca de 15 vezes pelo NET sobre o SERT e de quase 300 vezes sobre o DAT (Bymaster 2002).
+- ChEMBL concorda na ordem de grandeza: NET com IC50 de ~5 nM, SERT de ~180 nM e DAT de ~3.000 nM (ChEMBL).
+- Em PET em macacos rhesus, com doses clinicamente relevantes, ocupou também o transportador de serotonina, além do NET (Fu 2022).
+- Canal hERG (KCNH2): IC50 de ~2.100 nM (ChEMBL); a bula cita QT longo só como achado raro na superdose (bula).
+
+### Do bloqueio ao efeito
+
+- Bloquear o NET impede a recaptação de noradrenalina e a faz subir na fenda sináptica; acredita-se que o efeito no TDAH venha daí, mas o mecanismo exato não é conhecido (Fu 2022).
+- No córtex pré-frontal (CPF), o NET também capta dopamina; bloqueá-lo sobe a dopamina extracelular ali (Fu 2022; Bymaster 2002).
+- Em ratos, a atomoxetina triplicou noradrenalina e dopamina extracelulares no CPF, sem mudar a dopamina no estriado nem no núcleo accumbens; o metilfenidato subiu a dopamina também nessas duas regiões (Bymaster 2002).
+- A expressão do marcador de atividade neuronal Fos subiu 3,7 vezes no CPF e não no estriado nem no accumbens (Bymaster 2002).
+- Os autores sugerem que isso afasta o efeito motor e o potencial de abuso do metilfenidato (Bymaster 2002); na bula, o estudo de potencial de abuso não mostrou propriedade estimulante (bula).
+
+### Circuitos
+
+| Via | O que a atomoxetina faz | Na prática |
+|---|---|---|
+| **Córtex pré-frontal** (atenção e função executiva) | Sobe noradrenalina e dopamina extracelulares, ~3 vezes em ratos (Bymaster 2002); no TDAH, a entrada de catecolamina no CPF está reduzida (Fu 2022) | Alvo provável do efeito terapêutico; a bula manda reavaliar periodicamente o uso prolongado |
+| **Córtex frontal inferior direito** | Área-chave de disfunção no TDAH durante a inibição; a atomoxetina melhora o controle inibitório regulando essa região (Fu 2022) | Estudo de imagem; sem dose própria |
+| **Estriado e núcleo accumbens** | Sem aumento de dopamina em ratos (Bymaster 2002) | Menos efeito motor e sem potencial de abuso nos estudos citados (Bymaster 2002); a bula registra só autoadministração inadequada isolada |
+| **Redes em repouso** (fALFF por RM funcional) | A melhora da desatenção correlacionou com fALFF maior no giro lingual esquerdo; a de hiperatividade, com fALFF menor nas regiões pré e pós-central (Fu 2022) | Efeito diferente do metilfenidato em criança (Fu 2022) |
+| **Fígado** (CYP2D6) | Metaboliza o fármaco, e o polimorfismo muda a exposição (Fu 2022) | A bula ajusta o intervalo de titulação para 4 semanas em metabolizador lento ou com inibidor forte |
+| **Hipocampo** (CA3–CA1) | Em modelo murino de TDAH, reconstituiu a potenciação de longa duração (Fu 2022) | Uma via possível, ainda não estabelecida |
+
+**Fontes:** fda-strattera, rename-2024, fu-2022, bymaster-2002, chembl

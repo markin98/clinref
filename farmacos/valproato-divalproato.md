@@ -6,7 +6,7 @@ marcas: Depakote, Depakene, Divalcon ER
 uso: Mania aguda (inclusive mista), epilepsia e profilaxia da enxaqueca.
 alertas: **Teratogênico:** não usar em mulher que pode engravidar fora da prevenção de gravidez. **Hepatotoxicidade e pancreatite fatais** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -158,4 +158,28 @@ atualizado: 2026-12-30
 
 - Depakote, Depakene e Divalcon ER (Abbott).
 
-**Fontes:** abbott-depakote-br, abbott-divalcon-er-br, abbott-depakene-br, fda-valproato, nice-cg185, nice-cg192, rename-2024, canmat-bipolar-2018
+## Aprofundar
+
+### Alvos
+
+- Não há um alvo único: age ao mesmo tempo em GABA, glutamato, canais iônicos e expressão gênica (Romoli 2019).
+- Histona desacetilases das classes I e II: inibição fraca (Romoli 2019), com IC50 de dezenas a centenas de µM na HDAC1, 2 e 3 (ChEMBL).
+- Canais: reduz correntes de sódio rápidas e persistentes, bloqueia canal de cálcio tipo T e, em concentração alta, aumenta correntes de potássio (Romoli 2019). O peso disso no efeito é contestado (Romoli 2019).
+
+### Do bloqueio ao efeito
+
+- GABA: aumenta a disponibilidade na sinapse e a resposta nos receptores GABA-A e GABA-B; a concentração cerebral de GABA sobe (Romoli 2019).
+- Glutamato: em ratos, reduz as respostas excitatórias por NMDA e cainato no córtex pré-frontal medial (Romoli 2019).
+- Disparo repetitivo: limita a descarga de alta frequência mais do que o disparo normal (Romoli 2019).
+- Ao inibir a HDAC, muda a transcrição de genes e a via BDNF/TrkB; são efeitos lentos, que podem persistir depois da suspensão (Romoli 2019).
+
+### Circuitos
+
+| Via | O que o valproato faz | Na prática |
+|---|---|---|
+| **Inibição GABAérgica** em todo o cérebro | Reforça a transmissão antes e depois da sinapse (Romoli 2019) | Base proposta do amplo espectro antiepiléptico (Romoli 2019) |
+| **Córtex pré-frontal** | Menos excitação glutamatérgica; pela ativação de 5-HT1A, mais liberação de dopamina, em estudos experimentais (Romoli 2019) | Ligado às ações psiquiátricas (Romoli 2019) |
+| **Dopamina no estriado** | Em 23 bipolares II eutímicos, quanto maior o nível de valproato, menor a disponibilidade do transportador de dopamina, que estava alta em relação aos controles (Hsueh 2021) | Sugere que o sistema dopaminérgico participa do efeito estabilizador; estudo pequeno (Hsueh 2021) |
+| **Serotonina e dopamina no hipocampo e no estriado** | Aumenta os níveis extracelulares, o que não parece explicar o efeito anticrise (Romoli 2019) | Relevância clínica incerta |
+
+**Fontes:** abbott-depakote-br, abbott-divalcon-er-br, abbott-depakene-br, fda-valproato, nice-cg185, nice-cg192, rename-2024, canmat-bipolar-2018, romoli-2019, chembl, hsueh-2021

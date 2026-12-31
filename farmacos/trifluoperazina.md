@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria]
 uso: Esquizofrenia e outras manifestações psicóticas (antipsicótico típico, fenotiazina de alta potência); nos EUA, também ansiedade não psicótica por curto prazo.
 alertas: **Idosos com psicose relacionada à demência: maior risco de morte** (bula EUA). **Síndrome neuroléptica maligna: suspender o antipsicótico na hora** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -171,4 +171,32 @@ atualizado: 2026-12-30
 
 - Stelazine (Brasil) (bula BR). Nos EUA, só genéricos de cloridrato de trifluoperazina (bula EUA).
 
-**Fontes:** fda-trifluoperazina, consultaremedios-stelazine, rename-2024, anvisa-rdc-985-2025
+## Aprofundar
+
+### Alvos
+
+- D2 (rato): Ki de ~2 nM e Kd de ~0,5 nM, afinidade alta; é o alvo do efeito antipsicótico (ChEMBL; bula BR).
+- 5-HT2 (rato): Ki de ~5 nM; α1-adrenérgico (rato): Ki de ~29 nM; receptor sigma-1 (humano): Ki de ~15 nM; 5-HT1A (rato): Ki de ~411 nM (ChEMBL).
+- Medidas isoladas por alvo, de ensaios e espécies diferentes: usar só como ordem de grandeza (ChEMBL).
+- A bula brasileira acrescenta antagonismo de receptores α-adrenérgicos, serotoninérgicos, H1 e muscarínicos, sem números (bula BR).
+- Calmodulina: Kd de ~1 µM; hERG: Ki e IC50 de ~5–6 µM, bem abaixo da afinidade por D2 (ChEMBL).
+
+### Do bloqueio ao efeito
+
+- A chance de resposta clínica, de hiperprolactinemia e de efeitos extrapiramidais sobe quando a ocupação D2 passa de 65%, 72% e 78%, em primeiro episódio de esquizofrenia tratado com haloperidol (Kapur 2000). Os limiares vêm do haloperidol, e a trifluoperazina não foi medida.
+- Em meta-análise, o risco de efeito extrapiramidal sobe forte acima de 75–85% de ocupação D2; a trifluoperazina não está entre os 16 antipsicóticos de segunda geração e o haloperidol incluídos (Siafis 2023).
+- A bula americana descreve a distonia como mais frequente e grave com antipsicóticos de alta potência e doses maiores, em homens e jovens, e classifica a trifluoperazina como fenotiazina de alta potência (bula EUA).
+
+### Circuitos
+
+| Via | O que a trifluoperazina faz | Na prática |
+|---|---|---|
+| **Mesolímbica** | Bloqueio D2 (ChEMBL; bula BR) | Efeito antipsicótico; dose ótima em 2–3 semanas (bula) |
+| **Nigroestriatal** | O mesmo bloqueio D2 sobre o movimento (Kapur 2000) | Acatisia, distonia e parkinsonismo; distonia mais frequente com antipsicótico de alta potência, em homens e jovens (bula EUA) |
+| **Tuberoinfundibular** (prolactina) | Aumento de prolactina, que as fenotiazinas mantêm de forma persistente (bula EUA) | Galactorreia, amenorreia, ginecomastia (bula EUA) |
+| **α1-adrenérgico** (vascular) | Ki de ~29 nM no α1 (ChEMBL) | Hipotensão e quedas; no idoso, cuidado adicional (bula EUA) |
+| **H1 e muscarínico** (sedação, autonômico) | Antagonismo descrito na bula brasileira (bula BR) | Sonolência, boca seca, constipação, retenção urinária (bula EUA) |
+| **Coração** (hERG) | Ki e IC50 de ~5–6 µM no hERG (ChEMBL) | Alterações do ECG, em geral inespecíficas e reversíveis, e morte súbita relatada com fenotiazinas (bula EUA) |
+| **Calmodulina** | Kd de ~1 µM (ChEMBL) | Alvo não ligado a nenhum efeito clínico na ficha |
+
+**Fontes:** fda-trifluoperazina, consultaremedios-stelazine, rename-2024, anvisa-rdc-985-2025, kapur-2000, siafis-2023, chembl

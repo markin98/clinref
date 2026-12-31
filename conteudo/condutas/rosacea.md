@@ -29,15 +29,15 @@ Use diante de vermelhidão no centro da face, com ou sem pápulas e pústulas, n
 |---|---|
 | Rubor transitório | Só medidas de base |
 | Eritema persistente | [Brimonidina](#farmaco-brimonidina) 0,5% gel; laser ou luz pulsada |
-| Pápulas e pústulas leves a moderadas | Ácido azelaico, [ivermectina](#farmaco-ivermectina) 1% ou metronidazol tópico; [doxiciclina](#farmaco-doxiciclina) |
-| Graves | Ivermectina tópica, [doxiciclina](#farmaco-doxiciclina) ou [isotretinoína](#farmaco-isotretinoina) em dose baixa (especialista) |
+| Pápulas e pústulas leves a moderadas | [Ácido azelaico](#farmaco-acido-azelaico), [ivermectina](#farmaco-ivermectina) 1% ou [metronidazol](#farmaco-metronidazol) tópico; [doxiciclina](#farmaco-doxiciclina) |
+| Graves | [Ivermectina](#farmaco-ivermectina) tópica, [doxiciclina](#farmaco-doxiciclina) ou [isotretinoína](#farmaco-isotretinoina) em dose baixa (especialista) |
 | Telangiectasias e fima | Laser, luz ou cirurgia |
 | Ocular | Higiene das pálpebras, [lágrima artificial](#farmaco-lagrima-artificial); grave: [doxiciclina](#farmaco-doxiciclina) |
 
 | Fármaco | Dose | Quando | Cuidados |
 |---|---|---|---|
-| Metronidazol 0,75% gel ou creme, ou 1% creme | Conforme a bula | Pápulas e pústulas; manutenção | — |
-| Ácido azelaico 15% gel ou 20% creme | Conforme a bula | Pápulas e pústulas; manutenção | — |
+| [Metronidazol](#farmaco-metronidazol) 0,75% gel ou creme, ou 1% creme | Conforme a bula | Pápulas e pústulas; manutenção | — |
+| [Ácido azelaico](#farmaco-acido-azelaico) 15% gel ou 20% creme | Conforme a bula | Pápulas e pústulas; manutenção | — |
 | [Ivermectina](#farmaco-ivermectina) 1% creme | Conforme a bula | Pápulas e pústulas; manutenção | — |
 | [Brimonidina](#farmaco-brimonidina) 0,5% gel | Conforme a bula | Eritema persistente | Pode irritar |
 | [Doxiciclina](#farmaco-doxiciclina) | **40 mg/dia** (dose anti-inflamatória; no Brasil, manipulada) | Moderada a grave ou ocular | Não na gestação nem até os 8 anos |

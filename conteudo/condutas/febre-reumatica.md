@@ -70,9 +70,9 @@ Via oral e alergia: ver [IVAS e faringoamigdalite](#tema-faringoamigdalite). Na 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Penicilina G benzatina](#farmaco-penicilina-benzatina)** | **≤ 27 kg: 600.000 UI; > 27 kg: 1.200.000 UI**, IM, **a cada 21 dias** | Escolha, inclusive na gestante com valvopatia reumática | [Lidocaína](#farmaco-lidocaina) 2% sem vasoconstritor, 0,25 mL, reduz a dor |
-| Penicilina V | 250 mg VO 12/12 h | Só excepcionalmente | Cerca de 10 vezes menos eficaz que a benzatina |
-| Eritromicina | 250 mg VO 12/12 h | Alergia a penicilina | Pode ser usada até a dessensibilização |
-| Sulfadiazina | 1 g/dia VO | Alergia a penicilina | Idem |
+| [Penicilina V](#farmaco-penicilina-v) | 250 mg VO 12/12 h | Só excepcionalmente | Cerca de 10 vezes menos eficaz que a benzatina |
+| [Eritromicina](#farmaco-eritromicina) | 250 mg VO 12/12 h | Alergia a penicilina | Pode ser usada até a dessensibilização |
+| [Sulfadiazina](#farmaco-sulfadiazina) | 1 g/dia VO | Alergia a penicilina | Idem |
 
 | Situação | Duração (o que for mais longo) |
 |---|---|

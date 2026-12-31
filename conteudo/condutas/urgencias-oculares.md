@@ -48,7 +48,7 @@ Suspeitar: laceração visível, Seidel positivo, câmara rasa ou funda, pupila 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Pomada de eritromicina ou bacitracina + polimixina | Até reepitelizar | Abrasão comum | Sem corticoide |
+| Pomada de [eritromicina](#farmaco-eritromicina) ou bacitracina + polimixina | Até reepitelizar | Abrasão comum | Sem corticoide |
 | [Ciprofloxacino](#farmaco-ciprofloxacino) 0,3% | Ver ficha | Usuário de lente | Cobrir Pseudomonas |
 | [Ciclopentolato](#farmaco-ciclopentolato) 1% | 1 dose | Abrasão > 10 mm² | Ângulo estreito |
 
@@ -63,7 +63,7 @@ Dor, fotofobia, mancha branca ou opacidade que cora, às vezes hipópio. Fatores
 
 - **Oftalmologista no mesmo dia**, com raspado e cultura antes do antibiótico quando possível.
 - Se houver demora: fluoroquinolona muito frequente ([moxifloxacino](#farmaco-moxifloxacino-oftalmico) ou [ciprofloxacino](#farmaco-ciprofloxacino), ver fichas), sem corticoide e sem curativo.
-- Trauma vegetal ou evolução lenta com lesões satélites: fungo (natamicina 5% para filamentosos, anfotericina B para leveduras; HC-UFMG).
+- Trauma vegetal ou evolução lenta com lesões satélites: fungo (natamicina 5% para filamentosos, [anfotericina B](#farmaco-anfotericina-b) para leveduras; HC-UFMG).
 - Lesão ramificada: herpes; antiviral e nada de corticoide.
 
 ### 5. Uveíte anterior

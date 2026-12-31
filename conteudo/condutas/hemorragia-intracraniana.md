@@ -42,7 +42,7 @@ Use diante de adulto com hemorragia intraparenquimatosa **espontânea** (não tr
 |---|---|
 | [Varfarina](#farmaco-varfarina) (INR alterado) | **[Complexo protrombínico](#farmaco-complexo-protrombinico) + [vitamina K](#farmaco-vitamina-k) EV**; alvo INR < 1,3 em até 1 h |
 | [Dabigatrana](#farmaco-dabigatrana) | Idarucizumabe imediato |
-| [Apixabana](#farmaco-apixabana), [rivaroxabana](#farmaco-rivaroxabana), edoxabana | Reversor específico; a ESO sugere considerar andexanete (apixabana ou rivaroxabana há < 15 h) |
+| [Apixabana](#farmaco-apixabana), [rivaroxabana](#farmaco-rivaroxabana), [edoxabana](#farmaco-edoxabana) | Reversor específico; a ESO sugere considerar andexanete (apixabana ou rivaroxabana há < 15 h) |
 | Antiagregante | **Não transfundir plaquetas** |
 
 - Doses e alternativas: [Reversão de anticoagulação](#tema-reversao-anticoagulacao).
@@ -87,7 +87,7 @@ Use diante de adulto com hemorragia intraparenquimatosa **espontânea** (não tr
 | Idade ≥ 80 anos | 1 |
 
 - Total de 0 a 6; quanto maior, maior a mortalidade em 30 dias.
-- Volume pelo método ABC/2 na TC inicial.
+- Volume pelo método [ABC](#farmaco-abacavir)/2 na TC inicial.
 - Serve para prognóstico; **não usar sozinho para limitar tratamento**.
 
 ## Definição

@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Psicose aguda e esquizofrenia (comprimido); fase aguda com agitação, efeito de 2–3 dias (Acuphase); manutenção quando a adesão ao oral é difícil (Depot).
 alertas: **Contraindicado com nível de consciência reduzido por qualquer causa (álcool, barbitúrico, opioide) ou coma** (bula). **Síndrome neuroléptica maligna** e, em idosos com demência, pequeno aumento do risco de morte (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -203,4 +203,34 @@ atualizado: 2026-12-30
 - Espanha: Clopixol (comprimidos e gotas), Clopixol Acufase, Clopixol Depot (CIMA).
 - Estados Unidos: sem produto com bula no DailyMed (DailyMed).
 
-**Fontes:** anvisa-clopixol-cp, anvisa-clopixol-inj, aemps-clopixol-cp, aemps-clopixol-acuphase, aemps-clopixol-depot, dailymed-zuclopentixol, rename-2024, anvisa-rdc-985-2025
+## Aprofundar
+
+### Alvos
+
+- In vitro, afinidade alta por D1, D2, α1-adrenérgico e 5-HT2; fraca por H1; nenhuma por muscarínicos nem α2 (bula BR; CIMA). **Ki numérico de D1, D2, α1 e 5-HT2 não foi achado em fonte aberta nesta leva.**
+- ChEMBL traz só 5-HT6, com Ki de ~169 nM (ChEMBL); nenhum dado de D2 no ChEMBL para a molécula.
+- Em PET, 12,5 mg de acetato de zuclopentixol IM em 3 voluntários saudáveis ocuparam D2 em 51–75% após 7 h e em 75–87% após 31 h (Nyberg 1995).
+- Com isso, os autores estimam que 50–150 mg de Acuphase deem ocupação D2 muito alta por vários dias, e pedem atenção aos sintomas extrapiramidais agudos (Nyberg 1995). Amostra de 3 pessoas, sem pacientes.
+- Para o decanoato, estudo de modelagem usa EC50 de 1,158 µg/L para ocupação estriatal D2, com Vmax de 100% (O'Neill 2025). No estudo, os níveis plasmáticos médios foram de 79,0 µg/L no pico e de 32,6 µg/L no vale (O'Neill 2025).
+
+### Do bloqueio ao efeito
+
+- A chance de resposta clínica, de hiperprolactinemia e de efeitos extrapiramidais sobe quando a ocupação D2 passa de 65%, 72% e 78%, respectivamente, em primeiro episódio de esquizofrenia com haloperidol (Kapur 2000). Os limiares vêm de um único fármaco, o haloperidol.
+- Em meta-análise com haloperidol e antipsicóticos de segunda geração, o risco de efeito extrapiramidal sobe forte acima de 75–85% de ocupação D2 (Siafis 2023).
+- Em dados de prescrição na Noruega, o uso concomitante de anticolinérgico foi maior com flufenazina, **zuclopentixol**, haloperidol e perfenazina que com os demais; alta ação D2 e razão 5-HT2A/D2 alta coincidiram com mais uso (Gjerden 2009).
+- Nos depósitos, a queda de ocupação D2 é mais lenta que no oral, mas a suspensão abrupta do decanoato ainda produz queda de ocupação maior que a considerada segura em modelagem; para parar, é preciso migrar ao oral (O'Neill 2024).
+- Em estudo piloto com 10 pessoas em flupentixol ou zuclopentixol depot, queda mais rápida da ocupação D2 correlacionou com piora dos sintomas positivos (O'Neill 2025).
+
+### Circuitos
+
+| Via | O que o zuclopentixol faz | Na prática |
+|---|---|---|
+| **Mesolímbica** (psicose) | Bloqueio D2; efeito antipsicótico ligado ao bloqueio de dopamina, com possível contribuição do 5-HT (bula BR) | Resposta com ocupação acima de ~65% (Kapur 2000, haloperidol) |
+| **Nigroestriatal** (movimento) | Ocupação D2 alta e prolongada após o acetato (Nyberg 1995) | Parkinsonismo, distonia e acatisia; a bula manda tratar com redução de dose ou antiparkinsoniano, sem uso de rotina como profilaxia (bula BR) |
+| **Tuberoinfundibular** (prolactina) | Aumenta a prolactina sérica, como a maioria dos neurolépticos (bula BR) | Galactorreia, amenorreia, ginecomastia, disfunção sexual (bula BR) |
+| **α1-adrenérgico** (vascular) | Afinidade alta por α1 in vitro (bula BR) | Hipotensão está entre os efeitos adversos descritos (bula BR) |
+| **H1** (sedação) | Afinidade fraca (bula BR); sedação transitória dependente da dose, com tolerância rápida (bula BR) | No Acuphase, sedação significativa em 2 h e máxima em ~8 h (CIMA) |
+| **Coração** | QT longo, torsades e morte súbita raros, relatados (bula BR) | Evitar outros fármacos que alongam o QT |
+| **Fígado** (CYP2D6) | Parte do metabolismo é por CYP2D6, com polimorfismo (bula BR) | Inibidores do CYP2D6 podem reduzir a depuração (bula BR) |
+
+**Fontes:** anvisa-clopixol-cp, anvisa-clopixol-inj, aemps-clopixol-cp, aemps-clopixol-acuphase, aemps-clopixol-depot, dailymed-zuclopentixol, rename-2024, anvisa-rdc-985-2025, nyberg-1995, kapur-2000, siafis-2023, gjerden-2009, oneill-2024, oneill-2025, chembl

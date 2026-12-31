@@ -63,7 +63,7 @@ Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem 
 | Adulto em BZD curto, sem contraindicação | Pode trocar por [diazepam](#farmaco-diazepam) ou [clonazepam](#farmaco-clonazepam), aos poucos, em 1–2 semanas |
 | [Alprazolam](#farmaco-alprazolam) | Costuma ser difícil de retirar; a troca ajuda alguns. Se a troca causar abstinência importante, voltar ao original |
 | Idoso | **Não trocar** por meia-vida longa |
-| Hepatopatia importante | Não usar [diazepam](#farmaco-diazepam) nem [clonazepam](#farmaco-clonazepam); [lorazepam](#farmaco-lorazepam) ou oxazepam |
+| Hepatopatia importante | Não usar [diazepam](#farmaco-diazepam) nem [clonazepam](#farmaco-clonazepam); [lorazepam](#farmaco-lorazepam) ou [oxazepam](#farmaco-oxazepam) |
 | Droga Z ou barbitúrico | Não usar como substituto do BZD |
 
 [→ Converter dose entre benzodiazepínicos](#ferramenta-conversor)
@@ -93,7 +93,7 @@ Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem 
 | [Zolpidem](#farmaco-zolpidem) | 20 mg | 2 |
 | [Zopiclona](#farmaco-zopiclona) | 15 mg | 5–6 |
 | [Eszopiclona](#farmaco-eszopiclona) | 3 mg | 6 (9 no idoso) |
-| Zaleplona | 20 mg | 2 |
+| [Zaleplona](#farmaco-zaleplona) | 20 mg | 2 |
 
 ### 7. Seguimento
 
@@ -111,16 +111,16 @@ Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem 
 |---|---|
 | [Alprazolam](#farmaco-alprazolam) | 0,5 |
 | [Clonazepam](#farmaco-clonazepam) | 0,5 |
-| Triazolam | 0,5 |
-| Flunitrazepam | 1 |
+| [Triazolam](#farmaco-triazolam) | 0,5 |
+| [Flunitrazepam](#farmaco-flunitrazepam) | 1 |
 | [Lorazepam](#farmaco-lorazepam) | 1 |
 | [Bromazepam](#farmaco-bromazepam) | 5–6 |
-| Nitrazepam | 10 |
-| Oxazepam | 20 |
-| Temazepam | 20 |
-| Clordiazepóxido | 25 |
+| [Nitrazepam](#farmaco-nitrazepam) | 10 |
+| [Oxazepam](#farmaco-oxazepam) | 20 |
+| [Temazepam](#farmaco-temazepam) | 20 |
+| [Clordiazepóxido](#farmaco-clordiazepoxido) | 25 |
 
-> [!aviso] **As tabelas divergem.** O NHS SPS (2025) confere com Ashton em [alprazolam](#farmaco-alprazolam), [clonazepam](#farmaco-clonazepam), [lorazepam](#farmaco-lorazepam), nitrazepam, oxazepam, temazepam e clordiazepóxido. A diretriz de 2025 usa lorazepam 2 mg como dose baixa. Na dúvida, **converter para menos e ajustar pela clínica**, sobretudo no idoso e no hepatopata.
+> [!aviso] **As tabelas divergem.** O NHS SPS (2025) confere com Ashton em [alprazolam](#farmaco-alprazolam), [clonazepam](#farmaco-clonazepam), [lorazepam](#farmaco-lorazepam), [nitrazepam](#farmaco-nitrazepam), [oxazepam](#farmaco-oxazepam), [temazepam](#farmaco-temazepam) e [clordiazepóxido](#farmaco-clordiazepoxido). A diretriz de 2025 usa lorazepam 2 mg como dose baixa. Na dúvida, **converter para menos e ajustar pela clínica**, sobretudo no idoso e no hepatopata.
 
 ## Quadro clínico
 

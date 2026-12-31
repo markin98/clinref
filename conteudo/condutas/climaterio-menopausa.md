@@ -73,7 +73,7 @@ Use diante de mulher de 40 anos ou mais com ciclo irregular, fogachos, secura va
 | [Citalopram](#farmaco-citalopram) | 10 a 20 mg/dia; máx. 20 mg nesta indicação | Fogachos | QT |
 | [Escitalopram](#farmaco-escitalopram) | até 20 mg/dia | Fogachos | QT |
 | [Gabapentina](#farmaco-gabapentina) | 900 a 2.400 mg/dia em 3 tomadas; máx. 2.400 mg/dia | Fogacho noturno, insônia | Sonolência; ajustar na doença renal |
-| Fezolinetante | 45 mg 1×/dia; máx. 45 mg/dia | Onde disponível | Conferir a bula antes |
+| [Fezolinetante](#farmaco-fezolinetante) | 45 mg 1×/dia; máx. 45 mg/dia | Onde disponível | Conferir a bula antes |
 
 - Base do cuidado para todas: atividade física, sono, menos álcool, parar de fumar.
 

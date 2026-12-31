@@ -29,7 +29,7 @@ Use diante de pálpebra inflamada, com nódulo ou crostas nos cílios.
 > [!resumo] Compressa morna · antibiótico só se preciso · drenagem
 
 - **Compressa morna 5–10 min, 2–3×/dia** (MSD).
-- Hordéolo externo que não responde: incisão. Antibiótico sistêmico (ex.: dicloxacilina ou eritromicina) se houver celulite pré-septal.
+- Hordéolo externo que não responde: incisão. Antibiótico sistêmico (ex.: dicloxacilina ou [eritromicina](#farmaco-eritromicina)) se houver celulite pré-septal.
 - Hordéolo interno: antibiótico oral e, se preciso, drenagem; **colírio ou pomada costumam não resolver**.
 - Calázio grande, incômodo ou que persiste por semanas: incisão e curetagem ou corticoide intralesional (oftalmologista).
 - Calázio crônico que não responde ou recorre no mesmo local: **biópsia** (afastar tumor).
@@ -42,7 +42,7 @@ Use diante de pálpebra inflamada, com nódulo ou crostas nos cílios.
 
 - **Higiene palpebral 2×/dia** com xampu neutro infantil diluído (2–3 gotas em meio copo de água morna) e compressa morna.
 - [Lágrima artificial](#farmaco-lagrima-artificial) se houver olho seco (ES: 3–4×/dia).
-- Sem melhora em semanas: pomada de eritromicina ou bacitracina com polimixina; refratária: [doxiciclina](#farmaco-doxiciclina) ou [azitromicina](#farmaco-azitromicina) oral com oftalmologista.
+- Sem melhora em semanas: pomada de [eritromicina](#farmaco-eritromicina) ou bacitracina com polimixina; refratária: [doxiciclina](#farmaco-doxiciclina) ou [azitromicina](#farmaco-azitromicina) oral com oftalmologista.
 - Procurar rosácea e, nos casos resistentes, Demodex.
 - Protocolo ES: pomada de antibiótico com corticoide na raiz dos cílios, 10–15 dias. Só com acompanhamento.
 

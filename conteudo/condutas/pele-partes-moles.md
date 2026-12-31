@@ -79,7 +79,7 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 1. **Lavar muito** com água e sabão (cerca de 15 min) e desbridar.
 2. **Não suturar** (exceto face, com irrigação e antibiótico); se preciso, só aproximar.
 3. **Tétano:** vacina e soro pela tabela de [acidentes e tétano](#tema-acidente-perfurocortante).
-4. **Raiva:** avaliar sempre, pelo protocolo vigente do Ministério da Saúde. **Grave:** cabeça, face, pescoço, mão, polpa digital ou planta do pé; ferida profunda, múltipla ou extensa; lambedura de mucosa. Cão ou gato sadio: observar 10 dias. Animal silvestre é sempre grave.
+4. **Raiva:** avaliar sempre, pelo protocolo vigente do Ministério da Saúde; fichas do [soro antirrábico](#farmaco-soro-antirrabico) e da [imunoglobulina antirrábica](#farmaco-imunoglobulina-antirrabica). **Grave:** cabeça, face, pescoço, mão, polpa digital ou planta do pé; ferida profunda, múltipla ou extensa; lambedura de mucosa. Cão ou gato sadio: observar 10 dias. Animal silvestre é sempre grave.
 5. Exposição humana com sangue: avaliar [PEP](#tema-acidente-perfurocortante).
 
 #### Quem recebe antibiótico

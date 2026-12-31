@@ -1,0 +1,90 @@
+---
+farmaco: Calcitonina de salmão
+classe_app: RM
+subclasse: Hormônio antirreabsortivo
+marcas: Miacalcic
+uso: Baixar rápido o cálcio na hipercalcemia grave, até o bisfosfonato agir; Paget (alternativa).
+alertas: **Anafilaxia, inclusive fatal** (teste cutâneo se suspeita de alergia). Uso prolongado associado a mais câncer.
+status: rascunho
+atualizado: 2026-12-31
+---
+
+## Dose
+
+### Hipercalcemia grave
+
+> [!dose] 4 UI/kg SC ou IM 12/12 h; máx. 8 UI/kg 6/6 h (bula americana)
+
+- Subir para 8 UI/kg 12/12 h se não houver resposta em 1–2 dias; depois 6/6 h (bula americana).
+- A revisão da diretriz cita 4–8 UI/kg SC 3–4×/dia por 2–3 dias; **não passar de 48–72 h** (perde efeito) (RCP 2023).
+- Sempre com bisfosfonato ou denosumabe e hidratação; baixa o cálcio em cerca de 1–2 mg/dL enquanto o outro não age (RCP 2023).
+- A bula brasileira (modelo antigo) traz 5–10 UI/kg/dia, inclusive EV em 6 h ou mais em 500 mL de SF.
+- Abordagem: [cálcio e magnésio](#tema-disturbi-calcio-magnesio).
+
+### Doença de Paget
+
+> [!dose] 100 UI/dia SC ou IM (bula americana)
+
+- Só se não puder usar o tratamento de escolha (bula americana).
+
+### Osteoporose pós-menopausa
+
+- Só quando não há alternativa; redução de fratura não demonstrada com a injetável (bula americana). Spray: 200 UI/dia, alternando narinas (bula americana).
+- Reavaliar periodicamente a necessidade pelo risco de câncer (bula americana).
+
+### Pediatria
+
+- Sem dados (bula americana).
+
+### Apresentações e preparo
+
+- Brasil, conforme a bula antiga: seringa de 100 UI/mL e spray nasal de 200 UI por jato.
+- EUA: frasco de 200 UI/mL, 2 mL. Volume acima de 2 mL: preferir IM, em vários locais (bula americana).
+- Geladeira (2–8 °C); spray aberto vale 1 mês (bula brasileira antiga).
+
+## Ajustes
+
+### Gestação
+
+- A bula brasileira antiga não recomenda (sem estudos).
+
+### Lactação
+
+- Não recomendado; inibe a lactação em animais (bula brasileira antiga).
+
+## Segurança
+
+### Contraindicações
+
+- Alergia à calcitonina de salmão ou aos excipientes (bulas).
+
+### Alertas graves
+
+- Broncoespasmo, edema de língua ou glote e choque anafilático (bula americana).
+- Hipocalcemia com tetania e convulsão (bula americana).
+- Metanálise: mais neoplasias (4,1% vs. 2,9% com placebo, spray e via oral) (bula americana).
+- Anticorpos podem anular o efeito (bula americana).
+
+### Efeitos adversos
+
+- Náusea (cerca de 10%), reação no local, rubor de face e mãos; no spray, rinite e epistaxe (bulas).
+
+### Interações
+
+- Lítio: a calcitonina baixa o nível (bulas).
+
+### Monitorização
+
+- Cálcio nas primeiras doses; sedimento urinário em uso prolongado (bula americana).
+
+## Sobre
+
+### Mecanismo
+
+- Inibe o osteoclasto e aumenta a excreção renal de cálcio, fósforo e sódio (bula brasileira antiga).
+
+### Farmacocinética
+
+- SC: biodisponibilidade de cerca de 70%, meia-vida de 1–1,5 h. Nasal: 3–5% (bula brasileira antiga).
+
+**Fontes:** dailymed-miacalcin-inj, dailymed-calcitonina-spray, bula-miacalcic-2006, rcp-hipercalcemia-2023

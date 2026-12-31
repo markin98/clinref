@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Insônia em adultos (início e manutenção do sono).
 alertas: **Comportamentos complexos do sono (dormir andando, dirigir dormindo), por vezes fatais: parar na hora** (bula EUA). **Com álcool, opioide ou outro depressor do SNC: sedação aditiva e prejuízo no dia seguinte** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -137,12 +137,28 @@ atualizado: 2026-12-30
 
 ### Alvos
 
-- O sítio benzodiazepínico fica na interface entre subunidades α e γ do receptor GABA-A com α1, α2, α3 ou α5 (Engin 2022).
-- **A seletividade da eszopiclona por subunidade não consta na bula nem na revisão de Engin 2022; por isso esta ficha não a descreve.** O que a bula afirma é só o acoplamento a domínios próximos dos receptores benzodiazepínicos (bula EUA).
+- O alvo é o sítio benzodiazepínico do receptor GABA-A, na interface α/γ (Engin 2022).
+- Afinidade (Ki, ChEMBL): α1β2γ2 ~50 nM; α2 ~114 nM; α3 ~162 nM; **α5 e α6 acima de 15.000 nM** (ChEMBL, J Med Chem 2008, deslocamento de radioligante em receptores humanos recombinantes).
+- Isso **diverge** da revisão de Hanson 2008, que afirma afinidade parecida por α1, α2, α3 e α5 (Hanson 2008). As fontes lidas não se resolvem; a seletividade por α5 fica em aberto.
+- O mesmo ChEMBL traz α4 ~102 nM, subtipo que os benzodiazepínicos clássicos não ligam (Engin 2022); vem de outro radioligante e não foi interpretado.
+- Zolpidem: afinidade alta por α1, baixa por α2 e α3, sem α5 relevante (Hanson 2008).
+- Na ligação, resíduos do γ2 (alça E) e do α1 (alça C) determinam a seletividade; no modelo de encaixe, a eszopiclona assume uma única pose, presa por várias ligações de hidrogênio, enquanto o zolpidem depende mais da forma do bolso (Hanson 2008).
 
 ### Do bloqueio ao efeito
 
-- Em benzodiazepínicos, a modulação de α1 se relaciona à sedação e a de α2 ao efeito ansiolítico (Engin 2022). Não há, nas fontes desta ficha, dado que aplique isso à eszopiclona.
-- O risco de abuso e dependência cresce com a dose e a duração (bula EUA).
+- Revisão: a eszopiclona, ao contrário dos benzodiazepínicos hipnóticos, não altera de modo significativo o sono de ondas lentas (estágios 3 e 4) nem o sono REM (Monti 2007).
+- Rebote de insônia após a retirada foi avaliado em um único estudo: apareceu em não idosos depois de 2 mg; com 3 mg por até 12 meses, o efeito se manteve sem tolerância (Monti 2007).
+- Contra a zopiclona em 4 semanas (199 insones), 3 mg de eszopiclona aumentaram o tempo total de sono e a eficiência do sono na polissonografia, com eficácia equivalente no índice de gravidade da insônia (Pinto 2016).
+- A relação dose–ocupação do GABA-A é hiperbólica; por isso a retirada pede reduções proporcionais, cada vez menores (Horowitz 2026). A bula não traz esquema de retirada da eszopiclona (bula EUA; bula BR).
 
-**Fontes:** fda-lunesta, anvisa-prysma, rename-2024, anvisa-rdc-985-2025, engin-2022, abs-insonia-2023, canmat-ansiedade-2014
+### Circuitos
+
+| Via | O que a eszopiclona faz | Na prática |
+|---|---|---|
+| **GABA-A com α1** | Reforça a inibição por esse subtipo, ao qual se atribui a sedação dos benzodiazepínicos (Hanson 2008) | Pico em cerca de 1 h: tomar só ao deitar (bula EUA; bula BR) |
+| **GABA-A com α2 e α3** | Ki de 114 e 162 nM (ChEMBL) | Perfil clínico de hipnótico; a afinidade sozinha não o explica (Hanson 2008) |
+| **GABA-A com α5** | Dado contraditório: Ki > 15.000 nM (ChEMBL) contra afinidade parecida (Hanson 2008) | Sem inferência clínica |
+| **Área tegmentar ventral → núcleo accumbens** | Nos benzodiazepínicos, inibição dos interneurônios GABA pelo α1 libera dopamina (Engin 2022); não mostrado para a eszopiclona nas fontes lidas | Em usuários com abuso prévio de benzodiazepínico, 6 e 12 mg tiveram efeito eufórico como o do diazepam 20 mg (bula EUA) |
+| **Rotas de depuração (CYP3A4 e CYP2E1)** | Metabolismo extenso, com N-óxido e N-desmetil (bula EUA; Monti 2007) | Inibidor potente da CYP3A4: máximo de 2 mg (bula EUA; bula BR) |
+
+**Fontes:** fda-lunesta, anvisa-prysma, rename-2024, anvisa-rdc-985-2025, engin-2022, abs-insonia-2023, canmat-ansiedade-2014, chembl, hanson-2008, monti-2007, pinto-2016, horowitz-2026

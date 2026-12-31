@@ -57,7 +57,7 @@ Use no rastreio e no tratamento do diabetes gestacional e diante de infecção n
 **Toxoplasmose** (IgM reagente = tratar como infecção aguda):
 
 - IgM reagente, IgG não: **espiramicina 1 g 8/8 h** (3 g/dia) e repetir a sorologia em 2–3 semanas. IgG segue negativa: falso-positivo, suspender e orientar prevenção. IgG positivou: soroconversão.
-- Infecção aguda: referência de alto risco. Antes de 16 semanas, manter espiramicina; a partir de 16, pode trocar por sulfadiazina, pirimetamina e ácido folínico.
+- Infecção aguda: referência de alto risco. Antes de 16 semanas, manter espiramicina; a partir de 16, pode trocar por [sulfadiazina](#farmaco-sulfadiazina), pirimetamina e ácido folínico.
 
 ## Em outras condutas
 

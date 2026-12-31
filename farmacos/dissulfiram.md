@@ -7,7 +7,7 @@ uso: Manutenção da abstinência de álcool em paciente motivado, com apoio psi
 alertas: **Nunca dar a quem bebeu ou sem o paciente saber.** A reação com álcool pode matar; há **hepatite fulminante**.
 receituario: controle especial (C1)
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -109,4 +109,30 @@ atualizado: 2026-12-30
 
 - Antietanol, Sarcoton (CMED).
 
-**Fontes:** ses-df-dissulfiram, anvisa-cmed, fda-dissulfiram, anvisa-rdc-985-2025
+## Aprofundar
+
+### Alvos
+
+- Não age por receptor: inibe enzimas. O alvo que explica o uso é a **aldeído desidrogenase (ALDH)**, de modo irreversível, por ligação covalente a cisteínas, feita também por metabólitos (Lanz 2023).
+- O metabólito dietilditiocarbamato quela cobre e zinco e prejudica enzimas que dependem de metal, entre elas a **dopamina β-hidroxilase (DBH)** (Lanz 2023).
+- Outros alvos descritos em laboratório (carboxilesterase, colinesterase, superóxido dismutase) (Lanz 2023).
+- É muito lipossolúvel: vai para o tecido adiposo e atravessa a barreira hematoencefálica (Lanz 2023).
+
+### Do bloqueio ao efeito
+
+- Sem a ALDH, o acetaldeído do álcool se acumula e provoca a reação aversiva (Lanz 2023).
+- Na maioria das vezes o efeito é **dissuasivo, não aversivo**: o que segura é a expectativa da reação, e a maior parte dos pacientes nunca chega a beber em cima do remédio (Skinner 2014; Brewer 2025).
+- Meta-análise de 22 ensaios: efeito moderado no geral, nítido nos estudos **abertos** (g 0,70) e nulo nos **cegos** (g 0,01), porque no cego a expectativa é igual nos dois braços (Skinner 2014).
+- Com tomada **supervisionada**, o efeito é grande (g 0,82); sem supervisão, não alcançou significância (g 0,26) (Skinner 2014).
+- Há quem explique o ganho mantido depois de 1–2 anos de tomada supervisionada por exposição com prevenção de resposta e prática repetida de novos hábitos (Brewer 2025, carta de opinião).
+
+### Circuitos
+
+| Via | O que o dissulfiram faz | Na prática |
+|---|---|---|
+| **Fígado (ALDH)** | Bloqueio irreversível; o acetaldeído sobe se houver álcool (Lanz 2023) | O efeito dura além da última dose, até a enzima se refazer (bula EUA) |
+| **Neurônio noradrenérgico (DBH)** | Menos conversão de dopamina em noradrenalina: cai a noradrenalina e sobe a dopamina (Gaval-Cruz 2012) | Base do estudo na dependência de cocaína, fora de bula (Lanz 2023) |
+| **Córtex pré-frontal medial** (rato) | O inibidor seletivo de DBH nepicastate aumenta a dopamina liberada pelos terminais noradrenérgicos; autores atribuem o mesmo ao dissulfiram (Devoto 2015) | Dado pré-clínico |
+| **Resposta à cocaína** | Aumenta a ansiedade, a paranoia e o mal-estar com o estimulante; em camundongos, o uso crônico aumentou a sensibilidade à cocaína (Gaval-Cruz 2012) | O efeito na cocaína depende de dose e paciente, e os ensaios não são uniformes (Gaval-Cruz 2012) |
+
+**Fontes:** ses-df-dissulfiram, anvisa-cmed, fda-dissulfiram, anvisa-rdc-985-2025, lanz-2023, skinner-2014, brewer-2025, gaval-cruz-2012, devoto-2015

@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Insônia por curto prazo em adultos.
 alertas: **Comportamentos complexos do sono (dormir andando, dirigir dormindo), por vezes fatais: parar na hora e não usar mais** (bula BR; CIMA). **Com opioide: sedação, depressão respiratória, coma e morte; o álcool soma efeito sedativo** (bula BR; CIMA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -140,13 +140,24 @@ atualizado: 2026-12-30
 
 ### Alvos
 
-- A bula brasileira e a ficha espanhola descrevem a zopiclona como agonista específico do complexo GABA-A (bula BR; CIMA).
-- O sítio benzodiazepínico fica na interface entre subunidades α e γ de receptores GABA-A que contêm α1, α2, α3 ou α5 (Engin 2022).
-- **O Engin 2022 não trata da zopiclona.** A afinidade dela por cada subunidade α não consta das fontes desta ficha e não é afirmada aqui.
+- Mistura racêmica; a eszopiclona é o S-isômero (Pinto 2016). O alvo é o sítio benzodiazepínico na interface α/γ do receptor GABA-A (Engin 2022).
+- Afinidade parecida pelos receptores com α1, α2, α3 e α5, ao contrário do zolpidem, que tem afinidade alta por α1, baixa por α2 e α3 e nenhuma relevante por α5 (Hanson 2008).
+- Revisão sobre eszopiclona: benzodiazepínicos, zopiclona e eszopiclona ligam-se a todos os subtipos; propõe-se que as ciclopirrolonas tenham mais seletividade por certas subunidades, o que explicaria menos rebote e retirada. **É hipótese; as bulas reconhecem dependência e retirada** (Monti 2007; bula BR; CIMA).
+- ChEMBL (consulta em 2026-12): **sem Ki por subunidade para a zopiclona racêmica**; só há dado de transportador ABC, sem relação com o efeito. Os valores do S-isômero estão em [eszopiclona](#farmaco-eszopiclona).
 
 ### Do bloqueio ao efeito
 
-- Nas revisões sobre benzodiazepínicos, a modulação de α1 se relaciona à sedação e a de α2 ao efeito ansiolítico (Engin 2022).
-- Dependência física e síndrome de retirada são reconhecidas nas duas bulas, com sintomas semelhantes aos dos benzodiazepínicos (bula BR; CIMA). O que o Engin 2022 descreve para os α1-preferenciais vale para o zolpidem, e não foi transposto à zopiclona.
+- Nos benzodiazepínicos, a sedação é mediada por α1 e a ansiólise por outros α (Hanson 2008). Como a zopiclona liga-se com afinidade parecida a todos eles, a afinidade sozinha não prevê o perfil clínico (Hanson 2008).
+- Efeito residual: 7,5 mg às 23h30 prejudicaram a direção em estrada 10–11 h depois, em insones (usuários crônicos ou não) e em controles; o prejuízo foi menor nos usuários crônicos, o que sugere tolerância parcial ao efeito residual (Leufkens 2014). Concorda com a bula, que manda esperar 12 h (bula BR; CIMA).
+- Em 199 insones, zopiclona 7,5 mg e eszopiclona 3 mg por 4 semanas tiveram eficácia equivalente no Índice de Gravidade da Insônia (não inferioridade); 85–88% tiveram algum evento adverso nos dois braços, os mais comuns disgeusia, cefaleia e tontura (Pinto 2016).
 
-**Fontes:** anvisa-imovane, cima-zopiclona, rename-2024, anvisa-rdc-985-2025, engin-2022
+### Circuitos
+
+| Via | O que a zopiclona faz | Na prática |
+|---|---|---|
+| **GABA-A com α1** | Aumenta a inibição por esse subtipo, ao qual se atribui a sedação (Hanson 2008) | Sono em 1,5–2 h e sonolência residual diurna (bula BR; CIMA) |
+| **GABA-A com α2, α3 e α5** | Liga-se com afinidade parecida à do α1 (Hanson 2008) | A bula descreve efeito ansiolítico, anticonvulsivante e miorrelaxante (bula BR; CIMA); a clínica não se explica só pela afinidade (Hanson 2008) |
+| **Área tegmentar ventral → núcleo accumbens** | Nos benzodiazepínicos, a inibição dos interneurônios GABA da área tegmentar ventral pelo α1 libera os neurônios de dopamina (Engin 2022). Nas fontes lidas, isso não foi mostrado para a zopiclona | Dependência: casos mais frequentes após mais de 4 semanas (bula BR; CIMA) |
+| **Neuroadaptação à retirada** | A relação dose–ocupação do GABA-A é hiperbólica: cortes lineares de dose mudam cada vez mais a ocupação (Horowitz 2026) | Reduzir aos poucos; ver [desmame de BZD](#tema-desmame-bzd). Um ensaio pequeno (n = 24, uso crônico de flunitrazepam) teve retirada bem mais branda com zopiclona que com flunitrazepam (Navarrete 2026) |
+
+**Fontes:** anvisa-imovane, cima-zopiclona, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, hanson-2008, monti-2007, pinto-2016, leufkens-2014, horowitz-2026, navarrete-2026

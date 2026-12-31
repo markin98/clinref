@@ -116,9 +116,9 @@ Gestante com lesão herpética ativa no parto: cesariana. Bubão flutuante: aspi
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Ácido tricloroacético 80–90% | Aplicação semanal no serviço | Ambulatorial; pode na gestação | Poupar pele sã |
-| Imiquimode 50 mg/g | 3×/semana em dias alternados, lavar após 6–10 h, até 16 semanas | Domiciliar | Não usar em mucosa interna nem na gestação |
-| Podofilotoxina | 2×/dia por 3 dias, 4 dias sem; até 4 ciclos | Domiciliar | Irritação local; lavar a pele sã atingida |
-| Podofilina 10–25% | Semanal, máx. 0,5 mL e 10 cm² por sessão | Ambulatorial | **Contraindicada na gestação** (toxicidade sistêmica) |
+| [Imiquimode](#farmaco-imiquimode) 50 mg/g | 3×/semana em dias alternados, lavar após 6–10 h, até 16 semanas | Domiciliar | Não usar em mucosa interna nem na gestação |
+| [Podofilotoxina](#farmaco-podofilotoxina) | 2×/dia por 3 dias, 4 dias sem; até 4 ciclos | Domiciliar | Irritação local; lavar a pele sã atingida |
+| [Podofilina](#farmaco-podofilina) 10–25% | Semanal, máx. 0,5 mL e 10 cm² por sessão | Ambulatorial | **Contraindicada na gestação** (toxicidade sistêmica) |
 
 - Também: crioterapia (pode na gestação), eletrocauterização ou exérese.
 - Trocar de método se não melhorar em 3 sessões ou não sumir em 6. Examinar parcerias.
@@ -150,7 +150,7 @@ Esquemas do CDC (o PCDT não traz epididimite):
 | [Azitromicina](#farmaco-azitromicina) | 1 g VO | Gonorreia e clamídia | Dose única |
 | [Metronidazol](#farmaco-metronidazol) | 2 g VO | Tricomoníase | **Adiar** se houver PEP ou contracepção de emergência, ou intolerância; não no 1º trimestre |
 | [Levonorgestrel](#farmaco-levonorgestrel) | 1,5 mg VO, dose única | Contracepção de emergência | Até 5 dias; quanto antes, melhor |
-| Imunoglobulina anti-hepatite B | {peso:0.06:mL:1:5} IM | Suscetível com agressor HBsAg+ ou de alto risco | Preferir nas primeiras 24 h, até 14 dias; nos CRIE |
+| [Imunoglobulina anti-hepatite B](#farmaco-imunoglobulina-anti-hepatite-b) | {peso:0.06:mL:1:5} IM | Suscetível com agressor HBsAg+ ou de alto risco | Preferir nas primeiras 24 h, até 14 dias; nos CRIE |
 
 Suscetível ou vacinação incompleta: vacinar contra hepatite B (em outro local se houver imunoglobulina).
 

@@ -37,10 +37,10 @@ Dor intensa, náusea e vômito (simula abdome agudo ou enxaqueca), visão turva 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Acetazolamida | 500 mg EV (sem EV: VO, 5–10 mg/kg) | De imediato | Evitar na anemia falciforme, alergia a sulfa, K ou Na baixos, doença renal ou hepática grave |
+| [Acetazolamida](#farmaco-acetazolamida) | 500 mg EV (sem EV: VO, 5–10 mg/kg) | De imediato | Evitar na anemia falciforme, alergia a sulfa, K ou Na baixos, doença renal ou hepática grave |
 | [Timolol](#farmaco-timolol) 0,5% colírio | Colírio | De imediato | Evitar em asma, DPOC e bloqueio cardíaco |
 | [Brimonidina](#farmaco-brimonidina) colírio | Colírio | De imediato | Evitar com IMAO |
-| Pilocarpina 2% colírio | Colírio | Depois que a pressão começar a cair | Não usar concentração maior; evitar se o ângulo fecha por causa do cristalino |
+| [Pilocarpina](#farmaco-pilocarpina) 2% colírio | Colírio | Depois que a pressão começar a cair | Não usar concentração maior; evitar se o ângulo fecha por causa do cristalino |
 
 - Analgesia e antiemético. **Não usar fenilefrina nem dilatar** ([tropicamida](#farmaco-tropicamida) é contraindicada).
 - Rever medicamento desencadeante (ex.: [topiramato](#farmaco-topiramato)).

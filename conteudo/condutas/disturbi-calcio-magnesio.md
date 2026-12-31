@@ -40,8 +40,8 @@ Use diante de cálcio ou magnésio alterados, de tetania, ou de PTH alterado no 
 |---|---|---|---|
 | SF 0,9% | Repor o déficit (em geral 3–4 L) em 24–48 h | Primeiro passo | Cuidado na IC e no rim. Baixa só 1–3 mg/dL. |
 | [Furosemida](#farmaco-furosemida) | 10–20 mg EV | Só **depois** de hidratado | Não passar de 80–100 mg/dia; vigiar K. **Tiazídico não.** |
-| Pamidronato | 60–90 mg EV em 4 h (em 500 mL na hipercalcemia de tumor) | Base do tratamento | Máx. 90 mg por tratamento; no rim, até 20 mg/h. Cai em 24–48 h. Não misturar com soro com cálcio. |
-| Calcitonina | 4–8 UI/kg SC ou IM a cada 6–8 h | Para baixar mais rápido, junto do bisfosfonato | Efeito perde força em 24 h. |
+| [Pamidronato](#farmaco-pamidronato) | 60–90 mg EV em 4 h (em 500 mL na hipercalcemia de tumor) | Base do tratamento | Máx. 90 mg por tratamento; no rim, até 20 mg/h. Cai em 24–48 h. Não misturar com soro com cálcio. |
+| [Calcitonina](#farmaco-calcitonina) | 4–8 UI/kg SC ou IM a cada 6–8 h | Para baixar mais rápido, junto do bisfosfonato | Efeito perde força em 24 h. |
 | [Hidrocortisona](#farmaco-hidrocortisona) | 200–300 mg EV, por 3–5 dias | Linfoma, doença granulomatosa, excesso de [vitamina D](#farmaco-vitamina-d) | — |
 
 - Refratária ou insuficiência renal: diálise.
@@ -66,7 +66,7 @@ Use diante de cálcio ou magnésio alterados, de tetania, ou de PTH alterado no 
 | [Sulfato de magnésio](#farmaco-sulfato-magnesio) | 1 g IM a cada 6 h, 4 doses | Leve | — |
 | [Sulfato de magnésio](#farmaco-sulfato-magnesio) | 5 g em 1 L de SG 5% ou SF 0,9% EV em 3 h | Grave | Mg monitorado; reflexo patelar antes de repetir. Na insuficiência renal grave, máx. 20 g em 48 h. |
 
-- Nível normal não exclui falta no corpo: **decidir pela clínica e pelo risco** (alcoolismo, diarreia, diurético, cisplatina, aminoglicosídeo, anfotericina, cetoacidose).
+- Nível normal não exclui falta no corpo: **decidir pela clínica e pelo risco** (alcoolismo, diarreia, diurético, cisplatina, aminoglicosídeo, [anfotericina](#farmaco-anfotericina-b), cetoacidose).
 - Torsades de pointes: ver [Arritmias e ECG](#tema-arritmias-ecg).
 
 ### 6. Paratireoide no renal crônico

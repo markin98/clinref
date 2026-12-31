@@ -8,7 +8,7 @@ marcas: Vraylar (EUA); disponibilidade brasileira não conferida
 uso: Esquizofrenia e episódios maníacos ou depressivos do transtorno bipolar I.
 alertas: **Acatisia e outras reações podem aparecer ou piorar semanas depois** de iniciar ou aumentar a dose devido à meia-vida longa dos metabólitos (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -69,21 +69,37 @@ atualizado: 2026-12-30
 
 ## Aprofundar
 
-### Alvos e ação
+### Alvos
+
+Ki em receptores humanos, como ordem de grandeza (bula; Kiss 2010; ChEMBL):
 
 | Alvo | Ki aproximado | Ação |
 |---|---:|---|
-| D₃ | 0,085 nM | Agonista parcial |
-| D₂L | 0,49 nM | Agonista parcial |
-| 5-HT₁A | 2,6 nM | Agonista parcial |
-| 5-HT₂B | 0,58 nM | Antagonista |
+| D3 | ~0,1 nM | Agonista parcial; cerca de 10 vezes mais afim que pelo D2 (Kiss 2010) |
+| 5-HT2B | ~0,6 nM | Antagonista puro |
+| D2 | ~0,5 nM | Agonista parcial |
+| 5-HT1A | ~3 nM | Agonista parcial, de baixa atividade intrínseca (Kiss 2010) |
+| 5-HT2A | ~20 nM | Antagonista |
+| H1 | ~23 nM | Afinidade moderada a baixa |
+| 5-HT2C | ~100–200 nM | Baixa (Kiss 2010) |
 
-As afinidades variam entre ensaios; a bula descreve mecanismo clínico como não esclarecido (bula).
+- Os dois metabólitos ativos (desmetil e didesmetilcariprazina) têm perfil de ligação in vitro semelhante ao da molécula original (bula).
 
-### Circuitos e sintomas
+### Do bloqueio ao efeito
 
-- D₃ é mais concentrado em regiões límbicas, incluindo estriado ventral e sistema mesolímbico; D₂ também participa do circuito motor nigroestriatal (Galanopoulos et al.).
-- O agonismo parcial pode funcionar como antagonismo quando o tônus dopaminérgico é alto e preservar parte da sinalização quando está baixo; esse modelo explica a ação em mais de um circuito, mas não permite prever resposta individual (Galanopoulos et al.).
-- O predomínio D₃ é uma hipótese para efeitos em sintomas negativos e anedonia. A evidência clínica não prova que a afinidade por D₃, isoladamente, cause esses benefícios (Galanopoulos et al.).
+- Como agonista parcial, freia ou estimula conforme o tônus dopaminérgico: em ratos, o efeito sobre a síntese de dopamina foi antagonista ou agonista parcial conforme o estado de partida (Kiss 2010). Não prevê resposta individual.
+- **Prefere D3 em dose baixa:** em pacientes com esquizofrenia, 1 mg/dia ocupou 76% dos D3 e 45% dos D2 após 2 semanas; com 12 mg/dia, quase 100% dos dois (dose acima da faixa aprovada) (Girgis 2016).
+- Em macacos, a ocupação do 5-HT1A foi muito menor que a de D2/D3, com no máximo ~30% na rafe nas mesmas doses (Seneca 2011).
+- Em camundongos sob estresse crônico, o efeito contra a anedonia desapareceu nos animais sem receptor D3 (Duric 2017).
+- Em 461 adultos com esquizofrenia estável e sintomas negativos predominantes, 26 semanas de cariprazina superaram a risperidona nos sintomas negativos, com diferença pequena (tamanho de efeito 0,31); ensaio financiado pelo fabricante (Németh 2017).
 
-**Fontes:** fda-vraylar, galanopoulos-cariprazina-2021
+### Circuitos
+
+| Via | O que a cariprazina faz | Na prática |
+|---|---|---|
+| **Mesolímbica** e estriado ventral (ricos em D3) | Agonismo parcial D3/D2, com preferência D3 (Galanopoulos 2021; Girgis 2016) | Efeito antipsicótico; hipótese de ganho em anedonia e motivação (Duric 2017) |
+| **Mesocortical** (córtex pré-frontal) | Agonismo parcial D3 e 5-HT1A (Kiss 2010) | Sintomas negativos: há um ensaio contra risperidona (Németh 2017) |
+| **Nigroestriatal** | Ocupa D2 com agonismo parcial (Girgis 2016) | Risco extrapiramidal cresce com a dose, até médio em 9 mg/dia, com evidência muito baixa (Siafis 2023) |
+| **Tempo** | Metabólito de meia-vida muito longa (ver Sobre) | Efeito adverso pode surgir semanas depois de subir a dose |
+
+**Fontes:** fda-vraylar, galanopoulos-cariprazina-2021, kiss-2010, chembl, girgis-2016, seneca-2011, duric-2017, nemeth-2017, siafis-2023

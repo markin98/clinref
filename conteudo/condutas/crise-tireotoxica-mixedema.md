@@ -29,7 +29,7 @@ Use diante de suspeita de crise tireotóxica ou coma mixedematoso: emergências 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Propranolol](#farmaco-propranolol) | **60–80 mg VO 4/4 h**; EV 1–3 mg (máx. 1 mg/min), repetir 1 vez após 2 min | Controle adrenérgico | Na miocardiopatia, hipotensão ou choque pode causar colapso: preferir esmolol |
+| [Propranolol](#farmaco-propranolol) | **60–80 mg VO 4/4 h**; EV 1–3 mg (máx. 1 mg/min), repetir 1 vez após 2 min | Controle adrenérgico | Na miocardiopatia, hipotensão ou choque pode causar colapso: preferir [esmolol](#farmaco-esmolol) |
 | [Metimazol](#farmaco-metimazol) (tiamazol) | **60–80 mg/dia** | Primeiro passo; preferir se bilirrubina ou enzimas > 3× o normal (salvo 1º trimestre) | Reduzir assim que possível |
 | [Propiltiouracil](#farmaco-propiltiouracil) | **500–1.000 mg de ataque, depois 250 mg 4/4 h** (VO, SNG ou retal) | Alternativa ao [metimazol](#farmaco-metimazol) | Bloqueia T4→T3, sem vantagem clara demonstrada |
 | Lugol | **8 gotas 4×/dia**, em leite ou suco | **Só 1 h depois da tionamida** | Suspender quando estabilizar |

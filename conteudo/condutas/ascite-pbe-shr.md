@@ -41,7 +41,7 @@ Use na avaliação de ascite em pessoa com cirrose, suspeita de peritonite bacte
 | Situação | O que fazer |
 |---|---|
 | Ascite volumosa ou refratária | Paracentese de grande volume |
-| **Retirados mais de 5 L** | **Albumina 8 g por litro retirado** |
+| **Retirados mais de 5 L** | **[Albumina](#farmaco-albumina) 8 g por litro retirado** |
 | Ascite refratária ou recidivante | Suspender diurético se sódio urinário ≤ 30 mmol/dia; avaliar TIPS e transplante |
 
 ### 4. PBE
@@ -71,7 +71,7 @@ Use na avaliação de ascite em pessoa com cirrose, suspeita de peritonite bacte
 > [!resumo] tirar nefrotóxico · albumina 2 dias · terlipressina
 
 - Suspender diurético, betabloqueador, AINE, vasodilatador e nefrotóxico; procurar e tratar infecção.
-- Sem resposta (lesão acima do estágio 1a): **albumina 1 g/kg/dia por 2 dias**. Persistiu e preenche critérios de SHR: vasoconstritor + albumina.
+- Sem resposta (lesão acima do estágio 1a): **[albumina](#farmaco-albumina) 1 g/kg/dia por 2 dias**. Persistiu e preenche critérios de SHR: vasoconstritor + albumina.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|

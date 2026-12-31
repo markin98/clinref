@@ -73,32 +73,32 @@ Tratar só com confirmação laboratorial (gota espessa ou teste rápido). Procu
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Artesunato injetável | {peso:2.4:mg:0} EV (ou IM) às 0, 12 e 24 h; depois 1×/dia — sem máx. definido na fonte | Qualquer sinal de gravidade, inclusive na gestação | Menor de 20 kg: 3 mg/kg. Quando tolerar VO, completar com o esquema da espécie. Parenteral por no máximo 7 dias |
+| [Artesunato injetável](#farmaco-artesunato) | {peso:2.4:mg:0} EV (ou IM) às 0, 12 e 24 h; depois 1×/dia — sem máx. definido na fonte | Qualquer sinal de gravidade, inclusive na gestação | Menor de 20 kg: 3 mg/kg. Quando tolerar VO, completar com o esquema da espécie. Parenteral por no máximo 7 dias |
 
-- Sem artesunato à mão: dar o ACT disponível (ou [clindamicina](#farmaco-clindamicina) EV) até ele chegar, e transferir.
+- Sem [artesunato](#farmaco-artesunato) à mão: dar o ACT disponível (ou [clindamicina](#farmaco-clindamicina) EV) até ele chegar, e transferir.
 - Vigiar **hemólise tardia** (10–21 dias após o derivado de artemisinina).
 
 #### Vivax não complicada
 
-Cloroquina por 3 dias **mais** um fármaco para a cura radical, escolhido pela atividade da G6PD (testar se ≥ 2 anos e ≥ 10 kg).
+[Cloroquina](#farmaco-cloroquina) por 3 dias **mais** um fármaco para a cura radical, escolhido pela atividade da G6PD (testar se ≥ 2 anos e ≥ 10 kg).
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Cloroquina 150 mg | {peso:10:mg:0:600} no dia 1; {peso:7.5:mg:0:450} nos dias 2 e 3 — máx. 600 mg no dia 1 e 450 mg nos dias 2 e 3 (MS) | Todo vivax com ≥ 10 kg | Arredondar pela tabela de comprimidos do guia |
-| Tafenoquina | 300 mg dose única (criança: tabela por peso) | G6PD ≥ 6,1 UI/gHb | **Não usar** em gestante, lactante, < 2 anos, < 10 kg, Hb ≤ 7, recorrência ou infecção mista |
-| Primaquina | {peso:0.5:mg/dia:1:60} por 7 dias — máx. 60 mg/dia (MS) | G6PD 4,1–6,0 UI/gHb | **Não usar** em gestante, puérpera no 1º mês de amamentação ou < 6 meses |
-| Primaquina semanal | {peso:0.75:mg/semana:1:90} por 8 semanas — máx. 90 mg por semana (MS) | G6PD ≤ 4,0 UI/gHb | De preferência sob supervisão |
+| [Cloroquina](#farmaco-cloroquina) 150 mg | {peso:10:mg:0:600} no dia 1; {peso:7.5:mg:0:450} nos dias 2 e 3 — máx. 600 mg no dia 1 e 450 mg nos dias 2 e 3 (MS) | Todo vivax com ≥ 10 kg | Arredondar pela tabela de comprimidos do guia |
+| [Tafenoquina](#farmaco-tafenoquina) | 300 mg dose única (criança: tabela por peso) | G6PD ≥ 6,1 UI/gHb | **Não usar** em gestante, lactante, < 2 anos, < 10 kg, Hb ≤ 7, recorrência ou infecção mista |
+| [Primaquina](#farmaco-primaquina) | {peso:0.5:mg/dia:1:60} por 7 dias — máx. 60 mg/dia (MS) | G6PD 4,1–6,0 UI/gHb | **Não usar** em gestante, puérpera no 1º mês de amamentação ou < 6 meses |
+| [Primaquina](#farmaco-primaquina) semanal | {peso:0.75:mg/semana:1:90} por 8 semanas — máx. 90 mg por semana (MS) | G6PD ≤ 4,0 UI/gHb | De preferência sob supervisão |
 
 - Gestante: só cloroquina por 3 dias, depois cloroquina semanal profilática.
-- Urina escura, icterícia, tontura ou dispneia: suspender a primaquina e voltar (hemólise).
+- Urina escura, icterícia, tontura ou dispneia: suspender a [primaquina](#farmaco-primaquina) e voltar (hemólise).
 
 #### Falciparum não complicada
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Artesunato + mefloquina | Comprimidos por faixa de peso, 1×/dia por 3 dias | 1ª opção | Pode usar em toda a gestação |
-| Arteméter + lumefantrina | Comprimidos por faixa de peso, 12/12 h por 3 dias | 2ª opção | Pode usar em toda a gestação |
-| Primaquina | {peso:0.5:mg:1:60} dose única no dia 1 — máx. 60 mg (MS) | Junto do ACT, sem precisar de G6PD | Não usar em gestante nem < 6 meses |
+| [Artesunato + mefloquina](#farmaco-artesunato-mefloquina) | Comprimidos por faixa de peso, 1×/dia por 3 dias | 1ª opção | Pode usar em toda a gestação |
+| [Arteméter + lumefantrina](#farmaco-artemeter-lumefantrina) | Comprimidos por faixa de peso, 12/12 h por 3 dias | 2ª opção | Pode usar em toda a gestação |
+| [Primaquina](#farmaco-primaquina) | {peso:0.5:mg:1:60} dose única no dia 1 — máx. 60 mg (MS) | Junto do ACT, sem precisar de G6PD | Não usar em gestante nem < 6 meses |
 
 ### 5. Febre tifoide
 
@@ -123,10 +123,10 @@ Diagnóstico: teste rápido imunocromatográfico (rK39) reagente ou parasitológ
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Antimoniato de meglumina | {peso:20:mg/dia:0:1215} de Sb⁵⁺ EV lento ou IM por 20–40 dias | 1ª escolha, sem os critérios abaixo | Máx. 3 ampolas/dia. ECG, função renal, fígado, amilase e lipase |
-| Anfotericina B lipossomal | {peso:3:mg/dia:0} por 7 dias (ou {peso:4:mg/dia:0} por 5 dias) — sem máx. definido na fonte | Critérios abaixo | Função renal, K e Mg; diluir em SG 5% |
+| [Antimoniato de meglumina](#farmaco-antimoniato-meglumina) | {peso:20:mg/dia:0:1215} de Sb⁵⁺ EV lento ou IM por 20–40 dias | 1ª escolha, sem os critérios abaixo | Máx. 3 ampolas/dia. ECG, função renal, fígado, amilase e lipase |
+| [Anfotericina B lipossomal](#farmaco-anfotericina-b) | {peso:3:mg/dia:0} por 7 dias (ou {peso:4:mg/dia:0} por 5 dias) — sem máx. definido na fonte | Critérios abaixo | Função renal, K e Mg; diluir em SG 5% |
 
-**Anfotericina lipossomal se qualquer um:** < 1 ou > 50 anos; gestante; insuficiência renal, hepática ou cardíaca; QTc > 450 ms ou droga que prolonga o QT; HIV ou imunossupressão; alergia ou falha ao antimoniato; escore de gravidade clínico ≥ 4 ou clínico-laboratorial ≥ 6.
+**[Anfotericina lipossomal](#farmaco-anfotericina-b) se qualquer um:** < 1 ou > 50 anos; gestante; insuficiência renal, hepática ou cardíaca; QTc > 450 ms ou droga que prolonga o QT; HIV ou imunossupressão; alergia ou falha ao [antimoniato](#farmaco-antimoniato-meglumina); escore de gravidade clínico ≥ 4 ou clínico-laboratorial ≥ 6.
 
 ## Definição
 

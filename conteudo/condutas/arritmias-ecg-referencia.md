@@ -25,7 +25,7 @@ Consulta: medidas do traçado, ritmos e risco de AVC. O que fazer está em [Arri
 | QT longo: procurar | Exemplos |
 |---|---|
 | Eletrólitos | Hipocalemia, hipomagnesemia, hipocalcemia |
-| Fármacos | Antiarrítmicos, [haloperidol](#farmaco-haloperidol), tricíclicos, cloroquina |
+| Fármacos | Antiarrítmicos, [haloperidol](#farmaco-haloperidol), tricíclicos, [cloroquina](#farmaco-cloroquina) |
 | Coração | Cardiopatia, bradicardia, síndrome do QT longo congênito |
 
 ## Taquicardia irregular de QRS estreito

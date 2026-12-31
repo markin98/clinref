@@ -137,7 +137,7 @@ Use quando um fármaco só não bastou, ou quando o quadro já começa com dois.
 |---|---|---|
 | TDAH no bipolar | Estabilizador ou atípico **e depois** [metilfenidato](#farmaco-metilfenidato), [lisdexanfetamina](#farmaco-lisdexanfetamina), [atomoxetina](#farmaco-atomoxetina) ou [bupropiona](#farmaco-bupropiona) | **Fraca** (CANMAT níveis 3–4). **Estimulante sem estabilizador aumenta o risco de mania** |
 | Bipolar com álcool | [Lítio](#farmaco-litio) + [valproato](#farmaco-valproato-divalproato) | CANMAT nível 2. Fígado, litemia (cuidado com quem bebe muito). [Quetiapina](#farmaco-quetiapina) não reduz o consumo |
-| Tabagismo | [Bupropiona](#farmaco-bupropiona) + reposição de nicotina | Ver [tabaco](#tema-tabaco); medir a PA toda semana |
+| Tabagismo | [Bupropiona](#farmaco-bupropiona) + [reposição de nicotina](#farmaco-nicotina) | Ver [tabaco](#tema-tabaco); medir a PA toda semana |
 | Álcool sem comorbidade | — | Ver [prevenção de recaída](#tema-alcool-recaida) |
 
 ### 11. Associações perigosas

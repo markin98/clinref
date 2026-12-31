@@ -7,7 +7,7 @@ guias_relacionados: [psiquiatria]
 uso: Insônia primária de curto prazo em maiores de 55 anos (indicação da liberação prolongada de 2 mg na Espanha).
 alertas: **Evitar a associação com fluvoxamina: a AUC da melatonina sobe 17 vezes** (CIMA). Pode causar sonolência: cautela ao dirigir (CIMA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -109,4 +109,29 @@ atualizado: 2026-12-30
 
 - Espanha: Circadin. No Brasil, vários suplementos alimentares; sem medicamento registrado pesquisado.
 
-**Fontes:** cima-circadin, anvisa-melatonina-alerta
+## Aprofundar
+
+### Alvos
+
+- MT1 e MT2 são receptores acoplados a proteína G com afinidade picomolar pela melatonina (Dubocovich 2010).
+- ChEMBL: Ki mediano de ~0,3 nM em MT1 e em MT2 humanos, ordem de grandeza sub-nanomolar nos dois (ChEMBL).
+- O antigo "MT3" não é receptor de membrana: é a quinona redutase 2 (QR2), e o comitê da IUPHAR o tirou da classificação (Dubocovich 2010). Ki ~40 nM na QR2 (ChEMBL).
+- Dentro do fígado, CYP1A2 liga a melatonina com Ki ~12 µM (ChEMBL): é enzima que a metaboliza, não alvo de efeito.
+
+### Do bloqueio ao efeito
+
+- O MT1 acopla sobretudo a proteína Gi sensível à toxina pertussis e inibe o AMPc; pode acoplar também a Gq/11 e subir o cálcio em alguns tecidos (Dubocovich 2010).
+- O MT2 inibe a formação de AMPc e de GMPc em sistemas recombinantes; no núcleo supraquiasmático (NSQ), aumenta a atividade da PKC (Dubocovich 2010).
+- É agonista, não bloqueador: o efeito vem de reproduzir o sinal noturno da melatonina endógena, que a bula descreve como pico entre 2 e 4 h da madrugada (CIMA).
+
+### Circuitos
+
+| Via | O que a melatonina faz | Na prática |
+|---|---|---|
+| **NSQ** (relógio central) | O MT1 inibe o disparo dos neurônios, proposto via canais de potássio Kir3 (Dubocovich 2010) | Base do efeito sobre o sono: a bula atribui a MT1 e MT2 a regulação do ritmo circadiano e do sono (CIMA) |
+| **NSQ**, fase do ritmo | O MT2 medeia o avanço de fase do ritmo de disparo, em fatias de rato com melatonina no tempo circadiano 23 (Dubocovich 2010) | Só um papel de MT2 provado em modelo animal: a ficha clínica não dá horário para deslocar fase |
+| **Pars tuberalis** da hipófise | O MT1 participa das mudanças sazonais da reprodução (Dubocovich 2010) | Sem relação com a indicação da bula |
+| **Retina** | O MT2 inibe a liberação de dopamina retiniana (Dubocovich 2010) | Sem relação com a indicação da bula |
+| **Fígado** (CYP1A2, CYP2C19) | Metabolizam a melatonina (CIMA); ChEMBL mostra Ki de ~12 µM pela CYP1A2 | Fluvoxamina, que inibe essas enzimas, multiplica por 17 a AUC (CIMA) |
+
+**Fontes:** cima-circadin, anvisa-melatonina-alerta, dubocovich-2010, chembl

@@ -66,7 +66,7 @@ eFAST negativo **não** exclui pneumotórax.
 | Hemoglobina | 7–9 g/dL |
 | Plaquetas | > 50 mil; **> 100 mil no TCE** |
 | Fibrinogênio ≤ 1,5 g/L | [Fibrinogênio](#farmaco-fibrinogenio) 3–4 g ou crioprecipitado |
-| Cálcio ionizado | Manter normal; repor ([gluconato](#farmaco-gluconato-calcio) ou cloreto de cálcio) |
+| Cálcio ionizado | Manter normal; repor ([gluconato](#farmaco-gluconato-calcio) ou [cloreto de cálcio](#farmaco-cloreto-calcio)) |
 | Em [varfarina](#farmaco-varfarina) e sangrando | **[Complexo protrombínico](#farmaco-complexo-protrombinico) + [vitamina K](#farmaco-vitamina-k) 5–10 mg EV**; não usar plasma para reverter |
 
 Passar a guiar por coagulograma, fibrinogênio, plaquetas ou tromboelastografia assim que houver.

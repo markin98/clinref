@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Sedação e controle de psicose, agitação e delírio (fenotiazina sedativa); terapia adjuvante de delírio, agitação e dor em paciente terminal.
 alertas: **Idoso com psicose da demência: risco de morte 1,6 a 1,7 vez maior com antipsicótico** (bula). **Prolonga o QT: torsades de pointes e morte súbita** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -199,12 +199,40 @@ atualizado: 2026-12-30
 
 ## Aprofundar
 
-### Evidência clínica
+### Alvos
 
-- **Esquizofrenia:** a revisão Cochrane (4 estudos, 192 participantes) não permitiu julgar com confiança a eficácia; faltam estudos maiores e mais sólidos, inclusive contra a clozapina (Cochrane 2010).
-- Contra a clorpromazina, a levomepromazina deu melhores escores de CGI, BPRS e PANSS em um estudo de 38 pacientes, com menos acatisia (Cochrane 2010).
-- A risperidona superou a levomepromazina no CGI e na redução de 20% do BPRS, e a levomepromazina causou mais hipotensão (Cochrane 2010).
-- Contra o haloperidol, a levomepromazina causou menos tremor e exigiu menos antiparkinsoniano. A tontura foi comum em relação aos outros antipsicóticos em geral (Cochrane 2010).
-- **Náusea e vômito em paliativos:** a revisão Cochrane, com busca até fevereiro de 2015, não achou ensaio randomizado publicado; as evidências do uso eram insuficientes (Cochrane 2015).
+Não achei Ki em receptor humano clonado (o ChEMBL não traz). O que existe é perfil relativo e ensaio em tecido:
 
-**Fontes:** anvisa-neozine, anvisa-neozine-gotas, cima-sinogan, cima-sinogan-inj, rename-2024, anvisa-rdc-985-2025, cochrane-levomepromazina-esquizofrenia-2010, cochrane-levomepromazina-nv-paliativo-2015
+| Alvo | Intensidade relativa do bloqueio |
+|---|---|
+| α1 | +++++ |
+| H1 | +++++ |
+| 5-HT2A | ++++ |
+| D2 | +++ |
+| α2 | ++ |
+| M1 | ++ |
+
+- Escala de compilação de várias fontes, de + a +++++ (Bush 2017). 5-HT1A: sem dado.
+- Em cérebro humano, liga-se mais aos sítios α1 e 5-HT2 que a clozapina e a clorpromazina, e mais ao α2 que a clorpromazina (Lal 1993).
+- Em cérebro de rato, os metabólitos hidroxilados e desmetilados mantêm 20–70% da potência em D2 e α1; os sulfóxidos são praticamente inativos (Hals 1986).
+
+### Do bloqueio ao efeito
+
+- **α1 e H1 à frente do D2:** combina com o que se vê na clínica, sedação forte e hipotensão (Bush 2017). Ver Segurança.
+- Em córtex de camundongo, bloqueia receptor muscarínico em concentrações que se alcançam no sangue; pode atrapalhar o efeito de anticolinesterásico na demência (Obara 2019).
+- **Analgesia:** há evidência de efeito analgésico proporcional à dose, comparável ao de opioide, mas o uso de rotina não é recomendado (Patt 1994). Em ensaios de receptor e em camundongos, não se explica por ação direta no receptor opioide (Robert 1982; St John 1979).
+- Na esquizofrenia resistente, um ensaio duplo-cego com 38 pacientes (500–1.000 mg/dia na fase comparativa) não achou diferença de resposta contra clorpromazina no desfecho final, com vantagem modesta da levomepromazina na análise ao longo do tempo (Lal 2006). O perfil α e 5-HT2 foi a hipótese para testar (Lal 1993).
+- Na esquizofrenia em geral, a revisão Cochrane (4 estudos, 192 participantes) não permitiu julgar a eficácia com confiança (Cochrane 2010).
+
+### Circuitos
+
+| Via | O que a levomepromazina faz | Na prática |
+|---|---|---|
+| **Histaminérgica (vigília)** | Bloqueio H1 intenso (Bush 2017) | Sedação, usada no delirium agitado e na sedação paliativa (Bush 2017) |
+| **Vascular e noradrenérgica** | Bloqueio α1 intenso (Bush 2017; Lal 1993) | Hipotensão ortostática: no início, deitado após cada dose (ver Dose) |
+| **Mesolímbica** | Bloqueio D2 intermediário (Bush 2017) | Ação antipsicótica menos marcada que a sedativa |
+| **Nigroestriatal** | D2 com bloqueio 5-HT2A e muscarínico junto (Bush 2017) | Extrapiramidais existem; as bulas divergem sobre a intensidade (ver Sobre) |
+| **Colinérgica** | Bloqueio muscarínico (Bush 2017; Obara 2019) | Boca seca, retenção urinária, constipação; cuidado no idoso |
+| **Náusea e vômito** | Perfil que soma D2, H1, 5-HT2A e muscarínico (Bush 2017) | Usada como antiemético em paliativos, sem ensaio randomizado que confirme (Cochrane 2015) |
+
+**Fontes:** anvisa-neozine, anvisa-neozine-gotas, cima-sinogan, cima-sinogan-inj, rename-2024, anvisa-rdc-985-2025, cochrane-levomepromazina-esquizofrenia-2010, cochrane-levomepromazina-nv-paliativo-2015, bush-2017, lal-1993, hals-1986, obara-2019, patt-1994, robert-1982, stjohn-1979, lal-2006

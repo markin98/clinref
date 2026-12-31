@@ -35,7 +35,7 @@ Use no paciente em quimioterapia com febre ou sinais de sepse, e diante de alter
 | [Meropenem](#farmaco-meropenem) | 1 g EV 8/8 h | 1ª linha; risco de germe resistente | Ajustar à função renal |
 | [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 a 12/12 h — máx. 4,5 g/dia | Cateter, pele, pneumonia ou **instabilidade**; MRSA | [Linezolida](#farmaco-linezolida) é alternativa (não em infecção de cateter). Suspender em 48 h se não confirmar gram-positivo |
 | [Metronidazol](#farmaco-metronidazol) | 500 mg EV 6/6 h | Enterocolite (tiflite) ou infecção perirretal | Somar ao betalactâmico |
-| Aztreonam | 1 g EV 8/8 h + [vancomicina](#farmaco-vancomicina) | Alergia a penicilina | Somar [amicacina](#farmaco-amicacina) se grave ou suspeita de *Pseudomonas* |
+| [Aztreonam](#farmaco-aztreonam) | 1 g EV 8/8 h + [vancomicina](#farmaco-vancomicina) | Alergia a penicilina | Somar [amicacina](#farmaco-amicacina) se grave ou suspeita de *Pseudomonas* |
 
 [→ Outras doses de antimicrobianos EV](#tema-antimicrobianos-ev)
 
@@ -83,8 +83,8 @@ Use no paciente em quimioterapia com febre ou sinais de sepse, e diante de alter
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Rasburicase | Bula: 0,2 mg/kg EV em 30 min, 1×/dia por até 5 dias. Na prática, dose única (0,15–0,2 mg/kg, ou 3–6 mg), repetida se preciso | Lise instalada com ácido úrico alto (> 7,5 mg/dL) ou alto risco | **Contraindicada na deficiência de G6PD** (hemólise). Colher ácido úrico em tubo gelado |
-| [Alopurinol](#farmaco-alopurinol) | 300–800 mg/dia VO | **Profilaxia** | Não baixa o ácido úrico já formado: na lise instalada, só se não puder rasburicase. Ajustar ao rim |
+| [Rasburicase](#farmaco-rasburicase) | Bula: 0,2 mg/kg EV em 30 min, 1×/dia por até 5 dias. Na prática, dose única (0,15–0,2 mg/kg, ou 3–6 mg), repetida se preciso | Lise instalada com ácido úrico alto (> 7,5 mg/dL) ou alto risco | **Contraindicada na deficiência de G6PD** (hemólise). Colher ácido úrico em tubo gelado |
+| [Alopurinol](#farmaco-alopurinol) | 300–800 mg/dia VO | **Profilaxia** | Não baixa o ácido úrico já formado: na lise instalada, só se não puder [rasburicase](#farmaco-rasburicase). Ajustar ao rim |
 
 | Achado | Conduta |
 |---|---|

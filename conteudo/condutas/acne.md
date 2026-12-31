@@ -38,7 +38,7 @@ Use diante de acne no adolescente ou adulto. O esquema por grau é o da SBP (acn
 
 | Grau | Tratamento |
 |---|---|
-| I | Retinoide tópico, [peróxido de benzoíla](#farmaco-peroxido-benzoila) ou ácido azelaico |
+| I | Retinoide tópico, [peróxido de benzoíla](#farmaco-peroxido-benzoila) ou [ácido azelaico](#farmaco-acido-azelaico) |
 | II | Grau I + [clindamicina](#farmaco-clindamicina) com peróxido, [adapaleno](#farmaco-adapaleno) com peróxido ou clindamicina com [tretinoína](#farmaco-tretinoina) |
 | III | Grau I + antibiótico oral; [isotretinoína](#farmaco-isotretinoina) se predominarem nódulos |
 | IV ou refratária | Grau I + [isotretinoína](#farmaco-isotretinoina) oral |
@@ -52,7 +52,7 @@ Use diante de acne no adolescente ou adulto. O esquema por grau é o da SBP (acn
 | [Doxiciclina](#farmaco-doxiciclina) | 50–100 mg 2×/dia ou 100 mg 1×/dia | Inflamatória moderada a grave | Sempre com tópico sem antibiótico |
 | [Isotretinoína](#farmaco-isotretinoina) | 0,5–1 mg/kg/dia | Grave ou refratária | Teratogênica; exames |
 
-- Ácido azelaico pode ser usado na gestação (sbp-acne-2025). Retinoides são contraindicados (sbp-acne-2025).
+- [Ácido azelaico](#farmaco-acido-azelaico) pode ser usado na gestação (sbp-acne-2025). Retinoides são contraindicados (sbp-acne-2025).
 - Doses: fichas; doxiciclina pela SBP (sbp-acne-2025).
 
 ### 4. Seguir e encaminhar

@@ -131,7 +131,7 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Enoxaparina](#farmaco-enoxaparina)** | {peso:1:mg:0} SC 12/12 h. **> 75 anos: {peso:0.75:mg:0}** (diretriz SBC; a bula não reduz) — sem máx. definido na fonte | 1ª escolha sem cateterismo imediato | ClCr 15–30: 1×/dia; < 15: não usar. Não trocar para [heparina não fracionada](#farmaco-heparina) no meio |
-| **Fondaparinux** | 2,5 mg SC 1×/dia | Alternativa, sobretudo com sangramento alto | Não usar com ClCr < 20. **Na ICP, somar [heparina não fracionada](#farmaco-heparina)** (trombose de cateter) |
+| **[Fondaparinux](#farmaco-fondaparinux)** | 2,5 mg SC 1×/dia | Alternativa, sobretudo com sangramento alto | Não usar com ClCr < 20. **Na ICP, somar [heparina não fracionada](#farmaco-heparina)** (trombose de cateter) |
 | **[Heparina não fracionada](#farmaco-heparina)** | {peso:60-70:UI:0:5000} EV, depois {peso:12-15:UI/h:0:1000} | Cateterismo imediato, ClCr < 15, peso > 150 kg | TTPa 1,5–2,5 vezes o controle |
 | **[Ticagrelor](#farmaco-ticagrelor)** | 180 mg, depois 90 mg 12/12 h | Com estratégia invasiva ou conservadora | Contraindicado com hemorragia intracraniana prévia |
 | **[Prasugrel](#farmaco-prasugrel)** | 60 mg, depois 10 mg/dia (5 mg se ≥ 75 anos ou < 60 kg) | **Só depois de ver a anatomia**, na ICP | Contraindicado com AVC ou AIT prévio |
