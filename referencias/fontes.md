@@ -1922,3 +1922,12 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | sbacv-dap-2024 | Erzinger FL et al. — Diretrizes sobre doença arterial periférica da SBACV, J Vasc Bras 2024;23:e20230059 | 2024 | vigente | https://www.scielo.br/j/jvb/a/hT5JJsqY6bTB8Kg47y5xP8y/?lang=pt |
 | sbacv-dvc-2023 | Kikuchi R et al. — Diretriz brasileira de doença venosa crônica da SBACV, J Vasc Bras 2023;22:e20230064 | 2023 | vigente | https://www.scielo.br/j/jvb/a/q89NXFY5P7x4PWTFDRykhSc/?lang=pt |
 | sbu-de-2019 | Bertero C et al. (Sociedade Brasileira de Urologia) — Disfunção erétil: tratamento medicamentoso (AMB) | 2019 | antiga; sem sucessora achada | https://amb.org.br/wp-content/uploads/2021/08/DISFUNCAO-ERETIL-TRATAMENTO-MEDICAMENTOSO-FINAL-2019.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| aafp-neuropatia-2020 | Peripheral Neuropathy: Evaluation and Differential Diagnosis, Am Fam Physician 2020;102:732–739 | 2020 | vigente | https://www.aafp.org/pubs/afp/issues/2020/1215/p732.html |
+| msd-nervos-perifericos | Manual MSD (profissional) — Visão geral das doenças do sistema nervoso periférico (Rubin M) | 2024 | vigente | https://www.msdmanuals.com/pt/profissional/dist%C3%BArbios-neurol%C3%B3gicos/dist%C3%BArbios-do-sistema-nervoso-perif%C3%A9rico-e-da-unidade-motora/vis%C3%A3o-geral-de-doen%C3%A7as-nervosas-perif%C3%A9ricas |
+| msd-sgb | MSD Manual (Professional) — Guillain-Barré syndrome (Feldman AM) | 2026 | vigente | https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barr%C3%A9-syndrome-gbs |
+| sbd-neuropatia-2026 | Pedrosa HC et al. — Diagnóstico e tratamento da neuropatia periférica diabética, Diretriz da SBD (revisão 12/07/2026) | 2026 | vigente | https://diretriz.diabetes.org.br/diagnostico-e-tratamento-da-neuropatiaperiferica-diabetica/ |

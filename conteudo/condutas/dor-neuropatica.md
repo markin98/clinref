@@ -8,7 +8,7 @@ status: rascunho
 atualizado: 2026-12-31
 ---
 
-Use para tratar a dor neuropática do adulto. A investigação da causa da neuropatia não está coberta aqui.
+- Investigar a causa: [Neuropatia periférica](#tema-neuropatia-periferica).
 
 ## Conduta
 
