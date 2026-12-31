@@ -38,7 +38,7 @@ Use diante de dor abdominal, distensão ou mudança do hábito intestinal há 6 
 | [Pinavério](#farmaco-pinaverio) | 50 mg 3×/dia ou 100 mg 2×/dia | Dor | Ver ficha |
 | [Trimebutina](#farmaco-trimebutina) | 100 mg 3×/dia | Dor | Ver ficha |
 | [Loperamida](#farmaco-loperamida) | Início 4 mg/dia; 2–12 mg/dia | Diarreia | Ajustar pela consistência das fezes |
-| [Macrogol](#farmaco-macrogol) | 1–2 sachês/dia | Constipação | Evitar lactulose |
+| [Macrogol](#farmaco-macrogol) | 1–2 sachês/dia | Constipação | Evitar [lactulose](#farmaco-lactulose) |
 | [Amitriptilina](#farmaco-amitriptilina) | 5–10 mg à noite; em geral até 30 mg | 2ª linha, dor | Rever em 4 semanas; depois a cada 6–12 meses |
 
 - Gases como queixa: [simeticona](#farmaco-simeticona) só como sintomático (bula).

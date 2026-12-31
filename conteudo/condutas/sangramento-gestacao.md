@@ -29,12 +29,12 @@ Use diante de gestante com sangramento vaginal, em qualquer idade gestacional.
 |---|---|---|
 | **Ectópica** | Dor, atraso, sangramento; útero vazio com β-hCG ≥ 3.500 | Obstetra. Instável ou rota: cirurgia imediata |
 | Ameaça de aborto | Colo fechado, embrião vivo | Excluir ectópica; reavaliar |
-| Inevitável / incompleto | Colo aberto ou restos na cavidade | Esvaziamento; expectante, misoprostol ou aspiração |
+| Inevitável / incompleto | Colo aberto ou restos na cavidade | Esvaziamento; expectante, [misoprostol](#farmaco-misoprostol) ou aspiração |
 | Retido | Sem atividade cardíaca, colo fechado | Idem, decidindo com a paciente |
 | **Infectado** | Febre, dor, secreção purulenta | Emergência: antibiótico EV e esvaziamento |
 | Mola | Doença trofoblástica na ultrassonografia | Encaminhar |
 
-- **Ectópica:** fatores de risco são ectópica prévia, DIP, cirurgia tubária, infertilidade, DIU, contracepção de emergência e tabagismo. Sem saco intrauterino e β-hCG abaixo de 3.500: dosar de novo em 48 h. Metotrexato só estável, massa ≤ 3,5 cm, β-hCG ≤ 5.000, sem dor e com seguimento (decisão do obstetra).
+- **Ectópica:** fatores de risco são ectópica prévia, DIP, cirurgia tubária, infertilidade, DIU, contracepção de emergência e tabagismo. Sem saco intrauterino e β-hCG abaixo de 3.500: dosar de novo em 48 h. [Metotrexato](#farmaco-metotrexato) só estável, massa ≤ 3,5 cm, β-hCG ≤ 5.000, sem dor e com seguimento (decisão do obstetra).
 - **Gestação não evolutiva no ultrassom:** saco ≥ 25 mm sem embrião nem vesícula, ou embrião ≥ 7 mm sem batimento.
 - **Aborto:** expectante por 2 semanas, se sem infecção nem hemorragia (rever a cada 1–2 semanas). [Misoprostol](#farmaco-misoprostol) é de uso hospitalar. Instável, infecção ou comorbidade: cirurgia, de preferência aspiração.
 - Depois: histopatológico, ou β-hCG em 30 dias; acolher o luto.

@@ -71,8 +71,8 @@ Para sintomas intensos (neurite, Menière em crise), pelo menor tempo possível:
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Dimenidrinato VO | 50–100 mg a cada 4–6 h, máximo 400 mg/dia | Crise, tolera via oral | Sedação, retenção urinária, glaucoma; cautela no idoso |
-| Dimenidrinato EV | 30 mg em 10 mL de SF 0,9%, em ≥ 2 min, a cada 4–6 h (bula BR; a ampola americana de 50 mg/mL usa 50 mg) | Não tolera via oral | Mesmos; conferir se a ampola do serviço é de uso EV |
+| [Dimenidrinato](#farmaco-dimenidrinato) VO | 50–100 mg a cada 4–6 h, máximo 400 mg/dia | Crise, tolera via oral | Sedação, retenção urinária, glaucoma; cautela no idoso |
+| [Dimenidrinato](#farmaco-dimenidrinato) EV | 30 mg em 10 mL de SF 0,9%, em ≥ 2 min, a cada 4–6 h (bula BR; a ampola americana de 50 mg/mL usa 50 mg) | Não tolera via oral | Mesmos; conferir se a ampola do serviço é de uso EV |
 | [Meclizina](#farmaco-meclizina) VO | 25–100 mg/dia, divididos | Alternativa oral | Sonolência, quedas, glaucoma, próstata |
 | [Ondansetrona](#farmaco-ondansetrona) | Ver ficha | Vômitos (uso fora da bula) | QT |
 | [Flunarizina](#farmaco-flunarizina) ou [cinarizina](#farmaco-cinarizina) VO | Ver ficha | Vertigem vestibular persistente, curso limitado (bula) | Sonolência, depressão, parkinsonismo; evitar no idoso |

@@ -50,7 +50,7 @@ Categoria 1: sem restrição; 2: benefício supera risco; 3: evitar, salvo sem a
 - Fumante ≥ 35 anos com < 15 cigarros/dia; PA 140–159×90–99 ou hipertensão controlada.
 - Amamentando de 6 semanas a 6 meses; sem amamentar, < 21 dias do parto sem outro fator.
 - Câncer de mama tratado há mais de 5 anos sem doença.
-- **Lamotrigina** sozinha; [rifampicina](#farmaco-rifampicina); fenitoína, carbamazepina, barbitúricos, primidona, topiramato, [oxcarbazepina](#farmaco-oxcarbazepina).
+- **[Lamotrigina](#farmaco-lamotrigina)** sozinha; [rifampicina](#farmaco-rifampicina); [fenitoína](#farmaco-fenitoina), [carbamazepina](#farmaco-carbamazepina), barbitúricos, primidona, [topiramato](#farmaco-topiramato), [oxcarbazepina](#farmaco-oxcarbazepina).
 - Doença de vesícula em tratamento clínico ou atual.
 
 #### Progestagênio só e DIU
@@ -75,7 +75,7 @@ Categoria 1: sem restrição; 2: benefício supera risco; 3: evitar, salvo sem a
 | [Noretisterona](#farmaco-noretisterona) 0,35 mg | 1×/dia, mesma hora | Sem estrogênio, amamentação | Atraso > 3 h conta como falha |
 | [Medroxiprogesterona](#farmaco-medroxiprogesterona) | 150 mg IM a cada 12–13 semanas | Prefere injetável | Perda óssea; fertilidade demora; OMS tolera até 4 semanas de atraso (bula: 13 semanas) |
 | DIU de cobre | Inserção pelo profissional | Longa duração sem hormônio | Excluir gravidez e infecção cervical antes |
-| DIU de levonorgestrel e implante de etonogestrel | Inserção pelo profissional | Longa duração; o DIU também trata fluxo intenso | Padrão de sangramento muda |
+| DIU de [levonorgestrel](#farmaco-levonorgestrel) e implante de etonogestrel | Inserção pelo profissional | Longa duração; o DIU também trata fluxo intenso | Padrão de sangramento muda |
 
 - Começar em qualquer dia se for razoavelmente certo que não há gravidez; fora do início do ciclo, proteção extra por 7 dias (2 para minipílula).
 - **Preservativo** para IST, com qualquer método.
@@ -125,7 +125,7 @@ Categoria 1: sem restrição; 2: benefício supera risco; 3: evitar, salvo sem a
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **DIU de levonorgestrel 52 mg** | Inserção | Fluxo intenso sem distorção da cavidade | Muito eficaz; escape inicial |
+| **DIU de [levonorgestrel](#farmaco-levonorgestrel) 52 mg** | Inserção | Fluxo intenso sem distorção da cavidade | Muito eficaz; escape inicial |
 | **[Combinado oral](#farmaco-etinilestradiol-levonorgestrel)** | 1×/dia, cíclico ou contínuo | 1ª linha, reduz fluxo e dismenorreia | Checar elegibilidade (passo 2) |
 | [Medroxiprogesterona](#farmaco-medroxiprogesterona) | 10 mg/dia do 5º ao 26º dia ou contínuo; ou 150 mg IM trimestral | Sem estrogênio | Injetável não serve a quem quer gestar logo |
 | [Noretisterona](#farmaco-noretisterona) 10 mg | 10 mg/dia do 5º ao 26º dia ou contínuo | Sem estrogênio; deseja gestar | 10 mg não é anticoncepcional |

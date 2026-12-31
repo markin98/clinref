@@ -39,7 +39,7 @@ A altura da febre não serve sozinha para dizer que é grave.
 | 29 a 60 dias com urina alterada | Internar com antibiótico EV até a urocultura (IFF) |
 
 - Esquema empírico do neonato (IFF): [ampicilina](#farmaco-ampicilina) + [gentamicina](#farmaco-gentamicina) ou ampicilina + [ceftriaxona](#farmaco-ceftriaxona); dose por idade nas fichas. **Ceftriaxona: ver contraindicações do recém-nascido.** Doses de meningite em [Meningite](#tema-meningite).
-- Aciclovir se história materna, líquor sugestivo ou convulsão (IFF).
+- [Aciclovir](#farmaco-aciclovir) se história materna, líquor sugestivo ou convulsão (IFF).
 
 ### 3. De 3 a 36 meses sem foco
 
@@ -60,7 +60,7 @@ A altura da febre não serve sozinha para dizer que é grave.
 
 > [!resumo] Um só · sem alternar · não previne convulsão
 
-Dar quando a febre traz desconforto (choro, irritabilidade, menos atividade, apetite ou sono), não por um número. **Não alternar nem associar**; sem AAS (Reye); sem banho ou compressa para baixar febre.
+Dar quando a febre traz desconforto (choro, irritabilidade, menos atividade, apetite ou sono), não por um número. **Não alternar nem associar**; sem [AAS](#farmaco-acido-acetilsalicilico) (Reye); sem banho ou compressa para baixar febre.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|

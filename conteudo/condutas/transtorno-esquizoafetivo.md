@@ -31,7 +31,7 @@ Use diante de psicose e síndrome de humor (mania, depressão ou mista) marcante
 
 > [!resumo] Um só · sem ordem de preferência · 6 semanas
 
-- Escolher por efeitos adversos, comorbidades e acesso; todos semelhantes, exceto a clozapina. Associar dois antipsicóticos não é superior.
+- Escolher por efeitos adversos, comorbidades e acesso; todos semelhantes, exceto a [clozapina](#farmaco-clozapina). Associar dois antipsicóticos não é superior.
 - Titulação e apresentações na ficha; o **teto abaixo é o do PCDT**.
 
 | Fármaco | Teto no PCDT | Quando usar | Cuidados |
@@ -44,13 +44,13 @@ Use diante de psicose e síndrome de humor (mania, depressão ou mista) marcante
 | [Clorpromazina](#farmaco-clorpromazina) | 1.000 mg/dia | Sem preferência | Hipotensão, anticolinérgico |
 
 - Na bula brasileira, a [paliperidona](#farmaco-paliperidona) tem indicação específica no esquizoafetivo (dose na ficha); não está na lista do PCDT.
-- Extrapiramidais: ajustar dose; [biperideno](#farmaco-biperideno), [propranolol](#farmaco-propranolol) ou prometazina; persistindo, trocar.
+- Extrapiramidais: ajustar dose; [biperideno](#farmaco-biperideno), [propranolol](#farmaco-propranolol) ou [prometazina](#farmaco-prometazina); persistindo, trocar.
 
 ### 3. Sintomas de humor
 
 > [!resumo] Evidência fraca para somar · antidepressivo ou lítio com critério
 
-- **Depressivo:** somar ISRS ou imipramina tem evidência fraca; inibidores da recaptação de noradrenalina não se mostraram efetivos.
+- **Depressivo:** somar ISRS ou [imipramina](#farmaco-imipramina) tem evidência fraca; inibidores da recaptação de [noradrenalina](#farmaco-noradrenalina) não se mostraram efetivos.
 - **Maníaco:** o [lítio](#farmaco-litio) tem só alguma evidência como adjuvante; o PCDT não o considera estabelecido. O PCDT não trata de outros estabilizadores.
 - Insônia: ver se é psicose ou humor ativo e ajustar o antipsicótico; evitar benzodiazepínico.
 

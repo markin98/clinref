@@ -16,7 +16,7 @@ Use diante de icterícia, transaminases altas, teste rápido reagente ou rastrei
 
 > [!resumo] INR > 1,5 ou encefalopatia vai ao hospital · notificar
 
-- **Ao hospital:** INR > 1,5 (TP > 4 s acima do controle) sem resposta à vitamina K, sonolência, agitação, asterixe ou coma, vômitos recorrentes, febre prolongada, hemorragia.
+- **Ao hospital:** INR > 1,5 (TP > 4 s acima do controle) sem resposta à [vitamina K](#farmaco-vitamina-k), sonolência, agitação, asterixe ou coma, vômitos recorrentes, febre prolongada, hemorragia.
 - Pedir ALT, AST, bilirrubinas, albumina e INR.
 - Toda hepatite viral é de notificação.
 

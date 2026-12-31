@@ -18,8 +18,8 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Amoxicilina](#farmaco-amoxicilina)** | 500 mg VO 8/8 h por 5–7 dias | Primeira escolha | Duração tirada da diretriz infantil |
-| **[Amoxicilina](#farmaco-amoxicilina) + clavulanato** | 875 + 125 mg VO 12/12 h por 5–7 dias | Piora após 2–3 dias da primeira escolha | Tomar no início da refeição |
-| Claritromicina | 500 mg VO 12/12 h por 5–7 dias | Alergia a penicilina | Fora da gestação |
+| **[Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato)** | 875 + 125 mg VO 12/12 h por 5–7 dias | Piora após 2–3 dias da primeira escolha | Tomar no início da refeição |
+| [Claritromicina](#farmaco-claritromicina) | 500 mg VO 12/12 h por 5–7 dias | Alergia a penicilina | Fora da gestação |
 
 ## Otite externa
 
@@ -29,8 +29,8 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Ciprofloxacino](#farmaco-ciprofloxacino) + hidrocortisona** (gotas) | 3 gotas 12/12 h por 7 dias | Tímpano íntegro | **Não usar com perfuração** (ou suspeita), tubo de ventilação ou infecção viral |
-| **Ofloxacino 0,3%** (gotas) | 10 gotas 1×/dia por 7 dias | **Perfuração ou suspeita** (preparação não ototóxica) | Ficar deitado 5 min com o ouvido para cima |
+| **[Ciprofloxacino](#farmaco-ciprofloxacino) + [hidrocortisona](#farmaco-hidrocortisona)** (gotas) | 3 gotas 12/12 h por 7 dias | Tímpano íntegro | **Não usar com perfuração** (ou suspeita), tubo de ventilação ou infecção viral |
+| **[Ofloxacino](#farmaco-ofloxacino-oftalmico) 0,3%** (gotas) | 10 gotas 1×/dia por 7 dias | **Perfuração ou suspeita** (preparação não ototóxica) | Ficar deitado 5 min com o ouvido para cima |
 | [Ciprofloxacino otológico](#farmaco-ciprofloxacino-otologico) (gotas) | Ver ficha | Quando se quer quinolona sem corticoide | A partir de 1 ano |
 
 ## Sinusite
@@ -38,15 +38,15 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 - Até 10 dias de sintomas: **sem antibiótico**.
 - **Bacteriana provável** se houver vários: > 10 dias, secreção purulenta, dor intensa de um lado (dentes, mandíbula), febre, piora depois de melhorar.
 - Sem complicação, observar ou tratar são opções. Sem radiografia de rotina.
-- Alívio: analgésico, lavagem com salina, corticoide nasal (mometasona 200 mcg 12/12 h por 14 dias nos estudos, após 10 dias de sintomas).
+- Alívio: analgésico, lavagem com salina, corticoide nasal ([mometasona](#farmaco-mometasona) 200 mcg 12/12 h por 14 dias nos estudos, após 10 dias de sintomas).
 - **Ao hospital:** edema ou celulite ao redor do olho, diplopia, oftalmoplegia, perda visual, abaulamento frontal, sinais meníngeos ou neurológicos, sepse.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Amoxicilina](#farmaco-amoxicilina)** | 500 mg 8/8 h ou 875 mg 12/12 h por 5–10 dias | Primeira escolha | — |
-| **[Amoxicilina](#farmaco-amoxicilina) + clavulanato** | 875 + 125 mg 12/12 h por 5–10 dias | Primeira escolha alternativa; muito doente, alto risco ou falha | Reavaliar se piorar ou não melhorar em 7 dias |
+| **[Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato)** | 875 + 125 mg 12/12 h por 5–10 dias | Primeira escolha alternativa; muito doente, alto risco ou falha | Reavaliar se piorar ou não melhorar em 7 dias |
 | [Doxiciclina](#farmaco-doxiciclina) | 200 mg no 1º dia, depois 100 mg/dia (5 dias no total) | Alergia a penicilina | Não usar na gestação |
-| Claritromicina | 500 mg 12/12 h por 5 dias | Alergia a penicilina | Fora da gestação |
+| [Claritromicina](#farmaco-claritromicina) | 500 mg 12/12 h por 5 dias | Alergia a penicilina | Fora da gestação |
 
 ## Conjuntivite
 
@@ -54,7 +54,7 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 
 | Situação | O que fazer |
 |---|---|
-| Viral (a mais comum) | Lágrima artificial, compressa fria, higiene das mãos; **sem antibiótico nem corticoide** |
+| Viral (a mais comum) | [Lágrima artificial](#farmaco-lagrima-artificial), compressa fria, higiene das mãos; **sem antibiótico nem corticoide** |
 | Alérgica | Afastar o alérgeno; colírio anti-histamínico ou estabilizador de mastócito |
 | Bacteriana leve | Costuma resolver sozinha; o colírio encurta |
 | Secreção purulenta, desconforto importante, imunossuprimido | Colírio antibiótico |

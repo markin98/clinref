@@ -42,15 +42,15 @@ Use para ferida aberta, úlcera de perna e lesão por pressão. Base: protocolo 
 | Granulação, proteção de borda | Ácido graxo essencial (AGE), com gaze não aderente; troca diária |
 | Necrose seca ou desvitalizado | Hidrogel, até 48 h |
 | Biofilme ou desvitalizado, pouco exsudato | Gel com PHMB |
-| Muito exsudato ou sangramento, sem infecção | Alginato de cálcio |
-| Muito exsudato com infecção | Alginato com prata |
-| Infectada e com mau cheiro | Carvão ativado com prata |
+| Muito exsudato ou sangramento, sem infecção | [Alginato](#farmaco-alginato) de cálcio |
+| Muito exsudato com infecção | [Alginato](#farmaco-alginato) com prata |
+| Infectada e com mau cheiro | [Carvão ativado](#farmaco-carvao-ativado) com prata |
 | Infectada ou queimadura | [Sulfadiazina de prata](#farmaco-sulfadiazina-prata) 1×/dia |
 | Úlcera venosa sem doença arterial | Bota de Unna |
 
 - Fonte da tabela: jundiai-feridas-2025.
 - **Não usar AGE em ferida neoplásica nem em ferida suturada** (jundiai-feridas-2025).
-- Prata inativa a colagenase: não combinar (br-kollagenase, br-dermazine).
+- Prata inativa a [colagenase](#farmaco-colagenase): não combinar (br-kollagenase, br-dermazine).
 
 ### 5. Tratar a causa e a infecção
 

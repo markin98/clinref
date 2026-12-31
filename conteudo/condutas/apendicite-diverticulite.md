@@ -20,9 +20,9 @@ Use diante de dor em fossa ilíaca com suspeita de apendicite ou diverticulite. 
 |---|---|
 | Baixo | O escore serve para excluir; dispensa imagem |
 | Intermediário | Observar e fazer imagem |
-| Alto e menos de 40 anos (AIR 9–12, Alvarado 9–10, AAS ≥ 16) | Cirurgião; TC pode ser dispensada |
+| Alto e menos de 40 anos (AIR 9–12, Alvarado 9–10, [AAS](#farmaco-acido-acetilsalicilico) ≥ 16) | Cirurgião; TC pode ser dispensada |
 
-- **Alvarado não confirma** apendicite no adulto; AIR e AAS discriminam melhor.
+- **Alvarado não confirma** apendicite no adulto; AIR e [AAS](#farmaco-acido-acetilsalicilico) discriminam melhor.
 - Criança: não diagnosticar só pelo escore.
 - Gestante: não diagnosticar só pela clínica; colher exames; ultrassom primeiro, depois RM. RM negativa não afasta se a suspeita for alta.
 - Adolescente e adulto jovem com ultrassom negativo: TC com contraste em baixa dose.

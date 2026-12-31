@@ -45,7 +45,7 @@ Use diante de dependência ou uso problemático de álcool, depois de tratada a 
 
 > [!resumo] adesão · recaída não é fim · tratar comorbidade
 
-- Retorno frequente no início; rever consumo, adesão e efeitos; exames do fígado com naltrexona e dissulfiram.
+- Retorno frequente no início; rever consumo, adesão e efeitos; exames do fígado com [naltrexona](#farmaco-naltrexona) e [dissulfiram](#farmaco-dissulfiram).
 - Recaída pede revisão do plano, não alta.
 - **Antidepressivo não trata o uso de álcool**: reservar para depressão que veio antes ou persiste na abstinência, ou grave.
 - [Duloxetina](#farmaco-duloxetina): não usar com consumo pesado.

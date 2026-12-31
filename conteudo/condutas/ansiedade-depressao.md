@@ -30,7 +30,7 @@ Use na consulta de quem traz tristeza, perda de prazer, preocupação excessiva 
 |---|---|
 | Depressão leve | Psicoterapia (TCC, interpessoal, ativação comportamental) e acompanhamento; remédio se a pessoa preferir |
 | Depressão moderada ou grave | Antidepressivo, de preferência com psicoterapia |
-| Ansiedade (TAG, pânico, fobia social) | TCC e/ou ISRS ou venlafaxina |
+| Ansiedade (TAG, pânico, fobia social) | TCC e/ou ISRS ou [venlafaxina](#farmaco-venlafaxina) |
 | Sintomas psicóticos, bipolaridade ou risco alto | Encaminhar ao psiquiatra ou à urgência |
 
 ### 3. Antidepressivo

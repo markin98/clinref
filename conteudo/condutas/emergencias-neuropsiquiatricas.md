@@ -33,15 +33,15 @@ Use diante de alteração aguda de comportamento, movimento ou consciência em q
 
 | Gravidade | O que fazer |
 |---|---|
-| Leve: rigidez leve, < 38 °C, FC < 100 | Considerar lorazepam |
-| Moderada: 38–40 °C, FC 100–120 | Lorazepam; considerar [bromocriptina](#farmaco-bromocriptina) ou amantadina; considerar eletroconvulsoterapia |
-| Grave: > 40 °C, FC > 120, rigidez intensa ou coma | Lorazepam e considerar **dantrolene**; [bromocriptina](#farmaco-bromocriptina) ou amantadina; eletroconvulsoterapia |
+| Leve: rigidez leve, < 38 °C, FC < 100 | Considerar [lorazepam](#farmaco-lorazepam) |
+| Moderada: 38–40 °C, FC 100–120 | [Lorazepam](#farmaco-lorazepam); considerar [bromocriptina](#farmaco-bromocriptina) ou amantadina; considerar eletroconvulsoterapia |
+| Grave: > 40 °C, FC > 120, rigidez intensa ou coma | [Lorazepam](#farmaco-lorazepam) e considerar **dantrolene**; [bromocriptina](#farmaco-bromocriptina) ou amantadina; eletroconvulsoterapia |
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Lorazepam](#farmaco-lorazepam) | Como na catatonia (passo 4) | Toda gravidade | Resposta pode ser passageira |
 | [Bromocriptina](#farmaco-bromocriptina) | 2,5 mg 3 vezes ao dia, subindo 2,5–7,5 mg/dia; máx. 45 mg/dia | Moderada e grave | Náusea, piora do estado mental; evidência de séries de casos |
-| Dantrolene | EV {peso:1-10:mg:0} (a fonte não detalha o fracionamento) — sem máx. definido na fonte | Hipertermia extrema com rigidez intensa | **Não associar EV a verapamil ou diltiazem**; evidência de séries de casos |
+| Dantrolene | EV {peso:1-10:mg:0} (a fonte não detalha o fracionamento) — sem máx. definido na fonte | Hipertermia extrema com rigidez intensa | **Não associar EV a [verapamil](#farmaco-verapamil) ou [diltiazem](#farmaco-diltiazem)**; evidência de séries de casos |
 
 - Sem resposta em 2–3 dias: eletroconvulsoterapia.
 - **Antipsicótico só 2 semanas ou mais depois de resolver**, em dose baixa, de 2ª geração, subindo devagar.
@@ -53,7 +53,7 @@ Use diante de alteração aguda de comportamento, movimento ou consciência em q
 **Critérios de Hunter** (com serotoninérgico em uso), basta um: clônus espontâneo; clônus induzível ou ocular com agitação ou sudorese; tremor com hiper-reflexia; hipertonia com temperatura > 38 °C e clônus ocular ou induzível.
 
 - Leve: suspender, benzodiazepínico e suporte. Moderada: controlar pressão e frequência e considerar [ciproeptadina](#farmaco-ciproeptadina); observar.
-- **Grave** (> 41,1 °C): sedar, curarizar com não despolarizante e intubar. Evitar succinilcolina e fentanil.
+- **Grave** (> 41,1 °C): sedar, curarizar com não despolarizante e intubar. Evitar [succinilcolina](#farmaco-succinilcolina) e [fentanil](#farmaco-fentanil).
 - Preferir sedação química à contenção física, que aumenta calor e lactato.
 
 | Fármaco | Dose | Quando usar | Cuidados |
@@ -96,7 +96,7 @@ Três ou mais sinais fazem o diagnóstico. Paciente "negativista", "sem colabora
 | **Distonia aguda** (horas): torcicolo, crise oculógira, trismo, protrusão da língua | [Biperideno](#farmaco-biperideno); **distonia de laringe é emergência** |
 | **Acatisia** (horas a semanas): aflição interna, não consegue parar | Reduzir, trocar ou suspender o antipsicótico |
 | **Parkinsonismo** (dias a semanas): bradicinesia, rigidez, tremor | Reduzir ou trocar; anticolinérgico ou amantadina |
-| **Discinesia tardia** (≥ 3 meses): movimentos orofaciais | Trocar ou rever o antipsicótico (clozapina); valbenazina ou deutetrabenazina. **Não usar anticolinérgico** |
+| **Discinesia tardia** (≥ 3 meses): movimentos orofaciais | Trocar ou rever o antipsicótico ([clozapina](#farmaco-clozapina)); valbenazina ou deutetrabenazina. **Não usar anticolinérgico** |
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
@@ -105,7 +105,7 @@ Três ou mais sinais fazem o diagnóstico. Paciente "negativista", "sem colabora
 | [Propranolol](#farmaco-propranolol) | 20–120 mg/dia (faixa dos estudos) | Acatisia | Asma, bradicardia, hipotensão |
 
 - Acatisia imita piora da agitação: **aumentar o antipsicótico piora**. Perguntar se a inquietação é interna, sobretudo nas pernas.
-- Anticolinérgico na acatisia: divergência. Uma meta-análise em rede achou benefício do biperideno (e da vitamina B6; clonazepam sem efeito significativo); um painel de especialistas não recomenda, salvo parkinsonismo junto.
+- Anticolinérgico na acatisia: divergência. Uma meta-análise em rede achou benefício do biperideno (e da [vitamina B6](#farmaco-piridoxina); [clonazepam](#farmaco-clonazepam) sem efeito significativo); um painel de especialistas não recomenda, salvo parkinsonismo junto.
 
 ### 6. Encefalopatia de Wernicke
 
@@ -135,16 +135,16 @@ Três ou mais sinais fazem o diagnóstico. Paciente "negativista", "sem colabora
 
 ## Definição
 
-- **Neuroléptica maligna:** reação idiossincrática a bloqueador de dopamina (ou retirada de agonista): alteração mental, rigidez, hipertermia e disautonomia.
+- **Neuroléptica maligna:** reação idiossincrática a bloqueador de [dopamina](#farmaco-dopamina) (ou retirada de agonista): alteração mental, rigidez, hipertermia e disautonomia.
 - **Serotoninérgica:** excesso de atividade serotoninérgica, de leve a fatal.
 - **Catatonia:** síndrome de movimento, fala e comportamento, de causa psiquiátrica, neurológica ou clínica; não é sinônimo de esquizofrenia.
-- **Wernicke:** encefalopatia aguda por falta de tiamina.
+- **Wernicke:** encefalopatia aguda por falta de [tiamina](#farmaco-tiamina).
 
 ## Fisiopatologia
 
 - Neuroléptica maligna: queda brusca da atividade dopaminérgica; há também hipótese de toxicidade direta no músculo.
-- Serotoninérgica: IMAO (inclusive linezolida e azul de metileno) com outro serotoninérgico é a combinação mais perigosa.
-- Wernicke: carga de glicose em quem não tem tiamina pode desencadear.
+- Serotoninérgica: IMAO (inclusive [linezolida](#farmaco-linezolida) e azul de metileno) com outro serotoninérgico é a combinação mais perigosa.
+- Wernicke: carga de glicose em quem não tem [tiamina](#farmaco-tiamina) pode desencadear.
 
 ## Quadro clínico
 
@@ -164,8 +164,8 @@ Três ou mais sinais fazem o diagnóstico. Paciente "negativista", "sem colabora
 | Serotoninérgica | Clônus e hiper-reflexia; início em horas |
 | Catatonia maligna | Pode ser indistinguível; a história antes do antipsicótico orienta |
 | Anticolinérgica central | Sem rigidez, CK normal, pele seca |
-| Hipertermia maligna | Anestésico inalatório ou succinilcolina |
-| Intoxicação por lítio | Sem febre, CK normal |
+| Hipertermia maligna | Anestésico inalatório ou [succinilcolina](#farmaco-succinilcolina) |
+| Intoxicação por [lítio](#farmaco-litio) | Sem febre, CK normal |
 | Infecção do SNC | Líquor alterado, sinais focais |
 
 ## Complicações e prognóstico

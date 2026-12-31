@@ -28,7 +28,7 @@ Use diante de TSH alterado ou nódulo na tireoide. Urgência: [crise tireotóxic
 
 | Situação | O que fazer |
 |---|---|
-| TSH persistente > 10 | Levotiroxina |
+| TSH persistente > 10 | [Levotiroxina](#farmaco-levotiroxina) |
 | Mulher com anti-TPO positivo ou ultrassom de Hashimoto e TSH subindo | Considerar tratar |
 | < 65 anos com doença ou alto risco cardiovascular e TSH > 7 | Considerar tratar |
 | > 65 anos com TSH < 10 | Não tratar; acompanhar |
@@ -43,10 +43,10 @@ Use diante de TSH alterado ou nódulo na tireoide. Urgência: [crise tireotóxic
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Metimazol](#farmaco-metimazol)** | Início 15–60 mg/dia; manutenção 5–15 mg/dia (ficha) | Graves; preparo de nódulo tóxico | Graves: 12–24 meses; agranulocitose (febre ou dor de garganta: hemograma) |
-| [Propiltiouracil](#farmaco-propiltiouracil) | 100 mg 8/8 h | Quando não se pode usar metimazol; 1º trimestre | Hepatotoxicidade |
+| [Propiltiouracil](#farmaco-propiltiouracil) | 100 mg 8/8 h | Quando não se pode usar [metimazol](#farmaco-metimazol); 1º trimestre | Hepatotoxicidade |
 | [Propranolol](#farmaco-propranolol) | 20–40 mg 2–3×/dia | Sintomas adrenérgicos | Alternativa: [atenolol](#farmaco-atenolol) 25–50 mg/dia |
 
-- Encaminhar ao endocrinologista: definir iodo radioativo, cirurgia ou antitireoidiano; gestante, orbitopatia e tireoidite por amiodarona.
+- Encaminhar ao endocrinologista: definir iodo radioativo, cirurgia ou antitireoidiano; gestante, orbitopatia e tireoidite por [amiodarona](#farmaco-amiodarona).
 
 ### 4. Nódulo
 
@@ -57,7 +57,7 @@ Use diante de TSH alterado ou nódulo na tireoide. Urgência: [crise tireotóxic
 - Nódulo < 10 mm sem invasão nem linfonodo suspeito: pode acompanhar com ultrassom.
 - Citologia benigna: repetir PAAF se crescer mais de 50% do volume.
 - **Bethesda III–VI:** encaminhar (V e VI: cirurgia).
-- Não usar levotiroxina de rotina para encolher nódulo.
+- Não usar [levotiroxina](#farmaco-levotiroxina) de rotina para encolher nódulo.
 
 ## Em outras condutas
 

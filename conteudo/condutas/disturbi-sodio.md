@@ -20,7 +20,7 @@ Use diante de sódio sérico fora de 135–145 mEq/L. **O sintoma decide a urgê
 |---|---|
 | Vômito, convulsão, sonolência profunda, coma ou desconforto cardiorrespiratório | **Grave:** passo 2. |
 | Náusea, confusão, cefaleia | **Moderadamente grave:** passo 2, um bolus. |
-| Glicose muito alta ou manitol | Hiponatremia hipertônica: tratar a causa. |
+| Glicose muito alta ou [manitol](#farmaco-manitol) | Hiponatremia hipertônica: tratar a causa. |
 | Sem sintoma importante | Passo 3. |
 
 ### 2. Hiponatremia com sintoma — salina 3%

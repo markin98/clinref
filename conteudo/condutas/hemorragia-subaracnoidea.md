@@ -80,7 +80,7 @@ Use diante de cefaleia súbita e intensa ou de hemorragia subaracnóidea já vis
 - PA antes de ocluir: sem alvo definido; tratar hipertensão grave (PAS > 160 se associa a ressangramento), **sem queda brusca**.
 - Reverter coagulopatia: [Reversão de anticoagulação](#tema-reversao-anticoagulacao).
 - **[Ácido tranexâmico](#farmaco-acido-tranexamico): não usar de rotina** (não melhorou o desfecho; a bula contraindica na HSA).
-- Anticonvulsivante profilático: pode usar ou não (benefício incerto). Se usar, levetiracetam ou fenitoína. Crise: tratar.
+- Anticonvulsivante profilático: pode usar ou não (benefício incerto). Se usar, [levetiracetam](#farmaco-levetiracetam) ou [fenitoína](#farmaco-fenitoina). Crise: tratar.
 
 ### 5. Vigiar complicações
 

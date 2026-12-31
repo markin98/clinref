@@ -42,7 +42,7 @@ Use diante de mania, hipomania ou depressão em quem já teve um episódio desse
 
 > [!resumo] Nunca antidepressivo sozinho · avaliar em 4 a 6 semanas
 
-- PCDT, em ordem: [lítio](#farmaco-litio), [quetiapina](#farmaco-quetiapina), [lamotrigina](#farmaco-lamotrigina); depois [fluoxetina](#farmaco-fluoxetina) sempre associada a olanzapina, lítio ou valproato.
+- PCDT, em ordem: [lítio](#farmaco-litio), [quetiapina](#farmaco-quetiapina), [lamotrigina](#farmaco-lamotrigina); depois [fluoxetina](#farmaco-fluoxetina) sempre associada a [olanzapina](#farmaco-olanzapina), lítio ou [valproato](#farmaco-valproato-divalproato).
 - CANMAT inclui também [lurasidona](#farmaco-lurasidona) entre as de 1ª linha.
 - Preferir monoterapia; titular a lamotrigina devagar ([tabela](#tema-estabilizadores-humor)).
 
@@ -50,8 +50,8 @@ Use diante de mania, hipomania ou depressão em quem já teve um episódio desse
 
 > [!resumo] Manter o que funcionou · contínua · lítio 1ª escolha
 
-- Manter o que tratou o episódio agudo; lítio é a 1ª escolha do PCDT. Em princípio, tratamento contínuo.
-- Lamotrigina previne depressão, não mania: associar a um antimaníaco.
+- Manter o que tratou o episódio agudo; [lítio](#farmaco-litio) é a 1ª escolha do PCDT. Em princípio, tratamento contínuo.
+- [Lamotrigina](#farmaco-lamotrigina) previne depressão, não mania: associar a um antimaníaco.
 - Retirar antidepressivo sempre que possível.
 - Psicoeducação (sono, sinais precoces, adesão, substâncias), com a família; TCC, terapia familiar, interpessoal ou de ritmos sociais somam.
 - ECT é opção; no CANMAT, 2ª linha na mania.
@@ -60,7 +60,7 @@ Use diante de mania, hipomania ou depressão em quem já teve um episódio desse
 
 > [!resumo] Metabólico · rim e tireoide no lítio · nível sérico
 
-- Antes: peso, altura, cintura, PA, lipídios, glicemia, hemograma; para lítio, também TSH, ureia e creatinina.
+- Antes: peso, altura, cintura, PA, lipídios, glicemia, hemograma; para [lítio](#farmaco-litio), também TSH, ureia e creatinina.
 - Alvos, coleta, interações e intoxicação: [estabilizadores](#tema-estabilizadores-humor) e [monitorização](#tema-monitorizacao-interacoes).
 
 ### 6. Urgência e rede
@@ -68,7 +68,7 @@ Use diante de mania, hipomania ou depressão em quem já teve um episódio desse
 > [!resumo] Mania, risco suicida ou psicose: CERSAM no mesmo dia
 
 - **Encaminhar no mesmo dia:** mania, psicose, risco de suicídio ou agressão: [risco e crises](#tema-risco-e-crises).
-- **Urgência clínica:** sinais de intoxicação por lítio ou rash com lamotrigina ou carbamazepina.
+- **Urgência clínica:** sinais de intoxicação por [lítio](#farmaco-litio) ou rash com [lamotrigina](#farmaco-lamotrigina) ou [carbamazepina](#farmaco-carbamazepina).
 - RAPS: CAPS (CERSAM em BH) nos casos graves; atenção básica no paciente estável, com apoio; SAMU, UPA e hospital geral na urgência.
 
 ## Em outras condutas

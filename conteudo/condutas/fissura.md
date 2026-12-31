@@ -38,7 +38,7 @@ Use diante de desejo intenso de usar, com ou sem agitação, em quem quer não r
 | [Diazepam](#farmaco-diazepam) VO | 10 mg | Ansiedade ou inquietação intensas | Não dar se intoxicado por álcool ou sedativo. |
 
 - Psicose ou agitação grave: [agitação](#tema-agitacao).
-- **Clorpromazina e levomepromazina: evitar** (baixam o limiar convulsivo).
+- **[Clorpromazina](#farmaco-clorpromazina) e [levomepromazina](#farmaco-levomepromazina): evitar** (baixam o limiar convulsivo).
 
 ### 4. Depois da crise
 

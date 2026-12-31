@@ -30,7 +30,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Albendazol](#farmaco-albendazol)** | 400 mg dose única; < 2 anos 200 mg | Ascaridíase, ancilostomíase (tricuríase: 400 mg/dia por 3–7 dias) | Gestante: só após o 1º trimestre; repetir na enterobíase em 2 semanas |
-| [Mebendazol](#farmaco-mebendazol) | 100 mg 12/12 h por 3 dias (≥ 2 anos); oxiúro 100 mg dose única, repetir em 2 e 4 semanas | Alternativa, tricuríase | **Não associar a metronidazol**; não usar < 1 ano |
+| [Mebendazol](#farmaco-mebendazol) | 100 mg 12/12 h por 3 dias (≥ 2 anos); oxiúro 100 mg dose única, repetir em 2 e 4 semanas | Alternativa, tricuríase | **Não associar a [metronidazol](#farmaco-metronidazol)**; não usar < 1 ano |
 | **[Ivermectina](#farmaco-ivermectina)** | {peso:200:mcg:0} dose única, em jejum — sem máx. definido na fonte | **Estrongiloidíase** | SBP usa 2 dias; evitar < 15 kg e gestante |
 | [Nitazoxanida](#farmaco-nitazoxanida) | 500 mg 12/12 h por 3 dias; criança ≥ 1 ano {peso:7.5:mg:0:500} 12/12 h | Alternativa; várias parasitoses juntas | Com alimento; contraindicada em hepato ou nefropata |
 | [Praziquantel](#farmaco-praziquantel) | {peso:5-10:mg:0} dose única; himenolepíase {peso:25:mg:0} — sem máx. definido na fonte | Teníase e *Hymenolepis* | Teníase: fezes 1 e 3 meses depois |
@@ -123,7 +123,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | **[Terbinafina](#farmaco-terbinafina)** | < 20 kg: 62,5 mg; 20–40 kg: 125 mg; > 40 kg: 250 mg/dia | *Trichophyton* | 4 semanas; fígado e hemograma |
 | [Fluconazol](#farmaco-fluconazol) | {peso:6:mg:0:400}/dia — máx. 400 mg/dia | Alternativa | 3–6 semanas |
 
-- Xampu de cetoconazol 2% ou sulfeto de selênio reduz a transmissão. Examinar família e animais.
+- Xampu de [cetoconazol](#farmaco-cetoconazol) 2% ou sulfeto de selênio reduz a transmissão. Examinar família e animais.
 - **Kerion** (placa inflamada): tratar por via oral sem demora (risco de alopecia).
 
 ### 9. Onicomicose e pitiríase versicolor
@@ -139,7 +139,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | [Fluconazol](#farmaco-fluconazol) | 150 mg por semana | Menos eficaz | Mão 12–16 semanas; pé 18–26 |
 | Amorolfina ou ciclopirox esmalte | Semanal (amorolfina) ou diário (ciclopirox) | Sem matriz, contraindicação ao oral | 6–12 meses |
 
-- **Versicolor:** xampu de sulfeto de selênio 2,5% ou cetoconazol 2% por 10 min, diário por 15 dias, depois 2×/semana; creme antifúngico 1×/dia por 30 dias. Extensa ou recorrente: [fluconazol](#farmaco-fluconazol) 300 mg e repetir em 14 dias, ou [itraconazol](#farmaco-itraconazol) 200 mg/dia por 7 dias. Terbinafina oral não funciona. Mancha clara demora meses.
+- **Versicolor:** xampu de sulfeto de selênio 2,5% ou [cetoconazol](#farmaco-cetoconazol) 2% por 10 min, diário por 15 dias, depois 2×/semana; creme antifúngico 1×/dia por 30 dias. Extensa ou recorrente: [fluconazol](#farmaco-fluconazol) 300 mg e repetir em 14 dias, ou [itraconazol](#farmaco-itraconazol) 200 mg/dia por 7 dias. Terbinafina oral não funciona. Mancha clara demora meses.
 
 ### 10. Quando encaminhar
 

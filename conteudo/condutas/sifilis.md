@@ -38,9 +38,9 @@ Recente: primária, secundária e latente até 1 ano. Tardia: latente > 1 ano ou
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Penicilina benzatina | 2,4 milhões UI IM, dose única (1,2 em cada glúteo) | Recente | Só IM; preferir ventroglútea |
-| Penicilina benzatina | 2,4 milhões UI IM por semana, 3 semanas (total 7,2) | Tardia ou duração ignorada | Ver intervalo abaixo |
-| Penicilina G cristalina | 18–24 milhões UI/dia EV (3–4 milhões 4/4 h ou contínua) por 14 dias | Neurossífilis | **Benzatina não serve** |
+| [Penicilina benzatina](#farmaco-penicilina-benzatina) | 2,4 milhões UI IM, dose única (1,2 em cada glúteo) | Recente | Só IM; preferir ventroglútea |
+| [Penicilina benzatina](#farmaco-penicilina-benzatina) | 2,4 milhões UI IM por semana, 3 semanas (total 7,2) | Tardia ou duração ignorada | Ver intervalo abaixo |
+| [Penicilina G cristalina](#farmaco-penicilina-cristalina) | 18–24 milhões UI/dia EV (3–4 milhões 4/4 h ou contínua) por 14 dias | Neurossífilis | **Benzatina não serve** |
 | [Ceftriaxona](#farmaco-ceftriaxona) | 2 g EV 1×/dia por 10–14 dias | Neurossífilis, alternativa | Não gestante; seguimento rigoroso |
 | [Doxiciclina](#farmaco-doxiciclina) | 100 mg VO 12/12 h por 15 dias (recente) ou 30 dias (tardia) | Sem poder usar penicilina | **Nunca em gestante**; seguimento rigoroso |
 
@@ -51,7 +51,7 @@ Recente: primária, secundária e latente até 1 ano. Tardia: latente > 1 ano ou
 
 - **Gestante alérgica: dessensibilizar em hospital.** Só a benzatina trata o feto.
 - Confirmar a alergia pela história: anafilaxia ou lesão cutânea grave (Stevens-Johnson) contam; dor local, náusea, história familiar ou evento vago antigo, isolados, não.
-- Anafilaxia: adrenalina — ver [Anafilaxia](#tema-anafilaxia-alergia). O risco é muito baixo e não justifica adiar a aplicação.
+- Anafilaxia: [adrenalina](#farmaco-adrenalina) — ver [Anafilaxia](#tema-anafilaxia-alergia). O risco é muito baixo e não justifica adiar a aplicação.
 - **Jarisch-Herxheimer:** febre, mal-estar, cefaleia, artralgia e piora das lesões nas 24 h após a 1ª dose; passa sozinha em 12–24 h. Analgésico e não suspender. Na gestante, pode desencadear parto prematuro.
 
 ### 5. Parcerias e seguimento

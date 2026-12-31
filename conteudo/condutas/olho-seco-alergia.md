@@ -31,7 +31,7 @@ Use diante de ardor ou areia nos olhos (olho seco) ou coceira com hiperemia (ale
 - **[Lágrima artificial](#farmaco-lagrima-artificial)** frequente; mais viscosa ou lipídica no tipo evaporativo; pomada à noite se acordar irritado.
 - Pausas de tela, umidificar, evitar fumaça e vento; rever medicamentos que ressecam.
 - Evaporativo: compressa morna 1–2×/dia e higiene palpebral; tratar blefarite e rosácea.
-- Refratário (oftalmologista): ciclosporina ou lifitegraste, oclusão do ponto lacrimal.
+- Refratário (oftalmologista): [ciclosporina](#farmaco-ciclosporina) ou lifitegraste, oclusão do ponto lacrimal.
 - Ômega-3 e dieta não mostraram melhora (MSD).
 - Boca seca junto: investigar Sjögren.
 

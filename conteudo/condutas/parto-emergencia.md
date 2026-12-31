@@ -60,7 +60,7 @@ Use quando o bebê vai nascer onde não há maternidade. **Ligue 192 já**, peç
 > [!aviso] **Não puxar o cordão nem apertar o útero para a placenta sair** (risco de inversão e sangramento).
 
 - Esperar a saída espontânea e transportar.
-- Tração controlada só com treino, depois da ocitocina, com sinais de descolamento e **a outra mão acima do púbis segurando o útero**.
+- Tração controlada só com treino, depois da [ocitocina](#farmaco-ocitocina), com sinais de descolamento e **a outra mão acima do púbis segurando o útero**.
 - Saiu: conferir se está inteira, palpar se o útero está duro e levar a placenta.
 - Não saiu em 30 min: transferir; não explorar o útero fora do hospital.
 
@@ -80,7 +80,7 @@ Use quando o bebê vai nascer onde não há maternidade. **Ligue 192 já**, peç
 |---|---|---|---|
 | [Ocitocina](#farmaco-ocitocina) EV | **20 UI em 500 mL** de SF ou Ringer em 10 min; depois 20 UI em 500 mL em 2 h | Todas com veia | Sem veia: 10 UI IM |
 | [Ácido tranexâmico](#farmaco-acido-tranexamico) | **1 g EV em 10 min** (4 ampolas de 250 mg); repetir 1 g uma vez | Todas, o quanto antes e **até 3 h do parto** | Repetir se sangrar após 30 min ou voltar em 24 h |
-| [Misoprostol](#farmaco-misoprostol) | **800 mcg sublingual** | Sem ocitocina ou sem resposta a ela | Uma dose |
+| [Misoprostol](#farmaco-misoprostol) | **800 mcg sublingual** | Sem [ocitocina](#farmaco-ocitocina) ou sem resposta a ela | Uma dose |
 
 ### 7. Distocia de ombro
 
@@ -130,7 +130,7 @@ Ver se o cordão pulsa e em que ponto está o parto.
 - **Prematuro (< 37 semanas):** transferir se der tempo; se nascer, aquecer e amparar a cabeça, que sai de repente.
 - Transferir mãe e bebê juntos, aquecidos, mesmo se tudo correu bem.
 - No caminho: útero duro, sangramento, sinais vitais; respiração e calor do bebê.
-- Passar: hora do nascimento, hora e dose da ocitocina, placenta (saiu? inteira?), perda estimada, estado do bebê.
+- Passar: hora do nascimento, hora e dose da [ocitocina](#farmaco-ocitocina), placenta (saiu? inteira?), perda estimada, estado do bebê.
 
 ## Em outras condutas
 

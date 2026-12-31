@@ -42,7 +42,7 @@ Use diante de delírio, alucinação, fala desorganizada ou mudança marcante de
 
 > [!resumo] Um antipsicótico por vez · 6 semanas em dose adequada
 
-- PCDT: exceto a clozapina, não há ordem de preferência. Escolher por efeitos adversos e comorbidades: [antipsicóticos](#tema-antipsicoticos).
+- PCDT: exceto a [clozapina](#farmaco-clozapina), não há ordem de preferência. Escolher por efeitos adversos e comorbidades: [antipsicóticos](#tema-antipsicoticos).
 - Opções do PCDT (dose na ficha): [risperidona](#farmaco-risperidona), [olanzapina](#farmaco-olanzapina), [quetiapina](#farmaco-quetiapina), [ziprasidona](#farmaco-ziprasidona), [haloperidol](#farmaco-haloperidol), [clorpromazina](#farmaco-clorpromazina).
 - **Falha:** 6 semanas em dose adequada sem melhora de 30% na BPRS → conferir adesão e substância e tentar outro.
 - Má adesão: decanoato de [haloperidol](#farmaco-haloperidol) é o depot do PCDT.
@@ -76,7 +76,7 @@ Detalhes: [monitorização e interações](#tema-monitorizacao-interacoes).
 > [!resumo] CERSAM/CAPS III · SAMU · UPA · hospital geral
 
 - **Encaminhar no mesmo dia:** primeiro episódio, risco de suicídio ou agressão, vozes de comando, recusa de comida ou água, catatonia.
-- **Urgência clínica:** febre com rigidez ou confusão após antipsicótico ([emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas)); febre, dor de garganta, dor torácica ou obstipação grave com clozapina.
+- **Urgência clínica:** febre com rigidez ou confusão após antipsicótico ([emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas)); febre, dor de garganta, dor torácica ou obstipação grave com [clozapina](#farmaco-clozapina).
 - RAPS: CAPS (CERSAM em BH) para transtorno grave e persistente, com CAPS III 24 h; atenção básica no seguimento compartilhado; SAMU, UPA e pronto-socorro na urgência; leito em hospital geral para internação curta.
 
 ## Em outras condutas

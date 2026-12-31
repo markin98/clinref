@@ -50,7 +50,7 @@ Use diante de dor de dente, edema de face ou trauma dentário no pronto atendime
 | Fármaco | Dose e teto | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Ibuprofeno](#farmaco-ibuprofeno)** | Ver ficha | Primeira linha na dor dentária | Contraindicações de AINE |
-| **[Paracetamol](#farmaco-paracetamol)** | Ver ficha | Junto ao ibuprofeno, ou sozinho se AINE contraindicado | Somar todas as fontes de paracetamol |
+| **[Paracetamol](#farmaco-paracetamol)** | Ver ficha | Junto ao [ibuprofeno](#farmaco-ibuprofeno), ou sozinho se AINE contraindicado | Somar todas as fontes de paracetamol |
 | [Dipirona](#farmaco-dipirona) | Ver ficha | Se os anteriores não servem ou não bastam | Ver alertas na ficha |
 
 - Anestesia local ou bloqueio por quem sabe fazer alivia a dor enquanto o dentista não atende.
@@ -68,7 +68,7 @@ Use diante de dor de dente, edema de face ou trauma dentário no pronto atendime
 | [Azitromicina](#farmaco-azitromicina) | 500 mg no 1º dia, depois 250 mg/dia | Alergia com anafilaxia, angioedema ou urticária | 5 dias no total; atenção ao QT |
 | [Clindamicina](#farmaco-clindamicina) | 300 mg VO 6/6 h (máx. 1,2 g/dia) | Alternativa na mesma alergia grave | 3–7 dias; risco de *C. difficile* |
 | [Metronidazol](#farmaco-metronidazol) | **Somar** 500 mg VO 8/8 h (máx. 1,5 g/dia) | Falha do antibiótico inicial | 7 dias; sem álcool |
-| [Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato) | 500/125 mg VO 8/8 h (máx. 1,5 g/dia de amoxicilina) | **Trocar** a amoxicilina se falhar | 7 dias |
+| [Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato) | 500/125 mg VO 8/8 h (máx. 1,5 g/dia de [amoxicilina](#farmaco-amoxicilina)) | **Trocar** a amoxicilina se falhar | 7 dias |
 
 **Pericoronarite com indicação:** [metronidazol](#farmaco-metronidazol) 400 mg VO 8/8 h (máx. 1,2 g/dia) ou [amoxicilina](#farmaco-amoxicilina) 500 mg VO 8/8 h, por 3 dias.
 
@@ -93,7 +93,7 @@ Depois do reimplante, encaminhar **imediatamente** ao dentista: contenção flex
 
 | Cuidado | Como |
 |---|---|
-| Antibiótico | [Amoxicilina](#farmaco-amoxicilina) como primeira escolha, dose pelo peso ou idade (ver ficha, com teto). Na alergia, doxiciclina é opção (não abaixo de 12 anos) |
+| Antibiótico | [Amoxicilina](#farmaco-amoxicilina) como primeira escolha, dose pelo peso ou idade (ver ficha, com teto). Na alergia, [doxiciclina](#farmaco-doxiciclina) é opção (não abaixo de 12 anos) |
 | Tétano | Conferir e decidir pela [tabela](#tema-acidente-perfurocortante) |
 | Higiene | Clorexidina 0,12% 2×/dia por 2 semanas, escova macia |
 | Dieta e esporte | Dieta macia até 2 semanas; sem esporte de contato |

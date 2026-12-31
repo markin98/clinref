@@ -54,7 +54,7 @@ Adulto: **um critério vermelho ou vários amarelos** = alto risco, com limiar b
 
 > [!resumo] Internado · fósforo, K e Mg diários · tiamina antes · não subalimentar
 
-- **Desnutrido grave: realimentar internado.** Risco, tiamina, reposição e monitorização: [desnutrição e síndrome de realimentação](#tema-desnutricao-realimentacao).
+- **Desnutrido grave: realimentar internado.** Risco, [tiamina](#farmaco-tiamina), reposição e monitorização: [desnutrição e síndrome de realimentação](#tema-desnutricao-realimentacao).
 - Fósforo, potássio e magnésio antes e todo dia na primeira semana; sinais vitais, estado mental, glicemia e sobrecarga de volume. A síndrome costuma surgir em 72 h e pode aparecer até 18 dias depois.
 - **As fontes divergem na oferta inicial:**
 
@@ -77,7 +77,7 @@ Adulto: **um critério vermelho ou vários amarelos** = alto risco, com limiar b
 
 - Reabilitação nutricional com nutricionista, junto de psicoterapia estruturada (TCC para transtorno alimentar, MANTRA, manejo clínico de suporte especializado ou psicodinâmica focal, sem superioridade clara entre elas).
 - **Adolescente: terapia baseada na família.**
-- **Antidepressivo não serve para ganhar peso** nem para os sintomas centrais (tratar comorbidade é outra decisão). **Bupropiona é contraindicada** (bula).
+- **Antidepressivo não serve para ganhar peso** nem para os sintomas centrais (tratar comorbidade é outra decisão). **[Bupropiona](#farmaco-bupropiona) é contraindicada** (bula).
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
@@ -96,8 +96,8 @@ Adulto: **um critério vermelho ou vários amarelos** = alto risco, com limiar b
 | [Fluoxetina](#farmaco-fluoxetina) | Dose de bulimia, na ficha (é o teto para essa indicação) | 1ª escolha, junto da psicoterapia | No adolescente, evidência escassa: com especialista |
 | [Topiramato](#farmaco-topiramato) | Faixa e máximo na ficha | Casos selecionados (IMC alto, resposta ruim ao ISRS); fora de bula | Cognição, parestesia; risco na gestação |
 
-- **Bupropiona: não prescrever** (convulsão).
-- Ondansetrona fica para caso refratário excepcional, com especialista.
+- **[Bupropiona](#farmaco-bupropiona): não prescrever** (convulsão).
+- [Ondansetrona](#farmaco-ondansetrona) fica para caso refratário excepcional, com especialista.
 
 ### 6. Compulsão alimentar
 

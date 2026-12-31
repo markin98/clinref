@@ -100,7 +100,7 @@ Tabela europeia de 2019 (a diretriz brasileira aceita o modelo com que o médico
 | Ergométrico | Escore de Duke < −10 |
 | Cintilografia | Isquemia reversível ≥ 10% do ventrículo esquerdo |
 | Eco de estresse | Alteração induzida em 3 ou mais de 16 segmentos |
-| Ressonância | Isquemia em 2 ou mais segmentos, ou 3 ou mais disfuncionais com dobutamina |
+| Ressonância | Isquemia em 2 ou mais segmentos, ou 3 ou mais disfuncionais com [dobutamina](#farmaco-dobutamina) |
 | Angiotomografia ou cateterismo | Tronco da coronária esquerda, três vasos com lesão proximal ou descendente anterior proximal |
 
 **Encaminhar ao cardiologista para discutir cateterismo** (se possível, já com o tratamento clínico otimizado):
@@ -116,13 +116,13 @@ Tabela europeia de 2019 (a diretriz brasileira aceita o modelo com que o médico
 | Fármaco | Quando usar | Cuidados |
 |---|---|---|
 | **[AAS](#farmaco-acido-acetilsalicilico)** 75–100 mg/dia | **Infarto ou revascularização prévios.** Sem eles, pode ser considerado (evidência fraca) | Pesar o sangramento |
-| **[Clopidogrel](#farmaco-clopidogrel)** 75 mg/dia | Alternativa na intolerância ao AAS; também em doença arterial periférica ou AVC isquêmico prévio | Omeprazol reduz o efeito |
+| **[Clopidogrel](#farmaco-clopidogrel)** 75 mg/dia | Alternativa na intolerância ao [AAS](#farmaco-acido-acetilsalicilico); também em doença arterial periférica ou AVC isquêmico prévio | [Omeprazol](#farmaco-omeprazol) reduz o efeito |
 | **[Atorvastatina](#farmaco-atorvastatina)** ou **[rosuvastatina](#farmaco-rosuvastatina)** | Todos, alta intensidade até a dose máxima tolerada | **LDL < 50 e queda ≥ 50%**; < 40 se 2º evento em menos de 2 anos |
 | **[Ezetimiba](#farmaco-ezetimiba)** | Fora da meta com a estatina | Depois dela, anti-PCSK9: ver [dislipidemia](#tema-dislipidemia-risco-cardiovascular) |
 | **IECA** ([enalapril](#farmaco-enalapril)) ou BRA ([losartana](#farmaco-losartana)) | Hipertensão, FEVE < 40%, diabetes ou doença renal | BRA se não tolerar IECA; vigiar potássio e creatinina. Para todo coronariopata, só recomendação fraca |
 | iSGLT2 ([dapagliflozina](#farmaco-dapagliflozina), [empagliflozina](#farmaco-empagliflozina)) e GLP-1 ([semaglutida](#farmaco-semaglutida)) | **Diabetes tipo 2**, independentemente da HbA1c; GLP-1 também na obesidade | Ver [diabetes](#tema-diabetes-tipo-2) e [obesidade](#tema-obesidade) |
 | [Colchicina](#farmaco-colchicina) 0,5 mg/dia | Só risco alto apesar do tratamento completo (IIb) | Interações (CYP3A4), doença renal |
-| [Rivaroxabana](#farmaco-rivaroxabana) baixa dose + AAS | Cardiologista: risco alto (ex.: dois territórios) e sangramento baixo | Dose na ficha |
+| [Rivaroxabana](#farmaco-rivaroxabana) baixa dose + [AAS](#farmaco-acido-acetilsalicilico) | Cardiologista: risco alto (ex.: dois territórios) e sangramento baixo | Dose na ficha |
 
 - **Dupla antiagregação prolongada:** só com risco de evento alto e sangramento baixo (decisão do cardiologista).
 - **Após angioplastia eletiva:** AAS + clopidogrel por 6 meses (3 se sangramento alto).
@@ -141,7 +141,7 @@ A diretriz brasileira de 2025 **não fixa primeira e segunda linha:** escolher p
 
 | Fármaco | Quando usar | Cuidados |
 |---|---|---|
-| **[Dinitrato de isossorbida SL](#farmaco-isossorbida)** (ou propatilnitrato) | Todos: na dor e antes do esforço previsto | Tomar sentado; dinitrato até 15 mg em 15 min. **Não com sildenafila, tadalafila e afins.** Dor que não passa: PS |
+| **[Dinitrato de isossorbida SL](#farmaco-isossorbida)** (ou propatilnitrato) | Todos: na dor e antes do esforço previsto | Tomar sentado; dinitrato até 15 mg em 15 min. **Não com [sildenafila](#farmaco-sildenafila), [tadalafila](#farmaco-tadalafila) e afins.** Dor que não passa: PS |
 
 #### Manutenção
 
@@ -149,9 +149,9 @@ A diretriz brasileira de 2025 **não fixa primeira e segunda linha:** escolher p
 |---|---|---|
 | **Betabloqueador** ([bisoprolol](#farmaco-bisoprolol), [metoprolol](#farmaco-metoprolol), [atenolol](#farmaco-atenolol), [carvedilol](#farmaco-carvedilol)) | Início habitual. **FEVE ≤ 40%:** bisoprolol, carvedilol ou succinato de metoprolol | Alvo de FC 55–60. Não na asma, no vasoespasmo nem no BAV de 2º grau. Não suspender de repente |
 | **BCC di-hidropiridínico** ([anlodipino](#farmaco-anlodipino), [nifedipino](#farmaco-nifedipino) de liberação prolongada) | Sozinho ou somado ao betabloqueador; hipertensão ou FC baixa | Edema de pernas |
-| **BCC não di-hidropiridínico** ([diltiazem](#farmaco-diltiazem), [verapamil](#farmaco-verapamil)) | No lugar do betabloqueador contraindicado; vasoespasmo | **Não na disfunção de VE.** Com betabloqueador: risco de BAV (evitar verapamil). Nunca com ivabradina |
+| **BCC não di-hidropiridínico** ([diltiazem](#farmaco-diltiazem), [verapamil](#farmaco-verapamil)) | No lugar do betabloqueador contraindicado; vasoespasmo | **Não na disfunção de VE.** Com betabloqueador: risco de BAV (evitar verapamil). Nunca com [ivabradina](#farmaco-ivabradina) |
 | **[Trimetazidina](#farmaco-trimetazidina)** | Somar (ou usar só); não mexe em pressão nem FC | **Não no Parkinson** ou ClCr < 30. Alivia sintoma, não reduz evento |
-| **[Ivabradina](#farmaco-ivabradina)** | **Ritmo sinusal e FC ≥ 70**, apesar do betabloqueador ou sem poder usá-lo | Não na fibrilação atrial, com diltiazem ou verapamil |
+| **[Ivabradina](#farmaco-ivabradina)** | **Ritmo sinusal e FC ≥ 70**, apesar do betabloqueador ou sem poder usá-lo | Não na fibrilação atrial, com [diltiazem](#farmaco-diltiazem) ou [verapamil](#farmaco-verapamil) |
 | **Ranolazina** (sem ficha) 500 mg 12/12 h, até 1.000 mg 12/12 h | Somar; pressão ou FC baixas; diabetes | Não na insuficiência hepática ou renal nem com QT longo; muitas interações |
 | **Nitrato de ação prolongada** ([mononitrato](#farmaco-isossorbida)) | Ainda sintomático com os outros | **Não usar sozinho.** Intervalo livre de 10–14 h; não na estenose aórtica grave nem na miocardiopatia hipertrófica obstrutiva |
 
@@ -159,11 +159,11 @@ A diretriz brasileira de 2025 **não fixa primeira e segunda linha:** escolher p
 
 | Situação | Preferir |
 |---|---|
-| FC ≥ 70 | Betabloqueador, diltiazem ou verapamil, ivabradina |
+| FC ≥ 70 | Betabloqueador, [diltiazem](#farmaco-diltiazem) ou [verapamil](#farmaco-verapamil), [ivabradina](#farmaco-ivabradina) |
 | FC < 55 | BCC di-hidropiridínico, nitrato; evitar quem baixa a FC |
-| Pressão baixa | Ivabradina (se FC alta), trimetazidina, ranolazina |
-| FEVE reduzida | Betabloqueador; ivabradina se FC ≥ 70 |
-| DPOC | Betabloqueador beta-1 seletivo (bisoprolol) |
+| Pressão baixa | [Ivabradina](#farmaco-ivabradina) (se FC alta), [trimetazidina](#farmaco-trimetazidina), ranolazina |
+| FEVE reduzida | Betabloqueador; [ivabradina](#farmaco-ivabradina) se FC ≥ 70 |
+| DPOC | Betabloqueador beta-1 seletivo ([bisoprolol](#farmaco-bisoprolol)) |
 | Vasoespasmo | BCC; **sem betabloqueador** |
 
 ### 8. Seguimento e encaminhamento

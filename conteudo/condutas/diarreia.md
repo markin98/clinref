@@ -31,13 +31,13 @@ Use na diarreia aguda (até 14 dias): hidratar pelo grau de desidratação; anti
 | Plano | O que fazer |
 |---|---|
 | **A** | Mais líquido que o habitual e [SRO](#farmaco-sais-reidratacao) após cada evacuação; manter a alimentação; sem refrigerante |
-| **B** | **SRO {peso:50-100:mL:0} em 4–6 h**, na unidade; reavaliar. Vômito persistente: ondansetrona (não em gestante). Continua desidratado: sonda nasogástrica — sem máx. definido; titular pela resposta |
+| **B** | **[SRO](#farmaco-sais-reidratacao) {peso:50-100:mL:0} em 4–6 h**, na unidade; reavaliar. Vômito persistente: [ondansetrona](#farmaco-ondansetrona) (não em gestante). Continua desidratado: sonda nasogástrica — sem máx. definido; titular pela resposta |
 | **C**, expansão (≥ 1 ano e adulto) | SF 0,9% ou Ringer lactato: **{peso:30:mL:0} em 30 min e {peso:70:mL:0} em 2 h 30** — sem máx. definido; titular pela resposta |
 | **C**, expansão (< 1 ano) | 30 mL/kg em 1 h e 70 mL/kg em 5 h |
 
 - No plano C, iniciar SRO quando conseguir beber; só tirar a veia quando mantiver a hidratação pela boca.
 - [Ondansetrona](#farmaco-ondansetrona) no plano B: 8 mg acima de 10 anos (30 kg); 4 mg de 2 a 10 anos; 2 mg de 6 meses a 2 anos.
-- Zinco por 10–14 dias nos menores de 5 anos: 10 mg/dia até 6 meses, depois 20 mg/dia.
+- [Zinco](#farmaco-zinco) por 10–14 dias nos menores de 5 anos: 10 mg/dia até 6 meses, depois 20 mg/dia.
 
 ### 3. Antibiótico
 
@@ -49,7 +49,7 @@ Use na diarreia aguda (até 14 dias): hidratar pelo grau de desidratação; anti
 |---|---|---|---|
 | **[Ciprofloxacino](#farmaco-ciprofloxacino)** | **500 mg VO 12/12 h** | Acima de 10 anos (30 kg) e adultos | 3 dias |
 | [Ceftriaxona](#farmaco-ceftriaxona) | 50–100 mg/kg IM 1×/dia (máximo na ficha) | Alternativa | 3–5 dias |
-| [Azitromicina](#farmaco-azitromicina) | 10 mg/kg no 1º dia, depois 5 mg/kg/dia | Criança até 30 kg (a partir de 3 meses) | Mais 4 dias; alternativa: ceftriaxona 50 mg/kg IM por 3–5 dias |
+| [Azitromicina](#farmaco-azitromicina) | 10 mg/kg no 1º dia, depois 5 mg/kg/dia | Criança até 30 kg (a partir de 3 meses) | Mais 4 dias; alternativa: [ceftriaxona](#farmaco-ceftriaxona) 50 mg/kg IM por 3–5 dias |
 
 - Menor de 3 meses ou imunodeficiente: ceftriaxona 50–100 mg/kg e encaminhar.
 - **Reavaliar em 2 dias**; sangue persistente após 48 h: criança interna.
@@ -59,7 +59,7 @@ Use na diarreia aguda (até 14 dias): hidratar pelo grau de desidratação; anti
 > [!resumo] sem antidiarreico · sinais de alerta
 
 - **Antidiarreicos não devem ser usados** (Ministério da Saúde). A [loperamida](#farmaco-loperamida) é contraindicada na disenteria e em criança.
-- **Adjuvantes da hidratação**, fora da orientação do Ministério (não substituem o SRO): [racecadotrila](#farmaco-racecadotrila) (não na disenteria nem na gestação) e [Saccharomyces boulardii](#farmaco-saccharomyces) (**não com cateter central, imunossupressão ou paciente crítico**).
+- **Adjuvantes da hidratação**, fora da orientação do Ministério (não substituem o [SRO](#farmaco-sais-reidratacao)): [racecadotrila](#farmaco-racecadotrila) (não na disenteria nem na gestação) e [Saccharomyces boulardii](#farmaco-saccharomyces) (**não com cateter central, imunossupressão ou paciente crítico**).
 - Diarreia crônica ou com sangue que se repete: investigar doença inflamatória intestinal. Retocolite confirmada: [mesalazina](#farmaco-mesalazina), com gastroenterologista.
 - Voltar se: piora, sangue nas fezes, menos diurese, muita sede, vômitos repetidos, recusa alimentar ou sem melhora em 2 dias.
 - Mais de 14 dias: investigar.

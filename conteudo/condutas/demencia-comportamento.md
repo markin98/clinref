@@ -35,7 +35,7 @@ Use diante de agitação, agressividade, psicose, depressão ou insônia em quem
 
 > [!resumo] Um só · dose baixa · prazo curto · alvo definido
 
-- Considerar antes otimizar o anticolinesterásico e a memantina (efeito modesto; não na frontotemporal).
+- Considerar antes otimizar o anticolinesterásico e a [memantina](#farmaco-memantina) (efeito modesto; não na frontotemporal).
 - Um fármaco por vez, menor dose, com data para reavaliar.
 
 > [!aviso] **Antipsicótico em idoso com demência aumenta mortalidade e AVC.** Só com risco a si ou a outros ou sofrimento grave, depois de falhar o resto, com a família informada. **Lewy e Parkinson: risco de reação grave** — ver [demência](#tema-demencia).
@@ -80,7 +80,7 @@ Faixas do consenso da ABN para demência de Alzheimer grave.
 #### O que não usar de rotina
 
 - **Benzodiazepínico:** evitar.
-- Anticonvulsivante: sem eficácia consistente (a carbamazepina é opção de especialista após falhas).
+- Anticonvulsivante: sem eficácia consistente (a [carbamazepina](#farmaco-carbamazepina) é opção de especialista após falhas).
 
 ### 4. Reavaliar e retirar
 
@@ -89,7 +89,7 @@ Faixas do consenso da ABN para demência de Alzheimer grave.
 - Rever efeito e dano em poucas semanas; sem resposta, retirar em vez de somar outro.
 - **Antipsicótico:** com 3 meses ou mais de uso (controlado ou sem resposta), reduzir 25–50% a cada 1–2 semanas, revendo a cada 1–2 semanas, até parar.
 - Voltou o sintoma: medidas não farmacológicas; se preciso, menor dose possível e nova tentativa em 3 meses (ao menos 2 tentativas).
-- A bula brasileira da risperidona limita o uso na demência a 12 semanas.
+- A bula brasileira da [risperidona](#farmaco-risperidona) limita o uso na demência a 12 semanas.
 - Vale para todo psicotrópico: reavaliar a retirada após o controle.
 
 ## Em outras condutas

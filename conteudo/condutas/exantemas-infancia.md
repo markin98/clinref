@@ -47,13 +47,13 @@ Use diante de criança com febre e manchas ou vesículas na pele.
 
 | Doença | Tratamento |
 |---|---|
-| Todas | Hidratação e antitérmico ([doses](#tema-febre-crianca)). **Sem AAS na varicela** (Reye) |
+| Todas | Hidratação e antitérmico ([doses](#tema-febre-crianca)). **Sem [AAS](#farmaco-acido-acetilsalicilico) na varicela** (Reye) |
 | Sarampo | Vitamina A para toda criança suspeita (abaixo). Antibiótico só na infecção bacteriana |
 | Varicela sem risco | Sintomático e anti-histamínico; antibiótico se infecção secundária (estreptococo e estafilococo) |
 | Varicela com risco | [Aciclovir](#farmaco-aciclovir) (abaixo) |
 | Escarlatina | Antibiótico como na [faringoamigdalite](#tema-faringoamigdalite) |
 | Exantema súbito, eritema infeccioso | Só sintomático |
-| Mão-pé-boca | Sintomático e líquidos; **sem antibiótico nem aciclovir**. Vigiar desidratação |
+| Mão-pé-boca | Sintomático e líquidos; **sem antibiótico nem [aciclovir](#farmaco-aciclovir)**. Vigiar desidratação |
 
 #### Vitamina A no sarampo
 
@@ -67,7 +67,7 @@ Palmitato de retinol, VO, **2 doses: no dia da suspeita e no dia seguinte** (ms-
 
 #### Aciclovir na varicela
 
-- Indicação (ms-gvs-2024): risco de agravamento. Oral no menor de 12 anos com doença de pele crônica, pneumopatia crônica, AAS de uso prolongado ou corticoide (inalado, oral ou EV).
+- Indicação (ms-gvs-2024): risco de agravamento. Oral no menor de 12 anos com doença de pele crônica, pneumopatia crônica, [AAS](#farmaco-acido-acetilsalicilico) de uso prolongado ou corticoide (inalado, oral ou EV).
 - **Imunocomprometido ou caso grave: EV.** Adulto sem risco: a critério médico, de preferência nas primeiras 24 h.
 - Doses na [ficha](#farmaco-aciclovir). O guia do MS traz frequência e duração diferentes no oral; a ficha segue a bula.
 

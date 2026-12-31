@@ -31,16 +31,16 @@ Use na criança sem sinais de vida, ou com FC < 60 e má perfusão apesar de oxi
 | Momento | O que fazer |
 |---|---|
 | Cada choque | {peso:4:J:0:360}, depois RCP por 2 min |
-| Após o 3º choque | [Adrenalina](#farmaco-adrenalina) + amiodarona |
-| Após o 5º choque | 2ª dose de amiodarona |
+| Após o 3º choque | [Adrenalina](#farmaco-adrenalina) + [amiodarona](#farmaco-amiodarona) |
+| Após o 5º choque | 2ª dose de [amiodarona](#farmaco-amiodarona) |
 | FV/TV refratária, do 5º em diante | Subir a carga: {peso:4-8:J:0:360}; adolescente 360 J |
-| PCR monitorizada e presenciada | Até 3 choques seguidos antes das compressões; drogas após o 5º e amiodarona de novo após o 7º |
+| PCR monitorizada e presenciada | Até 3 choques seguidos antes das compressões; drogas após o 5º e [amiodarona](#farmaco-amiodarona) de novo após o 7º |
 
 | Fármaco | Dose EV/IO | Quando | Cuidados |
 |---|---|---|---|
 | [Adrenalina](#farmaco-adrenalina) 1:10.000 | {peso:10:mcg:0:1000} = {peso:0.1:mL:1:10} | Após o 3º choque; repetir a cada 3–5 min | 1 mL da ampola de 1 mg/mL + 9 mL de SF. Flush |
 | [Amiodarona](#farmaco-amiodarona) | 1ª: {peso:5:mg:0:300} · 2ª: {peso:5:mg:0:150} | Após o 3º e o 5º choque | Bolus com flush |
-| Lidocaína | {peso:1:mg:0:100} — máx. 100 mg (dose do adulto, RCUK) | Alternativa à amiodarona | |
+| [Lidocaína](#farmaco-lidocaina) | {peso:1:mg:0:100} — máx. 100 mg (dose do adulto, RCUK) | Alternativa à [amiodarona](#farmaco-amiodarona) | |
 
 ### 3. Ritmo não chocável — AESP, assistolia, FC < 60
 
@@ -92,16 +92,16 @@ Hipóxia, hipovolemia, hipo/hipercalemia e outros distúrbios (cálcio, magnési
 | Hipoglicemia | Glicose 10% {peso:2:mL:0:250} (0,2 g/kg); recém-nascido 2,5 mL/kg; glicemia em 5–10 min — máx. 250 mL (25 g) |
 | Torsades de pointes | [Sulfato de magnésio](#farmaco-sulfato-magnesio) {peso:50:mg:0:2000} |
 | PCR por hipercalemia grave | Insulina rápida 0,1 UI/kg (máx. 10 UI) + glicose 10% {peso:5:mL:0:250} em bolus. **Não dar cálcio** |
-| Arritmia instável por hipercalemia, com pulso | Gluconato de cálcio 10% {peso:0.5:mL:1:30} em 5–10 min |
+| Arritmia instável por hipercalemia, com pulso | [Gluconato de cálcio 10%](#farmaco-gluconato-calcio) {peso:0.5:mL:1:30} em 5–10 min |
 | Refratária, com recurso disponível | Considerar RCP extracorpórea |
 
-> [!nota] Bicarbonato e adrenalina pelo tubo traqueal não têm dose nas fontes desta conduta. Priorizar acesso EV ou IO.
+> [!nota] Bicarbonato e [adrenalina](#farmaco-adrenalina) pelo tubo traqueal não têm dose nas fontes desta conduta. Priorizar acesso EV ou IO.
 
 ### 6. Com pulso — bradicardia e taquicardia
 
 > [!resumo] Oxigenar · instável: cardioversão sincronizada
 
-- Bradicardia com má perfusão: oxigenar e ventilar; FC < 60 sem resposta: compressões. Adrenalina em bolus pequeno {peso:1-2:mcg:0:1000} ou infusão.
+- Bradicardia com má perfusão: oxigenar e ventilar; FC < 60 sem resposta: compressões. [Adrenalina](#farmaco-adrenalina) em bolus pequeno {peso:1-2:mcg:0:1000} ou infusão.
 - Taquicardia com choque descompensado: **cardioversão sincronizada** {peso:1:J:0:360}, dobrando a cada tentativa até {peso:4:J:0:360}, com sedoanalgesia sem atrasar o choque.
 
 | Fármaco | Dose | Quando | Cuidados |

@@ -45,9 +45,9 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Tenofovir + lamivudina (TDF/3TC) | 300/300 mg, 1 cp/dia | Esquema preferencial, com DTG | **Não iniciar TDF se TFGe < 60** ou lesão renal aguda; cautela em osteoporose, HAS ou DM descontrolados |
-| Dolutegravir (DTG) | 50 mg 1x/dia; **50 mg 12/12 h** com [rifampicina](#farmaco-rifampicina), [carbamazepina](#farmaco-carbamazepina), [fenitoína](#farmaco-fenitoina) ou [fenobarbital](#farmaco-fenobarbital) | Esquema preferencial, também na gestante e com TB | Antiácidos com Al/Mg e polivitamínicos: DTG 2 h antes ou 6 h depois; eleva a metformina |
+| Dolutegravir (DTG) | 50 mg 1x/dia; **50 mg 12/12 h** com [rifampicina](#farmaco-rifampicina), [carbamazepina](#farmaco-carbamazepina), [fenitoína](#farmaco-fenitoina) ou [fenobarbital](#farmaco-fenobarbital) | Esquema preferencial, também na gestante e com TB | Antiácidos com Al/Mg e polivitamínicos: DTG 2 h antes ou 6 h depois; eleva a [metformina](#farmaco-metformina) |
 | Abacavir ou zidovudina | Conforme o PCDT | No lugar do TDF | Abacavir só com HLA-B*5701 negativo |
-| Darunavir + ritonavir ou efavirenz | Darunavir 800 mg + ritonavir 100 mg/dia; efavirenz 600 mg/dia | No lugar do DTG | Efavirenz de preferência com genotipagem (resistência transmitida); darunavir/r não combina com rifampicina |
+| Darunavir + ritonavir ou efavirenz | Darunavir 800 mg + ritonavir 100 mg/dia; efavirenz 600 mg/dia | No lugar do DTG | Efavirenz de preferência com genotipagem (resistência transmitida); darunavir/r não combina com [rifampicina](#farmaco-rifampicina) |
 
 - **Hepatite B ativa:** se não puder TDF, usar outro fármaco ativo contra o HBV (tenofovir alafenamida ou entecavir).
 - **TB junto:** manter o DTG 12/12 h até 15 dias depois do fim da rifampicina.
@@ -60,21 +60,21 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Sulfametoxazol + trimetoprima | Trimetoprima {peso:15-20:mg/dia:0}, dividida de 6/6 ou 8/8 h, por 21 dias — sem máx. definido na fonte | 1ª escolha; EV se PaO₂ < 70 mmHg | Passar para VO com a melhora |
-| Clindamicina + primaquina | Leve a moderada: 300 mg VO 6/6 h. Grave: 600 mg EV 6/6 ou 8/8 h. Primaquina 15–30 mg/dia VO; 21 dias | Intolerância ou contraindicação à sulfa | — |
+| [Sulfametoxazol + trimetoprima](#farmaco-sulfametoxazol-trimetoprima) | Trimetoprima {peso:15-20:mg/dia:0}, dividida de 6/6 ou 8/8 h, por 21 dias — sem máx. definido na fonte | 1ª escolha; EV se PaO₂ < 70 mmHg | Passar para VO com a melhora |
+| [Clindamicina](#farmaco-clindamicina) + primaquina | Leve a moderada: 300 mg VO 6/6 h. Grave: 600 mg EV 6/6 ou 8/8 h. Primaquina 15–30 mg/dia VO; 21 dias | Intolerância ou contraindicação à sulfa | — |
 | [Prednisona](#farmaco-prednisona) | 40 mg 12/12 h por 5 dias, caindo à metade a cada 5 dias até completar 21 | **PaO₂ < 70 mmHg** em ar ambiente ou gradiente A-a > 35 | Sem via oral: [metilprednisolona](#farmaco-metilprednisolona) EV, 75% da dose |
 
 - **Tuberculose:** teste rápido molecular e baciloscopia, **sempre com cultura** e teste de sensibilidade.
-  - RHZE 2 meses + RH 4 meses (12 meses no total se SNC ou osteoarticular).
+  - [RHZE](#farmaco-rhze) 2 meses + RH 4 meses (12 meses no total se SNC ou osteoarticular).
   - RHZE 150/75/400/275 mg por peso: 20–35 kg, 2 cp; 36–50 kg, 3 cp; 51–70 kg, 4 cp; acima de 70 kg, 5 cp/dia. Na manutenção, o mesmo número de cp de RH 150/75 mg.
 - **Histoplasmose disseminada** (sobretudo CD4 < 150): febre, perda de peso, hepatoesplenomegalia, lesões de pele, citopenias, LDH alta.
   - Grave = insuficiência respiratória ou circulatória, SNC, insuficiência renal, coagulopatia ou acamado mais de metade do dia.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Itraconazol | 200 mg 3x/dia por 3 dias, depois 400 mg/dia, por 12 meses | Disseminada moderada | Interage com rifampicina: na TB junto, usar anfotericina lipídica |
-| Anfotericina B complexo lipídico | {peso:5:mg:0}/dia EV por 1–2 semanas, depois itraconazol 200 mg 12/12 h por 12 meses — sem máx. definido na fonte | Disseminada grave | — |
-| Anfotericina B lipossomal | {peso:3:mg:0}/dia EV por 1–2 semanas, depois itraconazol 200 mg 12/12 h por 12 meses — sem máx. definido na fonte | Grave com SNC | — |
+| [Itraconazol](#farmaco-itraconazol) | 200 mg 3x/dia por 3 dias, depois 400 mg/dia, por 12 meses | Disseminada moderada | Interage com [rifampicina](#farmaco-rifampicina): na TB junto, usar anfotericina lipídica |
+| Anfotericina B complexo lipídico | {peso:5:mg:0}/dia EV por 1–2 semanas, depois [itraconazol](#farmaco-itraconazol) 200 mg 12/12 h por 12 meses — sem máx. definido na fonte | Disseminada grave | — |
+| Anfotericina B lipossomal | {peso:3:mg:0}/dia EV por 1–2 semanas, depois [itraconazol](#farmaco-itraconazol) 200 mg 12/12 h por 12 meses — sem máx. definido na fonte | Grave com SNC | — |
 
 ### 4. Sistema nervoso — criptococo e lesão com efeito de massa
 
@@ -88,11 +88,11 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Anfotericina B lipossomal + flucitosina | {peso:3:mg:0}/dia EV + flucitosina {peso:100:mg/dia:0} VO, de 6/6 h | Indução, pelo menos 2 semanas | Sem lipossomal: complexo lipídico {peso:5:mg:0}/dia — sem máx. definido na fonte |
-| Fluconazol | 400–800 mg/dia | Consolidação, pelo menos 8 semanas | — |
-| Fluconazol | 200 mg/dia | Manutenção, pelo menos 6–12 meses | Até CD4 > 200 e carga viral indetectável |
+| [Fluconazol](#farmaco-fluconazol) | 400–800 mg/dia | Consolidação, pelo menos 8 semanas | — |
+| [Fluconazol](#farmaco-fluconazol) | 200 mg/dia | Manutenção, pelo menos 6–12 meses | Até CD4 > 200 e carga viral indetectável |
 
-- Sem anfotericina lipídica nem flucitosina: anfotericina B desoxicolato {peso:1:mg:0}/dia + fluconazol 1.200 mg/dia por pelo menos 2 semanas; sem máx. definido na fonte.
-- **Pressão de abertura > 25 cmH₂O com sintomas:** retirar 20–30 mL de líquor e repetir a punção diariamente até estabilizar. **Não usar manitol, acetazolamida nem corticoide.**
+- Sem anfotericina lipídica nem flucitosina: anfotericina B desoxicolato {peso:1:mg:0}/dia + [fluconazol](#farmaco-fluconazol) 1.200 mg/dia por pelo menos 2 semanas; sem máx. definido na fonte.
+- **Pressão de abertura > 25 cmH₂O com sintomas:** retirar 20–30 mL de líquor e repetir a punção diariamente até estabilizar. **Não usar [manitol](#farmaco-manitol), acetazolamida nem corticoide.**
 - LF-CrAg positivo e meningite excluída: fluconazol 800 mg/dia por 2 semanas, depois 400 mg/dia por 8 semanas.
 
 #### Lesão cerebral — neurotoxoplasmose
@@ -102,16 +102,16 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Sulfametoxazol + trimetoprima | Sulfametoxazol {peso:25:mg:0} 12/12 h, VO ou EV; 6 semanas — sem máx. definido na fonte | Opção com menos suspensão por toxicidade | Depois, manutenção com metade da dose |
+| [Sulfametoxazol + trimetoprima](#farmaco-sulfametoxazol-trimetoprima) | Sulfametoxazol {peso:25:mg:0} 12/12 h, VO ou EV; 6 semanas — sem máx. definido na fonte | Opção com menos suspensão por toxicidade | Depois, manutenção com metade da dose |
 | Sulfadiazina + pirimetamina + ácido folínico | Sulfadiazina 1 g (< 60 kg) ou 1,5 g (≥ 60 kg) 6/6 h; pirimetamina 200 mg no 1º dia, depois 50 mg (< 60 kg) ou 75 mg/dia; folínico 10 mg/dia; 6 semanas | Alternativa | Depois, manutenção |
-| Clindamicina + pirimetamina + ácido folínico | Clindamicina 600 mg VO 6/6 h; demais como acima; 6 semanas | Alergia ou intolerância a sulfa | Não cobre pneumocistose |
+| [Clindamicina](#farmaco-clindamicina) + pirimetamina + ácido folínico | Clindamicina 600 mg VO 6/6 h; demais como acima; 6 semanas | Alergia ou intolerância a sulfa | Não cobre pneumocistose |
 
 - Edema difuso ou desvio de linha média: corticoide. Sem anticonvulsivante profilático.
 - **Biópsia** (neurocirurgia): sem melhora em 10–14 dias; lesão única na RM com IgG negativa; CD4 alto e carga viral indetectável. Diferenciais: linfoma e tuberculoma.
 
 #### Meningite tuberculosa
 
-- Esquema da TB por 12 meses + corticoide: prednisona {peso:1-2:mg/dia:0:80} por 4 semanas ou, se grave, [dexametasona](#farmaco-dexametasona) {peso:0.3-0.4:mg/dia:1} EV por 4–8 semanas, com redução nas 4 seguintes. Dexametasona: sem máx. definido na fonte. Prednisona: máx. 80 mg/dia (teto da febre reumática, SBC).
+- Esquema da TB por 12 meses + corticoide: [prednisona](#farmaco-prednisona) {peso:1-2:mg/dia:0:80} por 4 semanas ou, se grave, [dexametasona](#farmaco-dexametasona) {peso:0.3-0.4:mg/dia:1} EV por 4–8 semanas, com redução nas 4 seguintes. Dexametasona: sem máx. definido na fonte. Prednisona: máx. 80 mg/dia (teto da febre reumática, SBC).
 
 ### 5. Odinofagia e visão — candida, CMV, herpes
 
@@ -121,8 +121,8 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Fluconazol | 100 mg/dia por 7–14 dias | Candidíase só oral, leve a moderada | Alternativa: nistatina suspensão 5 mL 4–5x/dia |
-| Fluconazol | 200–400 mg/dia VO, ou 400 mg/dia EV se disfagia importante; 7–14 dias | Candidíase esofágica | Dose do PCDT (a bula brasileira fala em 50–100 mg/dia por 14–30 dias). Refratária: anidulafungina 200 mg/dia ou anfotericina lipídica |
+| [Fluconazol](#farmaco-fluconazol) | 100 mg/dia por 7–14 dias | Candidíase só oral, leve a moderada | Alternativa: [nistatina](#farmaco-nistatina) suspensão 5 mL 4–5x/dia |
+| [Fluconazol](#farmaco-fluconazol) | 200–400 mg/dia VO, ou 400 mg/dia EV se disfagia importante; 7–14 dias | Candidíase esofágica | Dose do PCDT (a bula brasileira fala em 50–100 mg/dia por 14–30 dias). Refratária: anidulafungina 200 mg/dia ou anfotericina lipídica |
 | Ganciclovir | {peso:5:mg:0} EV 12/12 h por 3–6 semanas, até resolver — sem máx. definido na fonte | CMV digestivo (CD4 < 50; úlcera bem delimitada) | **Neutropenia**; alternativa VO: valganciclovir 900 mg 12/12 h |
 | [Aciclovir](#farmaco-aciclovir) | 400 mg VO 8/8 h por 7–10 dias | Herpes esofágico (vesículas, úlceras pequenas "em vulcão") | — |
 
@@ -134,10 +134,10 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 
 | Situação | O que fazer |
 |---|---|
-| CD4 < 200 (ou < 14%), candidíase oral, febre > 2 semanas ou doença definidora | Pneumocistose: sulfametoxazol + trimetoprima 800/160 mg 3x/semana. Suspender com CD4 > 200 por mais de 3 meses |
+| CD4 < 200 (ou < 14%), candidíase oral, febre > 2 semanas ou doença definidora | Pneumocistose: [sulfametoxazol + trimetoprima](#farmaco-sulfametoxazol-trimetoprima) 800/160 mg 3x/semana. Suspender com CD4 > 200 por mais de 3 meses |
 | CD4 < 100 | Toxoplasmose: a mesma dose **todo dia**. Suspender com CD4 > 200 por mais de 3 meses |
-| CD4 < 50 sem TARV | Micobactéria não tuberculosa: azitromicina 1.200–1.500 mg/semana, até iniciar a TARV |
-| CD4 < 150 em área hiperendêmica de histoplasmose | Itraconazol 200 mg/dia. Suspender com CD4 ≥ 150 e carga viral indetectável por 6 meses |
+| CD4 < 50 sem TARV | Micobactéria não tuberculosa: [azitromicina](#farmaco-azitromicina) 1.200–1.500 mg/semana, até iniciar a TARV |
+| CD4 < 150 em área hiperendêmica de histoplasmose | [Itraconazol](#farmaco-itraconazol) 200 mg/dia. Suspender com CD4 ≥ 150 e carga viral indetectável por 6 meses |
 
 - **Depois de tratar** uma oportunista há profilaxia secundária (criptococo e CMV: passos 4 e 5). Pneumocistose: a mesma dose 3x/semana até CD4 > 200 por 3 meses. Herpes com mais de 6 episódios/ano: [aciclovir](#farmaco-aciclovir) 400 mg 12/12 h.
 
@@ -177,10 +177,10 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Tenofovir + entricitabina (300/200 mg) | 2 cp no 1º dia, depois 1 cp/dia | Diária: acima de 15 anos e 35 kg | Protege após 2 h; 7 dias em mulher cis, pessoa designada mulher ao nascer ou em uso de estradiol |
-| Tenofovir + entricitabina (300/200 mg) | 2 cp de 2 a 24 h antes, 1 cp 24 h depois e 1 cp 48 h depois | Sob demanda: homem cis, travesti e mulher trans sem estradiol, não binário designado homem; sexo < 2x/semana e planejável | Não vale para quem usa estradiol nem para mulher cis |
+| Tenofovir + entricitabina (300/200 mg) | 2 cp no 1º dia, depois 1 cp/dia | Diária: acima de 15 anos e 35 kg | Protege após 2 h; 7 dias em mulher cis, pessoa designada mulher ao nascer ou em uso de [estradiol](#farmaco-estradiol) |
+| Tenofovir + entricitabina (300/200 mg) | 2 cp de 2 a 24 h antes, 1 cp 24 h depois e 1 cp 48 h depois | Sob demanda: homem cis, travesti e mulher trans sem [estradiol](#farmaco-estradiol), não binário designado homem; sexo < 2x/semana e planejável | Não vale para quem usa estradiol nem para mulher cis |
 
-- **Parar a diária:** manter 2 dias após a última exposição (7 dias em mulher cis ou em uso de estradiol).
+- **Parar a diária:** manter 2 dias após a última exposição (7 dias em mulher cis ou em uso de [estradiol](#farmaco-estradiol)).
 
 ## Quadro clínico
 
@@ -191,7 +191,7 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 - **Síndrome de reconstituição imune:** piora ou sintoma inflamatório novo, em geral 4–8 semanas após iniciar a TARV, mais com CD4 < 100.
   - Excluir falha, não adesão, outra infecção e efeito adverso; tratar a oportunista.
   - **Não parar a TARV**, salvo casos graves (sobretudo TB e criptococo no SNC).
-  - Se intensa: prednisona 0,5–1,5 mg/kg/dia por 1–2 semanas, com retirada gradual. **Sem corticoide no sarcoma de Kaposi.**
+  - Se intensa: [prednisona](#farmaco-prednisona) 0,5–1,5 mg/kg/dia por 1–2 semanas, com retirada gradual. **Sem corticoide no sarcoma de Kaposi.**
 
 ## Em outras condutas
 

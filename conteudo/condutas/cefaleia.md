@@ -44,14 +44,14 @@ Investigar antes de rotular como primária (SNNOOP10 e NICE):
 | [Metoclopramida](#farmaco-metoclopramida) | 10 mg EV lento (≥ 3 min) | Crise que precisa de via parenteral, com ou sem náusea | Acatisia e distonia; ver ficha |
 | [Dipirona](#farmaco-dipirona) | 1 g EV lento | Analgesia associada | Hipotensão, agranulocitose; contraindicada no 3º trimestre |
 | [Sumatriptano](#farmaco-sumatriptano) | 6 mg SC; 2ª dose só se respondeu e voltou (≥ 1 h), máximo 12 mg/24 h | Crise moderada a forte, sem contraindicação vascular | Ver abaixo |
-| [Sumatriptano](#farmaco-sumatriptano) VO | 50–100 mg; 2ª dose só se respondeu e voltou (≥ 2 h), máximo 200 mg/24 h | Tolera via oral | Melhor com AINE ou paracetamol |
+| [Sumatriptano](#farmaco-sumatriptano) VO | 50–100 mg; 2ª dose só se respondeu e voltou (≥ 2 h), máximo 200 mg/24 h | Tolera via oral | Melhor com AINE ou [paracetamol](#farmaco-paracetamol) |
 | [Naratriptana](#farmaco-naratriptana) VO | Ver ficha | Alternativa oral de triptano | Mesmas contraindicações; não associar a outro triptano |
 | [AAS](#farmaco-acido-acetilsalicilico) VO | 900 mg | Monoterapia oral, se não usar triptano | Não dar a menores de 16 anos |
 | [Dexametasona](#farmaco-dexametasona) | 10 mg EV, dose única | Junto do abortivo, para **reduzir recorrência** em 72 h | Não melhora a dor na hora |
 
 - **Triptano contraindicado:** doença coronariana, AVE ou AIT prévios, doença arterial periférica, HAS moderada/grave ou não controlada, hepatopatia grave, uso de ergotamínico ou IMAO (até 2 semanas antes). Acima de 65 anos, evitar.
-- Cetorolaco EV e bloqueio do nervo occipital maior também são recomendados na emergência (AHS 2025).
-- **Não usar opioide nem ergotamínico.** Paracetamol EV não é recomendado na emergência.
+- [Cetorolaco](#farmaco-cetorolaco) EV e bloqueio do nervo occipital maior também são recomendados na emergência (AHS 2025).
+- **Não usar opioide nem ergotamínico.** [Paracetamol](#farmaco-paracetamol) EV não é recomendado na emergência.
 - Gestante: paracetamol; triptano ou AINE só depois de discutir riscos.
 
 ### 3. Tensional e salvas
@@ -81,10 +81,10 @@ Investigar antes de rotular como primária (SNNOOP10 e NICE):
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Oxigênio 100% | ≥ 12 L/min, máscara não reinalante com reservatório | Toda crise | Cautela se houver risco de retenção de CO₂ |
-| Sumatriptano | 6 mg SC, máximo 12 mg/24 h (≥ 1 h entre doses) | Toda crise | Mesmas contraindicações da enxaqueca. A bula brasileira do injetável só traz enxaqueca |
+| [Sumatriptano](#farmaco-sumatriptano) | 6 mg SC, máximo 12 mg/24 h (≥ 1 h entre doses) | Toda crise | Mesmas contraindicações da enxaqueca. A bula brasileira do injetável só traz enxaqueca |
 
 - Não tratar a crise com analgésico comum, AINE, opioide, ergotamínico ou triptano oral.
-- Prevenção no surto: verapamil, com ECG e, de preferência, com especialista.
+- Prevenção no surto: [verapamil](#farmaco-verapamil), com ECG e, de preferência, com especialista.
 - Ponte com [prednisona](#farmaco-prednisona) 100 mg/dia por 5 dias e redução de 20 mg a cada 3 dias, junto do verapamil (ensaio PredCH, surto episódico).
 
 ### 4. Uso excessivo de analgésico

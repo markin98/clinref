@@ -45,7 +45,7 @@ Triagem sugerida: MEEM e bateria cognitiva breve. MoCA se mais de 12 anos de est
 
 > [!resumo] B12 · TSH · sífilis · imagem
 
-- Hemograma, creatinina, TSH, albumina, enzimas hepáticas, vitamina B12, cálcio, ácido fólico e sorologia para sífilis. HIV (o PCDT pede de rotina).
+- Hemograma, creatinina, TSH, albumina, enzimas hepáticas, [vitamina B12](#farmaco-vitamina-b12), cálcio, [ácido fólico](#farmaco-acido-folico) e sorologia para sífilis. HIV (o PCDT pede de rotina).
 - TC ou, de preferência, RM de crânio.
 - **Início antes dos 65 anos, quadro atípico ou suspeita inflamatória, infecciosa ou priônica:** encaminhar (líquor).
 - **Demência rapidamente progressiva:** investigação urgente (RM com difusão, EEG, líquor).
@@ -66,7 +66,7 @@ No SUS, a indicação depende de MEEM, escolaridade e CDR. Não muda o curso da 
 | Faixa no PCDT | MEEM com mais de 4 anos de estudo · até 4 anos |
 |---|---|
 | Leve a moderada (CDR 1–2) | 12–24 · 8–21 |
-| Moderada (CDR 2), associar memantina | 12–19 · 8–15 |
+| Moderada (CDR 2), associar [memantina](#farmaco-memantina) | 12–19 · 8–15 |
 | Grave (CDR 3) | 5–11 · 3–7 |
 
 - Reavaliar 3–4 meses após iniciar e depois a cada 6 meses, com MEEM, CDR e efeitos adversos.
@@ -79,14 +79,14 @@ No SUS, a indicação depende de MEEM, escolaridade e CDR. Não muda o curso da 
 
 > [!resumo] Vascular · Lewy · Parkinson · frontotemporal
 
-> [!aviso] **Lewy e Parkinson: antipsicótico pode causar reação grave** (rigidez, rebaixamento, síndrome neuroléptica maligna) e piorar o parkinsonismo em qualquer dose. Típicos (haloperidol) contraindicados.
+> [!aviso] **Lewy e Parkinson: antipsicótico pode causar reação grave** (rigidez, rebaixamento, síndrome neuroléptica maligna) e piorar o parkinsonismo em qualquer dose. Típicos ([haloperidol](#farmaco-haloperidol)) contraindicados.
 
 #### Vascular
 
 - **Suspeitar:** disfunção executiva e lentidão, piora em degraus, início até 6 meses após um AVC (demência pós-AVC) ou lesão de pequenos vasos na imagem. Pode coexistir com Alzheimer (mista).
-- **Conduzir:** tratar pressão, glicemia, lípides e tabagismo; atividade física. Após AVC isquêmico não embólico, AAS 81–100 mg/dia ou clopidogrel 75 mg/dia e estatina; sem AVC prévio, individualizar.
+- **Conduzir:** tratar pressão, glicemia, lípides e tabagismo; atividade física. Após AVC isquêmico não embólico, [AAS](#farmaco-acido-acetilsalicilico) 81–100 mg/dia ou [clopidogrel](#farmaco-clopidogrel) 75 mg/dia e estatina; sem AVC prévio, individualizar.
 - Em idoso frágil, não forçar meta: evitar hipotensão ortostática; HbA1c menor que 8%.
-- Anticolinesterásico e memantina: pouco efeito na forma pura; mais razoável na mista (galantamina tem indicação em bula para Alzheimer com doença vascular). Vigiar FC e pressão.
+- Anticolinesterásico e [memantina](#farmaco-memantina): pouco efeito na forma pura; mais razoável na mista ([galantamina](#farmaco-galantamina) tem indicação em bula para Alzheimer com doença vascular). Vigiar FC e pressão.
 
 #### Corpos de Lewy e doença de Parkinson
 
@@ -99,7 +99,7 @@ No SUS, a indicação depende de MEEM, escolaridade e CDR. Não muda o curso da 
 
 - Também sugerem Lewy: quedas, síncope, disautonomia, hipersensibilidade a antipsicótico.
 - **Cognição e alucinação:** [rivastigmina](#farmaco-rivastigmina) (em bula para Parkinson; na Lewy, fora de bula). Retirar o anticolinesterásico pode piorar a cognição.
-- **Motor:** levodopa, subindo devagar. Evitar agonista dopaminérgico (piora alucinação); anticolinérgico é contraindicado.
+- **Motor:** [levodopa](#farmaco-levodopa-carbidopa), subindo devagar. Evitar agonista dopaminérgico (piora alucinação); anticolinérgico é contraindicado.
 - **Psicose:** primeiro rever levodopa e demais antiparkinsonianos. Se ainda for preciso, só [quetiapina](#farmaco-quetiapina) ou [clozapina](#farmaco-clozapina), na menor dose e com vigilância; clozapina exige hemograma semanal no início. Encaminhar.
 
 #### Frontotemporal
@@ -108,7 +108,7 @@ No SUS, a indicação depende de MEEM, escolaridade e CDR. Não muda o curso da 
 - **Variante comportamental:** ao menos 3 de: desinibição; apatia; perda de empatia; comportamento repetitivo ou compulsivo; hiperoralidade ou mudança alimentar; disfunção executiva (os sintomas nos 3 primeiros anos).
 - **Variante de linguagem (afasia progressiva):** a dificuldade de linguagem domina o início; fonoterapia.
 - **Encaminhar** para neuroimagem (RM) e confirmação.
-- **Não usar anticolinesterásico nem memantina.**
+- **Não usar anticolinesterásico nem [memantina](#farmaco-memantina).**
 - Desinibição, compulsão e hiperoralidade: ISRS ou [trazodona](#farmaco-trazodona) primeiro; antipsicótico de 2ª geração só para psicose ou comportamento perigoso.
 
 [→ Sintomas comportamentais da demência](#tema-demencia-comportamento)

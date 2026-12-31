@@ -36,7 +36,7 @@ Use diante de IC que piorou, ou de quadro novo de dispneia e congestão com susp
 | Perfil | O que fazer |
 |---|---|
 | **B — quente e úmido** (congesto, perfundido) | Diurético EV; vasodilatador em casos selecionados |
-| **C — frio e úmido** (congesto, hipoperfundido) | Diurético EV **e** aumentar o débito: nitroprussiato se PAS ≥ 90; **dobutamina se PAS < 90** ou sem resposta |
+| **C — frio e úmido** (congesto, hipoperfundido) | Diurético EV **e** aumentar o débito: [nitroprussiato](#farmaco-nitroprussiato) se PAS ≥ 90; **[dobutamina](#farmaco-dobutamina) se PAS < 90** ou sem resposta |
 | **L — frio e seco** | SF 0,9% 250 mL rápido, reavaliando a cada alíquota; sem melhora em 2 h, monitorização invasiva |
 | **A — quente e seco** | Compensado: ajustar a terapia oral e **procurar outra causa da dispneia** |
 
@@ -59,7 +59,7 @@ Use diante de IC que piorou, ou de quadro novo de dispneia e congestão com susp
 > [!resumo] VNI, diurético e vasodilatador · sem morfina de rotina
 
 - Oxigênio se hipoxemia, **VNI** (passo 1), diurético e vasodilatador EV; controlar a PA.
-- PA muito alta: a diretriz brasileira admite **nitroglicerina em bolus de 1–2 mg EV**, com PA monitorizada. Confirmar antes que não usou inibidor de PDE-5.
+- PA muito alta: a diretriz brasileira admite **[nitroglicerina](#farmaco-nitroglicerina) em bolus de 1–2 mg EV**, com PA monitorizada. Confirmar antes que não usou inibidor de PDE-5.
 - **Não usar morfina de rotina** (associada a piores desfechos). Só para dor intensa ou ansiedade refratária, em paciente selecionado: [morfina](#farmaco-morfina).
 
 ### 5. Tratamento
@@ -69,8 +69,8 @@ Use diante de IC que piorou, ou de quadro novo de dispneia e congestão com susp
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Furosemida](#farmaco-furosemida)** | Sem uso prévio: **20–40 mg EV em bolus**. Já usa: **1–2 vezes a dose oral diária**, EV | Todo congesto (B e C), **na 1ª hora** | Diurese, peso, creatinina, sódio e potássio; dose alta, correr no máximo 4 mg/min |
-| **[Nitroglicerina](#farmaco-nitroglicerina)** | Infusão titulada pela ficha | PAS > 110 com congestão pulmonar, para aliviar mais rápido | Contraindicada com sildenafila, tadalafila e afins; cuidado na estenose aórtica grave e hipertrofia do VE |
-| **[Nitroprussiato](#farmaco-nitroprussiato)** | Infusão titulada pela ficha | Perfil C com PAS ≥ 90; hipertensão grave ou sem resposta à nitroglicerina | PA contínua; risco de cianeto. **O NICE contraindica na IC aguda** |
+| **[Nitroglicerina](#farmaco-nitroglicerina)** | Infusão titulada pela ficha | PAS > 110 com congestão pulmonar, para aliviar mais rápido | Contraindicada com [sildenafila](#farmaco-sildenafila), [tadalafila](#farmaco-tadalafila) e afins; cuidado na estenose aórtica grave e hipertrofia do VE |
+| **[Nitroprussiato](#farmaco-nitroprussiato)** | Infusão titulada pela ficha | Perfil C com PAS ≥ 90; hipertensão grave ou sem resposta à [nitroglicerina](#farmaco-nitroglicerina) | PA contínua; risco de cianeto. **O NICE contraindica na IC aguda** |
 | **[Dobutamina](#farmaco-dobutamina)** | Infusão pela ficha; menor dose, menor tempo | Hipoperfusão com PAS < 90, ou sem resposta a vasodilatador e diurético | Arritmia e isquemia; betabloqueador pode reduzir o efeito |
 
 - **Inotrópico não é rotina** (sem ganho de sobrevida). Com a PA recuperada, associar vasodilatador e desmamar.
@@ -93,13 +93,13 @@ Metas iniciais: menos dispneia, estabilidade hemodinâmica e **diurese ≥ {peso
 | Diurese > 100–150 mL/h nas primeiras 6 h | Repetir o bolus de 12/12 h |
 | Insuficiente | **Dobrar a dose** e reavaliar em 6 h (melhor que repetir a mesma dose mais vezes) |
 | Ao longo da internação | Meta > 3–4 L/24 h, com restrição hídrica de 2 L |
-| Teto de furosemida (400–600 mg/dia) sem resposta | Associar tiazídico ou acetazolamida; infusão contínua é alternativa (até 1.000 mg/dia se função renal muito ruim) |
+| Teto de [furosemida](#farmaco-furosemida) (400–600 mg/dia) sem resposta | Associar tiazídico ou acetazolamida; infusão contínua é alternativa (até 1.000 mg/dia se função renal muito ruim) |
 | Refratário a tudo | Ultrafiltração em casos selecionados |
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Acetazolamida VO** | 250–500 mg/dia | Junto da furosemida desde a admissão no hipervolêmico (diretriz brasileira), ou na congestão refratária | Não usar com sódio ou potássio baixos, acidose hiperclorêmica, cirrose ou disfunção renal ou hepática acentuada |
-| **Hidroclorotiazida VO** | 50–100 mg 1×/dia | Congestão refratária ao diurético de alça | Mais aumento de creatinina; vigiar sódio e potássio; não usar em anúria |
+| **Acetazolamida VO** | 250–500 mg/dia | Junto da [furosemida](#farmaco-furosemida) desde a admissão no hipervolêmico (diretriz brasileira), ou na congestão refratária | Não usar com sódio ou potássio baixos, acidose hiperclorêmica, cirrose ou disfunção renal ou hepática acentuada |
+| **[Hidroclorotiazida](#farmaco-hidroclorotiazida) VO** | 50–100 mg 1×/dia | Congestão refratária ao diurético de alça | Mais aumento de creatinina; vigiar sódio e potássio; não usar em anúria |
 
 - Alternativa guiada por urina: sódio urinário < 70 mmol/L ou diurese < 150 mL/h pede intensificar.
 - **Creatinina subindo com boa diurese e descongestão: manter o diurético.**
@@ -120,8 +120,8 @@ Acréscimos na IC com fração de ejeção reduzida já estabilizada (DBIC 2026)
 | Situação | O que fazer |
 |---|---|
 | Ritmo sinusal, FC ≥ 70 e sintomas apesar da terapia otimizada com betabloqueador na dose máxima tolerada, FEVE < 35% | [Ivabradina](#farmaco-ivabradina); não serve na fibrilação atrial |
-| Não tolera IECA, BRA ou INRA (inclusive por rim ou potássio) | Hidralazina + [dinitrato de isossorbida](#farmaco-isossorbida) |
-| Angina que persiste apesar de betabloqueador e/ou ivabradina | [Trimetazidina](#farmaco-trimetazidina) (recomendação fraca); **não** com Parkinson ou ClCr < 30 |
+| Não tolera IECA, BRA ou INRA (inclusive por rim ou potássio) | [Hidralazina](#farmaco-hidralazina) + [dinitrato de isossorbida](#farmaco-isossorbida) |
+| Angina que persiste apesar de betabloqueador e/ou [ivabradina](#farmaco-ivabradina) | [Trimetazidina](#farmaco-trimetazidina) (recomendação fraca); **não** com Parkinson ou ClCr < 30 |
 
 ### 8. Alta e retorno
 

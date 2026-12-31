@@ -94,7 +94,7 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **[Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato)** | Adulto: 500/125 mg VO 8/8 h. Criança: amoxicilina {peso:40-45:mg:0:1000} 12/12 h | 1ª escolha | 3 dias (profilaxia) ou 5 (tratamento); na criança, suspensão concentrada |
+| **[Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato)** | Adulto: 500/125 mg VO 8/8 h. Criança: [amoxicilina](#farmaco-amoxicilina) {peso:40-45:mg:0:1000} 12/12 h | 1ª escolha | 3 dias (profilaxia) ou 5 (tratamento); na criança, suspensão concentrada |
 | [Doxiciclina](#farmaco-doxiciclina) + [metronidazol](#farmaco-metronidazol) | 200 mg no 1º dia, depois 100 mg 1–2×/dia + 400 mg 8/8 h | Alergia, adulto e ≥ 12 anos | Não na gestação |
 | [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) + [metronidazol](#farmaco-metronidazol) | SMX-TMP 24 mg/kg (soma dos dois) 12/12 h, máx. 480 mg (NICE) + metronidazol {peso:7.5:mg:0:500} 8/8 h | Alergia, < 12 anos | Uso fora de bula; o metronidazol cobre anaeróbios (IDSA) |
 
@@ -123,7 +123,7 @@ Infecção = 2 ou mais: edema ou induração, eritema, dor, calor, secreção pu
 | [Ceftriaxona](#farmaco-ceftriaxona) + [metronidazol](#farmaco-metronidazol) | 2 g EV 1×/dia + 500 mg 8/8 h | Moderada ou grave | 2–4 semanas; passar a VO ao melhorar |
 | [Piperacilina-tazobactam](#farmaco-piperacilina-tazobactam) | 4,5 g EV 6/6 h | Grave | 2–4 semanas |
 
-- **MRSA** (infecção ou colonização prévia, internação ou antibiótico recente, hemodiálise, instituição de longa permanência): somar vancomicina; na leve, SMX-TMP ou doxiciclina.
+- **MRSA** (infecção ou colonização prévia, internação ou antibiótico recente, hemodiálise, instituição de longa permanência): somar [vancomicina](#farmaco-vancomicina); na leve, [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) ou [doxiciclina](#farmaco-doxiciclina).
 - **Pseudomonas:** não cobrir de rotina; em clima tropical, cobrir se isolada nas últimas semanas em infecção moderada ou grave.
 - Até 3–4 semanas se melhora lenta ou doença arterial grave. Sem resolver em 4 semanas: reavaliar.
 - Aliviar a carga, avaliar perfusão e controlar a glicemia.

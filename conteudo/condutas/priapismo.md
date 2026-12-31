@@ -18,7 +18,7 @@ Use diante de ereção persistente e sem estímulo. **Mais de 4 horas é emergê
 
 - **Isquêmico:** doloroso; Doppler com pouco ou nenhum fluxo. Gasometria intracavernosa ajuda.
 - **Não isquêmico:** em geral após trauma; fluxo normal ou alto.
-- Causas: remédios para disfunção erétil (inclusive injeção), trazodona, antipsicóticos, lítio, alfabloqueadores, cocaína e anfetaminas; doença falciforme e leucemia (sobretudo em criança); compressão medular.
+- Causas: remédios para disfunção erétil (inclusive injeção), [trazodona](#farmaco-trazodona), antipsicóticos, [lítio](#farmaco-litio), alfabloqueadores, cocaína e anfetaminas; doença falciforme e leucemia (sobretudo em criança); compressão medular.
 - Pedir hemograma, urina e, conforme o caso, eletroforese de hemoglobina e toxicológico.
 
 ### 2. Tratar
@@ -27,7 +27,7 @@ Use diante de ereção persistente e sem estímulo. **Mais de 4 horas é emergê
 
 | Tipo | O que fazer |
 |---|---|
-| **Isquêmico** (e intermitente na crise) | Urologia **imediata**: anestesia local ou bloqueio, aspiração dos corpos cavernosos (seringa sem heparina), irrigação com SF e fenilefrina intracavernosa |
+| **Isquêmico** (e intermitente na crise) | Urologia **imediata**: anestesia local ou bloqueio, aspiração dos corpos cavernosos (seringa sem [heparina](#farmaco-heparina)), irrigação com SF e fenilefrina intracavernosa |
 | **Não isquêmico** | Gelo e analgesia; sem resposta, embolização ou cirurgia |
 | Falha ou mais de 48 h | Derivação cirúrgica |
 

@@ -34,7 +34,7 @@ Antes de anestesiar: pulso, sensibilidade e movimento; procurar corpo estranho, 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Lidocaína](#farmaco-lidocaina) sem vasoconstritor** | Máx. {peso:4.5:mg:0:300} (1% = 10 mg/mL) — máx. 300 mg (bula EUA) | Infiltração e bloqueio de dedo | Alergia a amida |
-| Lidocaína com adrenalina | Máx. {peso:7:mg:0:500} — máx. 500 mg (bula EUA) | Ferida que sangra | **Não no dedo**; cautela em cardiopata e doença arterial |
+| [Lidocaína](#farmaco-lidocaina) com [adrenalina](#farmaco-adrenalina) | Máx. {peso:7:mg:0:500} — máx. 500 mg (bula EUA) | Ferida que sangra | **Não no dedo**; cautela em cardiopata e doença arterial |
 
 - Injetar devagar, pela borda da ferida, no subdérmico.
 - Água e sabão na pele em volta; **irrigar a ferida com soro sob leve pressão** (seringa de 20 mL e agulha calibrosa). Sem antisséptico dentro da ferida.

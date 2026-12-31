@@ -75,17 +75,17 @@ Use para rastrear, diagnosticar e acompanhar o adulto com diabetes tipo 2. Segue
 |---|---|
 | HbA1c < 7,5%, TFG ≥ 30 | [Metformina](#farmaco-metformina) |
 | **HbA1c ≥ 7,5%** no diabetes recente | Dois fármacos desde o início |
-| HbA1c > 9% sem sintomas | Três fármacos, ou metformina + insulina |
+| HbA1c > 9% sem sintomas | Três fármacos, ou [metformina](#farmaco-metformina) + insulina |
 | Sintomas de insulinopenia | Insulina |
-| Metformina não tolerada | iSGLT2, GLP-1 ou outro antidiabético |
+| [Metformina](#farmaco-metformina) não tolerada | iSGLT2, GLP-1 ou outro antidiabético |
 | **Risco cardiorrenal aumentado** | **iSGLT2, qualquer que seja a HbA1c** |
-| Insuficiência cardíaca | iSGLT2; evitar pioglitazona; cuidado com iDPP4 (saxagliptina) |
+| Insuficiência cardíaca | iSGLT2; evitar [pioglitazona](#farmaco-pioglitazona); cuidado com iDPP4 ([saxagliptina](#farmaco-saxagliptina)) |
 | Doença renal (TFG ≥ 20) | iSGLT2 + IECA ou BRA |
 | Doença aterosclerótica | iSGLT2 ou GLP-1 com benefício provado |
-| **IMC ≥ 30** | GLP-1 (ou tirzepatida); IMC 27 a < 30: considerar |
+| **IMC ≥ 30** | GLP-1 (ou [tirzepatida](#farmaco-tirzepatida)); IMC 27 a < 30: considerar |
 | Acima da meta após 3 meses | Somar: 3, depois 4 fármacos; depois insulina |
 
-- Não juntar GLP-1 (ou tirzepatida) com iDPP4.
+- Não juntar GLP-1 (ou [tirzepatida](#farmaco-tirzepatida)) com iDPP4.
 - No SUS: metformina, depois sulfonilureia; [dapagliflozina](#farmaco-dapagliflozina) para os grupos do protocolo; insulina.
 
 ### 6. Antidiabéticos
@@ -99,13 +99,13 @@ Use para rastrear, diagnosticar e acompanhar o adulto com diabetes tipo 2. Segue
 | **[Empagliflozina](#farmaco-empagliflozina)** | 10 mg 1×/dia; glicemia: máx. 25 mg | Idem | Mesmos; TFG < 30 não serve para glicemia |
 | [Semaglutida](#farmaco-semaglutida) SC | 0,25 mg/semana por 4 semanas, depois 0,5; máx. 2 mg | Obesidade, aterosclerose, rim | Náusea; **não** com carcinoma medular de tireoide, NEM 2 ou gastroparesia grave; vigiar retinopatia |
 | [Semaglutida](#farmaco-semaglutida) oral | 3 mg/dia por 1 mês, depois 7 mg | Recusa injeção | Mesmos |
-| [Gliclazida MR](#farmaco-gliclazida) | 30 mg no café, máx. 120 mg | Somar à metformina, barato | **Hipoglicemia**, ganho de peso; preferida à glibenclamida; não com miconazol |
-| [Glibenclamida](#farmaco-glibenclamida) | 2,5–5 mg no café, máx. 20 mg | Só se não houver gliclazida | Mais hipoglicemia; **não com TFG < 60** (SBD) |
+| [Gliclazida MR](#farmaco-gliclazida) | 30 mg no café, máx. 120 mg | Somar à [metformina](#farmaco-metformina), barato | **Hipoglicemia**, ganho de peso; preferida à [glibenclamida](#farmaco-glibenclamida); não com [miconazol](#farmaco-miconazol) |
+| [Glibenclamida](#farmaco-glibenclamida) | 2,5–5 mg no café, máx. 20 mg | Só se não houver [gliclazida](#farmaco-gliclazida) | Mais hipoglicemia; **não com TFG < 60** (SBD) |
 | [Sitagliptina](#farmaco-sitagliptina) (iDPP4) | 100 mg 1×/dia; TFG 30–44: 50; < 30: 25 | Idoso, frágil; neutra no peso | Pancreatite, artralgia, penfigoide |
 | [Saxagliptina](#farmaco-saxagliptina) · [alogliptina](#farmaco-alogliptina) (iDPP4) | 2,5–5 mg · 25 mg, 1×/dia; ajustar ao rim | Idem | Insuficiência cardíaca |
 | [Dulaglutida](#farmaco-dulaglutida) · [tirzepatida](#farmaco-tirzepatida) | Semanal SC; ver a ficha | Peso e glicemia | Não com carcinoma medular de tireoide ou NEM 2 |
 | [Acarbose](#farmaco-acarbose) | 25–100 mg 3×/dia na primeira garfada | Glicemia pós-prandial | Gases; não na cirrose ou doença intestinal |
-| Combinados: [glibenclamida](#farmaco-glibenclamida-metformina), [glimepirida](#farmaco-glimepirida-metformina), [vildagliptina](#farmaco-vildagliptina-metformina) ou [linagliptina](#farmaco-linagliptina-metformina) + metformina; [empagliflozina + linagliptina](#farmaco-linagliptina-empagliflozina); metformina + [dapagliflozina](#farmaco-metformina-dapagliflozina), [empagliflozina](#farmaco-metformina-empagliflozina) (iSGLT2) ou [sitagliptina](#farmaco-metformina-sitagliptina) (iDPP4) | Ver a ficha | Menos comprimidos | Os dos componentes |
+| Combinados: [glibenclamida](#farmaco-glibenclamida-metformina), [glimepirida](#farmaco-glimepirida-metformina), [vildagliptina](#farmaco-vildagliptina-metformina) ou [linagliptina](#farmaco-linagliptina-metformina) + [metformina](#farmaco-metformina); [empagliflozina + linagliptina](#farmaco-linagliptina-empagliflozina); metformina + [dapagliflozina](#farmaco-metformina-dapagliflozina), [empagliflozina](#farmaco-metformina-empagliflozina) (iSGLT2) ou [sitagliptina](#farmaco-metformina-sitagliptina) (iDPP4) | Ver a ficha | Menos comprimidos | Os dos componentes |
 
 Outros com ficha: [glimepirida](#farmaco-glimepirida), [linagliptina](#farmaco-linagliptina), [vildagliptina](#farmaco-vildagliptina), [pioglitazona](#farmaco-pioglitazona) (não na IC; ganho de peso), [liraglutida](#farmaco-liraglutida). Sem ficha: canagliflozina.
 
@@ -123,7 +123,7 @@ Outros com ficha: [glimepirida](#farmaco-glimepirida), [linagliptina](#farmaco-l
 | [Glargina](#farmaco-insulina-glargina) | Até 10 U ou {peso:0.2:U:0} 1×/dia — sem máx. definido; titular pela resposta | Hipoglicemia com NPH, idoso | De NPH 1×: mesma dose; de NPH 2×: 80% do total |
 | [Regular](#farmaco-insulina-regular) ou [rápida](#farmaco-insulina-rapida) | 3–4 U antes da refeição principal | Pós-prandial alto | Regular 30 min antes; análogo 0–15 min |
 
-- Manter metformina e iSGLT2 quando possível; depois de estabilizar, reavaliar se dá para trocar por remédios não insulínicos.
+- Manter [metformina](#farmaco-metformina) e iSGLT2 quando possível; depois de estabilizar, reavaliar se dá para trocar por remédios não insulínicos.
 - **Glicemia capilar:** basal ao deitar: jejum; basal-bolus: antes e após refeições. Sem insulina não precisa de rotina.
 
 #### Hipoglicemia
@@ -144,7 +144,7 @@ Outros com ficha: [glimepirida](#farmaco-glimepirida), [linagliptina](#farmaco-l
 | TFG ≥ 20 | iSGLT2; manter se cair abaixo, até a diálise |
 | Albuminúria apesar de IECA/BRA e iSGLT2, TFG ≥ 25 | Finerenona (potássio) |
 | Albuminúria > 100 mg/g, TFG ≥ 25 | [Semaglutida](#farmaco-semaglutida) |
-| TFG < 30 | Sem metformina; insulina; iDPP4 ajustado; gliclazida com muita cautela |
+| TFG < 30 | Sem [metformina](#farmaco-metformina); insulina; iDPP4 ajustado; [gliclazida](#farmaco-gliclazida) com muita cautela |
 | TFG < 60 não dialítico | Estatina de alta potência |
 
 - **Retina e pé:** fundo de olho e exame do pé no diagnóstico e anualmente. Infecção no pé: [pele e partes moles](#tema-pele-partes-moles).
@@ -162,7 +162,7 @@ Outros com ficha: [glimepirida](#farmaco-glimepirida), [linagliptina](#farmaco-l
 **Idoso**
 - Avaliar função, fragilidade e cognição antes de definir a meta.
 - Independente: tratar como o adulto, meta < 7,5%.
-- Frágil e magro (IMC < 22) com HbA1c < 10%: iDPP4; alternativas gliclazida MR ou metformina prolongada em dose baixa; insulina basal pode ser usada.
+- Frágil e magro (IMC < 22) com HbA1c < 10%: iDPP4; alternativas [gliclazida](#farmaco-gliclazida) MR ou [metformina](#farmaco-metformina) prolongada em dose baixa; insulina basal pode ser usada.
 
 **Encaminhar:** sem controle com insulina basal bem titulada, necessidade de bolus, complicação moderada ou grave, suspeita de tipo 1.
 

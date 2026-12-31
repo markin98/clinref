@@ -49,7 +49,7 @@ Use diante de placas eritematosas bem delimitadas com escama, em cotovelos, joel
 > [!resumo] toda suspeita · prioridade: extensa ou sem resposta
 
 - Toda suspeita ou diagnóstico (icepi-es-derm-2022). **Prioridade:** mais de 10% da superfície ou falha do tópico bem feito.
-- Moderada a grave: fototerapia e sistêmicos ([metotrexato](#farmaco-metotrexato) é o primeiro no PCDT; acitretina e ciclosporina depois; biológicos).
+- Moderada a grave: fototerapia e sistêmicos ([metotrexato](#farmaco-metotrexato) é o primeiro no PCDT; acitretina e [ciclosporina](#farmaco-ciclosporina) depois; biológicos).
 - Levar na guia: áreas e extensão, tratamentos usados e por quanto tempo.
 
 ## Diagnóstico

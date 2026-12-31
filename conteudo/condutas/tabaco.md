@@ -30,7 +30,7 @@ Use diante de quem fuma: na consulta, na internação ou na abstinência de nico
 | ≤ 5 cigarros/dia, 1º cigarro após 1 h, Fagerström ≤ 4 ou sem abstinência | Aconselhamento sem remédio pode bastar |
 | Demais | Aconselhamento + remédio; **preferir adesivo + goma ou pastilha** |
 | Gestante ou lactante | Só aconselhamento |
-| Menor de 18 anos | Aconselhamento; sem bupropiona |
+| Menor de 18 anos | Aconselhamento; sem [bupropiona](#farmaco-bupropiona) |
 
 ### 3. Remédio
 

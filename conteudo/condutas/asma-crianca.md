@@ -33,7 +33,7 @@ Use na criança com chiado: crise e o que fazer na alta. A classificação abaix
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Salbutamol](#farmaco-salbutamol) spray com espaçador** (máscara no lactente) | {peso:50:mcg:0:1000} (1 jato de 100 mcg para cada 2 kg) a cada 20 min na 1ª hora | Via preferida | Depois espaçar pela resposta |
-| Salbutamol nebulizado 5 mg/mL | {peso:0.1:mg:1:2.5} em 3 mL de SF, a cada 20 min na 1ª hora | Sem spray ou sem como usar | Máximo de 10 gotas por vez (AIDPI) |
+| [Salbutamol](#farmaco-salbutamol) nebulizado 5 mg/mL | {peso:0.1:mg:1:2.5} em 3 mL de SF, a cada 20 min na 1ª hora | Sem spray ou sem como usar | Máximo de 10 gotas por vez (AIDPI) |
 | **[Prednisolona](#farmaco-prednisolona)** 3 mg/mL | {peso:1-2:mg:0:40} 1×/dia, 3 dias | Moderada e grave; leve já em beta-2 há 24 h | Menor de 2 anos: máx. 20 mg; 2–5 anos: máx. 30 mg |
 | [Ipratrópio](#farmaco-ipratropio) | Gotas por idade na ficha | Junto do beta-2 na crise grave | — |
 
@@ -41,7 +41,7 @@ Use na criança com chiado: crise e o que fazer na alta. A classificação abaix
 
 > [!resumo] 5 dias de beta-2 · retorno em 2 dias · plano
 
-- Salbutamol spray de 6/6 h por 5 dias: menor de 2 anos, 2–3 jatos; 2 anos ou mais, 2–4 jatos (AIDPI). Corticoide por 3 dias.
+- [Salbutamol](#farmaco-salbutamol) spray de 6/6 h por 5 dias: menor de 2 anos, 2–3 jatos; 2 anos ou mais, 2–4 jatos (AIDPI). Corticoide por 3 dias.
 - Retorno em 2 dias. Ensinar a técnica do espaçador e quando voltar.
 - Respiração ainda rápida depois de tratar: o AIDPI classifica também como pneumonia e trata com antibiótico.
 

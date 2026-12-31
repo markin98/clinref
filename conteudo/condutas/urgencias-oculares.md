@@ -33,7 +33,7 @@ Suspeitar: laceração visível, Seidel positivo, câmara rasa ou funda, pupila 
 
 - **Escudo rígido apoiado na órbita**; não pressionar, não medir pressão, não usar pomada, colírio nem curativo compressivo.
 - Jejum, antiemético, analgesia, vacina antitetânica, TC (**não RM** se puder haver metal).
-- Antibiótico EV (MSD: ceftazidima + vancomicina; dose pela ficha/protocolo local) e cirurgia.
+- Antibiótico EV (MSD: ceftazidima + [vancomicina](#farmaco-vancomicina); dose pela ficha/protocolo local) e cirurgia.
 - **Hifema:** cabeceira 30–45°, escudo, **sem AINE**, vigiar pressão; oftalmologista urgente.
 - Trauma fechado com baixa de visão: pode ser descolamento de retina.
 - Fratura de órbita (diplopia, enoftalmo, dormência na face): TC e não assoar o nariz. Criança com vômito, bradicardia e olho preso: cirurgia em 24–48 h.

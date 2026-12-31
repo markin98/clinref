@@ -29,7 +29,7 @@ Use diante de mulher de 40 anos ou mais com ciclo irregular, fogachos, secura va
 - Começar de preferência antes dos 60 anos e nos primeiros 10 anos de menopausa; depois disso sobe o risco absoluto de doença coronária, trombose e AVC.
 - Antes de prescrever: mamografia de menos de 12 meses, perfil lipídico, glicemia de jejum e PA.
 
-> [!aviso] **Não usar por via sistêmica:** câncer de mama (ou lesão precursora), câncer de endométrio ou outro hormônio-dependente; infarto, AVC ou doença cardiovascular manifesta; sangramento vaginal sem diagnóstico; doença hepática grave; trombose venosa ou arterial (bulas do estradiol).
+> [!aviso] **Não usar por via sistêmica:** câncer de mama (ou lesão precursora), câncer de endométrio ou outro hormônio-dependente; infarto, AVC ou doença cardiovascular manifesta; sangramento vaginal sem diagnóstico; doença hepática grave; trombose venosa ou arterial (bulas do [estradiol](#farmaco-estradiol)).
 
 - Trombose venosa prévia: a diretriz cardiovascular admite a via transdérmica conforme o que causou o evento; as bulas contraindicam. Só com especialista.
 

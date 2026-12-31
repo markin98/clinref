@@ -18,7 +18,7 @@ Use depois da crise de gota, ou diante de gota com tofo, crises repetidas ou ped
 
 - Artrite aguda muito dolorosa, sobretudo no pé, em quem tem hiperuricemia ou tofo.
 - **Febre, primeira crise ou dúvida:** puncionar. Cristal não exclui infecção: ver [monoartrite](#tema-monoartrite-artrite-septica).
-- Crise: colchicina, AINE ou corticoide (oral ou intra-articular), isolados ou combinados. Doses na [conduta da crise](#tema-colica-nefretica-gota).
+- Crise: [colchicina](#farmaco-colchicina), AINE ou corticoide (oral ou intra-articular), isolados ou combinados. Doses na [conduta da crise](#tema-colica-nefretica-gota).
 - Quem não pode com nenhum e tem crises frequentes: bloqueador de IL-1 (especialista).
 
 ### 2. Baixar o ácido úrico

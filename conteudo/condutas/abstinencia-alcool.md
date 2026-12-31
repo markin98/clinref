@@ -70,10 +70,10 @@ Use diante de tremor, sudorese, ansiedade, alucinação, convulsão ou confusão
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Diazepam](#farmaco-diazepam) ou [lorazepam](#farmaco-lorazepam) parenteral | como em [crise convulsiva](#tema-crise-convulsiva) | Convulsão: tratar logo, EV (IM se sem acesso) | Internar e reavaliar por 6–24 h; vigiar delirium. |
-| [Fenobarbital](#farmaco-fenobarbital) | 100–260 mg EV (HC-UFMG) | Refratário ao benzodiazepínico (mais de 150–200 mg de diazepam em 3–4 h), somado a ele | Depressão respiratória: só em urgência ou UTI. |
+| [Fenobarbital](#farmaco-fenobarbital) | 100–260 mg EV (HC-UFMG) | Refratário ao benzodiazepínico (mais de 150–200 mg de [diazepam](#farmaco-diazepam) em 3–4 h), somado a ele | Depressão respiratória: só em urgência ou UTI. |
 | [Haloperidol](#farmaco-haloperidol) | 5 mg/dia (ABP); 5 mg IM no delirium difícil (HC-UFMG) | Alucinação ou agitação que o benzodiazepínico não controla | **Nunca sozinho**; baixa o limiar convulsivo; QT. |
 
-> [!aviso] **[Fenitoína](#farmaco-fenitoina) não trata convulsão de abstinência.** Não usar clorpromazina; **alfa-2 agonista e betabloqueador não tratam o delirium** (ASAM 2020).
+> [!aviso] **[Fenitoína](#farmaco-fenitoina) não trata convulsão de abstinência.** Não usar [clorpromazina](#farmaco-clorpromazina); **alfa-2 agonista e betabloqueador não tratam o delirium** (ASAM 2020).
 
 ### 6. Alta e seguimento
 

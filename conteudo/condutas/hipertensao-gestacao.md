@@ -42,7 +42,7 @@ Use diante de PA ≥ 140×90 na gestante. Grave ou com convulsão: [pré-eclâmp
 | [Nifedipino](#farmaco-nifedipino) retard | 20–120 mg/dia, em 1–3 tomadas (bula BR: máx. 60) | Alternativa ou associação | A bula do Loncord contraindica antes de 20 semanas |
 
 - **IECA, BRA e inibidor de renina são contraindicados.** Trocar já em quem usa.
-- Hipertensa crônica e demais de alto risco: AAS e cálcio ([pré-natal](#tema-pre-natal)).
+- Hipertensa crônica e demais de alto risco: [AAS](#farmaco-acido-acetilsalicilico) e cálcio ([pré-natal](#tema-pre-natal)).
 - Crônica ou sobreposta: pré-natal de alto risco.
 
 **Pré-eclâmpsia sem sinais de gravidade:** internar para confirmar. Depois pode seguir em ambulatório, se mora perto do hospital, tem acompanhante, mede PA todo dia e entende os sinais de alarme: consulta semanal com exames; parto com 37 semanas.

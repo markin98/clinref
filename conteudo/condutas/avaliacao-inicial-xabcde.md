@@ -67,7 +67,7 @@ eFAST negativo **não** exclui pneumotórax.
 | Plaquetas | > 50 mil; **> 100 mil no TCE** |
 | Fibrinogênio ≤ 1,5 g/L | [Fibrinogênio](#farmaco-fibrinogenio) 3–4 g ou crioprecipitado |
 | Cálcio ionizado | Manter normal; repor ([gluconato](#farmaco-gluconato-calcio) ou cloreto de cálcio) |
-| Em varfarina e sangrando | **[Complexo protrombínico](#farmaco-complexo-protrombinico) + [vitamina K](#farmaco-vitamina-k) 5–10 mg EV**; não usar plasma para reverter |
+| Em [varfarina](#farmaco-varfarina) e sangrando | **[Complexo protrombínico](#farmaco-complexo-protrombinico) + [vitamina K](#farmaco-vitamina-k) 5–10 mg EV**; não usar plasma para reverter |
 
 Passar a guiar por coagulograma, fibrinogênio, plaquetas ou tromboelastografia assim que houver.
 
@@ -92,8 +92,8 @@ Passar a guiar por coagulograma, fibrinogênio, plaquetas ou tromboelastografia 
 - Despir e examinar tudo, **evitando perda de calor**; aquecer para manter normotermia.
 - Instável: só a imagem que muda a conduta (radiografia de tórax e pelve, FAST). **FAST negativo não exclui sangramento.**
 - Estável ou respondendo: **TC de corpo inteiro** direto, sem FAST antes (trauma fechado com múltiplas lesões).
-- Lactato (ou excesso de base), hemoglobina seriada (a primeira pode vir normal), coagulograma, fibrinogênio, tipagem.
-- Analgesia: morfina EV titulada; cetamina em dose analgésica como segunda opção.
+- Lactato (ou excesso de base), hemoglobina seriada (a primeira pode vir normal), coagulograma, [fibrinogênio](#farmaco-fibrinogenio), tipagem.
+- Analgesia: [morfina](#farmaco-morfina) EV titulada; [cetamina](#farmaco-cetamina) em dose analgésica como segunda opção.
 - História: paciente, familiares, equipe de resgate, prontuário.
 
 ## Definição

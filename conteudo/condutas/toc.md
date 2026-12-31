@@ -36,7 +36,7 @@ Use diante de pensamentos intrusivos ou rituais repetidos que tomam tempo ou atr
 
 > [!resumo] Conferir adesão e dose · potencializar
 
-- Potencialização com mais evidência: antipsicótico somado ao ISRS ([risperidona](#farmaco-risperidona) ou aripiprazol).
+- Potencialização com mais evidência: antipsicótico somado ao ISRS ([risperidona](#farmaco-risperidona) ou [aripiprazol](#farmaco-aripiprazol)).
 
 ## Em outras condutas
 

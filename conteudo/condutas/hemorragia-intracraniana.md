@@ -40,9 +40,9 @@ Use diante de adulto com hemorragia intraparenquimatosa **espontânea** (não tr
 
 | Em uso de | O que fazer |
 |---|---|
-| Varfarina (INR alterado) | **[Complexo protrombínico](#farmaco-complexo-protrombinico) + [vitamina K](#farmaco-vitamina-k) EV**; alvo INR < 1,3 em até 1 h |
-| Dabigatrana | Idarucizumabe imediato |
-| Apixabana, rivaroxabana, edoxabana | Reversor específico; a ESO sugere considerar andexanete (apixabana ou rivaroxabana há < 15 h) |
+| [Varfarina](#farmaco-varfarina) (INR alterado) | **[Complexo protrombínico](#farmaco-complexo-protrombinico) + [vitamina K](#farmaco-vitamina-k) EV**; alvo INR < 1,3 em até 1 h |
+| [Dabigatrana](#farmaco-dabigatrana) | Idarucizumabe imediato |
+| [Apixabana](#farmaco-apixabana), [rivaroxabana](#farmaco-rivaroxabana), edoxabana | Reversor específico; a ESO sugere considerar andexanete (apixabana ou rivaroxabana há < 15 h) |
 | Antiagregante | **Não transfundir plaquetas** |
 
 - Doses e alternativas: [Reversão de anticoagulação](#tema-reversao-anticoagulacao).
@@ -69,7 +69,7 @@ Use diante de adulto com hemorragia intraparenquimatosa **espontânea** (não tr
 - Unidade de AVC ou UTI.
 - Temperatura < 37,5 °C; glicemia 110–141 mg/dL sem diabetes e 141–180 com diabetes, sem hipoglicemia (metas do pacote de cuidados da ESO).
 - Triagem de disfagia antes de qualquer coisa por via oral.
-- **Imóvel: compressão pneumática intermitente** por 30 dias ou até alta ou deambulação. Heparina profilática tem benefício incerto.
+- **Imóvel: compressão pneumática intermitente** por 30 dias ou até alta ou deambulação. [Heparina](#farmaco-heparina) profilática tem benefício incerto.
 - **Não fazer anticonvulsivante profilático** nem corticoide.
 - Não limitar tratamento nem decidir não reanimar nas primeiras 24 h só pelo prognóstico.
 - Depois: controlar a PA (≤ 130/80); antiagregante com indicação formal pode ser retomado, caso a caso.

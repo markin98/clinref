@@ -39,7 +39,7 @@ Use diante de cólica menstrual que atrapalha a vida ou de dor pélvica crônica
 | [Etinilestradiol + levonorgestrel](#farmaco-etinilestradiol-levonorgestrel) | 1 por dia; contínuo alivia mais que cíclico | Quer contracepção; 1ª linha na endometriose | [Elegibilidade](#tema-contracepcao-sua): aura, fumante ≥ 35 anos, trombose |
 | [Desogestrel](#farmaco-desogestrel) | 1 por dia, contínuo | Sem estrogênio, amamentando | Escape |
 | [Medroxiprogesterona](#farmaco-medroxiprogesterona) | Oral na endometriose ou injetável trimestral: ficha | Sem estrogênio | Osso: reavaliar acima de 12 meses |
-| DIU de levonorgestrel 52 mg | Inserção | Não pode ou não adere ao combinado | Não inserir com DIP ou cervicite |
+| DIU de [levonorgestrel](#farmaco-levonorgestrel) 52 mg | Inserção | Não pode ou não adere ao combinado | Não inserir com DIP ou cervicite |
 | [Dienogeste](#farmaco-dienogeste) | 2 mg 1×/dia, contínuo; máx. 2 mg/dia | Endometriose; fora do SUS | **Não é anticoncepcional** |
 
 - Calor local ajuda quando o remédio não pode.

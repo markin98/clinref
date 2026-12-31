@@ -38,10 +38,10 @@ Use diante de acne no adolescente ou adulto. O esquema por grau é o da SBP (acn
 
 | Grau | Tratamento |
 |---|---|
-| I | Retinoide tópico, peróxido de benzoíla ou ácido azelaico |
-| II | Grau I + clindamicina com peróxido, adapaleno com peróxido ou clindamicina com tretinoína |
-| III | Grau I + antibiótico oral; isotretinoína se predominarem nódulos |
-| IV ou refratária | Grau I + isotretinoína oral |
+| I | Retinoide tópico, [peróxido de benzoíla](#farmaco-peroxido-benzoila) ou ácido azelaico |
+| II | Grau I + [clindamicina](#farmaco-clindamicina) com peróxido, [adapaleno](#farmaco-adapaleno) com peróxido ou clindamicina com [tretinoína](#farmaco-tretinoina) |
+| III | Grau I + antibiótico oral; [isotretinoína](#farmaco-isotretinoina) se predominarem nódulos |
+| IV ou refratária | Grau I + [isotretinoína](#farmaco-isotretinoina) oral |
 
 | Fármaco | Dose | Quando | Cuidados |
 |---|---|---|---|

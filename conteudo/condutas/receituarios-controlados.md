@@ -18,15 +18,15 @@ Use para escolher o receituário, a validade e a quantidade máxima. Regras da A
 
 | Situação | O que fazer |
 |---|---|
-| A1, A2, A3: morfina, oxicodona, fentanil, metilfenidato, lisdexanfetamina | **Notificação A (amarela)** + receita |
-| B1: benzodiazepínicos, **zolpidem**, zopiclona, eszopiclona, lemborexante | **Notificação B (azul)** + receita |
-| B2: anorexígenos (sibutramina) | Notificação B2 (azul) + receita |
-| C1: antidepressivos, antipsicóticos, anticonvulsivantes, pregabalina | Receita de controle especial, branca, **2 vias** |
-| Tramadol ou codeína até 100 mg por unidade; buprenorfina em adesivo matricial | Receita de controle especial, 2 vias |
-| Fenobarbital (exceção da lista B1) | Receita de controle especial, 2 vias |
+| A1, A2, A3: [morfina](#farmaco-morfina), oxicodona, [fentanil](#farmaco-fentanil), [metilfenidato](#farmaco-metilfenidato), [lisdexanfetamina](#farmaco-lisdexanfetamina) | **Notificação A (amarela)** + receita |
+| B1: benzodiazepínicos, **[zolpidem](#farmaco-zolpidem)**, [zopiclona](#farmaco-zopiclona), [eszopiclona](#farmaco-eszopiclona), [lemborexante](#farmaco-lemborexante) | **Notificação B (azul)** + receita |
+| B2: anorexígenos ([sibutramina](#farmaco-sibutramina)) | Notificação B2 (azul) + receita |
+| C1: antidepressivos, antipsicóticos, anticonvulsivantes, [pregabalina](#farmaco-pregabalina) | Receita de controle especial, branca, **2 vias** |
+| [Tramadol](#farmaco-tramadol) ou [codeína](#farmaco-codeina) até 100 mg por unidade; [buprenorfina](#farmaco-buprenorfina) em adesivo matricial | Receita de controle especial, 2 vias |
+| [Fenobarbital](#farmaco-fenobarbital) (exceção da lista B1) | Receita de controle especial, 2 vias |
 | C5: anabolizantes | Receita de controle especial, 2 vias |
-| C2 sistêmicos: isotretinoína, acitretina | Notificação especial de retinoides (branca) + termo |
-| Talidomida | Notificação de talidomida (branca) + termo |
+| C2 sistêmicos: [isotretinoína](#farmaco-isotretinoina), acitretina | Notificação especial de retinoides (branca) + termo |
+| [Talidomida](#farmaco-talidomida) | Notificação de talidomida (branca) + termo |
 | Antimicrobiano ou GLP-1 | Receita comum em 2 vias, com retenção |
 
 - Retinoide **tópico**: prescrição sem retenção.
@@ -39,10 +39,10 @@ Use para escolher o receituário, a validade e a quantidade máxima. Regras da A
 |---|---|---|
 | Notificação A | 30 dias | 5 ampolas ou 30 dias de tratamento |
 | Notificação B | 30 dias | 5 ampolas ou 60 dias |
-| Notificação B2 | — | 30 dias; sibutramina 60 dias |
+| Notificação B2 | — | 30 dias; [sibutramina](#farmaco-sibutramina) 60 dias |
 | Controle especial (C1, C5) | 30 dias | 5 ampolas ou 60 dias; anticonvulsivante e antiparkinsoniano até 6 meses; até 3 substâncias C1 |
 | Retinoide sistêmico | 30 dias | 5 ampolas ou 30 dias |
-| Talidomida | **20 dias** | 30 dias |
+| [Talidomida](#farmaco-talidomida) | **20 dias** | 30 dias |
 | Antimicrobiano | **10 dias** | Uso prolongado: 90 dias |
 | GLP-1 | 90 dias | — |
 
@@ -68,7 +68,7 @@ Use para escolher o receituário, a validade e a quantidade máxima. Regras da A
 - Controle especial e notificações eletrônicas: assinatura **ICP-Brasil**. Antimicrobiano e GLP-1: assinatura avançada ou qualificada.
 - Controle especial e receitas com retenção eletrônicas podem sair **sem número do SNCR até 03/03/2027**; desde 04/03/2027, com número.
 - **Emergência:** papel não oficial com CID ou diagnóstico, justificativa, data, CRM e assinatura (vale para notificação e C1; não para eletrônica). A farmácia apresenta à vigilância em 72 h.
-- Internado: prescrição do hospital, sem notificação (talidomida tem regra própria).
+- Internado: prescrição do hospital, sem notificação ([talidomida](#farmaco-talidomida) tem regra própria).
 
 ### 5. Talidomida e retinoide sistêmico
 
@@ -78,9 +78,9 @@ Use para escolher o receituário, a validade e a quantidade máxima. Regras da A
 
 | Situação | O que fazer |
 |---|---|
-| Talidomida, mulher em idade fértil | Excluir gravidez com teste sensível; **2 métodos** efetivos, um de barreira, até 30 dias após o fim |
-| Talidomida, homem | Preservativo durante e até 30 dias após |
-| Talidomida, dispensação | Só em unidade pública credenciada; embalagem não se fraciona |
+| [Talidomida](#farmaco-talidomida), mulher em idade fértil | Excluir gravidez com teste sensível; **2 métodos** efetivos, um de barreira, até 30 dias após o fim |
+| [Talidomida](#farmaco-talidomida), homem | Preservativo durante e até 30 dias após |
+| [Talidomida](#farmaco-talidomida), dispensação | Só em unidade pública credenciada; embalagem não se fraciona |
 | Retinoide sistêmico | Termo de consentimento junto da notificação; contracepção pela bula |
 
 Fichas: [isotretinoína](#farmaco-isotretinoina) · [talidomida](#farmaco-talidomida).

@@ -33,7 +33,7 @@ Use diante de hematêmese, melena ou suspeita de sangramento digestivo alto, sep
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Pantoprazol](#farmaco-pantoprazol)** | **80 mg EV em bólus + 8 mg/h por 72 h** | Depois da hemostasia endoscópica de úlcera de alto risco | Depois, 2×/dia VO até o 14º dia e então 1×/dia |
-| [Omeprazol](#farmaco-omeprazol) | 40 mg EV 12/12 h | Sangramento ativo (dose da bula) | O frasco EV de 40 mg não se dilui em soro: **para infusão contínua, usar pantoprazol** |
+| [Omeprazol](#farmaco-omeprazol) | 40 mg EV 12/12 h | Sangramento ativo (dose da bula) | O frasco EV de 40 mg não se dilui em soro: **para infusão contínua, usar [pantoprazol](#farmaco-pantoprazol)** |
 
 - **Endoscopia em até 24 h.**
 - Eritromicina EV antes da endoscopia melhora a visão (ACG).
@@ -49,7 +49,7 @@ Use diante de hematêmese, melena ou suspeita de sangramento digestivo alto, sep
 | [Octreotida](#farmaco-octreotida) | 50 µg EV + 25–50 µg/h | Alternativa | 2–5 dias; bradicardia |
 | Somatostatina | 250 µg EV + 250 µg/h (até 500) | Alternativa | 2–5 dias |
 | **[Ceftriaxona](#farmaco-ceftriaxona)** | **1 g EV/dia** | **Todo cirrótico que sangra**; 1ª escolha na doença avançada, em uso de quinolona ou com resistência alta | Até 7 dias |
-| Norfloxacino | 400 mg VO 12/12 h | Alternativa nos demais | Até 7 dias |
+| [Norfloxacino](#farmaco-norfloxacino) | 400 mg VO 12/12 h | Alternativa nos demais | Até 7 dias |
 | Eritromicina | 250 mg EV, 30–120 min antes da EDA | Para limpar o estômago | Não usar com QT longo |
 
 - **Endoscopia em até 12 h** da admissão, depois de estabilizar.

@@ -38,7 +38,7 @@ Use diante de exantema associado a medicamento com sinais de gravidade ou suspei
 | Suporte | Volume e eletrólitos, temperatura, via aérea, analgesia, nutrição, cuidado da pele como grande queimado; acesso longe das lesões |
 | Olhos | **Avaliação oftalmológica precoce e diária** |
 | Antibiótico | Só com infecção ou piora; **sem profilaxia** |
-| Corticoide, imunoglobulina, ciclosporina | Sem rotina: benefício incerto; decidir com especialista |
+| Corticoide, imunoglobulina, [ciclosporina](#farmaco-ciclosporina) | Sem rotina: benefício incerto; decidir com especialista |
 
 ### 4. DRESS — corticoide e desmame lento
 
@@ -50,7 +50,7 @@ Use diante de exantema associado a medicamento com sinais de gravidade ou suspei
 | [Prednisona](#farmaco-prednisona) | {peso:1-1.5:mg:0:80} VO por dia — máx. 80 mg/dia (teto da febre reumática, SBC) | Moderado ou grave | **Desmame lento, em 1 a 2 meses**: retirada brusca causa recaída. |
 
 - Repetir hemograma, função hepática e renal; sorologia ou PCR de HHV-6, HHV-7, EBV e CMV.
-- Sem resposta ou com sinais de alarme: especialista (ciclosporina, imunoglobulina, plasmaférese ou pulso de metilprednisolona).
+- Sem resposta ou com sinais de alarme: especialista ([ciclosporina](#farmaco-ciclosporina), imunoglobulina, plasmaférese ou pulso de [metilprednisolona](#farmaco-metilprednisolona)).
 
 ## Definição
 
@@ -65,7 +65,7 @@ Use diante de exantema associado a medicamento com sinais de gravidade ou suspei
 
 - **SSJ/NET:** pródromo gripal de até uma semana; a lesão começa no tronco, com alvos atípicos e máculas purpúricas que viram bolhas flácidas.
 - **DRESS:** febre, exantema, edema de face, linfonodos e acometimento de órgão, sobretudo o fígado.
-- **Drogas de maior risco:** alopurinol, carbamazepina, [lamotrigina](#farmaco-lamotrigina), fenitoína, fenobarbital, sulfas (SMX-TMP), sulfassalazina, nevirapina, AINE oxicam (SSJ/NET); no DRESS também [dapsona](#farmaco-dapsona), betalactâmicos, minociclina e [vancomicina](#farmaco-vancomicina).
+- **Drogas de maior risco:** [alopurinol](#farmaco-alopurinol), [carbamazepina](#farmaco-carbamazepina), [lamotrigina](#farmaco-lamotrigina), [fenitoína](#farmaco-fenitoina), [fenobarbital](#farmaco-fenobarbital), sulfas ([SMX-TMP](#farmaco-sulfametoxazol-trimetoprima)), [sulfassalazina](#farmaco-sulfassalazina), nevirapina, AINE oxicam (SSJ/NET); no DRESS também [dapsona](#farmaco-dapsona), betalactâmicos, minociclina e [vancomicina](#farmaco-vancomicina).
 
 ## Diagnóstico diferencial
 

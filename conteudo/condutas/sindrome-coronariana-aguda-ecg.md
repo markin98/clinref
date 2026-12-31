@@ -90,10 +90,10 @@ BRE novo, sozinho, já não define infarto com supra.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **AAS** | 750–1.000 mg 8/8 h por 1–2 semanas, depois reduzir | 1ª linha; **o preferido após IAM** | Proteção gástrica; reduzir conforme sintomas e PCR |
-| **Ibuprofeno** | 600–800 mg 8/8 h por 1–2 semanas, depois reduzir | 1ª linha fora do IAM | Evitar após IAM |
-| **Colchicina** | 0,5 mg 12/12 h; **1×/dia se < 70 kg ou > 70 anos** | Junto com o anti-inflamatório | Pelo menos 3 meses (6 na recorrência). TFG 35–49: 0,5 mg/dia; 10–34: a cada 2–3 dias |
-| **[Prednisona](#farmaco-prednisona)** | {peso:0.25-0.5:mg/dia:0:80}, desmame lento — máx. 80 mg/dia (teto da febre reumática, SBC) | Contraindicação ou falha do AINE e da colchicina | Dose alta aumenta recorrência; evitar no infarto recente |
+| **[AAS](#farmaco-acido-acetilsalicilico)** | 750–1.000 mg 8/8 h por 1–2 semanas, depois reduzir | 1ª linha; **o preferido após IAM** | Proteção gástrica; reduzir conforme sintomas e PCR |
+| **[Ibuprofeno](#farmaco-ibuprofeno)** | 600–800 mg 8/8 h por 1–2 semanas, depois reduzir | 1ª linha fora do IAM | Evitar após IAM |
+| **[Colchicina](#farmaco-colchicina)** | 0,5 mg 12/12 h; **1×/dia se < 70 kg ou > 70 anos** | Junto com o anti-inflamatório | Pelo menos 3 meses (6 na recorrência). TFG 35–49: 0,5 mg/dia; 10–34: a cada 2–3 dias |
+| **[Prednisona](#farmaco-prednisona)** | {peso:0.25-0.5:mg/dia:0:80}, desmame lento — máx. 80 mg/dia (teto da febre reumática, SBC) | Contraindicação ou falha do AINE e da [colchicina](#farmaco-colchicina) | Dose alta aumenta recorrência; evitar no infarto recente |
 
 ## Em outras condutas
 

@@ -30,11 +30,11 @@ Use no paciente em quimioterapia com febre ou sinais de sepse, e diante de alter
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Cefepima | 2 g EV 8/8 h | 1ª linha | Ajustar à função renal |
-| Piperacilina-tazobactam | 4,5 g EV 6/6 h | 1ª linha | Cobre anaeróbio |
-| Meropenem | 1 g EV 8/8 h | 1ª linha; risco de germe resistente | Ajustar à função renal |
-| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 a 12/12 h — máx. 4,5 g/dia | Cateter, pele, pneumonia ou **instabilidade**; MRSA | Linezolida é alternativa (não em infecção de cateter). Suspender em 48 h se não confirmar gram-positivo |
-| Metronidazol | 500 mg EV 6/6 h | Enterocolite (tiflite) ou infecção perirretal | Somar ao betalactâmico |
+| [Cefepima](#farmaco-cefepima) | 2 g EV 8/8 h | 1ª linha | Ajustar à função renal |
+| [Piperacilina-tazobactam](#farmaco-piperacilina-tazobactam) | 4,5 g EV 6/6 h | 1ª linha | Cobre anaeróbio |
+| [Meropenem](#farmaco-meropenem) | 1 g EV 8/8 h | 1ª linha; risco de germe resistente | Ajustar à função renal |
+| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 a 12/12 h — máx. 4,5 g/dia | Cateter, pele, pneumonia ou **instabilidade**; MRSA | [Linezolida](#farmaco-linezolida) é alternativa (não em infecção de cateter). Suspender em 48 h se não confirmar gram-positivo |
+| [Metronidazol](#farmaco-metronidazol) | 500 mg EV 6/6 h | Enterocolite (tiflite) ou infecção perirretal | Somar ao betalactâmico |
 | Aztreonam | 1 g EV 8/8 h + [vancomicina](#farmaco-vancomicina) | Alergia a penicilina | Somar [amicacina](#farmaco-amicacina) se grave ou suspeita de *Pseudomonas* |
 
 [→ Outras doses de antimicrobianos EV](#tema-antimicrobianos-ev)
@@ -49,7 +49,7 @@ Use no paciente em quimioterapia com febre ou sinais de sepse, e diante de alter
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Amoxicilina](#farmaco-amoxicilina)-clavulanato + [ciprofloxacino](#farmaco-ciprofloxacino) | 875 mg 8/8 h + 750 mg 12/12 h VO (ou levofloxacino 750 mg/dia no lugar do cipro) | Baixo risco, **sem quinolona profilática** | Alergia a penicilina: clindamicina 300 mg 8/8 h no lugar da [amoxicilina](#farmaco-amoxicilina). Alergia a betalactâmico: não há boa opção oral |
+| [Amoxicilina-clavulanato](#farmaco-amoxicilina-clavulanato) + [ciprofloxacino](#farmaco-ciprofloxacino) | 875 mg 8/8 h + 750 mg 12/12 h VO (ou [levofloxacino](#farmaco-levofloxacino) 750 mg/dia no lugar do cipro) | Baixo risco, **sem quinolona profilática** | Alergia a penicilina: [clindamicina](#farmaco-clindamicina) 300 mg 8/8 h no lugar da [amoxicilina](#farmaco-amoxicilina). Alergia a betalactâmico: não há boa opção oral |
 
 - G-CSF (filgrastim 5 mcg/kg/dia SC) se alto risco: neutrófilos < 100, > 65 anos, instável ou infecção grave.
 
@@ -78,13 +78,13 @@ Use no paciente em quimioterapia com febre ou sinais de sepse, e diante de alter
 
 > [!resumo] hidratar · rasburicase · tratar K · diálise
 
-- **Hidratar:** corrigir a volemia e manter cerca de 150–200 mL/h, com diurese de 80–100 mL/h. Sem potássio, cálcio nem fósforo no soro. Furosemida se houver sobrecarga.
+- **Hidratar:** corrigir a volemia e manter cerca de 150–200 mL/h, com diurese de 80–100 mL/h. Sem potássio, cálcio nem fósforo no soro. [Furosemida](#farmaco-furosemida) se houver sobrecarga.
 - **Não alcalinizar a urina** (precipita fosfato de cálcio).
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Rasburicase | Bula: 0,2 mg/kg EV em 30 min, 1×/dia por até 5 dias. Na prática, dose única (0,15–0,2 mg/kg, ou 3–6 mg), repetida se preciso | Lise instalada com ácido úrico alto (> 7,5 mg/dL) ou alto risco | **Contraindicada na deficiência de G6PD** (hemólise). Colher ácido úrico em tubo gelado |
-| Alopurinol | 300–800 mg/dia VO | **Profilaxia** | Não baixa o ácido úrico já formado: na lise instalada, só se não puder rasburicase. Ajustar ao rim |
+| [Alopurinol](#farmaco-alopurinol) | 300–800 mg/dia VO | **Profilaxia** | Não baixa o ácido úrico já formado: na lise instalada, só se não puder rasburicase. Ajustar ao rim |
 
 | Achado | Conduta |
 |---|---|

@@ -14,15 +14,15 @@ Use para escolher, monitorar, titular ou retirar estabilizador no transtorno bip
 
 | Situação | Pensar em (1ª linha) |
 |---|---|
-| Mania aguda | Lítio, valproato ou antipsicótico (quetiapina, aripiprazol, risperidona); combinar se precisar de resposta rápida |
-| Mania eufórica clássica, poucos episódios, família que responde a lítio | Lítio |
-| Mania com sintomas depressivos (misto) | Antipsicótico atípico ou valproato |
-| Depressão do bipolar I | Quetiapina; lítio, lamotrigina ou lurasidona. **Antidepressivo sozinho: não** |
-| Manutenção | Lítio, quetiapina, valproato ou lamotrigina; aripiprazol |
-| Predomínio depressivo | Lamotrigina (pouco útil contra mania) |
+| Mania aguda | [Lítio](#farmaco-litio), [valproato](#farmaco-valproato-divalproato) ou antipsicótico ([quetiapina](#farmaco-quetiapina), [aripiprazol](#farmaco-aripiprazol), [risperidona](#farmaco-risperidona)); combinar se precisar de resposta rápida |
+| Mania eufórica clássica, poucos episódios, família que responde a [lítio](#farmaco-litio) | Lítio |
+| Mania com sintomas depressivos (misto) | Antipsicótico atípico ou [valproato](#farmaco-valproato-divalproato) |
+| Depressão do bipolar I | [Quetiapina](#farmaco-quetiapina); [lítio](#farmaco-litio), [lamotrigina](#farmaco-lamotrigina) ou [lurasidona](#farmaco-lurasidona). **Antidepressivo sozinho: não** |
+| Manutenção | [Lítio](#farmaco-litio), [quetiapina](#farmaco-quetiapina), [valproato](#farmaco-valproato-divalproato) ou [lamotrigina](#farmaco-lamotrigina); [aripiprazol](#farmaco-aripiprazol) |
+| Predomínio depressivo | [Lamotrigina](#farmaco-lamotrigina) (pouco útil contra mania) |
 | Ciclagem rápida (4 ou mais episódios no ano) | Tirar antidepressivo e estimulante, tratar hipotireoidismo; muitas vezes precisa combinar |
 
-> [!aviso] **Valproato: evitar em mulher que pode engravidar** (malformação e perda de QI). O NICE pede que não se inicie abaixo de 55 anos, em qualquer sexo, sem dois especialistas concordarem. Ver [gestação e lactação](#tema-gestacao-lactacao).
+> [!aviso] **[Valproato](#farmaco-valproato-divalproato): evitar em mulher que pode engravidar** (malformação e perda de QI). O NICE pede que não se inicie abaixo de 55 anos, em qualquer sexo, sem dois especialistas concordarem. Ver [gestação e lactação](#tema-gestacao-lactacao).
 
 ## Lítio
 
@@ -36,7 +36,7 @@ Use para escolher, monitorar, titular ou retirar estabilizador no transtorno bip
 | Alvo na manutenção | 0,6–0,8 no primeiro uso; até 1,0 se recaiu ou tem sintomas residuais |
 | Idoso | Alvo menor (0,4–0,8 no agudo) |
 | Seguimento | Litemia a cada 3 meses no 1º ano, depois a cada 6 (3 se idoso, risco ou nível ≥ 0,8); rim, tireoide e cálcio |
-| Sobem o nível | **AINE, tiazídico, IECA/BRA**, metronidazol, desidratação, febre, diarreia, dieta sem sal |
+| Sobem o nível | **AINE, tiazídico, IECA/BRA**, [metronidazol](#farmaco-metronidazol), desidratação, febre, diarreia, dieta sem sal |
 
 ## Anticonvulsivantes
 
@@ -53,7 +53,7 @@ Use para escolher, monitorar, titular ou retirar estabilizador no transtorno bip
 | Fármaco | Papel no bipolar |
 |---|---|
 | [Quetiapina](#farmaco-quetiapina) | Mania, depressão e manutenção |
-| [Olanzapina](#farmaco-olanzapina) | Mania (2ª linha pelo custo metabólico); com fluoxetina na depressão |
+| [Olanzapina](#farmaco-olanzapina) | Mania (2ª linha pelo custo metabólico); com [fluoxetina](#farmaco-fluoxetina) na depressão |
 | [Aripiprazol](#farmaco-aripiprazol) | Mania e manutenção |
 | [Lurasidona](#farmaco-lurasidona) | Depressão bipolar; não estabelecida na mania |
 
@@ -67,7 +67,7 @@ Use para escolher, monitorar, titular ou retirar estabilizador no transtorno bip
 | 6 | 200 mg/dia | 100 mg/dia | 300 mg/dia (dividido) |
 | 7 | 200 mg/dia | 100 mg/dia | até 400 mg/dia (dividido) |
 
-> [!aviso] **Rash: suspender ao primeiro sinal** (salvo se claramente não for do remédio); os graves quase sempre surgem em 2–8 semanas. **Valproato mais que dobra a meia-vida da lamotrigina.**
+> [!aviso] **Rash: suspender ao primeiro sinal** (salvo se claramente não for do remédio); os graves quase sempre surgem em 2–8 semanas. **[Valproato](#farmaco-valproato-divalproato) mais que dobra a meia-vida da [lamotrigina](#farmaco-lamotrigina).**
 
 - Parou por mais de 5 meias-vidas (cerca de 5 dias; mais com valproato): **titular do zero**
 - Anticoncepcional com estrogênio baixa o nível: rever a dose de manutenção ao começar ou parar
@@ -76,11 +76,11 @@ Use para escolher, monitorar, titular ou retirar estabilizador no transtorno bip
 
 | Cenário | Como |
 |---|---|
-| Retirar lítio | Em **no mínimo 4 semanas, de preferência 3 meses**; vigiar mania e depressão durante e 3 meses depois |
-| Retirar lamotrigina | Em pelo menos 2 semanas (~50% por semana), salvo rash |
-| Tirar o valproato de quem usa lamotrigina 100 mg | Lamotrigina 150 mg na semana 1 e 200 mg da semana 2 em diante |
-| Tirar a carbamazepina de quem usa lamotrigina 400 mg | 400 mg na semana 1, 300 mg na 2, 200 mg da 3 em diante |
-| Retirar carbamazepina | A indução passa aos poucos: **o nível dos outros fármacos sobe**; rever as doses |
+| Retirar [lítio](#farmaco-litio) | Em **no mínimo 4 semanas, de preferência 3 meses**; vigiar mania e depressão durante e 3 meses depois |
+| Retirar [lamotrigina](#farmaco-lamotrigina) | Em pelo menos 2 semanas (~50% por semana), salvo rash |
+| Tirar o [valproato](#farmaco-valproato-divalproato) de quem usa [lamotrigina](#farmaco-lamotrigina) 100 mg | Lamotrigina 150 mg na semana 1 e 200 mg da semana 2 em diante |
+| Tirar a [carbamazepina](#farmaco-carbamazepina) de quem usa [lamotrigina](#farmaco-lamotrigina) 400 mg | 400 mg na semana 1, 300 mg na 2, 200 mg da 3 em diante |
+| Retirar [carbamazepina](#farmaco-carbamazepina) | A indução passa aos poucos: **o nível dos outros fármacos sobe**; rever as doses |
 
 ## Intoxicação por lítio
 
@@ -92,7 +92,7 @@ Use para escolher, monitorar, titular ou retirar estabilizador no transtorno bip
 
 - Suspeitar no paciente estável que começou AINE, tiazídico ou IECA/BRA, ou que desidratou
 - Tóxico a partir de 1,5 mEq/L, mas há quem intoxique em faixa terapêutica; na ingestão aguda os sintomas podem atrasar até 24 h
-- Suspender, corrigir volume e sódio, repetir litemia; **carvão ativado não adsorve lítio**
+- Suspender, corrigir volume e sódio, repetir litemia; **[carvão ativado](#farmaco-carvao-ativado) não adsorve [lítio](#farmaco-litio)**
 - **Hemodiálise:** critérios em [toxíndromes e antídotos](#tema-toxindromes-antidotos)
 
 ## Em outras condutas

@@ -38,12 +38,12 @@ Dor intensa, náusea e vômito (simula abdome agudo ou enxaqueca), visão turva 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Acetazolamida | 500 mg EV (sem EV: VO, 5–10 mg/kg) | De imediato | Evitar na anemia falciforme, alergia a sulfa, K ou Na baixos, doença renal ou hepática grave |
-| Timolol 0,5% colírio | Colírio | De imediato | Evitar em asma, DPOC e bloqueio cardíaco |
-| Brimonidina colírio | Colírio | De imediato | Evitar com IMAO |
+| [Timolol](#farmaco-timolol) 0,5% colírio | Colírio | De imediato | Evitar em asma, DPOC e bloqueio cardíaco |
+| [Brimonidina](#farmaco-brimonidina) colírio | Colírio | De imediato | Evitar com IMAO |
 | Pilocarpina 2% colírio | Colírio | Depois que a pressão começar a cair | Não usar concentração maior; evitar se o ângulo fecha por causa do cristalino |
 
 - Analgesia e antiemético. **Não usar fenilefrina nem dilatar** ([tropicamida](#farmaco-tropicamida) é contraindicada).
-- Rever medicamento desencadeante (ex.: topiramato).
+- Rever medicamento desencadeante (ex.: [topiramato](#farmaco-topiramato)).
 - **Oftalmologista imediatamente:** o tratamento definitivo costuma ser iridotomia a laser.
 - Doses e esquema brasileiro: [glaucoma](#tema-glaucoma).
 
@@ -67,11 +67,11 @@ Dor intensa, náusea e vômito (simula abdome agudo ou enxaqueca), visão turva 
 
 | Quadro | Reconhecer e conduzir |
 |---|---|
-| Conjuntivite viral | Lacrimejamento, sintomas de resfriado. Lágrima artificial, compressa fria, higiene das mãos (muito contagiosa) |
+| Conjuntivite viral | Lacrimejamento, sintomas de resfriado. [Lágrima artificial](#farmaco-lagrima-artificial), compressa fria, higiene das mãos (muito contagiosa) |
 | Conjuntivite bacteriana | Pálpebras grudadas, secreção purulenta, sem coceira. Autolimitada; antibiótico tópico ([tobramicina](#farmaco-tobramicina) ou [ofloxacino](#farmaco-ofloxacino-oftalmico)) encurta o curso |
 | Conjuntivite alérgica | Coceira. Colírio anti-histamínico ([mais](#tema-olho-seco-alergia)) |
 | Secreção purulenta abundante e de início muito rápido | Pensar em **gonococo**: tratamento sistêmico (e clamídia junto) e oftalmologista |
-| Hemorragia subconjuntival | Mancha bem delimitada, indolor. Lubrificante; medir PA; INR se usa varfarina; recorrente: investigar |
+| Hemorragia subconjuntival | Mancha bem delimitada, indolor. Lubrificante; medir PA; INR se usa [varfarina](#farmaco-varfarina); recorrente: investigar |
 | Episclerite | Vermelhidão em setor, desconforto leve. Lubrificante, anti-inflamatório oral se precisar |
 
 - Usuário de lente com "conjuntivite": suspender a lente e rever cedo (pode ser ceratite).

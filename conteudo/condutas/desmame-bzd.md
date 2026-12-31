@@ -26,8 +26,8 @@ Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem 
 | 4 ou mais dias por semana, 1–3 meses, dose moderada ou alta | Sim |
 | 4 ou mais dias por semana, 3 meses ou mais | Sim |
 
-- Dose baixa: até o equivalente a 10 mg/dia de diazepam.
-- Alprazolam diário: considerar desmame mesmo após 2–4 semanas.
+- Dose baixa: até o equivalente a 10 mg/dia de [diazepam](#farmaco-diazepam).
+- [Alprazolam](#farmaco-alprazolam) diário: considerar desmame mesmo após 2–4 semanas.
 - Perguntar: sintomas ao esquecer a dose, convulsão ou delirium prévios, álcool, outros depressores, remédios que baixam o limiar convulsivo.
 - Exame de urina para BZD falha muito: **vale o relato**, mesmo com resultado negativo.
 
@@ -48,7 +48,7 @@ Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem 
 
 - Começar com **5–10% a cada 2–4 semanas**.
 - Em geral, **não passar de 25% a cada 2 semanas**.
-- Reduzir sobre a **dose atual**, não sobre a inicial: os degraus encolhem no fim. Exemplo com 10% de diazepam: 10 → 9 → 8,1 → 7,2 → 6,5 mg.
+- Reduzir sobre a **dose atual**, não sobre a inicial: os degraus encolhem no fim. Exemplo com 10% de [diazepam](#farmaco-diazepam): 10 → 9 → 8,1 → 7,2 → 6,5 mg.
 - Pouco tempo (menos de 3 meses) e dose baixa: pode ir mais rápido.
 - Uso de anos: pode levar **um ano ou mais**.
 - Usa mais de um BZD: juntar em um só, em dose equivalente, antes de começar.
@@ -63,7 +63,7 @@ Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem 
 | Adulto em BZD curto, sem contraindicação | Pode trocar por [diazepam](#farmaco-diazepam) ou [clonazepam](#farmaco-clonazepam), aos poucos, em 1–2 semanas |
 | [Alprazolam](#farmaco-alprazolam) | Costuma ser difícil de retirar; a troca ajuda alguns. Se a troca causar abstinência importante, voltar ao original |
 | Idoso | **Não trocar** por meia-vida longa |
-| Hepatopatia importante | Não usar diazepam nem clonazepam; [lorazepam](#farmaco-lorazepam) ou oxazepam |
+| Hepatopatia importante | Não usar [diazepam](#farmaco-diazepam) nem [clonazepam](#farmaco-clonazepam); [lorazepam](#farmaco-lorazepam) ou oxazepam |
 | Droga Z ou barbitúrico | Não usar como substituto do BZD |
 
 [→ Converter dose entre benzodiazepínicos](#ferramenta-conversor)
@@ -77,8 +77,8 @@ Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem 
 - Voltar à dose anterior **só se** o sintoma for intolerável e isso não bastar.
 - Não conseguir zerar: manter dose menor pode ser um bom resultado.
 - Oferecer terapia cognitivo-comportamental (inclusive para insônia) e tratar o transtorno de base.
-- **Não usar flumazenil para desmamar** (convulsão refratária, arritmia).
-- Carbamazepina não tem evidência firme; gabapentina e pregabalina não são primeira opção.
+- **Não usar [flumazenil](#farmaco-flumazenil) para desmamar** (convulsão refratária, arritmia).
+- [Carbamazepina](#farmaco-carbamazepina) não tem evidência firme; [gabapentina](#farmaco-gabapentina) e [pregabalina](#farmaco-pregabalina) não são primeira opção.
 
 ### 6. Droga Z
 
@@ -101,26 +101,26 @@ Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem 
 
 - Acompanhar depois da última dose; checar recaída do transtorno de base e volta ao uso.
 - **Abstinência prolongada** pode durar meses ou anos: explicar, apoiar e evitar reiniciar o BZD.
-- Em uso de opioide junto: oferecer naloxona.
+- Em uso de opioide junto: oferecer [naloxona](#farmaco-naloxona).
 
 ## Equivalências
 
-≈ **diazepam 10 mg**, por via oral (Ashton). São aproximações: a resposta varia; ajustar pelos sintomas.
+≈ **[diazepam](#farmaco-diazepam) 10 mg**, por via oral (Ashton). São aproximações: a resposta varia; ajustar pelos sintomas.
 
 | Fármaco | Dose (mg) |
 |---|---|
-| Alprazolam | 0,5 |
-| Clonazepam | 0,5 |
+| [Alprazolam](#farmaco-alprazolam) | 0,5 |
+| [Clonazepam](#farmaco-clonazepam) | 0,5 |
 | Triazolam | 0,5 |
 | Flunitrazepam | 1 |
-| Lorazepam | 1 |
-| Bromazepam | 5–6 |
+| [Lorazepam](#farmaco-lorazepam) | 1 |
+| [Bromazepam](#farmaco-bromazepam) | 5–6 |
 | Nitrazepam | 10 |
 | Oxazepam | 20 |
 | Temazepam | 20 |
 | Clordiazepóxido | 25 |
 
-> [!aviso] **As tabelas divergem.** O NHS SPS (2025) confere com Ashton em alprazolam, clonazepam, lorazepam, nitrazepam, oxazepam, temazepam e clordiazepóxido. A diretriz de 2025 usa lorazepam 2 mg como dose baixa. Na dúvida, **converter para menos e ajustar pela clínica**, sobretudo no idoso e no hepatopata.
+> [!aviso] **As tabelas divergem.** O NHS SPS (2025) confere com Ashton em [alprazolam](#farmaco-alprazolam), [clonazepam](#farmaco-clonazepam), [lorazepam](#farmaco-lorazepam), nitrazepam, oxazepam, temazepam e clordiazepóxido. A diretriz de 2025 usa lorazepam 2 mg como dose baixa. Na dúvida, **converter para menos e ajustar pela clínica**, sobretudo no idoso e no hepatopata.
 
 ## Quadro clínico
 
@@ -139,7 +139,7 @@ Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem 
 ## Gestação e lactação
 
 - Pesar risco da mãe e do feto antes de manter ou retirar; o desmame é possível na gestação.
-- Lorazepam costuma ser o preferido na gestação e na lactação; quem está estável em outro BZD não precisa trocar.
+- [Lorazepam](#farmaco-lorazepam) costuma ser o preferido na gestação e na lactação; quem está estável em outro BZD não precisa trocar.
 - Exposição no fim da gestação: vigiar sedação, hipotonia e abstinência no recém-nascido.
 
 ## Em outras condutas

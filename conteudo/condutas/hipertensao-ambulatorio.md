@@ -102,20 +102,20 @@ Perguntar sempre por medicamentos, hormônios e drogas que sobem a PA.
 
 | Situação | O que fazer |
 |---|---|
-| Maioria dos hipertensos | **IECA ou BRA + anlodipino (ou outro BCC) ou tiazídico**, dose baixa, comprimido único se houver |
+| Maioria dos hipertensos | **IECA ou BRA + [anlodipino](#farmaco-anlodipino) (ou outro BCC) ou tiazídico**, dose baixa, comprimido único se houver |
 | 130–139/80–89 com alto risco, estágio 1 de baixo risco, frágil, ≥ 80 anos ou hipotensão ortostática | Monoterapia |
 | Sem meta | Subir até a dose máxima tolerada |
 | Ainda sem meta | 3 drogas: IECA/BRA + BCC + tiazídico |
-| 4ª droga | **Espironolactona** |
-| 5ª em diante | Clonidina, doxazosina ou betabloqueador; encaminhar |
+| 4ª droga | **[Espironolactona](#farmaco-espironolactona)** |
+| 5ª em diante | [Clonidina](#farmaco-clonidina), [doxazosina](#farmaco-doxazosina) ou betabloqueador; encaminhar |
 
-> [!aviso] **Não associar IECA com BRA** (nem com sacubitril-valsartana).
+> [!aviso] **Não associar IECA com BRA** (nem com [sacubitril-valsartana](#farmaco-sacubitril-valsartana)).
 
 - Reavaliar e ajustar em geral a cada **4 semanas**. Manhã ou noite têm eficácia parecida.
 - No SUS não há comprimido combinado: usar os componentes separados.
 - Combinados em um comprimido: [losartana + anlodipino](#farmaco-losartana-anlodipino), [candesartana + HCTZ](#farmaco-candesartana-hidroclorotiazida), [atenolol + clortalidona](#farmaco-atenolol-clortalidona).
   - BRA + tiazídico: [losartana](#farmaco-losartana-hidroclorotiazida), [valsartana](#farmaco-valsartana-hidroclorotiazida) ou [olmesartana](#farmaco-olmesartana-hidroclorotiazida) + HCTZ.
-  - BRA + BCC: [valsartana](#farmaco-valsartana-anlodipino) ou [olmesartana](#farmaco-olmesartana-anlodipino) + anlodipino.
+  - BRA + BCC: [valsartana](#farmaco-valsartana-anlodipino) ou [olmesartana](#farmaco-olmesartana-anlodipino) + [anlodipino](#farmaco-anlodipino).
 
 ### 7. Fármacos de primeira linha
 
@@ -125,7 +125,7 @@ Perguntar sempre por medicamentos, hormônios e drogas que sobem a PA.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Clortalidona](#farmaco-clortalidona)** | 12,5–25 mg 1×/dia | 1ª linha; preferida à hidroclorotiazida no diabetes e na resistente | Sódio, potássio, ácido úrico, glicemia; evitar na gota ativa |
+| **[Clortalidona](#farmaco-clortalidona)** | 12,5–25 mg 1×/dia | 1ª linha; preferida à [hidroclorotiazida](#farmaco-hidroclorotiazida) no diabetes e na resistente | Sódio, potássio, ácido úrico, glicemia; evitar na gota ativa |
 | [Indapamida](#farmaco-indapamida) (liberação prolongada) | 1,5 mg 1×/dia (diretriz: até 3 mg) | 1ª linha; menos efeito metabólico | Mesmos |
 | [Hidroclorotiazida](#farmaco-hidroclorotiazida) | 25–50 mg 1×/dia | 1ª linha | Mais que isso só soma efeito adverso |
 
@@ -186,13 +186,13 @@ Também da classe, sem ficha: nadolol e pindolol.
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Espironolactona](#farmaco-espironolactona)** | 25–50 mg/dia | Resistente: 4ª droga | **Potássio e TFG a cada 3–6 meses**; cautela com TFG < 30 e K > 5,5; ginecomastia (reduzir a 12,5 mg) |
-| [Clonidina](#farmaco-clonidina) | 0,2–0,9 mg/dia, em 2–3 tomadas | 5ª droga ou sem espironolactona | **Rebote se parar de repente**; sedação |
+| [Clonidina](#farmaco-clonidina) | 0,2–0,9 mg/dia, em 2–3 tomadas | 5ª droga ou sem [espironolactona](#farmaco-espironolactona) | **Rebote se parar de repente**; sedação |
 | [Eplerenona](#farmaco-eplerenona), [prazosina](#farmaco-prazosina), [minoxidil oral](#farmaco-minoxidil-oral) | ver a ficha | Alternativas na resistente | Potássio (eplerenona), síncope (prazosina), derrame pericárdico (minoxidil) |
 | [Doxazosina](#farmaco-doxazosina) | 1–16 mg 1×/dia | Adicional; próstata aumentada | Hipotensão postural |
 | [Hidralazina](#farmaco-hidralazina) | 50–200 mg/dia VO, em 2–3 tomadas | Adicional; gestação | Nunca sozinha; taquicardia e retenção |
 | [Metildopa](#farmaco-metildopa) | 500–2000 mg/dia, em 2 tomadas | Praticamente só na gestação | Sonolência |
 | [Furosemida](#farmaco-furosemida) | 20–240 mg/dia, em 1–3 tomadas | TFG < 30, IC, edema | Não substitui o tiazídico com rim bom |
-| [Diltiazem](#farmaco-diltiazem) | 80–240 mg/dia, em 1–2 tomadas | Intolerância ao anlodipino, casos escolhidos | Não na IC com FE reduzida; cuidado com betabloqueador |
+| [Diltiazem](#farmaco-diltiazem) | 80–240 mg/dia, em 1–2 tomadas | Intolerância ao [anlodipino](#farmaco-anlodipino), casos escolhidos | Não na IC com FE reduzida; cuidado com betabloqueador |
 | [Verapamil](#farmaco-verapamil) | 120–360 mg/dia, em 1–2 tomadas | Idem | Idem; constipação |
 
 Sem ficha: eplerenona 25–100 mg/dia (se a espironolactona não é tolerada), amilorida (alternativa na resistente), prazosina, terazosina, minoxidil (resistente; não na gravidez).
@@ -210,8 +210,8 @@ Meta < 130/80 em todas, salvo o indicado.
 | Rim: sistólica < 120 | Só em selecionado: mais jovem, sem fragilidade, medida automática, sob vigilância |
 | Hemodiálise | Pré < 140/90, pós < 130/80; peritoneal < 140/90. Com o nefrologista |
 | **Doença coronariana** | Betabloqueador e IECA (BRA se não tolerar); BCC na angina. Baixar aos poucos |
-| **IC com FE reduzida** | Betabloqueador, IECA/BRA ou [sacubitril-valsartana](#farmaco-sacubitril-valsartana), espironolactona, iSGLT2; diurético se congesto |
-| IC com FE preservada | iSGLT2, sacubitril-valsartana; diurético se congesto |
+| **IC com FE reduzida** | Betabloqueador, IECA/BRA ou [sacubitril-valsartana](#farmaco-sacubitril-valsartana), [espironolactona](#farmaco-espironolactona), iSGLT2; diurético se congesto |
+| IC com FE preservada | iSGLT2, [sacubitril-valsartana](#farmaco-sacubitril-valsartana); diurético se congesto |
 | **AVE ou AIT prévio** | Classes de 1ª linha; fase aguda em [AVE isquêmico](#tema-ave-isquemico) |
 | **Obesidade** | Perder 5–10% do peso; considerar [semaglutida](#farmaco-semaglutida) e semelhantes; tiazídico e betabloqueador pioram a resistência à insulina |
 | Mulher em anticoncepcional combinado | Medir antes e a cada 6 meses; PA ≥ 160/100 persistente: trocar o método |
@@ -226,12 +226,12 @@ Meta < 130/80 em todas, salvo o indicado.
 
 #### Gestante e puerpério
 
-> [!aviso] **IECA, BRA, atenolol, espironolactona e prazosina não** na gestação. PA ≥ 160/110 persistente por 15 min é urgência: [pré-eclâmpsia](#tema-pre-eclampsia-eclampsia).
+> [!aviso] **IECA, BRA, [atenolol](#farmaco-atenolol), [espironolactona](#farmaco-espironolactona) e [prazosina](#farmaco-prazosina) não** na gestação. PA ≥ 160/110 persistente por 15 min é urgência: [pré-eclâmpsia](#tema-pre-eclampsia-eclampsia).
 
 - **Começar com** [metildopa](#farmaco-metildopa), [nifedipino](#farmaco-nifedipino) prolongado ou [anlodipino](#farmaco-anlodipino), em monoterapia.
 - Na não grave, a diretriz recomenda iniciar com PA acima de 150–160/100–110 e manter entre 120–160/80–100 (recomendação fraca).
 - Alto risco de pré-eclâmpsia: [AAS](#farmaco-acido-acetilsalicilico) antes de 16 semanas; cálcio se ingestão < 900 mg/dia.
-- **Amamentação:** enalapril, captopril, nifedipino, propranolol, metoprolol, metildopa, hidralazina e espironolactona são permitidos; evitar atenolol, clonidina e clortalidona.
+- **Amamentação:** [enalapril](#farmaco-enalapril), [captopril](#farmaco-captopril), nifedipino, [propranolol](#farmaco-propranolol), [metoprolol](#farmaco-metoprolol), metildopa, [hidralazina](#farmaco-hidralazina) e espironolactona são permitidos; evitar atenolol, [clonidina](#farmaco-clonidina) e [clortalidona](#farmaco-clortalidona).
 
 ### 10. Resistente, seguimento e encaminhamento
 
@@ -239,7 +239,7 @@ Meta < 130/80 em todas, salvo o indicado.
 
 - **Resistente:** acima da meta com 3 classes em dose máxima tolerada (de preferência tiazídico + IECA/BRA + BCC). **Refratária:** com 5 ou mais.
 - **Antes, excluir falsa resistência:** técnica de medida, avental branco (MAPA, após 30–60 dias de uso regular), má adesão, dose insuficiente; procurar apneia, hiperaldosteronismo e doença renovascular.
-- **4ª droga:** espironolactona; depois simpatolítico, doxazosina ou betabloqueador (bisoprolol, carvedilol, nebivolol). TFG < 30: trocar o tiazídico por diurético de alça.
+- **4ª droga:** [espironolactona](#farmaco-espironolactona); depois simpatolítico, [doxazosina](#farmaco-doxazosina) ou betabloqueador ([bisoprolol](#farmaco-bisoprolol), [carvedilol](#farmaco-carvedilol), [nebivolol](#farmaco-nebivolol)). TFG < 30: trocar o tiazídico por diurético de alça.
 
 **Seguimento**
 - Retorno em cerca de 4 semanas a cada ajuste, até a meta.

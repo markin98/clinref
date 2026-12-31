@@ -19,7 +19,7 @@ Use diante de transaminases, fosfatase alcalina, GGT ou bilirrubina alteradas, o
 | Situação | O que fazer |
 |---|---|
 | **INR > 1,5 ou encefalopatia** em hepatite aguda | **Encaminhar já** a serviço com hepatologista |
-| AST ou ALT **> 15 vezes** o limite | Pensar em **paracetamol**, isquemia e hepatite viral aguda; [antídoto](#tema-toxindromes-antidotos) se paracetamol |
+| AST ou ALT **> 15 vezes** o limite | Pensar em **[paracetamol](#farmaco-paracetamol)**, isquemia e hepatite viral aguda; [antídoto](#tema-toxindromes-antidotos) se paracetamol |
 | Icterícia com dor e febre, via biliar dilatada | [Vias biliares](#tema-vias-biliares) |
 | Ascite, hemorragia, sinais de cirrose | [Ascite](#tema-ascite-pbe-shr) e [hemorragia digestiva](#tema-hemorragia-digestiva) |
 
@@ -96,7 +96,7 @@ Calcular em todo paciente com esteatose, pré-diabetes, diabetes tipo 2 ou obesi
 | **[Semaglutida](#farmaco-semaglutida)** ou [liraglutida](#farmaco-liraglutida) | Ver ficha | DM2 com esteato-hepatite; obesidade | Efeitos gastrointestinais |
 | Vitamina E | 800 UI/dia (não passar disso) | Esteato-hepatite **sem** diabetes e sem cirrose, caso a caso | Dúvida sobre câncer de próstata; decisão do especialista |
 
-- Metformina e orlistate não tratam a esteatose. Obesidade: [conduta](#tema-obesidade); diabetes: [conduta](#tema-diabetes-tipo-2).
+- [Metformina](#farmaco-metformina) e [orlistate](#farmaco-orlistate) não tratam a esteatose. Obesidade: [conduta](#tema-obesidade); diabetes: [conduta](#tema-diabetes-tipo-2).
 
 **Encaminhar:** FIB-4 > 2,67, elastografia 8 kPa ou mais, exames discordantes, cirrose, enzimas alteradas por mais de 6 meses sem causa, ou causa específica (hepatite B ou C, autoimune, genética, colestática).
 

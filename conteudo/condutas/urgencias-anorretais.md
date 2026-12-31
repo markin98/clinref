@@ -44,7 +44,7 @@ Use diante de dor anal aguda no adulto: abscesso, hemorroida trombosada ou fissu
 > [!resumo] Fibra e água · banho de assento · sem cirurgia
 
 - **Tratamento não operatório:** fibra, água, laxante formador de massa e banho de assento morno.
-- Relaxante do esfíncter tópico: diltiazem, nifedipino ou nitroglicerina.
+- Relaxante do esfíncter tópico: [diltiazem](#farmaco-diltiazem), [nifedipino](#farmaco-nifedipino) ou [nitroglicerina](#farmaco-nitroglicerina).
 - Dor não controlada: anestésico tópico e analgésico comum ([dipirona](#farmaco-dipirona) 1 g VO, até 4×/dia).
 - **Não fazer dilatação manual.**
 - Fissura atípica: investigar Crohn, câncer ou abscesso oculto.

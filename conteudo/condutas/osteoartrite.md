@@ -37,12 +37,12 @@ Use diante de dor articular mecânica crônica de joelho, quadril ou mão, ou de
 |---|---|---|---|
 | **[Paracetamol](#farmaco-paracetamol)** | 500 mg–1 g, 3–4×/dia (máx. 4 g) | 1ª linha | Fígado |
 | [Dipirona](#farmaco-dipirona) | 500 mg–1 g, até 4×/dia | 1ª linha alternativa | |
-| [Ibuprofeno](#farmaco-ibuprofeno) | 400 mg 6/6–8/8 h | Sem alívio: trocar ou associar | Curto; > 5 dias com história digestiva: omeprazol |
+| [Ibuprofeno](#farmaco-ibuprofeno) | 400 mg 6/6–8/8 h | Sem alívio: trocar ou associar | Curto; > 5 dias com história digestiva: [omeprazol](#farmaco-omeprazol) |
 | [Naproxeno](#farmaco-naproxeno) | 250–500 mg 12/12 h | Risco cardiovascular | Menor dose e tempo |
 | [Meloxicam](#farmaco-meloxicam) | Ver ficha | AINE em tomada única diária | Mesmos riscos de AINE |
 | [Etoricoxibe](#farmaco-etoricoxibe) | Ver ficha | Risco digestivo | **Fora na IC, cardiopatia isquêmica e doença arterial ou cerebrovascular** |
 
-- Em uso de AAS em dose baixa: ficar no paracetamol ou dipirona, **evitar AINE**.
+- Em uso de [AAS](#farmaco-acido-acetilsalicilico) em dose baixa: ficar no paracetamol ou dipirona, **evitar AINE**.
 - AINE tópico é opção na dor musculoesquelética.
 - **Não recomendados:** condroitina e glucosamina; infiltração de corticoide ou ácido hialurônico em joelho e quadril (PCDT).
 

@@ -58,14 +58,14 @@ Use antes de iniciar dieta (oral, enteral ou parenteral) em desnutrido ou em jej
 
 ## Fisiopatologia
 
-- A dieta aumenta a insulina, que leva glicose, fósforo, potássio e magnésio para dentro da célula; há retenção de sódio e água e consumo de tiamina.
+- A dieta aumenta a insulina, que leva glicose, fósforo, potássio e magnésio para dentro da célula; há retenção de sódio e água e consumo de [tiamina](#farmaco-tiamina).
 
 ## Quadro clínico
 
 - Costuma surgir nas primeiras 72 h: edema, taquicardia, taquipneia.
 - Fósforo baixo: fraqueza, confusão, convulsão, insuficiência respiratória, rabdomiólise.
 - Potássio e magnésio baixos: arritmia e alteração neuromuscular.
-- Falta de tiamina: encefalopatia de Wernicke ou beribéri.
+- Falta de [tiamina](#farmaco-tiamina): encefalopatia de Wernicke ou beribéri.
 
 ## Em outras condutas
 

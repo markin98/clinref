@@ -56,24 +56,24 @@ Use para pedir exames de quem toma psicofármaco e checar combinações perigosa
 
 | Medicação | O que fazer |
 |---|---|
-| [Citalopram](#farmaco-citalopram), [escitalopram](#farmaco-escitalopram), [haloperidol](#farmaco-haloperidol), ziprasidona | ECG e K⁺/Mg²⁺ se cardiopatia, distúrbio eletrolítico ou outro fármaco que alonga o QT |
+| [Citalopram](#farmaco-citalopram), [escitalopram](#farmaco-escitalopram), [haloperidol](#farmaco-haloperidol), [ziprasidona](#farmaco-ziprasidona) | ECG e K⁺/Mg²⁺ se cardiopatia, distúrbio eletrolítico ou outro fármaco que alonga o QT |
 | [Venlafaxina](#farmaco-venlafaxina), [desvenlafaxina](#farmaco-desvenlafaxina) | Controlar a PA antes e medir durante; sobe conforme a dose |
 
 ## Interações que causam dano
 
 | Combinação | O que acontece |
 |---|---|
-| **Lítio + AINE, diurético, IECA/BRA ou metronidazol** | Sobe a litemia: intoxicação. Dosar mais vezes |
-| **Valproato + lamotrigina** | Lamotrigina mais que dobra: Stevens-Johnson. [Titular com dose reduzida](#farmaco-lamotrigina) |
-| **Carbamazepina** | Indutor: reduz anticoncepcional hormonal, varfarina, lamotrigina, metadona, vários antipsicóticos e antidepressivos |
-| **Fluvoxamina ou [ciprofloxacino](#farmaco-ciprofloxacino) + clozapina** | Nível da clozapina dispara: usar **1/3 da dose** |
-| **Parar de fumar** em uso de clozapina ou olanzapina | Nível sobe em dias: vigiar toxicidade e rever a dose |
-| **ISRS + IMAO ou linezolida** | **Contraindicado:** síndrome serotoninérgica (intervalo de 14 dias para o IMAO) |
-| ISRS + tramadol, triptano, lítio ou outro serotoninérgico | Risco de síndrome serotoninérgica |
-| **Olanzapina IM + benzodiazepínico parenteral** | Sedação excessiva e depressão cardiorrespiratória |
+| **[Lítio](#farmaco-litio) + AINE, diurético, IECA/BRA ou [metronidazol](#farmaco-metronidazol)** | Sobe a litemia: intoxicação. Dosar mais vezes |
+| **[Valproato](#farmaco-valproato-divalproato) + lamotrigina** | Lamotrigina mais que dobra: Stevens-Johnson. [Titular com dose reduzida](#farmaco-lamotrigina) |
+| **[Carbamazepina](#farmaco-carbamazepina)** | Indutor: reduz anticoncepcional hormonal, [varfarina](#farmaco-varfarina), [lamotrigina](#farmaco-lamotrigina), [metadona](#farmaco-metadona), vários antipsicóticos e antidepressivos |
+| **[Fluvoxamina](#farmaco-fluvoxamina) ou [ciprofloxacino](#farmaco-ciprofloxacino) + [clozapina](#farmaco-clozapina)** | Nível da clozapina dispara: usar **1/3 da dose** |
+| **Parar de fumar** em uso de [clozapina](#farmaco-clozapina) ou [olanzapina](#farmaco-olanzapina) | Nível sobe em dias: vigiar toxicidade e rever a dose |
+| **ISRS + IMAO ou [linezolida](#farmaco-linezolida)** | **Contraindicado:** síndrome serotoninérgica (intervalo de 14 dias para o IMAO) |
+| ISRS + [tramadol](#farmaco-tramadol), triptano, [lítio](#farmaco-litio) ou outro serotoninérgico | Risco de síndrome serotoninérgica |
+| **[Olanzapina](#farmaco-olanzapina) IM + benzodiazepínico parenteral** | Sedação excessiva e depressão cardiorrespiratória |
 | **Benzodiazepínico + opioide (ou álcool)** | Depressão respiratória, coma e morte |
-| **Dois ou mais que alongam o QT** (ziprasidona, haloperidol, metadona, citalopram, eritromicina, moxifloxacino, amiodarona) | Torsades |
-| Fluoxetina ou paroxetina + tricíclico | Sobe o tricíclico (CYP2D6): toxicidade |
+| **Dois ou mais que alongam o QT** ([ziprasidona](#farmaco-ziprasidona), [haloperidol](#farmaco-haloperidol), [metadona](#farmaco-metadona), [citalopram](#farmaco-citalopram), eritromicina, [moxifloxacino](#farmaco-moxifloxacino-oftalmico), [amiodarona](#farmaco-amiodarona)) | Torsades |
+| [Fluoxetina](#farmaco-fluoxetina) ou [paroxetina](#farmaco-paroxetina) + tricíclico | Sobe o tricíclico (CYP2D6): toxicidade |
 
 ## Antes de prescrever
 

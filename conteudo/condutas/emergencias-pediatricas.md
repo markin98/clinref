@@ -17,7 +17,7 @@ Use na criança com convulsão com febre, reação alérgica grave ou parada.
 > [!resumo] Via aérea · glicemia · benzodiazepínico após 5 min
 
 - Proteger, posicionar, O₂ e **glicemia**.
-- Crise de 5 min ou mais: benzodiazepínico como em [Crise convulsiva](#tema-crise-convulsiva) (passo 2). Sem acesso, lá está o midazolam IM ou intranasal, com dose própria abaixo de 13 kg.
+- Crise de 5 min ou mais: benzodiazepínico como em [Crise convulsiva](#tema-crise-convulsiva) (passo 2). Sem acesso, lá está o [midazolam](#farmaco-midazolam) IM ou intranasal, com dose própria abaixo de 13 kg.
 
 ### 2. Depois da crise — simples ou complexa
 

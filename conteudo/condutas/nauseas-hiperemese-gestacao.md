@@ -28,18 +28,18 @@ Use diante de gestante com náusea e vômito. É diagnóstico de exclusão. **In
 
 > [!resumo] porções pequenas · antiemético oral
 
-- Comer pouco e várias vezes, evitar jejum e gatilhos, líquidos fora das refeições, gengibre. Suspender o sulfato ferroso enquanto piora os vômitos.
+- Comer pouco e várias vezes, evitar jejum e gatilhos, líquidos fora das refeições, gengibre. Suspender o [sulfato ferroso](#farmaco-sulfato-ferroso) enquanto piora os vômitos.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Piridoxina](#farmaco-piridoxina) | 10 a 25 mg de 8/8 h; máx. 75 mg/dia neste uso | Leve, sozinha ou somada | |
-| Doxilamina 10 mg + piridoxina 10 mg | 2 ao deitar; máx. 4 comprimidos/dia (1 manhã, 1 tarde, 2 noite) | Se disponível | Sonolência |
+| Doxilamina 10 mg + [piridoxina](#farmaco-piridoxina) 10 mg | 2 ao deitar; máx. 4 comprimidos/dia (1 manhã, 1 tarde, 2 noite) | Se disponível | Sonolência |
 | [Dimenidrinato](#farmaco-dimenidrinato) | 50 mg VO 6/6 h; máx. 200 mg/dia neste esquema | 1ª escolha prática | Sedação |
 | [Metoclopramida](#farmaco-metoclopramida) | 10 mg VO 8/8 h; máx. 30 mg/dia, até 5 dias | Alternativa | Distonia, acatisia |
 | [Prometazina](#farmaco-prometazina) | 25 mg VO 12/12 h; máx. 50 mg/dia neste esquema | Refratária | Bula brasileira desaconselha no 1º trimestre |
 | [Ondansetrona](#farmaco-ondansetrona) | 4 mg VO 8/8 h; máx. 12 mg/dia | Refratária, de preferência após 10 semanas | **Risco de fenda oral no 1º trimestre** (ficha); QT |
 
-- Com azia: antiácido ou [omeprazol](#farmaco-omeprazol) 20 mg/dia (máx. 20 mg neste uso).
+- Com azia: [antiácido](#farmaco-antiacido-aluminio-magnesio) ou [omeprazol](#farmaco-omeprazol) 20 mg/dia (máx. 20 mg neste uso).
 - Manter o remédio até 7 dias sem sintoma.
 
 ### 3. Hiperêmese — no hospital

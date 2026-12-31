@@ -59,12 +59,12 @@ Use diante de artrite de pequenas articulações, simétrica, com rigidez matina
 
 - Pode começar o metotrexato na atenção primária, se o diagnóstico tem evidência.
 - **Não começar** se houver citopenia, AST ou ALT acima do limite ou TFG de 30 a 60.
-- Gravidez e amamentação: não usar metotrexato nem leflunomida.
+- Gravidez e amamentação: não usar metotrexato nem [leflunomida](#farmaco-leflunomida).
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Metotrexato](#farmaco-metotrexato)** | 7,5–25 mg 1×/semana VO ou SC | 1ª escolha | Hemograma, creatinina e transaminases |
-| [Ácido fólico](#farmaco-acido-folico) | 5 mg 1×/semana, 36 h após o metotrexato | Sempre com metotrexato | Reduz toxicidade |
+| [Ácido fólico](#farmaco-acido-folico) | 5 mg 1×/semana, 36 h após o [metotrexato](#farmaco-metotrexato) | Sempre com metotrexato | Reduz toxicidade |
 | [Prednisona](#farmaco-prednisona) | ≤ 10 mg/dia | Ponte até o MMCD agir | Menos de 3 meses |
 | [Naproxeno](#farmaco-naproxeno) | 500–1.000 mg/dia, 2×/dia | Sintoma | Menor tempo; rim, estômago |
 | [Ibuprofeno](#farmaco-ibuprofeno) | 600–2.700 mg/dia, 3×/dia | Sintoma | Menor tempo |
@@ -76,9 +76,9 @@ Use diante de artrite de pequenas articulações, simétrica, com rigidez matina
 | Situação | O que fazer |
 |---|---|
 | 1ª linha | [Metotrexato](#farmaco-metotrexato). Intolerância oral: dividir no mesmo dia ou injetável |
-| Sem poder usar metotrexato | [Leflunomida](#farmaco-leflunomida) ou [sulfassalazina](#farmaco-sulfassalazina) |
-| Ativa após 3 meses otimizados | Trocar ou combinar: dupla ou tripla (metotrexato + sulfassalazina + [hidroxicloroquina](#farmaco-hidroxicloroquina)) |
-| Falha de 2 esquemas, 3 meses cada | Biológico (com metotrexato) ou inibidor de JAK |
+| Sem poder usar [metotrexato](#farmaco-metotrexato) | [Leflunomida](#farmaco-leflunomida) ou [sulfassalazina](#farmaco-sulfassalazina) |
+| Ativa após 3 meses otimizados | Trocar ou combinar: dupla ou tripla ([metotrexato](#farmaco-metotrexato) + [sulfassalazina](#farmaco-sulfassalazina) + [hidroxicloroquina](#farmaco-hidroxicloroquina)) |
+| Falha de 2 esquemas, 3 meses cada | Biológico (com [metotrexato](#farmaco-metotrexato)) ou inibidor de JAK |
 | Falha da etapa anterior em 3 meses | Outro biológico ou JAK ainda não usado |
 | Remissão sustentada por 6 a 12 meses | Retirada gradual do biológico, mantendo o sintético |
 
@@ -101,7 +101,7 @@ Use diante de artrite de pequenas articulações, simétrica, com rigidez matina
 | 3 a 6 meses | A cada 8 a 12 semanas |
 | Após 6 meses | A cada 12 semanas |
 
-- Vale para metotrexato, leflunomida, sulfassalazina, biológicos e JAK.
+- Vale para [metotrexato](#farmaco-metotrexato), [leflunomida](#farmaco-leflunomida), [sulfassalazina](#farmaco-sulfassalazina), biológicos e JAK.
 - Reavaliar a atividade a cada 1 a 3 meses; na meta, a cada 6 a 12 meses.
 
 | Índice | Remissão · baixa · alta |

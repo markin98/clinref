@@ -21,7 +21,7 @@ Use ao iniciar, titular ou trocar opioide para dor em cuidados paliativos. Absti
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Codeína | 15–30 mg VO a cada 4 h (máx. 360 mg/dia) | Dor leve a moderada (opioide fraco) | Constipa; não usar EV. Pró-fármaco: sem efeito no metabolizador lento. |
+| [Codeína](#farmaco-codeina) | 15–30 mg VO a cada 4 h (máx. 360 mg/dia) | Dor leve a moderada (opioide fraco) | Constipa; não usar EV. Pró-fármaco: sem efeito no metabolizador lento. |
 | [Tramadol](#farmaco-tramadol) | 50 mg VO ou EV a cada 6 h (máx. 400 mg/dia) | Opioide fraco; dor neuropática | Convulsão e serotonina. |
 | [Morfina](#farmaco-morfina) simples | 5 mg VO a cada 4 h; sem dose teto | Dor moderada a intensa | Idoso, rim ou fígado alterados: dose menor ou a cada 6 h. |
 
@@ -32,21 +32,21 @@ Use ao iniciar, titular ou trocar opioide para dor em cuidados paliativos. Absti
 | Situação | O que fazer |
 |---|---|
 | Em opioide fraco | Resgate com o próprio opioide. |
-| Em opioide forte | Resgate com morfina simples: **1/10 a 1/6 da dose diária**. |
+| Em opioide forte | Resgate com [morfina](#farmaco-morfina) simples: **1/10 a 1/6 da dose diária**. |
 | 3 ou mais resgates no dia | Ajustar a dose de horário. |
-| Passar morfina de VO para EV | Dose EV = 1/3 da VO. |
+| Passar [morfina](#farmaco-morfina) de VO para EV | Dose EV = 1/3 da VO. |
 
 ### 3. Rotação
 
 > [!resumo] converter para morfina VO · reduzir 25–50%
 
-Calcular a dose em morfina oral, converter e **reduzir 25–50%**; depois titular.
+Calcular a dose em [morfina](#farmaco-morfina) oral, converter e **reduzir 25–50%**; depois titular.
 
 | Opioide | Relação com a morfina VO |
 |---|---|
-| Morfina EV | 3 vezes mais potente. |
-| Codeína VO | 1/10. |
-| Tramadol VO | 1/10 a 1/6. |
+| [Morfina](#farmaco-morfina) EV | 3 vezes mais potente. |
+| [Codeína](#farmaco-codeina) VO | 1/10. |
+| [Tramadol](#farmaco-tramadol) VO | 1/10 a 1/6. |
 | Oxicodona VO | Cerca de 2 vezes mais potente (só comprimido de liberação prolongada, não triturar). |
 | [Metadona](#farmaco-metadona) | **Não linear**: usar nomograma, com quem tem experiência. |
 
@@ -62,7 +62,7 @@ Calcular a dose em morfina oral, converter e **reduzir 25–50%**; depois titula
 | 300 | 150 |
 
 - Troca a cada 72 h; efeito pleno só após cerca de 24 h (manter outro opioide no início).
-- **Não serve para dor aguda ou instável**: titular antes com morfina. Febre aumenta a absorção.
+- **Não serve para dor aguda ou instável**: titular antes com [morfina](#farmaco-morfina). Febre aumenta a absorção.
 
 ### 4. Efeitos adversos e intoxicação
 
@@ -70,8 +70,8 @@ Calcular a dose em morfina oral, converter e **reduzir 25–50%**; depois titula
 
 | Situação | O que fazer |
 |---|---|
-| Constipação (não cria tolerância) | Laxante de horário: [bisacodil](#farmaco-bisacodil) 5–15 mg/dia ou sene; se refratária, somar [lactulose](#farmaco-lactulose) ou [macrogol](#farmaco-macrogol). |
-| Náusea | Haloperidol ou metoclopramida ([doses](#tema-sintomas-paliativos)); costuma passar em 3–7 dias. |
+| Constipação (não cria tolerância) | Laxante de horário: [bisacodil](#farmaco-bisacodil) 5–15 mg/dia ou [sene](#farmaco-sene); se refratária, somar [lactulose](#farmaco-lactulose) ou [macrogol](#farmaco-macrogol). |
+| Náusea | [Haloperidol](#farmaco-haloperidol) ou [metoclopramida](#farmaco-metoclopramida) ([doses](#tema-sintomas-paliativos)); costuma passar em 3–7 dias. |
 | Mioclonia (neurotoxicidade) | Hidratar, reduzir 25–30% ou rotacionar. |
 | Hiperalgesia | Trocar o opioide. |
 | Miose, sedação, FR < 10 | Não dar a próxima dose, O₂ e hidratação; reintroduzir com dose diária menor. |

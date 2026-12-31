@@ -41,7 +41,7 @@ Use diante de crise de dor, febre, queixa respiratória, piora da anemia, défic
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Ceftriaxona](#farmaco-ceftriaxona)** | **1–2 g EV 12/12 h** (máx. 4 g/dia) | Infecção no adulto (cobre pneumococo) | Meningite: ver [Meningite](#tema-meningite) |
-| **[Azitromicina](#farmaco-azitromicina)** | **500 mg EV ou VO 1×/dia** | Associar se suspeita de *Mycoplasma* ou síndrome torácica | Alternativas: claritromicina, eritromicina; QT |
+| **[Azitromicina](#farmaco-azitromicina)** | **500 mg EV ou VO 1×/dia** | Associar se suspeita de *Mycoplasma* ou síndrome torácica | Alternativas: [claritromicina](#farmaco-claritromicina), eritromicina; QT |
 
 ### 3. Síndrome torácica aguda
 
@@ -50,7 +50,7 @@ Use diante de crise de dor, febre, queixa respiratória, piora da anemia, défic
 **Infiltrado novo** com dor torácica, febre, tosse, dispneia ou hipoxemia. **Principal causa de morte**; pode surgir durante a internação por dor.
 
 - Internar: oximetria, gasometria, hemograma, PCR, hemocultura, radiografia.
-- **Antibiótico** (ceftriaxona + macrolídeo, tabela acima).
+- **Antibiótico** ([ceftriaxona](#farmaco-ceftriaxona) + macrolídeo, tabela acima).
 - O₂; **VNI** se a necessidade de O₂ sobe ou o esforço cai.
 - Analgesia que permita respirar fundo, com cautela no opioide; espirometria e fisioterapia; broncodilatador inalatório.
 - **Transfusão simples** se a necessidade de O₂ aumenta para manter SpO₂ > 95% ou a Hb cai.

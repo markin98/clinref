@@ -30,17 +30,17 @@ Use diante de corrimento, úlcera genital, verruga, dor pélvica ou testicular c
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Ceftriaxona](#farmaco-ceftriaxona) | 500 mg IM, dose única | Gonorreia (uretra, colo, reto, faringe) e uretrite sem agente | **Sempre com azitromicina** na gonorreia |
-| Azitromicina | 1 g VO, dose única | Junto da [ceftriaxona](#farmaco-ceftriaxona); clamídia; *M. genitalium* | Alergia grave a cefalosporina: 2 g sozinha |
-| [Doxiciclina](#farmaco-doxiciclina) | 100 mg VO 12/12 h por 7 dias | Alternativa à azitromicina na clamídia, na uretrite não gonocócica e na sem agente identificado | Não usar na gestação |
+| [Ceftriaxona](#farmaco-ceftriaxona) | 500 mg IM, dose única | Gonorreia (uretra, colo, reto, faringe) e uretrite sem agente | **Sempre com [azitromicina](#farmaco-azitromicina)** na gonorreia |
+| [Azitromicina](#farmaco-azitromicina) | 1 g VO, dose única | Junto da [ceftriaxona](#farmaco-ceftriaxona); clamídia; *M. genitalium* | Alergia grave a cefalosporina: 2 g sozinha |
+| [Doxiciclina](#farmaco-doxiciclina) | 100 mg VO 12/12 h por 7 dias | Alternativa à [azitromicina](#farmaco-azitromicina) na clamídia, na uretrite não gonocócica e na sem agente identificado | Não usar na gestação |
 
 | Situação | O que fazer |
 |---|---|
-| Sintomas após 7 dias | Rever adesão, reexposição e resistência; tratar o que não foi tratado e tricomoníase (metronidazol 500 mg 12/12 h por 7 dias) |
+| Sintomas após 7 dias | Rever adesão, reexposição e resistência; tratar o que não foi tratado e tricomoníase ([metronidazol](#farmaco-metronidazol) 500 mg 12/12 h por 7 dias) |
 | Sintomas após 14 dias | Encaminhar ao especializado |
-| Falha no tratamento da gonorreia | [Ceftriaxona](#farmaco-ceftriaxona) 500 mg IM + azitromicina 2 g; alternativa: gentamicina 240 mg IM + azitromicina 2 g |
-| Infecção gonocócica disseminada | [Ceftriaxona](#farmaco-ceftriaxona) 1 g IM/EV por dia, no mínimo 7 dias, + azitromicina 1 g (exceto meningite e endocardite) |
-| Conjuntivite gonocócica no adulto | [Ceftriaxona](#farmaco-ceftriaxona) 1 g IM + azitromicina 1 g |
+| Falha no tratamento da gonorreia | [Ceftriaxona](#farmaco-ceftriaxona) 500 mg IM + [azitromicina](#farmaco-azitromicina) 2 g; alternativa: [gentamicina](#farmaco-gentamicina) 240 mg IM + azitromicina 2 g |
+| Infecção gonocócica disseminada | [Ceftriaxona](#farmaco-ceftriaxona) 1 g IM/EV por dia, no mínimo 7 dias, + [azitromicina](#farmaco-azitromicina) 1 g (exceto meningite e endocardite) |
+| Conjuntivite gonocócica no adulto | [Ceftriaxona](#farmaco-ceftriaxona) 1 g IM + [azitromicina](#farmaco-azitromicina) 1 g |
 
 ### 3. Corrimento vaginal e cervicite
 > [!resumo] Cervicite: cobrir os dois · vaginites: pH, aminas e microscopia
@@ -51,12 +51,12 @@ Use diante de corrimento, úlcera genital, verruga, dor pélvica ou testicular c
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Metronidazol | 500 mg VO 12/12 h por 7 dias | Vaginose (inclusive gestante); tricomoníase | Sem álcool; vaginose não trata parceria |
-| Metronidazol dose única | 2 g VO | Tricomoníase (inclusive gestante) | **Tratar a parceria** com o mesmo esquema |
+| [Metronidazol](#farmaco-metronidazol) | 500 mg VO 12/12 h por 7 dias | Vaginose (inclusive gestante); tricomoníase | Sem álcool; vaginose não trata parceria |
+| [Metronidazol](#farmaco-metronidazol) dose única | 2 g VO | Tricomoníase (inclusive gestante) | **Tratar a parceria** com o mesmo esquema |
 | [Tinidazol](#farmaco-tinidazol) | Ver ficha (dose única) | Alternativa na tricomoníase | Tratar a parceria; não na amamentação |
-| Metronidazol gel vaginal 100 mg/g | 1 aplicador à noite por 5 dias | Vaginose, via tópica | 2ª opção geral: clindamicina 300 mg 12/12 h por 7 dias |
-| Miconazol creme 2% (ou outro imidazólico) | 1 aplicador à noite por 7 dias | Candidíase (1ª opção) | **Gestante e lactante: só via vaginal**; nistatina 100.000 UI por 14 dias como alternativa |
-| Fluconazol | 150 mg VO, dose única | Candidíase, 2ª opção | Complicada ou recorrente: dias 1, 4 e 7, depois semanal por 6 meses |
+| [Metronidazol](#farmaco-metronidazol) gel vaginal 100 mg/g | 1 aplicador à noite por 5 dias | Vaginose, via tópica | 2ª opção geral: [clindamicina](#farmaco-clindamicina) 300 mg 12/12 h por 7 dias |
+| [Miconazol](#farmaco-miconazol) creme 2% (ou outro imidazólico) | 1 aplicador à noite por 7 dias | Candidíase (1ª opção) | **Gestante e lactante: só via vaginal**; [nistatina](#farmaco-nistatina) 100.000 UI por 14 dias como alternativa |
+| [Fluconazol](#farmaco-fluconazol) | 150 mg VO, dose única | Candidíase, 2ª opção | Complicada ou recorrente: dias 1, 4 e 7, depois semanal por 6 meses |
 
 Candidíase só exige tratar a parceria sintomática.
 
@@ -72,11 +72,11 @@ Candidíase só exige tratar a parceria sintomática.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Ceftriaxona](#farmaco-ceftriaxona) + [doxiciclina](#farmaco-doxiciclina) + metronidazol | 500 mg IM dose única + 100 mg 12/12 h por 14 dias + 500 mg 12/12 h por 14 dias | Ambulatorial | Rever em 3 dias |
-| [Ceftriaxona](#farmaco-ceftriaxona) + [doxiciclina](#farmaco-doxiciclina) + metronidazol | 1 g EV/dia + 100 mg VO 12/12 h + 400 mg EV 12/12 h | Internada | EV até 24 h sem sintomas, depois VO até completar 14 dias; [doxiciclina](#farmaco-doxiciclina) não em gestante |
-| Clindamicina + gentamicina | 900 mg EV 8/8 h + {peso:3-5:mg:0} 1×/dia — sem máx. definido na fonte | Internada, 2ª opção | Completar 14 dias |
+| [Ceftriaxona](#farmaco-ceftriaxona) + [doxiciclina](#farmaco-doxiciclina) + [metronidazol](#farmaco-metronidazol) | 500 mg IM dose única + 100 mg 12/12 h por 14 dias + 500 mg 12/12 h por 14 dias | Ambulatorial | Rever em 3 dias |
+| [Ceftriaxona](#farmaco-ceftriaxona) + [doxiciclina](#farmaco-doxiciclina) + [metronidazol](#farmaco-metronidazol) | 1 g EV/dia + 100 mg VO 12/12 h + 400 mg EV 12/12 h | Internada | EV até 24 h sem sintomas, depois VO até completar 14 dias; [doxiciclina](#farmaco-doxiciclina) não em gestante |
+| [Clindamicina](#farmaco-clindamicina) + [gentamicina](#farmaco-gentamicina) | 900 mg EV 8/8 h + {peso:3-5:mg:0} 1×/dia — sem máx. definido na fonte | Internada, 2ª opção | Completar 14 dias |
 
-- **Parcerias dos últimos 2 meses:** [ceftriaxona](#farmaco-ceftriaxona) 500 mg IM + azitromicina 1 g.
+- **Parcerias dos últimos 2 meses:** [ceftriaxona](#farmaco-ceftriaxona) 500 mg IM + [azitromicina](#farmaco-azitromicina) 1 g.
 - **DIU:** não precisa retirar; se for retirar, só após duas doses do antibiótico.
 - Gestante: internar e tratar EV; sem [doxiciclina](#farmaco-doxiciclina) e sem quinolona.
 
@@ -101,9 +101,9 @@ Sífilis: dose em [Sífilis](#tema-sifilis).
 | [Aciclovir](#farmaco-aciclovir) | 400 mg VO 12/12 h por até 6 meses (até 2 anos) | Supressão, mais de 6 episódios/ano | Avaliar função renal e hepática; na gestação, 400 mg 8/8 h a partir de 36 semanas |
 | [Aciclovir](#farmaco-aciclovir) EV | {peso:5-10:mg:0} 8/8 h por 5–7 dias — sem máx. definido na fonte | Lesão extensa no imunossuprimido | Até resolução clínica |
 | [Valaciclovir](#farmaco-valaciclovir) | Ver ficha | Alternativa com menos tomadas: 1º episódio, recorrência e supressão | Ajustar à função renal |
-| Azitromicina | 1 g VO, dose única | Cancroide | Tratar parceria mesmo sem sintomas; alternativa: [ceftriaxona](#farmaco-ceftriaxona) 250 mg IM |
-| [Doxiciclina](#farmaco-doxiciclina) | 100 mg VO 12/12 h por 21 dias | LGV | Gestante: azitromicina 1 g por semana, 21 dias; parceria sem sintomas: azitromicina 1 g única |
-| Azitromicina semanal | 1 g VO 1×/semana, no mínimo 3 semanas | Donovanose, até cicatrizar | Alternativa: [doxiciclina](#farmaco-doxiciclina) 100 mg 12/12 h ≥ 21 dias; não exige tratar parceria |
+| [Azitromicina](#farmaco-azitromicina) | 1 g VO, dose única | Cancroide | Tratar parceria mesmo sem sintomas; alternativa: [ceftriaxona](#farmaco-ceftriaxona) 250 mg IM |
+| [Doxiciclina](#farmaco-doxiciclina) | 100 mg VO 12/12 h por 21 dias | LGV | Gestante: [azitromicina](#farmaco-azitromicina) 1 g por semana, 21 dias; parceria sem sintomas: azitromicina 1 g única |
+| [Azitromicina](#farmaco-azitromicina) semanal | 1 g VO 1×/semana, no mínimo 3 semanas | Donovanose, até cicatrizar | Alternativa: [doxiciclina](#farmaco-doxiciclina) 100 mg 12/12 h ≥ 21 dias; não exige tratar parceria |
 
 Gestante com lesão herpética ativa no parto: cesariana. Bubão flutuante: aspirar, **não incisar**.
 
@@ -133,8 +133,8 @@ Esquemas do CDC (o PCDT não traz epididimite):
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Ceftriaxona](#farmaco-ceftriaxona) + [doxiciclina](#farmaco-doxiciclina) | 500 mg IM única (1 g se ≥ 150 kg) + 100 mg 12/12 h por 10 dias | Provável gonococo ou clamídia | Tratar parcerias |
-| [Ceftriaxona](#farmaco-ceftriaxona) + levofloxacino | 500 mg IM única + 500 mg 1×/dia por 10 dias | Homem com sexo anal insertivo | Cobre enterobactérias |
-| Levofloxacino | 500 mg 1×/dia por 10 dias | Só enterobactéria provável | Gonorreia afastada pela coloração |
+| [Ceftriaxona](#farmaco-ceftriaxona) + [levofloxacino](#farmaco-levofloxacino) | 500 mg IM única + 500 mg 1×/dia por 10 dias | Homem com sexo anal insertivo | Cobre enterobactérias |
+| [Levofloxacino](#farmaco-levofloxacino) | 500 mg 1×/dia por 10 dias | Só enterobactéria provável | Gonorreia afastada pela coloração |
 
 ### 8. Violência sexual
 > [!resumo] Urgência · PEP HIV · IST · hepatite B · gravidez · notificar
@@ -145,11 +145,11 @@ Esquemas do CDC (o PCDT não traz epididimite):
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Penicilina benzatina | 2,4 milhões UI IM (1,2 em cada glúteo) | Sífilis | Mesmo com teste não reagente; gestante também |
-| [Ceftriaxona](#farmaco-ceftriaxona) | 500 mg IM | Gonorreia | Junto com azitromicina |
-| Azitromicina | 1 g VO | Gonorreia e clamídia | Dose única |
-| Metronidazol | 2 g VO | Tricomoníase | **Adiar** se houver PEP ou contracepção de emergência, ou intolerância; não no 1º trimestre |
-| Levonorgestrel | 1,5 mg VO, dose única | Contracepção de emergência | Até 5 dias; quanto antes, melhor |
+| [Penicilina benzatina](#farmaco-penicilina-benzatina) | 2,4 milhões UI IM (1,2 em cada glúteo) | Sífilis | Mesmo com teste não reagente; gestante também |
+| [Ceftriaxona](#farmaco-ceftriaxona) | 500 mg IM | Gonorreia | Junto com [azitromicina](#farmaco-azitromicina) |
+| [Azitromicina](#farmaco-azitromicina) | 1 g VO | Gonorreia e clamídia | Dose única |
+| [Metronidazol](#farmaco-metronidazol) | 2 g VO | Tricomoníase | **Adiar** se houver PEP ou contracepção de emergência, ou intolerância; não no 1º trimestre |
+| [Levonorgestrel](#farmaco-levonorgestrel) | 1,5 mg VO, dose única | Contracepção de emergência | Até 5 dias; quanto antes, melhor |
 | Imunoglobulina anti-hepatite B | {peso:0.06:mL:1:5} IM | Suscetível com agressor HBsAg+ ou de alto risco | Preferir nas primeiras 24 h, até 14 dias; nos CRIE |
 
 Suscetível ou vacinação incompleta: vacinar contra hepatite B (em outro local se houver imunoglobulina).

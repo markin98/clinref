@@ -81,7 +81,7 @@ FC < 60 apesar de 60 s de massagem e VPP por cânula com O2 a 100%. Acesso: **ca
 | SF 0,9% | {peso:10:mL:0:50} em 5–10 min | Perda de sangue, palidez, pulsos fracos ou sem resposta | Pode repetir uma vez |
 
 - Os tetos em mL são os da seringa (1 e 5 mL) e, no SF, o de um RN de 5 kg. Abaixo de 2 kg o campo de peso não calcula: usar a dose por kg.
-- Não usar bicarbonato nem naloxona na sala de parto.
+- Não usar bicarbonato nem [naloxona](#farmaco-naloxona) na sala de parto.
 
 ### 6. Parar e transportar
 

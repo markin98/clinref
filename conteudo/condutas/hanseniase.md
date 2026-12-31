@@ -38,8 +38,8 @@ Use diante de mancha ou área de pele com perda de sensibilidade, nervo espessad
 
 | Situação | O que fazer |
 |---|---|
-| 30 a 50 kg | Mensal: rifampicina 450 mg, clofazimina 150 mg, dapsona 50 mg. Diário: dapsona 50 mg; clofazimina 50 mg em dias alternados |
-| Menor de 30 kg | Mensal: rifampicina 10 mg/kg, clofazimina 6 mg/kg, dapsona 2 mg/kg. Diário: clofazimina 1 mg/kg e dapsona 2 mg/kg |
+| 30 a 50 kg | Mensal: [rifampicina](#farmaco-rifampicina) 450 mg, [clofazimina](#farmaco-clofazimina) 150 mg, [dapsona](#farmaco-dapsona) 50 mg. Diário: dapsona 50 mg; clofazimina 50 mg em dias alternados |
+| Menor de 30 kg | Mensal: [rifampicina](#farmaco-rifampicina) 10 mg/kg, [clofazimina](#farmaco-clofazimina) 6 mg/kg, [dapsona](#farmaco-dapsona) 2 mg/kg. Diário: clofazimina 1 mg/kg e dapsona 2 mg/kg |
 
 - **Alta:** PB, 6 doses supervisionadas em até 9 meses; MB, 12 doses em até 18 meses.
 - Não estender além de 12 meses. Suspeita de falha: investigar resistência (referência).
@@ -54,8 +54,8 @@ Manter a PQT-U se ainda em tratamento; após a alta, não reintroduzir só pela 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Prednisona](#farmaco-prednisona) | {peso:1:mg/dia:0:80} — máx. 80 mg/dia (teto da febre reumática, SBC) | Reação tipo 1 (reversa) e neurite; tipo 2 com neurite, orquite ou episclerite | Reduzir 10 mg a cada 15 dias até 20; 5 mg a cada 15 dias até 5; 5 mg/dia por 15 dias e em dias alternados por 15. Em média ≥ 6 meses |
-| [Talidomida](#farmaco-talidomida) | 100–400 mg/dia | Reação tipo 2 (eritema nodoso), **só a partir de 18 anos** (PCDT) | **Teratogênica: proibida na gestante**; controle especial. Com corticoide, somar AAS 100 mg/dia |
-| [Pentoxifilina](#farmaco-pentoxifilina) | Ver protocolo | Tipo 2 sem poder usar talidomida e sem indicação de corticoide | — |
+| [Talidomida](#farmaco-talidomida) | 100–400 mg/dia | Reação tipo 2 (eritema nodoso), **só a partir de 18 anos** (PCDT) | **Teratogênica: proibida na gestante**; controle especial. Com corticoide, somar [AAS](#farmaco-acido-acetilsalicilico) 100 mg/dia |
+| [Pentoxifilina](#farmaco-pentoxifilina) | Ver protocolo | Tipo 2 sem poder usar [talidomida](#farmaco-talidomida) e sem indicação de corticoide | — |
 
 - Antes do corticoide, tratar estrongiloides: [albendazol](#farmaco-albendazol) 400 mg/dia por 3 dias ou [ivermectina](#farmaco-ivermectina) 200 mcg/kg em dose única.
 

@@ -15,7 +15,7 @@ Use para trocar um corticoide por outro e comparar potência e duração.
 | Corticoide | mg equivalentes | Anti-inflamatório | Mineralocorticoide | Ação (h) |
 |---|---|---|---|---|
 | [Hidrocortisona](#farmaco-hidrocortisona) | 20 | 1 | 1 | 8–12 |
-| [Prednisona](#farmaco-prednisona) ou prednisolona | 5 | 4 | 0,8 | 12–36 |
+| [Prednisona](#farmaco-prednisona) ou [prednisolona](#farmaco-prednisolona) | 5 | 4 | 0,8 | 12–36 |
 | [Metilprednisolona](#farmaco-metilprednisolona) | 4 | 5 | mínimo | 12–36 |
 | [Dexametasona](#farmaco-dexametasona) | 0,75 | 30 | mínimo | 36–72 |
 | [Betametasona](#farmaco-betametasona) | 0,6 | 30 | desprezível | 36–72 |

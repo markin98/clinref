@@ -26,8 +26,8 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 > [!resumo] choque · RCP · adrenalina · antiarrítmico
 
 1. **Choque** → RCP 2 min; acesso venoso (AHA).
-2. Ainda chocável: **choque** → RCP 2 min + **adrenalina 1 mg** e a cada 3–5 min; considerar via aérea avançada e capnografia (AHA).
-3. Ainda chocável: **choque** → RCP 2 min + **amiodarona 300 mg** (ou lidocaína) e tratar as causas reversíveis (AHA).
+2. Ainda chocável: **choque** → RCP 2 min + **[adrenalina](#farmaco-adrenalina) 1 mg** e a cada 3–5 min; considerar via aérea avançada e capnografia (AHA).
+3. Ainda chocável: **choque** → RCP 2 min + **[amiodarona](#farmaco-amiodarona) 300 mg** (ou [lidocaína](#farmaco-lidocaina)) e tratar as causas reversíveis (AHA).
 4. Seguir o ciclo: choque → RCP 2 min, alternando adrenalina a cada 3–5 min e a **2ª dose do antiarrítmico** (AHA).
 
 - **Energia:** bifásico, a do fabricante (em geral 120–200 J no 1º choque); sem saber, a máxima do aparelho. Depois, igual ou maior. Monofásico: 360 J (AHA).
@@ -39,7 +39,7 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 > [!resumo] não chocar · adrenalina cedo
 
 1. **Não chocar.**
-2. **Adrenalina 1 mg o quanto antes** → RCP 2 min; adrenalina a cada 3–5 min; considerar via aérea avançada e capnografia (AHA).
+2. **[Adrenalina](#farmaco-adrenalina) 1 mg o quanto antes** → RCP 2 min; adrenalina a cada 3–5 min; considerar via aérea avançada e capnografia (AHA).
 3. Checar o ritmo: virou chocável, ir para o passo 2; não, RCP 2 min e tratar as causas reversíveis (AHA).
 
 ### 4. Fármacos na PCR
@@ -49,8 +49,8 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Adrenalina](#farmaco-adrenalina)** | **1 mg EV ou IO a cada 3–5 min** | Não chocável: o quanto antes. Chocável: depois que os primeiros choques falharam (2º choque na AHA; após o 3º na RCUK) | Dose alta não é recomendada; vasopressina não acrescenta (AHA) |
-| **[Amiodarona](#farmaco-amiodarona)** | **300 mg EV ou IO em bolus**; 2ª dose **150 mg** | FV ou TV sem pulso que não responde ao choque (depois do 3º) | Ou lidocaína; nenhuma das duas mostrou ganho de sobrevida até a alta (AHA) |
-| **[Lidocaína](#farmaco-lidocaina)** | **{peso:1-1.5:mg:0:100} EV ou IO**; 2ª dose {peso:0.5-0.75:mg:0:50} — máx. 100 mg e 50 mg (RCUK) | Alternativa à amiodarona | (AHA) |
+| **[Amiodarona](#farmaco-amiodarona)** | **300 mg EV ou IO em bolus**; 2ª dose **150 mg** | FV ou TV sem pulso que não responde ao choque (depois do 3º) | Ou [lidocaína](#farmaco-lidocaina); nenhuma das duas mostrou ganho de sobrevida até a alta (AHA) |
+| **[Lidocaína](#farmaco-lidocaina)** | **{peso:1-1.5:mg:0:100} EV ou IO**; 2ª dose {peso:0.5-0.75:mg:0:50} — máx. 100 mg e 50 mg (RCUK) | Alternativa à [amiodarona](#farmaco-amiodarona) | (AHA) |
 
 > [!aviso] **Não usar de rotina na PCR:** cálcio, bicarbonato, magnésio (AHA) e corticoide (benefício incerto) (AHA). Em hipercalemia ou intoxicação, ver a conduta da causa.
 

@@ -54,14 +54,14 @@ Use diante de febre sem causa definida ou sepse em quem tem fator de risco (pró
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Ampicilina](#farmaco-ampicilina) + [ceftriaxona](#farmaco-ceftriaxona)** | [Ampicilina](#farmaco-ampicilina) 2 g EV 4/4 h (12 g/dia) + [ceftriaxona](#farmaco-ceftriaxona) 2 g EV 12/12 h | **Nativa comunitária ou prótese há ≥ 12 meses** | Alternativa: [ampicilina](#farmaco-ampicilina) + oxacilina + gentamicina (linha abaixo) |
-| **[Ampicilina](#farmaco-ampicilina) + oxacilina + gentamicina** | [Ampicilina](#farmaco-ampicilina) 12 g/dia + oxacilina 12 g/dia (4–6 doses) + gentamicina {peso:3:mg:0} 1×/dia — sem máx. definido na fonte | Mesmo cenário da linha acima | A diretriz europeia cita (flu)cloxacilina; no Brasil, oxacilina |
-| **[Vancomicina](#farmaco-vancomicina) + gentamicina + rifampicina** | [Vancomicina](#farmaco-vancomicina) {peso:15:mg:0:2250} (máx. 4,5 g/dia) 12/12 h + gentamicina {peso:3:mg:0} 1×/dia + [rifampicina](#farmaco-rifampicina) 900–1200 mg/dia em 2–3 doses | **Prótese há < 12 meses ou associada a serviço de saúde** | Daptomicina {peso:10:mg:0} 1×/dia pode substituir a [vancomicina](#farmaco-vancomicina) — sem máx. definido na fonte |
-| **Cefazolina ou [vancomicina](#farmaco-vancomicina), + gentamicina** | Cefazolina 2 g 8/8 h ou [vancomicina](#farmaco-vancomicina) {peso:15:mg:0:2250} (máx. 4,5 g/dia) 12/12 h; gentamicina {peso:3:mg:0} 1×/dia — sem máx. definido na fonte | **Alergia a betalactâmico** na nativa comunitária ou prótese há ≥ 12 meses | Com alergia grave, preferir a [vancomicina](#farmaco-vancomicina) |
+| **[Ampicilina](#farmaco-ampicilina) + [ceftriaxona](#farmaco-ceftriaxona)** | [Ampicilina](#farmaco-ampicilina) 2 g EV 4/4 h (12 g/dia) + [ceftriaxona](#farmaco-ceftriaxona) 2 g EV 12/12 h | **Nativa comunitária ou prótese há ≥ 12 meses** | Alternativa: [ampicilina](#farmaco-ampicilina) + [oxacilina](#farmaco-oxacilina) + [gentamicina](#farmaco-gentamicina) (linha abaixo) |
+| **[Ampicilina](#farmaco-ampicilina) + [oxacilina](#farmaco-oxacilina) + [gentamicina](#farmaco-gentamicina)** | [Ampicilina](#farmaco-ampicilina) 12 g/dia + oxacilina 12 g/dia (4–6 doses) + gentamicina {peso:3:mg:0} 1×/dia — sem máx. definido na fonte | Mesmo cenário da linha acima | A diretriz europeia cita (flu)cloxacilina; no Brasil, oxacilina |
+| **[Vancomicina](#farmaco-vancomicina) + [gentamicina](#farmaco-gentamicina) + rifampicina** | [Vancomicina](#farmaco-vancomicina) {peso:15:mg:0:2250} (máx. 4,5 g/dia) 12/12 h + gentamicina {peso:3:mg:0} 1×/dia + [rifampicina](#farmaco-rifampicina) 900–1200 mg/dia em 2–3 doses | **Prótese há < 12 meses ou associada a serviço de saúde** | Daptomicina {peso:10:mg:0} 1×/dia pode substituir a [vancomicina](#farmaco-vancomicina) — sem máx. definido na fonte |
+| **[Cefazolina](#farmaco-cefazolina) ou [vancomicina](#farmaco-vancomicina), + [gentamicina](#farmaco-gentamicina)** | Cefazolina 2 g 8/8 h ou [vancomicina](#farmaco-vancomicina) {peso:15:mg:0:2250} (máx. 4,5 g/dia) 12/12 h; gentamicina {peso:3:mg:0} 1×/dia — sem máx. definido na fonte | **Alergia a betalactâmico** na nativa comunitária ou prótese há ≥ 12 meses | Com alergia grave, preferir a [vancomicina](#farmaco-vancomicina) |
 
 Com a cultura, ajustar com o infectologista:
 
-- **Estafilococo em valva nativa: sem gentamicina.** MSSA: oxacilina 12 g/dia ou cefazolina 2 g 8/8 h.
+- **Estafilococo em valva nativa: sem [gentamicina](#farmaco-gentamicina).** MSSA: [oxacilina](#farmaco-oxacilina) 12 g/dia ou [cefazolina](#farmaco-cefazolina) 2 g 8/8 h.
 - *E. faecalis* sensível: **[ampicilina](#farmaco-ampicilina) + [ceftriaxona](#farmaco-ceftriaxona)** em vez de [ampicilina](#farmaco-ampicilina) + gentamicina.
 
 **Duração:** nativa 4–6 semanas; **prótese pelo menos 6 semanas**.
@@ -101,12 +101,12 @@ Caso complicado vai para centro com cirurgia cardíaca e equipe de endocardite.
 |---|---|---|
 | **[Amoxicilina](#farmaco-amoxicilina)** | 2 g VO | Primeira escolha |
 | [Ampicilina](#farmaco-ampicilina) | 2 g EV ou IM | Não pode via oral |
-| Cefazolina ou [ceftriaxona](#farmaco-ceftriaxona) | 1 g EV ou IM | Não pode via oral, inclusive com alergia não grave à penicilina |
-| Cefalexina | 2 g VO | Alergia não grave à penicilina |
-| Azitromicina ou claritromicina | 500 mg VO | Alergia à penicilina |
+| [Cefazolina](#farmaco-cefazolina) ou [ceftriaxona](#farmaco-ceftriaxona) | 1 g EV ou IM | Não pode via oral, inclusive com alergia não grave à penicilina |
+| [Cefalexina](#farmaco-cefalexina) | 2 g VO | Alergia não grave à penicilina |
+| [Azitromicina](#farmaco-azitromicina) ou [claritromicina](#farmaco-claritromicina) | 500 mg VO | Alergia à penicilina |
 
 - **Anafilaxia, angioedema ou urticária com penicilina: não usar cefalosporina.**
-- **Trato digestivo ou urinário** (mucosa infectada, biópsia, cistoscopia, cirurgia urológica): [ampicilina](#farmaco-ampicilina) 2 g + gentamicina {peso:1.5:mg:0} EV, 1 h antes; alérgico: [vancomicina](#farmaco-vancomicina) 1 g + gentamicina na mesma dose; sem máx. definido na fonte.
+- **Trato digestivo ou urinário** (mucosa infectada, biópsia, cistoscopia, cirurgia urológica): [ampicilina](#farmaco-ampicilina) 2 g + [gentamicina](#farmaco-gentamicina) {peso:1.5:mg:0} EV, 1 h antes; alérgico: [vancomicina](#farmaco-vancomicina) 1 g + gentamicina na mesma dose; sem máx. definido na fonte.
 - Higiene oral e dentista 4 vezes ao ano pesam mais que o antibiótico; desaconselhar piercing e tatuagem.
 
 > [!nota] **As diretrizes divergem.** A europeia (2023) restringe o alto risco (endocardite prévia, prótese ou material de reparo, congênita de alto risco, assistência ventricular) e usa muito pouco a profilaxia fora do dentista. O quadro acima segue a brasileira.

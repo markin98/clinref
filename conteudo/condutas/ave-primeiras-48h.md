@@ -27,9 +27,9 @@ Use depois da reperfusão, ou no AVE isquêmico internado sem ela.
 
 | Situação | O que fazer |
 |---|---|
-| Cefaleia intensa, vômito, piora do NIHSS, PA súbita alta, rebaixamento | **Parar a infusão** · TC urgente · hemograma, coagulação, fibrinogênio |
+| Cefaleia intensa, vômito, piora do NIHSS, PA súbita alta, rebaixamento | **Parar a infusão** · TC urgente · hemograma, coagulação, [fibrinogênio](#farmaco-fibrinogenio) |
 | Hemorragia intracraniana confirmada | [Reverter](#tema-reversao-anticoagulacao) · neurocirurgia |
-| Recebeu heparina nas últimas 4 h | Considerar [protamina](#farmaco-protamina) |
+| Recebeu [heparina](#farmaco-heparina) nas últimas 4 h | Considerar [protamina](#farmaco-protamina) |
 | Sangramento compressível | Compressão; grave: parar e repor volume |
 | Piora sem sangramento | Glicemia, crise convulsiva, edema, nova oclusão |
 
@@ -38,7 +38,7 @@ Use depois da reperfusão, ou no AVE isquêmico internado sem ela.
 > [!resumo] parar · via aérea · anti-histamínico, corticoide, adrenalina
 
 - Pode surgir durante e até 24 h depois; **mais risco com IECA**.
-- **Parar a infusão**; anti-histamínico, corticoide e adrenalina conforme a gravidade ([anafilaxia](#tema-anafilaxia-alergia)).
+- **Parar a infusão**; anti-histamínico, corticoide e [adrenalina](#farmaco-adrenalina) conforme a gravidade ([anafilaxia](#tema-anafilaxia-alergia)).
 - **Edema progressivo de língua ou orofaringe: intubar cedo** ([sequência rápida](#tema-intubacao-sequencia-rapida)).
 
 ### 4. Suporte
@@ -62,8 +62,8 @@ Use depois da reperfusão, ou no AVE isquêmico internado sem ela.
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [AAS](#farmaco-acido-acetilsalicilico) | Na ficha (AVC isquêmico agudo) | AVE isquêmico, hemorragia excluída, nas primeiras 24 h | **Trombolisado: só após 24 h e imagem**; disfagia: sonda ou retal |
-| [Clopidogrel](#farmaco-clopidogrel) + AAS | Ataque de 300 mg; depois a dose da ficha; **21 dias**, seguir com um só | AVE leve não cardioembólico (NIHSS ≤ 3) ou AIT de alto risco (ABCD2 ≥ 4), até 24 h | Não usar se cardioembólico; trombolisado, nada antes de 24 h |
-| [Ticagrelor](#farmaco-ticagrelor) + AAS | Na ficha; **30 dias**, seguir com um só | Alternativa ao clopidogrel: AVE não cardioembólico com NIHSS ≤ 5 ou AIT de alto risco (ABCD2 ≥ 6, aterosclerose intracraniana ou carótida ≥ 50%), até 24 h (ESO, recomendação fraca) | Imagem antes; não usar com hemorragia intracraniana prévia; trombolisado, nada antes de 24 h |
+| [Clopidogrel](#farmaco-clopidogrel) + [AAS](#farmaco-acido-acetilsalicilico) | Ataque de 300 mg; depois a dose da ficha; **21 dias**, seguir com um só | AVE leve não cardioembólico (NIHSS ≤ 3) ou AIT de alto risco (ABCD2 ≥ 4), até 24 h | Não usar se cardioembólico; trombolisado, nada antes de 24 h |
+| [Ticagrelor](#farmaco-ticagrelor) + [AAS](#farmaco-acido-acetilsalicilico) | Na ficha; **30 dias**, seguir com um só | Alternativa ao [clopidogrel](#farmaco-clopidogrel): AVE não cardioembólico com NIHSS ≤ 5 ou AIT de alto risco (ABCD2 ≥ 6, aterosclerose intracraniana ou carótida ≥ 50%), até 24 h (ESO, recomendação fraca) | Imagem antes; não usar com hemorragia intracraniana prévia; trombolisado, nada antes de 24 h |
 
 - Fibrilação atrial: o momento de anticoagular é decisão da neurologia; não coberto aqui.
 

@@ -65,11 +65,11 @@ Use diante de homem com jato fraco, hesitação, urgência, frequência ou noct�
 | **[Tansulosina](#farmaco-tansulosina)** | 0,4 mg 1×/dia; máx. 0,8 mg | Sintomas moderados a graves: 1ª escolha | Alívio sintomático; não previne retenção nem cirurgia. Ejaculação anormal; avisar o oftalmologista antes de catarata |
 | [Doxazosina](#farmaco-doxazosina) | Início 1 mg 1×/dia; subir a cada 1–2 semanas; máx. 8 mg | Alternativa, sobretudo se também há hipertensão | Hipotensão postural, atenção no idoso |
 | **[Finasterida](#farmaco-finasterida)** | 5 mg 1×/dia | Moderado a grave com risco de progressão (**próstata > 40 mL**) | Benefício após 6 meses; reduz retenção e cirurgia. **PSA cai à metade** |
-| [Dutasterida](#farmaco-dutasterida) | 0,5 mg 1×/dia | Mesma indicação; só ou com tansulosina | Idem |
+| [Dutasterida](#farmaco-dutasterida) | 0,5 mg 1×/dia | Mesma indicação; só ou com [tansulosina](#farmaco-tansulosina) | Idem |
 | **Alfabloqueador + inibidor da 5-alfa** (há [dutasterida + tansulosina](#farmaco-dutasterida-tansulosina) numa cápsula) | Doses acima | Moderado a grave com próstata > 40 mL | Só se for tratar por mais de 12 meses |
 | [Oxibutinina](#farmaco-oxibutinina) (antimuscarínico) | 5 mg 2–3×/dia (idoso frágil: 2,5 mg); ver ficha | Predomínio de armazenamento (urgência, frequência), só ou com alfabloqueador | **Não usar se resíduo > 150 mL**; rever resíduo; boca seca, constipação, confusão no idoso |
 | Mirabegrona | 25 mg 1×/dia; após 4–8 semanas, até 50 mg (bula) | Armazenamento; ou somar ao alfabloqueador | Não usar com hipertensão grave descontrolada; ajuste renal e hepático na bula |
-| Tadalafila | 5 mg 1×/dia | Moderado a grave, com ou sem disfunção erétil | **Contraindicada com nitrato**; evitar com riociguate e na insuficiência renal grave (bula BR); não usar para noctúria |
+| [Tadalafila](#farmaco-tadalafila) | 5 mg 1×/dia | Moderado a grave, com ou sem disfunção erétil | **Contraindicada com nitrato**; evitar com riociguate e na insuficiência renal grave (bula BR); não usar para noctúria |
 
 - *Serenoa repens* (extrato hexânico): opção para quem quer evitar efeito sexual; benefício modesto.
 
@@ -93,8 +93,8 @@ Use diante de homem com jato fraco, hesitação, urgência, frequência ou noct�
 | Situação | O que fazer |
 |---|---|
 | Observação | Rever em 6 meses e depois anual |
-| Alfabloqueador, antimuscarínico, mirabegrona, tadalafila | Rever em 4–6 semanas, 6 meses e anual |
-| Finasterida ou dutasterida | Rever em 12 semanas e 6 meses; **novo PSA basal aos 6 meses** |
+| Alfabloqueador, antimuscarínico, mirabegrona, [tadalafila](#farmaco-tadalafila) | Rever em 4–6 semanas, 6 meses e anual |
+| [Finasterida](#farmaco-finasterida) ou [dutasterida](#farmaco-dutasterida) | Rever em 12 semanas e 6 meses; **novo PSA basal aos 6 meses** |
 | Após cirurgia | Rever 4–6 semanas após retirar a sonda |
 
 No retorno: IPSS, resíduo, fluxometria se houver; diário se armazenamento ou noctúria.

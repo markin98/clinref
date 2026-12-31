@@ -35,7 +35,7 @@ Use diante de crise convulsiva em curso ou crises repetidas. **Crise convulsiva 
 
 - Segunda dose se a crise não parar em 5–10 min da primeira (NICE).
 - **Não subdosar**: dose baixa e atraso levam à refratariedade.
-- Sem nenhum dos dois: fenobarbital EV (passo 3) ou benzodiazepínico por via retal, intranasal ou bucal.
+- Sem nenhum dos dois: [fenobarbital](#farmaco-fenobarbital) EV (passo 3) ou benzodiazepínico por via retal, intranasal ou bucal.
 
 ### 3. Segunda linha (20 a 40 min)
 

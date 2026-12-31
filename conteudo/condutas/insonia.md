@@ -39,9 +39,9 @@ Use diante de dificuldade para iniciar ou manter o sono, ou despertar precoce, c
 | [Lemborexante](#farmaco-lemborexante) | 5 mg, máx. 10 mg | Início e manutenção | Não usar na narcolepsia |
 | [Trazodona](#farmaco-trazodona) | 25–150 mg ao deitar | Manutenção; com depressão ou ansiedade | Não na gestação, lactação, criança e adolescente |
 
-- **Não recomendados** pela diretriz: anti-histamínicos (prometazina, hidroxizina), antipsicóticos (quetiapina só se houver transtorno que justifique), gabapentina, pregabalina, benzodiazepínicos, fitoterápicos, canabinoides e [melatonina](#farmaco-melatonina) de rotina (a indicação europeia é só a liberação prolongada de 2 mg, acima de 55 anos, por curto prazo).
+- **Não recomendados** pela diretriz: anti-histamínicos ([prometazina](#farmaco-prometazina), [hidroxizina](#farmaco-hidroxizina)), antipsicóticos ([quetiapina](#farmaco-quetiapina) só se houver transtorno que justifique), [gabapentina](#farmaco-gabapentina), [pregabalina](#farmaco-pregabalina), benzodiazepínicos, fitoterápicos, canabinoides e [melatonina](#farmaco-melatonina) de rotina (a indicação europeia é só a liberação prolongada de 2 mg, acima de 55 anos, por curto prazo).
 - Síndrome das pernas inquietas é outra coisa: ver ferritina antes; [pramipexol](#farmaco-pramipexol) só em casos selecionados, não de rotina.
-- Mirtazapina: considerar só com depressão associada; ganho de peso e sonolência residual.
+- [Mirtazapina](#farmaco-mirtazapina): considerar só com depressão associada; ganho de peso e sonolência residual.
 
 ### 4. Seguimento e encaminhamento
 

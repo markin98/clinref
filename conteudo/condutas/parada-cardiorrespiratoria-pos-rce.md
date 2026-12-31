@@ -57,7 +57,7 @@ Ajustes do ventilador: [ventilação mecânica inicial](#tema-ventilacao-mecanic
 - Se chegou com hipotermia leve (32–36 °C), **não aquecer ativamente**.
 - **Não** fazer infusão rápida de grande volume de líquido gelado no pré-hospitalar.
 - Se usar método de resfriamento (superfície ou endovascular), preferir aparelho com medida contínua da temperatura.
-- **Convulsão:** EEG para confirmar e acompanhar; primeira linha **levetiracetam ou [valproato](#farmaco-valproato-divalproato)**, junto da sedação (dose do levetiracetam em [crise convulsiva](#tema-crise-convulsiva)). **Sem profilaxia.**
+- **Convulsão:** EEG para confirmar e acompanhar; primeira linha **[levetiracetam](#farmaco-levetiracetam) ou [valproato](#farmaco-valproato-divalproato)**, junto da sedação (dose do levetiracetam em [crise convulsiva](#tema-crise-convulsiva)). **Sem profilaxia.**
 - Sedativos de curta ação, com interrupção diária. Bloqueador neuromuscular não é de rotina (considerar na SDRA com hipoxemia crítica).
 - Cabeceira a 30°, dieta enteral trófica, profilaxia de úlcera de estresse, controle glicêmico habitual de UTI.
 - Antibiótico **não** é profilático, mas ter limiar baixo se suspeitar de pneumonia.
