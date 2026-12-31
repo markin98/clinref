@@ -40,7 +40,6 @@ Detalhe em [`REVISAO-FINAL.md`](REVISAO-FINAL.md).
 - [ ] Separar condutas que juntam quadros diferentes (`toxindromes-antidotos` primeiro).
 - [ ] Resolver duplicidades e as 8 divergências de psicofármacos.
 - [ ] Fichas: todas as apresentações, dose por apresentação, um item por indicação.
-- [ ] Reescrever `crise-convulsiva` pelas fases do AES 2016.
 - [ ] Mover a classificação da dengue de `sindromes-febris` para um link a `arboviroses`.
 
 ## 4. App

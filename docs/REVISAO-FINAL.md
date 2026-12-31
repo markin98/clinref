@@ -117,8 +117,6 @@ Base: [`INVENTARIO-DUPLICIDADES.md`](INVENTARIO-DUPLICIDADES.md) (do #23; linhas
 
 ## 5. Pendências de conteúdo deixadas para depois
 
-- Reescrever `crise-convulsiva` pelas fases do AES 2016 (`aes-estado-de-mal`: 5, 20 e 40 min; fenobarbital
-  como alternativa na segunda fase; fase refratária com anestésico e EEG contínuo).
 - Opcional: tirar os links "guia anterior" e o `/?anterior` quando nada mais apontar para `arquivo/`.
 
 ## 6. Trechos sem fonte — procurar ou tirar
