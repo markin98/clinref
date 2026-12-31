@@ -80,6 +80,10 @@ def blocos(md, arq):
         # agrupa linhas contíguas
         j = i
         while j < len(linhas) and linhas[j].strip() and not linhas[j].startswith('#'): j += 1
+        # a pílula/caixa termina na primeira linha sem ">": o texto colado embaixo é outro bloco
+        if linhas[i].startswith('> '):
+            j = i
+            while j < len(linhas) and linhas[j].startswith('>'): j += 1
         g = linhas[i:j]; i = j
         if g[0].startswith('> '):
             txt = ' '.join(x[2:] if x.startswith('> ') else x for x in g)
