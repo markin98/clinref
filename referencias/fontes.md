@@ -1884,3 +1884,24 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | sbp-otite-pagina | SBP — Otite média aguda (perguntas e respostas no site) | consultada em 2026-12 | vigente | https://www.sbp.com.br/?p=34722 |
 | sbp-rinossinusite-pagina | SBP — Rinossinusite na infância (página para famílias) | consultada em 2026-12 | vigente | https://www.sbp.com.br/rinossinusite-na-infancia/ |
 | sbp-vitamina-d-2024 | SBP, Departamento de Endocrinologia — Hipovitaminose D em pediatria: diagnóstico, tratamento e prevenção (atualização) | 2024 | vigente | https://www.sbp.com.br/fileadmin/11/DC_HipovitD_diagn-tratam-prevenc_Atualiz.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| cbr-trauma-joelho | Colégio Brasileiro de Radiologia — Critérios de Adequação do ACR: trauma agudo de joelho (versão em português) | sem data | conferir versão | https://cbr.org.br/wp-content/uploads/2017/06/04_20.pdf |
+| es-hinsg-tce-2026 | Hospital Infantil Nossa Senhora da Glória (ES) — PRT.HINSG.018: Manejo do TCE no pronto-socorro (0 a 17 anos) | 2026 | vigente | https://saude.es.gov.br/media/HINSG/prt-hinsg-018-manejo-de-traumatismo-cranioencefalico-no-pronto-socorro.pdf |
+| es-ortopedia-2022 | Secretaria de Saúde do Espírito Santo (ICEPi) — Protocolo de Ortopedia Adulto (ombro, cotovelo, joelho) | 2022 | vigente | https://icepi.es.gov.br/Media/ICEPi/Arquivos-ICEPi/Autorregula%C3%A7%C3%A3o-Formativa-Territorial-Protocolos/ARFT%20Ortopedia%20Adulto%20Site%20Revis%C3%A3o%20Final.pdf |
+| ms-amamentacao-medicamentos | Ministério da Saúde — Amamentação e uso de medicamentos e outras substâncias (2ª ed.) | 2010 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/amamentacao_uso_medicamentos_2ed.pdf |
+| ms-cab30-procedimentos | Ministério da Saúde — Cadernos de Atenção Primária nº 30: Procedimentos (ferimentos, anestesia local, sutura e retirada de pontos) | 2011 | conferir versão | https://bvsms.saude.gov.br/bvs/publicacoes/cadernos_atencao_primaria_30_procedimentos.pdf |
+| ms-cab32-prenatal | Ministério da Saúde — Atenção ao pré-natal de baixo risco (Cadernos de Atenção Básica 32, 1ª ed. rev.) | 2013 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/cadernos_atencao_basica_32_prenatal.pdf |
+| ms-caderneta-gestante-2026 | Ministério da Saúde — Caderneta Brasileira da Gestante | 2026 | vigente | https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/publicacoes/caderneta-brasileira-da-gestante.pdf |
+| ms-nt251-calcio | Ministério da Saúde — Nota Técnica Conjunta nº 251/2024 (suplementação de cálcio na gestação) | 2024 | vigente | https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2025/02/nota-tecnica-conjunta-no-251-2024-coemm-cgesmu-dgci-saps-ms-e-cgan-deppros-saps-ms.pdf |
+| ms-pni-gestante-2026 | Ministério da Saúde (PNI) — Calendário técnico nacional de vacinação da gestante | 2026 | vigente | https://www.gov.br/saude/pt-br/composicao/svsa/pni/calendario-tecnico/calendario-tecnico-nacional-de-vacinacao-gestante |
+| msd-compartimental | Manual MSD (profissional) — Síndrome compartimental | consultada em 2026 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/fraturas/s%C3%ADndrome-compartimental |
+| msd-entorse-tornozelo | Manual MSD (profissional) — Entorses do tornozelo (regras de Ottawa) | 2025 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/entorses-e-outras-les%C3%B5es-dos-tecidos-moles/entorses-do-tornozelo |
+| msd-fraturas | Manual MSD (profissional) — Visão geral das fraturas | 2025 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/fraturas/vis%C3%A3o-geral-das-fraturas |
+| msd-infiltracao-ferida | Manual MSD (profissional) — Como fazer infiltração local na ferida | consultada em 2026 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/como-fazer-procedimentos-de-anestesia/como-fazer-infiltra%C3%A7%C3%A3o-local-na-ferida |
+| msd-tce | Manual MSD (profissional) — Traumatismo cranioencefálico | 2025 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/traumatismo-cranioencef%C3%A1lico-tce/traumatismo-cranioencef%C3%A1lico-tce |
+| ramb-entorse-2009 | Rodrigues FL, Waisberg G — Entorse de tornozelo (Diretrizes em Foco), Rev Assoc Med Bras 2009;55(5) | 2009 | conferir versão | https://www.scielo.br/j/ramb/a/SkwSMjsw7f5fHQXBZqmcLFc/?lang=pt |
+| sbd-hiperglicemia-gestacao-2026 | Zajdenverg L et al. — Rastreamento e diagnóstico da hiperglicemia na gestação, Diretriz da SBD | 2026 | vigente | https://diretriz.diabetes.org.br/rastreamento-e-diagnostico-da-hiperglicemia-na-gestacao/ |
