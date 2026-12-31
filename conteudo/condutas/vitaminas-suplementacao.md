@@ -2,22 +2,41 @@
 titulo: Vitaminas e suplementação
 area: renal
 ordem: 12
-tags: guia de plantão vitaminas suplementacao
-fontes: guia-plantao, cima-cianocobalamina, anvisa-bedoze
-status: migrado
-atualizado: 2026-12-30
+tags: vitaminas reposição tiamina B12 ácido fólico vitamina D ferro sulfato ferroso sacarato Noripurum anemia ferropriva
+fontes: ms-pcdt-ferro-2014, hu-ufgd-noripurum-2025, cima-cianocobalamina, anvisa-bedoze, efns-wernicke
+status: revisado
+atualizado: 2026-12-31
 ---
 
-Use para consultar a suplementação descrita no guia para as indicações listadas.
+Use para escolher a reposição de vitaminas e ferro. A dose fica na ficha; só o ferro EV está aqui.
 
 ## Conduta
 
-| Vitamina/Suplemento | Indicação | Dose |
-|---|---|---|
-| [Tiamina](#farmaco-tiamina) | Wernicke-Korsakoff | 500 mg EV 8/8 h × 2 d → 250 mg/dia × 5 d → 100 mg/dia VO — ver [Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas) |
-| [Vitamina B12](#farmaco-vitamina-b12) | Anemia perniciosa | Cianocobalamina 1.000 mcg IM/dia por 1 semana → semanal por 4–8 semanas → mensal, para sempre. Outros esquemas na ficha |
-| Sacarato de Hidróxido Férrico (Noripurum) | Anemia ferropriva | EV 5–10mL+250mL SF0,9%, 1–3x/semana |
-| Sulfato Ferroso | Anemia ferropriva | VO 1h antes das refeições |
+### 1. Vitaminas — qual repor
+
+> [!resumo] tiamina antes da glicose · B12 antes do folato
+
+| Situação | O que fazer |
+|---|---|
+| Etilista, desnutrido ou suspeita de Wernicke | [Tiamina](#farmaco-tiamina), **antes de qualquer glicose**; ver [Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas) |
+| Falta de B12, anemia perniciosa, pós-gastrectomia | [Vitamina B12](#farmaco-vitamina-b12) |
+| Anemia megaloblástica por falta de folato, prevenção de defeito do tubo neural | [Ácido fólico](#farmaco-acido-folico); **excluir ou tratar falta de B12 antes** |
+| Deficiência de vitamina D, adjuvante na osteoporose | [Vitamina D](#farmaco-vitamina-d) |
+
+### 2. Ferro
+
+> [!resumo] oral primeiro · EV se falha, intolerância ou perda grande
+
+- **Anemia ferropriva:** [sulfato ferroso](#farmaco-sulfato-ferroso) é a primeira linha.
+- **Ferro EV:** sem subida da Hb em 8 semanas, intolerância absoluta ao oral, perdas maiores que a absorção, doença inflamatória intestinal, diálise, quimioterapia ou após bypass gástrico.
+
+| Fármaco | Dose | Quando | Preparo e cuidados |
+|---|---|---|---|
+| Sacarato de hidróxido férrico EV (Noripurum, ampola 100 mg/5 mL) | 100–200 mg de ferro por vez, 1–3×/semana, com 48 h entre elas; **máx. 300 mg por infusão**. Total: (Hb alvo − Hb atual) × peso × 2,4 + 500 mg | Indicações acima; gestante só a partir do 2º trimestre | Diluir 1 mL em 20 mL de SF 0,9%; 100 mg em ≥ 15 min, 200 mg em ≥ 30 min; em serviço com suporte para reação anafilactoide |
+
+- Vigiar durante a infusão e nos primeiros 30 minutos: hipotensão, febre, náusea, reação no local; extravasamento mancha a pele.
+- Dose-teste: o PCDT diz que não é necessária; há protocolo hospitalar que a faz (1 mL do diluído em 15 min). Seguir o do serviço.
+
 ## Em outras condutas
 
-[Toxíndromes e antídotos](#tema-toxindromes-antidotos)
+[Toxíndromes e antídotos](#tema-toxindromes-antidotos) | [Desnutrição e realimentação](#tema-desnutricao-realimentacao)

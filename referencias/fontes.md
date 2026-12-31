@@ -1514,3 +1514,9 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | sbc-perioperatorio-2017 | 3ª Diretriz de Avaliação Cardiovascular Perioperatória da SBC, Arq Bras Cardiol 2017;109(3 Supl.1):1-104 (exames laboratoriais, raio X, diabetes) | 2017 | vigente | https://scielo.br/pdf/abc/v109n3s1/pt_0066-782X-abc-109-03-s1-0001.pdf |
 | sbc-perioperatorio-2024 | Gualandro DM et al. — Diretriz de Avaliação Cardiovascular Perioperatória da Sociedade Brasileira de Cardiologia, Arq Bras Cardiol 2024;121(9):e20240590 | 2024 | vigente | https://abccardiol.org/wp-content/uploads/articles_xml/0066-782X-abc-121-09-e20240590/0066-782X-abc-121-09-e20240590.x66747.pdf |
 | ufpel-do | UFPel, Departamento de Medicina Social — Atenção domiciliar e cuidados paliativos: preenchimento da declaração de óbito (modos de morrer) | consultada em 2026-12 | vigente | https://dms.ufpel.edu.br/static/bib/apoio/declaracao_obito_orientacoes_preenchimento.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| hu-ufgd-noripurum-2025 | HU-UFGD/Ebserh — PRT.SFH.001: prescrição, preparo, administração e monitoramento de sacarato de óxido férrico (Noripurum) | 2025 | vigente | https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-centro-oeste/hu-ufgd/acesso-a-informacao/pops-protocolos-e-processos/gad/prt-sfh-001-prescricao-preparo-administracao-e-monitoramento-de-sacarato-de-oxido-ferrico-noripurum.pdf |

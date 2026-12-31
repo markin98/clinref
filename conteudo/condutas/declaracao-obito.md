@@ -2,41 +2,71 @@
 titulo: Constatação e declaração de óbito
 area: div
 ordem: 4
-tags: guia de plantão declaracao obito
-fontes: Guia de Plantão ClinRef
-status: migrado
-atualizado: 2026-12-07
+tags: declaração de óbito atestado DO SVO IML causa básica óbito fetal morte violenta
+fontes: ms-manual-do-2022, ufpel-do
+status: revisado
+atualizado: 2026-12-31
 ---
 
-Use para orientar a constatação do óbito e o preenchimento da declaração conforme as situações descritas.
+Use diante de um óbito: decidir quem emite a declaração de óbito (DO) e como preencher as causas.
 
 ## Conduta
 
-**Constatação** — verificar e registrar: ausência de pulso central e de batimentos à ausculta por pelo menos 1 minuto, ausência de movimento respiratório, **pupilas fixas e arreativas**, ausência de resposta a estímulo doloroso. Registrar em prontuário o horário exato e os achados. Comunicar a família pessoalmente, sem eufemismo.
+### 1. Antes de preencher — quem emite
 
-| Situação | Quem preenche |
+> [!resumo] verificar pessoalmente · natural ou causa externa
+
+- **Não atestar óbito que não verificou pessoalmente** ou de paciente a quem não prestou assistência, salvo como plantonista, substituto, em necropsia/perícia ou no óbito sem assistência (CFM 2.217/2018, art. 83).
+- **Causa externa** (acidente, homicídio, suicídio, suspeita), **qualquer que seja o tempo** entre o evento e a morte: a DO é do médico legista.
+
+| Situação | Quem emite a DO |
 |---|---|
-| **Morte natural com assistência médica** | O médico que assistia o paciente, ou o plantonista que constatou |
-| Morte natural **sem** assistência | Serviço de Verificação de Óbito (SVO); onde não houver, médico designado |
-| **Morte violenta ou suspeita** — acidente, homicídio, suicídio, causa externa **em qualquer momento da cadeia** | **IML — não preencher a declaração.** Preservar o corpo e acionar a autoridade policial |
-| Óbito fetal | Declaração obrigatória se ≥20 semanas, ≥500g ou ≥25cm |
+| Natural, em serviço de saúde | Médico que assistia; na ausência, o substituto (plantonista) |
+| Natural, fora do serviço, com assistência | Médico assistente, ou o designado pelo serviço ou programa, o da Saúde da Família ou o do SVO |
+| Natural, sem assistência, com SVO | Médico do SVO |
+| Natural, sem assistência, sem SVO | Médico do serviço público mais próximo, o designado pela secretaria municipal ou qualquer médico da localidade |
+| Causa externa, com IML | **Médico do IML: não preencher** |
+| Causa externa, sem IML | Médico da localidade ou outro profissional, investido por autoridade judicial ou policial como perito |
+| Ambulância com médico, causa natural | O médico da ambulância, se houver informação suficiente |
+| Ambulância sem médico | Conta como sem assistência: SVO (ou IML se violenta) |
 
-**Preenchimento da causa — cadeia em ordem inversa**, do que matou agora para o que começou tudo:
+- Morte em casa sem assistência e sem SVO: o corpo vai à unidade com médico mais próxima; na parte I, **"causa da morte desconhecida"**.
+
+### 2. Óbito fetal e recém-nascido
+
+> [!resumo] 20 semanas · 500 g · 25 cm · nascido vivo sempre tem DO
+
+| Situação | DO |
+|---|---|
+| Feto com 20 semanas ou mais, **ou** 500 g ou mais, **ou** 25 cm ou mais | **Obrigatória** |
+| Abaixo dos três critérios | Só se a família quiser sepultar (facultativa) |
+| **Nascido vivo** que morre, com qualquer idade gestacional ou peso | **Obrigatória**, junto da Declaração de Nascido Vivo |
+| Peça cirúrgica ou membro amputado | Não emitir |
+
+### 3. Causas da morte
+
+> [!resumo] parte I de cima para baixo · causa básica por último · parte II
 
 | Linha | O que escrever | Exemplo |
 |---|---|---|
-| I-a | Causa **imediata** da morte | Choque séptico |
-| I-b | Consequente a… | Pneumonia aspirativa |
-| I-c | Consequente a… | Disfagia por sequela de AVE |
-| I-d | **Causa básica** — a que iniciou a cadeia | Acidente vascular encefálico isquêmico |
-| II | Contribuíram, mas fora da cadeia | Diabetes, hipertensão |
+| I-a | Causa terminal (imediata) | Choque séptico |
+| I-b | Devido a… | Pneumonia aspirativa |
+| I-c | Devido a… | Disfagia por sequela de AVE |
+| I-d | **Causa básica**: a doença que iniciou a cadeia | Acidente vascular encefálico isquêmico |
+| II | Contribuíram, fora da cadeia | Diabetes, hipertensão |
 
-> [!aviso] **Não escrever como causa:** parada cardiorrespiratória, falência de múltiplos órgãos, senilidade, caquexia, choque, insuficiência respiratória — **são modos de morrer, não causas**. Se usadas isoladamente, a declaração volta. Sempre pergunte "e por que isso aconteceu?" até chegar à doença.
+- Um diagnóstico por linha, com o tempo aproximado entre o início e a morte; **o código CID não é do médico**.
+- **Não usar modo de morrer como causa** (parada cardiorrespiratória, falência de múltiplos órgãos, senilidade): pergunte "devido a quê?" até chegar à doença.
 
-- Não rasurar; erro exige nova via. Nunca assinar em branco nem assinar óbito que não constatou
-- Registrar sempre o horário da constatação, não o horário estimado da morte
-- Em caso de dúvida sobre causa externa remota — queda que levou a fratura e depois a óbito meses depois — **é IML**, ainda que a morte imediata pareça natural
-- Paciente em cuidados paliativos com morte esperada: a declaração é do médico assistente e a causa básica é a doença de base
+### 4. Fechar o documento
+
+> [!resumo] sem rasura · sem branco · não cobrar
+
+- Caneta azul ou preta, letra de forma; campo desconhecido = "ignorado", não se aplica = traço.
+- Rasura: ressalva na margem, assinada **só pelo médico atestante**; sem possibilidade de ressalva, anular o formulário.
+- **Nunca assinar DO em branco.** É vedado cobrar pela emissão.
+- Anotar a hora exata ou aproximada do óbito (24 h).
+
 ## Em outras condutas
 
 [Sedação paliativa e últimos dias de vida](#tema-sedacao-paliativa-fim-de-vida)
