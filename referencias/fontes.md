@@ -1429,3 +1429,13 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | wms-hipotermia-aafp-2020 | American Family Physician — resumo das diretrizes de hipotermia acidental da Wilderness Medical Society (2019) | 2020 | vigente | https://www.aafp.org/pubs/afp/issues/2020/1101/p571.html |
 | ms-linha-dor-lombar | Ministério da Saúde — Linha de Cuidado da Dor Lombar (avaliação, planejamento assistencial e sinais de gravidade) | consulta 2026 | vigente | https://linhasdecuidado.saude.gov.br/portal/dor-lombar/unidade-de-atencao-primaria/planejamento-assistencial/ |
 | esmo-delirium-2018 | Bush SH et al. — Delirium in adult cancer patients: ESMO Clinical Practice Guidelines, Ann Oncol 2018;29(Supl 4):iv143 (tabela de fármacos, manuscrito dos autores) | 2018 | vigente | https://eprints.whiterose.ac.uk/id/eprint/130653/ |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| idsa-pele-2014 | Stevens DL et al. — Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update (IDSA) | 2014 | vigente | https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/ |
+| iwgdf-idsa-pe-2023 | Senneville É et al. — IWGDF/IDSA Guidelines on the Diagnosis and Treatment of Diabetes-related Foot Infections | 2023 | vigente | https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-2023-04-Infection-Guideline.pdf |
+| ms-raiva | Ministério da Saúde — Normas técnicas de profilaxia da raiva humana (classificação da exposição e observação; esquema de doses não usado) | 2011 | parcialmente desatualizada | https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/raiva/normas-tecnicas-da-profilaxia-da-raiva-humana.pdf |
+| nice-mordedura | NICE NG184 — Human and animal bites: antimicrobial prescribing | 2020 | vigente | https://www.nice.org.uk/guidance/ng184/chapter/Recommendations |
+| oms-aware-2022 | WHO — The WHO AWaRe (Access, Watch, Reserve) antibiotic book (caps. 16, 18 e 37) | 2022 | vigente | https://iris.who.int/handle/10665/365237 |

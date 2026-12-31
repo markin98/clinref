@@ -17,6 +17,7 @@ atualizado: 2026-12-30
 
 - Infecções mais graves: até 4 g/dia, em 2 a 4 tomadas (bula).
 - Cistite e faringite: ver as condutas [ITU](#tema-itu) e [Faringoamigdalite](#tema-faringoamigdalite).
+- **Pele e partes moles:** 500 mg VO de 8/8 h por 5 dias (OMS AWaRe 2022): ver [Pele e partes moles](#tema-pele-partes-moles).
 
 ### Criança (acima de 1 ano)
 
