@@ -1905,3 +1905,20 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | msd-tce | Manual MSD (profissional) — Traumatismo cranioencefálico | 2025 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/traumatismo-cranioencef%C3%A1lico-tce/traumatismo-cranioencef%C3%A1lico-tce |
 | ramb-entorse-2009 | Rodrigues FL, Waisberg G — Entorse de tornozelo (Diretrizes em Foco), Rev Assoc Med Bras 2009;55(5) | 2009 | conferir versão | https://www.scielo.br/j/ramb/a/SkwSMjsw7f5fHQXBZqmcLFc/?lang=pt |
 | sbd-hiperglicemia-gestacao-2026 | Zajdenverg L et al. — Rastreamento e diagnóstico da hiperglicemia na gestação, Diretriz da SBD | 2026 | vigente | https://diretriz.diabetes.org.br/rastreamento-e-diagnostico-da-hiperglicemia-na-gestacao/ |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| abn-demencia-2022 | Smid J et al. — Declínio cognitivo subjetivo, comprometimento cognitivo leve e demência: diagnóstico sindrômico (Academia Brasileira de Neurologia), Dement Neuropsychol 2022 | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9745999/ |
+| inca-colo-2025 | INCA — Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero, vol. 1 (teste de DNA-HPV) | 2025 | vigente | https://ninho.inca.gov.br/jspui/handle/123456789/17858 |
+| inca-colo-deteccao | INCA — Câncer do colo do útero: detecção precoce (DNA-HPV) | consultada em 2026-12 | vigente | https://www.gov.br/inca/pt-br/assuntos/gestor-e-profissional-de-saude/controle-do-cancer-do-colo-do-utero/acoes/deteccao-precoce |
+| inca-colorretal-2026 | INCA — SUS adota o teste imunoquímico fecal para rastrear câncer de intestino | 2026 | vigente | https://www.gov.br/inca/pt-br/assuntos/noticias/2026/sus-adota-novo-exame-para-detectar-cancer-de-intestino-antes-dos-sintomas |
+| inca-mama-2025 | INCA — Posicionamento sobre a faixa etária da mamografia de rastreamento | 2025 | vigente | https://www.gov.br/inca/pt-br/canais-de-atendimento/imprensa/releases/2025/posicionamento-oficial-do-instituto-nacional-de-cancer-inca-sobre-faixa-etaria-recomendada-para-mamografia-de-rastreio |
+| ms-mama-acesso-2026 | Agência Gov — SUS amplia acesso à mamografia (40 a 74 anos) | 2026 | vigente | https://agenciagov.ebc.com.br/noticias/202610/sus-amplia-acesso-a-mamografia-e-ao-tratamento-do-cancer-de-mama |
+| ms-pni-2026 | Ministério da Saúde (PNI) — Instrução Normativa do Calendário Nacional de Vacinação 2026 | 2026 | vigente | https://www.gov.br/saude/pt-br/composicao/svsa/pni/calendario-tecnico/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026 |
+| pcdt-alzheimer-2025 | Ministério da Saúde — PCDT da Doença de Alzheimer (Portaria Conjunta SAES/SCTIE nº 27, de 27/11/2025) | 2025 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-da-doenca-de-alzheimer |
+| pcdt-parkinson-2025 | Ministério da Saúde — PCDT da Doença de Parkinson (Portaria Conjunta SAES/SECTICS nº 16, de 01/08/2025) | 2025 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-doenca-de-parkinson |
+| sbacv-dap-2024 | Erzinger FL et al. — Diretrizes sobre doença arterial periférica da SBACV, J Vasc Bras 2024;23:e20230059 | 2024 | vigente | https://www.scielo.br/j/jvb/a/hT5JJsqY6bTB8Kg47y5xP8y/?lang=pt |
+| sbacv-dvc-2023 | Kikuchi R et al. — Diretriz brasileira de doença venosa crônica da SBACV, J Vasc Bras 2023;22:e20230064 | 2023 | vigente | https://www.scielo.br/j/jvb/a/q89NXFY5P7x4PWTFDRykhSc/?lang=pt |
+| sbu-de-2019 | Bertero C et al. (Sociedade Brasileira de Urologia) — Disfunção erétil: tratamento medicamentoso (AMB) | 2019 | antiga; sem sucessora achada | https://amb.org.br/wp-content/uploads/2021/08/DISFUNCAO-ERETIL-TRATAMENTO-MEDICAMENTOSO-FINAL-2019.pdf |
