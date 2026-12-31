@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### Sequência rápida
 
-> [!dose] {peso:1.5:mg:0} EV (DAS 2025)
+> [!dose] {peso:1.5:mg:0} EV (DAS 2025) — sem máx. definido na fonte
 
 - A dose fica acima da faixa da bula, para garantir o bloqueio (DAS 2025).
 - Ela ou o rocurônio, se não houver contraindicação (SCCM). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).

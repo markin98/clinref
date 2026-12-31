@@ -28,9 +28,9 @@ atualizado: 2026-12-30
 
 > [!dose] 15 mg em bolus no esquema de 90 min · total máx. 100 mg (bula EUA)
 
-- **Esquema acelerado (90 min), até 67 kg:** depois do bolus, **{peso:0.75:mg:1} em 30 min** e **{peso:0.5:mg:1} em 60 min** (bula EUA).
+- **Esquema acelerado (90 min), até 67 kg:** depois do bolus, **{peso:0.75:mg:1:50} em 30 min** e **{peso:0.5:mg:1:35} em 60 min** (bula EUA).
 - **Esquema acelerado, acima de 67 kg:** 15 mg em bolus + 50 mg em 30 min + 35 mg em 60 min (bula EUA).
-- **Esquema de 3 h:** ≥ 65 kg, 100 mg — 60 mg na 1ª hora (6–10 mg em bolus), 20 mg na 2ª e 20 mg na 3ª; < 65 kg, {peso:1.25:mg:0} em 3 h (bula EUA).
+- **Esquema de 3 h:** ≥ 65 kg, 100 mg — 60 mg na 1ª hora (6–10 mg em bolus), 20 mg na 2ª e 20 mg na 3ª; < 65 kg, {peso:1.25:mg:0:100} em 3 h (bula EUA).
 - O total máximo vale para qualquer esquema (bula EUA).
 - O esquema acelerado só foi estudado com heparina e AAS (bula EUA). Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 

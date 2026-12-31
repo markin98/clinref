@@ -46,7 +46,7 @@ Use diante de suspeita de crise tireotóxica ou coma mixedematoso: emergências 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Hidrocortisona](#farmaco-hidrocortisona) | Dose de estresse EV (esquema da [crise adrenal](#farmaco-hidrocortisona)) | **Antes da levotiroxina** | Insuficiência adrenal associada é frequente |
-| [Levotiroxina](#farmaco-levotiroxina) | **200–400 mcg EV**, depois {peso:1.2:mcg:0}/dia EV (75% de 1,6 mcg/kg) | Todos | Menos no idoso, baixo peso, coronariopata ou arrítmico. Passar a VO ou SNG quando melhorar (ATA 2014) |
+| [Levotiroxina](#farmaco-levotiroxina) | **200–400 mcg EV**, depois {peso:1.2:mcg:0:100}/dia EV (75% de 1,6 mcg/kg) — máx. 100 mcg/dia (bula FDA) | Todos | Menos no idoso, baixo peso, coronariopata ou arrítmico. Passar a VO ou SNG quando melhorar (ATA 2014) |
 
 - Aquecimento passivo, suporte ventilatório, corrigir sódio e glicose com cautela, tratar o gatilho.
 

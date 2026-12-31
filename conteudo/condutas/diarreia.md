@@ -31,8 +31,8 @@ Use na diarreia aguda (até 14 dias): hidratar pelo grau de desidratação; anti
 | Plano | O que fazer |
 |---|---|
 | **A** | Mais líquido que o habitual e [SRO](#farmaco-sais-reidratacao) após cada evacuação; manter a alimentação; sem refrigerante |
-| **B** | **SRO {peso:50-100:mL:0} em 4–6 h**, na unidade; reavaliar. Vômito persistente: ondansetrona (não em gestante). Continua desidratado: sonda nasogástrica |
-| **C**, expansão (≥ 1 ano e adulto) | SF 0,9% ou Ringer lactato: **{peso:30:mL:0} em 30 min e {peso:70:mL:0} em 2 h 30** |
+| **B** | **SRO {peso:50-100:mL:0} em 4–6 h**, na unidade; reavaliar. Vômito persistente: ondansetrona (não em gestante). Continua desidratado: sonda nasogástrica — sem máx. definido; titular pela resposta |
+| **C**, expansão (≥ 1 ano e adulto) | SF 0,9% ou Ringer lactato: **{peso:30:mL:0} em 30 min e {peso:70:mL:0} em 2 h 30** — sem máx. definido; titular pela resposta |
 | **C**, expansão (< 1 ano) | 30 mL/kg em 1 h e 70 mL/kg em 5 h |
 
 - No plano C, iniciar SRO quando conseguir beber; só tirar a veia quando mantiver a hidratação pela boca.

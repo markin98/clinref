@@ -45,9 +45,9 @@ Use diante de crise convulsiva em curso ou crises repetidas. **Crise convulsiva 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Levetiracetam | {peso:60:mg:0:4500} EV em 15 min | Preparo e infusão mais rápidos | Costuma ter menos efeitos adversos (NICE). |
-| [Fenitoína](#farmaco-fenitoina) | {peso:20:mg:0} EV (revisão brasileira 2022; bula BR: 10–15 mg/kg) | Disponível em quase todo serviço | **Máx. 50 mg/min (20 mg/min no idoso e cardiopata)**; só em SF 0,9%; ECG e PA. Não trata abstinência alcoólica. |
+| [Fenitoína](#farmaco-fenitoina) | {peso:20:mg:0:1500} EV (revisão brasileira 2022; bula BR: 10–15 mg/kg) | Disponível em quase todo serviço | **Máx. 50 mg/min (20 mg/min no idoso e cardiopata)**; só em SF 0,9%; ECG e PA. Não trata abstinência alcoólica. |
 | [Valproato](#farmaco-valproato-divalproato) | {peso:40:mg:0:3000} EV | Alternativa | Evitar em gestante e hepatopata; carbapenêmico derruba o nível. |
-| [Fenobarbital](#farmaco-fenobarbital) | {peso:15:mg:0} EV, dose única, máx. 60 mg/min | Faltando os três acima | Depressão respiratória e hipotensão: via aérea pronta. |
+| [Fenobarbital](#farmaco-fenobarbital) | {peso:15:mg:0} EV, dose única, máx. 60 mg/min — sem máx. definido na fonte | Faltando os três acima | Depressão respiratória e hipotensão: via aérea pronta. |
 
 - Falhou a segunda linha: passar ao passo 4 sem demora. Se não der para anestesiar já, tentar outro fármaco de segunda linha.
 
@@ -59,9 +59,9 @@ Use diante de crise convulsiva em curso ou crises repetidas. **Crise convulsiva 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Midazolam](#farmaco-midazolam) | Ataque {peso:0.2:mg:1:20}; infusão {peso:0.05-2:mg/h:1} | Em geral, a primeira escolha | Titular até parar a crise ou até surto-supressão; hipotensão. |
-| [Propofol](#farmaco-propofol) | Ataque {peso:1-2:mg:0}, repetir até cessar (máx. 10 mg/kg); infusão {peso:1-5:mg/h:0} | Alternativa ou associação | **Síndrome da infusão do propofol** em dose alta ou prolongada. |
-| [Cetamina](#farmaco-cetamina) | Ataque {peso:1-2.5:mg:0}; infusão {peso:2-5:mg/h:0} | Associação nos casos resistentes | Somar a um benzodiazepínico. |
+| [Midazolam](#farmaco-midazolam) | Ataque {peso:0.2:mg:1:20}; infusão {peso:0.05-2:mg/h:1} — sem máx. definido; titular pela resposta | Em geral, a primeira escolha | Titular até parar a crise ou até surto-supressão; hipotensão. |
+| [Propofol](#farmaco-propofol) | Ataque {peso:1-2:mg:0}, repetir até cessar (máx. 10 mg/kg); infusão {peso:1-5:mg/h:0} — sem máx. definido; titular pela resposta | Alternativa ou associação | **Síndrome da infusão do propofol** em dose alta ou prolongada. |
+| [Cetamina](#farmaco-cetamina) | Ataque {peso:1-2.5:mg:0}; infusão {peso:2-5:mg/h:0} — sem máx. definido; titular pela resposta | Associação nos casos resistentes | Somar a um benzodiazepínico. |
 
 - Manter a anestesia por 24 h (às vezes 48 h) depois de controlar, e desmamar sob EEG.
 - Tiopental e pentobarbital ficam para os casos mais difíceis.

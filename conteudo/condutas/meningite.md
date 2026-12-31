@@ -36,8 +36,8 @@ Use diante de suspeita de meningite bacteriana: febre, cefaleia, rigidez de nuca
 | [Dexametasona](#farmaco-dexametasona) | {peso:0.15:mg:1:10} EV 6/6 h, por 4 dias | Suspeita forte, acima de 3 meses | **1ª dose antes ou junto do 1º antibiótico**, sem atrasá-lo. Teto de 10 mg e 4 dias: diretriz alemã (o MS não fixa dose). |
 | [Ceftriaxona](#farmaco-ceftriaxona) | 2 g EV 12/12 h | Todos (a partir de 2 meses) | Não misturar com soluções com cálcio. |
 | [Ampicilina](#farmaco-ampicilina) | 2 g EV 4/4 h | **Listeria**: ≥ 50 anos, imunossuprimido ou outro fator de risco | A diretriz alemã usa em todo adulto. |
-| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0} EV 8/8 a 12/12 h; no grave, ataque de 20–35 mg/kg (máx. 3 g) | Risco de pneumococo resistente a cefalosporina | Nunca sozinha; dosar nível sérico. |
-| [Aciclovir](#farmaco-aciclovir) | {peso:10:mg:0} EV 8/8 h, em 1 h | Encefalite herpética no diferencial | Ajustar à função renal. |
+| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 a 12/12 h; no grave, ataque de 20–35 mg/kg (máx. 3 g) — máx. 4,5 g/dia | Risco de pneumococo resistente a cefalosporina | Nunca sozinha; dosar nível sérico. |
+| [Aciclovir](#farmaco-aciclovir) | {peso:10:mg:0} EV 8/8 h, em 1 h — sem máx. definido na fonte | Encefalite herpética no diferencial | Ajustar à função renal. |
 
 - **Anafilaxia a betalactâmico:** [cloranfenicol](#farmaco-cloranfenicol); com risco de Listeria, somar sulfametoxazol-trimetoprima (NICE). Chamar a infectologia.
 - Alergia não grave: pode usar a ceftriaxona.

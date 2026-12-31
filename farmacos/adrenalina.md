@@ -20,7 +20,7 @@ atualizado: 2026-12-30
 > [!dose] 0,5 mg IM na coxa · repetir após 5 min se não melhorar (RCUK)
 - **Adulto e > 12 anos:** 0,5 mL da ampola de 1 mg/mL, sem diluir; 0,3 mg se criança pequena ou pré-púbere (RCUK).
 - Sem resposta após 2 doses IM: anafilaxia refratária, adrenalina EV em infusão (RCUK).
-- **Infusão:** 1 mg (1 mL de 1 mg/mL) em 100 mL de SF 0,9% (10 mcg/mL), em bomba e via própria; começar com {peso:0.5-1:mL/h:0} (0,5–1 mL/kg/h, adulto e criança) e titular; pode ser em veia periférica, com ECG, oximetria e PA a cada 5 min (RCUK).
+- **Infusão:** 1 mg (1 mL de 1 mg/mL) em 100 mL de SF 0,9% (10 mcg/mL), em bomba e via própria; começar com {peso:0.5-1:mL/h:0} (0,5–1 mL/kg/h, adulto e criança) e titular; pode ser em veia periférica, com ECG, oximetria e PA a cada 5 min (RCUK); sem máx. definido; titular pela resposta.
 - **Bolus EV não é recomendado fora da PCR**; só quem tem prática com vasopressor, enquanto prepara a infusão (RCUK).
 - Bulas: 0,3–0,5 mg; uma das brasileiras espaça 15–20 min (bula BR; bula EUA).
 - Ao repetir, vigiar a gravidade da reação e o efeito cardíaco (bula EUA).
@@ -41,7 +41,7 @@ atualizado: 2026-12-30
 
 ### Choque séptico com hipotensão (adulto)
 
-> [!dose] {peso:0.05-2:mcg/min:1} EV em infusão, pela PAM (bula EUA)
+> [!dose] {peso:0.05-2:mcg/min:1} EV em infusão, pela PAM (bula EUA) — sem máx. definido; titular pela resposta
 
 - Ajustar a cada 10–15 min, em passos de 0,05–0,2 mcg/kg/min (bula EUA).
 - Desmame: reduzir aos poucos, por exemplo a cada 10 min, vendo se o paciente tolera (bula EUA).

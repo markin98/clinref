@@ -1941,3 +1941,11 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | rcuk-ped-alg-2025 | Resuscitation Council UK — Paediatric emergency algorithms and resources (tabela de fármacos, tubos e algoritmos), versão 5 | jan/2026 | vigente | https://www.resus.org.uk/sites/default/files/2026-01/RCUK%20Paediatric%20emergency%20algorithms%20and%20resources%20Jan%2026%20V5.pdf |
 | rcuk-pls-2025 | Resuscitation Council UK — 2025 Paediatric Life Support Guidelines, básico e avançado (baseada na ERC 2025, Resuscitation 2025;215:110767) | 2025 | vigente | https://www.resus.org.uk/print/pdf/node/36439 |
 | sbp-amamentacao-2017 | SBP, Departamento de Aleitamento Materno — Uso de medicamentos e outras substâncias pela mulher durante a amamentação, Documento Científico nº 4 | 2017 | vigente | https://www.sbp.com.br/fileadmin/user_upload/Aleitamento_-__Uso_Medicam_durante_Amament.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| fda-lidocaina-anestesica | Lidocaine hydrochloride injection — prescribing information, Dosage and Administration (Pfizer) | consultada em 2026-12 | vigente | https://www.pfizermedical.com/lidocaine/dosage-admin |
+| fda-lidocaina-epinefrina | Lidocaine hydrochloride and epinephrine injection — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3490a23-14c4-43f7-b066-96a4c4298fde |
+| msd-crupe | Manual MSD (profissional) — Crupe (dose máxima de dexametasona) | consultada em 2026-12 | vigente | https://www.msdmanuals.com/pt/profissional/pediatria/dist%C3%BArbios-respirat%C3%B3rios-em-crian%C3%A7as-pequenas/crupe |

@@ -38,9 +38,9 @@ Use diante de suspeita de PIC elevada ou de herniação (TCE, hemorragia, AVC ex
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [NaCl 3%](#farmaco-cloreto-sodio-hipertonico) | {peso:2.5-5:mL:0} EV em 5–20 min | Bolus guiado por sinais ou PIC | Acompanhar Na e cloro; de preferência em veia central |
+| [NaCl 3%](#farmaco-cloreto-sodio-hipertonico) | {peso:2.5-5:mL:0} EV em 5–20 min — sem máx. definido na fonte | Bolus guiado por sinais ou PIC | Acompanhar Na e cloro; de preferência em veia central |
 | [NaCl 20%](#farmaco-cloreto-sodio-hipertonico) | 35 mL EV em 10–20 min (mesmo sódio de 30 mL a 23,4%) | Herniação ou PIC refratária | **Veia central**; Na > 160 não traz ganho |
-| Manitol 20% | {peso:1.25-5:mL:0} ({peso:0.25-1:g:0}) EV em bolus, até de 6/6 h; a bula usa 0,25 g/kg em 30 min | Alternativa ou quando não dá para usar salina | **Contraindicado em anúria, hipovolemia grave, edema pulmonar e, pela bula, sangramento intracraniano ativo**; acompanhar volume e eletrólitos; osmolaridade < 320 e gap osmolar < 20 |
+| Manitol 20% | {peso:1.25-5:mL:0} ({peso:0.25-1:g:0}) EV em bolus, até de 6/6 h; a bula usa 0,25 g/kg em 30 min — sem máx. definido na fonte | Alternativa ou quando não dá para usar salina | **Contraindicado em anúria, hipovolemia grave, edema pulmonar e, pela bula, sangramento intracraniano ativo**; acompanhar volume e eletrólitos; osmolaridade < 320 e gap osmolar < 20 |
 
 | Causa | Qual preferir (NCS) |
 |---|---|

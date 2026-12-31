@@ -97,7 +97,7 @@ Um destes:
 |---|---|---|---|
 | **[Dipirona](#farmaco-dipirona)** | Adulto: até 1 g, até 4×/dia. Criança: {peso:8-16:mg:0:1000} por dose, até 4×/dia | Dor | Agranulocitose; ver ficha |
 | [Paracetamol](#farmaco-paracetamol) | Adulto: 0,5–1 g a cada 6–8 h; máx. 4 g/dia. Criança: {peso:15:mg:0:480} a cada 6 h | Dor | Cuidado no fígado |
-| [Ibuprofeno](#farmaco-ibuprofeno) | Adulto: 400–600 mg VO 6–8 h; máx. 2,4 g/dia. Criança: {peso:20-30:mg:0}/dia, 6–8 h | Dor com inflamação (entorse, contusão) | Menor tempo; evitar no rim, úlcera, anticoagulante |
+| [Ibuprofeno](#farmaco-ibuprofeno) | Adulto: 400–600 mg VO 6–8 h; máx. 2,4 g/dia. Criança: {peso:20-30:mg:0:2400}/dia, 6–8 h | Dor com inflamação (entorse, contusão) | Menor tempo; evitar no rim, úlcera, anticoagulante |
 
 Dor intensa: [analgésicos e AINE](#tema-analgesicos-aine).
 

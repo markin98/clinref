@@ -22,13 +22,13 @@ atualizado: 2026-12-30
 
 ### Mania: liberação prolongada
 
-> [!dose] {peso:25:mg:0} 1×/dia → nível 85–125 µg/mL (bula)
+> [!dose] {peso:25:mg:0} 1×/dia → nível 85–125 µg/mL (bula) — sem máx. definido na fonte
 
 - 25 mg/kg 1×/dia, subir o mais rápido possível; máximo 60 mg/kg/dia (bula).
 
 ### Epilepsia
 
-> [!dose] {peso:10-15:mg:0}/dia → ↑ por semana · máx. 60 mg/kg (bula)
+> [!dose] {peso:10-15:mg:0}/dia → ↑ por semana · máx. 60 mg/kg (bula) — sem máx. definido na fonte
 
 - Aumentos de 5–10 mg/kg/semana; nível usual 50–100 µg/mL (bula).
 - Ausência: começar com 15 mg/kg/dia (bula).

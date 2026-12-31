@@ -52,10 +52,10 @@ Use diante de febre aguda com mialgia, artralgia ou exantema em área com *Aedes
 | A e B, criança < 13 anos, até 10 kg | 130 mL/kg/dia |
 | Criança > 10 a 20 kg | 100 mL/kg/dia |
 | Criança > 20 kg | 80 mL/kg/dia |
-| **C** | **SF 0,9% {peso:10:mL:0} na 1ª hora** e a mesma dose na 2ª; hematócrito em 2 h. Repetir a fase até 3 vezes |
-| C, melhorou | Manutenção: {peso:25:mL:0} em 6 h; depois {peso:25:mL:0} em 8 h (SF) |
+| **C** | **SF 0,9% {peso:10:mL:0} na 1ª hora** e a mesma dose na 2ª; hematócrito em 2 h. Repetir a fase até 3 vezes — sem máx. definido; titular pela resposta |
+| C, melhorou | Manutenção: {peso:25:mL:0} em 6 h; depois {peso:25:mL:0} em 8 h (SF) — sem máx. definido; titular pela resposta |
 | C, não melhorou | Conduzir como D |
-| **D** | **SF 0,9% {peso:20:mL:0} em até 20 min**; repetir até 3 vezes. Melhorou: voltar à expansão do C |
+| **D** | **SF 0,9% {peso:20:mL:0} em até 20 min**; repetir até 3 vezes. Melhorou: voltar à expansão do C — sem máx. definido; titular pela resposta |
 
 - **Grupo A:** hidratar até 24–48 h sem febre; rever no dia em que a febre ceder (ou no 5º dia).
 - **Grupo B:** hemograma obrigatório. Hematócrito normal: casa, com reavaliação e hemograma diários até 48 h sem febre. Hemoconcentração ou alarme: grupo C.

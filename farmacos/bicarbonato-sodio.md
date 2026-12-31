@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### Acidose metabólica menos urgente — adulto
 
-> [!dose] {peso:2-5:mEq:0} EV em 4–8 h, em etapas (bula BR)
+> [!dose] {peso:2-5:mEq:0:190} EV em 4–8 h, em etapas (bula BR) — máx. 190 mEq/dia (16 g), 95 mEq acima de 60 anos (bula BR)
 
 - Diluído em outro soro; o passo seguinte depende da resposta e da gasometria (bula BR).
 - **Não corrigir tudo no 1º dia:** CO₂ total ≈ 20 mEq/L ao fim de 24 h costuma dar pH normal; normalizar antes leva a alcalose (bula EUA).

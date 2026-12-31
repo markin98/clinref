@@ -21,7 +21,7 @@ atualizado: 2026-12-30
 
 ### Hipotireoidismo primário — adulto sadio não idoso
 
-> [!dose] {peso:1.6:mcg:0} (1,6 mcg/kg) VO 1×/dia (bula FDA)
+> [!dose] {peso:1.6:mcg:0:200} (1,6 mcg/kg) VO 1×/dia (bula FDA)
 
 - Iniciar já na dose plena se o hipotireoidismo é recente (bula FDA).
 - Ajustar 12,5–25 mcg a cada 4–6 semanas até clínica e TSH normais; raramente passa de 200 mcg/dia (bula FDA).

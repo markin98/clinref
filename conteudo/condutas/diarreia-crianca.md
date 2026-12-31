@@ -31,7 +31,7 @@ Perguntar sempre: há quantos dias e se há sangue.
 | Situação | O que fazer |
 |---|---|
 | Sem desidratação (A) | SRO após cada evacuação (até 1 ano 50–100 mL; 1 ano ou mais 100–200 mL), manter peito e comida |
-| Desidratação (B) | [SRO](#farmaco-sais-reidratacao) na unidade em 4 h, cerca de {peso:75:mL:0}; reavaliar |
+| Desidratação (B) | [SRO](#farmaco-sais-reidratacao) na unidade em 4 h, cerca de {peso:75:mL:0}; reavaliar — sem máx. definido; titular pela resposta |
 | Grave (C) | Expansão EV pela tabela de [Diarreia aguda](#tema-diarreia); com outra condição grave, encaminhar dando goles de SRO |
 
 - Vomitou: esperar 10 min e recomeçar mais devagar; [ondansetrona](#farmaco-ondansetrona) se persistir (dose oral na conduta de diarreia).

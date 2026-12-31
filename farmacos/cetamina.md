@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### Indução da intubação (sequência rápida)
 
-> [!dose] Cetamina racêmica: {peso:1-2:mg:0} EV em 60 s (DAS UTI)
+> [!dose] Cetamina racêmica: {peso:1-2:mg:0} EV em 60 s (DAS UTI) — sem máx. definido na fonte
 
 - **Com escetamina (Ketamin), essa dose não é equivalente:** ela é 2 vezes mais potente que a racêmica. A bula brasileira dá 1–4,5 mg/kg para induzir anestesia (média 2 mg/kg) e não traz dose própria para intubação de emergência (bula BR).
 

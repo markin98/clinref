@@ -42,7 +42,7 @@ atualizado: 2026-12-30
 
 ### Extração dentária na hemofilia
 
-> [!dose] {peso:10:mg:0} EV antes · depois 3–4×/dia por 2–8 dias (bula)
+> [!dose] {peso:10:mg:0:1000} EV antes · depois 3–4×/dia por 2–8 dias (bula) — máx. 1 g por dose, a dose do adulto
 
 - A primeira logo antes da extração; as seguintes, na mesma dose, EV (bula).
 

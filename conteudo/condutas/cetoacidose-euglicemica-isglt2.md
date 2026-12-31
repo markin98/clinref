@@ -27,7 +27,7 @@ Use diante de usuário de iSGLT2 ([dapagliflozina](#farmaco-dapagliflozina), [em
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Insulina regular](#farmaco-insulina-regular) | **0,1 U/kg/h** ({peso:0.1:U/h:1}) EV | Todos, com K liberado | Glicemia < 250: **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}) (ADA 2024) |
+| [Insulina regular](#farmaco-insulina-regular) | **0,1 U/kg/h** ({peso:0.1:U/h:1}) EV | Todos, com K liberado | Glicemia < 250: **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}) (ADA 2024) — sem máx. definido; titular pela resposta |
 | [Glicose](#farmaco-glicose-50) SG 5% com NaCl 0,45% | 150–250 mL/h | Já no início se glicemia < 250 | Evitar no começo se hipocalemia grave (SBD) |
 
 - **Suspender o iSGLT2.** Volume com SF 0,9% 15–20 mL/kg na primeira hora (SBD).

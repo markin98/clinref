@@ -15,7 +15,7 @@ atualizado: 2026-12-30
 
 ### Diabetes tipo 2: iniciar insulina basal
 
-> [!dose] {peso:0.2:U:0} ou até 10 U 1×/dia (bula)
+> [!dose] {peso:0.2:U:0} ou até 10 U 1×/dia (bula) — sem máx. definido; titular pela resposta
 
 - No SUS, iniciar e titular como a NPH: 0,1–0,2 U/kg, 2 U a cada 3 dias pela glicemia de jejum; em geral sem segunda dose (PCDT).
 - Prioridade no SUS: idoso, IMC < 30, disfunção renal ou hepática, grande variabilidade, hipoglicemia noturna ou grave com NPH (PCDT).

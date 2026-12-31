@@ -18,7 +18,7 @@ Use diante de TSH alterado ou nódulo na tireoide. Urgência: [crise tireotóxic
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **[Levotiroxina](#farmaco-levotiroxina)** | Adulto sadio não idoso: {peso:1.6:mcg:0}/dia. Idoso ou cardiopata: 12,5–25 mcg/dia e subir a cada 6–8 semanas | TSH alto com T4 livre baixo | Jejum; conferir TSH 6–8 semanas após cada ajuste |
+| **[Levotiroxina](#farmaco-levotiroxina)** | Adulto sadio não idoso: {peso:1.6:mcg:0:200}/dia. Idoso ou cardiopata: 12,5–25 mcg/dia e subir a cada 6–8 semanas | TSH alto com T4 livre baixo | Jejum; conferir TSH 6–8 semanas após cada ajuste |
 
 ### 2. Hipotireoidismo subclínico
 

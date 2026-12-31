@@ -42,7 +42,7 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 
 > [!resumo] prova de volume e reavaliar
 
-- **Prova de volume:** cristaloide, no mínimo {peso:4:mL:0} (cerca de 250 mL), e **reavaliar em seguida** (TEC, moteamento, PA, débito, lactato).
+- **Prova de volume:** cristaloide, no mínimo {peso:4:mL:0} (cerca de 250 mL), e **reavaliar em seguida** (TEC, moteamento, PA, débito, lactato); sem máx. definido; titular pela resposta.
 - Antes de repetir, testar se responde a volume (manobras dinâmicas; PVC isolada não serve).
 - **Elevação passiva das pernas:** partir do semissentado, deitar o tronco e elevar as pernas; **débito ou VTI sobe ≥ 10%** = responde. Medir o débito, não só a PA; voltar à posição inicial e confirmar o retorno.
 - **Variação de pressão de pulso ≥ 12–13%:** só em ventilação mecânica sem esforço, volume corrente ≥ 8 mL/kg e ritmo regular; falha na SDRA e na falência de VD.
@@ -55,10 +55,10 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Noradrenalina](#farmaco-noradrenalina) | Iniciar {peso:0.05-0.15:mcg/min:1} (base); subir em passos de {peso:0.05-0.1:mcg/min:1} | **1ª linha** | Pode começar em veia periférica |
+| [Noradrenalina](#farmaco-noradrenalina) | Iniciar {peso:0.05-0.15:mcg/min:1} (base); subir em passos de {peso:0.05-0.1:mcg/min:1} — sem máx. definido; titular pela resposta | **1ª linha** | Pode começar em veia periférica |
 | Vasopressina | 0,01 U/min; subir 0,005 U/min a cada 10–15 min; até 0,07 U/min | Séptico com noradrenalina subindo (na prática, perto de {peso:0.25-0.5:mcg/min:0}) | Associada à noradrenalina |
-| [Adrenalina](#farmaco-adrenalina) | {peso:0.05-2:mcg/min:1} | PAM baixa apesar de noradrenalina + vasopressina | Arritmia e isquemia |
-| [Dobutamina](#farmaco-dobutamina) | {peso:2.5-10:mcg/min:0} (até 20 se preciso; bula BR) | Disfunção cardíaca e hipoperfusão apesar de volume e PA corrigidos | Somar à noradrenalina (ou usar só adrenalina) |
+| [Adrenalina](#farmaco-adrenalina) | {peso:0.05-2:mcg/min:1} — sem máx. definido; titular pela resposta | PAM baixa apesar de noradrenalina + vasopressina | Arritmia e isquemia |
+| [Dobutamina](#farmaco-dobutamina) | {peso:2.5-10:mcg/min:0} (até 20 se preciso; bula BR) — sem máx. definido; titular pela resposta | Disfunção cardíaca e hipoperfusão apesar de volume e PA corrigidos | Somar à noradrenalina (ou usar só adrenalina) |
 
 - **Dopamina não:** mais arritmia que noradrenalina, e, no subgrupo cardiogênico, mais morte. Levosimendana não no séptico.
 - **Anafilaxia: adrenalina IM primeiro** ([conduta](#tema-anafilaxia-alergia)). Bradicardia como causa: [arritmias](#tema-arritmias-ecg).
@@ -73,7 +73,7 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 | Rastreio | [NEWS2](#ferramenta-news2), MEWS ou [SIRS](#ferramenta-sirs); **não** usar [qSOFA](#ferramenta-qsofa) sozinho |
 | Antimicrobiano | **Imediato, em até 1 h**; hemoculturas antes, sem atrasar a droga |
 | Foco | Procurar o que exige drenagem, cirurgia ou retirada de dispositivo, de preferência em até 6 h |
-| Volume inicial | Sugerido pelo menos {peso:30:mL:0} de cristaloide (IMC > 30: peso ajustado ou ideal), reavaliando sempre |
+| Volume inicial | Sugerido pelo menos {peso:30:mL:0} de cristaloide (IMC > 30: peso ajustado ou ideal), reavaliando sempre — sem máx. definido; titular pela resposta |
 | Fluido | **Balanceado** (Ringer lactato, Plasma-Lyte). **TCE: SF 0,9%** |
 | Alvo | **PAM 65 mmHg**; a partir de 65 anos, 60–65 mmHg de início |
 | Perfusão | Lactato seriado e TEC |

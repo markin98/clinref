@@ -40,7 +40,7 @@ Use na criança sem sinais de vida, ou com FC < 60 e má perfusão apesar de oxi
 |---|---|---|---|
 | [Adrenalina](#farmaco-adrenalina) 1:10.000 | {peso:10:mcg:0:1000} = {peso:0.1:mL:1:10} | Após o 3º choque; repetir a cada 3–5 min | 1 mL da ampola de 1 mg/mL + 9 mL de SF. Flush |
 | [Amiodarona](#farmaco-amiodarona) | 1ª: {peso:5:mg:0:300} · 2ª: {peso:5:mg:0:150} | Após o 3º e o 5º choque | Bolus com flush |
-| Lidocaína | {peso:1:mg:0} | Alternativa à amiodarona | |
+| Lidocaína | {peso:1:mg:0:100} — máx. 100 mg (dose do adulto, RCUK) | Alternativa à amiodarona | |
 
 ### 3. Ritmo não chocável — AESP, assistolia, FC < 60
 
@@ -88,8 +88,8 @@ Hipóxia, hipovolemia, hipo/hipercalemia e outros distúrbios (cálcio, magnési
 
 | Situação | O que fazer |
 |---|---|
-| Hipovolemia | Cristaloide isotônico {peso:10:mL:0} e reavaliar |
-| Hipoglicemia | Glicose 10% {peso:2:mL:0} (0,2 g/kg); recém-nascido 2,5 mL/kg; glicemia em 5–10 min |
+| Hipovolemia | Cristaloide isotônico {peso:10:mL:0} e reavaliar — sem máx. definido; titular pela resposta |
+| Hipoglicemia | Glicose 10% {peso:2:mL:0:250} (0,2 g/kg); recém-nascido 2,5 mL/kg; glicemia em 5–10 min — máx. 250 mL (25 g) |
 | Torsades de pointes | [Sulfato de magnésio](#farmaco-sulfato-magnesio) {peso:50:mg:0:2000} |
 | PCR por hipercalemia grave | Insulina rápida 0,1 UI/kg (máx. 10 UI) + glicose 10% {peso:5:mL:0:250} em bolus. **Não dar cálcio** |
 | Arritmia instável por hipercalemia, com pulso | Gluconato de cálcio 10% {peso:0.5:mL:1:30} em 5–10 min |

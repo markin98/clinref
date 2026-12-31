@@ -41,7 +41,7 @@ Use diante de alteração aguda de comportamento, movimento ou consciência em q
 |---|---|---|---|
 | [Lorazepam](#farmaco-lorazepam) | Como na catatonia (passo 4) | Toda gravidade | Resposta pode ser passageira |
 | [Bromocriptina](#farmaco-bromocriptina) | 2,5 mg 3 vezes ao dia, subindo 2,5–7,5 mg/dia; máx. 45 mg/dia | Moderada e grave | Náusea, piora do estado mental; evidência de séries de casos |
-| Dantrolene | EV {peso:1-10:mg:0} (a fonte não detalha o fracionamento) | Hipertermia extrema com rigidez intensa | **Não associar EV a verapamil ou diltiazem**; evidência de séries de casos |
+| Dantrolene | EV {peso:1-10:mg:0} (a fonte não detalha o fracionamento) — sem máx. definido na fonte | Hipertermia extrema com rigidez intensa | **Não associar EV a verapamil ou diltiazem**; evidência de séries de casos |
 
 - Sem resposta em 2–3 dias: eletroconvulsoterapia.
 - **Antipsicótico só 2 semanas ou mais depois de resolver**, em dose baixa, de 2ª geração, subindo devagar.

@@ -103,7 +103,7 @@ Cobrir só com fator de risco.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Vancomicina](#farmaco-vancomicina)** | {peso:15:mg:0} EV 12/12 h | MRSA | Ajustar por nível sérico |
+| **[Vancomicina](#farmaco-vancomicina)** | {peso:15:mg:0:2250} EV 12/12 h — máx. 4,5 g/dia | MRSA | Ajustar por nível sérico |
 | **Linezolida** | 600 mg EV ou VO 12/12 h | MRSA | — |
 | **Piperacilina + tazobactam** | 4,5 g EV 6/6 h | *Pseudomonas*: entra no lugar do betalactâmico | Manter cobertura de atípicos |
 | **Cefepime** | 2 g EV 8/8 h | Idem | Idem |

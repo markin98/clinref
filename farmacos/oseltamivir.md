@@ -28,7 +28,7 @@ atualizado: 2026-12-30
 
 ### Tratamento — menor de 1 ano
 
-> [!dose] 0–8 meses: {peso:3:mg:0} · 9–11 meses: {peso:3.5:mg:0} VO 12/12 h por 5 dias (MS)
+> [!dose] 0–8 meses: {peso:3:mg:0:30} · 9–11 meses: {peso:3.5:mg:0:30} VO 12/12 h por 5 dias (MS) — máx. 30 mg por dose (a dose da criança até 15 kg)
 
 - **A bula brasileira não libera abaixo de 1 ano:** segurança e eficácia não estabelecidas (bula BR).
 - A bula americana usa 3 mg/kg até antes de 1 ano, a partir de 2 semanas (bula EUA); o Ministério da Saúde sobe para 3,5 mg/kg dos 9 aos 11 meses (MS).

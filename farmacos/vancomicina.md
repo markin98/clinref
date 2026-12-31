@@ -20,7 +20,7 @@ atualizado: 2026-12-30
 
 ### Manutenção — adulto
 
-> [!dose] {peso:15-20:mg:0} EV a cada 8–12 h (ASHP/IDSA 2020)
+> [!dose] {peso:15-20:mg:0:2250} EV a cada 8–12 h (ASHP/IDSA 2020) — máx. 4,5 g/dia
 
 - Peso real; supõe função renal normal e CIM 1 (ASHP/IDSA 2020).
 - A bula brasileira traz dose fixa, 500 mg 6/6 h ou 1 g 12/12 h (bula BR), que o guia de 2020 substitui por peso e nível.

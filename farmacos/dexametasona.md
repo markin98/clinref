@@ -19,7 +19,7 @@ Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de ba
 
 > [!dose] 0,15–0,6 mg/kg, dose única, VO, IM ou EV (SBP)
 
-- Leve {peso:0.15-0.3:mg:1}; moderado {peso:0.3-0.6:mg:1}; grave {peso:0.6:mg:1} IM (SBP 2017).
+- Leve {peso:0.15-0.3:mg:1:10}; moderado {peso:0.3-0.6:mg:1:10}; grave {peso:0.6:mg:1:10} IM (SBP 2017); máx. 10 mg por dose (msd-crupe).
 - Conduta: [Bronquiolite e crupe](#tema-bronquiolite-crupe).
 
 ### Meningite bacteriana — acima de 3 meses
@@ -174,4 +174,4 @@ Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de ba
 
 - Meia-vida no soro de cerca de 4 h; efeito biológico de cerca de 36 h (bula ES/EUA).
 
-**Fontes:** aemps-dexametasona, fda-dexametasona, nice-meningite, rename-2024, liu-corticoides-2013, ese-es-gc-2024, hypofarma-dexametasona, bula-maxidex, pcdt-dermatite-atopica-2025, sbp-crupe-2017
+**Fontes:** aemps-dexametasona, fda-dexametasona, nice-meningite, rename-2024, liu-corticoides-2013, ese-es-gc-2024, hypofarma-dexametasona, bula-maxidex, pcdt-dermatite-atopica-2025, sbp-crupe-2017, msd-crupe

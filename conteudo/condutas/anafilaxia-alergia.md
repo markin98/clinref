@@ -53,7 +53,7 @@ Início súbito e piora rápida com **qualquer** problema abaixo (pele ou mucosa
 
 | Fármaco | Dose | Quando |
 |---|---|---|
-| [Adrenalina](#farmaco-adrenalina) EV em infusão | **1 mg em 100 mL de SF 0,9%** (10 mcg/mL), bomba e via própria: {peso:0.5-1:mL/h:0} (0,5–1 mL/kg/h) e titular | Sem resposta a 2 doses IM; com monitor |
+| [Adrenalina](#farmaco-adrenalina) EV em infusão | **1 mg em 100 mL de SF 0,9%** (10 mcg/mL), bomba e via própria: {peso:0.5-1:mL/h:0} (0,5–1 mL/kg/h) e titular — sem máx. definido; titular pela resposta | Sem resposta a 2 doses IM; com monitor |
 | Adrenalina nebulizada | 5 mL de 1 mg/mL | Estridor por edema de laringe, **somando** à IM ou EV, nunca no lugar |
 | Glucagon EV | 1 mg, repetir ou infundir 1–2 mg/h (adulto) | Usuário de betabloqueador sem resposta à adrenalina e ao volume; vigiar glicemia, potássio e vômito |
 

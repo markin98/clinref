@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### Crise hipertensiva (adulto e criança)
 
-> [!dose] {peso:0.25-10:mcg/min:0} (0,25–10 mcg/kg/min) (SBC 2025)
+> [!dose] {peso:0.25-10:mcg/min:0} (0,25–10 mcg/kg/min) (SBC 2025) — sem máx. definido; titular pela resposta
 - Bula brasileira: inicial 0,3–1 mcg/kg/min, média 3, **máximo 8 no adulto** e 10 na criança (bula BR).
 - Aumentar devagar, com controle contínuo da PA; o idoso precisa de menos (bula BR).
 - **Retirar em 10–30 min**, sem parar de repente (rebote) (bula BR).

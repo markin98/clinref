@@ -79,8 +79,8 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 |---|---|---|---|
 | **[Tenecteplase](#farmaco-tenecteplase)** — preferir | Bolus único em 5 s: < 60 kg 30 mg · 60–69 kg 35 mg · 70–79 kg 40 mg · 80–89 kg 45 mg · ≥ 90 kg 50 mg. **≥ 75 anos: metade** | Bolus único, mais simples | Metade da dose não está na bula (vem do estudo STREAM); a diretriz australiana já reduz a partir de 70 anos |
 | **[Alteplase](#farmaco-alteplase)**, acelerada | 15 mg em bolus + {peso:0.75:mg:1:50} em 30 min + {peso:0.5:mg:1:35} em 60 min | Sem tenecteplase | Máximo 100 mg; com heparina e AAS |
-| **[Enoxaparina](#farmaco-enoxaparina)** — < 75 anos | **30 mg EV** + {peso:1:mg:0} SC; depois {peso:1:mg:0} SC 12/12 h | Anticoagulante junto com o trombolítico | 2 primeiras doses SC: máx. 100 mg. ClCr < 30: SC 1×/dia |
-| **Enoxaparina** — ≥ 75 anos | **Sem bolus;** {peso:0.75:mg:0} SC 12/12 h | Idem | 2 primeiras doses: máx. 75 mg. ClCr < 30: {peso:1:mg:0} SC 1×/dia |
+| **[Enoxaparina](#farmaco-enoxaparina)** — < 75 anos | **30 mg EV** + {peso:1:mg:0:100} SC; depois {peso:1:mg:0} SC 12/12 h | Anticoagulante junto com o trombolítico | 2 primeiras doses SC: máx. 100 mg. ClCr < 30: SC 1×/dia |
+| **Enoxaparina** — ≥ 75 anos | **Sem bolus;** {peso:0.75:mg:0:75} SC nas 2 primeiras doses; depois {peso:0.75:mg:0} SC 12/12 h (sem máx. definido) | Idem | 2 primeiras doses: máx. 75 mg. ClCr < 30: {peso:1:mg:0} SC 1×/dia |
 | **[Heparina não fracionada](#farmaco-heparina)** | {peso:60:UI:0:4000} EV, depois {peso:12:UI/h:0:1000} | Alternativa à enoxaparina | TTPa 1,5–2 vezes o controle |
 | **[Clopidogrel](#farmaco-clopidogrel)** | **< 75 anos: 300 mg**, depois 75 mg/dia. **≥ 75 anos: 75 mg, sem ataque** | Segundo antiagregante do trombolisado | Não usar ticagrelor nem prasugrel no lugar |
 
@@ -96,7 +96,7 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 | **Prasugrel** | 60 mg, depois 10 mg/dia (**5 mg se ≥ 75 anos ou < 60 kg**) | Preferido do NICE na ICP primária, sem anticoagulante oral | **Contraindicado com AVC ou AIT prévio.** ≥ 75 anos: em geral evitar |
 | **Ticagrelor** | 180 mg, depois 90 mg 12/12 h | Alternativa, inclusive no idoso | Contraindicado com hemorragia intracraniana prévia; AAS de manutenção até 100 mg (a bula brasileira aceita 75–150); dispneia é efeito comum |
 | **[Clopidogrel](#farmaco-clopidogrel)** | 300 mg (600 mg se baixo risco de sangramento), depois 75 mg/dia | Anticoagulante oral, ou sem os outros dois | Menos potente |
-| **[Heparina não fracionada](#farmaco-heparina)** | {peso:70-100:UI:0} EV na sala | Todos na ICP | Menos se usar inibidor de GP IIb/IIIa (não é rotina) |
+| **[Heparina não fracionada](#farmaco-heparina)** | {peso:70-100:UI:0} EV na sala — sem máx. definido na fonte | Todos na ICP | Menos se usar inibidor de GP IIb/IIIa (não é rotina) |
 
 ### 7. Depois da trombólise
 
@@ -130,7 +130,7 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Enoxaparina](#farmaco-enoxaparina)** | {peso:1:mg:0} SC 12/12 h. **> 75 anos: {peso:0.75:mg:0}** (diretriz SBC; a bula não reduz) | 1ª escolha sem cateterismo imediato | ClCr 15–30: 1×/dia; < 15: não usar. Não trocar para heparina não fracionada no meio |
+| **[Enoxaparina](#farmaco-enoxaparina)** | {peso:1:mg:0} SC 12/12 h. **> 75 anos: {peso:0.75:mg:0}** (diretriz SBC; a bula não reduz) — sem máx. definido na fonte | 1ª escolha sem cateterismo imediato | ClCr 15–30: 1×/dia; < 15: não usar. Não trocar para heparina não fracionada no meio |
 | **Fondaparinux** | 2,5 mg SC 1×/dia | Alternativa, sobretudo com sangramento alto | Não usar com ClCr < 20. **Na ICP, somar heparina não fracionada** (trombose de cateter) |
 | **[Heparina não fracionada](#farmaco-heparina)** | {peso:60-70:UI:0:5000} EV, depois {peso:12-15:UI/h:0:1000} | Cateterismo imediato, ClCr < 15, peso > 150 kg | TTPa 1,5–2,5 vezes o controle |
 | **Ticagrelor** | 180 mg, depois 90 mg 12/12 h | Com estratégia invasiva ou conservadora | Contraindicado com hemorragia intracraniana prévia |

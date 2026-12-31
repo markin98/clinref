@@ -25,7 +25,7 @@ atualizado: 2026-12-30
 
 ### Falta congênita, com sangramento
 
-> [!dose] Nível desconhecido: {peso:70:mg:0} EV (bula)
+> [!dose] Nível desconhecido: {peso:70:mg:0} EV (bula) — sem máx. definido na fonte
 
 - Alvo: **100 mg/dL** no sangramento menor e **150 mg/dL** no maior (bula).
 - **Nível conhecido:** dose (mg/kg) = (alvo − nível medido, em mg/dL) ÷ 1,8 no adulto e adolescente; ÷ 1,4 na criança < 12 anos — cada mg/kg sobe ~1,8 mg/dL no adulto (bula).
