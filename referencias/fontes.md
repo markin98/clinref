@@ -1964,3 +1964,19 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | pcdt-tea-agressivo-2022 | Ministério da Saúde — PCDT do comportamento agressivo no transtorno do espectro do autismo (Portaria Conjunta nº 7/2022) | 2022 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/20220419_portal-portaria_conjunta_7_comportamento_agressivo_tea.pdf |
 | tpb-aps-2022 | Demystifying borderline personality disorder in primary care, Frontiers in Medicine (revisão) | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9668888 |
 | vadod-tept-2023 | VA/DoD — Management of PTSD and acute stress disorder, sinopse, Ann Intern Med (resumo) | 2024 | vigente | https://doi.org/10.7326/M23-2757 |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| colangite-sperna-2022 | Sperna Weiland CJ et al. — Performance of diagnostic tools for acute cholangitis in patients with suspected biliary obstruction, J Hepatobiliary Pancreat Sci 2022;29:479 | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9306734/ |
+| msd-lesoes-eletricas-2024 | Manual MSD (profissional) — Lesões por choque elétrico (Runde DP) | 2024 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/les%C3%B5es-por-choque-el%C3%A9trico-e-raios/les%C3%B5es-por-choque-el%C3%A9trico |
+| msd-priapismo-2024 | Manual MSD (profissional) — Priapismo (Maddukuri G) | 2024 | vigente | https://www.msdmanuals.com/pt/profissional/dist%C3%BArbios-geniturin%C3%A1rios/sintomas-de-doen%C3%A7as-genitourin%C3%A1rias/priapismo |
+| msd-torcao-testicular-2025 | Manual MSD (profissional) — Torção testicular (Shenot PJ) | 2025 | vigente | https://www.msdmanuals.com/pt/profissional/dist%C3%BArbios-geniturin%C3%A1rios/doen%C3%A7as-penianas-e-escrotais/tor%C3%A7%C3%A3o-testicular |
+| sbp-ovace-2025 | SBP, Curso de Suporte Básico de Vida — Obstrução de vias aéreas por corpo estranho e engasgo por líquidos: o que fazer?, Guia Prático de Atualização nº 222 | 2025 | vigente | https://www.sbp.com.br/fileadmin/user_upload/24912c-GPA_-_Obstrucao_ViasAereas_CorpoEstranho_e_EngasgoLiquidos.pdf |
+| sobrasa-manual-2023 | Szpilman D — Manual resumido de Emergências Aquáticas (Sociedade Brasileira de Salvamento Aquático) | 2023 | vigente | https://www.sobrasa.org/new_sobrasa/arquivos/baixar/Manual_de_emergencias_aquaticas.pdf |
+| wses-anorretal-2021 | Tarasconi A et al. — Anorectal emergencies: WSES-AAST guidelines, World J Emerg Surg 2021;16:48 | 2021 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8447593/ |
+| wses-hernia-2017 | Birindelli A et al. — 2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias, World J Emerg Surg 2017;12:37 | 2017 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC5545868/ |
+| wses-isquemia-mesenterica-2022 | Bala M et al. — Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery, World J Emerg Surg 2022;17:54 | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/ |
+| wses-obstrucao-2018 | ten Broek RPG et al. — Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (WSES), World J Emerg Surg 2018;13:24 | 2018 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6006983/ |
+| wses-ulcera-2020 | Tarasconi A et al. — Perforated and bleeding peptic ulcer: WSES guidelines, World J Emerg Surg 2020;15:3 | 2020 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6947898/ |
