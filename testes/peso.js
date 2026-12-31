@@ -29,7 +29,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     const doses = () => page.locator('.wv').allTextContents();
     const status = () => page.locator('#ps').textContent();
     const chip = () => page.evaluate(() => { const c = document.getElementById('pchip'); return c && !c.hidden ? c.textContent : null; });
-    const digitar = async v => { await page.fill('#pi', v); await page.waitForTimeout(500); };
+    const digitar = async v => { if (await page.locator('#pw').isHidden()) await page.click('.peso-btn'); await page.fill('#pi', v); await page.waitForTimeout(500); };
 
     await page.goto(BASE + '/app/#tema-peso-teste');
     let d = await doses();

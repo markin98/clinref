@@ -50,13 +50,13 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     // ficha completa com {peso}: campo de peso no topo, doses recalculadas em todas as abas
     await page.goto(BASE + '/app/#farmaco-enoxaparina'); await page.waitForTimeout(400);
     ok(await page.locator('#pi').count() === 1, 'ficha com {peso}: tem campo de peso');
-    await page.fill('#pi', '70'); await page.waitForTimeout(500);
+    if (await page.locator('#pw').isHidden()) await page.click('.peso-btn'); await page.fill('#pi', '70'); await page.waitForTimeout(500);
     const doseAba = await page.$$eval('.aba:not([hidden]) .wv', s => s.map(x => x.textContent));
     ok(doseAba[0] === '70 mg (1 mg/kg)', 'dose por peso calculada na aba Dose', doseAba[0]);
     await page.click('[data-aba="1"]');
     const renal = await page.$$eval('.aba:not([hidden]) .wv', s => s.map(x => x.textContent));
     ok(renal.length > 0 && renal.every(t => t.startsWith('70 mg')), 'e na aba Ajustes, que estava escondida', renal);
-    await page.fill('#pi', ''); await page.waitForTimeout(500);
+    if (await page.locator('#pw').isHidden()) await page.click('.peso-btn'); await page.fill('#pi', ''); await page.waitForTimeout(500);
 
     await page.goto(BASE + '/app/#farmaco-deslanosideo'); await page.waitForTimeout(400);
     ok(await page.isVisible('a.row[href="#tema-apresentacoes-ampolas"]'), 'ficha lista as condutas que a citam');

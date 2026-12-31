@@ -1527,3 +1527,127 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 |---|---|---|---|---|
 | sbd-urticaria-2019 | Criado PR et al. — Diagnóstico e tratamento da urticária crônica espontânea no adulto: consenso da Sociedade Brasileira de Dermatologia, An Bras Dermatol 2019 | 2019 | vigente | https://www.scielo.br/j/abd/a/bcWZgmS7S79Wwzwr7pTw4RG/?lang=en |
 | sbp-anafilaxia-2016 | Sociedade Brasileira de Pediatria, Departamento de Alergia — Guia prático de atualização: anafilaxia (gestão 2016–2018) | 2016 | vigente | https://www.sbp.com.br/fileadmin/user_upload/2012/12/Alergia-GuiaPratico-Anafilaxia-Final.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| anvisa-rdc50-2014 | Anvisa — RDC 50/2014, controle da sibutramina, com as alterações das RDC 133/2016 e 406/2020 (texto no LegisWeb) | 2014 | vigente (alterações posteriores não conferidas) | https://www.legisweb.com.br/legislacao/?id=275154 |
+| aria-2026-nasal | ARIA-EAACI Guidelines 2024-2025 Revision, Part I: intranasal treatments, Allergy 2026 | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13040648/ |
+| aria-2026-oral | ARIA-EAACI Guidelines 2024-2025 Revision, Part II: oral and ocular treatments, Allergy 2026 | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13256267/ |
+| br-lei-14443-2022 | Brasil — Lei 14.443/2022 (esterilização voluntária no planejamento familiar) | 2022 | vigente | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/L14443.htm |
+| br-tadalafila-cimed | Tadalafila 5 mg (Cimed) — bula profissional | histórico da bula até 2024, consultada em 2026 | vigente | https://cr-net-public-prod.s3.amazonaws.com/product_leaflet/63C60A40CFE967AEF7F1144AA5E1D749.pdf |
+| bula-afrin | Afrin 12 Horas Adulto (oximetazolina): bula do paciente (em cópia do bulas.med.br) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://www.bulas.med.br/p/laboratorios/laboratorio/bula/3889/Afrin_12_Horas_Adulto.html |
+| bula-alektos | Alektos (bilastina) 20 mg comprimido — bula profissional, Cosmed | consultada em 2026 | vigente | https://bula.gratis/pdfs/bula_1697554713357.pdf |
+| bula-alektos-ped | Alektos Ped (bilastina) solução oral 2,5 mg/mL — bula | 2025 | vigente | https://bula.com.br/original/alektos-ped |
+| bula-androcur | Bayer Brasil — Androcur (acetato de ciproterona) 50 mg: bula do paciente (em cópia do bulas.med.br) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://www.bulas.med.br/bula/androcur |
+| bula-annita | Annita (nitazoxanida) comprimido e suspensão — bula profissional, Farmoquímica (AR110921) | 2021 | vigente | https://www.bula.gratis/pdfs/bula_1697557769209.pdf |
+| bula-arcoxia | Arcoxia (etoricoxibe) — bula profissional, Organon | 2025 | vigente | https://bula.com.br/original/arcoxia |
+| bula-avamys | Avamys (furoato de fluticasona) spray nasal — bula profissional, GSK Brasil | consultada em 2026 | vigente | https://br.gsk.com/media/6298/avamys.pdf |
+| bula-avodart | Avodart (dutasterida) — bula profissional, GSK Brasil | consultada em 2026 | vigente | https://www.br.gsk.com/media/6253/avodart.pdf |
+| bula-bactroban | Bactroban (mupirocina) pomada 2% — bula, GSK | 2025 | vigente | https://bula.com.br/original/bactroban |
+| bula-bisoltussin | Bisoltussin (dextrometorfano) xarope — bula | 2025 | vigente | https://bula.com.br/original/bisoltussin |
+| bula-brondilat | Brondilat (acebrofilina) xarope — bula profissional | 2025 | vigente | https://bula.com.br/original/brondilat |
+| bula-canesten-creme | Canesten (clotrimazol) creme 10 mg/g — bula, Bayer | 2025 | vigente | https://bula.com.br/original/canesten-creme |
+| bula-celestone | Celestone (betametasona) comprimido e injetável — bula do paciente, Cosmed | consultada em 2026 | vigente | https://img.drogasil.com.br/raiadrogasil_bula/CELESTONE.pdf |
+| bula-cestox | Cestox (praziquantel) 150 mg — bula | 2025 | vigente | https://bula.com.br/original/cestox |
+| bula-cetoconazol-pharlab | Cetoconazol 200 mg comprimido — bula do paciente, Pharlab | consultada em 2026 | vigente | https://img.drogasil.com.br/raiadrogasil_bula/Cetoconazol200mgPharlab.pdf |
+| bula-cilostazol | Eurofarma — cilostazol 50 e 100 mg: bula do profissional | consultada em 2026-12 | vigente | https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-cilostazol.pdf |
+| bula-ciloxan-oto | Novartis — Ciloxan Otológico (ciprofloxacino): bula do paciente (em cópia do Drogasil/bulas.med.br) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://www.bulas.med.br/bula/ciloxan-otologico |
+| bula-combodart | Combodart (dutasterida + cloridrato de tansulosina), GSK — bula do profissional, aprovada pela Anvisa em 28/01/2026 | 2026 | vigente | https://br.gsk.com/media/8361/combodart.pdf |
+| bula-daflon | Servier do Brasil — Daflon 500 e 1.000 mg: bula do profissional (em cópia do bula.gratis) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://bula.gratis/pdfs/bula_1697678477095.pdf |
+| bula-desloratadina-organon | Desloratadina comprimido e xarope — bula profissional, Organon | 2025 | vigente | https://www.organon.com/brazil/wp-content/uploads/sites/33/2026/07/desloratadina_bula-profissional.pdf |
+| bula-digesan | Digesan (bromoprida), todas as apresentações — modelo de bula, Sanofi/Eurofarma (versão antiga, sem data) | consultada em 2026 | vigente | https://www.saudedireta.com.br/catinc/drugs/bulas/digesan.pdf |
+| bula-ebastel | Ebastel (ebastina) comprimido e xarope — bula, Eurofarma (sem data) | consultada em 2026 | vigente | https://www.saudedireta.com.br/catinc/drugs/bulas/ebastel.pdf |
+| bula-ecofilm | Cristália — Ecofilm (carmelose sódica) 5 mg/mL: bula do profissional | consultada em 2026-12 | vigente | https://cristalia.com.br/produto/299/bula-profissional |
+| bula-esio | Eurofarma — Ésio (esomeprazol magnésico) comprimidos: bula do profissional (VPS V06) | consultada em 2026-12 | vigente | https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-esio-comprimido.pdf |
+| bula-esio-iv | Eurofarma — Ésio (esomeprazol sódico) 40 mg injetável: bula do profissional | consultada em 2026-12 | vigente | https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-esio.pdf |
+| bula-floratil-po | Floratil 200 mg pó oral: bula do paciente (AR020724) | 2025 | vigente | https://www.floratil.com.br/wp-content/uploads/2025/06/Floratil_Po_200mg.pdf |
+| bula-galvus-paciente | Novartis — Galvus (vildagliptina): bula do paciente (VP14, em cópia do Drogasil) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://img.drogasil.com.br/raiadrogasil_bula/Galvus-Novartis.pdf |
+| bula-glimepirida-eurofarma | Eurofarma — glimepirida 2 e 4 mg: bula do profissional (VPS V08) | 2024 | vigente | https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-glimepirida.pdf |
+| bula-lamisil | Lamisil (terbinafina) comprimido e creme — bula, Novartis | 2025 | vigente | https://bula.com.br/original/lamisil |
+| bula-meclin | Apsen — Meclin (dicloridrato de meclozina): bula do profissional (06/11/2024, em cópia do bulas.med.br) | 2024 | vigente (versão não conferida na Anvisa) | https://www.bulas.med.br/p/bulas-de-medicamentos/bula/1478805/meclin.htm |
+| bula-mucosolvan | Mucosolvan (ambroxol), todas as apresentações — bula profissional, Boehringer Ingelheim (versão CXS13-01) | 2013 | vigente | https://www.saudedireta.com.br/catinc/drugs/bulas/mucosolvan.pdf |
+| bula-naramig | Naramig (naratriptana) 2,5 mg — bula, GSK | 2025 | vigente | https://bula.com.br/original/naramig |
+| bula-nasonex | Nasonex (furoato de mometasona) spray nasal — bula profissional, Organon | consultada em 2026 | vigente | https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/nasonex_bula_profissional.pdf |
+| bula-norxacin | Laboratório Globo — Norxacin (norfloxacino) 400 mg: bula do profissional (em cópia do bula.gratis) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://www.bula.gratis/pdfs/bula_1697784535323.pdf |
+| bula-oestrogel | Oestrogel (estradiol gel 0,6 mg/g): bula do paciente (em cópia do bulas.med.br) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://www.bulas.med.br/bula/oestrogel |
+| bula-orlistate | Brainfarma — Lipoxen (orlistate) 120 mg: bula do profissional (em cópia do bula.gratis) | 2022 | vigente (versão não conferida na Anvisa) | https://bula.gratis/pdfs/bula_1697772913208.pdf |
+| bula-pioglitazona | Cloridrato de pioglitazona: bula do profissional (genérico brasileiro, em cópia do bula.gratis) | sem data conferida | vigente (versão não conferida na Anvisa) | https://bula.gratis/pdfs/bula_1697674341332.pdf |
+| bula-pletil | Pletil (tinidazol) 500 mg — bula | 2025 | vigente | https://bula.com.br/original/pletil |
+| bula-pravacol | Bristol-Myers Squibb Brasil — Pravacol (pravastatina): bula (modelo antigo, em cópia do Saúde Direta) | sem data | versão antiga | https://www.saudedireta.com.br/catinc/drugs/bulas/pravacol.pdf |
+| bula-prednisolona-uniaoquimica | Fosfato sódico de prednisolona solução oral 3 mg/mL — bula, União Química | consultada em 2026 | vigente | https://img.drogasil.com.br/raiadrogasil_bula/prednisolonaUniaoQuimica.pdf |
+| bula-primogyna | Bayer Brasil — Primogyna (valerato de estradiol): bula do paciente | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://bula-anvisa.s3.sa-east-1.amazonaws.com/1705600680046_paciente.pdf |
+| bula-procoralan | Servier do Brasil — Procoralan (ivabradina): bula do paciente (em cópia do Preço Popular) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://www.precopopular.com.br/_v/leaflet/download/MzY4Nzkx |
+| bula-secnidal | Secnidal (secnidazol) 1 g — bula, Sanofi | 2025 | vigente | https://bula.com.br/original/secnidal |
+| bula-sibus | Eurofarma — Síbus (sibutramina): bula do profissional | consultada em 2026-12 | vigente | https://eurofarma.com.br/product/leaflet/healthcare/en/bula-sibus.pdf |
+| bula-sirdalud | Sirdalud (tizanidina) — bula profissional, Novartis | 2025 | vigente | https://bula.com.br/original/sirdalud |
+| bula-sporanox | Sporanox (itraconazol) cápsulas — bula profissional, Janssen-Cilag | consultada em 2026 | vigente | https://innovativemedicine.jnj.com/brasil/download/sporanox-pub-vps.pdf |
+| bula-stugeron | Janssen Brasil — Stugeron (cinarizina) 25 e 75 mg: bula do profissional | consultada em 2026-12 | vigente | https://innovativemedicine.jnj.com/brasil/download/stugeron-pub-vps.pdf |
+| bula-tada-diario | Eurofarma — Tada Diário (tadalafila 5 mg): bula do profissional (VPS V08) | consultada em 2026-12 | vigente | https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-tada-diario.pdf |
+| bula-tada20 | Eurofarma — Tada (tadalafila 20 mg): bula do profissional | consultada em 2026-12 | vigente | https://eurofarma.com.br/produtos/bulas/healthcare/pt/bula-tada.pdf |
+| bula-timoptol | Mundipharma Brasil — Timoptol (timolol) 0,5%: bula do profissional (VE0125) | 2025 | vigente | https://br.mundipharma.com/sites/mundi-pharma-brazil/files/2025-07/timoptol%20profissional%20VE0125.pdf |
+| bula-tiorfan | Bagó Brasil — Tiorfan cápsula (racecadotrila): bula do profissional (13/08/2019, em cópia do bulas.med.br) | 2019 | vigente (versão não conferida na Anvisa) | https://www.bulas.med.br/bula/tiorfan-capsula-profissional |
+| bula-tobrex | Tobrex (tobramicina) colírio e pomada: bula (modelo antigo, em cópia do Saúde Direta) | sem data | versão antiga | https://www.saudedireta.com.br/catinc/drugs/bulas/tobrex.pdf |
+| bula-trayenta | Boehringer Ingelheim Brasil — Trayenta (linagliptina) 5 mg: bula do profissional (código C23-01, em cópia do bula.gratis) | 2023 | vigente (versão não conferida na Anvisa) | https://bula.gratis/pdfs/bula_1697206666252.pdf |
+| bula-trental | Sanofi — Trental 400 mg (pentoxifilina): bula do paciente (modelo antigo, em cópia do Saúde Direta) | sem data | versão antiga | https://www.saudedireta.com.br/catinc/drugs/bulas/trental.pdf |
+| bula-vastarel | Servier do Brasil — Vastarel MR (trimetazidina) 35 mg: bula do profissional (em cópia do bula.gratis) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://www.bula.gratis/pdfs/bula_1697789844286.pdf |
+| bula-vertix | Aché — Vertix (flunarizina): bula do paciente (em cópia do Drogasil) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://img.drogasil.com.br/raiadrogasil_bula/VERTIX.pdf |
+| bula-verutex | LEO Pharma — Verutex (ácido fusídico) creme: bula do profissional (em cópia do bula.gratis) | consultada em 2026-12 | vigente (versão não conferida na Anvisa) | https://bula.gratis/pdfs/bula_1697200563881.pdf |
+| bula-victoza | Novo Nordisk Brasil — Victoza (liraglutida): bula do profissional (22/11/2024, v.01) | 2024 | vigente | https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/hcp/Victoza_Bula_Profissional-05-01.pdf |
+| bula-xalatan | Viatris Brasil — Xalatan (latanoprosta): bula do profissional | consultada em 2026-12 | vigente | https://www.viatris.com/-/media/project/common/viatris/pdf/brazil/leaflets_legacy_myl_brazil/xalatan_bula_profissional.pdf |
+| bula-xarope-vick | Xarope Vick (guaifenesina) — bula | 2025 | vigente | https://bula.com.br/original/xarope-vick |
+| bula-zyplo | Zyplo (levodropropizina) gotas e xarope — bula | 2025 | vigente | https://bula.com.br/original/zyplo |
+| bula-zyxem-gotas | Zyxem gotas (levocetirizina) 5 mg/mL — bula | 2025 | vigente | https://bula.com.br/original/zyxem-gotas |
+| cima-adenuric | AEMPS CIMA — Adenuric (febuxostate) 80 mg, ficha técnica (08447001) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/08447001/FT_08447001.html |
+| cima-anoro | AEMPS CIMA — Anoro Ellipta (umeclidínio + vilanterol), ficha técnica (113898002) | consulta 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/113898002/FT_113898002.html |
+| cima-cialis | AEMPS CIMA — Cialis (tadalafila) 5 mg, ficha técnica (02237008) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/02237008/FT_02237008.html |
+| cima-daxas | AEMPS CIMA — Daxas (roflumilaste), ficha técnica (110636008) | consulta 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/110636008/FT_110636008.html |
+| cima-flurpax | AEMPS CIMA — Flurpax (flunarizina) 5 mg, ficha técnica (56129) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/56129/FT_56129.html |
+| cima-glimepirida | AEMPS CIMA — Amaryl (glimepirida), ficha técnica (61406) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/61406/FT_61406.html |
+| cima-hidrasec | AEMPS CIMA — Hidrasec (racecadotrila) 100 mg cápsulas, ficha técnica (77809) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/77809/FT_77809.html |
+| cima-nexium-granulado | AEMPS CIMA — Nexium (esomeprazol) 10 mg granulado, ficha técnica (69980) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/69980/FT_69980.html |
+| cima-nexium-iv | AEMPS CIMA — Nexium (esomeprazol) 40 mg pó para solução injetável, ficha técnica (66038) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/66038/FT_66038.html |
+| cima-nexium-mups | AEMPS CIMA — Nexium Mups (esomeprazol) comprimidos, ficha técnica (63436) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/63436/FT_63436.html |
+| cima-pioglitazona | AEMPS CIMA — Actos (pioglitazona), ficha técnica (00150001) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/00150001/FT_00150001.html |
+| cima-pravastatina | AEMPS CIMA — Pravastatina Cinfamed (pravastatina), ficha técnica (70155) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/70155/FT_70155.html |
+| cima-saccharomyces | AEMPS CIMA — Ultra-Levura (Saccharomyces boulardii) 50 mg cápsulas, ficha técnica (46035); a de 250 mg (78272) repete a posologia | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/46035/FT_46035.html |
+| cima-saxenda | AEMPS CIMA — Saxenda (liraglutida) 6 mg/mL, ficha técnica (115992002) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/115992002/FT_115992002.html |
+| cima-spiolto | AEMPS CIMA — Spiolto Respimat (tiotrópio + olodaterol), ficha técnica (79967) | consulta 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/79967/FT_79967.html |
+| cima-tiorfan-ninos | AEMPS CIMA — Tiorfan Niños (racecadotrila) 30 mg, ficha técnica (64809) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/64809/FT_64809.html |
+| cima-trelegy | AEMPS CIMA — Trelegy Ellipta (fluticasona + umeclidínio + vilanterol), ficha técnica (117123602) | consulta 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/117123602/FT_117123602.html |
+| cima-victoza | AEMPS CIMA — Victoza (liraglutida) 6 mg/mL, ficha técnica (09529002) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/09529002/FT_09529002.html |
+| cima-vildagliptina | AEMPS CIMA — Galvus (vildagliptina) 50 mg, ficha técnica (07414005) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/07414005/FT_07414005.html |
+| clinics-sua-2025 | Pravatta-Rezende G et al. — Diagnosis and management of acute abnormal uterine bleeding during menacme, Clinics 2025;80:100608 (USP/Unicamp) | 2025 | vigente | https://doi.org/10.1016/j.clinsp.2025.100608 |
+| cochrane-rua-alfa-2014 | Fisher E, Subramonian K, Omar MI — The role of alpha blockers prior to removal of urethral catheter for acute urinary retention in men, Cochrane Database Syst Rev 2014;CD006744 | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11214126 |
+| consenso-rinites-2024 | V Consenso Brasileiro sobre Rinites (ASBAI, SBP, ABORL-CCF), Braz J Otorhinolaryngol 2024 | 2024 | vigente | https://www.scielo.br/j/bjorl/a/qM3R7gHqgbby5Fq67VmYgps/?lang=en |
+| eau-luts | EAU Guidelines — Management of Non-neurogenic Male LUTS (capítulos de diagnóstico, tratamento e seguimento) | edição vigente, consultada em 2026 | vigente | https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/disease-management |
+| fda-mirabegrona | DailyMed/openFDA — mirabegron extended-release, bula (set 00826723-d25e-498a-b8d4-d17e5c14dda5) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00826723-d25e-498a-b8d4-d17e5c14dda5 |
+| fda-uloric | Uloric (febuxostat) — prescribing information (Takeda, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd |
+| gina-2026 | Global Initiative for Asthma — Summary Guide for Asthma Management and Prevention, GINA 2026 | 2026 | vigente | https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf |
+| ms-nt31-2026 | Ministério da Saúde — Nota Técnica Conjunta nº 31/2026 (DIU e implante no pós-evento obstétrico) | 2026 | vigente | https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-31-2026-dahud-saes-dgci-saps-ms.pdf |
+| msd-retencao-urinaria | Manual MSD (profissional) — Retenção urinária (Shenot PJ) | 2026 | vigente | https://www.msdmanuals.com/pt/profissional/urologia/distúrbios-miccionais/retenção-urinária |
+| oms-mec-2025 | OMS — Medical eligibility criteria for contraceptive use, 6ª edição | 2025 | vigente | https://www.who.int/publications/i/item/9789240115583 |
+| oms-spr-2025 | OMS — Selected practice recommendations for contraceptive use, 4ª edição | 2025 | vigente | https://www.who.int/publications/i/item/9789240115606 |
+| pcdt-asma-2026 | Ministério da Saúde — PCDT da Asma (Portaria Conjunta SAES/SCTIE nº 43, de 24/03/2026) | 2026 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/2026/asma-portaria-conjunta-saes-sctie-no-43.pdf/@@display-file/file |
+| pcdt-dpoc-2025 | Ministério da Saúde — PCDT da DPOC (Portaria Conjunta SAES/SCTIE nº 29, de 27/11/2025) | 2025 | vigente | https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-pulmonar-obstrutiva-cronica/@@download/file |
+| sbd-diagnostico-2026 | SBD — Diagnóstico de diabetes mellitus, Diretriz da SBD ed. 2026 | 2026 | vigente | https://diretriz.diabetes.org.br/diagnostico-de-diabetes-mellitus/ |
+| sbd-dm2-2026 | Valente F et al. — Manejo do Diabetes Mellitus Tipo 2, Diretriz da SBD (revisão 07/08/2026) | 2026 | vigente | https://diretriz.diabetes.org.br/manejo-do-diabetes-mellitus-tipo-2/ |
+| sbd-dm2-sus-2026 | Almeida-Pititto B et al. — Tratamento do DM2 no Sistema Único de Saúde (SUS), Diretriz da SBD (com o PCDT DM2 de 02/2026) | 2026 | vigente | https://diretriz.diabetes.org.br/tratamento-do-dm2/ |
+| sbd-drd-2026 | Sá JR et al. — Doença renal do diabetes, Diretriz da SBD | 2026 | vigente | https://diretriz.diabetes.org.br/doenca-renal-do-diabetes/ |
+| sbd-idoso-2026 | SBD — O paciente idoso com diabetes, Diretriz da SBD ed. 2026 | 2026 | vigente | https://diretriz.diabetes.org.br/o-paciente-idoso-com-diabetes/ |
+| sbp-ectoparasitoses-2025 | SBP — Infecções cutâneas parasitárias: aspectos clínicos e atualização terapêutica, nº 187 | 2025 | vigente | https://www.sbp.com.br/fileadmin/user_upload/24737b-GPA_InfeccoesCutaneasParasitarias.pdf |
+| sbp-micoses-2020 | SBP — Infecções fúngicas superficiais, Documento Científico nº 8 | 2020 | vigente | https://www.sbp.com.br/fileadmin/user_upload/22626c-DC_-_Infeccoes_Fungicas_Superficiais.pdf |
+| sbp-parasitoses-2020 | SBP — Parasitoses intestinais: diagnóstico e tratamento, Guia Prático de Atualização nº 7 | 2020 | vigente | https://www.sbp.com.br/fileadmin/user_upload/22207d-GPA_-_Parasitoses_intestinais_-_diagnostico_e_tratamento.pdf |
+| telessauders-sua-2024 | TelessaúdeRS-UFRGS — TeleCondutas: Sangramento uterino anormal | 2024 | vigente | https://prefeitura.poa.br/sites/default/files/usu_doc/hotsites/sms/bvaps-biblioteca-virtual-de-atencao-primaria-saude/TeleCondutas%20-%20Sangramento%20Uterino%20Anormal%20-%202024.pdf |
+| urticaria-2026 | Zuberbier T et al. — The International Guideline for the Definition, Classification, Diagnosis and Management of Urticaria, Allergy 2026 | 2026 | vigente | https://doi.org/10.1111/all.70210 |
+| wikem-rua | WikEM — Acute urinary retention (wiki de emergência: sonda, diurese pós-obstrutiva, internação) | consultada em 2026 | vigente | https://wikem.org/wiki/Acute_urinary_retention |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| bula-benicar-anlo | BenicarAnlo (olmesartana medoxomila + besilato de anlodipino), Daiichi Sankyo — bula do profissional | 2026 | vigente | https://daiichisankyo.com.br/wp-content/uploads/2026/01/bula_benicar-anlo_profissional_21-01_2026.pdf |
+| bula-benicar-hct | Benicar HCT (olmesartana medoxomila + hidroclorotiazida), Daiichi Sankyo — bula do profissional | 2025 | vigente | https://daiichisankyo.com.br/wp-content/uploads/2026/01/benicar-hct-bula-profissional_22_12_2025.pdf |
+| bula-diovan-hct | Diovan HCT (valsartana + hidroclorotiazida), Novartis — bula do profissional, aprovada pela Anvisa em 04/11/2026 | 2026 | vigente | https://www.pro.novartis.com/br-pt/sites/pro_novartis_com_br/files/2025-11/Bula-DIOVAN-HCT-Comprimido-Revestido-Medico.pdf |
+| bula-hyzaar | Hyzaar (losartana potássica + hidroclorotiazida), Organon — bula do profissional, aprovada pela Anvisa em 06/08/2025 | 2025 | vigente | https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/hyzaar_bula_profissional.pdf |
