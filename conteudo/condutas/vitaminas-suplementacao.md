@@ -1,7 +1,7 @@
 ---
 titulo: Vitaminas e suplementação
-area: div
-ordem: 2
+area: renal
+ordem: 12
 tags: guia de plantão vitaminas suplementacao
 fontes: guia-plantao, cima-cianocobalamina, anvisa-bedoze
 status: migrado
