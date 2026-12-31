@@ -175,8 +175,8 @@ O objetivo é zero violações — o app saiu do PR #4 assim.
 
 Estas ideias ficam para uma etapa própria, depois da mudança global de cores por categoria:
 
-- **Condutas recolhíveis:** cada título de seção agora abre e fecha seu conteúdo em um card; o primeiro
-  começa aberto para mostrar a entrada da conduta.
+- **Condutas recolhíveis:** cada título de seção agora abre e fecha seu conteúdo em um card; nenhum card nasce
+  aberto, e a busca abre o que tem o termo.
 - **Estrutura mínima comum:** revisar as condutas migradas e propor uma ordem-base de seções e um
   conjunto mínimo de títulos reutilizáveis. Na revisão e padronização final, analisar e corrigir
   duplicidades e redundâncias. Seções específicas continuam opcionais; fechar o padrão antes de

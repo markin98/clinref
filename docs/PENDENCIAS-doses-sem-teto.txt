@@ -1,0 +1,317 @@
+## conteudo\condutas\aminas-vasoativas.md:54 [1]
+| Noradrenalina 64 mcg/mL | 0,1 mcg/kg/min = {peso:0.094:mL/h:1} |
+## conteudo\condutas\aminas-vasoativas.md:55 [1]
+| Noradrenalina 100 mcg/mL | 0,1 mcg/kg/min = {peso:0.06:mL/h:1} |
+## conteudo\condutas\aminas-vasoativas.md:56 [1]
+| Noradrenalina 128 mcg/mL | 0,1 mcg/kg/min = {peso:0.047:mL/h:1} |
+## conteudo\condutas\aminas-vasoativas.md:57 [1]
+| Noradrenalina 16 mcg/mL | 0,1 mcg/kg/min = {peso:0.375:mL/h:1} |
+## conteudo\condutas\aminas-vasoativas.md:58 [1]
+| Adrenalina 4 mcg/mL | 0,1 mcg/kg/min = {peso:1.5:mL/h:0} |
+## conteudo\condutas\aminas-vasoativas.md:59 [1]
+| Adrenalina 16 mcg/mL | 0,1 mcg/kg/min = {peso:0.375:mL/h:1} |
+## conteudo\condutas\aminas-vasoativas.md:60 [1]
+| Dobutamina ou dopamina 1.000 mcg/mL | 1 mcg/kg/min = {peso:0.06:mL/h:1} |
+## conteudo\condutas\aminas-vasoativas.md:61 [1]
+| Dobutamina 2.000 mcg/mL | 1 mcg/kg/min = {peso:0.03:mL/h:1} |
+## conteudo\condutas\aminas-vasoativas.md:62 [1]
+| Nitroprussiato 200 mcg/mL | 1 mcg/kg/min = {peso:0.3:mL/h:1} |
+## conteudo\condutas\anafilaxia-alergia.md:56 [1]
+| [Adrenalina](#farmaco-adrenalina) EV em infusão | **1 mg em 100 mL de SF 0,9%** (10 mcg/mL), bomba e via própria: {peso:0.5-1:mL/h:0} (0,5–1 mL/kg/h) e titular — sem máx. definido; titular pela resposta | Sem resposta a 2 doses IM; com monitor |
+## conteudo\condutas\antimicrobianos-ev.md:33 [2]
+| Polimixina B | Ataque {peso:20000-25000:U:0}; depois {peso:12500-15000:U:0} 12/12 h — sem máx. definido na fonte | Gram-negativo multirresistente | **Não ajustar** |
+## conteudo\condutas\arboviroses.md:55 [1]
+| **C** | **SF 0,9% {peso:10:mL:0} na 1ª hora** e a mesma dose na 2ª; hematócrito em 2 h. Repetir a fase até 3 vezes — sem máx. definido; titular pela resposta |
+## conteudo\condutas\arboviroses.md:56 [2]
+| C, melhorou | Manutenção: {peso:25:mL:0} em 6 h; depois {peso:25:mL:0} em 8 h (SF) — sem máx. definido; titular pela resposta |
+## conteudo\condutas\arboviroses.md:58 [1]
+| **D** | **SF 0,9% {peso:20:mL:0} em até 20 min**; repetir até 3 vezes. Melhorou: voltar à expansão do C — sem máx. definido; titular pela resposta |
+## conteudo\condutas\arritmias-ecg.md:117 [2]
+| Diltiazem | {peso:0.25:mg:0} EV em 2 min; repetir com {peso:0.35:mg:0}; depois 5–15 mg/h — sem máx. definido na fonte | FE > 40% | **Não usar na FE reduzida** |
+## conteudo\condutas\arritmias-ecg.md:119 [2]
+| Esmolol | {peso:500:mcg:0} em 1 min; depois {peso:50-300:mcg/min:0} — sem máx. definido; titular pela resposta | Quando se quer meia-vida curta (9 min) | Hipotensão |
+## conteudo\condutas\arritmias-ecg.md:184 [1]
+| **[Dopamina](#farmaco-dopamina)** | {peso:5-20:mcg/min:0} — sem máx. definido; titular pela resposta | Alternativa | Arritmia; extravasamento |
+## conteudo\condutas\cetoacidose-euglicemica-isglt2.md:30 [2]
+| [Insulina regular](#farmaco-insulina-regular) | **0,1 U/kg/h** ({peso:0.1:U/h:1}) EV | Todos, com K liberado | Glicemia < 250: **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}) (ADA 2024) — sem máx. definido; titular pela resposta |
+## conteudo\condutas\cetoacidose-hipoglicemia-diabetes.md:60 [2]
+| [Insulina regular](#farmaco-insulina-regular) | **0,1 U/kg/h** ({peso:0.1:U/h:1}) EV | CAD, com K liberado | Glicemia < 250: somar SG 5–10% e **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}); manter ~200 até resolver (ADA 2024) — sem máx. definido; titular pela resposta |
+## conteudo\condutas\cetoacidose-hipoglicemia-diabetes.md:61 [1]
+| [Insulina regular](#farmaco-insulina-regular) | **0,05 U/kg/h** ({peso:0.05:U/h:1}) EV, sem bolus — sem máx. definido; titular pela resposta | EHH, com K > 3,3 (SBD 2025) | Glicemia 250–300: somar SG 5% e manter 200–300. Não baixar mais que 90–120 mg/dL/h |
+## conteudo\condutas\choque.md:22 [1]
+| Rim | Débito urinário < {peso:0.5:mL/h:0} |
+## conteudo\condutas\choque.md:45 [1]
+- **Prova de volume:** cristaloide, no mínimo {peso:4:mL:0} (cerca de 250 mL), e **reavaliar em seguida** (TEC, moteamento, PA, débito, lactato); sem máx. definido; titular pela resposta.
+## conteudo\condutas\choque.md:58 [2]
+| [Noradrenalina](#farmaco-noradrenalina) | Iniciar {peso:0.05-0.15:mcg/min:1} (base); subir em passos de {peso:0.05-0.1:mcg/min:1} — sem máx. definido; titular pela resposta | **1ª linha** | Pode começar em veia periférica |
+## conteudo\condutas\choque.md:59 [1]
+| Vasopressina | 0,01 U/min; subir 0,005 U/min a cada 10–15 min; até 0,07 U/min | Séptico com noradrenalina subindo (na prática, perto de {peso:0.25-0.5:mcg/min:0}) | Associada à noradrenalina |
+## conteudo\condutas\choque.md:60 [1]
+| [Adrenalina](#farmaco-adrenalina) | {peso:0.05-2:mcg/min:1} — sem máx. definido; titular pela resposta | PAM baixa apesar de noradrenalina + vasopressina | Arritmia e isquemia |
+## conteudo\condutas\choque.md:61 [1]
+| [Dobutamina](#farmaco-dobutamina) | {peso:2.5-10:mcg/min:0} (até 20 se preciso; bula BR) — sem máx. definido; titular pela resposta | Disfunção cardíaca e hipoperfusão apesar de volume e PA corrigidos | Somar à noradrenalina (ou usar só adrenalina) |
+## conteudo\condutas\choque.md:76 [1]
+| Volume inicial | Sugerido pelo menos {peso:30:mL:0} de cristaloide (IMC > 30: peso ajustado ou ideal), reavaliando sempre — sem máx. definido; titular pela resposta |
+## conteudo\condutas\crise-convulsiva.md:50 [1]
+| [Fenobarbital](#farmaco-fenobarbital) | {peso:15:mg:0} EV, dose única, máx. 60 mg/min — sem máx. definido na fonte | Faltando os três acima | Depressão respiratória e hipotensão: via aérea pronta. |
+## conteudo\condutas\crise-convulsiva.md:62 [1]
+| [Midazolam](#farmaco-midazolam) | Ataque {peso:0.2:mg:1:20}; infusão {peso:0.05-2:mg/h:1} — sem máx. definido; titular pela resposta | Em geral, a primeira escolha | Titular até parar a crise ou até surto-supressão; hipotensão. |
+## conteudo\condutas\crise-convulsiva.md:63 [2]
+| [Propofol](#farmaco-propofol) | Ataque {peso:1-2:mg:0}, repetir até cessar (máx. 10 mg/kg); infusão {peso:1-5:mg/h:0} — sem máx. definido; titular pela resposta | Alternativa ou associação | **Síndrome da infusão do propofol** em dose alta ou prolongada. |
+## conteudo\condutas\crise-convulsiva.md:64 [2]
+| [Cetamina](#farmaco-cetamina) | Ataque {peso:1-2.5:mg:0}; infusão {peso:2-5:mg/h:0} — sem máx. definido; titular pela resposta | Associação nos casos resistentes | Somar a um benzodiazepínico. |
+## conteudo\condutas\crise-hipertensiva.md:84 [3]
+| Esmolol | Ataque {peso:0.5:mg:0} em 1 min; infusão {peso:50:mcg/min:0}, subindo a cada 10–20 min; máx. {peso:300:mcg/min:0} — sem máx. definido; titular pela resposta | Dissecção, síndrome coronariana, encefalopatia, pós-operatório | Frasco de 10 mg/mL; cuidados do metoprolol; não associar a verapamil EV |
+## conteudo\condutas\diabetes-tipo-2.md:121 [1]
+| **[NPH](#farmaco-insulina-nph)** | 10 U ou {peso:0.1-0.2:U:0} ao deitar — sem máx. definido; titular pela resposta | Basal inicial | Jejum > 130: +2 U; < 70: −4 U ou −10% (o que for maior); depois 2 doses |
+## conteudo\condutas\diabetes-tipo-2.md:123 [1]
+| [Glargina](#farmaco-insulina-glargina) | Até 10 U ou {peso:0.2:U:0} 1×/dia — sem máx. definido; titular pela resposta | Hipoglicemia com NPH, idoso | De NPH 1×: mesma dose; de NPH 2×: 80% do total |
+## conteudo\condutas\diarreia-crianca.md:34 [1]
+| Desidratação (B) | [SRO](#farmaco-sais-reidratacao) na unidade em 4 h, cerca de {peso:75:mL:0}; reavaliar — sem máx. definido; titular pela resposta |
+## conteudo\condutas\diarreia.md:34 [1]
+| **B** | **SRO {peso:50-100:mL:0} em 4–6 h**, na unidade; reavaliar. Vômito persistente: ondansetrona (não em gestante). Continua desidratado: sonda nasogástrica — sem máx. definido; titular pela resposta |
+## conteudo\condutas\diarreia.md:35 [2]
+| **C**, expansão (≥ 1 ano e adulto) | SF 0,9% ou Ringer lactato: **{peso:30:mL:0} em 30 min e {peso:70:mL:0} em 2 h 30** — sem máx. definido; titular pela resposta |
+## conteudo\condutas\emergencias-neuropsiquiatricas.md:44 [1]
+| Dantrolene | EV {peso:1-10:mg:0} (a fonte não detalha o fracionamento) — sem máx. definido na fonte | Hipertermia extrema com rigidez intensa | **Não associar EV a verapamil ou diltiazem**; evidência de séries de casos |
+## conteudo\condutas\endocardite.md:58 [1]
+| **[Ampicilina](#farmaco-ampicilina) + oxacilina + gentamicina** | [Ampicilina](#farmaco-ampicilina) 12 g/dia + oxacilina 12 g/dia (4–6 doses) + gentamicina {peso:3:mg:0} 1×/dia — sem máx. definido na fonte | Mesmo cenário da linha acima | A diretriz europeia cita (flu)cloxacilina; no Brasil, oxacilina |
+## conteudo\condutas\endocardite.md:59 [2]
+| **[Vancomicina](#farmaco-vancomicina) + gentamicina + rifampicina** | [Vancomicina](#farmaco-vancomicina) {peso:15:mg:0:2250} (máx. 4,5 g/dia) 12/12 h + gentamicina {peso:3:mg:0} 1×/dia + rifampicina 900–1200 mg/dia em 2–3 doses | **Prótese há < 12 meses ou associada a serviço de saúde** | Daptomicina {peso:10:mg:0} 1×/dia pode substituir a [vancomicina](#farmaco-vancomicina) — sem máx. definido na fonte |
+## conteudo\condutas\endocardite.md:60 [1]
+| **Cefazolina ou [vancomicina](#farmaco-vancomicina), + gentamicina** | Cefazolina 2 g 8/8 h ou [vancomicina](#farmaco-vancomicina) {peso:15:mg:0:2250} (máx. 4,5 g/dia) 12/12 h; gentamicina {peso:3:mg:0} 1×/dia — sem máx. definido na fonte | **Alergia a betalactâmico** na nativa comunitária ou prótese há ≥ 12 meses | Com alergia grave, preferir a [vancomicina](#farmaco-vancomicina) |
+## conteudo\condutas\endocardite.md:109 [1]
+- **Trato digestivo ou urinário** (mucosa infectada, biópsia, cistoscopia, cirurgia urológica): [ampicilina](#farmaco-ampicilina) 2 g + gentamicina {peso:1.5:mg:0} EV, 1 h antes; alérgico: [vancomicina](#farmaco-vancomicina) 1 g + gentamicina na mesma dose; sem máx. definido na fonte.
+## conteudo\condutas\glaucoma.md:32 [1]
+| Manitol 20% | {peso:1.5-2:g:0} EV (SBG) — sem máx. definido na fonte | De imediato, se puder | Anúria, edema pulmonar, IC, PA muito alta, insuficiência renal; [ficha](#farmaco-manitol) |
+## conteudo\condutas\hipertensao-intracraniana.md:41 [1]
+| [NaCl 3%](#farmaco-cloreto-sodio-hipertonico) | {peso:2.5-5:mL:0} EV em 5–20 min — sem máx. definido na fonte | Bolus guiado por sinais ou PIC | Acompanhar Na e cloro; de preferência em veia central |
+## conteudo\condutas\hipertensao-intracraniana.md:43 [2]
+| Manitol 20% | {peso:1.25-5:mL:0} ({peso:0.25-1:g:0}) EV em bolus, até de 6/6 h; a bula usa 0,25 g/kg em 30 min — sem máx. definido na fonte | Alternativa ou quando não dá para usar salina | **Contraindicado em anúria, hipovolemia grave, edema pulmonar e, pela bula, sangramento intracraniano ativo**; acompanhar volume e eletrólitos; osmolaridade < 320 e gap osmolar < 20 |
+## conteudo\condutas\hiv.md:63 [1]
+| Sulfametoxazol + trimetoprima | Trimetoprima {peso:15-20:mg/dia:0}, dividida de 6/6 ou 8/8 h, por 21 dias — sem máx. definido na fonte | 1ª escolha; EV se PaO₂ < 70 mmHg | Passar para VO com a melhora |
+## conteudo\condutas\hiv.md:76 [1]
+| Anfotericina B complexo lipídico | {peso:5:mg:0}/dia EV por 1–2 semanas, depois itraconazol 200 mg 12/12 h por 12 meses — sem máx. definido na fonte | Disseminada grave | — |
+## conteudo\condutas\hiv.md:77 [1]
+| Anfotericina B lipossomal | {peso:3:mg:0}/dia EV por 1–2 semanas, depois itraconazol 200 mg 12/12 h por 12 meses — sem máx. definido na fonte | Grave com SNC | — |
+## conteudo\condutas\hiv.md:90 [3]
+| Anfotericina B lipossomal + flucitosina | {peso:3:mg:0}/dia EV + flucitosina {peso:100:mg/dia:0} VO, de 6/6 h | Indução, pelo menos 2 semanas | Sem lipossomal: complexo lipídico {peso:5:mg:0}/dia — sem máx. definido na fonte |
+## conteudo\condutas\hiv.md:94 [1]
+- Sem anfotericina lipídica nem flucitosina: anfotericina B desoxicolato {peso:1:mg:0}/dia + fluconazol 1.200 mg/dia por pelo menos 2 semanas; sem máx. definido na fonte.
+## conteudo\condutas\hiv.md:105 [1]
+| Sulfametoxazol + trimetoprima | Sulfametoxazol {peso:25:mg:0} 12/12 h, VO ou EV; 6 semanas — sem máx. definido na fonte | Opção com menos suspensão por toxicidade | Depois, manutenção com metade da dose |
+## conteudo\condutas\hiv.md:114 [1]
+- Esquema da TB por 12 meses + corticoide: prednisona {peso:1-2:mg/dia:0:80} por 4 semanas ou, se grave, [dexametasona](#farmaco-dexametasona) {peso:0.3-0.4:mg/dia:1} EV por 4–8 semanas, com redução nas 4 seguintes. Dexametasona: sem máx. definido na fonte. Prednisona: máx. 80 mg/dia (teto da febre reumática, SBC).
+## conteudo\condutas\hiv.md:126 [1]
+| Ganciclovir | {peso:5:mg:0} EV 12/12 h por 3–6 semanas, até resolver — sem máx. definido na fonte | CMV digestivo (CD4 < 50; úlcera bem delimitada) | **Neutropenia**; alternativa VO: valganciclovir 900 mg 12/12 h |
+## conteudo\condutas\hiv.md:129 [1]
+- **Retinite por CMV** (CD4 < 50): escotomas, baixa de visão. Fundoscopia com pupila dilatada; ganciclovir {peso:5:mg:0} EV 12/12 h por 14–21 dias, depois valganciclovir 900 mg/dia até CD4 > 100 e carga viral indetectável por mais de 3 meses; sem máx. definido na fonte.
+## conteudo\condutas\hiv.md:157 [2]
+- AZT EV: {peso:2:mg:0} na 1ª hora, depois {peso:1:mg/h:0}, em soro glicosado 5% (até 4 mg/mL); sem máx. definido na fonte.
+## conteudo\condutas\insuficiencia-cardiaca-descompensada.md:89 [1]
+Metas iniciais: menos dispneia, estabilidade hemodinâmica e **diurese ≥ {peso:1.5:mL/h:0} nas primeiras 6 h**.
+## conteudo\condutas\intubacao-sequencia-rapida.md:70 [2]
+| **[Cetamina](#farmaco-cetamina)** (50 mg/mL) | **{peso:1-2:mg:0} EV** = {peso:0.02-0.04:mL:1}, em 60 s (DAS UTI). **Ampola de Ketamin é escetamina, 2× mais potente: essa dose não é equivalente** ([ficha](#farmaco-cetamina)) — sem máx. definido na fonte | Indutor; menos instabilidade que propofol (DAS UTI) | Contra o etomidato: mortalidade igual, mais colapso cardiovascular (22,1% contra 17,0%) (RSI). Contraindicada quando subir a PA for perigoso (bula) |
+## conteudo\condutas\intubacao-sequencia-rapida.md:71 [3]
+| **[Propofol](#farmaco-propofol)** (10 mg/mL) | Grave ou idoso: **{peso:1-1.5:mg:0} EV** = {peso:0.1-0.15:mL:1}; estável e < 65 anos: {peso:2-2.5:mg:0} (bula) — sem máx. definido na fonte | Paciente estável | **Hipotensão**: dose cuidadosa (DAS 2025). Uma dose pode não manter a anestesia se a intubação demorar (DAS 2025) |
+## conteudo\condutas\intubacao-sequencia-rapida.md:72 [2]
+| **[Midazolam](#farmaco-midazolam)** (5 mg/mL) | Idoso ou grave sem pré-medicação: **{peso:0.15-0.2:mg:1} EV** = {peso:0.03-0.04:mL:1}, em 20–30 s (bula BR); com pré-medicação, 0,05–0,15 mg/kg — sem máx. definido na fonte | Sem os outros indutores | Induz em 1,5–2,5 min; reduz PA e débito (bula) |
+## conteudo\condutas\intubacao-sequencia-rapida.md:73 [2]
+| **[Fentanil](#farmaco-fentanil)** (50 mcg/mL) | **100 mcg EV** 1–2 min antes da indução (bula do etomidato); dose baixa da bula: {peso:2:mcg:0} = {peso:0.04:mL:1} — sem máx. definido na fonte | Coindução: permite menos hipnótico e dá mais estabilidade (DAS UTI) | Rigidez torácica com dose alta e injeção rápida; hipotensão no choque (bula) |
+## conteudo\condutas\intubacao-sequencia-rapida.md:74 [2]
+| **[Rocurônio](#farmaco-rocuronio)** (10 mg/mL) | **{peso:1.2:mg:0} EV** = {peso:0.12:mL:1} (DAS 2025; bula: 0,6–1,2 mg/kg) — sem máx. definido na fonte | Bloqueador: ele ou a succinilcolina, se ela não for contraindicada (SCCM); talvez mais racional no crítico (DAS UTI) | Dura muito: 1,2 mg/kg durou em mediana 94 min no idoso (bula). Sugamadex reverte, mas não desobstrui a via aérea (DAS 2025) |
+## conteudo\condutas\intubacao-sequencia-rapida.md:75 [2]
+| **[Succinilcolina](#farmaco-succinilcolina)** (frasco de 100 mg + 10 mL de água destilada = 10 mg/mL) | **{peso:1.5:mg:0} EV** = {peso:0.15:mL:1} (DAS 2025; bula: média 0,6 mg/kg) — sem máx. definido na fonte | Bloqueador, se não houver contraindicação (SCCM) | **Hipercalemia grave e parada**; não usar com hipertermia maligna, miopatia ou depois da fase aguda de queimadura, politrauma ou desnervação (bula). Curta: pode acabar antes de uma intubação difícil (DAS UTI) |
+## conteudo\condutas\ist.md:73 [1]
+| Clindamicina + gentamicina | 900 mg EV 8/8 h + {peso:3-5:mg:0} 1×/dia — sem máx. definido na fonte | Internada, 2ª opção | Completar 14 dias |
+## conteudo\condutas\ist.md:98 [1]
+| [Aciclovir](#farmaco-aciclovir) EV | {peso:5-10:mg:0} 8/8 h por 5–7 dias — sem máx. definido na fonte | Lesão extensa no imunossuprimido | Até resolução clínica |
+## conteudo\condutas\meningite.md:40 [1]
+| [Aciclovir](#farmaco-aciclovir) | {peso:10:mg:0} EV 8/8 h, em 1 h — sem máx. definido na fonte | Encefalite herpética no diferencial | Ajustar à função renal. |
+## conteudo\condutas\pancreatite-aguda.md:30 [1]
+| Todos | **Ringer lactato {peso:1.5:mL/h:0}** — sem máx. definido; titular pela resposta |
+## conteudo\condutas\pancreatite-aguda.md:31 [1]
+| Hipovolemia | Antes, bólus de {peso:10:mL:0} — sem máx. definido; titular pela resposta |
+## conteudo\condutas\parasitoses-micoses.md:34 [1]
+| **[Ivermectina](#farmaco-ivermectina)** | {peso:200:mcg:0} dose única, em jejum — sem máx. definido na fonte | **Estrongiloidíase** | SBP usa 2 dias; evitar < 15 kg e gestante |
+## conteudo\condutas\parasitoses-micoses.md:36 [2]
+| Praziquantel | {peso:5-10:mg:0} dose única; himenolepíase {peso:25:mg:0} — sem máx. definido na fonte | Teníase e *Hymenolepis* | Teníase: fezes 1 e 3 meses depois |
+## conteudo\condutas\parasitoses-micoses.md:64 [1]
+| [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} 1×/dia — sem máx. definido na fonte | Sistêmico | 1–2 dias |
+## conteudo\condutas\parasitoses-micoses.md:77 [1]
+| [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} — sem máx. definido na fonte | Alternativa, ≥ 15 kg | SBP repete em 7 dias; não na gestação |
+## conteudo\condutas\parasitoses-micoses.md:93 [1]
+| [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} — sem máx. definido na fonte | Falha do tópico, ≥ 15 kg | Repetir em 7–14 dias; graves até 400 mcg/kg |
+## conteudo\condutas\pcr-crianca.md:91 [1]
+| Hipovolemia | Cristaloide isotônico {peso:10:mL:0} e reavaliar — sem máx. definido; titular pela resposta |
+## conteudo\condutas\sedoanalgesia-pos-iot.md:30 [1]
+| [Fentanil](#farmaco-fentanil) | 0,7–2,5 mcg/kg/h | 50 mL + 50 mL de SF 0,9% (25 mcg/mL): {peso:0.028-0.1:mL/h:1} | Hipotensão, depressão respiratória |
+## conteudo\condutas\sedoanalgesia-pos-iot.md:31 [1]
+| [Morfina](#farmaco-morfina) | 0,07–0,5 mg/kg/h | 20 mg em 100 mL de SF 0,9% (0,2 mg/mL): {peso:0.35-2.5:mL/h:1} | Acumula na disfunção renal; evitar na hepática |
+## conteudo\condutas\sedoanalgesia-pos-iot.md:42 [1]
+| [Propofol](#farmaco-propofol) 1% | 5–50 mcg/kg/min | Puro (10 mg/mL): {peso:0.03-0.3:mL/h:1} | **Preferir a benzodiazepínico**; hipotensão, triglicérides, síndrome da infusão |
+## conteudo\condutas\sedoanalgesia-pos-iot.md:43 [1]
+| [Dexmedetomidina](#farmaco-dexmedetomidina) | 0,2–0,7 mcg/kg/h (até 1,4) | 2 mL + 48 mL de SF 0,9% (4 mcg/mL): {peso:0.05-0.175:mL/h:1} | Sedação leve; bradicardia, hipotensão. Sem ataque |
+## conteudo\condutas\sedoanalgesia-pos-iot.md:44 [1]
+| [Midazolam](#farmaco-midazolam) | 0,02–0,1 mg/kg/h (máx. 0,2) | 20 mL + 80 mL de SF 0,9% (1 mg/mL): {peso:0.02-0.1:mL/h:1} | Preferir propofol ou dexmedetomidina; acumula em rim e fígado |
+## conteudo\condutas\sedoanalgesia-pos-iot.md:45 [1]
+| [Cetamina](#farmaco-cetamina) | 0,1–0,4 mg/kg/h (máx. 2) | 10 mL + 240 mL de SF 0,9% (2 mg/mL): {peso:0.05-0.2:mL/h:1} | Adjuvante, poupa opioide; alucinação |
+## conteudo\condutas\sedoanalgesia-pos-iot.md:63 [1]
+| [Cisatracúrio](#farmaco-cisatracurio) | 3 mcg/kg/min (0,5–10) | 50 mL + 50 mL de SF 0,9% (1 mg/mL): {peso:0.18:mL/h:1} |
+## conteudo\condutas\sedoanalgesia-pos-iot.md:64 [1]
+| [Rocurônio](#farmaco-rocuronio) | 5–10 mcg/kg/min (AMIB/SBPT 2024) | 10 mL + 90 mL de SF 0,9% (1 mg/mL): {peso:0.3-0.6:mL/h:1} |
+## conteudo\condutas\sindrome-coronariana-aguda.md:82 [1]
+| **[Enoxaparina](#farmaco-enoxaparina)** — < 75 anos | **30 mg EV** + {peso:1:mg:0:100} SC; depois {peso:1:mg:0} SC 12/12 h | Anticoagulante junto com o trombolítico | 2 primeiras doses SC: máx. 100 mg. ClCr < 30: SC 1×/dia |
+## conteudo\condutas\sindrome-coronariana-aguda.md:83 [2]
+| **Enoxaparina** — ≥ 75 anos | **Sem bolus;** {peso:0.75:mg:0:75} SC nas 2 primeiras doses; depois {peso:0.75:mg:0} SC 12/12 h (sem máx. definido) | Idem | 2 primeiras doses: máx. 75 mg. ClCr < 30: {peso:1:mg:0} SC 1×/dia |
+## conteudo\condutas\sindrome-coronariana-aguda.md:99 [1]
+| **[Heparina não fracionada](#farmaco-heparina)** | {peso:70-100:UI:0} EV na sala — sem máx. definido na fonte | Todos na ICP | Menos se usar inibidor de GP IIb/IIIa (não é rotina) |
+## conteudo\condutas\sindrome-coronariana-aguda.md:133 [2]
+| **[Enoxaparina](#farmaco-enoxaparina)** | {peso:1:mg:0} SC 12/12 h. **> 75 anos: {peso:0.75:mg:0}** (diretriz SBC; a bula não reduz) — sem máx. definido na fonte | 1ª escolha sem cateterismo imediato | ClCr 15–30: 1×/dia; < 15: não usar. Não trocar para heparina não fracionada no meio |
+## conteudo\condutas\sindromes-febris.md:76 [1]
+| Artesunato injetável | {peso:2.4:mg:0} EV (ou IM) às 0, 12 e 24 h; depois 1×/dia — sem máx. definido na fonte | Qualquer sinal de gravidade, inclusive na gestação | Menor de 20 kg: 3 mg/kg. Quando tolerar VO, completar com o esquema da espécie. Parenteral por no máximo 7 dias |
+## conteudo\condutas\sindromes-febris.md:127 [2]
+| Anfotericina B lipossomal | {peso:3:mg/dia:0} por 7 dias (ou {peso:4:mg/dia:0} por 5 dias) — sem máx. definido na fonte | Critérios abaixo | Função renal, K e Mg; diluir em SG 5% |
+## conteudo\condutas\toxindromes-antidotos.md:81 [1]
+| [Bicarbonato de sódio](#farmaco-bicarbonato-sodio) | {peso:1-2:mEq:0} EV em bolus, repetir até estreitar o QRS — sem máx. definido; titular pela resposta | Bloqueio de canal de sódio: **QRS > 100 ms**, arritmia ventricular ou hipotensão no tricíclico | pH máximo 7,55. |
+## conteudo\condutas\toxindromes-antidotos.md:83 [3]
+| [Insulina regular](#farmaco-insulina-regular) em alta dose | {peso:1:U:0} em bolus + {peso:1:U/h:0}; titular até {peso:10:U/h:0} — sem máx. definido; titular pela resposta | Choque, sobretudo com disfunção do VE | Glicose junto; vigiar glicemia e potássio; efeito em 30–60 min. |
+## conteudo\condutas\toxindromes-antidotos.md:97 [1]
+- Criança: 0,02–0,06 mg/kg ({peso:0.02-0.06:mg:2}), dobrando até a resposta; sem dose máxima (bula BR).
+## conteudo\condutas\toxindromes-antidotos.md:109 [3]
+| Fomepizol | {peso:15:mg:0} EV em 30 min; depois {peso:10:mg:0} 12/12 h por 4 doses, então {peso:15:mg:0} 12/12 h. Na diálise, a cada 4 h — sem máx. definido na fonte | Intoxicação confirmada ou suspeita | Diluir em 100 mL de SF 0,9% ou SG 5%. Manter até álcool tóxico < 25 mg/dL. |
+## conteudo\condutas\toxindromes-antidotos.md:110 [4]
+| Etanol 10% EV | {peso:8:mL:0} em 30–60 min; depois {peso:0.8-1.3:mL/h:0} (etilista {peso:1.5:mL/h:0}; na diálise {peso:2.5-3.5:mL/h:0}) — sem máx. definido; titular pela resposta | Alternativa ao fomepizol | 100 mL de etanol absoluto + 900 mL de SG 5%. Alvo de etanolemia 100–150 mg/dL; glicemia e etanolemia a cada 1–2 h. |
+## conteudo\condutas\toxindromes-antidotos.md:128 [1]
+| **Metemoglobinemia** (SpO₂ ~85% que não sobe, sangue achocolatado) | Azul de metileno {peso:1-2:mg:0} EV se > 20% ou sintomático; repetir em 30–60 min (máx. 7 mg/kg/dia). Deficiência de G6PD: não funciona |
+## conteudo\condutas\tromboembolismo-venoso.md:61 [3]
+| **[Heparina não fracionada](#farmaco-heparina)** | **Bolus {peso:80:UI:0} EV, depois {peso:18:UI/h:0}** — {peso:0.18:mL/h:1} da solução de 100 UI/mL (25.000 UI em 250 mL de SF 0,9%) — sem máx. definido; titular pela resposta | **TEP com instabilidade hemodinâmica** (e considerar trombólise); ClCr < 15; com varfarina se ClCr 15–50 ou risco alto de sangramento | TTPa a cada ~4 h no início; ajustar pelo nomograma da ficha |
+## conteudo\condutas\tromboembolismo-venoso.md:62 [3]
+| **[Enoxaparina](#farmaco-enoxaparina)** | **{peso:1:mg:0} SC 12/12 h** ou {peso:1.5:mg:0} SC 1×/dia. ClCr < 30: {peso:1:mg:0} SC 1×/dia — sem máx. definido na fonte | Apixabana e rivaroxabana não servem: ≥ 5 dias antes de dabigatrana ou edoxabana, ou junto com varfarina; ClCr < 15; câncer ativo; SAF triplo-positiva (com varfarina) | A idade não muda a dose na TVP/TEP (0,75 mg/kg em ≥ 75 anos é do IAM com supra) |
+## farmacos\aciclovir.md:17 [1]
+> [!dose] {peso:10:mg:0} EV a cada 8 h por 10 dias (bula BR) — sem máx. definido na fonte
+## farmacos\aciclovir.md:25 [1]
+- **Divergência:** a bula brasileira calcula por superfície corporal; a americana usa {peso:20:mg:0} a cada 8 h (bula EUA); sem máx. definido na fonte.
+## farmacos\aciclovir.md:29 [1]
+> [!dose] {peso:10:mg:0} EV a cada 8 h por 10 dias (bula BR) — sem máx. definido na fonte
+## farmacos\aciclovir.md:35 [1]
+> [!dose] ≥ 12 anos: {peso:5:mg:0} a cada 8 h (bula BR) — sem máx. definido na fonte
+## farmacos\aciclovir.md:38 [1]
+- Criança de 3 meses a 12 anos: 250 mg/m² a cada 8 h (bula BR). A americana usa {peso:10:mg:0} a cada 8 h (bula EUA); sem máx. definido na fonte.
+## farmacos\aciclovir.md:43 [1]
+- Primeiro episódio grave no imunocompetente, ≥ 12 anos: {peso:5:mg:0} EV a cada 8 h por 5 dias (bula BR); sem máx. definido na fonte.
+## farmacos\aciclovir.md:49 [1]
+> [!dose] Imunossuprimido ≥ 12 anos: {peso:10:mg:0} EV 8/8 h (bula BR) — sem máx. definido na fonte
+## farmacos\aciclovir.md:52 [1]
+- Imunocompetente que precise de EV: {peso:5:mg:0} a cada 8 h (bula BR); sem máx. definido na fonte.
+## farmacos\aciclovir.md:53 [1]
+- Criança de 3 meses a 12 anos: 500 mg/m² se imunossuprimida, 250 mg/m² se não, a cada 8 h (bula BR). A americana usa {peso:20:mg:0} na imunossuprimida (bula EUA); sem máx. definido na fonte.
+## farmacos\adrenalina.md:23 [1]
+- **Infusão:** 1 mg (1 mL de 1 mg/mL) em 100 mL de SF 0,9% (10 mcg/mL), em bomba e via própria; começar com {peso:0.5-1:mL/h:0} (0,5–1 mL/kg/h, adulto e criança) e titular; pode ser em veia periférica, com ECG, oximetria e PA a cada 5 min (RCUK); sem máx. definido; titular pela resposta.
+## farmacos\adrenalina.md:44 [1]
+> [!dose] {peso:0.05-2:mcg/min:1} EV em infusão, pela PAM (bula EUA) — sem máx. definido; titular pela resposta
+## farmacos\atropina.md:51 [1]
+- Organofosforado: 0,02–0,06 mg/kg ({peso:0.02-0.06:mg:2}), dobrando até a resposta, sem máximo (bula BR).
+## farmacos\cetamina.md:19 [1]
+> [!dose] Cetamina racêmica: {peso:1-2:mg:0} EV em 60 s (DAS UTI) — sem máx. definido na fonte
+## farmacos\cetamina.md:42 [1]
+- **Ketamin (escetamina) 50 mg/mL:** frasco-ampola de 10 mL = 500 mg; Ketamin NP, ampola de 2 mL = 100 mg, sem conservante, dose única (bula BR). {peso:0.02-0.04:mL:1} de 50 mg/mL = 1–2 mg/kg.
+## farmacos\cisatracurio.md:19 [1]
+> [!dose] Adulto: {peso:0.15-0.2:mg:1} EV em 5–10 s (bula EUA) — sem máx. definido na fonte
+## farmacos\cisatracurio.md:47 [1]
+- **2 mg/mL: ampolas de 5 mL = 10 mg e de 10 mL = 20 mg** (bula BR). {peso:0.075-0.1:mL:1} = 0,15–0,2 mg/kg.
+## farmacos\dobutamina.md:20 [1]
+> [!dose] {peso:2.5-10:mcg/min:0} EV em infusão (bula BR) — sem máx. definido; titular pela resposta
+## farmacos\dobutamina.md:31 [1]
+> [!dose] Em geral {peso:5-20:mcg/min:0} (bula BR) — sem máx. definido; titular pela resposta
+## farmacos\dopamina.md:20 [1]
+> [!dose] Começar com {peso:1-5:mcg/min:0} EV · usual 5–10 mcg/kg/min (bula BR) — sem máx. definido; titular pela resposta
+## farmacos\dopamina.md:36 [1]
+> [!dose] Na bula americana, inicial {peso:2-5:mcg/min:0}, desde o nascimento (bula EUA) — sem máx. definido; titular pela resposta
+## farmacos\enoxaparina.md:20 [2]
+> [!dose] {peso:1:mg:0} SC 12/12 h · ou {peso:1.5:mg:0} 1×/dia (bula BR) — sem máx. definido na fonte
+## farmacos\enoxaparina.md:29 [1]
+> [!dose] {peso:1:mg:0} SC a cada 12 h, com AAS (bula BR) — sem máx. definido na fonte
+## farmacos\enoxaparina.md:35 [1]
+> [!dose] < 75 anos: 30 mg EV + {peso:1:mg:0:100} SC; depois {peso:1:mg:0} SC 12/12 h (sem máx. definido) (bula BR)
+## farmacos\enoxaparina.md:38 [1]
+- **75 anos ou mais: sem bolus; {peso:0.75:mg:0:75} SC nas 2 primeiras doses; depois {peso:0.75:mg:0} SC a cada 12 h**, no máximo 75 mg em cada uma das 2 primeiras doses (bula BR).
+## farmacos\enoxaparina.md:40 [1]
+- Angioplastia: última dose SC há menos de 8 h, nada a mais; há mais de 8 h, {peso:0.3:mg:0} EV em bolus antes de insuflar o balão (bula BR); sem máx. definido na fonte.
+## farmacos\enoxaparina.md:76 [4]
+| **< 30 mL/min** | Profilaxia: **20 mg SC 1 vez ao dia** (bula americana: 30 mg) · TVP ou TEP, angina instável, IAM sem supra: **{peso:1:mg:0} SC 1 vez ao dia** · IAM com supra < 75 anos: 30 mg EV + {peso:1:mg:0} SC, depois {peso:1:mg:0} SC 1 vez ao dia · ≥ 75 anos: {peso:1:mg:0} SC 1 vez ao dia, sem bolus; 1ª dose SC no máx. 100 mg (bula BR) — sem máx. definido na fonte |
+## farmacos\fenobarbital.md:20 [1]
+- Por peso: {peso:15:mg:0}; sem máx. definido na fonte.
+## farmacos\fenobarbital.md:48 [1]
+- Por peso: {peso:15-20:mg:0}; sem máx. definido na fonte.
+## farmacos\fentanil.md:21 [1]
+- Dose baixa da bula: {peso:2:mcg:0} (bula BR); sem máx. definido na fonte.
+## farmacos\fentanil.md:26 [1]
+> [!dose] 50–100 mcg IM ou EV lento · dose baixa {peso:2:mcg:0} (bula BR) — sem máx. definido na fonte
+## farmacos\fentanil.md:47 [1]
+- **50 mcg/mL**: ampolas de 2 mL = 100 mcg e de 5 mL = 250 mcg; também bolsa de 20 mcg/mL para infusão (bula BR; cristalia-portfolio). A americana tem ampola de 10 mL (bula EUA). 1 mL = 50 mcg; {peso:0.04:mL:1} = 2 mcg/kg.
+## farmacos\fibrinogenio.md:28 [1]
+> [!dose] Nível desconhecido: {peso:70:mg:0} EV (bula) — sem máx. definido na fonte
+## farmacos\gentamicina.md:16 [1]
+> [!dose] {peso:3-6:mg:0} EV 1×/dia, por 7–10 dias (CIMA) — sem máx. definido na fonte
+## farmacos\gentamicina.md:20 [1]
+- **Profilaxia cirúrgica:** {peso:5:mg:0} em dose única (Nebraska 2026, ASHP/IDSA); sem máx. definido na fonte.
+## farmacos\gentamicina.md:25 [1]
+> [!dose] {peso:3:mg:0}/dia EV ou IM: 1×/dia, 12/12 h ou 8/8 h (bula BR) — sem máx. definido na fonte
+## farmacos\gentamicina.md:32 [1]
+> [!dose] Grave: {peso:1:mg:0} de 8/8 h (bula BR) — sem máx. definido na fonte
+## farmacos\gentamicina.md:38 [1]
+> [!dose] {peso:2-2.5:mg:0} de 8/8 h (bula BR) — sem máx. definido na fonte
+## farmacos\gluconato-calcio.md:20 [1]
+- Infusão contínua: {peso:5.4-21.5:mg/h:0}, ajustando pelo cálcio (bula EUA); sem máx. definido; titular pela resposta.
+## farmacos\insulina-glargina.md:18 [1]
+> [!dose] {peso:0.2:U:0} ou até 10 U 1×/dia (bula) — sem máx. definido; titular pela resposta
+## farmacos\insulina-nph.md:19 [1]
+> [!dose] 10 U ou {peso:0.1-0.2:U:0} ao deitar (PCDT) — sem máx. definido; titular pela resposta
+## farmacos\insulina-regular.md:20 [1]
+- Por peso: {peso:0.1:U/h:1}; sem máx. definido; titular pela resposta.
+## farmacos\insulina-regular.md:23 [1]
+- Glicemia < 250 mg/dL: acrescentar SG 5–10% e **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}); manter ~200 até resolver a cetoacidose (ADA 2024); sem máx. definido; titular pela resposta.
+## farmacos\ivermectina.md:16 [1]
+> [!dose] {peso:200:mcg:0} VO, dose única (bula) — sem máx. definido na fonte
+## farmacos\ivermectina.md:23 [1]
+> [!dose] {peso:200:mcg:0} VO, dose única (bula espanhola) — sem máx. definido na fonte
+## farmacos\manitol.md:16 [1]
+> [!dose] {peso:0.25:g:0} (0,25 g/kg) EV a cada 6–8 h (bula) — sem máx. definido na fonte
+## farmacos\manitol.md:18 [1]
+- É a dose com que se atinge a queda máxima da PIC no adulto, em geral; no 20%, {peso:1.25:mL:0} (bula).
+## farmacos\manitol.md:33 [1]
+> [!dose] {peso:200:mg:0} (200 mg/kg) EV em 3–5 min (bula) — sem máx. definido na fonte
+## farmacos\midazolam.md:29 [1]
+> [!dose] Manutenção: {peso:0.02-0.1:mg/h:1} (0,02–0,1 mg/kg/h; máx. 0,2) (SATI 2021) — sem máx. definido; titular pela resposta
+## farmacos\midazolam.md:38 [1]
+> [!dose] Idoso ou grave sem pré-medicação: {peso:0.15-0.2:mg:1} EV em 20–30 s (bula BR) — sem máx. definido na fonte
+## farmacos\nitroprussiato.md:19 [1]
+> [!dose] {peso:0.25-10:mcg/min:0} (0,25–10 mcg/kg/min) (SBC 2025) — sem máx. definido; titular pela resposta
+## farmacos\praziquantel.md:18 [1]
+- Dose: {peso:5-10:mg:0} (bula-cestox); sem máx. definido na fonte.
+## farmacos\praziquantel.md:25 [1]
+- Dose: {peso:15-25:mg:0} (bula-cestox); sem máx. definido na fonte.
+## farmacos\propofol.md:19 [1]
+> [!dose] Grave ou idoso: {peso:1-1.5:mg:0} EV, titulando (bula EUA) — sem máx. definido na fonte
+## farmacos\propofol.md:22 [1]
+- Bula brasileira: adulto < 55 anos costuma precisar de **{peso:1.5-2.5:mg:0}**, ~40 mg a cada 10 s; acima disso e em ASA III–IV, menos e mais devagar (~20 mg a cada 10 s) (bula BR); sem máx. definido na fonte.
+## farmacos\propofol.md:52 [1]
+- **Propofol 1% = 10 mg/mL**: ampola de 10 mL, frascos-ampola de 20 e 50 mL (bula BR). {peso:0.1-0.15:mL:1} = 1–1,5 mg/kg.
+## farmacos\rocuronio.md:19 [1]
+> [!dose] {peso:1.2:mg:0} EV (DAS 2025) — sem máx. definido na fonte
+## farmacos\rocuronio.md:56 [1]
+- **10 mg/mL**: frasco de 5 mL = 50 mg (bula BR). {peso:0.12:mL:1} = 1,2 mg/kg.
+## farmacos\sais-reidratacao.md:25 [1]
+> [!dose] {peso:50-100:mL} de SRO VO em 4–6 h (MS) — sem máx. definido; titular pela resposta
+## farmacos\succinilcolina.md:19 [1]
+> [!dose] {peso:1.5:mg:0} EV (DAS 2025) — sem máx. definido na fonte
+## farmacos\succinilcolina.md:39 [1]
+- **Frasco-ampola de pó de 100 mg ou 500 mg** (bula BR). 100 mg em 10 mL = **10 mg/mL**; em 2 mL = 50 mg/mL — conferir antes de aspirar (bula BR). {peso:0.15:mL:1} de 10 mg/mL = 1,5 mg/kg.
+## farmacos\valproato-divalproato.md:25 [1]
+> [!dose] {peso:25:mg:0} 1×/dia → nível 85–125 µg/mL (bula) — sem máx. definido na fonte
+## farmacos\valproato-divalproato.md:31 [1]
+> [!dose] {peso:10-15:mg:0}/dia → ↑ por semana · máx. 60 mg/kg (bula) — sem máx. definido na fonte
+## farmacos\zinco.md:18 [1]
+- {peso:1-3:mg:0} por dia, 1×/dia, até os sinais e sintomas desaparecerem (MSD).
+SEM 201 TOTAL 463
