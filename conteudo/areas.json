@@ -78,6 +78,12 @@
   "pendentes": []
  },
  {
+  "id": "ped",
+  "nome": "Pediatria",
+  "icone": "heart",
+  "pendentes": []
+ },
+ {
   "id": "oftalmo",
   "nome": "Oftalmologia",
   "icone": "leaf",
