@@ -124,7 +124,7 @@ A ENMG **não é rotina** na polineuropatia típica com causa definida. Ela loca
 ### Fármacos e toxinas
 
 - Quimioterápicos (platinas, taxanos, vincristina, bortezomibe).
-- Isoniazida, metronidazol, dapsona, estavudina, talidomida.
+- [Isoniazida](#farmaco-isoniazida), metronidazol, [dapsona](#farmaco-dapsona), estavudina, [talidomida](#farmaco-talidomida).
 - Amiodarona, fenitoína, colchicina, estatinas.
 - **Excesso de piridoxina.**
 - Chumbo, arsênio, mercúrio, tálio, solventes.

@@ -136,7 +136,7 @@ Suspeitar de **acidose com ânion-gap e gap osmolar altos** (> 10); no metanol, 
 | QRS > 100 ms | Tricíclico, cocaína, difenidramina, antiarrítmico |
 | R alta em aVR (> 3 mm) | Reforça tricíclico |
 | QT longo | Antipsicótico, metadona, antiarrítmico, macrolídeo |
-| Acidose com ânion-gap alto | Metanol, etilenoglicol, salicilato, metformina, cetoacidose, isoniazida |
+| Acidose com ânion-gap alto | Metanol, etilenoglicol, salicilato, metformina, cetoacidose, [isoniazida](#farmaco-isoniazida) |
 | Gap osmolar alto | Metanol, etilenoglicol, isopropanol |
 | Alcalose respiratória e depois acidose | Salicilato |
 | Bradicardia e hipotensão refratária | Betabloqueador, bloqueador de cálcio, digoxina, clonidina, organofosforado |

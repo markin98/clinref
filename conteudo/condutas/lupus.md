@@ -69,7 +69,7 @@ Use diante de suspeita de lúpus (pele, articulação, serosa, sangue, rim ou si
 | Situação | O que fazer |
 |---|---|
 | Pele localizada | Fotoproteção, corticoide tópico, hidroxicloroquina |
-| Pele refratária | [Metotrexato](#farmaco-metotrexato) 10–25 mg/semana ou [azatioprina](#farmaco-azatioprina); talidomida só sem chance de gravidez |
+| Pele refratária | [Metotrexato](#farmaco-metotrexato) 10–25 mg/semana ou [azatioprina](#farmaco-azatioprina); [talidomida](#farmaco-talidomida) só sem chance de gravidez |
 | Artrite | AINE (sem nefrite), antimalárico ou corticoide; refratária: metotrexato |
 | Pleurite e pericardite | AINE; se não responde, corticoide em dose moderada e azatioprina |
 | Miocardite | Corticoide em dose alta ou pulso; azatioprina ou [ciclofosfamida](#farmaco-ciclofosfamida) |

@@ -50,7 +50,7 @@ Categoria 1: sem restrição; 2: benefício supera risco; 3: evitar, salvo sem a
 - Fumante ≥ 35 anos com < 15 cigarros/dia; PA 140–159×90–99 ou hipertensão controlada.
 - Amamentando de 6 semanas a 6 meses; sem amamentar, < 21 dias do parto sem outro fator.
 - Câncer de mama tratado há mais de 5 anos sem doença.
-- **Lamotrigina** sozinha; rifampicina; fenitoína, carbamazepina, barbitúricos, primidona, topiramato, oxcarbazepina.
+- **Lamotrigina** sozinha; [rifampicina](#farmaco-rifampicina); fenitoína, carbamazepina, barbitúricos, primidona, topiramato, oxcarbazepina.
 - Doença de vesícula em tratamento clínico ou atual.
 
 #### Progestagênio só e DIU
@@ -60,7 +60,7 @@ Categoria 1: sem restrição; 2: benefício supera risco; 3: evitar, salvo sem a
 | Câncer de mama atual | Nenhum hormonal (4); DIU de cobre |
 | PA ≥ 160×100 ou doença vascular | Injetável trimestral: evitar (3) |
 | TVP ou TEP aguda | Progestagênio: categoria 3; DIU de cobre |
-| Anticonvulsivante indutor ou rifampicina | Minipílula: evitar (3); injetável (1) ou DIU |
+| Anticonvulsivante indutor ou [rifampicina](#farmaco-rifampicina) | Minipílula: evitar (3); injetável (1) ou DIU |
 | Sangramento vaginal suspeito, sem diagnóstico | Investigar antes; injetável e implante 3; não inserir DIU (4) |
 | Cervicite purulenta, clamídia, gonorreia ou DIP atual | Não inserir DIU (4) |
 

@@ -49,7 +49,7 @@ Depois, teste rápido do exposto e da fonte:
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Tenofovir + lamivudina + dolutegravir | TDF/3TC 300/300 mg 1 cp/dia + DTG 50 mg 1 cp/dia, por 28 dias | Preferencial, inclusive na gestante | **DTG 12/12 h** com rifampicina, [carbamazepina](#farmaco-carbamazepina), [fenitoína](#farmaco-fenitoina) ou [fenobarbital](#farmaco-fenobarbital); eleva a metformina |
+| Tenofovir + lamivudina + dolutegravir | TDF/3TC 300/300 mg 1 cp/dia + DTG 50 mg 1 cp/dia, por 28 dias | Preferencial, inclusive na gestante | **DTG 12/12 h** com [rifampicina](#farmaco-rifampicina), [carbamazepina](#farmaco-carbamazepina), [fenitoína](#farmaco-fenitoina) ou [fenobarbital](#farmaco-fenobarbital); eleva a metformina |
 | Zidovudina + lamivudina + dolutegravir | AZT/3TC 300/150 mg 12/12 h + DTG 50 mg/dia | Se não puder tenofovir | TDF pede cautela se TFG < 50, DM, HAS descontrolada ou doença renal; não usar na lesão renal aguda |
 | Tenofovir + lamivudina + darunavir + ritonavir | TDF/3TC 1 cp + darunavir 800 mg + ritonavir 100 mg, 1x/dia | Se não puder dolutegravir | Muitas interações. Gestante: darunavir 600 + ritonavir 100 mg 12/12 h |
 

@@ -81,7 +81,7 @@ Use diante de tremor, sudorese, ansiedade, alucinação, convulsão ou confusão
 
 - Alta com CIWA-Ar estável abaixo de 10; receita curta de benzodiazepínico (1–2 dias) até o retorno, não para quem está intoxicado.
 - Encaminhar (UBS, CAPS AD) e já discutir [prevenção de recaída](#tema-alcool-recaida).
-- Rastrear o uso de álcool: [AUDIT](#ferramenta-audit).
+- Rastrear o uso de álcool: [AUDIT](#ferramenta-audit) ou [CAGE](#ferramenta-cage).
 
 ## Quadro clínico
 

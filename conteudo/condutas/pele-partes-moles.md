@@ -139,6 +139,7 @@ Infecção = 2 ou mais: edema ou induração, eritema, dor, calor, secreção pu
 | [Vancomicina](#farmaco-vancomicina) | 15–20 mg/kg EV 8/8–12/12 h, após ataque (ficha) | Somar se suspeita de MRSA | Nível e rim |
 
 - Estreptococo do grupo A confirmado: [penicilina cristalina](#farmaco-penicilina-cristalina) + clindamicina.
+- No períneo ou genital: ver [Gangrena de Fournier](#tema-gangrena-fournier).
 
 ## Em outras condutas
 

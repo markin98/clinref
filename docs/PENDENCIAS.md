@@ -17,7 +17,10 @@ Levantado em 2026-12-31. Quem resolver um item apaga a linha no mesmo PR.
 - [ ] **8 divergências de psicofármacos** (conduta × ficha): midazolam IM, olanzapina na mania, clorpromazina, desvenlafaxina, trazodona, amitriptilina, imipramina, clonazepam. Lista de 07/12, **não reconferida**.
 - [ ] **Calculadoras × condutas:** cortes da CIWA-Ar, cálcio corrigido, limite de correção do sódio (12 × 10), sepse (SSC 2021), pH na gasometria.
 - [ ] **Psiquiatria, teto que diverge entre PCDT e ficha:** clozapina (800 × 900 mg/dia) e risperidona no TEA acima de 45 kg (3,5 × 2,5 mg/dia). Haloperidol, lítio e lamotrigina **não comparados**.
-- [ ] **Priapismo sem a dose de fenilefrina.**
+- [ ] **Esquizoafetivo, PCDT 2021 × ficha/bula:** haloperidol decanoato (até 200 mg/mês, 400 no início × 150, 300 nos graves), clorpromazina (1 × 2 g/dia), clozapina, quetiapina (800 × 750).
+- [ ] **Demência:** risperidona na psicose (ABN até 3 mg × bula 2 mg); doses da ABN são para Alzheimer grave.
+- [ ] **Fichas novas sem bula brasileira lida:** rifapentina, Vosevi, clofazimina, bismuto; rivastigmina e outras por cópia em site de terceiros.
+- [ ] **Parto de urgência × ficha:** ocitocina (SAMU × bula), ácido tranexâmico (10 min × bula 20 min), misoprostol 800 mcg.
 - [ ] **Esquema antirrábico** pela nota técnica atual.
 - [ ] **PCR pediátrica:** sem adrenalina traqueal e bicarbonato; a fonte britânica diverge de si mesma em atropina (0,5 × 0,6 mg) e na 2ª amiodarona (150 × 300 mg).
 
@@ -45,15 +48,14 @@ Já avisado no próprio texto, é forma ou é conteúdo novo.
 
 ### Conteúdo novo
 
-- [ ] Condutas que faltam: transtornos alimentares, deficiência intelectual, tratamento do transtorno esquizoafetivo, gangrena de Fournier.
+- [ ] C-SSRS: só com autorização escrita da Columbia; PANSS fora (comercial).
+- [ ] Hepatite C: retratamento e sachê infantil; hanseníase: clofazimina no eritema nodoso da criança.
 - [ ] Choque elétrico, torção testicular e priapismo apoiados só no MSD; diretrizes de abdome (WSES) lidas em trechos.
-- [ ] Fichas sem cadastro: bismuto, tetraciclina, rifapentina, isoniazida, rifampicina, dapsona, clofazimina, talidomida, antivirais da hepatite C, anti-D, lidocaína tópica.
 - [ ] Fichas sem conduta que as use (cerca de 100).
-- [ ] Pediatria: midazolam IM abaixo de 13 kg; neonatologia.
 
 ### App e arrumação
 
-- [ ] Escalas GAD-7, C-SSRS, CAGE e PANSS; checklists DSM do CERSAM.
+- [ ] Checklists DSM do CERSAM (não copiar os critérios).
 - [ ] Índice de `farmacos/README.md`.
 - [ ] Opcional: tirar os links "guia anterior".
 - [ ] Apagar a cópia `clinref-scratch-backup` (só com o "sim" do dono).

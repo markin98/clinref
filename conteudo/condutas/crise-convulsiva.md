@@ -3,9 +3,9 @@ titulo: Crise convulsiva e estado de mal epiléptico
 area: neuro
 ordem: 6
 tags: convulsão estado de mal epiléptico fenitoína levetiracetam valproato midazolam refratário
-fontes: aes-estado-de-mal, arq-neuro-estado-de-mal, nice-epilepsia, esett, aes-mal-refratario, fda-fenitoina, fda-fenobarbital, cima-diazepam-inj
-status: revisado
-atualizado: 2026-12-30
+fontes: aes-estado-de-mal, arq-neuro-estado-de-mal, nice-epilepsia, esett, aes-mal-refratario, fda-fenitoina, fda-fenobarbital, cima-diazepam-inj, ms-epilepsia-urgencia-2018, hc-ufmg-mal-2025, stanford-eme-ped
+status: rascunho
+atualizado: 2026-12-31
 ---
 
 Use diante de crise convulsiva em curso ou crises repetidas. **Crise convulsiva por 5 min ou mais é estado de mal**: tratar. Na criança com febre, ver [Emergências pediátricas](#tema-emergencias-pediatricas).
@@ -31,6 +31,7 @@ Use diante de crise convulsiva em curso ou crises repetidas. **Crise convulsiva 
 |---|---|---|---|
 | [Diazepam](#farmaco-diazepam) EV | {peso:0.15-0.2:mg:1:10} por dose; pode repetir 1 vez | Com acesso venoso | No mínimo 1 min a cada 5 mg; não diluir. |
 | [Midazolam](#farmaco-midazolam) IM | 10 mg se > 40 kg; 5 mg se 13–40 kg; dose única | Sem acesso venoso | Não esperar o acesso para tratar. |
+| [Midazolam](#farmaco-midazolam) IM ou intranasal — **criança < 13 kg** | {peso:0.2:mg:1:10} (ampola de 5 mg/mL: {peso:0.04:mL:2:2}) | Sem acesso venoso | Máximo publicado: 10 mg; abaixo de 13 kg a conta não passa de 2,6 mg. Conferir a concentração; oximetria e material de via aérea. |
 
 - Segunda dose se a crise não parar em 5–10 min da primeira (NICE).
 - **Não subdosar**: dose baixa e atraso levam à refratariedade.

@@ -65,7 +65,7 @@ Use diante de exantema associado a medicamento com sinais de gravidade ou suspei
 
 - **SSJ/NET:** pródromo gripal de até uma semana; a lesão começa no tronco, com alvos atípicos e máculas purpúricas que viram bolhas flácidas.
 - **DRESS:** febre, exantema, edema de face, linfonodos e acometimento de órgão, sobretudo o fígado.
-- **Drogas de maior risco:** alopurinol, carbamazepina, [lamotrigina](#farmaco-lamotrigina), fenitoína, fenobarbital, sulfas (SMX-TMP), sulfassalazina, nevirapina, AINE oxicam (SSJ/NET); no DRESS também dapsona, betalactâmicos, minociclina e [vancomicina](#farmaco-vancomicina).
+- **Drogas de maior risco:** alopurinol, carbamazepina, [lamotrigina](#farmaco-lamotrigina), fenitoína, fenobarbital, sulfas (SMX-TMP), sulfassalazina, nevirapina, AINE oxicam (SSJ/NET); no DRESS também [dapsona](#farmaco-dapsona), betalactâmicos, minociclina e [vancomicina](#farmaco-vancomicina).
 
 ## Diagnóstico diferencial
 

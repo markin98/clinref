@@ -33,7 +33,7 @@ Use diante de dor ou queimação no epigástrio, empachamento ou saciedade preco
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **Quádrupla com bismuto** | IBP 12/12 h + subcitrato de bismuto 240 mg 12/12 h + tetraciclina 500 mg 6/6 h + [metronidazol](#farmaco-metronidazol) 400–500 mg 6/6 h | Preferida; também na alergia a penicilina | 10–14 dias; bismuto costuma ser manipulado; doxiciclina não substitui a tetraciclina |
+| **Quádrupla com bismuto** | IBP 12/12 h + [subcitrato de bismuto](#farmaco-subcitrato-bismuto) 240 mg 12/12 h + [tetraciclina](#farmaco-tetraciclina) 500 mg 6/6 h + [metronidazol](#farmaco-metronidazol) 400–500 mg 6/6 h | Preferida; também na alergia a penicilina | 10–14 dias; bismuto costuma ser manipulado; doxiciclina não substitui a tetraciclina |
 | [Claritromicina](#farmaco-claritromicina) + [amoxicilina](#farmaco-amoxicilina) | IBP 12/12 h + claritromicina 500 mg 12/12 h + amoxicilina 1 g 12/12 h | Sem bismuto; melhor se somar bismuto ou usar vonoprazana | 14 dias; interações da claritromicina |
 
 - **IBP:** equivalente a 40 mg de [omeprazol](#farmaco-omeprazol) 12/12 h, 30–60 min antes da refeição; vonoprazana 20 mg 12/12 h é alternativa.

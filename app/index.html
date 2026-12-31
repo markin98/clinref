@@ -391,8 +391,8 @@ const TOOLS_POR_AREA={
  cardio:'cha2ds2-va has-bled killip wells-tvp wells-tep qtc prevent',
  resp:'vc',
  neuro:'nihss',
- psiq:'phq9 depressao mania tag panico conversor',
- dep:'ciwa cows audit assist tus',
+ psiq:'phq9 gad7 depressao mania tag panico conversor',
+ dep:'ciwa cows audit cage assist tus',
  renal:'sodio potassio calcio-corrigido bicarbonato osmolaridade anion-gap tfg',
  infecto:'dengue'};
 function areaForTool(id){return Object.keys(TOOLS_POR_AREA).find(a=>TOOLS_POR_AREA[a].split(' ').includes(id))}
@@ -412,8 +412,10 @@ const TOOLS=[
 ['Escalas',[
  ['ciwa','CIWA-Ar','Abstinência alcoólica'],
  ['phq9','PHQ-9','Rastreio e gravidade de depressão'],
+ ['gad7','GAD-7','Rastreio e gravidade de ansiedade'],
  ['cows','COWS','Abstinência de opioides'],
  ['audit','AUDIT','Uso de álcool'],
+ ['cage','CAGE','Rastreio de problema com álcool · 4 perguntas'],
  ['assist','ASSIST (OMS)','Uso de substâncias'],
  ['glasgow','Glasgow','Nível de consciência e TCE · 3 a 15'],
  ['qsofa','qSOFA','Gravidade em suspeita de sepse'],
@@ -693,6 +695,16 @@ ciwa:{t:'CIWA-Ar',render(){const s=LS.get('ciwa',CIWA.map(()=>0));return`<p>Pont
 phq9:{t:'PHQ-9',render(){const O=['Nenhuma vez','Vários dias','Mais da metade','Quase todos'];return`<p>Nas últimas 2 semanas, com que frequência:</p>${PHQ.map((q,i)=>`<div class="item"><div class="q">${i+1}. ${esc(q)}</div><div class="seg" role="group" aria-label="${esc(q)}">${O.map((o,v)=>`<button type="button" data-q="${i}" data-v="${v}" aria-pressed="false">${o}</button>`).join('')}</div></div>`).join('')}<div class="res" aria-live="polite"><span class="sc" id="sc">0</span><span class="lv" id="lv"></span></div><p class="src">Fonte: Kroenke, Spitzer e Williams, 2001. Uso livre.</p>`},
  bind(el){const s=PHQ.map(()=>null);const up=()=>{el.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',s[+b.dataset.q]===+b.dataset.v));const t=s.reduce((a,b)=>a+(b||0),0),n=s.filter(v=>v!==null).length;el.querySelector('#sc').textContent=t;let l=t<5?'Mínima':t<10?'Leve':t<15?'Moderada':t<20?'Moderadamente grave':'Grave';el.querySelector('#lv').innerHTML=`<b>${l}</b><br>${n}/9 respondidos${s[8]>0?'<br><b>Item 9 positivo: avaliar risco suicida agora</b>':''}`};
   el.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b){s[+b.dataset.q]=+b.dataset.v;up()}});up()}},
+gad7:dominios({t:'GAD-7',intro:'Durante as últimas 2 semanas, com que frequência você foi incomodado/a pelos problemas abaixo?',sep:' + ',
+ d:['Sentir-se nervoso/a, ansioso/a ou muito tenso/a','Não ser capaz de impedir ou de controlar as preocupações','Preocupar-se muito com diversas coisas','Dificuldade para relaxar','Ficar tão agitado/a que se torna difícil permanecer sentado/a','Ficar facilmente aborrecido/a ou irritado/a','Sentir medo como se algo horrível fosse acontecer'].map((q,i)=>[`${i+1}. ${q}`,'',[[0,'Nenhuma vez'],[1,'Vários dias'],[2,'Mais da metade dos dias'],[3,'Quase todos os dias']]]),
+ faixa:t=>[t>=15?'15–21 · grave':t>=10?'10–14 · moderada':t>=5?'5–9 · leve':'0–4 · mínima',t>=10?'Rastreio positivo (≥ 10): confirmar o diagnóstico na entrevista.':'Abaixo do ponto de corte de rastreio (10).'],
+ depois:`<a class="go" href="#tema-ansiedade-depressao">Ansiedade e depressão no ambulatório${I.chev}</a>`,
+ fonte:lnk('GAD-7, português do Brasil — formulário oficial (PHQ Screeners; reprodução sem permissão)','https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/GAD7_Portuguese%20for%20Brazil.pdf')+'. Cortes: '+lnk('Spitzer et al., 2006','https://doi.org/10.1001/archinte.166.10.1092')+'.'}),
+cage:marcar({t:'CAGE',intro:'Quatro perguntas de sim ou não sobre o uso de álcool. Marque as respostas "sim".',
+ it:[['Alguma vez o Sr.(a) sentiu que deveria diminuir a quantidade de bebida ou parar de beber?',1],['As pessoas o(a) aborrecem porque criticam o seu modo de beber?',1],['O Sr.(a) se sente culpado pela maneira com que costuma beber?',1],['O Sr.(a) costuma beber pela manhã para diminuir o nervosismo ou a ressaca?',1]],
+ faixa:t=>t>=2?['≥ 2 · rastreio positivo','Sugere problema com álcool: avaliar dependência e abstinência. Não fecha diagnóstico.']:['0–1 · rastreio negativo','Não exclui consumo de risco: para medir o consumo, use o AUDIT.'],
+ depois:`<a class="go" href="#ferramenta-audit">AUDIT${I.chev}</a><a class="go" href="#tema-alcool-recaida">Álcool: prevenção de recaída${I.chev}</a>`,
+ fonte:'Validação brasileira: Masur e Monteiro, 1983. Texto das perguntas: '+lnk('Amaral e Malbergier, Rev. Bras. Psiquiatr., 2004','https://doi.org/10.1590/S1516-44462004000300005')+'.'}),
 tus:{t:'Transtorno por uso de substância',render(){return`<p>Padrão problemático de uso nos últimos 12 meses. Marque os critérios presentes.</p><div>${TUS.map((q,i)=>`<label class="chk"><input type="checkbox" data-i="${i}"><span>${i+1}. ${esc(q)}</span></label>`).join('')}</div><div class="res" aria-live="polite"><span class="sc" id="sc">0</span><span class="lv" id="lv"></span></div><div class="cl info">Tolerância e abstinência <b>não contam</b> quando o uso é de medicação prescrita sob supervisão. Especificar: em remissão inicial (3–12 meses), sustentada (&gt; 12 meses), em ambiente protegido, em terapia de manutenção.</div><a class="go" href="#tema-diagnostico-dual">Diagnóstico dual${I.chev}</a><p class="src">Critérios parafraseados do DSM-5-TR · material do CERSAM AD.</p>`},
  bind(el){const up=()=>{const t=el.querySelectorAll('input:checked').length;el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=t<2?'<b>Não preenche</b><br>Necessário ≥ 2 critérios':t<4?'<b>Leve</b><br>2–3 critérios':t<6?'<b>Moderado</b><br>4–5 critérios':'<b>Grave</b><br>6 ou mais critérios'};el.addEventListener('change',up);up()}},
 conversor:{t:'Conversor de benzodiazepínicos',render(){const o=BZD.map(([n])=>`<option>${n}</option>`).join('');return`<div class="fld"><label for="cf">De</label><select id="cf">${o}</select></div><div class="fld"><label for="cd">Dose diária (mg)</label><input id="cd" type="number" inputmode="decimal" min="0" step="0.25" value="2"></div><div class="fld"><label for="ct">Para</label><select id="ct">${o}</select></div><div class="res" aria-live="polite"><span class="lv" id="lv"></span></div><div class="cl warn">Equivalências de Ashton; outras tabelas divergem em até 2×. <b>Converta para menos e ajuste pela clínica</b> — idosos e hepatopatas, menos ainda.</div><a class="go" href="#tema-desmame-bzd">Protocolo de desmame${I.chev}</a>`},

@@ -45,7 +45,7 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Tenofovir + lamivudina (TDF/3TC) | 300/300 mg, 1 cp/dia | Esquema preferencial, com DTG | **Não iniciar TDF se TFGe < 60** ou lesão renal aguda; cautela em osteoporose, HAS ou DM descontrolados |
-| Dolutegravir (DTG) | 50 mg 1x/dia; **50 mg 12/12 h** com rifampicina, [carbamazepina](#farmaco-carbamazepina), [fenitoína](#farmaco-fenitoina) ou [fenobarbital](#farmaco-fenobarbital) | Esquema preferencial, também na gestante e com TB | Antiácidos com Al/Mg e polivitamínicos: DTG 2 h antes ou 6 h depois; eleva a metformina |
+| Dolutegravir (DTG) | 50 mg 1x/dia; **50 mg 12/12 h** com [rifampicina](#farmaco-rifampicina), [carbamazepina](#farmaco-carbamazepina), [fenitoína](#farmaco-fenitoina) ou [fenobarbital](#farmaco-fenobarbital) | Esquema preferencial, também na gestante e com TB | Antiácidos com Al/Mg e polivitamínicos: DTG 2 h antes ou 6 h depois; eleva a metformina |
 | Abacavir ou zidovudina | Conforme o PCDT | No lugar do TDF | Abacavir só com HLA-B*5701 negativo |
 | Darunavir + ritonavir ou efavirenz | Darunavir 800 mg + ritonavir 100 mg/dia; efavirenz 600 mg/dia | No lugar do DTG | Efavirenz de preferência com genotipagem (resistência transmitida); darunavir/r não combina com rifampicina |
 

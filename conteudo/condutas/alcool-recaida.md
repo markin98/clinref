@@ -17,7 +17,7 @@ Use diante de dependência ou uso problemático de álcool, depois de tratada a 
 > [!resumo] meta · abstinência tratada · fígado, rim · opioide · gestação
 
 - Tratar antes a [abstinência](#tema-abstinencia-alcool).
-- Combinar a meta (parar ou reduzir) e medir o consumo: [AUDIT](#ferramenta-audit).
+- Combinar a meta (parar ou reduzir) e medir o consumo: [AUDIT](#ferramenta-audit). Rastreio rápido: [CAGE](#ferramenta-cage).
 - Ver função hepática e renal, uso de opioide, gestação, psicose e risco de suicídio.
 - **Remédio junto de acompanhamento psicossocial** (CAPS AD, UBS, grupos).
 

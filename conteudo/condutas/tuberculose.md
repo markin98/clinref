@@ -65,11 +65,11 @@ Use diante de tosse prolongada, contato de caso de tuberculose ou indicação de
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| Isoniazida + rifapentina (3HP) | > 14 anos e ≥ 30 kg: **900 mg + 900 mg, 1×/semana** | Opção curta, disponível no SUS | 12 doses (até 15 semanas). **Não usar na gestação**, nem se o caso-fonte é resistente a H ou R. Crianças: tabela por peso do folheto |
-| Isoniazida | 5–10 mg/kg/dia (máx. 300 mg); < 10 anos: {peso:10:mg/dia:0:300} | Esquema clássico | **270 doses** em 9–12 meses (180 em casos selecionados) |
-| Rifampicina | {peso:10:mg/dia:0:600} (< 10 anos: 15 mg/kg, máx. 600) | **≥ 50 anos**, < 10 anos, hepatopata, intolerância ou contato resistente à isoniazida | **120 doses** em 4–6 meses |
+| [Isoniazida + rifapentina (3HP)](#farmaco-isoniazida-rifapentina) | > 14 anos e ≥ 30 kg: **900 mg + 900 mg, 1×/semana** | Opção curta, disponível no SUS | 12 doses (até 15 semanas). **Não usar na gestação**, com **inibidor de protease, nevirapina ou TAF**, nem se o caso-fonte é resistente a H ou R. Crianças: tabela por peso do folheto |
+| [Isoniazida](#farmaco-isoniazida) | 5–10 mg/kg/dia (máx. 300 mg); < 10 anos: {peso:10:mg/dia:0:300} | Esquema clássico | **270 doses** em 9–12 meses (180 em casos selecionados) |
+| [Rifampicina](#farmaco-rifampicina) | {peso:10:mg/dia:0:600} (< 10 anos: 15 mg/kg, máx. 600) | **≥ 50 anos**, < 10 anos, hepatopata, intolerância ou contato resistente à isoniazida | **120 doses** em 4–6 meses |
 
-- Tomar em jejum; urina alaranjada com rifampicina. Ver interações da rifampicina na [ficha](#farmaco-rhze).
+- Tomar em jejum; urina alaranjada com rifampicina. Ver interações da rifampicina na [ficha](#farmaco-rifampicina).
 - Consulta a cada 30 dias (até 60 se boa adesão); enzimas hepáticas se álcool, hepatite B ou C ou outros hepatotóxicos.
 - Notificar o tratamento da infecção latente.
 

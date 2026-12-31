@@ -37,6 +37,8 @@ FERRAMENTAS = (
     'sofa',
     'cows',
     'audit',
+    'gad7',
+    'cage',
     'assist',
     'nihss',
     'depressao',

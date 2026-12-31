@@ -64,9 +64,9 @@ APRI = (AST ÷ limite superior da AST) × 100 ÷ plaquetas (mil/mm³). Também: 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Sofosbuvir 400 mg + daclatasvir 60 mg | 1×/dia por 12 semanas | APRI < 1, sem cirrose (≥ 12 anos ou ≥ 30 kg) | Manejo na atenção primária |
-| Sofosbuvir/velpatasvir 400/100 mg | 1×/dia por 12 semanas | APRI ≥ 1 ou cirrose compensada | Encaminhar |
-| Sofosbuvir/velpatasvir 400/100 mg | 1×/dia por 24 semanas | Cirrose descompensada | Especialista |
+| [Sofosbuvir](#farmaco-sofosbuvir) 400 mg + [daclatasvir](#farmaco-daclatasvir) 60 mg | 1×/dia por 12 semanas | APRI < 1, sem cirrose (≥ 12 anos ou ≥ 30 kg) | Manejo na atenção primária |
+| [Sofosbuvir/velpatasvir](#farmaco-sofosbuvir-velpatasvir) 400/100 mg | 1×/dia por 12 semanas | APRI ≥ 1 ou cirrose compensada | Encaminhar |
+| [Sofosbuvir/velpatasvir](#farmaco-sofosbuvir-velpatasvir) 400/100 mg | 1×/dia por 24 semanas | Cirrose descompensada | Especialista |
 
 - Gestante, retratamento ou plaquetas < 150 mil: especialista.
 - **Cura:** HCV-RNA indetectável 12–24 semanas após o fim.

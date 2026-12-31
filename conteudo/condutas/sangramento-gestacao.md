@@ -19,7 +19,7 @@ Use diante de gestante com sangramento vaginal, em qualquer idade gestacional.
 - Instável: 2 acessos calibrosos, cristaloide, hemograma, coagulograma, tipagem, reserva de sangue e transferência/obstetra.
 - β-hCG se a gestação não foi confirmada; ABO-Rh em todas.
 - **Segunda metade da gestação: não fazer toque vaginal antes de excluir placenta prévia**; internar.
-- **Rh negativo não sensibilizado:** imunoglobulina anti-D 300 mcg em até 72 h.
+- **Rh negativo não sensibilizado:** [imunoglobulina anti-D](#farmaco-imunoglobulina-anti-d) 300 mcg em até 72 h.
 
 ### 2. Primeira metade
 
@@ -55,6 +55,8 @@ Use diante de gestante com sangramento vaginal, em qualquer idade gestacional.
 - **Prévia:** repouso e observação; pouco sangramento e prematuro: expectante, corticoide se < 34 semanas; hemorragia grave: parto. Não há indicação de tocólise.
 
 ## Em outras condutas
+
+[→ Parto de urgência e hemorragia pós-parto](#tema-parto-emergencia)
 
 [→ Pré-natal de risco habitual](#tema-pre-natal)
 

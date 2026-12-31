@@ -80,10 +80,10 @@ Use diante de suspeita de meningite bacteriana: febre, cefaleia, rigidez de nuca
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Rifampicina | ≥ 1 mês: 10 mg/kg (máx. 600 mg) 12/12 h por 2 dias; < 1 mês: 5 mg/kg | **Meningococo**, escolha | Avaliar risco-benefício na gestante. |
+| [Rifampicina](#farmaco-rifampicina) | ≥ 1 mês: 10 mg/kg (máx. 600 mg) 12/12 h por 2 dias; < 1 mês: 5 mg/kg | **Meningococo**, escolha | Avaliar risco-benefício na gestante. |
 | [Ceftriaxona](#farmaco-ceftriaxona) | IM, dose única: 250 mg; < 12 anos, 125 mg | Meningococo, alternativa | Preferida na gestante pela diretriz alemã. |
 | [Ciprofloxacino](#farmaco-ciprofloxacino) | 500 mg VO, dose única | Meningococo, adulto | Não usar na gestação nem na lactação. |
-| Rifampicina | ≥ 1 mês: 20 mg/kg (máx. 600 mg) 1×/dia por 4 dias; < 1 mês: 10 mg/kg | ***Haemophilus influenzae* b** | Indicada quando há criança vulnerável no convívio (abaixo). |
+| [Rifampicina](#farmaco-rifampicina) | ≥ 1 mês: 20 mg/kg (máx. 600 mg) 1×/dia por 4 dias; < 1 mês: 10 mg/kg | ***Haemophilus influenzae* b** | Indicada quando há criança vulnerável no convívio (abaixo). |
 
 - *Haemophilus* b: no domicílio, se houver menor de 4 anos sem vacinação completa ou criança imunocomprometida.
 - O paciente também recebe a profilaxia antes da alta, salvo se tratado com ceftriaxona (ou cefotaxima, no *Haemophilus*).

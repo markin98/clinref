@@ -32,7 +32,7 @@ Use diante de delírio, alucinação, fala desorganizada ou mudança marcante de
 
 | Diferencial | O que aponta |
 |---|---|
-| Transtorno esquizoafetivo | Mania ou depressão junto da psicose. Se o humor alterado veio antes dos sintomas psicóticos, não fechar esquizofrenia |
+| Transtorno esquizoafetivo | Mania ou depressão junto da psicose. Se o humor alterado veio antes dos sintomas psicóticos, não fechar esquizofrenia: [conduta](#tema-transtorno-esquizoafetivo) |
 | [Transtorno bipolar](#tema-transtorno-bipolar) | Psicose dentro do episódio de humor |
 | [Depressão com psicose](#tema-depressao-grave) | Quadro depressivo grave domina |
 | Álcool e outras drogas | Relação temporal com uso ou abstinência |
@@ -81,6 +81,7 @@ Detalhes: [monitorização e interações](#tema-monitorizacao-interacoes).
 
 ## Em outras condutas
 
+- [Transtorno esquizoafetivo](#tema-transtorno-esquizoafetivo)
 - [Antipsicóticos](#tema-antipsicoticos)
 - [Risco suicida e crises](#tema-risco-e-crises)
 - [Transtorno bipolar](#tema-transtorno-bipolar)
