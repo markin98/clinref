@@ -1851,3 +1851,83 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | sbr-fibro-manejo-2026 | Sociedade Brasileira de Reumatologia — fibromyalgia treatment guidelines, part I: monitoring and non-pharmacological management, Adv Rheumatol 2026 | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13488642/ |
 | sbr-nefrite-lupica-2024 | Sociedade Brasileira de Reumatologia — II consenso para diagnóstico e tratamento da nefrite lúpica, Adv Rheumatol 2024 | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13488729/ |
 | sbr-oa-joelho-2025 | Sociedade Brasileira de Reumatologia — recomendações 2025 para o tratamento não farmacológico da osteoartrite de joelho, Adv Rheumatol 2026 | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13884419/ |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| bsg-dispepsia-2022 | Black CJ et al. — British Society of Gastroenterology guidelines on the management of functional dyspepsia, Gut 2022;71:1697-1723 | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9380508/ |
+| conitec-pcdt-hepc-2026 | Conitec — Relatório de recomendação nº 1.110, PCDT de Hepatite C e Coinfecções | 2026 | vigente | https://www.gov.br/conitec/pt-br/midias/relatorios/2026/relatorio-de-recomendacao-no-1-110-protocolo-clinico-e-diretrizes-terapeuticas-hepatite-c |
+| fbg-drge-2024 | Moraes-Filho JPP et al. — Brazilian clinical guideline for the therapeutic management of gastroesophageal reflux disease (FBG), Arq Gastroenterol 2024;61 | 2024 | vigente | https://www.scielo.br/j/ag/a/4zF6Wd4WgpyhGWLsy3sqyhx/?lang=en |
+| fbg-hpylori-2026 | Coelho LGV, Sanches BSF et al. — V Consenso Brasileiro sobre a infecção por *Helicobacter pylori* (Núcleo Brasileiro para Estudo do H. pylori e Microbiota; FBG), Arq Gastroenterol 2026;63 | 2026 | vigente | https://www.scielo.br/j/ag/a/G9BpZdBB8tHTKdF9b5nmSbp/?lang=en |
+| iff-febre-2024 | Portal de Boas Práticas IFF/Fiocruz — Abordagem da febre na emergência pediátrica (apresentação) | 2024 | vigente | https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2024/08/FEBRE_EMERGENCIA_CRIANCA.pdf |
+| jped-crise-febril-2002 | Guerreiro MM — Tratamento das crises febris, J Pediatr (Rio J) 2002;78(Supl 1):S9–S13 | 2002 | vigente | https://www.scielo.br/j/jped/a/3DjTQqF4jVpfV6QZfwFRLcw/?format=pdf&lang=pt |
+| ms-aidpi-2017 | Ministério da Saúde, OPAS e UNICEF — Manual de quadros de procedimentos AIDPI Criança, 2 meses a 5 anos | 2017 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/manual_quadros_procedimentos_aidpi_crianca_2meses_5anos.pdf |
+| ms-bronquiolite-2026 | Ministério da Saúde — Guia de manejo clínico: bronquiolite viral aguda | 2026 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/guia_manejo_clinico_bronquiolite_viral.pdf |
+| ms-chikungunya-2024 | Ministério da Saúde — Chikungunya: manejo clínico, 2ª edição | 2024 | vigente | https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2024/guia-chikungunya-manejo-clinico-2o-edicao.pdf |
+| ms-guia-alimentar-2019 | Ministério da Saúde — Guia alimentar para crianças brasileiras menores de 2 anos | 2019 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_criancas_brasileiras_menores_2anos.pdf |
+| ms-guia-hepatites-2025 | Ministério da Saúde — Guia das Hepatites Virais: uma abordagem para a Atenção Primária à Saúde | 2025 | vigente | https://www.gov.br/aids/pt-br/central-de-conteudo/publicacoes/2025/guia-das-hepatites-virais-uma-abordagem-para-a-atencao-primaria-a-saude.pdf |
+| ms-gvs-arboviroses | Ministério da Saúde — Guia de Vigilância em Saúde, 6ª ed. revisada, v. 2 (dengue, chikungunya e Zika) | 2024 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/guia_vigilancia_saude_v2_6edrev.pdf |
+| ms-iltb-3hp-2023 | Ministério da Saúde — Tratamento da infecção latente pelo M. tuberculosis com rifapentina + isoniazida (3HP), folheto | 2023 | vigente | https://www.gov.br/aids/pt-br/central-de-conteudo/publicacoes/2023/tratamento_infeccao_latente_tuberculose_rifapentina_eletronico.pdf |
+| ms-ni-arbo-gestante-2024 | Ministério da Saúde — Nota Informativa nº 11/2024-CGARB/DEDT/SVSA/MS, gestantes com suspeita de arboviroses (cópia SES-MG) | 2024 | vigente | https://www.saude.mg.gov.br/wp-content/uploads/2025/01/Nota-Informativa-no-11.2024-CGARB.DEDT_.SVSA_.MS-Gestantes-com-suspeita-de-arboviroses.pdf |
+| ms-pcdt-drc-2026-cp | Ministério da Saúde/Conitec — PCDT Doença Renal Crônica, relatório preliminar (consulta pública 56/2026) | 2026 | preliminar | https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/relatorio-preliminar-pcdt-doenca-renal-cronica-cp-56.pdf/@@display-file/file |
+| ms-pcdt-hanseniase-2022 | Ministério da Saúde — Protocolo Clínico e Diretrizes Terapêuticas da Hanseníase | 2022 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/publicacoes_ms/copy_of_20230131_PCDT_Hanseniase_2022_eletronica_ISBN.pdf |
+| nice-cg61-sii | NICE CG61 — Irritable bowel syndrome in adults: diagnosis and management (recomendações) | 2017 | vigente | https://www.nice.org.uk/guidance/cg61/chapter/1-Recommendations |
+| nice-ng239-b12 | NICE NG239 — Vitamin B12 deficiency in over 16s: diagnosis and management | 2024 | vigente | https://www.nice.org.uk/guidance/ng239/chapter/Recommendations |
+| sbc-obesidade-2025 | Saraiva JFK et al. — Diretriz Brasileira de 2025 para o Manejo da Obesidade e Prevenção de Doenças Cardiovasculares (declaração de cinco sociedades), Arq Bras Cardiol 2025;122 | 2025 | vigente | https://www.scielo.br/j/abc/a/pgMwxcy4FxFvdKbWSdxt7wR/?format=html |
+| sbem-hipertireoidismo-2013 | Maia AL et al. — Consenso brasileiro para o diagnóstico e tratamento do hipertireoidismo (SBEM), Arq Bras Endocrinol Metab 2013;57 | 2013 | vigente | https://www.scielo.br/j/abem/a/k5s3N3nf4gs8DxDsnPWBQ3r/?lang=en |
+| sbem-hipotireoidismo-subclinico-2013 | Sgarbi JA et al. — Consenso brasileiro para o hipotireoidismo subclínico em adultos (Departamento de Tireoide da SBEM), Arq Bras Endocrinol Metab 2013;57 | 2013 | vigente | https://www.scielo.br/j/abem/a/rtN69TFwHzvnYhHR7KZq6mg/?lang=en |
+| sbem-nodulo-2013 | Rosário PW et al. — Thyroid nodules and differentiated thyroid cancer: update on the Brazilian consensus, Arq Bras Endocrinol Metab 2013;57 | 2013 | vigente | https://www.scielo.br/j/abem/a/ksNJ478JDCZDKLKSkBTzrVH/?lang=en |
+| sbp-crupe-2017 | SBP, Departamento de Emergências — Crupe viral e bacteriano | 2017 | vigente | https://www.sbp.com.br/fileadmin/user_upload/2017/01/Emergncia-Crupe-Viral-e-Bacteriano.pdf |
+| sbp-febre-2021 | Sociedade Brasileira de Pediatria — Manejo da febre aguda (inclui o fluxograma de febre sem sinais localizatórios do Tratado de Pediatria) | 2021 | vigente | https://www.sbp.com.br/fileadmin/user_upload/23229e-DC_Manejo_da_febre_aguda_SITE.pdf |
+| sbp-ferro-2026 | SBP — Recomendações para tratamento e prevenção da deficiência de ferro e anemia ferropriva em lactentes, atualização 2026 | 2026 | vigente | https://www.sbp.com.br/wp-content/uploads/2026/03/25239c-Diretrizes-Recom-p-tratam-e-prevencao-da-deficiencia-de-Fe-e-anemia-ferropriva.pdf |
+| sbp-otite-pagina | SBP — Otite média aguda (perguntas e respostas no site) | consultada em 2026-12 | vigente | https://www.sbp.com.br/?p=34722 |
+| sbp-rinossinusite-pagina | SBP — Rinossinusite na infância (página para famílias) | consultada em 2026-12 | vigente | https://www.sbp.com.br/rinossinusite-na-infancia/ |
+| sbp-vitamina-d-2024 | SBP, Departamento de Endocrinologia — Hipovitaminose D em pediatria: diagnóstico, tratamento e prevenção (atualização) | 2024 | vigente | https://www.sbp.com.br/fileadmin/11/DC_HipovitD_diagn-tratam-prevenc_Atualiz.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| cbr-trauma-joelho | Colégio Brasileiro de Radiologia — Critérios de Adequação do ACR: trauma agudo de joelho (versão em português) | sem data | conferir versão | https://cbr.org.br/wp-content/uploads/2017/06/04_20.pdf |
+| es-hinsg-tce-2026 | Hospital Infantil Nossa Senhora da Glória (ES) — PRT.HINSG.018: Manejo do TCE no pronto-socorro (0 a 17 anos) | 2026 | vigente | https://saude.es.gov.br/media/HINSG/prt-hinsg-018-manejo-de-traumatismo-cranioencefalico-no-pronto-socorro.pdf |
+| es-ortopedia-2022 | Secretaria de Saúde do Espírito Santo (ICEPi) — Protocolo de Ortopedia Adulto (ombro, cotovelo, joelho) | 2022 | vigente | https://icepi.es.gov.br/Media/ICEPi/Arquivos-ICEPi/Autorregula%C3%A7%C3%A3o-Formativa-Territorial-Protocolos/ARFT%20Ortopedia%20Adulto%20Site%20Revis%C3%A3o%20Final.pdf |
+| ms-amamentacao-medicamentos | Ministério da Saúde — Amamentação e uso de medicamentos e outras substâncias (2ª ed.) | 2010 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/amamentacao_uso_medicamentos_2ed.pdf |
+| ms-cab30-procedimentos | Ministério da Saúde — Cadernos de Atenção Primária nº 30: Procedimentos (ferimentos, anestesia local, sutura e retirada de pontos) | 2011 | conferir versão | https://bvsms.saude.gov.br/bvs/publicacoes/cadernos_atencao_primaria_30_procedimentos.pdf |
+| ms-cab32-prenatal | Ministério da Saúde — Atenção ao pré-natal de baixo risco (Cadernos de Atenção Básica 32, 1ª ed. rev.) | 2013 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/cadernos_atencao_basica_32_prenatal.pdf |
+| ms-caderneta-gestante-2026 | Ministério da Saúde — Caderneta Brasileira da Gestante | 2026 | vigente | https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/publicacoes/caderneta-brasileira-da-gestante.pdf |
+| ms-nt251-calcio | Ministério da Saúde — Nota Técnica Conjunta nº 251/2024 (suplementação de cálcio na gestação) | 2024 | vigente | https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2025/02/nota-tecnica-conjunta-no-251-2024-coemm-cgesmu-dgci-saps-ms-e-cgan-deppros-saps-ms.pdf |
+| ms-pni-gestante-2026 | Ministério da Saúde (PNI) — Calendário técnico nacional de vacinação da gestante | 2026 | vigente | https://www.gov.br/saude/pt-br/composicao/svsa/pni/calendario-tecnico/calendario-tecnico-nacional-de-vacinacao-gestante |
+| msd-compartimental | Manual MSD (profissional) — Síndrome compartimental | consultada em 2026 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/fraturas/s%C3%ADndrome-compartimental |
+| msd-entorse-tornozelo | Manual MSD (profissional) — Entorses do tornozelo (regras de Ottawa) | 2025 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/entorses-e-outras-les%C3%B5es-dos-tecidos-moles/entorses-do-tornozelo |
+| msd-fraturas | Manual MSD (profissional) — Visão geral das fraturas | 2025 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/fraturas/vis%C3%A3o-geral-das-fraturas |
+| msd-infiltracao-ferida | Manual MSD (profissional) — Como fazer infiltração local na ferida | consultada em 2026 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/como-fazer-procedimentos-de-anestesia/como-fazer-infiltra%C3%A7%C3%A3o-local-na-ferida |
+| msd-tce | Manual MSD (profissional) — Traumatismo cranioencefálico | 2025 | vigente | https://www.msdmanuals.com/pt/profissional/les%C3%B5es-intoxica%C3%A7%C3%A3o/traumatismo-cranioencef%C3%A1lico-tce/traumatismo-cranioencef%C3%A1lico-tce |
+| ramb-entorse-2009 | Rodrigues FL, Waisberg G — Entorse de tornozelo (Diretrizes em Foco), Rev Assoc Med Bras 2009;55(5) | 2009 | conferir versão | https://www.scielo.br/j/ramb/a/SkwSMjsw7f5fHQXBZqmcLFc/?lang=pt |
+| sbd-hiperglicemia-gestacao-2026 | Zajdenverg L et al. — Rastreamento e diagnóstico da hiperglicemia na gestação, Diretriz da SBD | 2026 | vigente | https://diretriz.diabetes.org.br/rastreamento-e-diagnostico-da-hiperglicemia-na-gestacao/ |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| abn-demencia-2022 | Smid J et al. — Declínio cognitivo subjetivo, comprometimento cognitivo leve e demência: diagnóstico sindrômico (Academia Brasileira de Neurologia), Dement Neuropsychol 2022 | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9745999/ |
+| inca-colo-2025 | INCA — Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero, vol. 1 (teste de DNA-HPV) | 2025 | vigente | https://ninho.inca.gov.br/jspui/handle/123456789/17858 |
+| inca-colo-deteccao | INCA — Câncer do colo do útero: detecção precoce (DNA-HPV) | consultada em 2026-12 | vigente | https://www.gov.br/inca/pt-br/assuntos/gestor-e-profissional-de-saude/controle-do-cancer-do-colo-do-utero/acoes/deteccao-precoce |
+| inca-colorretal-2026 | INCA — SUS adota o teste imunoquímico fecal para rastrear câncer de intestino | 2026 | vigente | https://www.gov.br/inca/pt-br/assuntos/noticias/2026/sus-adota-novo-exame-para-detectar-cancer-de-intestino-antes-dos-sintomas |
+| inca-mama-2025 | INCA — Posicionamento sobre a faixa etária da mamografia de rastreamento | 2025 | vigente | https://www.gov.br/inca/pt-br/canais-de-atendimento/imprensa/releases/2025/posicionamento-oficial-do-instituto-nacional-de-cancer-inca-sobre-faixa-etaria-recomendada-para-mamografia-de-rastreio |
+| ms-mama-acesso-2026 | Agência Gov — SUS amplia acesso à mamografia (40 a 74 anos) | 2026 | vigente | https://agenciagov.ebc.com.br/noticias/202610/sus-amplia-acesso-a-mamografia-e-ao-tratamento-do-cancer-de-mama |
+| ms-pni-2026 | Ministério da Saúde (PNI) — Instrução Normativa do Calendário Nacional de Vacinação 2026 | 2026 | vigente | https://www.gov.br/saude/pt-br/composicao/svsa/pni/calendario-tecnico/instrucao-normativa-que-instrui-o-calendario-nacional-de-vacinacao-2026 |
+| pcdt-alzheimer-2025 | Ministério da Saúde — PCDT da Doença de Alzheimer (Portaria Conjunta SAES/SCTIE nº 27, de 27/11/2025) | 2025 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-da-doenca-de-alzheimer |
+| pcdt-parkinson-2025 | Ministério da Saúde — PCDT da Doença de Parkinson (Portaria Conjunta SAES/SECTICS nº 16, de 01/08/2025) | 2025 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-doenca-de-parkinson |
+| sbacv-dap-2024 | Erzinger FL et al. — Diretrizes sobre doença arterial periférica da SBACV, J Vasc Bras 2024;23:e20230059 | 2024 | vigente | https://www.scielo.br/j/jvb/a/hT5JJsqY6bTB8Kg47y5xP8y/?lang=pt |
+| sbacv-dvc-2023 | Kikuchi R et al. — Diretriz brasileira de doença venosa crônica da SBACV, J Vasc Bras 2023;22:e20230064 | 2023 | vigente | https://www.scielo.br/j/jvb/a/q89NXFY5P7x4PWTFDRykhSc/?lang=pt |
+| sbu-de-2019 | Bertero C et al. (Sociedade Brasileira de Urologia) — Disfunção erétil: tratamento medicamentoso (AMB) | 2019 | antiga; sem sucessora achada | https://amb.org.br/wp-content/uploads/2021/08/DISFUNCAO-ERETIL-TRATAMENTO-MEDICAMENTOSO-FINAL-2019.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| aafp-neuropatia-2020 | Peripheral Neuropathy: Evaluation and Differential Diagnosis, Am Fam Physician 2020;102:732–739 | 2020 | vigente | https://www.aafp.org/pubs/afp/issues/2020/1215/p732.html |
+| msd-nervos-perifericos | Manual MSD (profissional) — Visão geral das doenças do sistema nervoso periférico (Rubin M) | 2024 | vigente | https://www.msdmanuals.com/pt/profissional/dist%C3%BArbios-neurol%C3%B3gicos/dist%C3%BArbios-do-sistema-nervoso-perif%C3%A9rico-e-da-unidade-motora/vis%C3%A3o-geral-de-doen%C3%A7as-nervosas-perif%C3%A9ricas |
+| msd-sgb | MSD Manual (Professional) — Guillain-Barré syndrome (Feldman AM) | 2026 | vigente | https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/guillain-barr%C3%A9-syndrome-gbs |
+| sbd-neuropatia-2026 | Pedrosa HC et al. — Diagnóstico e tratamento da neuropatia periférica diabética, Diretriz da SBD (revisão 12/07/2026) | 2026 | vigente | https://diretriz.diabetes.org.br/diagnostico-e-tratamento-da-neuropatiaperiferica-diabetica/ |

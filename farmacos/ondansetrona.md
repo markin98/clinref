@@ -46,6 +46,8 @@ atualizado: 2026-12-30
 > [!dose] Pós-op: {peso:0.1:mg:1:4} EV lento, dose única (bula BR)
 
 - A partir de 1 mês: 0,1 mg/kg, máx. 4 mg (bula BR). Sem dados de tratamento (não profilaxia) < 2 anos (CIMA).
+- **Gastroenterite, por via oral:** doses por idade na conduta [Diarreia aguda](#tema-diarreia).
+
 - Quimioterapia (a partir de 6 meses): 0,15 mg/kg por dose, até 3 doses a cada 4 h, **máx. 8 mg por dose**, diluída, em ≥ 15 min (bula BR).
 - < 4 meses: eliminação mais lenta, monitorar (bula EUA).
 

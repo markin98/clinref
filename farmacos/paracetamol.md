@@ -38,6 +38,8 @@ atualizado: 2026-12-30
 
 > [!dose] VO: {peso:15:mg:0:480} a cada 6 h; máx. ~60 mg/kg/dia (bula ES)
 
+- Na febre, a SBP aceita até **75 mg/kg/dia** (SBP 2021); a bula limita a 60 mg/kg/dia. Acima de 60, só sem fator de risco hepático.
+
 - Alternativa VO: 10 mg/kg a cada 4 h (bula ES, pediátrica).
 - A bula pediátrica VO cobre de 3 a 32 kg (480 mg por dose aos 32 kg) (bula ES, pediátrica).
 - EV até 10 kg: 7,5 mg/kg por dose; máximo 30 mg/kg/dia (bula ES, EV).
@@ -111,4 +113,4 @@ atualizado: 2026-12-30
 - VO: biodisponibilidade de 75–85%, pico em 0,5–2 h, ação de 3–4 h (bula ES).
 - Metabolismo hepático; meia-vida de 1,5–3 h, maior no idoso, na criança, na hepatopatia e na superdose (bula ES).
 
-**Fontes:** cima-paracetamol, cima-paracetamol-iv, cima-paracetamol-ped, fresenius-kabipamol
+**Fontes:** cima-paracetamol, cima-paracetamol-iv, cima-paracetamol-ped, fresenius-kabipamol, sbp-febre-2021

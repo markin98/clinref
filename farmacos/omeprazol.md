@@ -31,6 +31,8 @@ atualizado: 2026-12-30
 
 > [!dose] 20 mg 2×/dia + 2 antibióticos, 10 dias (bula)
 
+- **Consenso brasileiro (FBG 2026):** IBP em dose alta, **40 mg 12/12 h por 14 dias**; prevalece sobre o esquema da bula. Esquemas: [Dispepsia e H. pylori](#tema-dispepsia-hpylori) (FBG 2026).
+
 - Com amoxicilina 1 g e claritromicina 500 mg, ambos 2×/dia; com úlcera ativa, mais 18 dias de 20 mg/dia (bula).
 - A diretriz americana de 2024 prefere quádrupla com bismuto por 14 dias quando não se conhece a sensibilidade (ACG 2024).
 
@@ -153,4 +155,4 @@ atualizado: 2026-12-30
 
 - Oprazon (frasco EV, Blau) (bula).
 
-**Fontes:** bula-omeprazol-cristalia, bula-omeprazol-iv-cristalia, bula-oprazon, cima-omeprazol, consenso-hda-2019, acg-hda-2021, baveno-vii, acg-hpylori-2024, rename-2024
+**Fontes:** bula-omeprazol-cristalia, bula-omeprazol-iv-cristalia, bula-oprazon, cima-omeprazol, consenso-hda-2019, acg-hda-2021, baveno-vii, acg-hpylori-2024, rename-2024, fbg-hpylori-2026

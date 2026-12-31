@@ -44,6 +44,7 @@ atualizado: 2026-12-30
 ### Pediatria
 
 - Prevenção com risco identificado: 400 UI/dia de 0–11 anos; 600–800 UI/dia de 12–18 anos (bula AEMPS).
+- **Brasil (SBP 2024):** 400 UI/dia no 1º ano e **600 UI/dia de 1 a 18 anos**; prevalece sobre a faixa acima (SBP 2024).
 - Teto: 1.000 UI/dia < 1 ano; 2.000 UI/dia de 1–10 anos; 4.000 UI/dia a partir dos 11 (bula AEMPS).
 - A cápsula de 25.000 UI não é indicada abaixo de 18 anos (bula AEMPS).
 
@@ -115,4 +116,4 @@ atualizado: 2026-12-30
 
 - Hidroxilada no fígado e depois no rim (calcitriol); 25(OH)D com meia-vida de ~50 dias; excreção biliar e fecal (bula AEMPS).
 
-**Fontes:** bula-sanyd-caps, bula-sanyd-comp, cima-colecalciferol, cima-colecalciferol-25000
+**Fontes:** bula-sanyd-caps, bula-sanyd-comp, cima-colecalciferol, cima-colecalciferol-25000, sbp-vitamina-d-2024
