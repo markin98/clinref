@@ -1,24 +1,122 @@
 ---
-tipo_ficha: emergencia
 farmaco: Prometazina
-classe: Anti-histamínico fenotiazínico
 guias_relacionados: [paciente_critico, plantao, psiquiatria]
-via_principal: IM profunda
-inicio_acao: 5 min EV · 20 min IM
-duracao_efeito: 4–6 h (pode durar até 12 h)
-antidoto_ou_reversor: nenhum específico
-classe_app: NA
+classe_app: SX
 subclasse: Anti-histamínico H1 fenotiazínico (sedativo, antiemético, anticolinérgico)
-marcas: Fenergan; genéricos
-uso: Sedação (agitação, junto com haloperidol — ver Agitação); alergia aguda quando a via oral não dá; adjuvante na anafilaxia depois da adrenalina e do controle do quadro agudo; náusea e vômito.
-dose: Via preferida **IM profunda** (bula). Alergia: 25 mg, repetir em 2 h se preciso. Náusea e vômito: 12,5–25 mg, no máximo a cada 4 h. Sedação: 25–50 mg. EV só diluída (abaixo). Criança ≥ 2 anos: no máximo metade da dose do adulto, na menor dose eficaz.
-apresentacoes: Ampola de 2 mL = 50 mg (25 mg/mL) · comprimido de 25 mg. **EV só diluída em SF 0,9% a no máximo 1 mg/mL** (ex.: 12,5–50 mg em 50 mL, em 20–40 min), em veia calibrosa — de preferência central, nunca no dorso da mão ou no punho; dor no local: parar a infusão na hora.
-farmacocinetica: Meia-vida de 9–16 h; metabolismo hepático.
-alertas: **Lesão tecidual grave, até gangrena,** por qualquer via parenteral (extravasamento, injeção intra-arterial ou perto de nervo). **Contraindicada:** < 2 anos (depressão respiratória fatal), EV acima de 1 mg/mL, intra-arterial, subcutânea, coma. Depressão respiratória, sedação, efeito anticolinérgico (retenção urinária, glaucoma, delirium no idoso), baixa o limiar convulsivo, síndrome neuroléptica maligna possível. Hipotensão da overdose: **não usar adrenalina** (efeito paradoxal); usar noradrenalina ou fenilefrina.
-interacoes: Soma depressão com opioide, BZD, álcool e outros depressores do SNC (reduzir a dose deles); IMAO; anticolinérgicos.
-gestacao: Sem estudo controlado; usar se o benefício justificar. Nas 2 semanas antes do parto pode inibir a agregação plaquetária do recém-nascido. Na agitação da gestante, haloperidol ± prometazina (ver Gestação e lactação).
+marcas: Fenergan
+uso: Alergia, náusea e vômito e sedação (na agitação, junto com haloperidol).
+alertas: **Lesão tecidual grave, até gangrena,** por via parenteral; nunca intra-arterial, subcutânea ou EV acima de 1 mg/mL (bula EUA). **Depressão respiratória fatal em < 2 anos:** contraindicada (bula EUA).
 status: revisado
-atualizado: 2026-12-08
+atualizado: 2026-12-30
 ---
 
-**Fontes:** fda-prometazina, rename-2024
+## Dose
+
+### Alergia — adulto
+
+> [!dose] 25–50 mg IM profunda · máx. 100 mg/dia (bula BR)
+
+- Injetável só na urgência; passar para VO assim que der (bula BR).
+- A bula americana admite repetir 25 mg em 2 h (bula EUA).
+- Na anafilaxia, só adjuvante: **depois da adrenalina** e do quadro agudo controlado (bula EUA). Ver [Anafilaxia e alergia](#tema-anafilaxia-alergia).
+- VO: 25 mg ao deitar, ou 6,25–12,5 mg 3×/dia (bula oral EUA).
+
+### Náusea e vômito — adulto
+
+> [!dose] 12,5–25 mg IM, no mínimo a cada 4 h (bula EUA)
+
+- VO: 25 mg; repetir 12,5–25 mg a cada 4–6 h se preciso (bula oral EUA).
+
+### Sedação e agitação — adulto
+
+> [!dose] 25–50 mg IM · máx. 100 mg/dia (bula BR)
+
+- Agitação, com haloperidol: ver [Agitação](#tema-agitacao).
+
+### Máximo diário
+
+- **Injetável: não passar de 100 mg/dia** (bula BR). A bula americana só fixa esse teto no trabalho de parto (bula EUA).
+
+### Pediatria
+
+- **< 2 anos: contraindicada** (bula BR). A injetável brasileira é registrada para uso adulto (bula BR).
+- ≥ 2 anos: menor dose eficaz, **no máximo metade da dose do adulto**; evitar outros depressores respiratórios (bula EUA).
+- Não usar como antiemético no vômito de causa desconhecida; evitar se houver suspeita de Reye ou hepatopatia (bula EUA).
+
+### Apresentações e preparo
+
+- Ampola de 2 mL = 50 mg (25 mg/mL) · comprimido de 25 mg (RENAME).
+- **Via preferida: IM profunda** (bula EUA).
+- **Brasil: somente IM; a via EV não é recomendada** e a SC e a intra-arterial não devem ser usadas (bula BR).
+- A bula americana admite EV diluída em SF 0,9%: 12,5–50 mg em 50 mL (≤ 1 mg/mL), em 20–40 min, no máximo 2,5 mL/min (bula EUA).
+- Se EV mesmo assim: veia calibrosa, de preferência central; **nunca na mão ou no punho**. Dor no local: parar na hora (bula EUA).
+
+## Ajustes
+
+### Hepático
+
+- Cautela (bula EUA).
+
+### Idoso
+
+- ≥ 60 anos: reduzir a dose (bula EUA).
+
+### Gestação
+
+- A bula brasileira recomenda não usar no 1º trimestre (bula BR).
+- Sem estudo controlado; usar se o benefício justificar o risco (bula EUA).
+- Nas 2 semanas antes do parto, pode inibir a agregação plaquetária do recém-nascido (bula EUA).
+
+### Lactação
+
+- **Contraindicada na amamentação** (bula BR). A bula americana deixa decidir entre suspender a amamentação ou o fármaco (bula EUA).
+
+## Segurança
+
+### Contraindicações
+
+- Bula brasileira: também discrasia sanguínea ou agranulocitose por fenotiazínico, risco de retenção urinária, glaucoma de ângulo fechado, depressão do SNC, **amamentação** e associação com álcool ou sultoprida; evitar até 14 dias após IMAO (bula BR).
+- < 2 anos; coma ou depressão do SNC; hipersensibilidade a prometazina ou outra fenotiazina; amamentação (bula BR).
+- Discrasia sanguínea ou agranulocitose prévia por fenotiazina; risco de retenção urinária; glaucoma de ângulo fechado; álcool ou sultoprida (bula BR).
+- Via intra-arterial, subcutânea ou EV acima de 1 mg/mL (bula EUA).
+- Anti-histamínico não serve para sintoma respiratório baixo, inclusive asma (bula oral EUA).
+
+### Alertas graves
+
+- **Extravasamento ou injeção arterial:** necrose, gangrena, amputação (bula EUA).
+- **Depressão respiratória:** evitar em DPOC, apneia do sono e risco de insuficiência respiratória (bula EUA).
+- Baixa o limiar convulsivo; síndrome neuroléptica maligna; depressão medular (bula EUA).
+- A ampola pode conter sulfito (reação alérgica) (bula EUA).
+
+### Efeitos adversos
+
+- Sonolência (o mais comum), confusão, sintomas extrapiramidais, alteração de PA e FC (bula EUA).
+- Anticolinérgicos: cautela no glaucoma de ângulo estreito, hiperplasia prostática e obstrução piloroduodenal (bula EUA).
+
+### Interações
+
+- Álcool, BZD, barbitúricos, opioides, tricíclicos e anestésicos: somam sedação. Reduzir o opioide em 25–50% e o barbitúrico em 50% (bula EUA).
+- IMAO: mais efeitos extrapiramidais (bula EUA).
+- Anticolinérgicos: somam (bula EUA).
+
+### Superdose e reversão
+
+- De sonolência a hipotensão, depressão respiratória, coma; agitação e convulsão, sobretudo em criança e idoso (bula EUA).
+- Suporte; diazepam na convulsão. **Naloxona não reverte** (bula EUA).
+- Hipotensão: volume; se persistir, noradrenalina ou fenilefrina. **Nunca adrenalina** (efeito paradoxal) (bula EUA).
+
+## Sobre
+
+### Mecanismo
+
+- Antagonista H1 competitivo, com ação sedativa, antiemética e anticolinérgica; pouco antagonismo dopaminérgico (bula EUA).
+
+### Farmacocinética
+
+- Início em 5 min EV e 20 min IM; dura 4–6 h (até 12 h); meia-vida de 9–16 h; metabolismo hepático (bula EUA).
+
+### Nomes comerciais
+
+- Fenergan; genéricos.
+
+**Fontes:** cristalia-pamergan, anvisa-fenergan-inj, fda-prometazina, fda-prometazina-oral, rename-2024

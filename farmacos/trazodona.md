@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Trazodona
 classe_app: AD
 subclasse: SARI
@@ -8,16 +7,18 @@ receituario: controle especial (C1)
 uso: Depressão em adultos; fora da bula, insônia em dose baixa.
 alertas: **Priapismo:** ereção por mais de 4 h é emergência; parar e procurar atendimento (bula). **QT longo e arritmia:** evitar em arritmia prévia, QT longo, bradicardia sintomática, hipocalemia ou hipomagnesemia e com outros fármacos que alongam o QT (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **150 mg/dia, em doses divididas**, começando baixo e subindo aos poucos (bula).
+> [!dose] Início 150 mg/dia divididos · ambulatório máx. 400 mg/dia (bula)
+
+- Adulto: começar baixo e subir aos poucos (bula).
 - Subir 50 mg/dia a cada 3–4 dias (bula).
-- **Máximo de 400 mg/dia** no ambulatório e de 600 mg/dia no paciente internado, sempre dividido (bula).
+- No paciente internado, máximo de 600 mg/dia, sempre dividido (bula).
 - Com sonolência, concentrar a maior parte da dose à noite ou reduzir (bula).
 - O efeito antidepressivo pleno vem com 150–300 mg/dia (Cuomo 2026).
 - Antes de começar, rastrear bipolaridade (bula).
@@ -25,21 +26,13 @@ atualizado: 2026-12-11
 
 ### Insônia (fora da bula)
 
-- 25–150 mg dá efeito hipnótico; a evidência é modesta (Cuomo 2026).
+> [!dose] 25–150 mg para efeito hipnótico (Cuomo 2026)
+
+- A evidência é modesta (Cuomo 2026).
 - Usada sobretudo quando a insônia vem com depressão ou ansiedade (Cuomo 2026).
 - Cuidado com sonolência pela manhã e hipotensão ortostática ao levantar, mais no idoso (Cuomo 2026).
 
-### Ajuste por interação
-
-- Inibidor forte do CYP3A4 (itraconazol, cetoconazol, claritromicina, indinavir): considerar reduzir a dose (bula).
-- Indutor forte do CYP3A4 (rifampicina, carbamazepina, fenitoína, erva-de-são-joão): considerar subir a dose (bula).
-
-### Como tomar
-
-- **Logo depois de uma refeição ou lanche** (bula).
-- O comprimido sulcado pode ser partido ao meio (bula).
-
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a trazodona, e entre parar a trazodona e começar um IMAO (bula).
 
@@ -51,12 +44,18 @@ atualizado: 2026-12-11
 
 - Comprimidos sulcados de 50, 100, 150 e 300 mg (bula americana).
 - As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- **Logo depois de uma refeição ou lanche** (bula).
+- O comprimido sulcado pode ser partido ao meio (bula).
 
 ## Ajustes
 
-### Renal e hepático
+### Renal
 
-- Não estudada na insuficiência renal nem na hepática: cautela (bula).
+- Não estudada na insuficiência renal: cautela (bula).
+
+### Hepático
+
+- Não estudada na insuficiência hepática: cautela (bula).
 
 ### Idoso
 
@@ -98,13 +97,15 @@ atualizado: 2026-12-11
 
 ### Interações
 
+- Inibidor forte do CYP3A4 (itraconazol, cetoconazol, claritromicina, indinavir): considerar reduzir a dose (bula).
+- Indutor forte do CYP3A4 (rifampicina, carbamazepina, fenitoína, erva-de-são-joão): considerar subir a dose (bula).
 - Outros que alongam o QT: evitar (bula).
 - Digoxina e fenitoína: podem subir; dosar antes e durante (bula).
 - Álcool, barbitúrico e outros depressores do SNC: efeito somado (bula).
 - Varfarina, rivaroxabana, dabigatrana e clopidogrel: mais sangramento (bula).
 - Outros serotoninérgicos: vigiar síndrome serotoninérgica (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Mais comuns: sonolência e vômito (bula).
 - Graves: priapismo, parada respiratória, convulsão, QT longo e SIADH (bula).

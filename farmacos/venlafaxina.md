@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Venlafaxina
 classe_app: AD
 subclasse: IRSN
@@ -8,42 +7,42 @@ receituario: controle especial (C1)
 uso: Depressão, TAG, ansiedade social e pânico, em adultos.
 alertas: **PA sobe conforme a dose:** medir antes e durante; controlar a hipertensão antes de começar (bula). **Síndrome de descontinuação**, às vezes grave e prolongada: reduzir aos poucos (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **75 mg 1×/dia**; para adaptar, pode começar com 37,5 mg por 4–7 dias (bula).
-- Sem resposta: subir até **225 mg/dia**, de 75 em 75 mg, com pelo menos 4 dias entre ajustes (bula).
+> [!dose] Adulto: 75 mg 1×/dia · até 225 mg/dia (bula)
+
+- Adulto: para adaptar, pode começar com 37,5 mg por 4–7 dias (bula).
+- Sem resposta: subir de 75 em 75 mg, com pelo menos 4 dias entre ajustes (bula).
 - Na ficha europeia, até **375 mg/dia**, com 2 semanas entre ajustes, ou 4 dias se a gravidade justificar (CIMA).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
 ### TAG
 
-- 75 mg 1×/dia; pode começar com 37,5 mg por 4–7 dias (bula).
-- Até 225 mg/dia, de 75 em 75 mg, com pelo menos 4 dias entre ajustes (bula).
+> [!dose] 75 mg 1×/dia · até 225 mg/dia (bula)
+
+- Pode começar com 37,5 mg por 4–7 dias (bula).
+- Subir de 75 em 75 mg, com pelo menos 4 dias entre ajustes (bula).
 
 ### Ansiedade social
 
-- 75 mg 1×/dia; doses maiores não trouxeram benefício (bula).
+> [!dose] 75 mg 1×/dia (bula)
+
+- Doses maiores não trouxeram benefício (bula).
 - Na ficha europeia, até 225 mg/dia em quem não responde a 75 mg (CIMA).
 
 ### Pânico
 
-- **37,5 mg/dia por 7 dias**, depois 75 mg (bula).
+> [!dose] 37,5 mg/dia por 7 dias, depois 75 mg (bula)
+
 - Até ~225 mg/dia, de 75 em 75 mg, com pelo menos 7 dias entre ajustes (bula).
 
-### Como tomar
-
-- 1×/dia, **com comida**, de manhã ou à noite, sempre no mesmo horário (bula).
-- Engolir a cápsula inteira; não partir, mastigar nem dissolver (bula).
-- Também pode abrir a cápsula e espalhar todo o conteúdo numa colher de purê de maçã, engolido logo, sem mastigar, com um copo de água (bula).
-- Do comprimido comum para a cápsula de liberação prolongada: mesma dose diária, 1×/dia (bula).
-
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a venlafaxina (bula).
 - Pelo menos 7 dias entre parar a venlafaxina e começar um IMAO (bula).
@@ -58,13 +57,12 @@ atualizado: 2026-12-11
 
 - Cápsulas de liberação prolongada de 37,5, 75 e 150 mg (bula americana); na Espanha, também 225 mg (CIMA).
 - As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- 1×/dia, **com comida**, de manhã ou à noite, sempre no mesmo horário (bula).
+- Engolir a cápsula inteira; não partir, mastigar nem dissolver (bula).
+- Também pode abrir a cápsula e espalhar todo o conteúdo numa colher de purê de maçã, engolido logo, sem mastigar, com um copo de água (bula).
+- Do comprimido comum para a cápsula de liberação prolongada: mesma dose diária, 1×/dia (bula).
 
 ## Ajustes
-
-### Hepático
-
-- Leve ou moderado (Child-Pugh A ou B): **reduzir a dose diária em 50%** (bula).
-- Grave (Child-Pugh C) ou cirrose: reduzir em 50% ou mais (bula).
 
 ### Renal
 
@@ -72,6 +70,11 @@ atualizado: 2026-12-11
 - **ClCr abaixo de 30 ou hemodiálise: reduzir em 50% ou mais** (bula).
 - A ficha europeia não ajusta com TFG de 30–70, mas pede cautela (CIMA).
 - A depuração varia muito entre pacientes: individualizar (bula).
+
+### Hepático
+
+- Leve ou moderado (Child-Pugh A ou B): **reduzir a dose diária em 50%** (bula).
+- Grave (Child-Pugh C) ou cirrose: reduzir em 50% ou mais (bula).
 
 ### Idoso
 
@@ -125,7 +128,7 @@ atualizado: 2026-12-11
 - No metabolizador lento do CYP2D6, sobe a venlafaxina e cai o metabólito ativo (bula).
 - **Falso-positivo para fenciclidina e anfetamina** no rastreio de urina, até dias depois de parar; confirmar por cromatografia (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Mais comuns: taquicardia, rebaixamento de consciência, midríase, convulsão e vômito (bula).
 - ECG: QT e QRS largos e bloqueio de ramo; também TV, bradicardia, hipotensão, rabdomiólise, necrose hepática e síndrome serotoninérgica (bula).

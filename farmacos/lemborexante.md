@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Lemborexante
 classe_app: SV
 subclasse: Antagonista duplo da orexina (OX1R e OX2R)
@@ -16,10 +15,16 @@ atualizado: 2026-12-30
 
 ### Insônia
 
-- **5 mg VO, uma vez por noite, logo antes de deitar, com pelo menos 7 h até a hora de acordar** (bula EUA).
-- Pode subir até **10 mg (máximo)** conforme resposta e tolerância (bula EUA).
+> [!dose] 5 mg VO ao deitar · máx. 10 mg por noite (bula EUA)
+
+- Uma vez por noite, logo antes de deitar, com pelo menos 7 h até a hora de acordar (bula EUA).
+- Subir ao máximo só conforme resposta e tolerância (bula EUA).
 - Com refeição ou logo depois, o efeito pode demorar mais (bula EUA).
 - Insônia que não melhora em 7 a 10 dias pede procura de outra causa, psiquiátrica ou clínica (bula EUA).
+
+### Pediatria
+
+- Segurança e eficácia não estabelecidas (bula EUA).
 
 ### Apresentações
 
@@ -28,23 +33,19 @@ atualizado: 2026-12-30
 
 ## Ajustes
 
+### Renal
+
+- Sem ajuste. Na insuficiência grave a exposição aumenta e pode haver mais sonolência (bula EUA).
+
 ### Hepático
 
 - Leve: sem ajuste de dose descrito, mas pode haver mais sonolência (bula EUA).
 - **Moderado (Child-Pugh B): máximo 5 mg** (bula EUA).
 - **Grave: não recomendado** (bula EUA).
 
-### Renal
-
-- Sem ajuste. Na insuficiência grave a exposição aumenta e pode haver mais sonolência (bula EUA).
-
 ### Idoso
 
 - **Cautela com dose acima de 5 mg a partir de 65 anos**: mais sonolência e risco de queda (bula EUA). Com 10 mg, sonolência em 9,8% nos ≥ 65 anos contra 7,7% nos mais novos (bula EUA).
-
-### Pediatria
-
-- Segurança e eficácia não estabelecidas (bula EUA).
 
 ### Gestação
 
@@ -54,23 +55,20 @@ atualizado: 2026-12-30
 
 - Passa pouco para o leite (menos de 2% da dose materna ajustada); observar sedação excessiva no lactente (bula EUA).
 
-### Respiratório
-
-- Não se pode excluir efeito respiratório relevante em quem já tem função comprometida. Estudos curtos em apneia do sono e DPOC não mostraram piora; DPOC com VEF₁ < 30% não foi estudada (bula EUA).
-
 ## Segurança
 
 ### Contraindicações
 
 - **Narcolepsia** (bula EUA).
 
-### Alertas
+### Alertas graves
 
 - Depressor do sistema nervoso central: sonolência e prejuízo diurno, que podem durar alguns dias depois de suspender (bula EUA).
 - Paralisia do sono, alucinações ao adormecer ou acordar e fraqueza nas pernas parecida com cataplexia: avisar o paciente (bula EUA).
 - Comportamentos complexos do sono, com ou sem álcool: suspender (bula EUA).
 - **Depressão:** ideação suicida foi um pouco mais frequente que com placebo (0,3–0,4% contra 0,2%); prescrever a menor quantidade possível a quem tem risco (bula EUA).
 - **Abuso:** substância controlada; acompanhar quem tem história de abuso de álcool ou drogas (bula EUA). Não produziu sinais de retirada nos estudos (bula EUA).
+- Não se pode excluir efeito respiratório relevante em quem já tem função comprometida. Estudos curtos em apneia do sono e DPOC não mostraram piora; DPOC com VEF₁ < 30% não foi estudada (bula EUA).
 
 ### Efeitos adversos
 
@@ -84,7 +82,7 @@ atualizado: 2026-12-30
 - **Indutores fortes ou moderados do CYP3A: evitar** (bula EUA).
 - Álcool, benzodiazepínicos, opioides e tricíclicos somam depressão do SNC; não usar junto com outro remédio para insônia (bula EUA).
 
-### Superdose
+### Superdose e reversão
 
 - Sem antídoto; suporte e vigilância. A diálise não deve ajudar, pela alta ligação a proteínas (bula EUA).
 

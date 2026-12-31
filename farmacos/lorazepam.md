@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Lorazepam
 classe_app: AN
 subclasse: BZD
@@ -9,31 +8,37 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Ansiedade por curto prazo; abstinência alcoólica em idosos ou hepatopatas; catatonia; estado de mal epiléptico e pré-anestesia pela via injetável.
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula). **Dependência e abstinência potencialmente fatal, inclusive convulsões: não interromper abruptamente** (bula).
 status: revisado
-atualizado: 2026-12-13
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Ansiedade
 
-- Via oral: dose inicial de **2–3 mg/dia**, dividida em 2–3 tomadas; a dose diária usual é 2–6 mg, com a maior tomada antes de dormir (bula).
+> [!dose] Início 2–3 mg/dia em 2–3 tomadas · usual 2–6 mg/dia (bula)
+
+- Via oral: a maior tomada antes de dormir (bula).
 - A faixa total descrita é 1–10 mg/dia; individualizar e usar pelo menor tempo possível (bula).
 - Ficha técnica espanhola: 0,5–1 mg, 2–3 vezes ao dia; individualizar pela idade e resposta (CIMA).
 - Reavaliar periodicamente; a eficácia por mais de 4 meses não foi avaliada sistematicamente (bula). A ficha espanhola limita em geral a duração total a 8–12 semanas, incluindo retirada (CIMA).
 
 ### Abstinência alcoólica
 
+> [!dose] Profilaxia de nova convulsão: 2 mg EV (Kattimani 2013)
+
 - No idoso e no cirrótico ou com disfunção hepática grave, o lorazepam ou o oxazepam é preferido ao diazepam (Jesse 2017); o lorazepam EV ou IM serve quando há doença hepática ou pulmonar ou risco de sedação excessiva e depressão respiratória com o diazepam (Kattimani 2013).
-- Convulsão de abstinência: 2 mg EV de lorazepam como profilaxia a quem já convulsionou neste episódio ou tem história de convulsão (Kattimani 2013).
+- Convulsão de abstinência: profilaxia para quem já convulsionou neste episódio ou tem história de convulsão (Kattimani 2013).
 - Esquema e dose de rotina: na conduta, guiados pelo CIWA-Ar.
 - Conduta: [abstinência alcoólica](#tema-abstinencia-alcool).
 
 ### Catatonia
 
-- Teste (desafio): **1–2 mg EV, 1–2 mg IM ou 2 mg VO**; reavaliar após 5 min (EV), 15 min (IM) ou 30 min (VO) (BAP 2023).
+> [!dose] Teste 1–2 mg EV/IM ou 2 mg VO · usual 1–4 mg/dia (BAP 2023)
+
+- Teste (desafio): reavaliar após 5 min (EV), 15 min (IM) ou 30 min (VO) (BAP 2023).
 - Resposta positiva: queda de 50% numa escala padronizada, como a BFCRS; torna o diagnóstico mais provável, mas não é 100% específica (BAP 2023).
 - A resposta por VO costuma ser mais lenta, e a via oral é mais difícil de usar no paciente agitado ou hipocinético (BAP 2023).
-- Tratamento: a maioria dos estudos usou **1–4 mg/dia**, alguns até 16 mg/dia; há relato de benefício com 24 mg/dia. Em geral, 2–4 tomadas por dia, por VO, IM ou EV (BAP 2023).
+- Tratamento: a maioria dos estudos usou a faixa usual; alguns, até 16 mg/dia; há relato de benefício com 24 mg/dia. Em geral, 2–4 tomadas por dia, por VO, IM ou EV (BAP 2023).
 - Esquema de um serviço de referência: 1–2 mg SL ou IM; repetir após 3 h e, se necessário, mais uma vez após outras 3 h. Em 153 pacientes, 86% responderam; na esquizofrenia, 59% (Rasmussen 2016).
 - Dose menor em jovens, idosos, doentes clínicos e com suspeita de apneia do sono; monitorar sedação e respiração (Rasmussen 2016).
 - **Catatonia maligna:** suspender os antagonistas de dopamina e começar **8 mg/dia (VO, IM ou EV)**, subindo conforme a resposta e a tolerância até **24 mg/dia**. Sem resposta total ou parcial em 48–72 h, eletroconvulsoterapia (BAP 2023).
@@ -42,15 +47,19 @@ atualizado: 2026-12-13
 
 ### Estado de mal epiléptico (EV)
 
-- Adulto: **4 mg EV a 2 mg/min**; se a crise continuar ou recorrer após 10–15 min, repetir 4 mg uma vez (bula injetável).
+> [!dose] 4 mg EV a 2 mg/min · repetir 1× após 10–15 min (bula injetável)
+
+- Repetir só se a crise continuar ou recorrer (bula injetável).
 - Monitorar sinais vitais, manter via aérea pérvia e ter ventilação assistida disponível (bula injetável).
 - A eficácia e a segurança não foram estabelecidas em pacientes pediátricos; ensaio em crianças de 3 meses a 17 anos não demonstrou eficácia (bula injetável).
 - Conduta: [crise convulsiva](#tema-crise-convulsiva).
 
 ### Pré-anestesia
 
-- IM: **0,05 mg/kg, máximo 4 mg**, em geral pelo menos 2 h antes do procedimento (bula injetável).
-- EV: dose inicial usual **2 mg ou 0,044 mg/kg, o que for menor**; pode chegar a 0,05 mg/kg, máximo 4 mg, quando se deseja maior amnésia (bula injetável).
+> [!dose] IM 0,05 mg/kg · EV 2 mg ou 0,044 mg/kg, o menor (bula injetável)
+
+- IM: máximo 4 mg, em geral pelo menos 2 h antes do procedimento (bula injetável).
+- EV: pode chegar a 0,05 mg/kg, máximo 4 mg, quando se deseja maior amnésia (bula injetável).
 - Não há recomendação de dose pré-anestésica para menores de 18 anos; reduzir outros depressores do SNC conforme necessário (bula injetável).
 
 ### Suspensão
@@ -58,7 +67,7 @@ atualizado: 2026-12-13
 - Reduzir gradualmente; a velocidade depende da dose, duração, resposta e sintomas de retirada (bula; ASAM).
 - Se surgirem sintomas de abstinência, pausar ou desacelerar a redução. Ver [desmame de BZD](#tema-desmame-bzd).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 0,5, 1 e 2 mg (bula); na Espanha, comprimido de 1 mg (CIMA).
 - Injetável de 2 ou 4 mg/mL; contém polietilenoglicol, propilenoglicol e álcool benzílico (bula injetável).

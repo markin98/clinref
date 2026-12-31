@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Asenapina
 classe: Antipsicótico atípico
 guias_relacionados: [psiquiatria]
@@ -16,15 +15,20 @@ atualizado: 2026-12-30
 
 ### Esquizofrenia — adulto
 
-- Iniciar 5 mg sublingual 2 vezes ao dia; conforme resposta e tolerância, pode subir a 10 mg 2 vezes ao dia (bula).
+> [!dose] 5 mg sublingual 12/12 h; se preciso, até 10 mg 12/12 h (bula)
+
+- Avaliar resposta e tolerância antes de considerar 10 mg 2 vezes ao dia; em estudos a dose maior não acrescentou benefício consistente (bula).
 
 ### Mania bipolar I — adulto
 
-- Monoterapia: iniciar 10 mg sublingual 2 vezes ao dia; pode reduzir a 5 mg 2 vezes ao dia conforme tolerância (bula).
+> [!dose] Monoterapia 10 mg SL 12/12 h; adjuvante 5 mg 12/12 h (bula)
 
-### Apresentações e administração
+- Em monoterapia, se efeitos adversos limitarem o uso, pode reduzir a 5 mg 2 vezes ao dia. (bula).
+
+### Apresentações e preparo
 
 - Comprimidos sublinguais de 2,5, 5 e 10 mg. Colocar sob a língua até dissolver; não mastigar, esmagar nem engolir. Não comer nem beber por 10 minutos (bula).
+- A ingestão oral reduz acentuadamente a biodisponibilidade; a via sublingual e o intervalo sem alimento ou bebida são necessários (bula).
 
 ## Ajustes
 
@@ -38,7 +42,7 @@ atualizado: 2026-12-30
 
 ## Segurança
 
-### Contraindicações e alertas graves
+### Alertas graves
 
 - Pode causar hipotensão ortostática e síncope; cautela em doença cardiovascular, desidratação e uso de anti-hipertensivos (bula).
 - Antipsicóticos aumentam mortalidade em idosos com psicose relacionada à demência; não aprovada para esse uso (bula).
@@ -53,8 +57,28 @@ atualizado: 2026-12-30
 
 ## Sobre
 
-### Administração
+### Mecanismo
 
-- A ingestão oral reduz acentuadamente a biodisponibilidade; a via sublingual e o intervalo sem alimento ou bebida são necessários (bula).
+- Antagonismo D₂ e 5-HT₂A provavelmente participa do efeito; o mecanismo clínico segue incerto (bula).
 
-**Fontes:** fda-saphris
+## Aprofundar
+
+### Alvos
+
+| Alvo | Ki aproximado | Ação in vitro |
+|---|---:|---|
+| 5-HT₂C | 0,03 nM | Antagonista |
+| D₃ | 0,42 nM | Antagonista |
+| 5-HT₂A | 0,07 nM | Antagonista |
+| D₂ | 1,3 nM | Antagonista |
+| H₁ | 1,0 nM | Antagonista |
+
+O perfil liga-se a muitos receptores; afinidade in vitro não equivale a ocupação nem a benefício clínico (bula; Musselman et al.).
+
+### Do receptor ao plantão
+
+- O mecanismo clínico segue incerto; a bula sugere participação de antagonismo D₂ e 5-HT₂A (bula).
+- A apresentação sublingual contorna o metabolismo de primeira passagem. Engolir reduz a biodisponibilidade a menos de 2%, e comer ou beber nos 10 minutos seguintes pode atrapalhar a absorção (bula; Musselman et al.).
+- O perfil multirreceptor acompanha efeitos como sonolência, acatisia, tontura e hipoestesia oral; o mecanismo específico de cada efeito não está estabelecido (bula).
+
+**Fontes:** fda-saphris, musselman-asenapina-2021

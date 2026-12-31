@@ -2,23 +2,37 @@
 titulo: Sintomas gastrointestinais
 area: pal
 ordem: 3
-tags: guia de plantão sintomas gastrointestinais
-fontes: guia-plantao, ema-metoclopramida-2013
-status: migrado
-atualizado: 2026-12-07
+tags: náusea vômito cólica abdominal antiemético ondansetrona bromoprida metoclopramida plasil buscopan escopolamina
+fontes: ms-cp-2023, anvisa-buscopan-composto-inj
+status: revisado
+atualizado: 2026-12-30
 ---
 
-Use para consultar os medicamentos sintomáticos listados para queixas gastrointestinais no plantão.
+Use diante de náusea, vômito ou cólica abdominal no plantão. Dor abdominal com febre, hipotensão ou sangue nas fezes: investigar antes de tratar só o sintoma.
 
 ## Conduta
 
-| Droga | Dose |
-|---|---|
-| [Ondansetrona](#farmaco-ondansetrona) 4mg/2mL | 1amp+50mL SF0,9% |
-| Bromoprida 5mg/mL | 2mL+15mL SF0,9% EV |
-| [Metoclopramida](#farmaco-metoclopramida) (Plasil) | 1amp+18mL AD EV lento (≥ 3 min) |
-| Butilbrometo de Escopolamina + Dipirona (Buscopan Composto) | 5mL+20mL SF0,9% EV |
-| Butilbrometo de Escopolamina (Buscopan Simples) | 1amp+19mL SF0,9% EV |
+### 1. Náusea e vômito
+
+> [!resumo] um antiemético · não somar metoclopramida e ondansetrona
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Ondansetrona](#farmaco-ondansetrona) | 4 mg EV lento ou IM | Alternativa sem efeito extrapiramidal | QT longo; uso fora da bula nessa indicação. |
+| [Metoclopramida](#farmaco-metoclopramida) 10 mg/2 mL | 10 mg EV lento (≥ 3 min) ou IM a cada 8 h | Gastroparesia, estase | Até 5 dias; acatisia e distonia; fora na obstrução. |
+| Bromoprida 10 mg/2 mL | 10 mg EV ou VO 3×/dia | Estase gástrica | Procinético: fora na obstrução. |
+
+### 2. Cólica
+
+> [!resumo] antiespasmódico · com dipirona se dor forte
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Escopolamina](#farmaco-escopolamina) 20 mg/mL | 20–40 mg EV lento, IM ou SC; máx. 100 mg/dia | Cólica e espasmo | Fora no glaucoma, retenção urinária, íleo, obstrução, taquicardia. |
+| Escopolamina 4 mg/mL + dipirona 500 mg/mL (Buscopan Composto) | 5 mL EV em no mínimo 5 min, ou IM, até 2–3×/dia | Cólica intensa | **Nunca SC**; hipotensão; somar a dipirona do dia. |
+
+- A escopolamina e a metoclopramida reduzem o efeito uma da outra no intestino.
+
 ## Em outras condutas
 
-[Toxíndromes e antídotos](#tema-toxindromes-antidotos)
+[Sintomas em cuidados paliativos](#tema-sintomas-paliativos) · [Analgésicos e AINEs](#tema-analgesicos-aine) · [Toxíndromes e antídotos](#tema-toxindromes-antidotos)

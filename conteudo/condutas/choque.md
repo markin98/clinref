@@ -3,7 +3,7 @@ titulo: Choque
 area: emerg
 ordem: 3
 tags: hipoperfusão hipotensão sepse choque séptico aminas vasoativas vasopressor inotrópico noradrenalina vasopressina adrenalina dobutamina hidrocortisona volume cristaloide fluidorresponsividade refratário anafilaxia
-fontes: surviving-sepsis, esicm-choque-2025, esicm-choque-2014, monnet-plr-2015, monnet-fluidos-2016, cima-noradrenalina-sun, fda-vasopressina, fda-adrenalina, fda-dobutamina, soap2-dopamina, sepsis-3, choque-refratario-2025, lactato-andersen-2013
+fontes: surviving-sepsis, esicm-choque-2025, esicm-choque-2014, monnet-plr-2015, monnet-fluidos-2016, cima-noradrenalina-sun, fda-vasopressina, fda-adrenalina, fda-dobutamina, soap2-dopamina, sepsis-3, choque-refratario-2025, lactato-andersen-2013, blau-dobutamina
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -58,7 +58,7 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 | [Noradrenalina](#farmaco-noradrenalina) | Iniciar {peso:0.05-0.15:mcg/min:1} (base); subir em passos de {peso:0.05-0.1:mcg/min:1} | **1ª linha** | Pode começar em veia periférica |
 | Vasopressina | 0,01 U/min; subir 0,005 U/min a cada 10–15 min; até 0,07 U/min | Séptico com noradrenalina subindo (na prática, perto de {peso:0.25-0.5:mcg/min:0}) | Associada à noradrenalina |
 | [Adrenalina](#farmaco-adrenalina) | {peso:0.05-2:mcg/min:1} | PAM baixa apesar de noradrenalina + vasopressina | Arritmia e isquemia |
-| [Dobutamina](#farmaco-dobutamina) | {peso:2.5-15:mcg/min:0} | Disfunção cardíaca e hipoperfusão apesar de volume e PA corrigidos | Somar à noradrenalina (ou usar só adrenalina) |
+| [Dobutamina](#farmaco-dobutamina) | {peso:2.5-10:mcg/min:0} (até 20 se preciso; bula BR) | Disfunção cardíaca e hipoperfusão apesar de volume e PA corrigidos | Somar à noradrenalina (ou usar só adrenalina) |
 
 - **Dopamina não:** mais arritmia que noradrenalina, e, no subgrupo cardiogênico, mais morte. Levosimendana não no séptico.
 - **Anafilaxia: adrenalina IM primeiro** ([conduta](#tema-anafilaxia-alergia)). Bradicardia como causa: [arritmias](#tema-arritmias-ecg).

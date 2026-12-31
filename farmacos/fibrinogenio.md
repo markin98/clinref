@@ -1,5 +1,4 @@
 ---
-tipo_ficha: emergencia
 farmaco: Fibrinogênio (concentrado)
 classe: Hemostático
 guias_relacionados: [paciente_critico, plantao]
@@ -10,29 +9,35 @@ sus: RENAME
 uso: Repõe fibrinogênio no sangramento com fibrinogênio baixo, adquirido (cirurgia, hemorragia) ou congênito.
 alertas: **Trombose** (AVC, TVP, TEP, IAM, isquemia intestinal) — pode ocorrer com ou sem a reposição (bula). Infundir devagar: **no máximo 20 mL/min** no adquirido e 5 mL/min no congênito (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Falta adquirida, com sangramento
 
-- **Adulto: 4 g EV**; repetir 4 g se continuar sangrando com **fibrinogênio ≤ 200 mg/dL** ou FIBTEM A10 ≤ 10 mm (bula).
+> [!dose] Adulto: 4 g EV · repetir 4 g se seguir sangrando (bula)
+
+- Repetir só se o sangramento continuar com **fibrinogênio ≤ 200 mg/dL** ou FIBTEM A10 ≤ 10 mm (bula).
 - Ajustar pelo nível de fibrinogênio ou pela tromboelastometria, pela gravidade do sangramento e pelo peso; monitorar o fibrinogênio durante o uso (bula).
 - No estudo em cirurgia cardíaca, 4 g em ~10 min subiram o fibrinogênio em média 0,9 g/L (contra 0,7 g/L com 10 U de crioprecipitado) (bula).
 - Conduta: [Hemocomponentes](#tema-hemocomponentes) e [Reversão de anticoagulação](#tema-reversao-anticoagulacao).
 
 ### Falta congênita, com sangramento
 
+> [!dose] Nível desconhecido: {peso:70:mg:0} EV (bula)
+
 - Alvo: **100 mg/dL** no sangramento menor e **150 mg/dL** no maior (bula).
 - **Nível conhecido:** dose (mg/kg) = (alvo − nível medido, em mg/dL) ÷ 1,8 no adulto e adolescente; ÷ 1,4 na criança < 12 anos — cada mg/kg sobe ~1,8 mg/dL no adulto (bula).
-- **Nível desconhecido: {peso:70:mg:0} EV** (sobe ~125 mg/dL) (bula).
+- A dose para nível desconhecido sobe ~125 mg/dL (bula).
 - Repetir se o nível cair abaixo de 80 mg/dL (menor) ou 130 mg/dL (maior), até a hemostasia (bula).
 - Não serve para disfibrinogenemia (bula).
 
 ### Pediatria
 
-- Falta adquirida: **adolescente ≥ 12 anos, 50 mg/kg; criança < 12 anos, 70 mg/kg**, repetidos se necessário (bula).
+> [!dose] ≥ 12 anos: 50 mg/kg · < 12 anos: 70 mg/kg (bula)
+
+- Doses para a falta adquirida, repetidas se necessário (bula).
 - Na criança < 12 anos, a recuperação é menor e a meia-vida mais curta: pode precisar de dose maior (bula).
 
 ### Apresentações e preparo

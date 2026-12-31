@@ -50,10 +50,10 @@ Use diante de febre aguda ou prolongada em que dengue, leptospirose, malária, f
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Doxiciclina | 100 mg VO 12/12 h por 5–7 dias | Sem sinal de alerta | Não usar em gestante, menor de 9 anos, nefropata ou hepatopata |
-| Amoxicilina | 500 mg VO 8/8 h por 5–7 dias | Sem sinal de alerta | Se alergia a ambos: azitromicina ou claritromicina |
+| [Doxiciclina](#farmaco-doxiciclina) | 100 mg VO 12/12 h por 5–7 dias | Sem sinal de alerta | Não usar em gestante, menor de 9 anos, nefropata ou hepatopata |
+| [Amoxicilina](#farmaco-amoxicilina) | 500 mg VO 8/8 h por 5–7 dias | Sem sinal de alerta | Se alergia a ambos: azitromicina ou claritromicina |
 | Penicilina G cristalina | 1,5 milhão UI EV 6/6 h | **Sinal de alerta** | **Pelo menos 7 dias** |
-| Ceftriaxona | 1–2 g EV 1×/dia | Sinal de alerta (alternativa) | Pelo menos 7 dias |
+| [Ceftriaxona](#farmaco-ceftriaxona) | 1–2 g EV 1×/dia | Sinal de alerta (alternativa) | Pelo menos 7 dias |
 
 - Sem alerta: acompanhar no ambulatório e rever em 24–72 h.
 - Colher: hemograma, ureia, creatinina, Na, K, bilirrubinas, transaminases, CPK, sorologia e hemoculturas.
@@ -106,9 +106,9 @@ Cloroquina por 3 dias **mais** um fármaco para a cura radical, escolhido pela a
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Ciprofloxacino | 500 mg VO 12/12 h por 10 dias (sem VO: 200 mg EV 12/12 h) | Adulto, sobretudo com resistência aos antigos ou HIV | Contraindicado em criança e gestante; resistência alta no sul da Ásia |
-| Ceftriaxona | 1–2 g EV ou IM 1×/dia | Alternativa às quinolonas | O MS não fixa a duração; a revisão do BMJ usa 7–14 dias, ou 5 após a febre ceder |
-| Cloranfenicol | 50 mg/kg/dia de 6/6 h (máx. 4 g/dia) | Cepa sensível, sem quinolona | Afebril: 2 g/dia; manter 15 dias após a febre (máx. 21 dias) |
+| [Ciprofloxacino](#farmaco-ciprofloxacino) | 500 mg VO 12/12 h por 10 dias (sem VO: 200 mg EV 12/12 h) | Adulto, sobretudo com resistência aos antigos ou HIV | Contraindicado em criança e gestante; resistência alta no sul da Ásia |
+| [Ceftriaxona](#farmaco-ceftriaxona) | 1–2 g EV ou IM 1×/dia | Alternativa às quinolonas | O MS não fixa a duração; a revisão do BMJ usa 7–14 dias, ou 5 após a febre ceder |
+| [Cloranfenicol](#farmaco-cloranfenicol) | 50 mg/kg/dia de 6/6 h (máx. 4 g/dia) | Cepa sensível, sem quinolona | Afebril: 2 g/dia; manter 15 dias após a febre (máx. 21 dias) |
 
 - Tratar em casa os casos leves; internar os graves.
 - **Grave com delírio, obnubilação, coma ou choque:** considerar [dexametasona](#farmaco-dexametasona) 3 mg/kg EV em 30 min e depois 1 mg/kg 6/6 h por 8 doses.

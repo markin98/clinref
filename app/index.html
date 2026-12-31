@@ -242,6 +242,7 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .src{font-size:13px;color:var(--mut);margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
 .dose{font-size:16px;font-weight:500;background:var(--acc-s);border-radius:18px;padding:14px 16px}
+.dose-pill{width:fit-content;max-width:100%;padding:8px 14px;margin:4px 0 10px;border:1px solid var(--acc);border-radius:18px;background:var(--acc-s);color:var(--acc);font-size:14px;font-weight:650;line-height:1.35}
 .tema-head{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .tema-head .meta{margin:0}
 .peso{width:148px;flex:0 0 148px;background:var(--acc-s);border-radius:14px;padding:8px 10px;margin:0 0 0 auto}
@@ -372,7 +373,7 @@ const TOOLS_POR_AREA={
  renal:'sodio potassio calcio-corrigido bicarbonato osmolaridade anion-gap tfg',
  infecto:'dengue'};
 function areaForTool(id){return Object.keys(TOOLS_POR_AREA).find(a=>TOOLS_POR_AREA[a].split(' ').includes(id))}
-const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',SV:'Sono e vigília',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',NA:'Neurológicos e antídotos',EN:'Corticoides e endócrinos',AT:'Antitrombóticos',ED:'Eletrólitos e diversos'};
+const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',SV:'Sono e vigília',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',TX:'Antídotos e reversores',AC:'Anticonvulsivantes',IN:'Diabetes e insulinas',CM:'Pressão, coração e lipídios',RE:'Respiratórios',AH:'Anti-histamínicos',GI:'Gastrointestinais',HO:'Hormônios, tireoide e obstetrícia',RM:'Reumatologia, gota e osso',UR:'Urologia',NE:'Neurologia',EN:'Corticoides',AT:'Coagulação',AB:'Antimicrobianos',ED:'Reposição e eletrólitos',SX:'Sintomáticos: dor, febre e náusea'};
 const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
 const QUICK_DEFAULTS=['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-opioides','tema-desmame-bzd','tema-fissura'];
 const QUICK_ICON={'tema-agitacao':I.alert,'tema-abstinencia-alcool':I.bottle,'ferramenta-ciwa':I.calc,'tema-opioides':I.list,'tema-desmame-bzd':I.swap,'tema-fissura':I.bolt};
@@ -540,6 +541,7 @@ function blocks(b){return b.map(x=>{
  if(x.t==='p')return`<p>${md(x.x)}</p>`;
  if(x.t==='ul')return`<ul>${x.x.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`;
  if(x.t==='steps')return`<ol class="steps">${x.x.map(i=>`<li><span>${md(i)}</span></li>`).join('')}</ol>`;
+ if(x.t==='dose')return`<div class="dose-pill">${md(x.x)}</div>`;
  if(x.t==='warn'||x.t==='info'||x.t==='cl'||x.t==='ok')return`<div class="cl ${x.t}">${md(x.x)}</div>`;
  if(x.t==='go')return`<a class="go" href="#${x.to}">${esc(x.x)}${I.chev}</a>`;
  if(x.t==='tbl'&&(x.h.length===2||x.h.length===3&&x.r.every(r=>r.every(c=>c.length<=42))))return`<div class="mt${x.h.length===2&&x.r.some(r=>r.some(c=>c.length>42))?' sa':''}"><table><thead><tr>${x.h.map(h=>`<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${x.r.map(r=>`<tr>${r.map((c,i)=>i?`<td>${md(c)}</td>`:`<th scope="row">${md(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
@@ -577,9 +579,14 @@ function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
  const r=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:'';
  const sel=(x.sel||[]).map(([n,v])=>`<span class="tag sel">${esc(n)}${v?': '+esc(v):''}</span>`).join('');
  const em=(x.em||[]).length?`<h3>Usado nas condutas</h3><div class="rows">${x.em.map(k=>row('tema-'+k,{t:T[k].t,s:areaName(T[k].a),ic:I.list},'',paletteForArea(T[k].a))).join('')}</div>`:'';
- const head=`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span>${sel}</div><p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:15px">${esc(x.b)}</p>${JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():''}`;
+ const meta=`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span>${sel}</div>`;
+ const sobre=`<p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:15px">${esc(x.b)}</p>`;
+ const head=meta+(x.abas?'':sobre)+(JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():'');
  if(x.abas){const n=x.abas.length;
-  return{title:x.n,html:`${head}<div class="cl warn">${md(x.al)}</div><div class="abas" role="tablist" aria-label="Seções da ficha" style="grid-template-columns:repeat(${n},minmax(min-content,1fr))">${x.abas.map((a,i)=>`<button type="button" role="tab" id="ab-${i}" aria-controls="ap-${i}" aria-selected="${i===0}" data-aba="${i}">${esc(a.t)}</button>`).join('')}</div>${x.abas.map((a,i)=>`<section class="aba" role="tabpanel" id="ap-${i}" aria-labelledby="ab-${i}"${i?' hidden':''}>${blocks(a.b)}${i===0?em:''}</section>`).join('')}${fontes(x.f,x.src,x.up)}`}}
+  /* Ficha com abas: para que serve e nomes comerciais descem para "Sobre", para a dose aparecer primeiro. */
+  const is=Math.max(x.abas.findIndex(a=>a.t==='Sobre'),0),temNomes=x.abas[is].b.some(z=>z.t==='h3'&&z.x==='Nomes comerciais');
+  const extra=`<h3>Para que serve</h3><p>${esc(x.u)}</p>${x.b&&!temNomes?`<h3>Nomes comerciais</h3><p>${esc(x.b)}</p>`:''}`;
+  return{title:x.n,html:`${head}<div class="cl warn">${md(x.al)}</div><div class="abas" role="tablist" aria-label="Seções da ficha" style="grid-template-columns:repeat(${n},minmax(min-content,1fr))">${x.abas.map((a,i)=>`<button type="button" role="tab" id="ab-${i}" aria-controls="ap-${i}" aria-selected="${i===0}" data-aba="${i}">${esc(a.t)}</button>`).join('')}</div>${x.abas.map((a,i)=>`<section class="aba" role="tabpanel" id="ap-${i}" aria-labelledby="ab-${i}"${i?' hidden':''}>${i===is?extra:''}${blocks(a.b)}${i===0?em:''}</section>`).join('')}${fontes(x.f,x.src,x.up)}`}}
  return{title:x.n,html:`${head}<h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${em}${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}${fontes(x.f,x.src,x.up)}`}}
 
 /* Escalas do paciente crítico: itens, pontos e cortes idênticos ao guia anterior (seção escalas).

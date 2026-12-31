@@ -94,7 +94,7 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **Prasugrel** | 60 mg, depois 10 mg/dia (**5 mg se ≥ 75 anos ou < 60 kg**) | Preferido do NICE na ICP primária, sem anticoagulante oral | **Contraindicado com AVC ou AIT prévio.** ≥ 75 anos: em geral evitar |
-| **Ticagrelor** | 180 mg, depois 90 mg 12/12 h | Alternativa, inclusive no idoso | Contraindicado com hemorragia intracraniana prévia; AAS de manutenção até 100 mg; dispneia é efeito comum |
+| **Ticagrelor** | 180 mg, depois 90 mg 12/12 h | Alternativa, inclusive no idoso | Contraindicado com hemorragia intracraniana prévia; AAS de manutenção até 100 mg (a bula brasileira aceita 75–150); dispneia é efeito comum |
 | **[Clopidogrel](#farmaco-clopidogrel)** | 300 mg (600 mg se baixo risco de sangramento), depois 75 mg/dia | Anticoagulante oral, ou sem os outros dois | Menos potente |
 | **[Heparina não fracionada](#farmaco-heparina)** | {peso:70-100:UI:0} EV na sala | Todos na ICP | Menos se usar inibidor de GP IIb/IIIa (não é rotina) |
 

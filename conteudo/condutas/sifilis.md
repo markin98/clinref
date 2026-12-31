@@ -41,8 +41,8 @@ Recente: primária, secundária e latente até 1 ano. Tardia: latente > 1 ano ou
 | Penicilina benzatina | 2,4 milhões UI IM, dose única (1,2 em cada glúteo) | Recente | Só IM; preferir ventroglútea |
 | Penicilina benzatina | 2,4 milhões UI IM por semana, 3 semanas (total 7,2) | Tardia ou duração ignorada | Ver intervalo abaixo |
 | Penicilina G cristalina | 18–24 milhões UI/dia EV (3–4 milhões 4/4 h ou contínua) por 14 dias | Neurossífilis | **Benzatina não serve** |
-| Ceftriaxona | 2 g EV 1×/dia por 10–14 dias | Neurossífilis, alternativa | Não gestante; seguimento rigoroso |
-| Doxiciclina | 100 mg VO 12/12 h por 15 dias (recente) ou 30 dias (tardia) | Sem poder usar penicilina | **Nunca em gestante**; seguimento rigoroso |
+| [Ceftriaxona](#farmaco-ceftriaxona) | 2 g EV 1×/dia por 10–14 dias | Neurossífilis, alternativa | Não gestante; seguimento rigoroso |
+| [Doxiciclina](#farmaco-doxiciclina) | 100 mg VO 12/12 h por 15 dias (recente) ou 30 dias (tardia) | Sem poder usar penicilina | **Nunca em gestante**; seguimento rigoroso |
 
 > [!aviso] **Intervalo entre as doses semanais:** ideal 7 dias. Passou de **14 dias** (não gestante) ou de **9 dias** (gestante): **reiniciar o esquema**.
 

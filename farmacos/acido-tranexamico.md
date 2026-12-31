@@ -1,5 +1,4 @@
 ---
-tipo_ficha: emergencia
 farmaco: Ácido tranexâmico
 classe: Antifibrinolítico
 guias_relacionados: [paciente_critico, plantao]
@@ -10,25 +9,30 @@ sus: RENAME
 uso: Antifibrinolítico EV — trauma com sangramento e TCE em até 3 h, hemorragia pós-parto; extração dentária na hemofilia.
 alertas: **Só EV: na raque ou peridural, por engano, já causou convulsão, arritmia e morte** — rotular a seringa (bula). **Trauma: só nas primeiras 3 h**; depois disso pareceu aumentar a morte por sangramento (CRASH-2).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Trauma com sangramento
 
-- **1 g EV em 10 min, depois 1 g EV em 8 h** (CRASH-2).
+> [!dose] 1 g EV em 10 min · depois 1 g em 8 h (CRASH-2)
+
 - **O quanto antes, em até 3 h do trauma:** reduziu a morte por sangramento em ≤ 1 h e entre 1 e 3 h; **depois de 3 h, pareceu aumentá-la** (CRASH-2).
 - Reduziu a mortalidade geral (14,5% contra 16,0%) (CRASH-2). Conduta: [Avaliação inicial — XABCDE](#tema-avaliacao-inicial-xabcde).
 
 ### TCE
 
-- Mesmo esquema: **1 g em 10 min + 1 g em 8 h**, em até 3 h, no TCE com Glasgow ≤ 12 ou sangramento intracraniano na TC, sem grande sangramento fora do crânio (CRASH-3).
+> [!dose] 1 g EV em 10 min · depois 1 g em 8 h (CRASH-3)
+
+- **Em até 3 h**, no TCE com Glasgow ≤ 12 ou sangramento intracraniano na TC, sem grande sangramento fora do crânio (CRASH-3).
 - Reduziu a morte por TCE no leve e moderado; **no grave, não** (CRASH-3).
 
 ### Hemorragia pós-parto
 
-- **1 g EV**, o quanto antes depois do início do sangramento; se continuar após 30 min, ou parar e voltar em até 24 h, **mais 1 g** (WOMAN).
+> [!dose] 1 g EV · repetir 1 g se o sangramento seguir ou voltar (WOMAN)
+
+- O quanto antes depois do início do sangramento; repetir se continuar após 30 min, ou parar e voltar em até 24 h (WOMAN).
 - Reduziu a morte por sangramento (1,5% contra 1,9%), sobretudo quando dado em até 3 h do parto; não reduziu histerectomia (WOMAN).
 
 ### Hemorragia digestiva — não usar
@@ -38,7 +42,9 @@ atualizado: 2026-12-11
 
 ### Extração dentária na hemofilia
 
-- **{peso:10:mg:0} EV** logo antes da extração; depois, {peso:10:mg:0} EV 3 a 4 vezes ao dia, por 2 a 8 dias (bula).
+> [!dose] {peso:10:mg:0} EV antes · depois 3–4×/dia por 2–8 dias (bula)
+
+- A primeira logo antes da extração; as seguintes, na mesma dose, EV (bula).
 
 ### Apresentações e preparo
 

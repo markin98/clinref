@@ -1,5 +1,4 @@
 ---
-tipo_ficha: emergencia
 farmaco: Clopidogrel
 classe: Antiagregante plaquetário (inibidor de P2Y12)
 guias_relacionados: [paciente_critico, plantao]
@@ -9,19 +8,21 @@ marcas: Plavix; genéricos
 uso: Antiagregante (inibidor de P2Y12) — SCA (com AAS); depois de IAM, AVC ou doença arterial periférica recentes.
 alertas: **Suspender sem motivo aumenta eventos cardiovasculares** — se parar para sangramento ou cirurgia, voltar assim que possível (bula). **Omeprazol e esomeprazol: evitar** — cortam o efeito (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### SCA
 
-- **300 mg VO de ataque, depois 75 mg 1 vez ao dia.** Sem ataque, o efeito demora dias para aparecer (bula).
+> [!dose] 300 mg VO de ataque · depois 75 mg 1×/dia (bula)
+
+- Sem ataque, o efeito demora dias para aparecer (bula).
 - Ataque de 600 mg na angioplastia e esquema no trombolisado (75 mg sem ataque a partir de 75 anos): ver [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 
 ### IAM, AVC ou doença arterial periférica recentes
 
-- **75 mg VO 1 vez ao dia, sem ataque** (bula).
+> [!dose] 75 mg VO 1×/dia, sem ataque (bula)
 
 ### Pediatria
 

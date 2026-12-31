@@ -3,7 +3,7 @@ titulo: Infecção do trato urinário
 area: infecto
 ordem: 3
 tags: ITU cistite pielonefrite disúria polaciúria Giordano bacteriúria assintomática gestante homem fosfomicina nitrofurantoína cefuroxima amoxicilina clavulanato cefalexina ciprofloxacino levofloxacino ceftriaxona fenazopiridina profilaxia recorrente urocultura sonda
-fontes: sbi-itu-2020, idsa-itu-complicada-2025, nice-itu-baixa, nice-pielonefrite, nice-itu-recorrente, idsa-bacteriuria-2019, fda-levofloxacino, flores-mireles-itu-2015
+fontes: anvisa-macrodantina, sbi-itu-2020, idsa-itu-complicada-2025, nice-itu-baixa, nice-pielonefrite, nice-itu-recorrente, idsa-bacteriuria-2019, fda-levofloxacino, flores-mireles-itu-2015
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -35,13 +35,13 @@ Use diante de sintoma urinário, febre de foco urinário ou urocultura positiva 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **Fosfomicina trometamol** | 3 g VO, dose única | 1ª escolha | Não serve para pielonefrite |
-| **Nitrofurantoína** | 100 mg VO 6/6 h por 5 dias | 1ª escolha | Não serve para pielonefrite. Evitar com TFG < 45 mL/min |
+| **Nitrofurantoína** | 100 mg VO 6/6 h por 5 dias | 1ª escolha | Não serve para pielonefrite. Bula brasileira: contraindicada com ClCr < 60; o NICE evita só abaixo de 45 |
 | Cefuroxima | 250 mg VO 12/12 h por 7 dias | 2ª linha | Betalactâmico falha mais |
-| Amoxicilina + clavulanato | 500/125 mg VO 8/8 h ou 875/125 mg 12/12 h por 7 dias | 2ª linha | Idem |
+| [Amoxicilina](#farmaco-amoxicilina) + clavulanato | 500/125 mg VO 8/8 h ou 875/125 mg 12/12 h por 7 dias | 2ª linha | Idem |
 | Fenazopiridina | 200 mg VO 8/8 h por até 48 h | Disúria intensa | Só alivia o sintoma |
 
-- **Não usar quinolona** (norfloxacino, ciprofloxacino, levofloxacino) na cistite, salvo sem outra opção.
-- **SMX-TMP e ampicilina:** resistência alta da *E. coli* no Brasil; não usar empírico.
+- **Não usar quinolona** (norfloxacino, [ciprofloxacino](#farmaco-ciprofloxacino), levofloxacino) na cistite, salvo sem outra opção.
+- **SMX-TMP e [ampicilina](#farmaco-ampicilina):** resistência alta da *E. coli* no Brasil; não usar empírico.
 - **Reavaliar** se piorar ou não melhorar em 48 h: outro diagnóstico, pielonefrite, resistência (urocultura).
 - Melhorou: não repetir urocultura.
 
@@ -66,10 +66,10 @@ Use diante de sintoma urinário, febre de foco urinário ou urocultura positiva 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Ciprofloxacino | 500 mg VO 12/12 h por 7 dias | Sem outra opção adequada (restrição às quinolonas) | Tendão, neuropatia, aorta, sistema nervoso |
+| [Ciprofloxacino](#farmaco-ciprofloxacino) | 500 mg VO 12/12 h por 7 dias | Sem outra opção adequada (restrição às quinolonas) | Tendão, neuropatia, aorta, sistema nervoso |
 | Levofloxacino | 750 mg VO 1×/dia por 5 dias | Idem | Idem |
 | Cefalexina | 500 mg–1 g VO 6/6 h por 7 dias | Alternativa sem quinolona | Betalactâmico oral falha mais |
-| Amoxicilina + clavulanato | 875/125 mg VO 8/8 ou 12/12 h por 7 dias | Alternativa, de preferência com cultura sensível | Idem |
+| [Amoxicilina](#farmaco-amoxicilina) + clavulanato | 875/125 mg VO 8/8 ou 12/12 h por 7 dias | Alternativa, de preferência com cultura sensível | Idem |
 
 SMX-TMP 800/160 mg 12/12 h é opção **só com sensibilidade confirmada**.
 
@@ -77,7 +77,7 @@ SMX-TMP 800/160 mg 12/12 h é opção **só com sensibilidade confirmada**.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Ceftriaxona** | 1–2 g EV 1×/dia | Escolha usual | — |
+| **[Ceftriaxona](#farmaco-ceftriaxona)** | 1–2 g EV 1×/dia | Escolha usual | — |
 | Cefepima | 1–2 g EV 8/8 ou 12/12 h | Alternativa; 8/8 h se *Pseudomonas* | Ajustar à função renal |
 | Piperacilina-tazobactam | 4,5 g EV 8/8 h | Alternativa; grave | Ajustar à função renal |
 | Meropenem | 1 g EV 8/8 h | Sepse, resistência prévia (ESBL) | Ajustar à função renal |
@@ -102,9 +102,9 @@ Outras doses e ajuste renal: [Antimicrobianos EV](#tema-antimicrobianos-ev).
 | **Fosfomicina trometamol** | 3 g VO, dose única | Cistite e bacteriúria | — |
 | **Nitrofurantoína** | 100 mg VO 6/6 h por 5 dias | Cistite e bacteriúria | **Não usar após 37 semanas** |
 | Cefuroxima | 250 mg VO 12/12 h por 7 dias | Cistite e bacteriúria | — |
-| Amoxicilina + clavulanato | 500/125 mg VO 8/8 h ou 875/125 mg 12/12 h por 7 dias | Cistite | — |
+| [Amoxicilina](#farmaco-amoxicilina) + clavulanato | 500/125 mg VO 8/8 h ou 875/125 mg 12/12 h por 7 dias | Cistite | — |
 | Cefalexina | 500 mg VO 6/6 h por 7 dias | Bacteriúria; alternativa na cistite | Falha mais |
-| Amoxicilina | 500 mg VO 8/8 h por 7 dias | Só com cultura sensível; *Streptococcus* do grupo B e *E. faecalis* | — |
+| [Amoxicilina](#farmaco-amoxicilina) | 500 mg VO 8/8 h por 7 dias | Só com cultura sensível; *Streptococcus* do grupo B e *E. faecalis* | — |
 
 - Fenazopiridina 200 mg 8/8 h por até 48 h se disúria intensa.
 - **Pielonefrite na gestante:** avaliar internação; EV com cefuroxima 750 mg–1,5 g 6/6 ou 8/8 h; se VO, cefalexina 500 mg 8/8 ou 12/12 h por 7–10 dias (grave: 1–1,5 g 6/6 ou 8/8 h).
@@ -132,10 +132,10 @@ Outras doses e ajuste renal: [Antimicrobianos EV](#tema-antimicrobianos-ev).
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Nitrofurantoína | 50–100 mg VO à noite; ou 100 mg após o gatilho | Contínua ou pós-coito | Toxicidade pulmonar e hepática; TFG ≥ 45 |
+| Nitrofurantoína | 50–100 mg VO à noite; ou 100 mg após o gatilho | Contínua ou pós-coito | Toxicidade pulmonar e hepática: vigiar. ClCr ≥ 60 (bula brasileira; NICE aceita ≥ 45) |
 | Fosfomicina trometamol | 3 g VO a cada 10 dias | Contínua | — |
 | Cefalexina | 125 mg VO à noite; ou 500 mg após o gatilho | 2ª escolha | — |
-| Amoxicilina | 250 mg VO à noite; ou 500 mg após o gatilho | 2ª escolha | — |
+| [Amoxicilina](#farmaco-amoxicilina) | 250 mg VO à noite; ou 500 mg após o gatilho | 2ª escolha | — |
 
 - **Rever pelo menos a cada 6 meses.** Não usar quinolona para profilaxia.
 - **Encaminhar:** pielonefrite de repetição, causa desconhecida, homem, gestante, suspeita de câncer.

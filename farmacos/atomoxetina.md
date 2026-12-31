@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Atomoxetina
 classe_app: TD
 subclasse: Não estimulante (inibidor seletivo da recaptação de noradrenalina)
@@ -7,7 +6,7 @@ marcas: Atentah
 uso: TDAH em adultos e crianças a partir de 6 anos.
 alertas: **Aumenta a ideação suicida em crianças e adolescentes a partir de 6 anos** (alerta em destaque da bula, o boxed warning): observar de perto nos primeiros meses e a cada mudança de dose (bula). **Lesão hepática grave rara**: suspender e não reintroduzir se houver icterícia ou prova hepática alterada (bula). **Contraindicada com IMAO ou até 14 dias depois, no glaucoma de ângulo fechado e no feocromocitoma** (bula).
 status: revisado
-atualizado: 2026-12-19
+atualizado: 2026-12-30
 ---
 
 ## Dose
@@ -16,8 +15,10 @@ Doses pela bula americana do Strattera. A marca brasileira (Atentah) e as aprese
 
 ### TDAH
 
+> [!dose] Adulto: 40 mg/dia, alvo 80 · máx. 100 mg/dia (bula)
+
 - Antes de começar: rastrear história pessoal e familiar de transtorno bipolar, mania ou hipomania (bula).
-- **Adulto e criança com 70 kg ou mais: 40 mg/dia**, subir após no mínimo 3 dias até a **dose-alvo de 80 mg/dia**; se não houver resposta ideal após mais 2 a 4 semanas, pode chegar a **100 mg/dia (máximo)**; não há dado que sustente dose maior (bula).
+- **Adulto e criança com 70 kg ou mais:** subir após no mínimo 3 dias até a **dose-alvo de 80 mg/dia**; se não houver resposta ideal após mais 2 a 4 semanas, pode chegar a **100 mg/dia (máximo)**; não há dado que sustente dose maior (bula).
 - **Criança com menos de 70 kg: 0,5 mg/kg/dia**, subir após no mínimo 3 dias até **1,2 mg/kg/dia**; máximo de 1,4 mg/kg/dia ou 100 mg/dia, o que for menor. Sem benefício adicional acima de 1,2 mg/kg/dia (bula).
 - Tomar em 1 dose de manhã ou dividida em 2, de manhã e no fim da tarde ou começo da noite, com ou sem comida; engolir a cápsula inteira, sem abrir (bula).
 - Dose esquecida: tomar assim que lembrar, sem passar da dose total do dia (bula).
@@ -32,6 +33,11 @@ Doses pela bula americana do Strattera. A marca brasileira (Atentah) e as aprese
 
 - **Não precisa de redução gradual**; não houve rebote nem síndrome de retirada (bula).
 - Troca com IMAO: esperar 14 dias depois de parar o IMAO antes de começar, e 14 dias depois de parar a atomoxetina antes de começar um IMAO (bula).
+
+### Pediatria
+
+- Indicada a partir de 6 anos; abaixo disso, segurança e eficácia não foram estabelecidas (bula).
+- Acompanhar peso e altura (bula).
 
 ### Apresentações
 
@@ -49,14 +55,13 @@ Doses pela bula americana do Strattera. A marca brasileira (Atentah) e as aprese
 
 - Segurança, eficácia e farmacocinética não foram avaliadas no idoso (bula).
 
-### Criança
+### Gestação
 
-- Indicada a partir de 6 anos; abaixo disso, segurança e eficácia não foram estabelecidas (bula).
-- Acompanhar peso e altura (bula).
+- A bula não tem seção de gestação. Não conferi outra fonte.
 
-### Gestação e lactação
+### Lactação
 
-- A bula não tem seção de gestação nem de lactação. Não conferi outra fonte.
+- A bula não tem seção de lactação. Não conferi outra fonte.
 
 ## Segurança
 
@@ -91,7 +96,7 @@ Doses pela bula americana do Strattera. A marca brasileira (Atentah) e as aprese
 - Anti-hipertensivos e outros fármacos que sobem a pressão ou vasopressores (dopamina, dobutamina): usar com cuidado e monitorar a pressão (bula).
 - Salbutamol por via sistêmica e outros agonistas beta-2: o efeito sobre frequência e pressão pode ficar maior; monitorar (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Não houve morte só com atomoxetina, mesmo com 1.400 mg; houve mortes em ingestão mista (bula).
 - Sintomas gastrointestinais, sonolência, tontura, tremor e comportamento anormal; hiperatividade e agitação; ativação simpática leve a moderada (taquicardia, pressão alta, midríase, boca seca) (bula).

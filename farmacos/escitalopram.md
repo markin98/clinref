@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Escitalopram
 classe_app: AD
 subclasse: ISRS
@@ -8,43 +7,47 @@ receituario: controle especial (C1)
 uso: Depressão (a partir dos 12 anos) e TAG (a partir dos 7); na ficha europeia, também pânico, ansiedade social e TOC.
 alertas: **QT longo dose-dependente:** contraindicado em quem tem QT longo e junto com outros fármacos que alongam o QT (CIMA). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV: 14 dias de intervalo nos dois sentidos (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **10 mg 1×/dia**; no ensaio de dose fixa, 20 mg não superou 10 mg (bula).
-- Se preciso, **máximo 20 mg/dia**, com pelo menos 1 semana entre ajustes (bula).
+> [!dose] Adulto: 10 mg 1×/dia · máx. 20 mg/dia (bula)
+
+- **Metabolizador lento do CYP2C19:** 5 mg por 2 semanas, depois até **10 mg/dia** (bula BR). Mesmo esquema na insuficiência hepática leve a moderada (bula BR).
+- No ensaio de dose fixa, 20 mg não superou 10 mg (bula).
+- Subir só se preciso, com pelo menos 1 semana entre ajustes (bula).
 - 12–17 anos: 10 mg/dia, até 20 mg depois de pelo menos 3 semanas (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
 ### TAG
 
-- Adulto: 10 mg/dia; até 20 mg, com pelo menos 1 semana entre ajustes (bula).
-- A partir dos 7 anos: 10 mg/dia; até 20 mg, com pelo menos 2 semanas entre ajustes (bula).
+> [!dose] 10 mg/dia · até 20 mg/dia (bula)
+
+- Adulto: pelo menos 1 semana entre ajustes (bula).
+- A partir dos 7 anos: mesmas doses, com pelo menos 2 semanas entre ajustes (bula).
 
 ### Pânico
 
-- **5 mg/dia na 1ª semana**, depois 10 mg; até 20 mg (CIMA).
+> [!dose] 5 mg/dia na 1ª semana, depois 10 mg · até 20 mg (CIMA)
+
 - O efeito máximo leva cerca de 3 meses (CIMA).
 
 ### Ansiedade social
 
-- 10 mg/dia; de 5 a 20 mg conforme a resposta (CIMA).
+> [!dose] 10 mg/dia · faixa 5–20 mg (CIMA)
+
+- Ajustar conforme a resposta (CIMA).
 - Alívio em 2–4 semanas; manter pelo menos 12 semanas para consolidar (CIMA).
 
 ### TOC
 
-- 10 mg/dia; até 20 mg (CIMA).
+> [!dose] 10 mg/dia · até 20 mg (CIMA)
 
-### Como tomar
-
-- 1×/dia, de manhã ou à noite, com ou sem comida (bula).
-
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar o escitalopram, e entre parar o escitalopram e começar um IMAO (bula).
 - Moclobemida e linezolida também não vão junto (CIMA).
@@ -58,28 +61,25 @@ atualizado: 2026-12-11
 
 - Comprimidos de 5, 10 e 20 mg e solução oral (bula americana); na Europa, também comprimido de 15 mg (CIMA).
 - As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- 1×/dia, de manhã ou à noite, com ou sem comida (bula).
 
 ## Ajustes
-
-### Idoso
-
-- Mais de 65 anos: **começar com 5 mg; máximo 10 mg/dia** (CIMA). A bula americana recomenda 10 mg/dia para a maioria (bula).
-- A meia-vida é ~50% maior no idoso (bula).
-- Hiponatremia é mais provável no idoso (bula).
-
-### Hepático
-
-- Leve ou moderado: 5 mg nas 2 primeiras semanas, depois até 10 mg (CIMA); a bula americana recomenda 10 mg/dia (bula).
-- Grave: cautela e ajuste cuidadoso (CIMA).
 
 ### Renal
 
 - Leve ou moderado: sem ajuste (bula).
 - ClCr abaixo de 20 mL/min: não estudado (bula).
 
-### Metabolizador lento do CYP2C19
+### Hepático
 
-- 5 mg nas 2 primeiras semanas, depois até 10 mg (CIMA).
+- Leve ou moderado: 5 mg nas 2 primeiras semanas, depois até 10 mg (CIMA); a bula americana recomenda 10 mg/dia (bula).
+- Grave: cautela e ajuste cuidadoso (CIMA).
+
+### Idoso
+
+- Mais de 65 anos: **começar com 5 mg; máximo 10 mg/dia** (CIMA). A bula americana recomenda 10 mg/dia para a maioria (bula).
+- A meia-vida é ~50% maior no idoso (bula).
+- Hiponatremia é mais provável no idoso (bula).
 
 ### Gestação
 
@@ -120,12 +120,13 @@ atualizado: 2026-12-11
 
 ### Interações
 
+- Metabolizador lento do CYP2C19: 5 mg nas 2 primeiras semanas, depois até 10 mg (CIMA).
 - Omeprazol (inibe o CYP2C19) subiu o escitalopram em ~50%; cimetidina, em ~70% (CIMA).
 - Desipramina e metoprolol, substratos do CYP2D6, dobraram de nível com escitalopram (CIMA).
 - Outros serotoninérgicos: vigiar síndrome serotoninérgica no início e nos aumentos (bula).
 - Varfarina, AAS e AINE: mais sangramento (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Convulsão e alteração de consciência, que podem atrasar (bula).
 - QRS e QTc largos, taquiarritmia de QRS largo e torsades, também tardios: **monitorização cardíaca prolongada** (bula).
@@ -175,4 +176,4 @@ atualizado: 2026-12-11
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea está entre os efeitos mais comuns (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** fda-escitalopram, cima-escitalopram, rename-2024, anvisa-rdc-985-2025, chembl, sanchez-2014, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020
+**Fontes:** anvisa-lexapro, fda-escitalopram, cima-escitalopram, rename-2024, anvisa-rdc-985-2025, chembl, sanchez-2014, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020

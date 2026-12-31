@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Duloxetina
 classe_app: AD
 subclasse: IRSN
@@ -8,45 +7,53 @@ receituario: controle especial (C1)
 uso: Depressão, TAG (a partir dos 7 anos), dor da neuropatia diabética, fibromialgia (a partir dos 13) e dor musculoesquelética crônica.
 alertas: **Hepatotoxicidade:** evitar em hepatopatia crônica, cirrose e uso pesado de álcool (bula). **Fluvoxamina e ciprofloxacino** (inibidores do CYP1A2) sobem muito a duloxetina: evitar (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **40–60 mg/dia** (20 mg 2×/dia, 60 mg 1×/dia ou 30 mg 2×/dia) (bula).
+> [!dose] Adulto: 40–60 mg/dia (bula)
+
+- Adulto: 20 mg 2×/dia, 60 mg 1×/dia ou 30 mg 2×/dia (bula).
 - Para adaptar, pode começar com 30 mg 1×/dia por 1 semana (bula).
 - 120 mg/dia foi eficaz, mas **acima de 60 mg não houve benefício a mais** (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
 ### TAG
 
-- Adulto abaixo de 65 anos: 60 mg 1×/dia; pode começar com 30 mg por 1 semana (bula).
+> [!dose] Abaixo de 65 anos: 60 mg 1×/dia (bula)
+
+- Adulto: pode começar com 30 mg por 1 semana (bula).
 - Se subir além de 60 mg, de 30 em 30 mg; acima de 60 mg não houve benefício a mais (bula).
 - 7–17 anos: 30 mg 1×/dia por 2 semanas, depois 60 mg; faixa de 30–60 mg; estudado até 120 mg/dia (bula).
 
 ### Dor da neuropatia diabética
 
-- **60 mg 1×/dia**; doses maiores não trouxeram benefício e foram pior toleradas (bula).
+> [!dose] 60 mg 1×/dia (bula)
+
+- Doses maiores não trouxeram benefício e foram pior toleradas (bula).
 - Com doença renal, considerar começar mais baixo e subir devagar (bula).
 
 ### Fibromialgia
 
-- Adulto: 30 mg 1×/dia por 1 semana, depois 60 mg; acima de 60 mg não houve benefício, nem em quem não respondeu (bula).
+> [!dose] Adulto: 30 mg/dia por 1 semana, depois 60 mg (bula)
+
+- Adulto: acima de 60 mg não houve benefício, nem em quem não respondeu (bula).
 - 13–17 anos: 30 mg 1×/dia; até 60 mg conforme a resposta (bula).
 
 ### Dor musculoesquelética crônica
 
-- 30 mg 1×/dia por 1 semana, depois **60 mg 1×/dia**; doses maiores não trouxeram benefício (bula).
+> [!dose] 30 mg 1×/dia por 1 semana, depois 60 mg 1×/dia (bula)
 
-### Como tomar
+- Doses maiores não trouxeram benefício (bula).
 
-- Engolir a cápsula inteira, com ou sem comida (bula).
-- **Não abrir a cápsula** nem misturar o conteúdo com comida ou líquido: estraga o revestimento entérico (bula).
-- Dose esquecida: tomar quando lembrar; se estiver perto da próxima, pular; nunca tomar duas juntas (bula).
+### Dose esquecida
 
-### Troca com IMAO
+- Tomar quando lembrar; se estiver perto da próxima, pular; nunca tomar duas juntas (bula).
+
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a duloxetina (bula).
 - Pelo menos 5 dias entre parar a duloxetina e começar um IMAO (bula).
@@ -60,18 +67,20 @@ atualizado: 2026-12-11
 
 - Cápsulas de liberação retardada de 20, 30 e 60 mg (bula americana).
 - As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Engolir a cápsula inteira, com ou sem comida (bula).
+- **Não abrir a cápsula** nem misturar o conteúdo com comida ou líquido: estraga o revestimento entérico (bula).
 
 ## Ajustes
-
-### Hepático
-
-- **Evitar em hepatopatia crônica ou cirrose** (bula).
-- Na cirrose moderada, a exposição foi 5× maior e a meia-vida, 3× (bula).
 
 ### Renal
 
 - **Evitar se TFG abaixo de 30 mL/min** (bula).
 - ClCr de 30–80 mL/min não alterou a depuração (bula).
+
+### Hepático
+
+- **Evitar em hepatopatia crônica ou cirrose** (bula).
+- Na cirrose moderada, a exposição foi 5× maior e a meia-vida, 3× (bula).
 
 ### Idoso
 
@@ -128,7 +137,7 @@ atualizado: 2026-12-11
 - Outros serotoninérgicos: vigiar síndrome serotoninérgica (bula).
 - AAS, AINE e varfarina: mais sangramento (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Sonolência, coma, síndrome serotoninérgica, convulsão, síncope, taquicardia, hipotensão, hipertensão e vômito; houve morte, inclusive com 1.000 mg isolados (bula).
 - Monitorizar ritmo e sinais vitais; carvão ativado reduziu a exposição em ~1/3 (bula).

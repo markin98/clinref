@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Quetiapina
 classe_app: AP
 subclasse: Atípico
@@ -10,12 +9,14 @@ guias_relacionados: [psiquiatria]
 uso: Esquizofrenia, mania e depressão bipolar, manutenção do transtorno bipolar; no XR (EUA e Seroquel XRO no Brasil), também adjuvante na depressão maior. Insônia não é indicação de bula.
 alertas: **Aumenta a mortalidade em idoso com psicose da demência** (bula EUA, alerta em destaque). **Pode aumentar pensamento e comportamento suicida em jovem até 24 anos** (bula EUA, alerta em destaque).
 status: revisado
-atualizado: 2026-12-21
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Esquizofrenia
+
+> [!dose] Adulto: titular até 300–400 mg no dia 4 · máx. 750 mg/dia (bula)
 
 - **EUA, Seroquel (adulto):** dia 1, 25 mg 2 vezes ao dia; subir 25–50 mg, em 2 ou 3 tomadas, nos dias 2 e 3, até 300–400 mg no dia 4; depois, ajustes de 25–50 mg 2 vezes ao dia, com intervalo de pelo menos 2 dias; faixa 150–750 mg/dia, máximo 750 mg/dia (bula EUA).
 - **Brasil, Seroquel (adulto):** dose diária total de 50 mg (dia 1), 100 mg (dia 2), 200 mg (dia 3) e 300 mg (dia 4); depois, faixa eficaz de 300–450 mg/dia, ajustável entre 150 e 750 mg/dia (bula BR).
@@ -29,6 +30,8 @@ atualizado: 2026-12-21
 
 ### Mania bipolar
 
+> [!dose] Adulto: 100 → 400 mg nos dias 1–4; faixa 400–800 mg/dia (bula)
+
 - **Adulto, Seroquel (EUA):** 100 mg/dia no dia 1, 200 no dia 2, 300 no dia 3 e 400 no dia 4, em 2 tomadas; depois, aumentos de no máximo 200 mg/dia até 800 mg/dia no dia 6; faixa 400–800 mg/dia, máximo 800 mg/dia, em monoterapia ou com lítio ou divalproato (bula EUA). A bula brasileira traz o mesmo esquema e a faixa usual de 400–800 mg/dia (bula BR).
 - **Adulto, Seroquel XR (EUA):** 300 mg no dia 1, 600 mg no dia 2 e, no dia 3, entre 400 e 800 mg; faixa 400–800 mg/dia, para episódio maníaco ou misto (bula EUA, XR).
 - **Criança e adolescente (10–17 anos), monoterapia:** 50, 100, 200, 300 e 400 mg/dia nos dias 1 a 5; faixa 400–600 mg/dia, com aumentos de no máximo 100 mg/dia (bula BR; bula EUA, XR). A bula americana do comprimido comum começa com 25 mg 2 vezes ao dia (bula EUA).
@@ -37,7 +40,9 @@ atualizado: 2026-12-21
 
 ### Depressão bipolar
 
-- **Adulto:** dose única à noite, 50 mg no dia 1, 100 mg no dia 2, 200 mg no dia 3 e 300 mg no dia 4 (bula EUA; bula BR). Vale para o Seroquel e para o XR (bula EUA, XR).
+> [!dose] À noite: 50, 100, 200 e 300 mg nos dias 1 a 4 (bula)
+
+- **Adulto:** dose única (bula EUA; bula BR). Vale para o Seroquel e para o XR (bula EUA, XR).
 - **EUA:** dose recomendada e máxima de **300 mg/dia** (bula EUA).
 - **Brasil:** pode-se titular até 400 mg no dia 5 e até 600 mg no dia 8; a eficácia foi demonstrada com 300 e 600 mg, sem benefício adicional com 600 mg no curto prazo (bula BR).
 - Indicada em monoterapia para a depressão do transtorno bipolar I ou II (bula EUA).
@@ -45,12 +50,16 @@ atualizado: 2026-12-21
 
 ### Manutenção do transtorno bipolar
 
-- **Associada a lítio ou valproato:** quem respondeu na fase aguda continua com a mesma dose; faixa estudada 400–800 mg/dia, em 2 tomadas no comprimido comum (bula BR; bula EUA).
+> [!dose] Com lítio ou valproato: 400–800 mg/dia (bula)
+
+- **Associada a lítio ou valproato:** quem respondeu na fase aguda continua com a mesma dose; em 2 tomadas no comprimido comum (bula BR; bula EUA).
 - **Monoterapia, Brasil:** continuar a dose da fase aguda, ajustável entre 300 e 800 mg/dia (bula BR). A bula americana diz que a monoterapia de manutenção não foi avaliada de forma sistemática em estudos controlados (bula EUA).
 
 ### Depressão maior, adjuvante (só XR, bula EUA)
 
-- Adjuvante de antidepressivo no adulto: 50 mg/dia nos dias 1 e 2 e 150 mg/dia no dia 3; faixa 150–300 mg/dia, máximo 300 mg/dia (bula EUA, XR).
+> [!dose] XR: 50 mg nos dias 1–2, 150 no 3; máx. 300 mg/dia (bula EUA)
+
+- Adjuvante de antidepressivo no adulto: faixa 150–300 mg/dia (bula EUA, XR).
 - A eficácia foi estabelecida em dois estudos de 6 semanas em adultos com resposta inadequada ao antidepressivo (bula EUA, XR).
 - **Brasil:** a bula do Seroquel XRO indica a depressão maior em terapia adjuvante com antidepressivo, à noite: 50 mg nos dias 1 e 2 e 150 mg nos dias 3 e 4; efeito observado com 150 e 300 mg/dia. A bula do Seroquel de comprimidos comuns não traz essa indicação (bula BR). No XRO brasileiro, esquizofrenia: 300 mg no dia 1, 600 mg no dia 2 e até 800 mg depois; faixa eficaz de 400 a 800 mg/dia (bula BR).
 
@@ -59,19 +68,24 @@ atualizado: 2026-12-21
 - Insônia não é indicação da bula, nem a brasileira nem a americana (bula BR; bula EUA).
 - A bula não traz dose para dormir nem estudo para esse uso (bula BR; bula EUA).
 
-### Reinício e troca
+### Reinício após interrupção
 
 - **Parou há mais de 1 semana:** repetir o esquema inicial de titulação. **Há menos de 1 semana:** pode reiniciar a dose de manutenção, sem escalonar (bula EUA).
+
+### Dose esquecida
+
+- Dose esquecida: tomar assim que lembrar; não dobrar a dose seguinte (bula BR).
+
+### Troca
+
 - **Seroquel (comprimido) para Seroquel XR:** mesma dose diária total, em uma tomada; ajustes individuais podem ser necessários (bula EUA, XR).
 - **Outro antipsicótico para quetiapina:** não há dados sistemáticos. A parada imediata do anterior pode servir a alguns e a retirada gradual a outros; reduzir ao mínimo o período de sobreposição (bula EUA).
 - **De depot:** iniciar a quetiapina no lugar da próxima injeção, se clinicamente apropriado (bula EUA).
-- Dose esquecida: tomar assim que lembrar; não dobrar a dose seguinte (bula BR).
 
-### Administração
+### Pediatria
 
-- **Seroquel:** com ou sem alimento (bula EUA; bula BR). Não partir nem mastigar (bula BR).
-- **Seroquel XR:** engolir inteiro, sem partir, mastigar ou esmagar; **uma vez ao dia, de preferência à noite**; em jejum ou com refeição leve (cerca de 300 kcal) (bula EUA, XR).
-- Depressão bipolar com o comprimido comum: tomar à noite, em dose única (bula BR).
+- Na farmacocinética em 10–17 anos, a AUC e a Cmax da quetiapina, ajustadas por dose e peso, foram 41% e 39% menores que no adulto (bula EUA).
+- Dados de segurança por mais de 26 semanas, incluindo crescimento e desenvolvimento, não existem para 10–17 anos (bula BR).
 
 ### Apresentações e preparo
 
@@ -80,8 +94,16 @@ atualizado: 2026-12-21
 - **RENAME 2024:** quetiapina em comprimidos de 25, 100, 200 e 300 mg, no componente especializado (RENAME).
 - Armazenar em temperatura ambiente, 15 °C a 30 °C (bula BR).
 - A bula brasileira foi lida em cópia de terceiros (Consulta Remédios); não foi conferida a versão vigente no bulário da Anvisa.
+- **Seroquel:** com ou sem alimento (bula EUA; bula BR). Não partir nem mastigar (bula BR).
+- **Seroquel XR:** engolir inteiro, sem partir, mastigar ou esmagar; **uma vez ao dia, de preferência à noite**; em jejum ou com refeição leve (cerca de 300 kcal) (bula EUA, XR).
+- Depressão bipolar com o comprimido comum: tomar à noite, em dose única (bula BR).
 
 ## Ajustes
+
+### Renal
+
+- Experiência limitada (bula EUA).
+- Com ClCr de 10–30 mL/min/1,73 m², a depuração oral foi 25% menor e a concentração ficou dentro da faixa de quem tem função normal; **não é preciso ajustar a dose** (bula EUA; bula BR).
 
 ### Hepático
 
@@ -96,27 +118,6 @@ atualizado: 2026-12-21
 - A depuração média caiu 30% a 50% no idoso, e a oral cerca de 40% (bula EUA).
 - Mesma cautela em debilitado ou predisposto à hipotensão (bula EUA).
 - **Mortalidade em demência:** ver Alertas graves (bula EUA).
-
-### Inibidores da CYP3A4
-
-- **Reduzir a dose a um sexto** com inibidor potente (cetoconazol, itraconazol, indinavir, ritonavir, nefazodona); ao suspender o inibidor, aumentar a dose 6 vezes (bula EUA).
-- O cetoconazol reduziu a depuração oral em 84% e multiplicou a AUC por 6,2 (bula EUA). A bula brasileira relata Cmax 235% e AUC 522% maiores, e meia-vida de 2,6 para 6,8 h (bula BR).
-- A bula brasileira pede dose reduzida com azólicos, macrolídeos e inibidores de protease, sem fixar a fração (bula BR).
-
-### Indutores da CYP3A4
-
-- **Aumentar a dose em até 5 vezes** com indutor potente em uso crônico (mais de 7–14 dias): fenitoína, carbamazepina, rifampicina, avasimibe, erva-de-são-joão; ao suspender, voltar à dose original em 7–14 dias (bula EUA).
-- A fenitoína aumentou a depuração oral 5 vezes (bula EUA). A carbamazepina reduziu a AUC a cerca de 13% da obtida em monoterapia (bula BR).
-
-### Renal
-
-- Experiência limitada (bula EUA).
-- Com ClCr de 10–30 mL/min/1,73 m², a depuração oral foi 25% menor e a concentração ficou dentro da faixa de quem tem função normal; **não é preciso ajustar a dose** (bula EUA; bula BR).
-
-### Criança e adolescente
-
-- Na farmacocinética em 10–17 anos, a AUC e a Cmax da quetiapina, ajustadas por dose e peso, foram 41% e 39% menores que no adulto (bula EUA).
-- Dados de segurança por mais de 26 semanas, incluindo crescimento e desenvolvimento, não existem para 10–17 anos (bula BR).
 
 ### Gestação
 
@@ -161,6 +162,11 @@ atualizado: 2026-12-21
 - **Descontinuação:** a parada abrupta provoca insônia, náusea e vômito; no XR, 12,1% contra 6,7% com placebo tiveram pelo menos um sintoma, em geral resolvido em 1 semana; retirar de forma gradual (bula EUA, XR). A bula brasileira aconselha descontinuar por pelo menos 1 a 2 semanas (bula BR).
 - **Uso indevido e abuso:** há relatos; cautela com história de abuso de álcool ou drogas (bula BR). A bula americana diz que o potencial de abuso, tolerância e dependência física não foi estudado de forma sistemática; não é substância controlada nos EUA (bula EUA).
 - **Cardiomiopatia e miocardite:** relatadas, sem relação causal estabelecida; reavaliar o tratamento se houver suspeita (bula BR).
+- Nos estudos clínicos, a quetiapina não se associou a aumento persistente do QT; o efeito não foi avaliado em estudo completo de QT (bula EUA).
+- Casos de prolongamento do QT foram relatados na superdose, na doença concomitante e com fármacos que alteram eletrólitos ou o QT (bula EUA).
+- **Evitar** com antiarrítmicos classe IA ou III (quinidina, procainamida, amiodarona, sotalol), outros antipsicóticos (ziprasidona, clorpromazina, tioridazina), antibióticos (gatifloxacino, moxifloxacino), pentamidina e metadona (bula EUA).
+- **Evitar** também com história de arritmia (como bradicardia), hipocalemia, hipomagnesemia e QT longo congênito (bula EUA).
+- A bula brasileira pede cautela nessas associações e em idosos, insuficiência cardíaca e hipertrofia cardíaca, e alerta para *torsades de pointes* e morte súbita (bula BR).
 
 ### Efeitos adversos
 
@@ -174,9 +180,6 @@ atualizado: 2026-12-21
 - **Raros (BR, 0,01% a menos de 0,1%):** convulsão, síndrome das pernas inquietas, discinesia tardia, síncope, estado confusional, retenção urinária, síndrome neuroléptica maligna, hepatite, agranulocitose, sonambulismo, priapismo, galactorreia e íleo (bula BR).
 - **Pediátricos:** elevação da pressão sistólica de 20 mmHg ou mais em 15,2% contra 5,5% com placebo, e da diastólica de 10 mmHg ou mais em 40,6% contra 24,5%; medir a pressão ao iniciar e periodicamente. A hipotensão ortostática foi menos frequente (menos de 1%) que no adulto (4% a 7%) (bula EUA).
 - Elevação da prolactina em crianças e adolescentes (>20 µg/L em meninos e >26 µg/L em meninas): 13,4% dos meninos e 8,7% das meninas, contra 4% e 0% com placebo (bula EUA).
-
-### Metabolismo
-
 - **Ganho de peso de 7% ou mais:** esquizofrenia 23% (placebo 6%), mania em monoterapia 21% (7%), mania adjuvante 13% (4%), depressão bipolar 8% (2%) (bula EUA).
 - Em crianças e adolescentes, ganho de 7% ou mais em 21% (esquizofrenia, 6 semanas) e 12% (mania, 3 semanas); no estudo aberto de 26 semanas, aumento médio de 4,4 kg e 45% com ganho de 7% ou mais, sem ajuste para o crescimento (bula EUA).
 - **Colesterol total ≥ 240 mg/dL:** 18% na esquizofrenia (placebo 7%) e 9% na depressão bipolar (6%). **Triglicerídeos ≥ 200 mg/dL:** 22% (16%) e 14% (9%) (bula EUA).
@@ -184,24 +187,15 @@ atualizado: 2026-12-21
 - Hiperglicemia, por vezes extrema, com cetoacidose, coma hiperosmolar ou morte, foi relatada com atípicos, inclusive a quetiapina (bula EUA).
 - A bula brasileira pede monitorar glicose e lipídios em quem tem risco de diabetes e manejar as alterações (bula BR).
 
-### QT
-
-- Nos estudos clínicos, a quetiapina não se associou a aumento persistente do QT; o efeito não foi avaliado em estudo completo de QT (bula EUA).
-- Casos de prolongamento do QT foram relatados na superdose, na doença concomitante e com fármacos que alteram eletrólitos ou o QT (bula EUA).
-- **Evitar** com antiarrítmicos classe IA ou III (quinidina, procainamida, amiodarona, sotalol), outros antipsicóticos (ziprasidona, clorpromazina, tioridazina), antibióticos (gatifloxacino, moxifloxacino), pentamidina e metadona (bula EUA).
-- **Evitar** também com história de arritmia (como bradicardia), hipocalemia, hipomagnesemia e QT longo congênito (bula EUA).
-- A bula brasileira pede cautela nessas associações e em idosos, insuficiência cardíaca e hipertrofia cardíaca, e alerta para *torsades de pointes* e morte súbita (bula BR).
-
-### Olho
-
-- Catarata apareceu em cães no uso crônico, e alterações do cristalino foram vistas em adultos e crianças em uso prolongado, sem causalidade estabelecida (bula EUA).
-- **Exame do cristalino** (lâmpada de fenda ou método sensível) no início ou logo depois e **a cada 6 meses** no uso crônico (bula EUA).
-- No estudo brasileiro citado na bula, a quetiapina em 200–800 mg/dia foi não inferior à risperidona na taxa, em 2 anos, de aumento da opacidade do cristalino (bula BR).
-
 ### Interações
 
+- **Reduzir a dose a um sexto** com inibidor potente (cetoconazol, itraconazol, indinavir, ritonavir, nefazodona); ao suspender o inibidor, aumentar a dose 6 vezes (bula EUA).
+- O cetoconazol reduziu a depuração oral em 84% e multiplicou a AUC por 6,2 (bula EUA). A bula brasileira relata Cmax 235% e AUC 522% maiores, e meia-vida de 2,6 para 6,8 h (bula BR).
+- A bula brasileira pede dose reduzida com azólicos, macrolídeos e inibidores de protease, sem fixar a fração (bula BR).
+- **Aumentar a dose em até 5 vezes** com indutor potente em uso crônico (mais de 7–14 dias): fenitoína, carbamazepina, rifampicina, avasimibe, erva-de-são-joão; ao suspender, voltar à dose original em 7–14 dias (bula EUA).
+- A fenitoína aumentou a depuração oral 5 vezes (bula EUA). A carbamazepina reduziu a AUC a cerca de 13% da obtida em monoterapia (bula BR).
 - **Depressores do SNC e álcool:** a quetiapina potencializou os efeitos cognitivos e motores do álcool; limitar o álcool (bula EUA; bula BR).
-- **Inibidores e indutores da CYP3A4:** ver Ajustes (bula EUA).
+- **Inibidores e indutores da CYP3A4:** ajuste de dose descrito acima, nesta seção (bula EUA).
 - **Anti-hipertensivos:** a hipotensão pode somar-se (bula EUA).
 - **Levodopa e agonistas dopaminérgicos:** a quetiapina pode antagonizar o efeito (bula EUA).
 - **Anticolinérgicos:** aumentam o risco de efeitos gastrointestinais graves por hipomotilidade (bula EUA).
@@ -225,8 +219,11 @@ atualizado: 2026-12-21
 - **Cristalino:** no início e a cada 6 meses (bula EUA).
 - **Quedas:** avaliar o risco ao iniciar e periodicamente no uso longo (bula EUA).
 - **Ideação suicida:** acompanhar de perto, sobretudo no início e a cada mudança de dose (bula EUA; bula BR).
+- Catarata apareceu em cães no uso crônico, e alterações do cristalino foram vistas em adultos e crianças em uso prolongado, sem causalidade estabelecida (bula EUA).
+- **Exame do cristalino** (lâmpada de fenda ou método sensível) no início ou logo depois e **a cada 6 meses** no uso crônico (bula EUA).
+- No estudo brasileiro citado na bula, a quetiapina em 200–800 mg/dia foi não inferior à risperidona na taxa, em 2 anos, de aumento da opacidade do cristalino (bula BR).
 
-### Superdose
+### Superdose e reversão
 
 - Houve sobrevivência após até 30 g; morte foi relatada com 13,6 g de quetiapina isolada (bula EUA; bula BR).
 - Sinais: sonolência, sedação, taquicardia, hipotensão e toxicidade anticolinérgica, com coma e delírio; prolongamento do QT na superdose (bula EUA; bula BR).

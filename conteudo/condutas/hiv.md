@@ -122,9 +122,9 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Fluconazol | 100 mg/dia por 7–14 dias | Candidíase só oral, leve a moderada | Alternativa: nistatina suspensão 5 mL 4–5x/dia |
-| Fluconazol | 200–400 mg/dia VO, ou 400 mg/dia EV se disfagia importante; 7–14 dias | Candidíase esofágica | Refratária: anidulafungina 200 mg/dia ou anfotericina lipídica |
+| Fluconazol | 200–400 mg/dia VO, ou 400 mg/dia EV se disfagia importante; 7–14 dias | Candidíase esofágica | Dose do PCDT (a bula brasileira fala em 50–100 mg/dia por 14–30 dias). Refratária: anidulafungina 200 mg/dia ou anfotericina lipídica |
 | Ganciclovir | {peso:5:mg:0} EV 12/12 h por 3–6 semanas, até resolver | CMV digestivo (CD4 < 50; úlcera bem delimitada) | **Neutropenia**; alternativa VO: valganciclovir 900 mg 12/12 h |
-| Aciclovir | 400 mg VO 8/8 h por 7–10 dias | Herpes esofágico (vesículas, úlceras pequenas "em vulcão") | — |
+| [Aciclovir](#farmaco-aciclovir) | 400 mg VO 8/8 h por 7–10 dias | Herpes esofágico (vesículas, úlceras pequenas "em vulcão") | — |
 
 - **Retinite por CMV** (CD4 < 50): escotomas, baixa de visão. Fundoscopia com pupila dilatada; ganciclovir {peso:5:mg:0} EV 12/12 h por 14–21 dias, depois valganciclovir 900 mg/dia até CD4 > 100 e carga viral indetectável por mais de 3 meses.
 
@@ -139,7 +139,7 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 | CD4 < 50 sem TARV | Micobactéria não tuberculosa: azitromicina 1.200–1.500 mg/semana, até iniciar a TARV |
 | CD4 < 150 em área hiperendêmica de histoplasmose | Itraconazol 200 mg/dia. Suspender com CD4 ≥ 150 e carga viral indetectável por 6 meses |
 
-- **Depois de tratar** uma oportunista há profilaxia secundária (criptococo e CMV: passos 4 e 5). Pneumocistose: a mesma dose 3x/semana até CD4 > 200 por 3 meses. Herpes com mais de 6 episódios/ano: aciclovir 400 mg 12/12 h.
+- **Depois de tratar** uma oportunista há profilaxia secundária (criptococo e CMV: passos 4 e 5). Pneumocistose: a mesma dose 3x/semana até CD4 > 200 por 3 meses. Herpes com mais de 6 episódios/ano: [aciclovir](#farmaco-aciclovir) 400 mg 12/12 h.
 
 ### 7. Gestante, parto e recém-nascido
 

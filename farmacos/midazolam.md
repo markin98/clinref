@@ -1,100 +1,119 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Midazolam
 classe_app: AN
 subclasse: Benzodiazepínico de ação curta
-marcas: Dormonid; genéricos
+marcas: Dormonid, Dormire; genéricos
 sus: RENAME
 alta_vigilancia: sim
 uso: Sedação para procedimento, sedação contínua na UTI, indução da anestesia; agitação grave (IM).
-alertas: **Depressão respiratória, obstrução da via aérea e parada** com dose alta ou injeção rápida — só com oximetria e material de reanimação à mão (bula). **Com opioide: sedação profunda, coma e morte** (bula).
+alertas: **Depressão respiratória, obstrução da via aérea e parada** com dose alta ou injeção rápida — só com oximetria e material de reanimação à mão (bula BR). **Com opioide: sedação profunda, coma e morte** (bula EUA).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Sedação para procedimento (EV)
 
-- **Adulto < 60 anos:** titular devagar; **no máximo 2,5 mg em pelo menos 2 min**, esperar mais 2 min para avaliar; total acima de 5 mg raramente é preciso (bula).
-- **≥ 60 anos, debilitado ou doente crônico:** **no máximo 1,5 mg em 2 min**; depois até 1 mg a cada 2 min; total acima de 3,5 mg raramente é preciso (bula).
-- Com opioide ou outro depressor: ~30% menos no jovem e pelo menos 50% menos no idoso (bula).
-- Manutenção: incrementos de 25% da dose que sedou (bula).
-- Preferir a ampola de 1 mg/mL, que facilita injetar devagar (bula).
+> [!dose] < 60 anos: 2–2,5 mg lento · ≥ 60 anos ou debilitado: 0,5–1 mg (bula BR)
+
+- Injetar a ~1 mg a cada 30 s, 5–10 min antes; sem bolus rápido. Efeito começa em ~2 min e é máximo em 5–10 min (bula BR).
+- **Adulto < 60 anos:** reforços de 1 mg; total acima de 5 mg raramente é preciso (bula BR).
+- **≥ 60 anos, debilitado ou doente crônico:** reforços de 0,5–1 mg, muito devagar; total acima de 3,5 mg raramente é preciso (bula BR).
+- Com opioide ou outro depressor: ~30% menos no jovem e pelo menos 50% menos no idoso (bula EUA).
+- Preferir a ampola de 1 mg/mL, que facilita injetar devagar (bula EUA).
+- Criança: 6 meses–5 anos, 0,05–0,1 mg/kg (total até 0,6 mg/kg, máx. 6 mg); 6–12 anos, 0,025–0,05 mg/kg (total até 0,4 mg/kg, máx. 10 mg) (bula BR).
 
 ### Sedação contínua na UTI
 
-- Ataque, se preciso: 0,01–0,05 mg/kg (0,5–4 mg) devagar; repetir a cada 10–15 min até sedar (bula).
-- **Manutenção: {peso:0.02-0.1:mg/h:1}** (1–7 mg/h), ajustando 25–50% conforme a avaliação regular da sedação (bula).
-- Diluir a 0,5 mg/mL em SF 0,9% ou SG 5% (bula).
+> [!dose] Manutenção: {peso:0.02-0.1:mg/h:1} (0,02–0,1 mg/kg/h; máx. 0,2) (SATI 2021)
+- Ataque, se preciso: 0,01–0,05 mg/kg (SATI 2021).
+- A bula brasileira é mais alta: ataque de 0,03–0,3 mg/kg e manutenção de 0,03–0,2 mg/kg/h (bula BR).
+- Hipovolemia, vasoconstrição ou hipotermia: reduzir ou omitir o ataque e reduzir a manutenção (bula BR).
+- Ajustar ~25% conforme a avaliação regular da sedação (bula BR).
+- Exemplo de diluição: 0,5 mg/mL em SF 0,9% ou SG 5% (bula EUA).
 
 ### Indução da intubação
 
-- **Doença grave ou debilitado: {peso:0.15-0.25:mg:1} EV** em 20–30 s (bula); adulto < 55 anos sem pré-medicação: 0,3–0,35 mg/kg (bula).
-- Induz em 1,5–2,5 min (bula). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
+> [!dose] Idoso ou grave sem pré-medicação: {peso:0.15-0.2:mg:1} EV em 20–30 s (bula BR)
+
+- Adulto < 60 anos: 0,2 mg/kg; sem pré-medicação, 0,3–0,35 mg/kg. Com pré-medicação no idoso ou grave, 0,05–0,15 mg/kg (bula BR).
+- Esperar 2 min para avaliar (bula BR). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
 
 ### Pré-medicação (IM)
 
-- Adulto < 60 anos, ASA I–II: **0,07–0,08 mg/kg IM** (~5 mg) até 1 h antes; ≥ 60 anos: 2–3 mg (0,02–0,05 mg/kg); injetar fundo em músculo grande (bula).
-- Início em até 15 min, pico em 30–60 min (bula).
+> [!dose] < 60 anos: 0,07–0,1 mg/kg IM · ≥ 60 anos: 2–3 mg (bula BR)
+
+- 20–60 min antes; ≥ 60 anos, 0,025–0,05 mg/kg sem opioide junto; acima de 70 anos, observar continuamente (bula BR).
+- Injetar fundo em músculo grande (bula BR).
 
 ### Agitação grave
 
 - Dose IM e associação com haloperidol: [Agitação psicomotora](#tema-agitacao).
 
-### Apresentações e preparo
+### Apresentações
 
-- Ampolas de **1 mg/mL** e **5 mg/mL** (bula); conferir o rótulo antes de aspirar. No SUS: solução oral de 2 mg/mL (RENAME).
-- Diluível em SF 0,9% ou SG 5%; a 0,5 mg/mL, estável por 24 h em SF ou SG e 4 h em Ringer lactato (bula).
-- Pode ir na mesma seringa com morfina, atropina ou escopolamina (bula).
-- Só IM ou EV; evitar injeção intra-arterial e extravasamento (bula).
+- Ampolas de **1 mg/mL (5 mL)** e **5 mg/mL (3 e 10 mL)** (bula BR); conferir o rótulo antes de aspirar. No SUS: solução oral de 2 mg/mL (RENAME).
+- Diluível em SF 0,9%, SG 5% ou 10%, Ringer e Ringer lactato (15 mg em 100–1.000 mL); estável por 24 h em temperatura ambiente (bula BR). A americana dá só 4 h no Ringer lactato (bula EUA).
+- **Não misturar com solução alcalina** (precipita com bicarbonato) (bula BR).
+- Pode ir na mesma seringa com morfina, atropina ou escopolamina (bula EUA).
+- EV, IM ou retal (bula BR); evitar injeção intra-arterial e extravasamento (bula EUA).
 
 ## Ajustes
 
-### Idoso e debilitado
+### Idoso
 
-- Doses menores e mais lentas; o pico pode demorar mais (bula).
+- Doses menores e mais lentas; o pico pode demorar mais (bula BR).
 
 ### Renal
 
-- Na insuficiência renal aguda, a meia-vida aumenta e o despertar pode demorar (bula).
+- Insuficiência renal grave: sedação mais intensa e longa, com depressão respiratória e cardiovascular; titular (bula BR).
+
+### Hepático
+
+- Efeito mais intenso e longo: considerar dose menor (bula BR).
 
 ### Gestação
 
-- No fim da gestação, pode sedar o recém-nascido ou causar abstinência: vigiar o bebê (bula).
+- Categoria C; evitar, salvo sem alternativa mais segura (bula BR).
+- No fim da gestação, pode sedar o recém-nascido ou causar abstinência: vigiar o bebê (bula EUA).
+
+### Lactação
+
+- Passa para o leite: **suspender a amamentação por 24 h** depois do injetável (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- Alergia ao midazolam (bula).
-- **Glaucoma agudo de ângulo fechado** (bula).
+- Alergia a benzodiazepínico ou excipiente (bula BR).
+- **Glaucoma agudo de ângulo fechado** (bula EUA).
 
 ### Alertas graves
 
-- **Depressão respiratória, apneia, obstrução da via aérea e parada**, maiores no debilitado, com outros depressores e em procedimento de via aérea sem tubo; monitorar respiração e coração continuamente (bula).
-- **Com opioide:** sedação profunda, depressão respiratória, coma e morte (bula).
-- Reação paradoxal: agitação, movimentos involuntários, agressividade — cautela antes de dar mais (bula).
+- **Depressão respiratória, apneia, obstrução da via aérea e parada**, maiores no debilitado, com outros depressores e em procedimento de via aérea sem tubo; monitorar respiração e coração continuamente (bula BR).
+- **Com opioide:** sedação profunda, depressão respiratória, coma e morte (bula BR).
+- Reação paradoxal: agitação, movimentos involuntários, agressividade — cautela antes de dar mais (bula BR).
 
 ### Interações
 
-- Inibidores do CYP3A4 reduzem a depuração e sobem o nível (bula).
-- Opioide e outros depressores do SNC: somam a depressão respiratória (bula).
+- Inibidores do CYP3A4 reduzem a depuração e sobem o nível (bula BR).
+- Opioide e outros depressores do SNC: somam a depressão respiratória (bula BR).
 
 ## Sobre
 
 ### Mecanismo
 
-- Benzodiazepínico; 3 a 4 vezes mais potente por mg que o diazepam (bula).
+- Benzodiazepínico; 3 a 4 vezes mais potente por mg que o diazepam (bula EUA).
 
 ### Farmacocinética
 
-- Pico do efeito EV em 3–5 min (bula).
-- Meia-vida de eliminação de 1,8–6,4 h (média ~3 h) (bula).
-- Metabolismo pelo CYP3A4 em 1-hidroximidazolam, ativo (bula).
+- Pico do efeito EV em 3–5 min (bula EUA).
+- Meia-vida de eliminação de 1,8–6,4 h (média ~3 h) (bula EUA).
+- Metabolismo pelo CYP3A4 em 1-hidroximidazolam, ativo (bula EUA).
 
 ### Nomes comerciais
 
-- Dormonid; genéricos.
+- Dormonid, Dormire; genéricos.
 
-**Fontes:** fda-midazolam, rename-2024, ismp-alta-vigilancia
+**Fontes:** cristalia-dormire, fda-midazolam, rename-2024, ismp-alta-vigilancia, sati-sedacao-2021

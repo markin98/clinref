@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Bromazepam
 classe_app: AN
 subclasse: BZD
@@ -8,21 +7,25 @@ receituario: controle especial (B1)
 uso: Ansiedade, angústia, obsessões, compulsões, fobias e reações emocionais exageradas ao estresse, por pouco tempo (ficha espanhola).
 alertas: **Com álcool ou outro depressor do SNC: sedação intensa, depressão respiratória, coma e morte** (CIMA). **Dependência e abstinência, inclusive com convulsão, na parada brusca**; retirar aos poucos (CIMA).
 status: revisado
-atualizado: 2026-12-19
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Ansiedade
 
-- Ambulatório: **1,5–3 mg até 3 vezes ao dia**; começar com dose baixa e subir até o efeito ótimo (CIMA).
+> [!dose] Ambulatório: 1,5–3 mg até 3×/dia (CIMA)
+
+- Ambulatório: começar com dose baixa e subir até o efeito ótimo (CIMA).
 - Paciente grave, em especial internado: 6–12 mg 2 ou 3 vezes ao dia (CIMA).
 - A duração total não deve passar de 8–12 semanas, contando a retirada gradual; prolongar só depois de reavaliação por especialista (CIMA).
 - Ao começar, usar a menor dose e a menor frequência possíveis, para não acumular (CIMA).
 
-### Criança
+### Pediatria
 
-- Em geral não é indicado; se o médico julgar necessário, 0,1–0,3 mg/kg/dia, dividido em mais de uma tomada (CIMA).
+> [!dose] 0,1–0,3 mg/kg/dia, só se necessário (CIMA)
+
+- Em geral não é indicado; se o médico julgar necessário, dividir em mais de uma tomada (CIMA).
 
 ### Suspensão
 
@@ -98,7 +101,7 @@ atualizado: 2026-12-19
 - Inibidores potentes do CYP3A4 (azólicos, inibidores de protease, alguns macrolídeos): cautela e redução substancial da dose (CIMA).
 - Itraconazol e fluconazol não alteraram a cinética (CIMA).
 
-### Superdose
+### Superdose e reversão
 
 - Sonolência, ataxia, disartria e nistagmo; raramente ameaça a vida sozinho, mas pode dar fala arrastada, arreflexia, apneia, hipotensão, depressão cardiorrespiratória e coma, às vezes prolongado e cíclico no idoso (CIMA).
 - Suporte; carvão ativado nas primeiras 1–2 h, com via aérea protegida; lavagem só em ingestão de vários fármacos (CIMA).

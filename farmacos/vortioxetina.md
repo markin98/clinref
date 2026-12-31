@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Vortioxetina
 classe_app: AD
 subclasse: Multimodal
@@ -8,26 +7,24 @@ receituario: controle especial (C1)
 uso: Depressão em adultos.
 alertas: **IMAO só 21 dias depois de parar a vortioxetina** (e vortioxetina só 14 dias depois de parar o IMAO): síndrome serotoninérgica (bula). **Metade da dose com inibidor forte do CYP2D6** (bupropiona, fluoxetina, paroxetina) (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **10 mg 1×/dia**, com ou sem comida; depois, **20 mg/dia** se tolerar (bula).
+> [!dose] Adulto: 10 mg 1×/dia; 20 mg/dia se tolerar (bula)
+
+- **Metabolizador lento do CYP2D6: máximo 10 mg/dia** (bula EUA). A bula brasileira não fixa esse teto, só manda ajustar pela resposta (bula BR).
+- Inibidor forte do CYP2D6: metade da dose (bula EUA); a brasileira diz que se pode considerar dose menor (bula BR).
+- Com ou sem comida (bula).
 - Acima de 20 mg/dia não foi estudada; quem não tolera pode baixar para 5 mg/dia (bula).
 - O efeito começa por volta da 2ª semana; o efeito pleno, da 4ª em diante (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
-### Ajuste por interação e genótipo
-
-- **Metabolizador lento do CYP2D6: máximo 10 mg/dia** (bula).
-- Inibidor forte do CYP2D6 (bupropiona, fluoxetina, paroxetina, quinidina): **metade da dose**; ao parar o inibidor, voltar à dose anterior (bula).
-- Indutor forte (rifampicina, carbamazepina, fenitoína) por mais de 14 dias: considerar subir, até 3× a dose original; voltar em até 14 dias depois de parar o indutor (bula).
-
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a vortioxetina (bula).
 - **Pelo menos 21 dias** entre parar a vortioxetina e começar um IMAO (bula).
@@ -44,14 +41,18 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
+### Renal
+
+- Insuficiência renal, inclusive dialítica, não mudou a depuração (bula).
+
+### Hepático
+
+- Insuficiência hepática leve, moderada ou grave não mudou a depuração (bula).
+
 ### Idoso
 
 - Sem ajuste pela idade; houve estudo próprio em idosos (bula).
 - Hiponatremia é mais provável no idoso (bula).
-
-### Renal e hepático
-
-- Insuficiência renal, inclusive dialítica, e hepática leve, moderada ou grave não mudaram a depuração (bula).
 
 ### Gestação
 
@@ -89,12 +90,14 @@ atualizado: 2026-12-11
 
 ### Interações
 
+- **Metabolizador lento do CYP2D6: máximo 10 mg/dia** (bula EUA; a brasileira não fixa).
+- Inibidor forte do CYP2D6 (bupropiona, fluoxetina, paroxetina, quinidina): **metade da dose**; ao parar o inibidor, voltar à dose anterior (bula).
+- Indutor forte (rifampicina, carbamazepina, fenitoína) por mais de 14 dias: considerar subir, até 3× a dose original; voltar em até 14 dias depois de parar o indutor (bula).
 - Não inibe nem induz os principais CYP e transportadores (bula).
-- Inibidores do CYP2D6 e indutores fortes: ver "Ajuste por interação e genótipo".
 - Outros serotoninérgicos: vigiar síndrome serotoninérgica (bula).
 - AAS, AINE e varfarina: mais sangramento (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Pouca experiência; com 40–75 mg, mais náusea, tontura, diarreia, desconforto abdominal, prurido generalizado, sonolência e rubor (bula).
 - Manejo geral: [toxíndromes e antídotos](#tema-toxindromes-antidotos).
@@ -133,4 +136,4 @@ atualizado: 2026-12-11
 | **Intestino → vago** | Bloqueia o 5-HT3 (bula), o receptor dos aferentes vagais ligados a náusea e vômito (Browning 2015), mas também aumenta a serotonina pelo SERT (bula) | Mesmo assim, a náusea é o efeito mais comum, sobretudo na 1ª semana (bula) |
 | **Vias da função sexual** | Inibe o SERT, como os ISRS (bula) | Melhor que o escitalopram na disfunção sexual de quem vinha de um ISRS (bula) |
 
-**Fontes:** fda-vortioxetina, rename-2024, anvisa-rdc-985-2025, katona-2014, browning-2015
+**Fontes:** anvisa-brintellix, fda-vortioxetina, rename-2024, anvisa-rdc-985-2025, katona-2014, browning-2015

@@ -46,7 +46,7 @@ A IDSA (2025) sugere usar um escore para escolher quem testar. O exame clínico 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **Penicilina G benzatina** | **1.200.000 UI IM, dose única** (> 27 kg) | Primeira escolha; garante a adesão | **Só IM.** Criança menor: faixa de peso em [febre reumática](#tema-febre-reumatica) |
-| **Amoxicilina** | 500 mg VO 12/12 h por 10 dias | Primeira escolha oral | **Evitar se suspeita de mononucleose** (exantema) |
+| **[Amoxicilina](#farmaco-amoxicilina)** | 500 mg VO 12/12 h por 10 dias | Primeira escolha oral | **Evitar se suspeita de mononucleose** (exantema) |
 | Penicilina V | 500 mg VO 12/12 h por 10 dias | Primeira escolha oral | — |
 | Cefalexina | 500 mg VO 12/12 h por 10 dias | Alergia sem reação imediata | **Não usar se anafilaxia ou reação imediata à penicilina** |
 | Azitromicina | 500 mg no 1º dia, depois 250 mg/dia do 2º ao 5º | Alergia com reação imediata | Há resistência do estreptococo |

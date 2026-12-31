@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Zopiclona
 classe_app: AN
 subclasse: Hipnótico Z
@@ -9,20 +8,19 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Insônia por curto prazo em adultos.
 alertas: **Comportamentos complexos do sono (dormir andando, dirigir dormindo), por vezes fatais: parar na hora e não usar mais** (bula BR; CIMA). **Com opioide: sedação, depressão respiratória, coma e morte; o álcool soma efeito sedativo** (bula BR; CIMA).
 status: revisado
-atualizado: 2026-12-20
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Insônia (adulto)
 
-- **7,5 mg por via oral ao deitar**, em dose única; não repetir na mesma noite e **não passar de 7,5 mg por dia** (bula BR; CIMA).
+> [!dose] 7,5 mg VO ao deitar · máx. 7,5 mg/dia (bula BR; CIMA)
+
+- Dose única; não repetir na mesma noite (bula BR; CIMA).
 - Usar a menor dose eficaz (bula BR; CIMA).
 - Deitar logo após tomar; o comprimido é engolido inteiro, sem mastigar, com água (bula BR).
 - O alimento não altera a absorção (bula BR; CIMA).
-
-### Duração
-
 - O tratamento deve ser o mais curto possível e **não passar de 4 semanas, incluindo a redução gradual** (bula BR; CIMA).
 - A ficha espanhola descreve duração usual de poucos dias a duas semanas (CIMA).
 - Estender além disso só depois de reavaliar o paciente, porque o risco de abuso e dependência cresce com a duração (bula BR; CIMA).
@@ -31,7 +29,7 @@ atualizado: 2026-12-20
 
 - Equivalência com o diazepam e esquema de retirada: ver [desmame de BZD](#tema-desmame-bzd).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** Imovane, comprimido revestido de 7,5 mg, caixa com 20 (bula BR).
 - **Espanha:** comprimidos de 7,5 mg, ranhurados e divisíveis em doses iguais (Limován, caixa com 28) (CIMA).

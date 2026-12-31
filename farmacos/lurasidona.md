@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Lurasidona
 classe_app: AP
 subclasse: Atípico
@@ -8,14 +7,16 @@ receituario: controle especial (C1)
 uso: Esquizofrenia e depressão do transtorno bipolar I; tomar com refeição de pelo menos 350 kcal.
 alertas: **Idoso com psicose da demência: risco maior de morte** (caixa preta, bula EUA). **Inibidor ou indutor forte de CYP3A4 (cetoconazol, rifampicina, carbamazepina, fenitoína, erva-de-são-joão): contraindicado** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-21
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Esquizofrenia
 
-- **Adulto:** 40 mg uma vez ao dia, sem titulação inicial; faixa eficaz de 40 a 160 mg por dia, máximo de 160 mg (bula EUA; bula BR).
+> [!dose] Adulto 40 mg 1×/dia · máx. 160 mg/dia (bula)
+
+- **Adulto:** sem titulação inicial; faixa eficaz de 40 a 160 mg por dia (bula EUA; bula BR).
 - **Adolescente:** 40 mg uma vez ao dia, sem titulação; faixa de 40 a 80 mg, máximo de 80 mg (bula EUA; bula BR).
 - **Divergência de idade:** a bula americana indica a esquizofrenia de 13 a 17 anos; a brasileira indica e doseia a partir dos 15 anos (bula EUA; bula BR).
 - Usar a menor dose eficaz; o aumento segue o julgamento clínico e a resposta (bula BR).
@@ -23,19 +24,14 @@ atualizado: 2026-12-21
 
 ### Depressão bipolar I (episódio depressivo)
 
-- **Adulto, monoterapia ou adjuvante a lítio ou valproato:** 20 mg uma vez ao dia, sem titulação inicial; faixa de 20 a 120 mg, máximo de 120 mg (bula EUA; bula BR).
+> [!dose] Adulto 20 mg 1×/dia · máx. 120 mg/dia (bula)
+
+- **Adulto, monoterapia ou adjuvante a lítio ou valproato:** sem titulação inicial; faixa a partir de 20 mg (bula EUA; bula BR).
 - **Na monoterapia, 80 a 120 mg não deram eficácia adicional, em média, em relação a 20 a 60 mg** (bula EUA).
 - **Pediátrico, só monoterapia:** 20 mg uma vez ao dia; faixa de 20 a 80 mg, máximo de 80 mg (bula EUA; bula BR).
 - **Divergências:** a bula americana indica a monoterapia de 10 a 17 anos e permite subir a dose após 1 semana; a brasileira indica a partir dos 13 anos e permite subir após 2 semanas (bula EUA; bula BR). No estudo pediátrico americano, 67% terminaram com 20 ou 40 mg (bula EUA).
 - A eficácia na mania do transtorno bipolar não foi estabelecida (bula EUA).
 - A eficácia além de 6 semanas na depressão bipolar não foi estabelecida em estudos controlados; reavaliar periodicamente quem usa por mais tempo (bula EUA; bula BR).
-
-### Administração
-
-- **Tomar com alimento de pelo menos 350 kcal** (bula EUA; bula BR).
-- Com alimento, a AUC dobra e a Cmax triplica em relação ao jejum; a exposição não mudou ao passar a refeição de 350 para 1.000 kcal nem com o teor de gordura (bula EUA; bula BR).
-- Não partir, abrir nem mastigar o comprimido (bula BR).
-- Evitar toranja e seu suco, que podem inibir a CYP3A4 (bula EUA; bula BR).
 
 ### Troca
 
@@ -47,6 +43,10 @@ atualizado: 2026-12-21
 - **EUA:** Latuda, comprimido de 20, 40, 60, 80 e 120 mg (bula EUA).
 - Não consta no RENAME 2024 (RENAME). O receituário é o de controle especial da lista C1 (RDC 985); a bula brasileira diz venda sob prescrição com retenção de receita (RDC 985; bula BR).
 - A bula brasileira foi lida no PDF do fabricante (versão de 27/11/2025); não foi conferida a versão vigente no bulário da Anvisa.
+- **Tomar com alimento de pelo menos 350 kcal** (bula EUA; bula BR).
+- Com alimento, a AUC dobra e a Cmax triplica em relação ao jejum; a exposição não mudou ao passar a refeição de 350 para 1.000 kcal nem com o teor de gordura (bula EUA; bula BR).
+- Não partir, abrir nem mastigar o comprimido (bula BR).
+- Evitar toranja e seu suco, que podem inibir a CYP3A4 (bula EUA; bula BR).
 
 ## Ajustes
 
@@ -61,17 +61,6 @@ atualizado: 2026-12-21
 - **Grave (Child-Pugh de 10 a 15), EUA:** começar com 20 mg e não passar de 40 mg por dia (bula EUA).
 - **Grave, Brasil:** não administrar, a menos que o benefício supere o risco, com acompanhamento médico (bula BR).
 - Em dose única de 20 mg, a AUC foi 1,5 vez maior no comprometimento leve, 1,7 vez no moderado e 3 vezes no grave (bula BR).
-
-### Inibidores e indutores da CYP3A4
-
-- **Inibidor forte** (cetoconazol, claritromicina, ritonavir, voriconazol; a bula brasileira cita ainda itraconazol, posaconazol, nefazodona e outros): **contraindicado** (bula EUA; bula BR).
-- **Inibidor moderado** (diltiazem, atazanavir, eritromicina, fluconazol, verapamil): se for acrescentado ao tratamento, **reduzir a lurasidona à metade**; se a lurasidona entrar num paciente que já o usa, começar com 20 mg e não passar de 80 mg (bula EUA).
-- **Com diltiazem, a bula brasileira diz que a dose de lurasidona não deve passar de 40 mg por dia** (bula BR).
-- **Indutor forte** (rifampicina, carbamazepina, fenitoína, erva-de-são-joão; a bula BR cita também fenobarbital): **contraindicado** (bula EUA; bula BR).
-- **Indutor moderado** (bosentana, efavirenz, etravirina, modafinil, nafcilina): pode ser preciso aumentar a dose após 7 dias ou mais do indutor (bula EUA).
-- **Indutor fraco ou moderado, Brasil:** a exposição pode cair em menos de 2 vezes, e o efeito dura até 2 semanas após parar o indutor; acompanhar a eficácia e ajustar se preciso (bula BR).
-- Lítio e valproato: sem ajuste de dose (bula EUA; bula BR).
-- Sexo, raça e tabagismo: sem ajuste (bula EUA). A lurasidona não é substrato da CYP1A2 (bula EUA).
 
 ### Idoso
 
@@ -134,6 +123,14 @@ atualizado: 2026-12-21
 
 ### Interações
 
+- **Inibidor forte** (cetoconazol, claritromicina, ritonavir, voriconazol; a bula brasileira cita ainda itraconazol, posaconazol, nefazodona e outros): **contraindicado** (bula EUA; bula BR).
+- **Inibidor moderado** (diltiazem, atazanavir, eritromicina, fluconazol, verapamil): se for acrescentado ao tratamento, **reduzir a lurasidona à metade**; se a lurasidona entrar num paciente que já o usa, começar com 20 mg e não passar de 80 mg (bula EUA).
+- **Com diltiazem, a bula brasileira diz que a dose de lurasidona não deve passar de 40 mg por dia** (bula BR).
+- **Indutor forte** (rifampicina, carbamazepina, fenitoína, erva-de-são-joão; a bula BR cita também fenobarbital): **contraindicado** (bula EUA; bula BR).
+- **Indutor moderado** (bosentana, efavirenz, etravirina, modafinil, nafcilina): pode ser preciso aumentar a dose após 7 dias ou mais do indutor (bula EUA).
+- **Indutor fraco ou moderado, Brasil:** a exposição pode cair em menos de 2 vezes, e o efeito dura até 2 semanas após parar o indutor; acompanhar a eficácia e ajustar se preciso (bula BR).
+- Lítio e valproato: sem ajuste de dose (bula EUA; bula BR).
+- Sexo, raça e tabagismo: sem ajuste (bula EUA). A lurasidona não é substrato da CYP1A2 (bula EUA).
 - **Inibidores da CYP3A4:** o cetoconazol aumentou a AUC da lurasidona em 9 vezes e a Cmax em 6,8 vezes; o diltiazem, em 2,2 e 2,1 vezes (bula BR).
 - **Indutores da CYP3A4:** a rifampicina reduziu a AUC a cerca de um quinto e a Cmax a um sétimo (bula BR).
 - **Outros depressores do SNC e álcool:** usar com precaução (bula BR).
@@ -179,7 +176,7 @@ atualizado: 2026-12-21
 - Metabolizada sobretudo pela CYP3A4, com dois metabólitos ativos (ID-14283 e ID-14326) e dois inativos; a atividade vem principalmente do fármaco original (bula EUA; bula BR).
 - Eliminação: cerca de 80% nas fezes e 9% na urina, após dose marcada; depuração aparente de 3.902 mL/min (bula EUA).
 - Substrato de P-gp e BCRP; não é substrato de CYP1A2 nem de CYP2D6 (bula EUA).
-- Alimento: ver a seção Administração, na aba Dose.
+- Alimento: ver Apresentações e preparo, na aba Dose.
 
 ### Nomes comerciais
 

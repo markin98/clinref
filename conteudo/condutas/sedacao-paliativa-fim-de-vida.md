@@ -2,35 +2,54 @@
 titulo: Sedação paliativa e últimos dias de vida
 area: pal
 ordem: 22
-tags: cuidados paliativos sedação paliativa sintoma refratário fim de vida terminalidade últimos dias prescrição antecipada midazolam levomepromazina fenobarbital
-fontes: guia-plantao, ancp-paliativos
-status: migrado
-atualizado: 2026-12-08
+tags: cuidados paliativos sedação paliativa sintoma refratário fim de vida terminalidade midazolam clorpromazina fenobarbital
+fontes: ms-cp-2023
+status: revisado
+atualizado: 2026-12-30
 ---
 
-Use no paciente em fim de vida: para ajustar a prescrição dos últimos dias e, diante de sintoma refratário, para indicar e conduzir a sedação paliativa.
+Use no paciente em fim de vida: para ajustar a prescrição e, diante de sintoma refratário, para conduzir a sedação paliativa.
 
-## Últimos dias de vida — ajustes práticos
+## Conduta
 
-- **Suspender o que não traz conforto:** estatina, anti-hipertensivo, hipoglicemiante, anticoagulante profilático, vitaminas, exames de rotina, controle de sinais vitais de horário.
-- **Manter ou converter para SC ou VO em solução:** analgésico, antiemético, ansiolítico, antissecretor, anticonvulsivante.
-- **Prescrever antecipadamente ("se necessário")** para os 4 sintomas mais prováveis — dor, dispneia, agitação e sororoca —, o que evita atraso no alívio de madrugada.
-- **Hidratação artificial:** reavaliar; em geral não melhora o conforto no fim de vida e pode piorar secreções e edema.
-- **Cuidados de conforto:** higiene oral frequente, mudança de decúbito conforme tolerância, ambiente calmo, presença da família.
-- **Comunicação:** explicar à família o que esperar (mudança do padrão respiratório, sororoca, redução da ingesta) — reduz sofrimento e pedidos de intervenção fútil.
+### 1. Ajustar a prescrição
 
-## Sedação paliativa
+> [!resumo] só o que dá conforto · pouco volume · avisar a família
 
-**Indicação:** sintoma refratário e intolerável (dispneia, dor, agitação, sangramento maciço) em paciente em fim de vida, depois de esgotadas as alternativas. **Requer** consenso da equipe, discussão com o paciente (se possível) e a família, e registro em prontuário da indicação e do processo decisório.
-
-| Droga | Dose |
+| Item | O que fazer |
 |---|---|
-| [Midazolam](#farmaco-midazolam) (1ª linha) | Indução 2,5–5 mg SC/EV; manutenção 0,5–1 mg/h (10–60 mg/24 h), titular até o alívio do sintoma |
-| [Levomepromazina](#farmaco-levomepromazina) | 12,5–25 mg SC; manutenção 50–100 mg/24 h (via SC fora da bula; as bulas BR e CIMA não trazem essa dose) |
-| [Fenobarbital](#farmaco-fenobarbital) (refratário) | 100–200 mg SC/EV; manutenção 600–1200 mg/24 h |
+| Dieta | De conforto, se o paciente quiser e estiver acordado. Com sonda, reduzir ou suspender. |
+| Hidratação | Evitar acima de 500–1000 mL/24 h. |
+| Profiláticos (heparina, AAS, estatina) | Suspender. |
+| Exames de rotina e glicemia de horário | Suspender, alinhando com a família. |
+| Anticonvulsivante | Manter; sem via oral, fenitoína EV ou fenobarbital EV/SC. |
+| Sintomáticos | Manter analgésico, antiemético e antitérmico; ver [sintomas](#tema-sintomas-paliativos). |
+| O₂ | Só no hipoxêmico; guiar-se pelo conforto, não pelo oxímetro. |
 
-> [!nota] **Manter a analgesia em paralelo** — sedativo não é analgésico. Titular pela **ausência de desconforto**, não por um nível de consciência alvo. Sedação paliativa proporcional e bem indicada não abrevia a vida e é distinta de eutanásia.
+### 2. Indicar e começar
+
+> [!resumo] sintoma refratário · bolus e infusão · titular pelo conforto
+
+- Para **sintoma refratário** (dor, dispneia, delirium e outros), com a decisão discutida e registrada em prontuário.
+- **A meta é controlar o sintoma, não apagar o paciente**: confortável e acordado, não aumentar.
+- Acesso exclusivo, EV ou hipodermóclise.
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Midazolam](#farmaco-midazolam) | Bolus 2–5 mg; infusão 1 mg/h (solução 1 mg/mL). Desconforto: repetir o bolus e subir 1 mg/h, de hora em hora; máx. 20 mg/h | 1ª escolha | Menos no idoso, renal e caquético; mais em usuário de benzodiazepínico ou álcool. |
+| [Clorpromazina](#farmaco-clorpromazina) | 12,5 mg, reavaliar em 4 h; manter 12,5 mg 8/8 h e escalonar 25 → 50 mg 8/8 h se preciso | Sem midazolam ou bomba; ou somada no máximo do midazolam | Preferir EV. **SC só sem EV** (a ficha registra bula que proíbe SC): diluir em 100 mL, correr em 1 h, vigiar o local. |
+| [Fenobarbital](#farmaco-fenobarbital) | 12,5–25 mg 6/6 h, titular até 3 mg/kg/dia; EV lento ou hipodermóclise | 3ª escolha; suspender os anteriores | Acesso exclusivo. A bula dos EUA alerta para necrose na via SC. |
+
+> [!aviso] **Opioide não é sedativo**: manter para dor e dispneia; rebaixamento por opioide é intoxicação.
+
+### 3. Acompanhar
+
+> [!resumo] médico 1×/dia · enfermagem por turno · checar antes de subir
+
+| Situação | O que checar |
+|---|---|
+| Voltou o desconforto | Acesso, bomba, doses, abstinência (opioide, corticoide, nicotina), bexigoma, posição e fralda; só então titular. |
 
 ## Em outras condutas
 
-[Sintomas no paciente em cuidados paliativos](#tema-sintomas-paliativos) | [Opioides na dor](#tema-opioides-dor-paliativa) | [Via subcutânea (hipodermóclise)](#tema-hipodermoclise) | [Constatação e declaração de óbito](#tema-declaracao-obito)
+[Sintomas em cuidados paliativos](#tema-sintomas-paliativos) · [Opioides na dor](#tema-opioides-dor-paliativa) · [Hipodermóclise](#tema-hipodermoclise) · [Constatação e declaração de óbito](#tema-declaracao-obito)

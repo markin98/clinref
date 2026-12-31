@@ -34,13 +34,13 @@ Use diante de alteração aguda de comportamento, movimento ou consciência em q
 | Gravidade | O que fazer |
 |---|---|
 | Leve: rigidez leve, < 38 °C, FC < 100 | Considerar lorazepam |
-| Moderada: 38–40 °C, FC 100–120 | Lorazepam; considerar bromocriptina ou amantadina; considerar eletroconvulsoterapia |
-| Grave: > 40 °C, FC > 120, rigidez intensa ou coma | Lorazepam e considerar **dantrolene**; bromocriptina ou amantadina; eletroconvulsoterapia |
+| Moderada: 38–40 °C, FC 100–120 | Lorazepam; considerar [bromocriptina](#farmaco-bromocriptina) ou amantadina; considerar eletroconvulsoterapia |
+| Grave: > 40 °C, FC > 120, rigidez intensa ou coma | Lorazepam e considerar **dantrolene**; [bromocriptina](#farmaco-bromocriptina) ou amantadina; eletroconvulsoterapia |
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Lorazepam](#farmaco-lorazepam) | Como na catatonia (passo 4) | Toda gravidade | Resposta pode ser passageira |
-| Bromocriptina | 2,5 mg 3 vezes ao dia, subindo 2,5–7,5 mg/dia; máx. 45 mg/dia | Moderada e grave | Náusea, piora do estado mental; evidência de séries de casos |
+| [Bromocriptina](#farmaco-bromocriptina) | 2,5 mg 3 vezes ao dia, subindo 2,5–7,5 mg/dia; máx. 45 mg/dia | Moderada e grave | Náusea, piora do estado mental; evidência de séries de casos |
 | Dantrolene | EV {peso:1-10:mg:0} (a fonte não detalha o fracionamento) | Hipertermia extrema com rigidez intensa | **Não associar EV a verapamil ou diltiazem**; evidência de séries de casos |
 
 - Sem resposta em 2–3 dias: eletroconvulsoterapia.
@@ -48,18 +48,18 @@ Use diante de alteração aguda de comportamento, movimento ou consciência em q
 
 ### 3. Síndrome serotoninérgica
 
-> [!resumo] suspender · benzodiazepínico · resfriar · ciproeptadina
+> [!resumo] suspender · benzodiazepínico · resfriar · cipro-heptadina
 
 **Critérios de Hunter** (com serotoninérgico em uso), basta um: clônus espontâneo; clônus induzível ou ocular com agitação ou sudorese; tremor com hiper-reflexia; hipertonia com temperatura > 38 °C e clônus ocular ou induzível.
 
-- Leve: suspender, benzodiazepínico e suporte. Moderada: controlar pressão e frequência e considerar ciproeptadina; observar.
+- Leve: suspender, benzodiazepínico e suporte. Moderada: controlar pressão e frequência e considerar [ciproeptadina](#farmaco-ciproeptadina); observar.
 - **Grave** (> 41,1 °C): sedar, curarizar com não despolarizante e intubar. Evitar succinilcolina e fentanil.
 - Preferir sedação química à contenção física, que aumenta calor e lactato.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Benzodiazepínico ([diazepam](#farmaco-diazepam), [midazolam](#farmaco-midazolam)) | Titular pela agitação | Todos os casos com agitação | Depressão respiratória |
-| Ciproeptadina | 12 mg de ataque; depois 2 mg a cada 2 h até melhorar (controlado, pode passar a 8 mg de 6/6 h) | Moderada a grave | Só VO ou sonda (triturada) |
+| [Ciproeptadina](#farmaco-ciproeptadina) | 12 mg de ataque; depois 2 mg a cada 2 h até melhorar (controlado, pode passar a 8 mg de 6/6 h) | Moderada a grave | Só VO ou sonda (triturada) |
 
 ### 4. Catatonia
 

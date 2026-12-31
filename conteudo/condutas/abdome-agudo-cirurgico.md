@@ -2,33 +2,74 @@
 titulo: Abdome agudo cirúrgico
 area: gi
 ordem: 4
-tags: apendicite diverticulite colecistite colangite
-fontes: Guia de Plantão ClinRef (seção migrada)
-status: migrado
-atualizado: 2026-12-07
+tags: apendicite diverticulite colecistite colangite peritonite abscesso antibiótico
+fontes: wses-apendicite-2020, wses-diverticulite-2020, wses-colecistite-2020, wses-ia-2017, stop-it-2015
+status: revisado
+atualizado: 2026-12-30
 ---
 
-Use diante de suspeita de abdome agudo com possível necessidade de avaliação ou tratamento cirúrgico.
+Use como consulta para apendicite, diverticulite, colecistite e colangite: o que opera, o que drena e por quanto tempo vai o antibiótico.
 
-## Reconhecer e encaminhar
+## Conduta
 
-| Quadro | Conduta |
+### Apendicite
+
+> [!resumo] operar em 24 h · dose pré-operatória · abscesso
+
+| Situação | O que fazer |
 |---|---|
-| Apendicite <48h | Apendicectomia + ATB |
-| Apendicite >48h com peritonite | Reanimação volêmica + cirurgia de urgência + ATB |
-| Apendicite (abscesso) | Drenagem + ATB + colonoscopia em 4–6 semanas ± apendicectomia tardia |
-| Diverticulite (abscesso ≥4cm) | Drenagem + cirurgia eletiva |
+| Não complicada | Apendicectomia **sem passar de 24 h** da admissão; dose única de antibiótico 0–60 min antes, **sem antibiótico depois** |
+| Não complicada, quer evitar cirurgia | Antibiótico EV e depois VO é opção em casos selecionados (recorrência até 39% em 5 anos) |
+| Complicada (perfurada, peritonite) | Reanimação + cirurgia precoce; antibiótico depois, curto |
+| Fleimão ou abscesso | Antibiótico ± drenagem percutânea, ou laparoscopia por equipe experiente; apendicectomia de intervalo não é rotina |
+| ≥ 40 anos tratado sem operar | **Colonoscopia e TC de controle** |
 
-## Antibioticoterapia por quadro
+### Diverticulite
 
-| Quadro | Esquema | Duração |
-|---|---|---|
-| Apendicite não complicada (pós-op) | Cefoxitina 2g 6/6h — ou Gentamicina 5mg/kg/dia + Metronidazol 500mg 8/8h — ou Ceftriaxona 1g/dia + Metronidazol 500mg 8/8h | 24h (dose única perioperatória pode bastar) |
-| Apendicite perfurada/complicada | Ceftriaxona 1–2g/dia + Metronidazol 500mg 8/8h — ou Piperacilina-Tazobactam 4,5g 6/6h se grave | 4–7 dias pós controle do foco |
-| Diverticulite sem complicação | Ciprofloxacino 500mg 12/12h + Metronidazol 500mg 8/8h VO — ou Amoxicilina+Clavulanato 875mg 12/12h VO | 7–10 dias |
-| Diverticulite exuberante | Ceftriaxona 1–2g/dia + Metronidazol 500mg 8/8h EV — trocar para VO quando melhora clínica | Total 7–14 dias (EV+VO) |
-| Colecistite aguda | Ampicilina-Sulbactam 1,5–3g 6/6h — ou Ceftriaxona 1g/dia + Metronidazol 500mg 8/8h — grave: Piperacilina-Tazobactam 4,5g 6/6h | Colecistectomia precoce (<72h): suspender em 24h pós-op. Sem cirurgia: 7–10 dias |
-| Colangite aguda | Piperacilina-Tazobactam 4,5g 6/6h — ou Ceftriaxona 2g/dia + Metronidazol 500mg 8/8h — grave: Meropenem 1g 8/8h | 7–14 dias + drenagem biliar |
+> [!resumo] sem antibiótico na leve · drenar abscesso grande
+
+| Situação | O que fazer |
+|---|---|
+| Não complicada, imunocompetente, sem sinais sistêmicos | **Sem antibiótico** |
+| Não complicada com sinais sistêmicos, idoso ou imunossuprimido | Antibiótico (Gram-negativos e anaeróbios), VO se possível |
+| Abscesso < 4–5 cm | Antibiótico só |
+| Abscesso grande | **Drenagem percutânea** + antibiótico; sem como drenar, antibiótico; operar se falhar |
+| Peritonite difusa | Cirurgia |
+| Abscesso tratado sem operar | Avaliar o cólon em 4–6 semanas |
+
+### Colecistite
+
+> [!resumo] colecistectomia precoce · sem antibiótico depois
+
+| Situação | O que fazer |
+|---|---|
+| Colecistite calculosa | **Colecistectomia laparoscópica precoce** (até 7 dias da internação e 10 dos sintomas) |
+| Não complicada, operada | **Sem antibiótico no pós-operatório** |
+| Não dá para operar cedo | Antibiótico; colecistectomia depois de 6 semanas |
+
+### Colangite
+
+> [!resumo] antibiótico · descomprimir a via biliar
+
+- Antibiótico + **descompressão da via biliar**, de preferência por CPRE, nas moderadas e graves; na grave, precoce.
+
+### Antibiótico
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Ceftriaxona](#farmaco-ceftriaxona) + [metronidazol](#farmaco-metronidazol) | 2 g/dia + 500 mg 6/6 h EV | Comunitária, sem gravidade | |
+| [Amoxicilina-clavulanato](#farmaco-amoxicilina-clavulanato) | 875 mg 12/12 h VO; EV na ficha | Leve; diverticulite ambulatorial | Resistência de *E. coli* local |
+| [Ciprofloxacino](#farmaco-ciprofloxacino) + [metronidazol](#farmaco-metronidazol) | 500 mg 12/12 h VO; EV 400 mg 8/8 h · metronidazol 500 mg 6/6 h | Alergia a betalactâmico | Só se a sensibilidade local permitir |
+| [Piperacilina-tazobactam](#farmaco-piperacilina-tazobactam) | 4,5 g EV 6/6 h | **Paciente crítico** ou hospitalar | |
+| [Ertapeném](#farmaco-ertapenem) | 1 g EV/dia | Risco de ESBL | Não cobre *Pseudomonas* |
+| [Meropeném](#farmaco-meropenem) | 1 g EV 8/8 h | Crítico com risco de ESBL | |
+| [Ampicilina-sulbactam](#farmaco-ampicilina-sulbactam) | 1,5–3 g EV 6/6 h (bula) | Alternativa onde a resistência é baixa | |
+
+- **Com o foco controlado, cerca de 4 dias** (3–5) bastam na infecção intra-abdominal complicada.
+- Sem melhora depois disso: procurar foco não controlado em vez de só prolongar.
 
 ## Em outras condutas
-[Antimicrobianos EV](#tema-antimicrobianos-ev)
+
+[→ Antimicrobianos EV](#tema-antimicrobianos-ev)
+
+[→ Pancreatite aguda](#tema-pancreatite-aguda)

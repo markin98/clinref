@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Aripiprazol
 classe_app: AP
 subclasse: Atípico (agonista parcial)
@@ -9,40 +8,51 @@ guias_relacionados: [psiquiatria]
 uso: Esquizofrenia e mania ou manutenção do transtorno bipolar I; nos EUA também adjuvante na depressão maior, irritabilidade no autismo e Tourette.
 alertas: **Idoso com psicose da demência: maior risco de morte; não é aprovado** (bula). **Febre, rigidez e rebaixamento de consciência: síndrome neuroléptica maligna, suspender** (bula).
 status: revisado
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Esquizofrenia (adulto)
 
-- **Brasil:** dose inicial e alvo de **10 ou 15 mg uma vez ao dia**, com ou sem comida; a faixa eficaz é 10–30 mg e doses acima de 10–15 mg não foram mais eficazes. Aumentar não antes de 2 semanas, o tempo do estado de equilíbrio (bula BR).
-- **EUA:** mesma conduta, com máximo de 30 mg/dia (bula EUA).
+> [!dose] Início e alvo 10–15 mg 1×/dia · máx. 30 mg/dia (bula)
+
+- **Brasil:** com ou sem comida; a faixa eficaz é 10–30 mg e doses acima de 10–15 mg não foram mais eficazes. Aumentar não antes de 2 semanas, o tempo do estado de equilíbrio (bula BR).
 - **Espanha:** início com 10 ou 15 mg e manutenção de 15 mg; máximo de 30 mg, e alguns pacientes podem se beneficiar de doses acima de 15 mg (CIMA).
 - Manutenção: o estudo de recaída usou 15 mg/dia contra placebo por até 26 semanas; reavaliar periodicamente a necessidade de continuar (bula BR; bula EUA).
 
 ### Mania e transtorno bipolar I (adulto)
 
-- **Brasil:** início e alvo de **15 mg uma vez ao dia**, em monoterapia ou adjuvante ao lítio ou valproato; subir a 30 mg conforme a resposta. A segurança acima de 30 mg não foi avaliada (bula BR).
+> [!dose] 15 mg 1×/dia · máx. 30 mg/dia (bula)
+
+- **Brasil:** em monoterapia ou adjuvante ao lítio ou valproato; subir a 30 mg conforme a resposta. A segurança acima de 30 mg não foi avaliada (bula BR).
 - **EUA:** monoterapia começa em 15 mg; como adjuvante ao lítio ou valproato, começa em 10–15 mg e o alvo é 15 mg; máximo de 30 mg (bula EUA).
 - Manutenção do bipolar I: a eficácia foi mostrada em pacientes estáveis por pelo menos 6 semanas com 15 ou 30 mg, mantendo a mesma dose (bula BR). A ficha espanhola manda continuar a mesma dose e ajustar pelo quadro (CIMA).
 
 ### Depressão maior, adjuvante (só EUA)
 
-- Adulto já em antidepressivo: início de **2–5 mg/dia**, faixa de 2 a 15 mg; ajustar em até 5 mg/dia, com intervalo de pelo menos 1 semana (bula EUA).
+> [!dose] Início 2–5 mg/dia · faixa 2–15 mg/dia (bula EUA)
+
+- Adulto já em antidepressivo: ajustar em até 5 mg/dia, com intervalo de pelo menos 1 semana (bula EUA).
 - A bula brasileira e a ficha espanhola não trazem essa indicação (bula BR; CIMA).
 
 ### Irritabilidade no autismo (só EUA)
 
-- Criança e adolescente de 6 a 17 anos: início de 2 mg/dia, depois 5 mg, e 10 ou 15 mg se preciso; faixa de 5 a 15 mg; ajustar a cada 1 semana ou mais (bula EUA).
+> [!dose] 6–17 anos: início 2 mg/dia · faixa 5–15 mg/dia (bula EUA)
+
+- Criança e adolescente de 6 a 17 anos: depois da dose inicial, 5 mg, e 10 ou 15 mg se preciso; ajustar a cada 1 semana ou mais (bula EUA).
 - Um estudo de manutenção de 16 semanas não estabeleceu a eficácia na manutenção (bula EUA).
 
 ### Tourette (só EUA)
+
+> [!dose] Início 2 mg/dia · máx. 10 mg (< 50 kg) ou 20 mg (≥ 50 kg) (bula EUA)
 
 - 6 a 18 anos, **menos de 50 kg:** 2 mg/dia, 5 mg após 2 dias, até 10 mg se os tiques não ficarem controlados (bula EUA).
 - **50 kg ou mais:** 2 mg por 2 dias, 5 mg por 5 dias, 10 mg no dia 8, até 20 mg; aumentos de 5 mg com intervalo de pelo menos 1 semana (bula EUA).
 
 ### Pediatria
+
+> [!dose] EUA: esquizofrenia e mania do adolescente, alvo 10 mg/dia (bula EUA)
 
 - **Brasil:** sem indicação pediátrica aprovada (bula BR).
 - **EUA, esquizofrenia de 13 a 17 anos:** 2 mg, 5 mg após 2 dias e 10 mg (alvo) após mais 2 dias; 30 mg não foi mais eficaz que 10 mg (bula EUA).
@@ -51,7 +61,9 @@ atualizado: 2026-12-29
 
 ### Injetáveis de ação prolongada (EUA; bula brasileira do injetável não conferida)
 
-- **Abilify Maintena** (esquizofrenia e manutenção do bipolar I em adultos): **400 mg por via intramuscular uma vez ao mês**, não antes de 26 dias da injeção anterior; se houver reações, reduzir a 300 mg. Antes, provar a tolerância ao aripiprazol oral (bula EUA).
+> [!dose] Maintena: 400 mg IM 1×/mês (bula EUA)
+
+- **Abilify Maintena** (esquizofrenia e manutenção do bipolar I em adultos): não antes de 26 dias da injeção anterior; se houver reações, reduzir a 300 mg. Antes, provar a tolerância ao aripiprazol oral (bula EUA).
 - **Início do Maintena, dois esquemas:** (1) **1 dia:** duas injeções de 400 mg em músculos diferentes e 20 mg orais no mesmo dia; (2) **14 dias:** uma injeção de 400 mg e aripiprazol oral de 10 a 20 mg (ou o antipsicótico oral já em uso) por 14 dias seguidos (bula EUA).
 - **Abilify Asimtufii:** 960 mg no glúteo **a cada 2 meses** (56 dias); se houver reações, 720 mg. Quem usa Maintena 400 mg troca no lugar da injeção seguinte. Pode ser dada de 2 semanas antes a 2 semanas depois da data (bula EUA).
 - **Aristada** (esquizofrenia em adultos): 441, 662 ou 882 mg por mês, 882 mg a cada 6 semanas ou 1064 mg a cada 2 meses. Pela dose oral estável: 10 mg/dia → 441 mg; 15 mg/dia → 662 mg mensal, 882 mg a cada 6 semanas ou 1064 mg a cada 2 meses; 20 mg ou mais → 882 mg mensal (bula EUA).
@@ -68,7 +80,7 @@ atualizado: 2026-12-29
 ### Troca
 
 - **De outro antipsicótico para o aripiprazol:** não há dados sistemáticos. Suspender o anterior de uma vez pode servir a alguns; outros pedem retirada mais gradual. Em todos os casos, **reduzir ao mínimo a sobreposição** (bula BR; bula EUA).
-- **Ao entrar ou sair de inibidor ou indutor da CYP:** ver Ajustes.
+- **Ao entrar ou sair de inibidor ou indutor da CYP:** ver Segurança, Interações.
 
 ### Apresentações e preparo
 
@@ -80,24 +92,15 @@ atualizado: 2026-12-29
 
 ## Ajustes
 
-### CYP2D6 e interações que mudam a dose
+### Renal
 
-- **Metabolizador lento de CYP2D6** (cerca de 8% dos brancos): **metade da dose habitual** (bula BR; bula EUA). A exposição sobe cerca de 80% e a meia-vida chega a 146 h (bula BR).
-- **Inibidor forte de CYP2D6 (quinidina, fluoxetina, paroxetina) ou de CYP3A4 (itraconazol, claritromicina, cetoconazol): metade da dose.** Os dois tipos de inibidor juntos, ou lento com inibidor forte de CYP3A4: **um quarto da dose** (bula EUA).
-- **Indutor forte de CYP3A4 (carbamazepina, rifampicina): dobrar a dose** em 1 a 2 semanas; ao retirar o indutor, voltar à dose original em 1 a 2 semanas (bula EUA).
-- Ao retirar um inibidor, voltar à dose original (bula EUA). Na depressão adjuvante, dá-se a dose sem esse ajuste (bula EUA).
-- **Maintena** (uso do inibidor por mais de 14 dias; sem mudança se menos de 14 dias): metabolizador lento ou inibidor forte de CYP2D6 ou de CYP3A4, 300 mg; os dois inibidores, ou lento mais inibidor de CYP3A4, evitar no esquema de 1 dia; **evitar indutor de CYP3A4** (bula EUA).
-- **Aristada** (modulador por mais de 2 semanas): inibidor forte de CYP3A4 ou de CYP2D6, reduzir à dose menor seguinte (sem mudança em 441 mg); inibidor forte de CYP3A4 e de CYP2D6 juntos, evitar em 662, 882 e 1.064 mg; metabolizador lento só precisa de 441 mg se usar inibidor forte de CYP3A4 (sem ajuste isolado nem com inibidor de CYP2D6); indutor de CYP3A4, subir 441 para 662 mg e sem ajuste em 662, 882 e 1.064 mg (bula EUA).
+- Sem ajuste de dose (bula BR; bula EUA; CIMA). Com depuração abaixo de 30 mL/min, a Cmax subiu 36% e a AUC caiu 15%; a excreção renal do fármaco inalterado é menor que 1% (bula BR).
+- A hemodiálise provavelmente não ajuda na superdose, porque a ligação às proteínas é alta (bula EUA).
 
 ### Hepático
 
 - **Brasil e EUA:** sem ajuste de dose, de leve a grave (bula BR; bula EUA). No estudo com cirrose, a AUC subiu 31% na insuficiência leve, 8% na moderada e caiu 20% na grave (bula BR).
 - **Espanha:** sem ajuste na leve a moderada; na grave os dados são insuficientes, e a dose máxima de 30 mg deve ser usada com cautela (CIMA).
-
-### Renal
-
-- Sem ajuste de dose (bula BR; bula EUA; CIMA). Com depuração abaixo de 30 mL/min, a Cmax subiu 36% e a AUC caiu 15%; a excreção renal do fármaco inalterado é menor que 1% (bula BR).
-- A hemodiálise provavelmente não ajuda na superdose, porque a ligação às proteínas é alta (bula EUA).
 
 ### Idoso
 
@@ -105,10 +108,6 @@ atualizado: 2026-12-29
 - **Espanha:** a segurança e a eficácia a partir de 65 anos não foram estabelecidas; considerar dose inicial menor pela maior sensibilidade (CIMA).
 - Risco de queda por sonolência e hipotensão postural; avaliar ao iniciar e de tempos em tempos (bula BR; bula EUA).
 - Psicose da demência: ver Segurança.
-
-### Sexo, raça e tabagismo
-
-- Sem ajuste. A exposição é 30% a 40% maior nas mulheres, explicada sobretudo pelo peso (bula BR). O aripiprazol não é substrato da CYP1A2; o tabagismo não muda a dose (bula BR; CIMA).
 
 ### Gestação
 
@@ -164,7 +163,14 @@ atualizado: 2026-12-29
 
 ### Interações
 
-- **Inibidores de CYP2D6 e CYP3A4 e indutores de CYP3A4:** mudam a dose (ver Ajustes). A quinidina elevou a AUC em 112%; o cetoconazol, em 63%; a carbamazepina reduziu a Cmax e a AUC em cerca de 70% (bula BR). Em simulação, os dois inibidores fortes juntos podem aumentar 4,5 vezes a exposição nos metabolizadores extensivos (bula EUA).
+- Sem ajuste. A exposição é 30% a 40% maior nas mulheres, explicada sobretudo pelo peso (bula BR). O aripiprazol não é substrato da CYP1A2; o tabagismo não muda a dose (bula BR; CIMA).
+- **Metabolizador lento de CYP2D6** (cerca de 8% dos brancos): **metade da dose habitual** (bula BR; bula EUA). A exposição sobe cerca de 80% e a meia-vida chega a 146 h (bula BR).
+- **Inibidor forte de CYP2D6 (quinidina, fluoxetina, paroxetina) ou de CYP3A4 (itraconazol, claritromicina, cetoconazol): metade da dose.** Os dois tipos de inibidor juntos, ou lento com inibidor forte de CYP3A4: **um quarto da dose** (bula EUA).
+- **Indutor forte de CYP3A4 (carbamazepina, rifampicina): dobrar a dose** em 1 a 2 semanas; ao retirar o indutor, voltar à dose original em 1 a 2 semanas (bula EUA).
+- Ao retirar um inibidor, voltar à dose original (bula EUA). Na depressão adjuvante, dá-se a dose sem esse ajuste (bula EUA).
+- **Maintena** (uso do inibidor por mais de 14 dias; sem mudança se menos de 14 dias): metabolizador lento ou inibidor forte de CYP2D6 ou de CYP3A4, 300 mg; os dois inibidores, ou lento mais inibidor de CYP3A4, evitar no esquema de 1 dia; **evitar indutor de CYP3A4** (bula EUA).
+- **Aristada** (modulador por mais de 2 semanas): inibidor forte de CYP3A4 ou de CYP2D6, reduzir à dose menor seguinte (sem mudança em 441 mg); inibidor forte de CYP3A4 e de CYP2D6 juntos, evitar em 662, 882 e 1.064 mg; metabolizador lento só precisa de 441 mg se usar inibidor forte de CYP3A4 (sem ajuste isolado nem com inibidor de CYP2D6); indutor de CYP3A4, subir 441 para 662 mg e sem ajuste em 662, 882 e 1.064 mg (bula EUA).
+- **Inibidores de CYP2D6 e CYP3A4 e indutores de CYP3A4:** mudam a dose (detalhes acima, nesta seção). A quinidina elevou a AUC em 112%; o cetoconazol, em 63%; a carbamazepina reduziu a Cmax e a AUC em cerca de 70% (bula BR). Em simulação, os dois inibidores fortes juntos podem aumentar 4,5 vezes a exposição nos metabolizadores extensivos (bula EUA).
 - **Anti-hipertensivos:** efeito somado, pelo bloqueio α1; monitorar a pressão (bula EUA).
 - **Benzodiazepínicos (lorazepam):** mais sedação e mais hipotensão ortostática; monitorar (bula EUA).
 - **Álcool e outros depressores centrais:** cautela e evitar o álcool (bula BR; CIMA).

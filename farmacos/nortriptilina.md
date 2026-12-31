@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Nortriptilina
 classe_app: AD
 subclasse: Tricíclico
@@ -9,22 +8,23 @@ receituario: controle especial (C1)
 uso: Depressão.
 alertas: **Superdose cardiotóxica e letal:** QRS largo, arritmia, hipotensão, convulsão e coma; dispensar a menor quantidade possível a quem tem risco de suicídio (bula). **Contraindicada no pós-IAM recente e com IMAO** (14 dias de intervalo nos dois sentidos) (bula).
 status: revisado
-atualizado: 2026-12-12
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão
 
-- Adulto: **25 mg 3–4×/dia**, começando baixo e subindo conforme a necessidade; pode ser dada 1×/dia (bula).
+> [!dose] Adulto: 25 mg 3–4×/dia · máx. 150 mg/dia (bula)
+
+- Adulto: começar baixo e subir conforme a necessidade; pode ser dada 1×/dia (bula).
 - **Acima de 100 mg/dia, dosar o nível**: manter entre **50 e 150 ng/mL** (bula).
-- Acima de 150 mg/dia: não recomendado (bula).
 - Ambulatório usa dose menor que internação (bula).
 - Depois da remissão, manter a menor dose que sustente a melhora (bula).
 - Efeito adverso leve: reduzir a dose; grave ou alérgico: parar (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
-### Troca com IMAO
+### Troca
 
 - **14 dias** entre parar um IMAO e começar a nortriptilina, e entre parar a nortriptilina e começar um IMAO (bula).
 - Não começar em quem recebe linezolida ou azul de metileno EV; se um deles for indispensável, parar a nortriptilina antes (bula).
@@ -33,6 +33,10 @@ atualizado: 2026-12-12
 ### Suspensão
 
 - Parada brusca depois de uso longo: náusea, cefaleia e mal-estar, sem indicar dependência (bula).
+
+### Pediatria
+
+- Adolescente: 30–50 mg/dia; não recomendada para criança (bula).
 
 ### Apresentações
 
@@ -47,13 +51,13 @@ atualizado: 2026-12-12
 - Mais confusão; monitorar arritmia e variação da PA (bula).
 - Raros casos de lesão hepática colestática, alguns fatais; o metabólito 10-hidroxinortriptilina fica mais alto no idoso (bula).
 
-### Adolescente
-
-- 30–50 mg/dia; não recomendada para criança (bula).
-
-### Gestação e lactação
+### Gestação
 
 - Segurança não estabelecida; estudos em animais inconclusivos; pesar benefício e risco (bula).
+
+### Lactação
+
+- Segurança não estabelecida; pesar benefício e risco (bula).
 
 ## Segurança
 
@@ -96,7 +100,7 @@ atualizado: 2026-12-12
 
 - Nível sérico com dose acima de 100 mg/dia: 50–150 ng/mL (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Arritmia, hipotensão grave, choque, insuficiência cardíaca, edema pulmonar, convulsão e coma; QRS largo é o principal sinal (bula).
 - Manejo: ECG e monitor já; via aérea e acesso venoso; QRS de 0,10 s ou mais indica gravidade (bula).

@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Hidroxizina
 classe_app: AN
 subclasse: Anti-histamínico ansiolítico
@@ -8,14 +7,16 @@ guias_relacionados: [psiquiatria]
 uso: Prurido por urticária e dermatites (indicação da bula brasileira); ansiedade (bulas dos EUA e da Espanha); sedação pré-operatória (bula dos EUA).
 alertas: **Prolonga o QT e pode causar torsades de pointes: contraindicada com QT longo ou fator de risco e com outros fármacos que prolonguem o QT** (bula BR; CIMA). **Contraindicada na gestação e na lactação** (bula BR; CIMA).
 status: revisado
-atualizado: 2026-12-20
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Prurido
 
-- **Brasil (Hixizine comprimido, adulto):** 25 mg, 3 a 4 vezes ao dia, a cada 6–8 h (bula BR). Tratamento restrito a **10 dias** em adultos e crianças com mais de 6 anos, ou conforme orientação médica (bula BR).
+> [!dose] Adulto: 25 mg 3–4×/dia, por até 10 dias (bula BR)
+
+- **Brasil (Hixizine comprimido, adulto):** a cada 6–8 h; o limite de dias vale para adultos e crianças com mais de 6 anos, ou conforme orientação médica (bula BR).
 - **Brasil, criança:** 0,7 mg/kg, 3 vezes ao dia (a cada 8 h); até 40 kg, máximo de 2 mg/kg/dia; acima de 40 kg, máximo de 100 mg/dia (bula BR). Comprimido só acima de 12 anos ou 30 kg; abaixo disso, usar a solução oral (bula BR).
 - **Espanha (adulto):** 25 mg uma hora antes de deitar, seguidos, se preciso, de até 25 mg 3 a 4 vezes ao dia; máximo de **100 mg/dia** (CIMA).
 - **Espanha, criança a partir de 12 meses:** 1 a 2 mg/kg/dia, em várias tomadas; até 40 kg, máximo de 2 mg/kg/dia; acima de 40 kg, máximo de 100 mg/dia (CIMA).
@@ -24,6 +25,8 @@ atualizado: 2026-12-20
 
 ### Ansiedade
 
+> [!dose] Adulto: 50 mg/dia (CIMA) a 50–100 mg 4×/dia (bula EUA): divergem
+
 - **A bula brasileira não traz ansiedade entre as indicações**; indica só o prurido (bula BR).
 - **Espanha (adulto, mais de 18 anos):** 50 mg/dia em 3 tomadas de 12,5, 12,5 e 25 mg; o médico avalia dose maior à noite. Em casos mais graves, até 100 mg/dia, que é o máximo diário (CIMA).
 - **EUA:** adultos, 50 a 100 mg, 4 vezes ao dia; menores de 6 anos, 50 mg/dia divididos; maiores de 6 anos, 50 a 100 mg/dia divididos (bula EUA). **A dose americana é muito maior que a espanhola, que limita o adulto a 100 mg/dia** (CIMA). A bula brasileira dá 25 mg 3 a 4 vezes ao dia para o adulto, sem teto diário descrito, e 100 mg/dia só para criança com mais de 40 kg (bula BR). As fontes divergem e esta ficha não escolhe entre elas.
@@ -31,10 +34,12 @@ atualizado: 2026-12-20
 
 ### Sedação pré-operatória
 
-- Adulto, 50 a 100 mg; criança, 0,6 mg/kg. Pode potencializar meperidina e barbitúricos; ajustar essas doses caso a caso (bula EUA).
+> [!dose] Adulto 50–100 mg · criança 0,6 mg/kg (bula EUA)
+
+- Pode potencializar meperidina e barbitúricos; ajustar essas doses caso a caso (bula EUA).
 - Não consta nas bulas brasileira e espanhola consultadas.
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil (Hixizine):** comprimido de 25 mg, caixas com 10 ou 30; solução oral de 2 mg/mL, frascos de 60 ou 120 mL com seringa dosadora de 10 mL. A solução contém sacarose e o comprimido, lactose. Venda sob prescrição médica (bula BR).
 - **Espanha (Atarax):** comprimido de 25 mg, que pode ser dividido, e jarabe de 2 mg/mL, com a dose expressa em volume (CIMA).

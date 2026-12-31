@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Moclobemida
 classe_app: AD
 subclasse: IMAO-A reversível (RIMA)
@@ -8,36 +7,28 @@ receituario: controle especial (C1)
 uso: Depressão maior.
 alertas: **Contraindicada com selegilina, bupropiona, triptanos, meperidina (petidina), tramadol, dextrometorfano e linezolida** (CIMA). **De um IMAO irreversível para a moclobemida: 14 dias** de intervalo (CIMA).
 status: revisado
-atualizado: 2026-12-12
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **300 mg/dia** para começar, em 2–3 tomadas **depois das refeições** (CIMA).
-- Até **600 mg/dia**, conforme a gravidade (CIMA).
+> [!dose] Início 300 mg/dia em 2–3 tomadas · até 600 mg/dia (CIMA)
+
+- Adulto: tomar **depois das refeições** (CIMA).
+- Subir conforme a gravidade (CIMA).
 - **Só subir depois da 1ª semana**, porque a biodisponibilidade aumenta nesse período (CIMA).
 - Conforme a resposta, pode-se reduzir a dose (CIMA).
 - Insônia, nervosismo ou inquietação no início: reduzir a dose ou tratar os sintomas por um tempo (CIMA).
 - Depressão com agitação: pode precisar de sedativo, como um benzodiazepínico, por no máximo 2–3 semanas (CIMA).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
-### Ajuste por interação
-
-- Metabolismo hepático muito inibido por fármaco, como a cimetidina: **metade ou um terço da dose** (CIMA).
-
 ### Troca
 
 - De um IMAO irreversível (tranilcipromina, fenelzina) para a moclobemida: **14 dias** de intervalo (CIMA).
 - De um ISRS para a moclobemida: considerar a meia-vida do ISRS (CIMA).
 - Da moclobemida para um tricíclico ou outro antidepressivo: pode começar no dia seguinte à última dose (CIMA).
-
-### Dieta
-
-- Em geral, não exige dieta especial (CIMA).
-- Evitar grande quantidade (mais de 100 g) de alimento rico em tiramina, como queijo curado, numa só refeição, sobretudo no hipertenso (CIMA).
-- Não passar de 100 mg de tiramina junto com a dose e até 1 h depois (CIMA).
 
 ### Apresentações
 
@@ -46,14 +37,14 @@ atualizado: 2026-12-12
 
 ## Ajustes
 
+### Renal
+
+- Sem ajuste; as concentrações variam mais entre os pacientes (CIMA).
+
 ### Hepático
 
 - Hepatopatia: **metade ou um terço da dose** (CIMA).
 - Na insuficiência hepática avançada, o metabolismo é mais lento (CIMA).
-
-### Renal
-
-- Sem ajuste; as concentrações variam mais entre os pacientes (CIMA).
 
 ### Idoso
 
@@ -91,14 +82,18 @@ atualizado: 2026-12-12
 
 ### Interações
 
+- Metabolismo hepático muito inibido por fármaco, como a cimetidina: **metade ou um terço da dose** (CIMA).
 - Inibe o CYP2C19: aumenta omeprazol (exposição dobrada), outros inibidores da bomba de prótons, fluoxetina e fluvoxamina (CIMA).
 - Morfina, fentanil e codeína: pode ser preciso ajustar a dose do opioide (CIMA).
 - Simpaticomimético sistêmico: efeito maior e mais longo (CIMA).
 - Trimipramina e maprotilina: a concentração delas sobe (CIMA).
 - Erva-de-são-joão e sibutramina: não recomendadas (CIMA).
 - Sem interação nos estudos com hidroclorotiazida, anticoncepcional oral, digoxina, femprocumona e álcool (CIMA).
+- **Dieta (tiramina):** em geral, não exige dieta especial (CIMA).
+- Evitar grande quantidade (mais de 100 g) de alimento rico em tiramina, como queijo curado, numa só refeição, sobretudo no hipertenso (CIMA).
+- Não passar de 100 mg de tiramina junto com a dose e até 1 h depois (CIMA).
 
-### Superdose
+### Superdose e reversão
 
 - Sozinha: agitação, agressividade, alteração de comportamento e irritação gastrointestinal, em geral moderadas e reversíveis (CIMA).
 - Junto com outros fármacos de ação central, pode ameaçar a vida: internar e monitorar (CIMA).

@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Eszopiclona
 classe_app: AN
 subclasse: Hipnótico Z
@@ -9,29 +8,28 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Insônia em adultos (início e manutenção do sono).
 alertas: **Comportamentos complexos do sono (dormir andando, dirigir dormindo), por vezes fatais: parar na hora** (bula EUA). **Com álcool, opioide ou outro depressor do SNC: sedação aditiva e prejuízo no dia seguinte** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-20
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Insônia (adulto)
 
-- **Início 1 mg**, imediatamente antes de deitar; pode subir a 2 mg ou 3 mg se clinicamente indicado. **Máximo 3 mg uma vez por noite** (bula EUA; bula BR).
+> [!dose] Início 1 mg ao deitar · máx. 3 mg/noite (bula EUA; bula BR)
+
+- Imediatamente antes de deitar; pode subir a 2 mg ou 3 mg se clinicamente indicado, uma vez por noite (bula EUA; bula BR).
 - Tomar só se houver 7–8 h de sono disponíveis (bula EUA; bula BR).
 - A bula brasileira diz que a dose de manutenção na maioria dos pacientes é de 2–3 mg (bula BR).
 - As doses de 2 mg e 3 mg podem prejudicar o desempenho no dia seguinte, mesmo como prescritas; quem usa 3 mg deve ser alertado a não dirigir nem fazer atividade perigosa no dia seguinte (bula EUA).
 - **Duração:** os estudos de eficácia duraram até 6 meses (bula EUA). Nenhuma das duas bulas lidas fixa um limite de dias; se a insônia não melhorar em 7–10 dias, pode haver doença psiquiátrica ou clínica de base (bula BR; bula EUA).
-
-### Administração
-
 - Refeição pesada e rica em gordura, durante ou logo antes da dose, atrasa a absorção (Cmax cai 21% e o Tmax aumenta cerca de 1 h) e deve reduzir o efeito sobre a latência do sono (bula EUA; bula BR).
 - Não partir nem mastigar o comprimido (bula BR).
 
-### Dose esquecida e troca
+### Troca
 
 - A bula não traz orientação de dose esquecida, de troca de outro hipnótico nem de retirada gradual da eszopiclona; para a retirada de hipnóticos, ver [desmame de BZD](#tema-desmame-bzd).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil (Prysma, Eurofarma):** comprimido revestido de 1 mg (caixa com 30), 2 mg (caixa com 30) e 3 mg (caixas com 30 ou 60) (bula BR).
 - **EUA (Lunesta):** comprimidos de 1, 2 e 3 mg (bula EUA).
@@ -39,7 +37,7 @@ atualizado: 2026-12-20
 
 ## Ajustes
 
-### Idoso e debilitado
+### Idoso
 
 - **EUA:** no idoso ou debilitado, a dose total **não deve passar de 2 mg**. Em quem tem 65 anos ou mais, a exposição é 41% maior e a meia-vida chega a cerca de 9 h (bula EUA).
 - **Brasil:** a bula diz, em dois pontos, que em "pacientes até 65 anos" a dose inicial é 1 mg e **não deve ultrapassar 2 mg**, e que em "idosos com até 65 anos" ou debilitados e em quem usa inibidor potente da CYP3A4 a dose total não passa de 2 mg (bula BR). A bula também afirma que o medicamento é **contraindicado acima de 65 anos**, por falta de estudo de segurança e eficácia, e o texto é internamente inconsistente quanto à faixa etária: confirmar na bula vigente antes de prescrever ao idoso (bula BR).
@@ -53,10 +51,6 @@ atualizado: 2026-12-20
 ### Renal
 
 - Sem ajuste em qualquer grau de insuficiência renal, pois menos de 10% sai inalterado na urina (bula EUA; bula BR).
-
-### Inibidor potente da CYP3A4
-
-- Dose total **máxima de 2 mg** com inibidor potente da CYP3A4, como o cetoconazol (bula EUA; bula BR).
 
 ### Gestação
 

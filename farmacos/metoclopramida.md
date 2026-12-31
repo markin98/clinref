@@ -1,24 +1,138 @@
 ---
-tipo_ficha: emergencia
 farmaco: Metoclopramida
-classe: Antiemético antagonista D2 (procinético)
 guias_relacionados: [paciente_critico, plantao]
-via_principal: EV lenta, IM ou VO
-inicio_acao: —
-duracao_efeito: —
-antidoto_ou_reversor: distonia aguda — difenidramina
-classe_app: ED
+classe_app: SX
 subclasse: Antiemético antagonista dopaminérgico D2, procinético
-marcas: Plasil; genéricos
-uso: Náusea e vômito (quimioterapia, radioterapia, pós-operatório, enxaqueca — ver Cefaleia); gastroparesia diabética. Só uso curto, até 5 dias (EMA 2013).
-dose: Náusea e vômito, adulto — EV, IM ou VO: **10 mg (1 ampola de 2 mL ou 1 comprimido) até 3×/dia**; EV em **bolus lento de ≥ 3 min**; **no máximo 0,5 mg/kg/dia** e **5 dias** (EMA 2013). Criança > 1 ano, só como 2ª escolha (náusea tardia da quimioterapia, náusea pós-operatória): 0,1–0,15 mg/kg até 3×/dia (EMA 2013). ClCr < 40 mL/min: começar com metade da dose (bula). Distonia aguda: difenidramina 50 mg IM (bula).
-apresentacoes: Ampola de 2 mL = 10 mg (5 mg/mL) · comprimido de 10 mg · solução oral de 4 mg/mL. Na ampola, 1 mL = 5 mg.
-farmacocinetica: Meia-vida de 5–6 h; eliminação renal (acumula na insuficiência renal; a diálise remove pouco). Pouco metabolismo hepático: uso descrito na hepatopatia avançada com rim normal.
-alertas: **Discinesia tardia** (tarja preta da FDA), muitas vezes irreversível: o risco sobe com a duração e a dose total; suspender aos primeiros sinais. **Distonia aguda** (~1 em 500 com 30–40 mg/dia), nas primeiras 24–48 h, mais em criança e em < 30 anos. EV rápida: ansiedade e inquietação intensas, depois sonolência. Síndrome neuroléptica maligna; depressão com ideação suicida; parkinsonismo no idoso; retenção hídrica na cirrose e na IC. Reações cardiovasculares graves raras, sobretudo EV: cuidado no idoso, no distúrbio de condução, no distúrbio eletrolítico, na bradicardia e com fármacos que alongam o QT (EMA 2013). Solução oral concentrada: overdose em criança (a EMA retirou da Europa líquidos > 1 mg/mL). **Contraindicada:** hemorragia, obstrução mecânica ou perfuração digestiva; feocromocitoma (crise hipertensiva); epilepsia ou uso de outro fármaco com efeito extrapiramidal (bula); < 1 ano (EMA 2013).
-interacoes: Anticolinérgicos e opioides antagonizam o efeito procinético. Soma sedação com álcool, sedativos e opioides. IMAO: cautela (libera catecolaminas). Muda a absorção de outros fármacos (menos digoxina; mais paracetamol, levodopa, ciclosporina); a insulina pode precisar de ajuste de dose ou horário.
-gestacao: Sem estudo controlado na gestante; estudos animais sem dano fetal: usar só se claramente necessário (bula).
+marcas: Plasil, Aristopramida; genéricos
+uso: Náusea e vômito (quimioterapia, radioterapia, pós-operatório, enxaqueca) e gastroparesia diabética; curso curto, até 5 dias.
+alertas: **Discinesia tardia**, muitas vezes irreversível: o risco sobe com a duração e a dose total (bula EUA). **Distonia e outros extrapiramidais**, mais em criança e jovem, mesmo com uma dose (CIMA).
 status: revisado
-atualizado: 2026-12-08
+atualizado: 2026-12-30
 ---
 
-**Fontes:** fda-metoclopramida, ema-metoclopramida-2013, rename-2024
+## Dose
+
+### Náusea e vômito — adulto
+
+> [!dose] 10 mg EV lento ou IM a cada 8 h (bula BR)
+
+- **EV em ≥ 3 min**: rápida, causa ansiedade e agitação intensas, depois sonolência (bula BR). Intervalo mínimo de 6 h, mesmo se vomitar (CIMA).
+- Ter material de reanimação: a injetável pode causar bradicardia e parada (bula BR).
+- VO: 10 mg até 3×/dia (EMA 2013).
+- Inclui a náusea da enxaqueca (ver [Cefaleia](#tema-cefaleia)) e a profilaxia na radioterapia (CIMA).
+- Profilaxia no pós-operatório: 10 mg, dose única (CIMA).
+- Passar para VO assim que der (CIMA).
+- Mais sobre escolha: [Sintomas gastrointestinais](#tema-sintomas-gastrointestinais).
+
+### Gastroparesia diabética
+
+> [!dose] 10 mg EV lento, se sintomas graves (bula EUA)
+
+- Passar para VO quando melhorar; a bula americana admite até 10 dias de injetável, acima do limite europeu de 5 dias (bula EUA; EMA 2013).
+
+### Distonia aguda causada pelo fármaco
+
+> [!dose] Difenidramina 50 mg IM (bula EUA)
+
+- Suspender a metoclopramida (CIMA). Alternativas: anticolinérgico no adulto, benzodiazepínico na criança (CIMA).
+
+### Máximo diário
+
+- **30 mg ou 0,5 mg/kg por dia** (CIMA).
+- **Até 5 dias** (EMA 2013).
+
+### Pediatria
+
+> [!dose] {peso:0.1-0.15:mg:1:10} por dose, até 3×/dia (EMA 2013)
+
+- **> 1 ano e só como 2ª escolha** (náusea tardia da quimioterapia, náusea pós-operatória) (EMA 2013).
+- 0,1–0,15 mg/kg; máximo de 0,5 mg/kg/dia, intervalo mínimo de 6 h (CIMA).
+- Pós-operatório: até 48 h; quimioterapia: até 5 dias (CIMA).
+- **Contraindicada < 1 ano** (EMA 2013).
+
+### Apresentações e preparo
+
+- Ampola de 2 mL = 10 mg (5 mg/mL) · comprimido de 10 mg · solução oral de 4 mg/mL (RENAME).
+- Não misturar na mesma seringa ou aplicação (bula BR).
+- Líquidos orais concentrados já causaram superdose em criança: conferir o volume (EMA 2013).
+
+## Ajustes
+
+### Renal
+
+- ClCr < 40: **começar com metade da dose** e ajustar pela resposta (bula BR).
+- A europeia é mais restritiva: ClCr 15–60, reduzir 50%; < 15, reduzir 75% (CIMA).
+- A diálise remove pouco (bula EUA).
+
+### Hepático
+
+- Insuficiência grave: **reduzir em 50%** (CIMA).
+
+### Idoso
+
+- Menor dose eficaz; considerar redução pela função renal, hepática e fragilidade. Mais parkinsonismo e discinesia tardia (CIMA; bula EUA).
+
+### Gestação
+
+- Categoria B (bula BR).
+- Mais de 1000 exposições sem malformação nem toxicidade fetal: usar se clinicamente necessário (CIMA).
+- Evitar no fim da gestação (síndrome extrapiramidal no recém-nascido); se usar, monitorar o neonato (CIMA).
+
+### Lactação
+
+- **Contraindicada na amamentação**: passa para o leite (bula BR).
+
+## Segurança
+
+### Contraindicações
+
+- Alergia; hemorragia, obstrução mecânica ou perfuração digestiva (bula BR).
+- Feocromocitoma (crise hipertensiva) (bula BR).
+- Discinesia tardia prévia por neuroléptico ou metoclopramida (bula BR).
+- **Epilepsia** e **doença de Parkinson**; levodopa ou agonista dopaminérgico (bula BR).
+- Outro fármaco com reação extrapiramidal (bula BR).
+- Metemoglobinemia prévia pelo fármaco ou deficiência de NADH-citocromo b5 redutase (bula BR).
+- **< 1 ano** e amamentação (bula BR).
+
+### Alertas graves
+
+- **Reações cardiovasculares** (bradicardia, parada, BAV, QT e torsades), sobretudo EV: cuidado no idoso, no distúrbio de condução ou eletrolítico, na bradicardia e com fármacos que alongam o QT (CIMA).
+- **Síndrome neuroléptica maligna:** suspender (CIMA).
+- Depressão e ideação suicida (CIMA).
+- Metemoglobinemia; no deficiente de G6PD, o azul de metileno pode causar hemólise fatal (CIMA; bula EUA).
+
+### Efeitos adversos
+
+- Sonolência (muito comum), astenia, diarreia, depressão (CIMA).
+- Acatisia, parkinsonismo; distonia com crise oculógira é menos comum (CIMA).
+- Hipotensão, sobretudo EV; hiperprolactinemia no uso prolongado (CIMA).
+
+### Interações
+
+- Álcool, opioides, ansiolíticos e outros depressores: somam sedação (CIMA).
+- Anticolinérgicos e opioides antagonizam o efeito procinético (CIMA).
+- Neurolépticos: somam efeito extrapiramidal. ISRS e outros serotoninérgicos: síndrome serotoninérgica (CIMA).
+- Fluoxetina e paroxetina (CYP2D6) aumentam a exposição (CIMA).
+- Succinilcolina e mivacúrio: bloqueio mais longo (CIMA).
+- Reduz a absorção de digoxina; aumenta a de ciclosporina e paracetamol; insulina pode precisar de ajuste (CIMA; bula EUA).
+- IMAO: cautela (bula EUA).
+
+### Superdose e reversão
+
+- Sonolência, desorientação e sinais extrapiramidais; anticolinérgico ou antiparkinsoniano ajuda. A diálise não remove (bula EUA).
+
+## Sobre
+
+### Mecanismo
+
+- Antagonista D2 central e periférico; em dose alta, antagonista 5-HT3 e agonista 5-HT4; acelera o esvaziamento gástrico (CIMA).
+
+### Farmacocinética
+
+- Meia-vida de 5–6 h (até 15 h com ClCr < 10); até 39% sai inalterada na urina, o resto conjugada (CIMA).
+
+### Nomes comerciais
+
+- Plasil, Aristopramida; genéricos.
+
+**Fontes:** blau-aristopramida, cima-metoclopramida, fda-metoclopramida, ema-metoclopramida-2013, rename-2024

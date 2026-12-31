@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Olanzapina
 classe_app: AP
 subclasse: Atípico
@@ -10,20 +9,24 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Esquizofrenia; mania e manutenção do transtorno bipolar I; agitação aguda por via IM (esquizofrenia e mania); com fluoxetina, depressão bipolar I e depressão resistente.
 alertas: **Idosos com psicose da demência: mortalidade maior que a do placebo; não é aprovada para essa indicação** (bula). **IM junto de benzodiazepínico parenteral: não recomendado, por sedação excessiva e depressão cardiorrespiratória** (bula EUA).
 status: revisado
-atualizado: 2026-12-21
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Esquizofrenia (adulto, VO)
 
-- **Brasil:** dose inicial de **10 mg uma vez ao dia**, com ou sem refeição; ajustar pela evolução clínica na faixa de **5 a 20 mg por dia**; passar de 10 mg só após avaliação clínica (bula BR).
+> [!dose] 10 mg 1×/dia · faixa 5–20 mg/dia (bula)
+
+- **Brasil:** com ou sem refeição; ajustar pela evolução clínica; passar de 10 mg só após avaliação clínica (bula BR).
 - **EUA:** começar com 5 a 10 mg e chegar a **10 mg/dia em poucos dias**; ajustes a intervalos de pelo menos 1 semana, em passos de 5 mg (bula EUA).
 - Doses acima de 10 mg/dia não se mostraram mais eficazes que 10 mg; subir para 15 mg ou mais só após avaliação clínica, e **não há indicação acima de 20 mg/dia** (bula EUA).
 - Manutenção: 10 a 20 mg/dia mantiveram a resposta de pacientes estáveis por cerca de 8 semanas; reavaliar periodicamente a utilidade do uso prolongado (bula EUA).
 - Conduta: [antipsicóticos](#tema-antipsicoticos).
 
 ### Mania e transtorno bipolar I (adulto, VO)
+
+> [!dose] Monoterapia 10–15 mg/dia; com lítio ou valproato 10 mg (bula)
 
 - **Brasil, mania aguda:** **15 mg/dia** em monoterapia ou **10 mg/dia** com lítio ou valproato; faixa de 5 a 20 mg/dia; aumentos a intervalos de pelo menos 24 h (bula BR).
 - **EUA, mania ou episódio misto:** começar com 10 ou 15 mg/dia em monoterapia, ou 10 mg/dia como adjuvante de lítio ou valproato; aumentos a intervalos de pelo menos 24 h, em passos de 5 mg; a segurança acima de 20 mg/dia não foi avaliada (bula EUA).
@@ -33,8 +36,10 @@ atualizado: 2026-12-21
 
 ### Agitação aguda (IM)
 
-- **EUA:** 10 mg IM é a dose recomendada na agitação por esquizofrenia ou mania bipolar; 5 ou 7,5 mg se o quadro clínico justificar; a eficácia foi demonstrada de 2,5 a 10 mg (bula EUA).
-- **Idoso: 5 mg por injeção.** Debilitado, predisposto a hipotensão ou mais sensível ao fármaco: **2,5 mg** (bula EUA).
+> [!dose] 10 mg IM; idoso 5 mg (bula EUA)
+
+- **EUA:** na agitação por esquizofrenia ou mania bipolar, 5 ou 7,5 mg se o quadro clínico justificar; a eficácia foi demonstrada de 2,5 a 10 mg (bula EUA).
+- Debilitado, predisposto a hipotensão ou mais sensível ao fármaco: **2,5 mg** (bula EUA).
 - Se a agitação persistir, doses seguintes de até 10 mg. Não foram avaliados mais de 30 mg por dia, nem injeções de 10 mg com menos de 2 h após a primeira e menos de 4 h após a segunda (bula EUA).
 - Antes de cada nova dose, **avaliar hipotensão ortostática**; com queda postural clinicamente significativa da pressão sistólica, não dar outra dose (bula EUA).
 - Passar para a via oral, 5 a 20 mg/dia, assim que clinicamente adequado (bula EUA).
@@ -44,7 +49,9 @@ atualizado: 2026-12-21
 
 ### Com fluoxetina (EUA)
 
-- **Depressão bipolar I (adulto):** à noite, começar com olanzapina 5 mg e fluoxetina 20 mg; faixa de olanzapina 5 a 12,5 mg e fluoxetina 20 a 50 mg (bula EUA).
+> [!dose] Olanzapina 5 mg + fluoxetina 20 mg à noite (bula EUA)
+
+- **Depressão bipolar I (adulto):** faixa de olanzapina 5 a 12,5 mg e fluoxetina 20 a 50 mg (bula EUA).
 - **Depressão resistente (adulto, sem resposta a dois antidepressivos em dose e tempo adequados):** mesmo início; faixa de olanzapina 5 a 20 mg e fluoxetina 20 a 50 mg (bula EUA).
 - Não foi avaliada a segurança acima de 18 mg de olanzapina com 75 mg de fluoxetina (bula EUA).
 - Predisposição a hipotensão, insuficiência hepática ou fatores que lentificam o metabolismo (sexo feminino, idade avançada, não fumante): olanzapina 2,5 a 5 mg com fluoxetina 20 mg (bula EUA).
@@ -54,11 +61,15 @@ atualizado: 2026-12-21
 
 ### Pediatria
 
-- **EUA, 13 a 17 anos (esquizofrenia ou mania):** começar com 2,5 ou 5 mg, alvo de 10 mg/dia; ajustes de 2,5 ou 5 mg; eficácia em faixa de 2,5 a 20 mg/dia (bula EUA).
+> [!dose] 13–17 anos: início 2,5–5 mg; alvo 10 mg/dia (bula EUA)
+
+- **EUA, 13 a 17 anos (esquizofrenia ou mania):** ajustes de 2,5 ou 5 mg; eficácia em faixa de 2,5 a 20 mg/dia (bula EUA).
 - Adolescentes ganham mais peso e têm mais sedação e aumento de colesterol, triglicerídeos, LDL, prolactina e transaminases que adultos; a bula sugere considerar outros fármacos antes (bula EUA).
 - **Brasil:** indicada para adultos; o uso em monoterapia não foi estudado abaixo de 13 anos (bula BR). Nos EUA, segurança e eficácia abaixo de 13 anos não foram estabelecidas (bula EUA).
 
 ### Injetável de ação prolongada (EUA, Zyprexa Relprevv)
+
+> [!dose] 150–405 mg IM a cada 2–4 semanas, pela dose oral (bula EUA)
 
 - Injeção **IM glútea profunda a cada 2 a 4 semanas**, só por profissional; estabelecer a tolerância à olanzapina oral antes (bula EUA, Relprevv).
 - Alvo de 10 mg/dia oral: 210 mg a cada 2 semanas ou 405 mg a cada 4 semanas nas primeiras 8 semanas; depois 150 mg a cada 2 semanas ou 300 mg a cada 4 semanas (bula EUA, Relprevv).
@@ -112,13 +123,6 @@ atualizado: 2026-12-21
 - Início de 5 mg também em debilitado, predisposto à hipotensão, ou com fatores que lentificam o metabolismo, como mulher de 65 anos ou mais que não fuma (bula EUA).
 - A meia-vida é cerca de 1,5 vez maior no idoso que no não idoso (bula EUA); a bula brasileira traz 51,8 h no idoso contra 33,8 h no não idoso (bula BR).
 - Em idosos com esquizofrenia, não houve diferença de tolerabilidade (bula EUA; bula BR). **Na psicose da demência há mais morte e mais evento cerebrovascular que com placebo** (ver Alertas graves).
-
-### Fumo e sexo
-
-- O **tabagismo** eleva a depuração em cerca de 40% (bula EUA); a bula brasileira diz que o impacto isolado é pequeno diante da variabilidade entre indivíduos (bula BR).
-- A depuração é cerca de 30% menor nas mulheres; não se recomenda ajuste só pelo sexo (bula EUA).
-- Combinados, idade, fumo e sexo podem diferir bastante: o homem jovem fumante pode ter depuração até 3 vezes maior que a da mulher idosa não fumante (bula EUA).
-- Parar de fumar pode elevar o nível; ver Aprofundar.
 
 ### Gestação
 
@@ -182,9 +186,6 @@ atualizado: 2026-12-21
 - **Fígado:** ALT de 3 vezes o limite superior ou mais em 5% contra 1% do placebo; 5 vezes ou mais em 2% contra 0,3%; em geral assintomático e transitório, sem caso de Hy (bula EUA). Nos adolescentes, ALT de 3 vezes ou mais em 12% contra 2% (bula EUA).
 - **Idosos com demência:** quedas, sonolência, edema periférico, marcha anormal, incontinência urinária, pneumonia e alucinações visuais; suspensão por efeito adverso em 13% contra 7% (bula EUA). A bula brasileira lista marcha anormal e queda como muito comuns (bula BR).
 - **Psicose da doença de Parkinson (agonista dopaminérgico):** piora dos sintomas parkinsonianos e alucinações, muito comuns na bula brasileira (bula BR).
-
-### Metabólico e peso
-
 - **Peso, adulto (13 estudos):** média de +2,6 kg contra −0,3 kg com placebo (mediana de 6 semanas); 22,2% ganharam 7% ou mais do peso basal contra 3%; 4,2% ganharam 15% ou mais contra 0,3% (bula EUA).
 - **Longo prazo (48 semanas ou mais):** média de +5,6 kg; 64% ganharam 7% ou mais, 32% 15% ou mais e 12% 25% ou mais do peso basal (bula EUA). A bula brasileira diz que o ganho de 25% ou mais foi muito comum (mais de 10%) no longo prazo (bula BR).
 - **Ganho em todas as faixas de IMC basal** (bula EUA; bula BR). Em 12 meses, 14,9% de 1.345 pacientes tinham ganhado mais de 10 a 15 kg, e 8,6%, mais de 15 a 20 kg (bula EUA).
@@ -198,12 +199,16 @@ atualizado: 2026-12-21
 
 ### Interações
 
+- O **tabagismo** eleva a depuração em cerca de 40% (bula EUA); a bula brasileira diz que o impacto isolado é pequeno diante da variabilidade entre indivíduos (bula BR).
+- A depuração é cerca de 30% menor nas mulheres; não se recomenda ajuste só pelo sexo (bula EUA).
+- Combinados, idade, fumo e sexo podem diferir bastante: o homem jovem fumante pode ter depuração até 3 vezes maior que a da mulher idosa não fumante (bula EUA).
+- Parar de fumar pode elevar o nível; ver Aprofundar.
 - **Fluvoxamina (inibidor da CYP1A2):** a Cmax subiu 54% em mulheres não fumantes e 77% em homens fumantes, e a AUC subiu 52% e 108%; **considerar doses menores de olanzapina** (bula EUA; bula BR).
 - **Carbamazepina:** cerca de 50% mais depuração com 200 mg duas vezes ao dia, pela indução da CYP1A2, e mais ainda com doses maiores (bula EUA).
 - **Omeprazol e rifampicina:** podem aumentar a depuração (bula EUA).
 - **Fluoxetina (60 mg):** aumento de 16% na Cmax e queda de 16% na depuração; ajuste de dose não é rotina (bula EUA; bula BR).
 - **Carvão ativado:** reduz a Cmax e a AUC em cerca de 60% (bula EUA); a bula brasileira diz 50 a 60% (bula BR).
-- **Tabagismo:** induz a CYP1A2 e aumenta a depuração; ver Ajustes e Aprofundar (bula EUA; bula BR).
+- **Tabagismo:** induz a CYP1A2 e aumenta a depuração; ver o início desta seção e Aprofundar (bula EUA; bula BR).
 - **Benzodiazepínico:** o diazepam somou-se à hipotensão ortostática; o lorazepam IM (2 mg, 1 h após 5 mg de olanzapina IM) somou-se à sonolência, sem alterar a farmacocinética (bula EUA).
 - **Álcool:** soma-se à hipotensão ortostática e à sedação (bula EUA; bula BR). Outros depressores do SNC: cautela (bula EUA).
 - **Anti-hipertensivos:** a olanzapina pode potencializar o efeito (bula EUA).
@@ -253,7 +258,7 @@ atualizado: 2026-12-21
 - **Distribuição:** volume de cerca de 1.000 L; 93% ligada a proteínas, sobretudo albumina e α1-glicoproteína ácida (bula EUA).
 - **Metabolismo e eliminação:** extenso; 7% da dose sai inalterada na urina, cerca de 57% na urina e 30% nas fezes. Os principais metabólitos circulantes (10-N-glicuronídeo e 4′-N-desmetil) não têm atividade farmacológica nas concentrações observadas (bula EUA).
 - Vias: glicuronidação direta e oxidação por CYP; a **CYP1A2** é a principal, com a CYP2D6 e o sistema FMO em menor papel; o estado da CYP2D6 não altera o metabolismo (bula EUA; bula BR).
-- **Idade, sexo e fumo:** ver Ajustes. Adolescentes tiveram exposição média maior que adultos, por serem em geral não fumantes e de menor peso (bula EUA).
+- **Idade, sexo e fumo:** ver Segurança, Interações. Adolescentes tiveram exposição média maior que adultos, por serem em geral não fumantes e de menor peso (bula EUA).
 - Nenhuma diferença farmacocinética entre caucasianos, japoneses e chineses (bula EUA; bula BR).
 
 ### Nomes comerciais

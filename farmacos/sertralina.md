@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Sertralina
 classe_app: AD
 subclasse: ISRS
@@ -15,27 +14,31 @@ atualizado: 2026-12-11
 
 ### Depressão maior
 
-- Adulto: **50 mg 1×/dia**; faixa 50–200 mg/dia (bula).
+> [!dose] Início 50 mg 1×/dia · máx. 200 mg/dia (bula)
+
 - Sem resposta: subir 25–50 mg por vez, com pelo menos 1 semana entre mudanças (meia-vida de 24 h), até 200 mg/dia (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
 ### TOC
 
-- Adulto: 50 mg/dia; faixa 50–200 mg/dia (bula).
+> [!dose] Adulto: início 50 mg/dia · máx. 200 mg/dia (bula)
+
 - 6–12 anos: começar com 25 mg; 13–17 anos: com 50 mg; faixa 50–200 mg/dia (bula).
 
 ### Pânico, TEPT e ansiedade social
 
-- Adulto: **começar com 25 mg/dia**; faixa 50–200 mg/dia (bula).
+> [!dose] Início 25 mg/dia · faixa 50–200 mg/dia (bula)
 
 ### Transtorno disfórico pré-menstrual
 
-- 50 mg/dia, todo dia ou só na fase lútea: dos 14 dias antes da menstruação prevista até o início dela (bula).
+> [!dose] 50 mg/dia, contínuo ou só na fase lútea (bula)
+
+- Fase lútea: dos 14 dias antes da menstruação prevista até o início dela (bula).
 - Todo dia, sem resposta: subir 50 mg por ciclo, até 150 mg/dia (bula).
 - Fase lútea, sem resposta: até 100 mg/dia no ciclo seguinte, com 50 mg nos 3 primeiros dias e 100 mg depois (bula).
 
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a sertralina, e entre parar a sertralina e começar um IMAO (bula).
 
@@ -117,11 +120,11 @@ atualizado: 2026-12-11
 - Outros fármacos que alongam o QT: evitar a associação (bula).
 - Sem ajuste com lítio, diazepam, digoxina, atenolol, cimetidina e substratos do CYP3A4 (bula).
 
-### Exames
+### Monitorização
 
 - Falso-positivo para benzodiazepínico no teste rápido de urina, até alguns dias depois de parar; a cromatografia separa (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Convulsão e alteração de consciência, que podem atrasar; QRS e QTc largos, também tardios; hipertensão é o mais comum (bula).
 - Síndrome serotoninérgica, mais provável com outros serotoninérgicos (bula).

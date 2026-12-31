@@ -58,11 +58,8 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     ok(renal.length > 0 && renal.every(t => t.startsWith('70 mg')), 'e na aba Ajustes, que estava escondida', renal);
     await page.fill('#pi', ''); await page.waitForTimeout(500);
 
-    // ficha no formato antigo continua igual, agora com "Usado nas condutas"
     await page.goto(BASE + '/app/#farmaco-deslanosideo'); await page.waitForTimeout(400);
-    ok(await page.$('[role=tab]') === null, 'ficha antiga não tem abas');
-    ok(await page.isVisible('h2 >> text=Dose'), 'ficha antiga mostra a dose');
-    ok(await page.isVisible('a.row[href="#tema-apresentacoes-ampolas"]'), 'ficha antiga lista as condutas que a citam');
+    ok(await page.isVisible('a.row[href="#tema-apresentacoes-ampolas"]'), 'ficha lista as condutas que a citam');
 
     await page.goto(BASE + '/app/#tema-tromboembolismo-venoso'); await page.waitForTimeout(400);
     ok(await page.isVisible('.divisa >> text=Abordagem completa'), 'conduta mostra o separador "Abordagem completa"');

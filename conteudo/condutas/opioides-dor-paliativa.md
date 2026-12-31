@@ -2,59 +2,83 @@
 titulo: Opioides na dor — início, resgate e rotação
 area: pal
 ordem: 19
-tags: cuidados paliativos dor oncológica morfina codeína tramadol oxicodona fentanil resgate dor irruptiva equianalgesia rotação de opioide infusão contínua naloxona constipação
-fontes: guia-plantao, ancp-paliativos
-status: migrado
-atualizado: 2026-12-08
+tags: cuidados paliativos dor oncológica morfina codeína tramadol oxicodona fentanil resgate dor irruptiva equianalgesia rotação de opioide naloxona constipação
+fontes: ms-cp-2023, anvisa-codein
+status: revisado
+atualizado: 2026-12-30
 ---
 
-Use ao iniciar, titular ou trocar opioide para dor em cuidados paliativos. Abstinência e tratamento de transtorno por uso estão em [Opioides: abstinência e manutenção](#tema-opioides).
+Use ao iniciar, titular ou trocar opioide para dor em cuidados paliativos. Abstinência e transtorno por uso: [Opioides: abstinência e manutenção](#tema-opioides).
 
-## Início — paciente virgem de opioide
+## Conduta
 
-| Via | Dose inicial | Intervalo |
-|---|---|---|
-| Morfina VO (solução 10 mg/mL ou comprimido) | 5 mg (idoso/frágil: 2,5 mg) | 4/4 h fixo + resgate |
-| Morfina SC | 2,5 mg | 4/4 h fixo + resgate |
-| [Morfina](#farmaco-morfina) EV | 1–2 mg lento, titular a cada 10–15 min até analgesia | 4/4 h ou infusão contínua |
-| Codeína (dor leve a moderada) | 30 mg VO | 4/4 h (máx 360 mg/dia) |
-| Tramadol (dor moderada) | 50 mg VO/EV | 6/6 h (máx 400 mg/dia) |
+### 1. Iniciar
 
-## Resgate e infusão contínua
+> [!resumo] via oral · de horário · com resgate · laxante junto
 
-- **Resgate = 1/6 da dose diária total** do opioide, na mesma via, disponível a cada 1 h se necessário. Exemplo: morfina 30 mg/dia VO → resgate de 5 mg VO.
-- **Usou ≥ 3 resgates/dia:** aumentar a dose fixa em 30–50% (ou somar o total de resgates à dose diária e redistribuir).
-- **Infusão contínua:** morfina 10 mg/mL, 10 ampolas (100 mg) + SF 0,9% 90 mL = **1 mg/mL**; iniciar 1–2 mL/h EV/SC em BIC e titular.
-- **Conversão VO → infusão:** dose diária VO ÷ 3 = dose diária parenteral; dividir por 24 h.
+- Preferir a via oral; depois transdérmica, hipodermóclise, EV e SC. IM por último.
+- Prescrever **de horário**, com dose de resgate. Somar analgésico não opioide e adjuvante quando couber.
 
-## Rotação e equianalgesia
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Codeína | 15–30 mg VO a cada 4 h (máx. 360 mg/dia) | Dor leve a moderada (opioide fraco) | Constipa; não usar EV. Pró-fármaco: sem efeito no metabolizador lento. |
+| [Tramadol](#farmaco-tramadol) | 50 mg VO ou EV a cada 6 h (máx. 400 mg/dia) | Opioide fraco; dor neuropática | Convulsão e serotonina. |
+| [Morfina](#farmaco-morfina) simples | 5 mg VO a cada 4 h; sem dose teto | Dor moderada a intensa | Idoso, rim ou fígado alterados: dose menor ou a cada 6 h. |
 
-| Opioide | Equivalente a 10 mg de morfina VO |
+### 2. Resgate e ajuste
+
+> [!resumo] resgate 1/10 a 1/6 do dia · 3 ou mais por dia: subir a base
+
+| Situação | O que fazer |
 |---|---|
-| Morfina VO | 10 mg (referência) |
-| Morfina SC/EV | 3,3 mg (relação VO:parenteral ≈ 3:1) |
-| Codeína VO | ~100 mg (relação 10:1) |
-| Tramadol VO | ~50–100 mg (relação 5–10:1) |
-| Oxicodona VO | ~5–7 mg (relação ~1,5:1) |
-| [Metadona](#farmaco-metadona) VO | Relação variável e dose-dependente — **não usar regra fixa**; rotação exige experiência/especialista |
-| Fentanil transdérmico | Adesivo 25 mcg/h ≈ 60–90 mg de morfina VO/dia |
+| Em opioide fraco | Resgate com o próprio opioide. |
+| Em opioide forte | Resgate com morfina simples: **1/10 a 1/6 da dose diária**. |
+| 3 ou mais resgates no dia | Ajustar a dose de horário. |
+| Passar morfina de VO para EV | Dose EV = 1/3 da VO. |
 
-- **Ao rotacionar:** calcular a dose equianalgésica e **reduzir 25–50%** (tolerância cruzada incompleta), depois titular pela resposta. Se a rotação for por dor não controlada, pode-se reduzir menos.
-- **Adesivo de fentanil não serve para dor instável ou aguda:** início lento (12–24 h para efeito pleno e igual tempo para dissipar). Usar só com dor já estabilizada e dose conhecida.
+### 3. Rotação
 
-## Efeitos adversos
+> [!resumo] converter para morfina VO · reduzir 25–50%
 
-| Efeito | Conduta |
+Calcular a dose em morfina oral, converter e **reduzir 25–50%**; depois titular.
+
+| Opioide | Relação com a morfina VO |
 |---|---|
-| Constipação | **Profilaxia obrigatória desde a 1ª dose** (não desenvolve tolerância): bisacodil 5–10 mg à noite, ou lactulose 15–30 mL 12/12 h, ou polietilenoglicol 1 sachê/dia; associar sene se necessário |
-| Náusea/vômito | Geralmente transitória (3–5 dias): [metoclopramida](#farmaco-metoclopramida) 10 mg 8/8 h, ou [haloperidol](#farmaco-haloperidol) 1–2 mg/dia |
-| Sonolência excessiva | Comum nos primeiros dias; se persistir, reduzir a dose em 25% ou rotacionar o opioide |
-| Prurido | Anti-histamínico; se refratário, considerar rotação do opioide |
-| Delirium/mioclonia (neurotoxicidade) | Hidratar, reduzir dose, rotacionar o opioide; avaliar função renal (acúmulo de metabólitos da morfina) |
-| Depressão respiratória | Rara se a titulação for adequada. FR < 8 + rebaixamento: **[naloxona](#farmaco-naloxona) diluída** — 1 ampola (0,4 mg) em 9 mL SF, fazer 1 mL (0,04 mg) a cada 1–2 min até reverter |
+| Morfina EV | 3 vezes mais potente. |
+| Codeína VO | 1/10. |
+| Tramadol VO | 1/10 a 1/6. |
+| Oxicodona VO | Cerca de 2 vezes mais potente (só comprimido de liberação prolongada, não triturar). |
+| [Metadona](#farmaco-metadona) | **Não linear**: usar nomograma, com quem tem experiência. |
 
-> [!aviso] **Naloxona em dose plena no paciente paliativo precipita crise de dor e abstinência** — sempre diluir e titular. Sonolência isolada, sem bradipneia, **não** é indicação de naloxona.
+#### Fentanil transdérmico
+
+| Morfina VO (mg/dia) | Adesivo (mcg/h) |
+|---|---|
+| 25–30 | 12 |
+| 50 | 25 |
+| 100 | 50 |
+| 150 | 75 |
+| 200 | 100 |
+| 300 | 150 |
+
+- Troca a cada 72 h; efeito pleno só após cerca de 24 h (manter outro opioide no início).
+- **Não serve para dor aguda ou instável**: titular antes com morfina. Febre aumenta a absorção.
+
+### 4. Efeitos adversos e intoxicação
+
+> [!resumo] laxante sempre · FR < 10: suspender dose e naloxona diluída
+
+| Situação | O que fazer |
+|---|---|
+| Constipação (não cria tolerância) | Laxante de horário: [bisacodil](#farmaco-bisacodil) 5–15 mg/dia ou sene; se refratária, somar [lactulose](#farmaco-lactulose) ou [macrogol](#farmaco-macrogol). |
+| Náusea | Haloperidol ou metoclopramida ([doses](#tema-sintomas-paliativos)); costuma passar em 3–7 dias. |
+| Mioclonia (neurotoxicidade) | Hidratar, reduzir 25–30% ou rotacionar. |
+| Hiperalgesia | Trocar o opioide. |
+| Miose, sedação, FR < 10 | Não dar a próxima dose, O₂ e hidratação; reintroduzir com dose diária menor. |
+| Depressão respiratória grave | [Naloxona](#farmaco-naloxona) 0,04 mg EV, repetir a cada 1–3 min até FR > 10. |
+
+> [!aviso] **Naloxona diluída e titulada**: a meta é ventilar, não acordar. Dose cheia traz de volta a dor e pode precipitar abstinência. Diluição: 1 ampola (0,4 mg) em 9 mL de SF = 0,04 mg/mL.
 
 ## Em outras condutas
 
-[Analgésicos e AINEs](#tema-analgesicos-aine) | [Sintomas no paciente em cuidados paliativos](#tema-sintomas-paliativos) | [Sedação paliativa e últimos dias de vida](#tema-sedacao-paliativa-fim-de-vida) | [Intoxicação por opioide](#tema-toxindromes-antidotos)
+[Analgésicos e AINEs](#tema-analgesicos-aine) · [Sintomas em cuidados paliativos](#tema-sintomas-paliativos) · [Sedação paliativa](#tema-sedacao-paliativa-fim-de-vida) · [Intoxicação por opioide](#tema-toxindromes-antidotos)

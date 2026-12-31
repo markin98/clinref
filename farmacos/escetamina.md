@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Escetamina (spray nasal)
 classe_app: AD
 subclasse: Antagonista NMDA
@@ -8,14 +7,15 @@ receituario: B1 (azul)
 uso: Depressão resistente em adultos, sozinha ou com antidepressivo oral; sintomas depressivos com ideação ou comportamento suicida agudo, com antidepressivo oral.
 alertas: **Só sob supervisão, com observação de pelo menos 2 h e oximetria** a cada sessão: sedação, dissociação e depressão respiratória (bula). **Contraindicada em aneurisma, malformação arteriovenosa e hemorragia intracerebral prévia:** a PA sobe em toda dose, com pico em cerca de 40 min (bula).
 status: revisado
-atualizado: 2026-12-12
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão resistente
 
-- Indução, semanas 1–4: **56 ou 84 mg 2×/semana** (bula).
+> [!dose] Indução: 56 ou 84 mg 2×/semana por 4 semanas (bula)
+
 - Semanas 5–8: 56 ou 84 mg 1×/semana (bula).
 - Da 9ª semana em diante: 56 ou 84 mg a cada 2 semanas ou 1×/semana, na menor frequência que mantenha a resposta (bula).
 - Ajustar pela eficácia e pela tolerância; avaliar o benefício ao fim da indução (bula).
@@ -23,20 +23,13 @@ atualizado: 2026-12-12
 
 ### Depressão com ideação ou comportamento suicida agudo
 
-- **84 mg 2×/semana por 4 semanas**, com antidepressivo oral; pode cair para 56 mg pela tolerância (bula).
+> [!dose] 84 mg 2×/semana por 4 semanas, com antidepressivo oral (bula)
+
+- Pode cair para 56 mg pela tolerância (bula).
 - Avaliar o benefício com 4 semanas; o uso por mais tempo não foi estudado (bula).
 - Não se demonstrou que previna suicídio nem que reduza a ideação suicida; não dispensa internação (bula).
 
-### Como aplicar
-
-- Cada dispositivo libera 28 mg em 2 jatos, um em cada narina; 56 mg = 2 dispositivos, 84 mg = 3, com 5 min de pausa entre eles (bula).
-- Não fazer o teste de jato antes do uso, para não perder dose (bula).
-- Sem comer nas 2 h antes e sem beber nos 30 min antes, por causa da náusea e do vômito (bula).
-- Corticoide ou descongestionante nasal: pelo menos 1 h antes (bula).
-- PA antes da dose; se acima de 140/90 mmHg, pesar o risco; medir de novo com cerca de 40 min e depois até baixar (bula).
-- Não dirigir nem operar máquinas até o dia seguinte, depois de uma noite de sono; precisa de alguém para levar para casa (bula).
-
-### Sessão perdida
+### Dose esquecida
 
 - Sem piora da depressão: manter o esquema (bula).
 - Com piora durante a manutenção: considerar voltar à frequência anterior, como de semanal para 2×/semana (bula).
@@ -45,23 +38,28 @@ atualizado: 2026-12-12
 
 - Spray nasal com 28 mg por dispositivo (bula americana).
 - As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Cada dispositivo libera 28 mg em 2 jatos, um em cada narina; 56 mg = 2 dispositivos, 84 mg = 3, com 5 min de pausa entre eles (bula).
+- Não fazer o teste de jato antes do uso, para não perder dose (bula).
+- Sem comer nas 2 h antes e sem beber nos 30 min antes, por causa da náusea e do vômito (bula).
+- Corticoide ou descongestionante nasal: pelo menos 1 h antes (bula).
+- Não dirigir nem operar máquinas até o dia seguinte, depois de uma noite de sono; precisa de alguém para levar para casa (bula).
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- A partir dos 65 anos, a exposição é maior; sem diferença geral de segurança (bula).
-- No estudo com 65 anos ou mais (início com 28 mg), não houve diferença significativa contra placebo em 4 semanas (bula).
-- Nesse estudo, a PA sistólica subiu 40 mmHg ou mais em 17% (bula).
+- Sem experiência em diálise (bula).
 
 ### Hepático
 
 - Moderado (Child-Pugh B): exposição e meia-vida maiores; pode ser preciso observar por mais tempo (bula).
 - Grave (Child-Pugh C): não estudada; não recomendada (bula).
 
-### Renal
+### Idoso
 
-- Sem experiência em diálise (bula).
+- A partir dos 65 anos, a exposição é maior; sem diferença geral de segurança (bula).
+- No estudo com 65 anos ou mais (início com 28 mg), não houve diferença significativa contra placebo em 4 semanas (bula).
+- Nesse estudo, a PA sistólica subiu 40 mmHg ou mais em 17% (bula).
 
 ### Gestação
 
@@ -109,10 +107,11 @@ atualizado: 2026-12-12
 
 ### Monitorização
 
-- Em cada sessão: PA antes, com cerca de 40 min e até baixar; respiração e oximetria por pelo menos 2 h (bula).
+- Em cada sessão: PA antes da dose; se acima de 140/90 mmHg, pesar o risco; medir de novo com cerca de 40 min e depois até baixar (bula).
+- Respiração e oximetria por pelo menos 2 h (bula).
 - Liberar só quando estiver clinicamente estável (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Sem antídoto; considerar outras drogas envolvidas (bula).
 - Manejo geral: [toxíndromes e antídotos](#tema-toxindromes-antidotos).

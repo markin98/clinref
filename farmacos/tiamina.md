@@ -1,24 +1,94 @@
 ---
-tipo_ficha: emergencia
 farmaco: Tiamina (vitamina B1)
 classe: Vitamina
 guias_relacionados: [paciente_critico, plantao, psiquiatria]
-via_principal: EV ou IM
-inicio_acao: —
-duracao_efeito: —
-antidoto_ou_reversor: —
-classe_app: NA
+classe_app: ED
 subclasse: Vitamina B1
 marcas: Benerva; genéricos
 uso: Encefalopatia de Wernicke suspeita ou confirmada; prevenção no etilista, desnutrido ou com vômito prolongado; antes da glicose em quem tem risco de deficiência; beribéri.
-dose: **Antes de qualquer glicose ou carboidrato.** Wernicke: 500 mg EV de 8/8 h (em 30 min) por 2 dias → 250 mg/dia EV ou IM por 5 dias (MSD); diretriz australiana ≥ 500 mg/dia por 3–5 dias; EFNS 200 mg 3x/dia — doses de consenso, sem ensaio clínico. Profilaxia no etilista desnutrido: 300 mg/dia EV ou IM por 3–5 dias, depois VO. Hipoglicemia com risco de deficiência: 100 mg EV antes de 50 mL de SG 50% (AES 2016). Bula: 100 mg EV e depois 50–100 mg IM por dia.
-apresentacoes: Ampola de 1 mL = 100 mg (100 mg/mL) · comprimido de 300 mg. EV lenta. Proteger da luz.
-farmacocinetica: Absorção IM rápida e completa. O excesso sai na urina.
-alertas: Segurança geral muito boa (EFNS). IM não no paciente com coagulopatia. Anafilaxia é rara, mais após doses repetidas, com mortes relatadas: ter adrenalina à mão; se houver suspeita de alergia, a bula sugere testar 1/100 da dose intradérmica e observar 30 min.
-interacoes: —
-gestacao: Sem risco fetal conhecido; não negar no Wernicke nem na hiperêmese grave.
+alertas: **Dar antes de qualquer glicose ou carboidrato** em quem tem risco de deficiência (EFNS; MSD).
 status: revisado
-atualizado: 2026-12-08
+atualizado: 2026-12-30
 ---
 
-**Fontes:** fda-tiamina, msd-wernicke, aus-alcool-2021, efns-wernicke, sa-neml-tiamina, aes-estado-de-mal, rename-2024
+## Dose
+
+### Encefalopatia de Wernicke
+
+> [!dose] 500 mg EV 8/8 h por 2 dias → 250 mg/dia por 5 dias (MSD)
+
+- Cada dose em 30 min; os 250 mg, EV ou IM (MSD).
+- Diretriz australiana: ≥ 500 mg/dia por 3–5 dias. EFNS: 200 mg 3x/dia. São doses de consenso, sem ensaio clínico.
+- Bulas, com dose bem menor: 100 mg EV e depois 50–100 mg IM por dia (bula BR, do paciente; bula EUA).
+- Outra bula brasileira: 100–200 mg EV ou IM, em pelo menos 10 min (bula BR, do paciente).
+- Corrigir o magnésio. Conduta: [Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas).
+
+### Profilaxia no etilista desnutrido
+
+> [!dose] 300 mg/dia EV ou IM por 3–5 dias, depois VO (Austrália)
+
+- Etilista bem nutrido (via oral): [Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas).
+- Ver também [Abstinência de álcool](#tema-abstinencia-alcool).
+
+### Antes da glicose na hipoglicemia
+
+> [!dose] 100 mg EV, depois 50 mL de SG 50% (AES 2016)
+
+### Beribéri
+
+> [!dose] 10–20 mg IM 3x/dia por até 2 semanas (bula EUA)
+
+- Beribéri úmido com insuficiência cardíaca: emergência, EV lento (bula EUA).
+- Bula brasileira: carência ou beribéri, 50 mg IM por dia até a dieta voltar ao normal; hipovitaminose grave, 100 a 200 mg/dia (bula BR, do paciente).
+
+### Diluição e acesso
+
+- Ampola de 1 mL = **100 mg**; EV lenta ou IM (bula BR, do paciente). Na dose alta, diluir em SF 0,9% e correr em 30 min (Austrália).
+- Proteger da luz; destruída em meio neutro ou alcalino (bula EUA).
+- **IM não no paciente com coagulopatia** (Austrália).
+
+### Velocidade máxima
+
+- Sempre EV lenta (bula EUA); dose alta em 30 min (MSD).
+
+## Ajustes
+
+### Gestação
+
+- Sem aumento de risco fetal nos estudos; não negar no Wernicke nem no vômito grave (bula EUA).
+
+### Lactação
+
+- Não se sabe se passa ao leite; cautela (bula EUA).
+
+## Segurança
+
+### Contraindicações
+
+- Alergia à tiamina ou a componentes (bula EUA).
+- Também na bula brasileira: hipersensibilidade (bula BR, do paciente).
+
+### Alertas graves
+
+- **Anafilaxia**, rara, mais após doses repetidas, com mortes relatadas: ter adrenalina à mão (bula EUA).
+- Suspeita de alergia: 1/100 da dose intradérmica e observar 30 min (bula EUA).
+
+### Efeitos adversos
+
+- Calor, prurido, urticária, náusea; dor e endurecimento no local da IM (bula EUA).
+
+### Superdose e reversão
+
+- Doses únicas de 100–500 mg sem efeito tóxico; o excesso sai na urina (bula EUA).
+
+## Sobre
+
+### Mecanismo
+
+- Vira pirofosfato de tiamina, coenzima do metabolismo dos carboidratos (bula EUA).
+
+### Farmacocinética
+
+- Absorção IM rápida e completa; excesso eliminado na urina (bula EUA).
+
+**Fontes:** fda-tiamina, msd-wernicke, aus-alcool-2021, efns-wernicke, sa-neml-tiamina, aes-estado-de-mal, rename-2024, hipolabor-hipovit, casula-acesyl

@@ -1,17 +1,125 @@
 ---
-tipo_ficha: cronico
 farmaco: Gabapentina
 classe_app: DQ
 subclasse: Gabapentinoide
-marcas: Neurontin, Gamibetal
-uso: Álcool (abstinência leve e manutenção), dor neuropática.
-dose: 300 mg → 900–1800 mg/dia (3×/dia) · ajustar pela função renal
-apresentacoes: Cáps 300, 400 mg · comp 600 mg
-farmacocinetica: t½ 5–7 h · renal inalterada
-alertas: Mau uso e depressão respiratória com opioides; sedação, tontura.
-interacoes: Opioides, BZD, álcool
-gestacao: Dados limitados.
-desmame: Reduzir em ≥ 1 sem (risco de convulsão)
+marcas: Neurontin, Gamibetal, Gabaneurin
+uso: Álcool (abstinência e manutenção, fora de bula), dor neuropática e epilepsia focal.
+alertas: **Depressão respiratória** com opioides ou outros depressores e em pneumopata. Parar de repente pode dar **convulsão**.
+sus: RENAME
+receituario: controle especial (C1)
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-30
 ---
+
+## Dose
+
+### Abstinência de álcool
+
+> [!dose] 1.200 mg/dia 1–3 dias → 300–600 mg/dia até o dia 4–7 (ASAM)
+
+- Fora de bula. Opção isolada na abstinência leve (CIWA-Ar < 10); na moderada, alternativa ao benzodiazepínico, que é a 1ª linha (ASAM 2020).
+- Doses extras se necessário (ASAM 2020).
+- Conduta: [abstinência alcoólica](#tema-abstinencia-alcool).
+
+### Manutenção no uso de álcool
+
+> [!dose] 900–1.800 mg/dia, em 3 tomadas (ensaio de 12 semanas)
+
+- Fora de bula. Melhorou abstinência, beber pesado, sono e fissura; 1.800 mg teve mais efeito (Mason 2014).
+- Conduta: [prevenção de recaída](#tema-alcool-recaida).
+
+### Dor neuropática (adulto)
+
+> [!dose] 900 mg/dia em 3 tomadas; máx. 3.600 mg/dia (bula Neurontin)
+
+- Titulação: 300 mg no D1, 2×/dia no D2, 3×/dia no D3; subir conforme a resposta (bula Neurontin).
+
+### Epilepsia focal (≥ 12 anos)
+
+> [!dose] 900–3.600 mg/dia em 3 tomadas (bula Neurontin)
+
+- Intervalo máximo de 12 h entre doses (bula Neurontin).
+
+### Dose esquecida
+
+- Tomar ao lembrar; perto da próxima, pular; não dobrar (bula Neurontin).
+
+### Suspensão
+
+- Reduzir ou trocar gradualmente, em **pelo menos 1 semana** (bula Neurontin).
+- Abstinência costuma começar em 48 h: convulsão, insônia, ansiedade, náusea, sudorese, agitação (bula EUA).
+
+### Apresentações
+
+- Cápsulas de 300 e 400 mg e comprimido de 600 mg (bula Neurontin); cápsula inteira, sem abrir nem mastigar (bula Neurontin).
+
+## Ajustes
+
+### Renal
+
+| ClCr (mL/min) | Total por dia, em 3 tomadas |
+|---|---|
+| ≥ 80 | 900–3.600 mg |
+| 50–79 | 600–1.800 mg |
+| 30–49 | 300–900 mg |
+| 15–29 | 150–600 mg (150 = 300 mg em dias alternados) |
+| < 15 | 150–300 mg |
+
+- Tabela da bula brasileira (bula Neurontin); a dos EUA usa outras faixas.
+- Hemodiálise, sem uso prévio: ataque de 300–400 mg e depois 200–300 mg após cada 4 h de diálise (bula Neurontin).
+
+### Idoso
+
+- Mesmas doses do adulto, ajustadas pela função renal (bula Neurontin).
+
+### Gestação
+
+- Categoria C; só se o benefício superar claramente o risco (bula Neurontin).
+- Com opioide perto do parto: abstinência neonatal (bula EUA).
+
+### Lactação
+
+- Passa para o leite, efeito no lactente desconhecido: só se o benefício superar (bula Neurontin).
+
+## Segurança
+
+### Contraindicações
+
+- Hipersensibilidade à gabapentina ou aos excipientes (bula EUA).
+
+### Alertas graves
+
+- Depressão respiratória, sedação e morte com opioides e outros depressores; mais em idoso, frágil, pneumopata e usuário de substâncias (bula Neurontin).
+- DRESS e anafilaxia ou angioedema: suspender (bula EUA).
+- Ideação suicida: vigiar (bula EUA).
+- Abuso e dependência relatados: avaliar história e vigiar (bula Neurontin).
+
+### Efeitos adversos
+
+- Sonolência, tontura, ataxia, edema periférico, fadiga, nistagmo (bula EUA).
+- Não dirigir até saber como reage (bula Neurontin).
+
+### Interações
+
+- Opioides: somam sedação e depressão respiratória; morfina aumenta o nível (bula Neurontin).
+- Antiácido com alumínio e magnésio: tomar a gabapentina pelo menos 2 h depois (bula EUA).
+
+### Superdose e reversão
+
+- Diplopia, fala arrastada, sonolência, letargia; houve depressão respiratória fatal. Hemodiálise remove (bula EUA).
+
+## Sobre
+
+### Mecanismo
+
+- Liga-se à subunidade α2δ de canais de cálcio; não age nos receptores GABA (bula EUA).
+
+### Farmacocinética
+
+- Absorção cai com a dose (60% em 900 mg/dia, 33% em 3.600 mg); meia-vida 5–7 h; sai inalterada na urina (bula EUA).
+
+### Nomes comerciais
+
+- Neurontin, Gamibetal, Gabaneurin, entre outros (CMED).
+
+**Fontes:** anvisa-neurontin, asam-alcool-abstinencia-2020, mason-gabapentina-2014, fda-neurontin, anvisa-cmed, rename-2024, anvisa-rdc-985-2025

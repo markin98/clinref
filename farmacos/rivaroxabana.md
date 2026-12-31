@@ -1,5 +1,4 @@
 ---
-tipo_ficha: cronico
 farmaco: Rivaroxabana
 classe: Anticoagulante oral direto (inibidor do fator Xa)
 guias_relacionados: [paciente_critico, plantao]
@@ -10,42 +9,49 @@ alta_vigilancia: sim
 uso: Anticoagulante oral direto (anti-Xa) — FA não valvar, tratamento de TVP e TEP e prevenção de recorrência, profilaxia de TEV (artroplastia, clínico internado), doença coronariana e arterial periférica (com AAS).
 alertas: **Parar antes da hora aumenta trombose** — se parar sem ser por sangramento ou fim do tratamento, cobrir com outro anticoagulante (bula). **Hematoma espinhal ou epidural** com anestesia neuraxial — paralisia (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### TVP e TEP — tratamento
 
-- **15 mg VO 2 vezes ao dia por 21 dias, depois 20 mg 1 vez ao dia, com comida**, no mesmo horário; ClCr < 15: evitar (bula).
+> [!dose] 15 mg 2×/dia por 21 dias · depois 20 mg 1×/dia (bula)
+
+- VO, **com comida**, no mesmo horário; ClCr < 15: evitar (bula).
 - **TEP instável**, ou candidato a trombólise ou embolectomia: **não começar** pela rivaroxabana — heparina não fracionada (bula). Conduta completa: [TVP e TEP](#tema-tromboembolismo-venoso).
 
 ### Prevenção de recorrência de TVP e TEP
 
-- **10 mg VO 1 vez ao dia**, com ou sem comida, depois de ≥ 6 meses de tratamento (bula).
+> [!dose] 10 mg VO 1×/dia (bula)
+
+- Com ou sem comida, só depois de ≥ 6 meses de tratamento (bula).
 
 ### FA não valvar
 
-- **20 mg VO 1 vez ao dia com o jantar; ClCr ≤ 50: 15 mg** 1 vez ao dia com o jantar. Calcular o ClCr pelo peso real (bula).
+> [!dose] 20 mg 1×/dia no jantar · ClCr ≤ 50: 15 mg (bula)
+
+- VO. Calcular o ClCr pelo peso real (bula).
 
 ### Profilaxia de TEV
 
-- **Artroplastia de quadril:** 10 mg 1 vez ao dia por 35 dias; **de joelho:** 10 mg 1 vez ao dia por 12 dias. Primeira dose 6–10 h depois da cirurgia, com hemostasia (bula).
-- **Clínico internado sem risco alto de sangramento:** 10 mg 1 vez ao dia, no hospital e depois da alta, por 31 a 39 dias no total (bula).
+> [!dose] 10 mg VO 1×/dia (bula)
+
+- **Artroplastia de quadril:** por 35 dias; **de joelho:** por 12 dias. Primeira dose 6–10 h depois da cirurgia, com hemostasia (bula).
+- **Clínico internado sem risco alto de sangramento:** no hospital e depois da alta, por 31 a 39 dias no total (bula).
 - ClCr < 15: evitar (bula).
 
 ### Doença coronariana ou arterial periférica
 
-- **2,5 mg VO 2 vezes ao dia + AAS 75–100 mg 1 vez ao dia**, sem ajuste pelo ClCr. Depois de revascularização do membro inferior, começar com a hemostasia (bula).
+> [!dose] 2,5 mg 2×/dia + AAS 75–100 mg/dia (bula)
 
-### Dose esquecida
+- VO, sem ajuste pelo ClCr. Depois de revascularização do membro inferior, começar com a hemostasia (bula).
 
-- Esquema de **15 mg 2 vezes ao dia:** tomar na hora, para somar 30 mg no dia (pode tomar 2 de 15 mg juntas) (bula).
-- Esquema de 20, 15 ou 10 mg 1 vez ao dia: tomar na hora; não dobrar no mesmo dia (bula).
-- Esquema de 2,5 mg 2 vezes ao dia: pular e tomar a próxima no horário (bula).
+### Dose esquecida e troca
 
-### Troca de anticoagulante
-
+- **Esquecida:** Esquema de **15 mg 2 vezes ao dia:** tomar na hora, para somar 30 mg no dia (pode tomar 2 de 15 mg juntas) (bula).
+- **Esquecida:** Esquema de 20, 15 ou 10 mg 1 vez ao dia: tomar na hora; não dobrar no mesmo dia (bula).
+- **Esquecida:** Esquema de 2,5 mg 2 vezes ao dia: pular e tomar a próxima no horário (bula).
 - **Da varfarina:** parar a varfarina e começar a rivaroxabana quando o **INR < 3** (bula).
 - **Para a varfarina:** parar a rivaroxabana e começar heparina parenteral e varfarina juntas na hora da próxima dose (a rivaroxabana mexe no INR) (bula).
 - **De HBPM ou outro anticoagulante oral direto:** começar 0–2 h antes da próxima dose do outro, que não é dada. **De heparina em infusão:** desligar e começar a rivaroxabana na mesma hora (bula).
@@ -73,6 +79,10 @@ atualizado: 2026-12-10
 
 - Lesão renal aguda durante o uso: suspender na TEV; ajustar ou suspender na FA (bula).
 
+### Peso extremo
+
+- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
+
 ### Hepático
 
 - **Child-Pugh B ou C**, ou hepatopatia com coagulopatia: **evitar** (no Child B, a exposição mais que dobra) (bula).
@@ -81,10 +91,6 @@ atualizado: 2026-12-10
 
 - Mesma eficácia; mais trombose e mais sangramento que no jovem (bula).
 - Meia-vida de 11–13 h no idoso (bula).
-
-### Peso extremo
-
-- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
 
 ### Gestação
 

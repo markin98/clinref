@@ -3,7 +3,7 @@ titulo: Pré-eclâmpsia grave e eclâmpsia
 area: neuro
 ordem: 7
 tags: gestação puerpério convulsão sulfato de magnésio hipertensão hidralazina nifedipino HELLP
-fontes: ms-gestacao-alto-risco · nice-ng133 · phipps-pre-eclampsia · fda-magnesio
+fontes: ms-gestacao-alto-risco · nice-ng133 · phipps-pre-eclampsia · fda-magnesio · anvisa-hypomagne · sbc-has-2025 · cristalia-nitroprus
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -59,8 +59,9 @@ Ampola de MgSO₄ 50%: 10 mL = 5 g.
 | [MgSO₄](#farmaco-sulfato-magnesio) — manutenção IM (Pritchard) | Com o ataque EV, 10 g IM (10 mL em cada glúteo); depois **5 g (10 mL) IM a cada 4 h** | Sem bomba ou no transporte | **Não usar IM na HELLP com plaquetopenia** |
 | [MgSO₄](#farmaco-sulfato-magnesio) — nova crise | **2 g EV** | Convulsão apesar do tratamento | NICE aceita 2–4 g em 5–15 min |
 
+- **Bula brasileira:** teto de 30–40 g/24 h (ataque + 2 g/h por 24 h = 52 g), EV até 150 mg/min fora da eclâmpsia grave (o ataque em 5–10 min é mais rápido) e, nas 2 h antes do parto, só se for a única forma de evitar a convulsão. O esquema acima é o do MS; vigiar de perto.
 - **Transferência:** sair com o ataque feito, 4 g EV + 10 g IM (cobre 4 h).
-- **Contraindicado:** miastenia grave, bloqueio cardíaco ou lesão miocárdica.
+- **Contraindicado:** miastenia grave, bloqueio cardíaco ou lesão miocárdica; as bulas brasileiras incluem insuficiência renal e depressão respiratória.
 - **Duas doses em bolus sem controlar:** UTI, benzodiazepínico ([crise convulsiva](#tema-crise-convulsiva)) e neuroimagem.
 
 #### Toxicidade
@@ -83,8 +84,8 @@ Dosar magnésio só na disfunção renal ou com reflexos diminuídos. Faixa tera
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Hidralazina](#farmaco-hidralazina) | 1 ampola (20 mg/1 mL) + 19 mL de água destilada = 1 mg/mL. **5 mg EV**, repetir a cada 20 min; **máx. 30 mg** | Paciente inconsciente ou sem nifedipino | Taquicardia; queda máxima pode demorar. Antes do parto, o NICE aceita até 500 mL de cristaloide com a 1ª dose |
-| Nifedipino (comprimido de 10 mg) | **10 mg VO**, repetir a cada 20–30 min; **máx. 30 mg** | PA ≥ 160×110 com a paciente consciente | Vigiar hipotensão com o magnésio |
-| [Nitroprussiato](#farmaco-nitroprussiato) | 0,5–10 mcg/kg/min; preparo em [aminas vasoativas](#tema-aminas-vasoativas) | **Edema agudo de pulmão ou insuficiência cardíaca** | Não é primeira linha na gestação; limite de tempo na ficha |
+| Nifedipino (comprimido de 10 mg) | **10 mg VO**, repetir a cada 20–30 min; **máx. 30 mg** | PA ≥ 160×110 com a paciente consciente | Vigiar hipotensão com o magnésio. A bula do Loncord (ação prolongada) contraindica antes da 20ª semana |
+| [Nitroprussiato](#farmaco-nitroprussiato) | 0,25–10 mcg/kg/min (SBC 2025; bula BR: máx. 8 no adulto); preparo em [aminas vasoativas](#tema-aminas-vasoativas) | **Edema agudo de pulmão ou insuficiência cardíaca** | Não é primeira linha na gestação; limite de tempo na ficha |
 
 - Labetalol EV é primeira linha em diretrizes, mas não está disponível no Brasil.
 - **IECA e BRA são contraindicados na gestação.**

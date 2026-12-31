@@ -1,24 +1,129 @@
 ---
-tipo_ficha: emergencia
 farmaco: Insulina regular (humana)
 classe: Insulina de ação rápida
 guias_relacionados: [paciente_critico, plantao]
-via_principal: EV em infusão (crise hiperglicêmica, hipercalemia) ou SC
-inicio_acao: EV 10–15 min; SC ~30 min (10–75)
-duracao_efeito: EV ~4 h (2–6); SC ~8 h (3–14), pico em ~3 h
-antidoto_ou_reversor: glicose (ver Glicose 50%)
-classe_app: EN
+classe_app: IN
 subclasse: Insulina humana regular (U-100)
 marcas: Humulin R, Novolin R; genéricos (insulina humana regular)
 uso: Cetoacidose diabética e estado hiperglicêmico hiperosmolar; hipercalemia (com glicose); hiperglicemia no hospital; intoxicação por betabloqueador ou bloqueador de canal de cálcio (dose alta).
-dose: Cetoacidose, adulto — EV: **0,1 U/kg/h em infusão fixa**; bolus de 0,1 U/kg (EV ou IM) só se o acesso for demorar. Glicemia < 250 mg/dL: acrescentar SG 5–10% ao SF e **reduzir para 0,05 U/kg/h**; manter glicemia em ~200 até resolver a cetoacidose. **K < 3,5: repor potássio e adiar a insulina** até K > 3,5. Passar para SC com 1–2 h de sobreposição (ADA 2024). Hipercalemia: 10 UI + 25 g de glicose EV (ver Distúrbios do potássio). Betabloqueador ou bloqueador de canal de cálcio: dose alta em Toxíndromes e antídotos.
-apresentacoes: Frasco de 10 mL de 100 UI/mL (RENAME). EV: diluir em SF 0,9% a 0,1–1 UI/mL (ex.: 100 UI em 100 mL = 1 UI/mL); bolsa preparada dura 48 h na geladeira (bula).
-farmacocinetica: Início e duração variam entre pessoas e com a dose; doses SC grandes (50–100 UI) duram até ~18 h.
-alertas: **Hipoglicemia** — a reação mais comum; pode ser grave e súbita; betabloqueador mascara os sinais. **Hipocalemia** (potássio entra na célula): medir K 2 h depois de iniciar e a cada 4 h na cetoacidose (ADA 2024). Troca de insulinas por engano: conferir o rótulo. Anafilaxia rara. **Contraindicada** durante hipoglicemia.
-interacoes: Aumentam a hipoglicemia: antidiabéticos, IECA, BRA, fluoxetina, IMAO, salicilatos, octreotida, sulfonamidas · reduzem o efeito: corticoides, antipsicóticos atípicos, diuréticos, simpaticomiméticos (salbutamol, adrenalina), hormônio tireoidiano · betabloqueador, clonidina e álcool: efeito imprevisível e sinais mascarados
-gestacao: Décadas de uso sem associação com malformação; o risco está no diabetes mal controlado (bula).
+alertas: **Hipoglicemia** — grave e súbita; betabloqueador mascara os sinais (bula). **Hipocalemia** pela entrada de potássio na célula: arritmia e paralisia respiratória (bula).
 status: revisado
-atualizado: 2026-12-08
+atualizado: 2026-12-30
 ---
 
-**Fontes:** fda-insulina-regular, ada-crises-hiperglicemicas, rename-2024
+## Dose
+
+### Cetoacidose diabética (adulto)
+
+> [!dose] 0,1 U/kg/h EV em infusão fixa (ADA 2024)
+
+- Por peso: {peso:0.1:U/h:1}.
+- Bolus de 0,1 U/kg (EV ou IM) só se o acesso para a infusão for demorar (ADA 2024).
+- **K < 3,5: repor potássio e adiar a insulina** até K > 3,5 (ADA 2024).
+- Glicemia < 250 mg/dL: acrescentar SG 5–10% e **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}); manter ~200 até resolver a cetoacidose (ADA 2024).
+- Passar para SC com 1–2 h de sobreposição (ADA 2024).
+- Conduta (volume, potássio, estado hiperosmolar): [Cetoacidose e hipoglicemia](#tema-cetoacidose-hipoglicemia-diabetes) · com iSGLT2: [Cetoacidose euglicêmica](#tema-cetoacidose-euglicemica-isglt2).
+
+### Hipercalemia
+
+> [!dose] 10 UI EV com 25 g de glicose (UKKA)
+
+- Glicemia frequente; glicose depois conforme a glicemia inicial: [Distúrbios do potássio](#tema-disturbi-potasio).
+
+### Intoxicação por betabloqueador ou bloqueador de canal de cálcio
+
+- Dose alta, com glicose e controle de K⁺: [Toxíndromes e antídotos](#tema-toxindromes-antidotos).
+
+### Hiperglicemia no hospital
+
+- Dose individualizada; SC em geral junto com insulina intermediária ou longa (bula).
+- Infusão na UTI: [Cetoacidose e hipoglicemia](#tema-cetoacidose-hipoglicemia-diabetes).
+
+### Titulação e alvo
+
+- Na infusão EV, vigiar glicemia e potássio de perto (bula).
+- Cetoacidose: K 2 h depois de iniciar e a cada 4 h (ADA 2024).
+
+### Pediatria
+
+- Dose individualizada pela necessidade metabólica, com glicemias frequentes (bula).
+
+### Apresentações e preparo
+
+- **100 UI/mL** (RENAME); frasco de 10 mL.
+- **EV: diluir em SF 0,9% a 0,1–1 UI/mL** (ex.: 100 UI em 100 mL = 1 UI/mL) (bula).
+- Bolsa preparada: 48 h na geladeira, depois até 48 h em temperatura ambiente (bula).
+- SC: ~30 min antes da refeição, em coxa, braço, abdome ou nádega, rodando o local (bula).
+
+## Ajustes
+
+### Renal
+
+- Mais risco de hipoglicemia: medir mais e ajustar (bula).
+
+### Hepático
+
+- Mais risco de hipoglicemia: medir mais e ajustar (bula).
+
+### Idoso
+
+- Pode ter mais risco de hipoglicemia pelas comorbidades (bula).
+
+### Gestação
+
+- Décadas de uso sem associação com malformação; o risco está no diabetes mal controlado (bula).
+
+### Lactação
+
+- Passa para o leite, sem reações descritas no lactente (bula).
+
+## Segurança
+
+### Contraindicações
+
+- **Hipoglicemia em curso** (bula).
+- Hipersensibilidade à formulação (bula).
+
+### Alertas graves
+
+- **Hipoglicemia:** a reação mais comum; convulsão, coma, morte (bula).
+- **Hipocalemia:** arritmia ventricular e paralisia respiratória (bula).
+- **Troca de insulinas por engano:** conferir o rótulo (bula).
+- Anafilaxia (bula).
+- Com glitazona: retenção de líquido e IC (bula).
+
+### Efeitos adversos
+
+- Edema, ganho de peso, lipodistrofia e reação no local (bula).
+
+### Interações
+
+- **Mais hipoglicemia:** outros antidiabéticos, IECA, BRA, fluoxetina, IMAO, salicilatos, octreotida, sulfonamidas, fibratos (bula).
+- **Menos efeito:** corticoides, antipsicóticos atípicos, diuréticos, salbutamol, adrenalina, hormônio tireoidiano, isoniazida (bula).
+- Betabloqueador, clonidina, álcool e lítio: efeito imprevisível; betabloqueador e clonidina mascaram a hipoglicemia (bula).
+
+### Monitorização
+
+- Glicemia e potássio (bula).
+
+### Superdose e reversão
+
+- Hipoglicemia e hipocalemia. Leve: glicose VO; grave: glucagon ou [glicose EV](#farmaco-glicose-50) (bula).
+- **A hipoglicemia pode voltar:** manter carboidrato e observar; repor potássio (bula).
+
+## Sobre
+
+### Mecanismo
+
+- Aumenta a captação periférica de glicose e inibe a produção hepática, a lipólise e a proteólise (bula).
+
+### Farmacocinética
+
+- EV: começa em 10–15 min e dura ~4 h (2–6) (bula).
+- SC: começa em ~30 min (10–75), pico em ~3 h, dura ~8 h (3–14); com 50–100 UI, até ~18 h (bula).
+
+### Nomes comerciais
+
+- Humulin R, Novolin R.
+
+**Fontes:** fda-insulina-regular, ada-crises-hiperglicemicas, ukka-hipercalemia, rename-2024

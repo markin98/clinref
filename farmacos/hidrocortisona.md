@@ -1,24 +1,138 @@
 ---
-tipo_ficha: emergencia
 farmaco: Hidrocortisona
-classe: Corticoide (glicocorticoide com efeito mineralocorticoide)
-guias_relacionados: [paciente_critico, plantao]
-via_principal: EV (IM se não houver acesso)
-inicio_acao: —
-duracao_efeito: curta (ver Equivalência de corticoides)
-antidoto_ou_reversor: —
 classe_app: EN
 subclasse: Corticoide de ação curta, com efeito mineralocorticoide
 marcas: Solu-Cortef; genéricos
-uso: Crise adrenal e insuficiência adrenal; choque séptico (ver Choque); adjuvante na anafilaxia e na crise de asma; crise tireotóxica e coma mixedematoso (ver Crise tireotóxica e mixedema).
-dose: Crise adrenal, adulto — EV ou IM: **100 mg na hora, sem esperar exame**, com reposição volêmica; depois **200 mg/24 h** (50 mg EV 6/6 h ou infusão contínua) (Endocrine Society 2016). Criança na crise adrenal: 50 mg/m², depois 50–100 mg/m²/24 h (Endocrine Society 2016). Choque séptico: ver Choque. Demais usos — EV: 100–500 mg, repetir a cada 2, 4 ou 6 h conforme a resposta; 100 mg em 30 s, 500 mg ou mais em 10 min (bula).
-apresentacoes: Frasco-ampola de pó para solução injetável de 100 mg e de 500 mg · creme de acetato de hidrocortisona 1% (tópico). Não diluir nem misturar com outras soluções (bula).
-farmacocinetica: Ação curta; equivalência com os outros corticoides em Equivalência de corticoides.
-alertas: Dose alta por mais de 48–72 h: hipernatremia e retenção de sódio — trocar por metilprednisolona (bula). Retenção de sal e água, hipertensão e perda de potássio; hiperglicemia; imunossupressão e infecção; miopatia aguda em dose alta (sobretudo com bloqueador neuromuscular ou na miastenia); alterações psiquiátricas, de euforia a psicose. Suspensão depois de uso prolongado: insuficiência adrenal por meses — repor no estresse (bula). **Contraindicada:** infecção fúngica sistêmica; via intratecal; IM na PTI (bula).
-interacoes: Diurético e anfotericina B: hipocalemia (com anfotericina, relatos de cardiomegalia e IC). Macrolídeo reduz a depuração do corticoide. Anticolinesterásico: fraqueza grave na miastenia (bula).
-gestacao: Sem estudo controlado; teratogênico em animais (fenda palatina): usar se o benefício justificar; observar hipoadrenalismo no recém-nascido. Passa para o leite (bula).
+uso: Crise adrenal e insuficiência adrenal, choque séptico, crise tireotóxica e coma mixedematoso; adjuvante em anafilaxia e asma.
+alertas: **Crise adrenal não espera exame:** dar na hora (Endocrine Society). **Nunca por via intratecal** (bula EUA).
 status: revisado
-atualizado: 2026-12-08
+atualizado: 2026-12-30
 ---
 
-**Fontes:** fda-hidrocortisona, es-insuficiencia-adrenal, rename-2024
+## Dose
+
+### Crise adrenal — adulto
+
+> [!dose] 100 mg EV ou IM já · depois 200 mg/24 h (Endocrine Society)
+
+- **Sem esperar exame**, com reposição volêmica (Endocrine Society).
+- As 24 h: infusão contínua ou 50 mg EV 6/6 h (ESE/Endocrine Society).
+
+### Estresse em usuário crônico de corticoide
+
+> [!dose] 100 mg EV · depois 200 mg/24 h contínuo (ESE/Endocrine Society)
+
+- Para cirurgia, parto ou doença aguda grave em quem usa ou usou corticoide há pouco e não testou o eixo (ESE/Endocrine Society).
+- Sem infusão: 50 mg EV 6/6 h (ESE/Endocrine Society).
+- **Instabilidade, vômito ou diarreia nesse paciente:** tratar como crise adrenal, com qualquer dose ou via do corticoide (ESE/Endocrine Society).
+- Estresse leve, estável e sem vômito: dose oral (ESE/Endocrine Society).
+
+### Choque séptico
+
+- Dose: ver [Choque](#tema-choque); na pneumonia grave, [Pneumonia comunitária](#tema-pneumonia-comunitaria).
+
+### Asma, anafilaxia e tireoide
+
+- Ver [Crise de asma e DPOC](#tema-asma-dpoc-crise), [Anafilaxia](#tema-anafilaxia-alergia) e [Crise tireotóxica e mixedema](#tema-crise-tireotoxica-mixedema).
+
+### Outros usos
+
+> [!dose] 100–500 mg EV ou IM, repetir 2/2, 4/4 ou 6/6 h (bula BR)
+
+- EV de preferência; 100 mg em 30 s; 500 mg ou mais em 10 min (bula BR).
+- Manutenção, se necessária, não menor que 25 mg/dia (bula BR).
+- Dose alta só até estabilizar, em geral não além de 48–72 h (bula EUA).
+
+### Equivalência
+
+{{tabela:corticoides}}
+
+### Duração e desmame
+
+- Depois de uso prolongado, reduzir aos poucos (bula EUA).
+- A insuficiência pode durar meses: repor no estresse (bula EUA).
+- Esquema de redução: ver [prednisona](#farmaco-prednisona).
+
+### Pediatria
+
+> [!dose] Crise: 50 mg/m², depois 50–100 mg/m²/24 h (Endocrine Society)
+
+- Insuficiência adrenal (manutenção): 0,186–0,28 mg/kg/dia, ou 10–12 mg/m²/dia, divididos (bula BR).
+- Outros usos: 0,666–4 mg/kg IM a cada 12–24 h (bula BR); a bula americana usa 0,56–8 mg/kg/dia em 3–4 doses (bula EUA).
+
+### Apresentações e preparo
+
+- Frasco-ampola de pó de 100 mg e de 500 mg (RENAME).
+- Creme de acetato de hidrocortisona 1% (RENAME).
+- Reconstituir em água para injetáveis: 100 mg em 2 mL, 500 mg em 4 mL; usar em 24 h (bula BR).
+- Infusão: depois de reconstituir, diluir em 100–1.000 mL de SG 5% ou SF (bula BR).
+- Não misturar com outros fármacos (bula EUA).
+
+## Ajustes
+
+### Renal
+
+- Cautela: retém sódio e água (bula EUA).
+
+### Hepático
+
+- Cirrose aumenta o efeito (bula EUA).
+
+### Idoso
+
+- Começar pela parte baixa da faixa (bula EUA).
+
+### Gestação
+
+- Sem estudo controlado; fenda palatina em animais: usar se o benefício justificar (bula EUA).
+- Observar hipoadrenalismo no recém-nascido (bula EUA).
+
+### Lactação
+
+- Passa para o leite e pode afetar o lactente: decidir entre amamentar e tratar (bula EUA).
+
+## Segurança
+
+### Contraindicações
+
+- Infecção fúngica sistêmica; hipersensibilidade (bula BR).
+- Via intratecal; IM na púrpura trombocitopênica imune (bula EUA).
+
+### Alertas graves
+
+- **Dose alta por mais de 48–72 h:** hipernatremia; considerar trocar por metilprednisolona (bula EUA).
+- Infecção nova, reativação (tuberculose, hepatite B) e disseminação de estrongiloides (bula EUA).
+- **Não usar em dose alta no traumatismo craniano** (bula EUA).
+- Via epidural: infarto medular, paralisia, AVC e morte (bula EUA).
+
+### Efeitos adversos
+
+- Retenção de sal e água, hipertensão, perda de potássio e hiperglicemia (bula EUA).
+- Miopatia aguda em dose alta, sobretudo com bloqueador neuromuscular ou na miastenia (bula EUA).
+- Úlcera e perfuração digestiva (bula EUA).
+- Alterações psiquiátricas, de euforia a psicose (bula EUA).
+
+### Interações
+
+- Diurético e anfotericina B: hipocalemia; com anfotericina, relatos de cardiomegalia e IC (bula EUA).
+- Indutores do CYP3A4 (rifampicina, fenitoína, carbamazepina, barbitúricos) reduzem o efeito (bula EUA).
+- Cetoconazol e macrolídeos aumentam o efeito (bula EUA).
+- Anticolinesterásico: fraqueza grave na miastenia (bula EUA).
+- AINE: mais efeito adverso digestivo; antidiabéticos podem precisar de ajuste (bula EUA).
+
+### Monitorização
+
+- Glicemia, pressão, sódio, potássio e sinais de infecção (bula EUA).
+- Uso por mais de 6 semanas: pressão intraocular (bula EUA).
+
+## Sobre
+
+### Mecanismo
+
+- É o cortisol: efeito glicocorticoide e retenção de sal (bula EUA).
+
+### Farmacocinética
+
+- EV: efeito em até 1 h; excreção quase completa em 12 h (bula EUA).
+
+**Fontes:** fda-hidrocortisona, es-insuficiencia-adrenal, ese-es-gc-2024, rename-2024, liu-corticoides-2013, blau-hidrocortisona, fresenius-gliocort

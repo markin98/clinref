@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Fluvoxamina
 classe_app: AD
 subclasse: ISRS
@@ -8,25 +7,28 @@ receituario: controle especial (C1)
 uso: TOC, a partir dos 8 anos.
 alertas: **Contraindicada com tizanidina, tioridazina, pimozida e alosetrona:** a fluvoxamina inibe forte o CYP1A2 e também o 3A4, 2C9 e 2C19 (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV: 14 dias de intervalo nos dois sentidos (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### TOC (adulto)
 
-- **Começar com 50 mg à noite**; subir 50 mg a cada 4–7 dias, conforme a tolerância (bula).
-- Faixa dos ensaios: 100–300 mg/dia; **máximo 300 mg/dia** (bula).
+> [!dose] Início 50 mg à noite · máx. 300 mg/dia (bula)
+
+- Subir 50 mg a cada 4–7 dias, conforme a tolerância (bula).
+- Faixa dos ensaios: 100–300 mg/dia (bula).
 - Acima de 100 mg/dia, dividir em 2 tomadas; se forem diferentes, a maior à noite (bula).
 - O TOC pede meses de tratamento; reavaliar a necessidade de manter (bula).
 
 ### TOC (8 a 17 anos)
 
-- 25 mg à noite; subir 25 mg a cada 4–7 dias (bula).
+> [!dose] Início 25 mg à noite; subir 25 mg a cada 4–7 dias (bula)
+
 - Acima de 50 mg/dia, dividir em 2 tomadas, a maior à noite (bula).
 - Até 11 anos, máximo 200 mg/dia; meninas podem responder com dose menor; adolescente pode ir até 300 mg (bula).
 
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a fluvoxamina, e entre parar a fluvoxamina e começar um IMAO (bula).
 - Linezolida ou azul de metileno EV de urgência: parar a fluvoxamina e vigiar síndrome serotoninérgica por 2 semanas, ou até 24 h depois da última dose deles; retomar 24 h depois (bula).
@@ -42,22 +44,18 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- Depuração ~50% menor: começar com dose menor e subir mais devagar (bula).
-- Hiponatremia é mais provável no idoso (bula).
+- ClCr 5–45 mL/min: sem acúmulo com 50 mg 2×/dia (bula).
 
 ### Hepático
 
 - Depuração ~30% menor: começar baixo e subir devagar, com monitorização (bula).
 
-### Renal
+### Idoso
 
-- ClCr 5–45 mL/min: sem acúmulo com 50 mg 2×/dia (bula).
-
-### Tabagismo
-
-- Fumantes metabolizam a fluvoxamina 25% mais rápido (bula).
+- Depuração ~50% menor: começar com dose menor e subir mais devagar (bula).
+- Hiponatremia é mais provável no idoso (bula).
 
 ### Gestação
 
@@ -98,8 +96,9 @@ atualizado: 2026-12-11
 - Carbamazepina: nível tóxico relatado; metadona: nível sobe, e houve abstinência ao parar a fluvoxamina (bula).
 - Mexiletina: depuração cai 38% (bula).
 - Varfarina, AAS e AINE: mais sangramento (bula).
+- Fumantes metabolizam a fluvoxamina 25% mais rápido (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Convulsão e alteração de consciência, que podem atrasar; QRS e QTc largos, também tardios; hipertensão é o mais comum (bula).
 - Síndrome serotoninérgica, mais provável com outros serotoninérgicos (bula).

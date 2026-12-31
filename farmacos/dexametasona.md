@@ -1,24 +1,153 @@
 ---
-tipo_ficha: emergencia
 farmaco: Dexametasona
-classe: Corticoide (glicocorticoide sem efeito mineralocorticoide)
-guias_relacionados: [paciente_critico, plantao]
-via_principal: EV lenta (2–3 min), IM ou VO
-inicio_acao: —
-duracao_efeito: longa (ver Equivalência de corticoides)
-antidoto_ou_reversor: —
 classe_app: EN
 subclasse: Corticoide de ação longa, sem efeito mineralocorticoide
 marcas: Decadron; genéricos (fosfato dissódico de dexametasona)
-uso: Meningite bacteriana (adjuvante); edema cerebral por tumor; crise grave de asma; COVID-19 com oxigênio; náusea e vômito; adjuvante anti-inflamatório em muitas condutas. Não serve para repor mineralocorticoide na crise adrenal.
-dose: Meningite bacteriana suspeita ou confirmada (> 3 meses) — EV: **0,15 mg/kg 4 vezes ao dia**, **1ª dose antes ou junto do 1º antibiótico** (ficha técnica); não atrasar o antibiótico por ela; com até 12 h de atraso, dar assim que possível; manter se pneumococo ou Haemophilus, suspender nos outros agentes (NICE 2024). Edema cerebral (tumor) — EV: 8–10 mg, depois 4 mg a cada 6 h IM ou EV; reduzir após 2–4 dias e retirar em 5–7 dias (bulas). Crise grave de asma — EV: 8–20 mg; repetir 8 mg a cada 4 h se preciso (ficha técnica). COVID-19 com oxigênio — EV ou VO: 6 mg de base (7,2 mg de fosfato) 1 vez ao dia por até 10 dias (ficha técnica). Doses de outras condutas (cefaleia, paliativos): ver a conduta. Criança, em geral: 0,08–0,3 mg/kg/dia (ficha técnica).
-apresentacoes: Ampola de 4 mg/mL (RENAME; 1 mL = 4 mg, 2,5 mL = 10 mg) · comprimido de 4 mg e elixir de 0,1 mg/mL (RENAME) · creme 0,1%, colírio e pomada oftálmica 0,1% (RENAME). Doses das fichas técnicas em fosfato de dexametasona (1,2 mg de fosfato = 1 mg de base).
-farmacocinetica: Ação longa; equivalência com os outros corticoides em Equivalência de corticoides. Meia-vida maior na gestação; hepatopata pode precisar de dose menor.
-alertas: Hiperglicemia; imunossupressão e infecção (mascarar sinais); úlcera e sangramento digestivo; retenção de sódio, hipertensão e hipocalemia; miopatia; alterações psiquiátricas, de euforia a psicose. Suspensão depois de mais de 10 dias: retirar aos poucos (insuficiência adrenal). Reação anafilactoide rara. **Contraindicada:** infecção fúngica sistêmica; EV em infecção sistêmica sem tratamento anti-infeccioso.
-interacoes: Indutores do CYP3A4 (rifampicina, fenitoína, carbamazepina, barbitúricos) reduzem o efeito; inibidores (cetoconazol, itraconazol, ritonavir) aumentam · AINE: mais úlcera e sangramento · antidiabéticos e insulina: perdem efeito · varfarina: efeito pode subir ou cair · anfotericina B: hipocalemia
-gestacao: Atravessa a placenta; no 1º trimestre, só depois de pesar o risco. Uso prolongado: risco de restrição de crescimento; perto do parto, observar insuficiência adrenal no recém-nascido (ficha técnica).
+uso: Meningite bacteriana (adjuvante), edema cerebral por tumor, crise grave de asma, COVID-19 com oxigênio, náusea e vômito.
+alertas: **Não repõe mineralocorticoide:** na crise adrenal, usar hidrocortisona. **Imunossupressão:** infecção grave e mascarada (bula ES/EUA).
 status: revisado
-atualizado: 2026-12-08
+atualizado: 2026-12-30
 ---
 
-**Fontes:** aemps-dexametasona, fda-dexametasona, nice-meningite, rename-2024
+## Dose
+
+**Faixa geral:** 0,5–20 mg/dia; em emergência, 4–20 mg EV ou IM, repetíveis, em geral sem passar de 80 mg/dia (bula BR).
+
+Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de base).
+
+### Meningite bacteriana — acima de 3 meses
+
+> [!dose] 0,15 mg/kg EV 4×/dia · 1ª antes ou junto do antibiótico (bula ES/EUA)
+
+- Suspeita forte ou confirmada; **não atrasar o antibiótico** por ela (NICE).
+- Atraso de até 12 h após o antibiótico: dar assim que possível; mais que isso, discutir com infectologista (NICE).
+- Manter se pneumococo ou *H. influenzae* b; **suspender nos outros agentes** (NICE).
+- De 28 dias a 3 meses: decidir com infectologista (NICE).
+- Teto e duração: [Meningite](#tema-meningite).
+
+### Edema cerebral por tumor
+
+> [!dose] 10 mg EV, depois 4 mg IM 6/6 h (bula BR)
+
+- Reduzir após 2–4 dias e retirar em 5–7 dias (bula BR).
+- A bula europeia usa ataque de 8 mg (bula ES).
+
+### Crise grave de asma
+
+> [!dose] 8–20 mg EV · repetir 8 mg 4/4 h se preciso (bula ES/EUA)
+
+- Conduta: [Crise de asma e DPOC](#tema-asma-dpoc-crise).
+
+### COVID-19 com oxigênio
+
+> [!dose] 6 mg de base (7,2 mg de fosfato) 1×/dia até 10 dias (bula ES/EUA)
+
+- EV ou VO; adulto e adolescente a partir de 12 anos e 40 kg (bula ES/EUA).
+- Sem oxigênio, não houve benefício no ensaio RECOVERY (bula ES/EUA).
+
+### Náusea e vômito — pós-operatório e quimioterapia
+
+> [!dose] Cirurgia: 8–20 mg EV antes · quimio: 10–20 mg antes (bula ES/EUA)
+
+- Depois da quimioterapia, se preciso: 4–8 mg 2–3×/dia por 1–3 dias (até 6 dias se muito emetogênica) (bula ES/EUA).
+
+### Outras condutas
+
+- [Cefaleia](#tema-cefaleia) · [Faringoamigdalite](#tema-faringoamigdalite) · [Sintomas em paliativos](#tema-sintomas-paliativos).
+
+### Equivalência
+
+{{tabela:corticoides}}
+
+### Duração e desmame
+
+- Retirada brusca depois de **mais de 10 dias** pode causar insuficiência adrenal aguda: reduzir aos poucos (bula ES/EUA).
+- Quando não precisar mais de ação longa, trocar por hidrocortisona ou prednisona para desmamar (ESE/Endocrine Society).
+- Esquema de redução: ver [prednisona](#farmaco-prednisona).
+
+### Pediatria
+
+> [!dose] Em geral 0,08–0,3 mg/kg/dia (bula ES/EUA)
+
+- Uso no crescimento só com indicação estrita: suprime a adrenal e atrasa o crescimento (bula ES/EUA).
+- Prematuro: risco de dano neurológico e miocardiopatia hipertrófica (bula ES/EUA).
+
+### Apresentações e preparo
+
+- Ampola de 4 mg/mL: 2,5 mL = 10 mg (RENAME).
+- Ampolas de 2 mg/mL (1 mL) e 4 mg/mL (2,5 mL): EV, IM, intra-articular ou intralesional; no choque, só EV (bula BR).
+- Comprimido de 4 mg e elixir de 0,1 mg/mL (RENAME).
+- Creme 0,1%, colírio e pomada oftálmica 0,1% (RENAME).
+- **EV em 2–3 min** (rápido dá formigamento); pode ser IM ou diluída em SF ou SG (bula ES/EUA).
+
+## Ajustes
+
+### Renal
+
+- Sem ajuste (bula ES/EUA).
+
+### Hepático
+
+- Doença grave aumenta a meia-vida: pode bastar dose menor (bula ES/EUA).
+
+### Idoso
+
+- Sem ajuste; acima de 65 anos, pesar o risco de osteoporose (bula ES/EUA).
+
+### Gestação
+
+- Atravessa a placenta; no 1º trimestre, só depois de pesar o risco (bula ES/EUA).
+- Uso longo: restrição de crescimento; perto do parto, atrofia adrenal do feto (bula ES/EUA).
+
+### Lactação
+
+- Passa para o leite: só se imprescindível; com dose alta, suspender a amamentação (bula ES/EUA).
+
+## Segurança
+
+### Contraindicações
+
+- Infecção fúngica sistêmica; hipersensibilidade, inclusive a sulfitos; vacina de vírus vivo (bula BR).
+- EV em infecção sistêmica sem tratamento anti-infeccioso (bula ES/EUA).
+
+### Alertas graves
+
+- Infecção nova, reativação (tuberculose, hepatite B) e disseminação de estrongiloides (bula ES/EUA).
+- Úlcera e perfuração digestiva, com sinais de peritonite apagados (bula ES/EUA).
+- Insuficiência adrenal que pode durar até um ano; aumentar a dose no estresse (bula ES/EUA).
+- Reação anafilática rara (bula ES/EUA).
+
+### Efeitos adversos
+
+- Hiperglicemia, retenção de sódio, hipertensão e hipocalemia (bula ES/EUA).
+- Miopatia, osteoporose, osteonecrose e ruptura de tendão (bula ES/EUA).
+- Alterações psiquiátricas: de euforia a psicose e tentativa de suicídio (bula ES/EUA).
+- Glaucoma e catarata (bula ES/EUA).
+
+### Interações
+
+- Rifampicina, fenitoína, carbamazepina e barbitúricos reduzem o efeito (bula ES/EUA).
+- Cetoconazol, itraconazol, ritonavir e cobicistate aumentam (bula ES/EUA).
+- AINE: mais úlcera e sangramento; fluoroquinolona: ruptura de tendão (bula ES/EUA).
+- Antidiabéticos e insulina perdem efeito; varfarina pode subir ou cair (bula ES/EUA).
+- Anfotericina B e diuréticos: hipocalemia (bula ES/EUA).
+
+### Monitorização
+
+- Glicemia, pressão e potássio; sinais de infecção (bula ES/EUA).
+
+### Superdose e reversão
+
+- Sem antídoto (bula ES/EUA).
+
+## Sobre
+
+### Mecanismo
+
+- Glicocorticoide fluorado, anti-inflamatório e imunossupressor por regular a transcrição de genes; sem atividade mineralocorticoide (bula ES/EUA).
+
+### Farmacocinética
+
+- Meia-vida no soro de cerca de 4 h; efeito biológico de cerca de 36 h (bula ES/EUA).
+
+**Fontes:** aemps-dexametasona, fda-dexametasona, nice-meningite, rename-2024, liu-corticoides-2013, ese-es-gc-2024, hypofarma-dexametasona

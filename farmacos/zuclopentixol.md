@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Zuclopentixol
 classe_app: AP
 subclasse: Típico (tioxanteno)
@@ -9,22 +8,26 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Psicose aguda e esquizofrenia (comprimido); fase aguda com agitação, efeito de 2–3 dias (Acuphase); manutenção quando a adesão ao oral é difícil (Depot).
 alertas: **Contraindicado com nível de consciência reduzido por qualquer causa (álcool, barbitúrico, opioide) ou coma** (bula). **Síndrome neuroléptica maligna** e, em idosos com demência, pequeno aumento do risco de morte (bula).
 status: revisado
-atualizado: 2026-12-21
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Psicose aguda, agitação grave e mania (oral)
 
-- **Brasil:** geralmente **10–50 mg/dia**, uma vez ao dia, a qualquer hora, com ou sem alimento; engolir sem mastigar (bula BR).
-- Casos moderados a graves: começar com **20 mg/dia** e subir, se preciso, **10–20 mg a cada 2–3 dias**, até 75 mg/dia ou mais; máximo de **40 mg por tomada** e **150 mg/dia** (bula BR).
+> [!dose] 10–50 mg/dia VO · máx. 150 mg/dia (bula)
+
+- **Brasil:** em geral uma vez ao dia, a qualquer hora, com ou sem alimento; engolir sem mastigar (bula BR).
+- Casos moderados a graves: começar com **20 mg/dia** e subir, se preciso, **10–20 mg a cada 2–3 dias**, até 75 mg/dia ou mais; máximo de **40 mg por tomada** (bula BR).
 - Usar doses pequenas no início e subir o mais rápido possível pela resposta, até a dose eficaz (bula BR; CIMA).
-- **Espanha:** início habitual de **20–30 mg/dia**, que pode subir até o máximo de **150 mg/dia em várias tomadas** (CIMA).
+- **Espanha:** início habitual de **20–30 mg/dia**, que pode subir até o máximo em várias tomadas (CIMA).
 - Forma injetável para a fase aguda: ver Acuphase, abaixo. Conduta: [agitação aguda](#tema-agitacao).
 
 ### Esquizofrenia crônica e outras psicoses crônicas (oral)
 
-- **Brasil:** manutenção geralmente de **20–40 mg/dia**; a dose de manutenção pode ser dada de uma vez ao deitar (bula BR).
+> [!dose] Manutenção 20–40 mg/dia VO (bula BR)
+
+- **Brasil:** a dose de manutenção pode ser dada de uma vez ao deitar (bula BR).
 - **Espanha:** manutenção de **20–50 mg/dia**; também pode ser dada de uma vez ao deitar (CIMA).
 - Para quem usa há muito tempo, sobretudo em dose alta, reavaliar de tempos em tempos se a dose de manutenção pode baixar (bula BR; CIMA).
 - Referência de nível sérico: **mínimo (vale) de 2,8–12 ng/mL (7–30 nmol/L)** é sugerido como guia para a manutenção em esquizofrenia de grau leve a moderado (bula BR; CIMA).
@@ -32,7 +35,9 @@ atualizado: 2026-12-21
 
 ### Fase aguda com agitação (Acuphase, IM)
 
-- **Dose usual de 50–150 mg (1–3 mL) por via intramuscular**, repetida se necessário, de preferência a cada **2–3 dias**; em poucos pacientes, uma injeção adicional 24–48 h após a primeira (bula BR; CIMA).
+> [!dose] 50–150 mg IM; repetir a cada 2–3 dias se preciso (bula)
+
+- Volume de 1–3 mL; em poucos pacientes, uma injeção adicional 24–48 h após a primeira (bula BR; CIMA).
 - **Duração do efeito:** o início é geralmente em 2 a 4 h após a injeção IM e o efeito permanece por **2 a 3 dias** (bula BR).
 - **Não é para uso prolongado:** o tratamento não passa de **2 semanas**; a dose acumulada numa fase aguda não passa de **400 mg**, e o número de injeções não passa de **4** (bula BR; CIMA).
 - Indicação (bula BR): tratamento inicial das psicoses agudas, incluindo mania e exacerbações de psicoses crônicas. Indicação (CIMA): esquizofrenia crônica e subcrônica, sobretudo com agitação ou agressividade, no início da fase aguda.
@@ -41,7 +46,9 @@ atualizado: 2026-12-21
 
 ### Manutenção injetável (Depot, IM)
 
-- **Dose usual de 200–400 mg (1–2 mL) a cada 2–4 semanas**; alguns pacientes precisam de dose maior ou intervalo menor (bula BR; CIMA).
+> [!dose] 200–400 mg IM a cada 2–4 semanas (bula)
+
+- Volume de 1–2 mL; alguns pacientes precisam de dose maior ou intervalo menor (bula BR; CIMA).
 - Ajustar a dose e o intervalo ao paciente, buscando o máximo de controle dos sintomas com o mínimo de efeito adverso (bula BR).
 - **Indicação (bula BR):** manutenção da esquizofrenia e de outras psicoses, sobretudo com alucinações, delírios e distúrbio do pensamento associados a agitação, hostilidade e agressividade. **Indicação (CIMA):** esquizofrenia crônica e subcrônica, sobretudo quando é difícil obter a adesão por via oral.
 - Após a primeira injeção, o início da ação leva 2 a 3 dias (bula BR).
@@ -60,12 +67,6 @@ atualizado: 2026-12-21
 
 - **Não recomendado** para menores de 18 anos: não há experiência clínica (bula BR; CIMA).
 
-### Administração das injeções
-
-- IM profunda no **quadrante superior externo do glúteo**; volume acima de **2 mL** em **dois locais** (bula BR; CIMA).
-- **Acuphase: não dar por via intravenosa** (bula BR).
-- Não misturar na mesma seringa com outros depósitos de veículo oleoso, como o de óleo de gergelim; só com o Depot, que tem o mesmo veículo (triglicerídeos de cadeia média) (bula BR; CIMA).
-
 ### Apresentações e preparo
 
 - **Brasil:** Clopixol comprimidos revestidos de **10 e 25 mg** (dicloridrato; caixa com 2 cartelas de 10) (bula BR).
@@ -75,6 +76,9 @@ atualizado: 2026-12-21
 - Os comprimidos contêm lactose e óleo de mamona hidrogenado, que pode causar desconforto gástrico e diarreia (bula BR; CIMA).
 - **Não achei o zuclopentixol na RENAME 2024** (RENAME). As bulas brasileiras foram lidas em cópia de terceiros; não foi conferida a versão vigente no bulário da Anvisa.
 - **Sem bula nos EUA:** a busca por zuclopentixol e Clopixol no DailyMed e no openFDA não achou bula desse princípio ativo (DailyMed).
+- IM profunda no **quadrante superior externo do glúteo**; volume acima de **2 mL** em **dois locais** (bula BR; CIMA).
+- **Acuphase: não dar por via intravenosa** (bula BR).
+- Não misturar na mesma seringa com outros depósitos de veículo oleoso, como o de óleo de gergelim; só com o Depot, que tem o mesmo veículo (triglicerídeos de cadeia média) (bula BR; CIMA).
 
 ## Ajustes
 
@@ -110,10 +114,6 @@ atualizado: 2026-12-21
 - O zuclopentixol passa para o leite em baixa concentração: razão leite/plasma de cerca de 0,29 e dose ingerida pelo lactente inferior a 1% da dose materna por peso (bula BR; CIMA).
 - Não se espera efeito no bebê com doses terapêuticas; a amamentação pode continuar, se for clinicamente importante, com observação frequente do bebê, sobretudo nas primeiras 4 semanas após o parto (bula BR; CIMA).
 
-### Fertilidade
-
-- Há relato de hiperprolactinemia, galactorreia, amenorreia, disfunção erétil e falha de ejaculação; se forem clinicamente importantes, considerar reduzir a dose ou suspender. Os efeitos são reversíveis com a suspensão (bula BR; CIMA).
-
 ## Segurança
 
 ### Contraindicações
@@ -146,6 +146,7 @@ atualizado: 2026-12-21
 - Endócrinos e sexuais: hiperprolactinemia, galactorreia, amenorreia, ginecomastia, disfunção erétil, falha de ejaculação e priapismo (bula BR; CIMA).
 - Testes de função hepática alterados (bula BR; CIMA). Hiperglicemia, intolerância à glicose e hiperlipidemia foram descritas (bula BR; CIMA).
 - Injetável: reação no local da injeção (bula BR; CIMA).
+- Há relato de hiperprolactinemia, galactorreia, amenorreia, disfunção erétil e falha de ejaculação; se forem clinicamente importantes, considerar reduzir a dose ou suspender. Os efeitos são reversíveis com a suspensão (bula BR; CIMA).
 
 ### Interações
 

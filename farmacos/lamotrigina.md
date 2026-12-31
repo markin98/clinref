@@ -1,17 +1,143 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Lamotrigina
 classe_app: EH
 subclasse: Estabilizador
-marcas: Lamictal, Neural, Lamitor
-uso: Manutenção bipolar com predomínio depressivo. Não trata mania.
-dose: 25 mg/dia (sem 1–2) → 50 (sem 3–4) → 100 (sem 5) → 200 mg (sem 6) · com valproato: metade · com carbamazepina: dobro
-apresentacoes: Comp 25, 50, 100, 200 mg
-farmacocinetica: t½ 25–33 h · UGT1A4 (sem CYP)
-alertas: Rash/SSJ (~0,1%), maior com titulação rápida ou valproato: suspender ao 1º rash suspeito. Parou > 5 dias → retitular do início.
-interacoes: Valproato ↑↑ · carbamazepina e ACO estrogênico ↓
-gestacao: Das mais seguras entre os estabilizadores; nível cai na gestação.
-desmame: 25–50 mg/sem
+marcas: Lamictal, Neural
+uso: Manutenção do bipolar, sobretudo contra depressão (não trata mania), e epilepsia.
+alertas: **Rash grave (Stevens-Johnson, NET):** não passar da dose inicial e da titulação, menos ainda com valproato; suspender ao primeiro exantema (bula).
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-30
 ---
+
+## Dose
+
+### Bipolar: manutenção (adulto)
+
+> [!dose] 25 mg/dia → alvo 200 mg/dia na 6ª semana (bula)
+
+- Sem valproato nem indutor: 25 mg nas semanas 1–2, 50 mg nas 3–4, 100 mg na 5, 200 mg na 6 (faixa 100–400) (bula).
+- Associar antimaníaco: a eficácia na mania não foi estabelecida (bula).
+- Papel no bipolar: [estabilizadores do humor](#tema-estabilizadores-humor).
+
+### Bipolar com valproato
+
+> [!dose] 25 mg em dias alternados → alvo 100 mg/dia (bula)
+
+- 25 mg em dias alternados nas semanas 1–2, 25 mg/dia nas 3–4, 50 mg na 5, 100 mg na 6; máximo 200 mg/dia (bula).
+
+### Bipolar com indutor, sem valproato
+
+> [!dose] 50 mg/dia → alvo até 400 mg/dia, dividida (bula)
+
+- Carbamazepina, fenitoína, fenobarbital, primidona, rifampicina ou lopinavir/ritonavir (bula).
+- 50 mg nas semanas 1–2, 100 mg nas 3–4, 200 mg na 5, 300 mg na 6; 400 mg pode ser na 7 (bula).
+
+### Epilepsia: monoterapia (> 12 anos)
+
+> [!dose] 25 mg/dia 2 sem, 50 mg/dia 2 sem → 100–200 mg/dia (bula)
+
+- Depois, subir até 50–100 mg a cada 1–2 semanas; alguns precisam de 500 mg/dia (bula).
+
+### Epilepsia: associada (> 12 anos)
+
+- Com valproato: 25 mg em dias alternados 2 sem, 25 mg/dia 2 sem, +25–50 mg a cada 1–2 sem; usual 100–200 mg/dia (bula).
+- Com indutor, sem valproato: 50 mg/dia 2 sem, 100 mg/dia 2 sem, +até 100 mg a cada 1–2 sem; usual 200–400 mg/dia, até 700 (bula).
+- Interação desconhecida: usar o esquema do valproato (bula).
+
+### Mexer nas associadas (bipolar)
+
+- Tirou o valproato: dobrar a dose, até 100 mg por semana (de 100 para 200 mg/dia) (bula).
+- Tirou a carbamazepina ou outro indutor: baixar em 3 semanas (400 → 300 → 200 mg) (bula).
+- Entrou valproato: reduzir à metade (bula).
+- Começou anticoncepcional com estrogênio sem indutor: pode precisar do dobro, subindo 50–100 mg/dia por semana; ao parar, reduzir até 50% em 3 semanas (bula).
+
+### Reintrodução
+
+- **Parou por mais de 5 meias-vidas: titular de novo do início** (bula). Cerca de 5–7 dias sem valproato; o dobro com ele.
+- Parou por exantema da lamotrigina: não reiniciar, salvo benefício claramente maior (bula).
+
+### Suspensão
+
+- **Retirar em pelo menos 2 semanas** (cerca de 50% por semana, como na bula EUA), salvo exantema, que pede parada imediata.
+- Divergência: a bula brasileira pede 2 semanas na epilepsia, mas diz que no bipolar do adulto pode parar sem redução.
+
+### Pediatria
+
+- Bipolar abaixo de 18 anos: não indicada (bula).
+- Epilepsia, 2–12 anos, associada, semanas 1–2 → 3–4 (dose diária, comprimido dispersível) (bula):
+- Com valproato: 0,15 → 0,3 mg/kg; manutenção 1–5 mg/kg, máx. 200 mg.
+- Sem valproato nem indutor: 0,3 → 0,6 mg/kg; manutenção 1–10 mg/kg, máx. 200 mg.
+- Com indutor: 0,6 → 1,2 mg/kg; manutenção 5–15 mg/kg, máx. 400 mg.
+
+### Apresentações
+
+- Comprimido de 25, 50 e 100 mg (bula, RENAME). Não partir nem mastigar.
+- Dispersível de 5, 25, 50, 100 e 200 mg (Lamictal): a partir de 2 anos (bula).
+
+## Ajustes
+
+### Renal
+
+- Cautela; na doença renal terminal, manutenção menor pode bastar (bula).
+
+### Hepático
+
+- Child-Pugh B: reduzir cerca de 50%; Child-Pugh C: cerca de 75% (início, titulação e manutenção) (bula).
+
+### Idoso
+
+- Sem ajuste (bula).
+
+### Gestação
+
+- Categoria C. Em cerca de 12.700 expostas no 1º trimestre, sem aumento substancial de malformações em monoterapia (bula).
+- O nível pode cair na gestação: acompanhar a resposta (bula) e dosar nível na gravidez e no puerpério (NICE). Ver [gestação e lactação](#tema-gestacao-lactacao).
+
+### Lactação
+
+- Passa para o leite; o bebê pode chegar a cerca de 50% do nível materno. Pesar benefício e risco (bula).
+
+## Segurança
+
+### Contraindicações
+
+- Hipersensibilidade (bula).
+- Menor de 2 anos (dispersível) ou de 12 anos (comprimido comum) (bula).
+
+### Alertas graves
+
+- **Exantema** nas primeiras 8 semanas: grave em cerca de 1:500 adultos na epilepsia e 1:1.000 no bipolar; mais em crianças (bula). Ver [farmacodermia grave](#tema-farmacodermia-grave).
+- Risco maior com dose inicial alta, titulação rápida e valproato (bula).
+- **DRESS** (febre e linfonodos podem vir sem exantema), **linfo-histiocitose hemofagocítica** e meningite asséptica: suspender (bula).
+- Coração: bloqueia sódio; cautela em cardiopatia estrutural, com outros bloqueadores de sódio e na síndrome de Brugada (bula).
+- Ideação suicida e piora do bipolar (bula).
+
+### Interações
+
+- **Valproato:** dobra a meia-vida (bula).
+- **Baixam o nível:** carbamazepina, fenitoína, fenobarbital, primidona, rifampicina, lopinavir/ritonavir, atazanavir/ritonavir e anticoncepcional com etinilestradiol (cerca de 2× a depuração) (bula).
+- Carbamazepina: tontura, ataxia e diplopia; reduzir a carbamazepina costuma resolver (bula).
+- Dofetilida (e outros substratos de OCT2 de margem estreita): não recomendado (bula).
+
+### Monitorização
+
+- Perguntar por exantema, febre e linfonodos em cada contato nas primeiras 8 semanas.
+- Pode dar falso-positivo para fenciclidina na urina (bula).
+
+## Sobre
+
+### Mecanismo
+
+- Bloqueia canais de sódio e reduz a liberação de glutamato (bula).
+
+### Farmacocinética
+
+- Pico em 2,5 h; 55% ligada a proteínas (bula).
+- Meia-vida de 24–35 h; cerca de 70 h com valproato e 14 h com indutores (bula).
+- Glicuronidação (UGT); menos de 10% sai inalterada (bula).
+
+### Nomes comerciais
+
+- Lamictal (GSK); Neural (Cristália).
+
+**Fontes:** gsk-lamictal-disp-br, cristalia-neural, fda-lamictal-ir, nice-cg192, rename-2024

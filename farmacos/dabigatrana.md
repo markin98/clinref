@@ -1,5 +1,4 @@
 ---
-tipo_ficha: cronico
 farmaco: Dabigatrana
 classe: Anticoagulante oral direto (inibidor da trombina)
 guias_relacionados: [paciente_critico, plantao]
@@ -10,35 +9,40 @@ alta_vigilancia: sim
 uso: Anticoagulante oral direto (antitrombina) — FA não valvar, tratamento de TVP e TEP (depois de 5–10 dias de anticoagulante parenteral) e prevenção de recorrência, profilaxia pós-artroplastia de quadril. Tem reversor específico (idarucizumabe).
 alertas: **Parar antes da hora aumenta trombose** — cobrir com outro anticoagulante (bula). **Contraindicada com valva mecânica** (bula). Eliminação renal: **ClCr baixo prolonga o efeito** (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### TVP e TEP — tratamento
 
-- **150 mg VO 2 vezes ao dia, depois de 5–10 dias de anticoagulante parenteral**, com ClCr > 30 (bula). Conduta completa: [TVP e TEP](#tema-tromboembolismo-venoso).
+> [!dose] 150 mg 2×/dia após 5–10 dias de parenteral (bula)
+
+- VO, com ClCr > 30 (bula). Conduta completa: [TVP e TEP](#tema-tromboembolismo-venoso).
 - ClCr ≤ 30 ou diálise: sem recomendação de dose (bula).
 
 ### Prevenção de recorrência de TVP e TEP
 
-- **150 mg VO 2 vezes ao dia**, depois do tratamento inicial, com ClCr > 30 (bula).
+> [!dose] 150 mg VO 2×/dia (bula)
+
+- Depois do tratamento inicial, com ClCr > 30 (bula).
 
 ### FA não valvar
 
-- **150 mg VO 2 vezes ao dia** com ClCr > 30; **ClCr 15–30: 75 mg 2 vezes ao dia**; ClCr < 15 ou diálise: sem recomendação (bula).
+> [!dose] 150 mg VO 2×/dia · ClCr 15–30: 75 mg 2×/dia (bula)
+
+- Dose cheia só com ClCr > 30; ClCr < 15 ou diálise: sem recomendação (bula).
 
 ### Profilaxia pós-artroplastia de quadril
 
-- **110 mg VO 1–4 h depois da cirurgia**, com hemostasia; depois **220 mg 1 vez ao dia por 28–35 dias**. Se não começar no dia da cirurgia, já começar com 220 mg/dia (bula).
+> [!dose] 110 mg 1–4 h pós-op · depois 220 mg/dia, 28–35 dias (bula)
+
+- VO; a primeira dose exige hemostasia. Se não começar no dia da cirurgia, já começar com 220 mg/dia (bula).
 - ClCr ≤ 30 ou diálise: sem recomendação (bula).
 
-### Dose esquecida
+### Dose esquecida e troca
 
-- Tomar assim que lembrar, no mesmo dia; **pular se faltar menos de 6 h** para a próxima. Não dobrar (bula).
-
-### Troca de anticoagulante
-
+- **Esquecida:** Tomar assim que lembrar, no mesmo dia; **pular se faltar menos de 6 h** para a próxima. Não dobrar (bula).
 - **Da varfarina:** parar a varfarina e começar a dabigatrana quando o **INR < 2** (bula).
 - **Para a varfarina**, começando a varfarina antes de parar a dabigatrana: **3 dias antes com ClCr ≥ 50; 2 dias com ClCr 30–50; 1 dia com ClCr 15–30**. O INR só reflete a varfarina 2 dias depois de parar a dabigatrana (bula).
 - **De anticoagulante parenteral:** começar 0–2 h antes da próxima dose dele, ou ao desligar a infusão de heparina (bula).
@@ -68,6 +72,10 @@ atualizado: 2026-12-10
 
 - Avaliar a função renal antes de começar e periodicamente. **Lesão renal aguda: suspender** e trocar de anticoagulante (bula).
 
+### Peso extremo
+
+- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
+
 ### Hepático
 
 - Child-Pugh B: grande variação entre pacientes, sem mudança consistente na exposição (bula).
@@ -75,10 +83,6 @@ atualizado: 2026-12-10
 ### Idoso
 
 - Risco de AVC e de sangramento sobe com a idade, mas o balanço é favorável em todas as faixas (bula).
-
-### Peso extremo
-
-- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
 
 ### Gestação
 

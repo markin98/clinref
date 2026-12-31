@@ -72,7 +72,7 @@ Investigar antes de rotular como primária (SNNOOP10 e NICE):
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Oxigênio 100% | ≥ 12 L/min, máscara não reinalante com reservatório | Toda crise | Cautela se houver risco de retenção de CO₂ |
-| Sumatriptano | 6 mg SC, máximo 12 mg/24 h (≥ 1 h entre doses) | Toda crise | Mesmas contraindicações da enxaqueca |
+| Sumatriptano | 6 mg SC, máximo 12 mg/24 h (≥ 1 h entre doses) | Toda crise | Mesmas contraindicações da enxaqueca. A bula brasileira do injetável só traz enxaqueca |
 
 - Não tratar a crise com analgésico comum, AINE, opioide, ergotamínico ou triptano oral.
 - Prevenção no surto: verapamil, com ECG e, de preferência, com especialista.

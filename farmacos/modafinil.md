@@ -1,5 +1,4 @@
 ---
-tipo_ficha: psicofarmaco
 farmaco: Modafinil
 classe_app: SV
 subclasse: Promotor de vigília (não anfetamínico)
@@ -9,14 +8,15 @@ guias_relacionados: [psiquiatria]
 uso: Sonolência excessiva diurna da narcolepsia, da apneia obstrutiva do sono e do distúrbio do sono por trabalho em turnos, em adultos. Não é indicado para TDAH nem para depressão.
 alertas: **Erupção cutânea grave (Stevens-Johnson, necrólise epidérmica tóxica, DRESS) e hipersensibilidade multiorgânica: suspender ao primeiro sinal de rash** (bula). **Pode causar mania, psicose e ideação suicida; cautela com história psiquiátrica** (bula).
 status: revisado
-atualizado: 2026-12-20
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Narcolepsia e apneia obstrutiva do sono
 
-- **200 mg por dia, por via oral, em dose única pela manhã** (bula BR; bula EUA).
+> [!dose] 200 mg VO 1×/dia, pela manhã (bula)
+
 - Brasil: a dose pode ser dividida em duas tomadas, uma pela manhã e outra ao meio-dia, a critério médico (bula BR).
 - EUA: até 400 mg/dia em dose única foram bem tolerados, mas não há evidência consistente de benefício adicional além dos 200 mg (bula EUA).
 - Na apneia, o fármaco trata a sonolência e não a obstrução. Se o CPAP for o tratamento de escolha, fazer o máximo esforço com o CPAP por tempo adequado antes de iniciar e durante o modafinil (bula BR; bula EUA).
@@ -24,44 +24,41 @@ atualizado: 2026-12-20
 
 ### Distúrbio do sono por trabalho em turnos
 
-- **200 mg por dia, cerca de 1 h antes do início do turno** (bula BR; bula EUA).
+> [!dose] 200 mg VO cerca de 1 h antes do turno (bula)
 
 ### Dose esquecida
 
 - Tomar assim que possível; se estiver perto da dose seguinte, desprezar a esquecida. Não tomar duas doses juntas (bula BR).
 
-### Administração
+### Pediatria
 
-- A comida pode atrasar o pico em cerca de 1 h, sem alterar a biodisponibilidade total (bula BR; bula EUA).
-- O comprimido não deve ser partido, aberto ou mastigado (bula BR).
+- **Contraindicado a menores de 18 anos no Brasil** (bula BR). Nos EUA, não aprovado para nenhuma indicação em crianças (bula EUA).
+- Reações de pele graves, incluindo Stevens-Johnson, ocorreram em crianças; em estudo de TDAH em 6 a 17 anos houve 3 casos de rash grave entre 933 expostos, e o modafinil não é aprovado para TDAH (bula EUA).
 
 ### Apresentações e preparo
 
 - **Brasil:** Stavigile, comprimidos de 100 mg e de 200 mg, caixa com 30; o de 200 mg tem sulco (bula BR).
 - **EUA:** Provigil, comprimidos de 100 e 200 mg (bula EUA).
 - Não está na RENAME (RENAME). A bula brasileira diz "venda sob prescrição" e que o abuso pode causar dependência; na Portaria 344 (RDC 985/2025) a modafinila está na lista B1 (bula BR; RDC 985/2025).
+- A comida pode atrasar o pico em cerca de 1 h, sem alterar a biodisponibilidade total (bula BR; bula EUA).
+- O comprimido não deve ser partido, aberto ou mastigado (bula BR).
 
 ## Ajustes
+
+### Renal
+
+- Na insuficiência renal grave (ClCr ≤ 20 mL/min), a farmacocinética do modafinil não mudou de forma significativa, mas o metabólito inativo, o ácido modafinílico, aumentou 9 vezes (bula EUA; bula BR). A bula brasileira diz que não há informação adequada de segurança e eficácia nesse grupo (bula BR).
 
 ### Hepático
 
 - **Insuficiência hepática grave: reduzir a dose à metade** (bula BR; bula EUA). Na cirrose avançada, o clearance oral caiu cerca de 60% e a concentração no equilíbrio dobrou (bula BR).
 - A bula brasileira avisa que o fármaco pode causar hepatotoxicidade e pede controles periódicos da função hepática durante o tratamento (bula BR).
 
-### Renal
-
-- Na insuficiência renal grave (ClCr ≤ 20 mL/min), a farmacocinética do modafinil não mudou de forma significativa, mas o metabólito inativo, o ácido modafinílico, aumentou 9 vezes (bula EUA; bula BR). A bula brasileira diz que não há informação adequada de segurança e eficácia nesse grupo (bula BR).
-
 ### Idoso
 
 - Considerar doses mais baixas e acompanhar de perto, porque a eliminação pode estar reduzida (bula BR; bula EUA).
 - Num estudo com doses múltiplas de 300 mg/dia em 12 pacientes de 67 a 87 anos, os níveis foram cerca do dobro dos obtidos em mais jovens (bula BR).
 - A bula brasileira considera segurança e eficácia não estabelecidas acima de 65 anos (bula BR).
-
-### Pediatria
-
-- **Contraindicado a menores de 18 anos no Brasil** (bula BR). Nos EUA, não aprovado para nenhuma indicação em crianças (bula EUA).
-- Reações de pele graves, incluindo Stevens-Johnson, ocorreram em crianças; em estudo de TDAH em 6 a 17 anos houve 3 casos de rash grave entre 933 expostos, e o modafinil não é aprovado para TDAH (bula EUA).
 
 ### Gestação
 
