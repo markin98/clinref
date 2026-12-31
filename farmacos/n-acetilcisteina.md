@@ -1,9 +1,9 @@
 ---
 farmaco: N-acetilcisteína
 classe_app: TX
-subclasse: Antídoto do paracetamol
-marcas: Fluimucil (injetável)
-uso: Intoxicação por paracetamol (via EV).
+subclasse: Antídoto do paracetamol; mucolítico
+marcas: Fluimucil
+uso: Intoxicação por paracetamol (via EV); mucolítico (via oral).
 alertas: **Anafilaxia, inclusive fatal**, sobretudo na primeira bolsa: parar, tratar e reiniciar mais devagar (bula). **Abaixo de 40 kg, ajustar o volume:** hiponatremia, convulsão e morte (bula).
 status: rascunho
 atualizado: 2026-12-30
@@ -49,6 +49,16 @@ atualizado: 2026-12-30
 - **≥ 40 kg:** 200 mL, depois 500 mL, depois 1.000 mL (bula).
 - **20 a 40 kg:** 100 mL, depois 250 mL, depois 500 mL (bula).
 - **< 20 kg:** 3 mL/kg, depois 7 mL/kg, depois 14 mL/kg (bula).
+
+### Mucolítico — via oral
+
+> [!dose] Adulto: 600 mg VO 1×/dia, de preferência à noite (bula)
+
+- Secreção densa (bronquite, DPOC, pneumonia, atelectasia, fibrose cística); aguda por 5–10 dias, crônica por meses (bula-fluimucil-oral).
+- Geral: 9–15 mg/kg/dia; o médico pode até dobrar (bula-fluimucil-oral).
+- Fibrose cística: adulto 200–400 mg 8/8 h; criança acima de 2 anos 200 mg 8/8 h (bula-fluimucil-oral).
+- **Contraindicado abaixo de 2 anos** (bula-fluimucil-oral).
+- Granulado 600 mg, comprimido efervescente 200 e 600 mg e xarope 20 e 40 mg/mL (bula-fluimucil-oral).
 
 ## Ajustes
 
@@ -111,4 +121,4 @@ atualizado: 2026-12-30
 
 - Fluimucil injetável, Zambon (bula).
 
-**Fontes:** pettie-snap-2019, dart-paracetamol, bula-fluimucil-inj, fda-acetilcisteina
+**Fontes:** bula-fluimucil-oral, pettie-snap-2019, dart-paracetamol, bula-fluimucil-inj, fda-acetilcisteina

@@ -90,6 +90,13 @@ atualizado: 2026-12-30
 - **Espanha:** comprimidos, comprimidos bucodispersíveis e solução oral de 1 mg/mL, que serve para quem não engole o comprimido (CIMA).
 - Não está na RENAME 2024 (não achei o nome no texto) (RENAME). As bulas brasileiras foram lidas em cópia de terceiros; não foi conferida a versão vigente no bulário da Anvisa.
 
+### Associações
+
+- Com antidepressivo: depressão resistente, 2–15 mg/dia (CANMAT 1ª linha).
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania e manutenção, 15 mg/dia (CANMAT 1ª linha).
+- Com ISRS: TOC refratário, máx. 15 mg/dia (diretriz brasileira).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -242,4 +249,4 @@ atualizado: 2026-12-30
 | **Córtex pré-frontal, 5-HT1A** | Em roedores, o aumento de dopamina no córtex pré-frontal medial com doses baixas foi revertido pelo antagonista WAY100635 | Sugere que o agonismo 5-HT1A participe da ação nos sintomas negativos e cognitivos (Tuplin 2017) |
 | **Estriado (nigroestriatal)** | O agonismo parcial de D2 explicaria a baixa chance de sintomas extrapiramidais | A revisão cita pouco efeito sobre prolactina e glicemia; em crianças, EPS agudo de 17% (Tuplin 2017) |
 
-**Fontes:** fda-abilify, fda-abilify-maintena, fda-abilify-asimtufii, fda-aristada, fda-aristada-initio, anvisa-aristab, anvisa-abilify, cima-abilify, rename-2024, anvisa-rdc-985-2025, tuplin-2017
+**Fontes:** fda-abilify, fda-abilify-maintena, fda-abilify-asimtufii, fda-aristada, fda-aristada-initio, anvisa-aristab, anvisa-abilify, cima-abilify, rename-2024, anvisa-rdc-985-2025, tuplin-2017, canmat-depressao-2023, canmat-bipolar-2018, btocs-toc-2023

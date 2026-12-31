@@ -56,6 +56,11 @@ atualizado: 2026-12-30
 
 - Comprimidos de 5, 10, 15 e 30 mg, sulcados (bula americana; as apresentações brasileiras não foram conferidas).
 
+### Associações
+
+- Com ISRS: depressão sem remissão, até 60 mg/dia (fraca, sem placebo).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal

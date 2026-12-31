@@ -2,7 +2,7 @@
 farmaco: Cetorolaco
 classe_app: SX
 subclasse: Anti-inflamatório não esteroidal (analgésico potente)
-marcas: Toragesic, Toradol; genéricos
+marcas: Toragesic, Toradol; genéricos, Acular LS (colírio)
 uso: Dor aguda moderada a intensa, inclusive cólica nefrética.
 alertas: **No máximo 2 dias injetável e 7 dias no total.** **Contraindicado** com úlcera ou sangramento digestivo prévio, coagulopatia, insuficiência renal moderada ou grave e como analgésico antes ou durante cirurgia.
 status: rascunho
@@ -54,6 +54,14 @@ atualizado: 2026-12-30
 - EV em bolus em no mínimo 15 s; IM lenta e profunda (bula BR).
 - Infusão: 30 mg em 50 mL de SF 0,9%, SG 5% ou Ringer; usar em até 24 h (bula BR).
 - Não misturar na mesma seringa com morfina, petidina, prometazina ou hidroxizina: precipita (bula BR).
+
+### Colírio 0,4% — alergia e pós-cirurgia refrativa
+
+> [!dose] 1 gota 4×/dia (bula)
+
+- Indicado para dor e ardor após cirurgia refrativa e prurido da conjuntivite alérgica sazonal (bula Acular LS).
+- Não usar com lente (recolocar após 15 min). Pode atrasar a cicatrização, sobretudo com corticoide tópico. Não estudado abaixo de 3 anos (bula Acular LS).
+- As contraindicações sistêmicas desta ficha não são as do colírio: nele, hipersensibilidade (bula Acular LS). [→ Alergia ocular](#tema-olho-seco-alergia)
 
 ## Ajustes
 
@@ -108,4 +116,4 @@ atualizado: 2026-12-30
 
 - IM: efeito em 30 min, máximo em 1–2 h, duração de 4–6 h; mais de 99% ligado a proteínas; metabolismo hepático e eliminação renal (bula ES).
 
-**Fontes:** cima-cetorolaco, cima-cetorolaco-vo, blau-cetorolaco
+**Fontes:** cima-cetorolaco, cima-cetorolaco-vo, blau-cetorolaco, bula-acular-ls

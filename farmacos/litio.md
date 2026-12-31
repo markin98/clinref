@@ -50,6 +50,15 @@ atualizado: 2026-12-30
 
 - Comprimido de 300 mg (bula, RENAME). Não partir nem mastigar (bula).
 
+
+### Associações
+
+- Com antidepressivo: depressão resistente, 600–900 mg/dia, litemia 0,5–1,0 (CANMAT 2ª linha).
+- Com [quetiapina](#farmaco-quetiapina), [aripiprazol](#farmaco-aripiprazol), [risperidona](#farmaco-risperidona) ou [asenapina](#farmaco-asenapina): mania (CANMAT 1ª linha).
+- Com [lurasidona](#farmaco-lurasidona) ou [lamotrigina](#farmaco-lamotrigina): depressão bipolar.
+- Com [valproato](#farmaco-valproato-divalproato): mania sem resposta; bipolar com álcool.
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -133,4 +142,4 @@ atualizado: 2026-12-30
 
 - Carbolitium (Eurofarma); Literata (Cristália).
 
-**Fontes:** cristalia-literata, fda-litio, nice-cg185, nice-cg192, nice-ng222-depressao, rename-2024
+**Fontes:** cristalia-literata, fda-litio, nice-cg185, nice-cg192, nice-ng222-depressao, rename-2024, canmat-depressao-2023, canmat-bipolar-2018

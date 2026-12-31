@@ -104,6 +104,13 @@ atualizado: 2026-12-30
 - **SUS:** a olanzapina em comprimido consta na RENAME 2024, no Componente Especializado (grupo de financiamento 1A, com os PCDT de esquizofrenia, transtorno afetivo bipolar do tipo I e transtorno esquizoafetivo) (RENAME). A tabela extraída do PDF saiu desalinhada; não conferi as concentrações de cada linha.
 - As bulas brasileiras foram lidas em cópia de terceiros (Consulta Remédios): a do Zyprexa tem histórico até 28/03/2022 e a do Zyprexa Zydis, até 07/05/2018. Não foi conferida a versão vigente no bulário da Anvisa.
 
+### Associações
+
+- Com [fluoxetina](#farmaco-fluoxetina): depressão bipolar e resistente, à noite 5 mg + 20 mg (bula EUA).
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania, 10 mg/dia (2ª linha, CANMAT).
+- Somada ao antidepressivo: TEPT refratário (2ª linha, CANMAT).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -279,4 +286,4 @@ atualizado: 2026-12-30
 - O hábito costuma voltar após a alta, e a dose precisa ser reavaliada de novo (Ferhi 2026).
 - O artigo é uma revisão narrativa de 13 estudos comparativos e 5 relatos de caso, sem consenso sobre ajuste de dose pelo fumo (Ferhi 2026).
 
-**Fontes:** fda-zyprexa, fda-zyprexa-relprevv, anvisa-zyprexa, anvisa-zyprexa-zydis, rename-2024, anvisa-rdc-985-2025, ferhi-2026
+**Fontes:** fda-zyprexa, fda-zyprexa-relprevv, anvisa-zyprexa, anvisa-zyprexa-zydis, rename-2024, anvisa-rdc-985-2025, ferhi-2026, canmat-bipolar-2018, canmat-ansiedade-2014

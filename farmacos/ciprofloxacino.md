@@ -3,7 +3,7 @@ farmaco: Ciprofloxacino
 guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Fluoroquinolona
-marcas:
+marcas: Ciloxan (colírio)
 uso: Infecções urinárias complicadas, abdominais (com metronidazol), ósseas, de pele e respiratórias quando não há opção melhor.
 alertas: **Tendão, neuropatia e sistema nervoso**: lesão incapacitante e às vezes irreversível; **evitar na miastenia** (bula EUA). **Contraindicado com tizanidina** (bula BR).
 status: revisado
@@ -62,6 +62,15 @@ atualizado: 2026-12-30
 - Frasco ou bolsa de 200 mg/100 mL e 400 mg/200 mL (2 mg/mL), pronta para uso (bula BR). Comprimido de 250, 500 e 750 mg (bula EUA).
 - **Infundir em pelo menos 60 min**, em veia calibrosa; nunca em bolus (bula BR). Manter hidratado (bula EUA).
 - Tirar da embalagem só na hora (fotossensível) e não refrigerar (bula BR).
+
+### Colírio — úlcera de córnea e conjuntivite
+
+> [!dose] Úlcera: 2 gotas a cada 15 min por 6 h, depois espaçar (bula)
+
+- Úlcera: após as 6 h, 30/30 min no resto do dia 1; de 1/1 h no dia 2; 4/4 h do dia 3 ao 14; seguir se não reepitelizar (bula Ciloxan). É caso de [urgência ocular](#tema-urgencias-oculares).
+- Conjuntivite: 1–2 gotas 2/2 h acordado por 2 dias, depois 4/4 h por 5 dias (bula Ciloxan).
+- Ciloxan 0,3%, colírio 5 mL e pomada; contraindicado em alergia a quinolonas. Precipitado branco na córnea pode surgir na úlcera (bula Ciloxan).
+- Os alertas sistêmicos desta ficha são da forma oral e injetável. [→ Olho vermelho](#tema-olho-vermelho)
 
 ## Ajustes
 
@@ -144,4 +153,4 @@ EV (bula BR):
 
 - Biodisponibilidade oral de 70–80%; meia-vida de 5–6 h; 50–70% sai inalterado na urina (bula EUA).
 
-**Fontes:** br-ciprofloxacino-fresenius, fda-ciprofloxacino, fda-ciprofloxacino-oral
+**Fontes:** br-ciprofloxacino-fresenius, fda-ciprofloxacino, fda-ciprofloxacino-oral, bula-ciloxan-colirio

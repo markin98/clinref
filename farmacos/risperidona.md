@@ -102,6 +102,13 @@ atualizado: 2026-12-30
 - **RENAME 2024:** solução oral de 1 mg/mL e comprimidos de 1, 2 e 3 mg, no Componente Especializado (grupo 1B), com protocolos para esquizofrenia, transtorno afetivo bipolar do tipo I, transtorno esquizoafetivo e comportamento agressivo no autismo (RENAME). O injetável não foi procurado na RENAME.
 - Bula brasileira do Risperdal lida em cópia de terceiros (versão de 22/03/2021, do Consulta Remédios); a de 2025 só foi lida em sua versão do paciente. A do Zargus, sem data legível, e a do Consta (05/06/2020) também são cópias do Consulta Remédios. Não foi conferida a versão vigente no bulário da Anvisa.
 
+### Associações
+
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania, 2 mg/dia e subir (CANMAT 1ª linha).
+- Com ISRS: TOC refratário, até 2 mg/dia (diretriz brasileira).
+- Com antidepressivo: depressão resistente (2ª linha); TEPT (conflitante).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -269,4 +276,4 @@ atualizado: 2026-12-30
 | **Mesolímbica e límbica do córtex pré-frontal** | Bloqueia receptores D2 e D1 (Stojković 2022) | Redução dos sintomas positivos (bula BR) |
 | **Tuberoinfundibular** (hipotálamo → hipófise) | O bloqueio D2 nos lactotrofos tira a inibição dopaminérgica da prolactina (Stojković 2022) | Hiperprolactinemia, com galactorreia, amenorreia, queda da libido e fertilidade (Stojković 2022; bula EUA) |
 
-**Fontes:** fda-risperdal, fda-risperdal-consta, anvisa-risperdal, anvisa-risperdal-consta, anvisa-zargus, rename-2024, anvisa-rdc-985-2025, stojkovic-2022
+**Fontes:** fda-risperdal, fda-risperdal-consta, anvisa-risperdal, anvisa-risperdal-consta, anvisa-zargus, rename-2024, anvisa-rdc-985-2025, stojkovic-2022, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, btocs-toc-2023

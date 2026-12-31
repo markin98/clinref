@@ -61,6 +61,10 @@ Use diante de dor de ouvido, sintomas de sinusite, olho vermelho com secreção 
 | Purulenta intensa (gonococo) ou suspeita de clamídia | Oftalmologista; precisa de antibiótico sistêmico |
 | Sem melhora em 7–10 dias | Oftalmologista |
 
+[→ Olho seco e conjuntivite alérgica](#tema-olho-seco-alergia)
+
+[→ Blefarite, hordéolo e calázio](#tema-blefarite-hordeolo-calazio)
+
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **Tobramicina 0,3%** colírio (ou outro de amplo espectro) | 1–2 gotas a cada 4–6 h por 5–7 dias | Bacteriana | — |

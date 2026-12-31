@@ -71,6 +71,11 @@ atualizado: 2026-12-30
 - Receituário: **venda sob prescrição médica, com retenção da receita** (bula BR). Na Portaria 344 (RDC 985/2025), a pregabalina está na lista C1 (RDC 985/2025).
 - Não está na RENAME (RENAME).
 
+### Associações
+
+- Com ISRS: ansiedade generalizada sem resposta, 150–600 mg/dia (CANMAT 2ª linha).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -209,4 +214,4 @@ atualizado: 2026-12-30
 | **Vias descendentes do tronco encefálico** | Pode atuar sobre vias noradrenérgicas e serotoninérgicas que modulam a dor na medula | Contribuição ao efeito analgésico (bula EUA) |
 | **Sistema mesolímbico, núcleo accumbens** | A revisão argumenta que gabapentinoides não mostraram elicitar dopamina no núcleo accumbens e que podem agir como antagonistas funcionais de NMDA, possivelmente pela trombospondina; é uma hipótese de uma revisão narrativa que defende baixo potencial aditivo | Não demonstra ausência de risco: a bula registra relatos de abuso e euforia (McAnally 2020; bula EUA) |
 
-**Fontes:** fda-lyrica, fda-lyrica-cr, anvisa-lyrica, mcanally-2020, rename-2024, anvisa-rdc-985-2025
+**Fontes:** fda-lyrica, fda-lyrica-cr, anvisa-lyrica, mcanally-2020, rename-2024, anvisa-rdc-985-2025, canmat-ansiedade-2014

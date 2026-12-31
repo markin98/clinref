@@ -44,6 +44,11 @@ atualizado: 2026-12-30
 - Corticoide ou descongestionante nasal: pelo menos 1 h antes (bula).
 - Não dirigir nem operar máquinas até o dia seguinte, depois de uma noite de sono; precisa de alguém para levar para casa (bula).
 
+### Associações
+
+- Com antidepressivo oral: depressão resistente, 56 ou 84 mg 2×/semana na indução (CANMAT 2ª linha).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -155,4 +160,4 @@ atualizado: 2026-12-30
 | **Pré-frontal medial e hipocampo** | BDNF, mTORC1 e formação de sinapses (van Hoogdalem 2026) | Efeito mantido no longo prazo, sem sinal de tolerância nos esquemas aprovados (van Hoogdalem 2026) |
 | **Córtex** | Antagonismo NMDA cortical (van Hoogdalem 2026) | Dissociação com pico em 40 min e fim em 1,5–2 h (van Hoogdalem 2026) |
 
-**Fontes:** fda-escetamina, rename-2024, anvisa-rdc-985-2025, van-hoogdalem-2026
+**Fontes:** fda-escetamina, rename-2024, anvisa-rdc-985-2025, van-hoogdalem-2026, canmat-depressao-2023

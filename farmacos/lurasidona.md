@@ -48,6 +48,11 @@ atualizado: 2026-12-30
 - Não partir, abrir nem mastigar o comprimido (bula BR).
 - Evitar toranja e seu suco, que podem inibir a CYP3A4 (bula EUA; bula BR).
 
+### Associações
+
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): depressão bipolar, 20 mg 1×/dia, máx. 120 mg (CANMAT 1ª linha).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -196,4 +201,4 @@ atualizado: 2026-12-30
 - Em estudos de 12 meses, a chance de síndrome metabólica foi maior com risperidona e quetiapina XR do que com lurasidona (revisão 2023).
 - Num estudo com 80 e 160 mg, o ganho de peso de 7% ou mais ocorreu em 4% com lurasidona, 15% com quetiapina XR 600 mg e 3% com placebo (revisão 2023).
 
-**Fontes:** fda-lurasidona, anvisa-latuda, rename-2024, anvisa-rdc-985-2025, revisao-lurasidona-2023
+**Fontes:** fda-lurasidona, anvisa-latuda, rename-2024, anvisa-rdc-985-2025, revisao-lurasidona-2023, canmat-bipolar-2018

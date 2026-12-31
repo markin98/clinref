@@ -67,6 +67,14 @@ atualizado: 2026-12-30
 - Ácido valproico: cápsula ou comprimido de 250 mg e comprimido de 500 mg (RENAME).
 - Valproato de sódio: xarope de 50 mg/mL (bula, RENAME).
 
+
+### Associações
+
+- Com [quetiapina](#farmaco-quetiapina), [aripiprazol](#farmaco-aripiprazol), [risperidona](#farmaco-risperidona) ou [asenapina](#farmaco-asenapina): mania (CANMAT 1ª linha).
+- Com [lurasidona](#farmaco-lurasidona) ou [lamotrigina](#farmaco-lamotrigina): depressão bipolar (**lamotrigina em metade da dose**).
+- Com [lítio](#farmaco-litio): mania sem resposta; bipolar com álcool.
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -150,4 +158,4 @@ atualizado: 2026-12-30
 
 - Depakote, Depakene e Divalcon ER (Abbott).
 
-**Fontes:** abbott-depakote-br, abbott-divalcon-er-br, abbott-depakene-br, fda-valproato, nice-cg185, nice-cg192, rename-2024
+**Fontes:** abbott-depakote-br, abbott-divalcon-er-br, abbott-depakene-br, fda-valproato, nice-cg185, nice-cg192, rename-2024, canmat-bipolar-2018

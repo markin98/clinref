@@ -2,7 +2,7 @@
 farmaco: Betametasona
 classe_app: EN
 subclasse: Corticoide de ação longa, mineralocorticoide desprezível
-marcas: Celestone
+marcas: Celestone, Diprospan, BetaTrinta
 uso: Doenças inflamatórias e alérgicas; maturação pulmonar fetal.
 alertas: **Infecção não controlada ou fúngica sistêmica contraindicam.** A solução injetável contém bissulfito, que pode causar reação alérgica (bula).
 status: rascunho
@@ -31,6 +31,16 @@ atualizado: 2026-12-31
 ### Intra-articular e partes moles
 
 - Grande articulação 2–4 mg; pequena 0,8–2 mg; bursa 2–3 mg; bainha de tendão 0,4–1 mg; partes moles 2–6 mg (bula-celestone).
+
+### Suspensão de depósito (dipropionato + fosfato) — a partir de 15 anos
+
+> [!dose] 1–2 mL IM glúteo profundo, repetir conforme resposta (bula)
+
+- Diprospan e BetaTrinta: 5 mg (dipropionato) + 2 mg (fosfato) de betametasona por mL (bula-diprospan, bula-betatrinta).
+- Intra-articular: grande 1–2 mL, média 0,5–1 mL, pequena 0,25–0,5 mL (bula-diprospan, bula-betatrinta).
+- Intralesional: até 1 mL por semana no total (bula-diprospan, bula-betatrinta).
+- **Não usar EV nem subcutâneo**; contraindicada abaixo de 15 anos e, por via IM, na púrpura trombocitopênica idiopática (bula-diprospan, bula-betatrinta).
+- A solução de fosfato, que vai na veia, é outra apresentação.
 
 ### Equivalência
 
@@ -78,5 +88,7 @@ atualizado: 2026-12-31
 ### Nomes comerciais
 
 - Celestone (Cosmed) (bula-celestone).
+- Depósito: Diprospan (Cosmed) e BetaTrinta (Eurofarma) (bula-diprospan, bula-betatrinta).
+- Associada a anti-histamínico: [dexclorfeniramina + betametasona](#farmaco-dexclorfeniramina-betametasona).
 
-**Fontes:** bula-celestone, ms-gestacao-alto-risco, liu-corticoides-2013
+**Fontes:** bula-celestone, bula-diprospan, bula-betatrinta, ms-gestacao-alto-risco, liu-corticoides-2013

@@ -76,6 +76,11 @@ atualizado: 2026-12-30
 - Nos EUA: cápsulas de 25, 50 e 75 mg (bula).
 - Na Espanha: comprimidos de 10 e 25 mg e comprimido de liberação prolongada de 75 mg, trocáveis dose a dose (CIMA).
 
+### Associações
+
+- Com ISRS: TOC refratário, até 75 mg com fluoxetina até 40 mg; **ECG e níveis** (evidência fraca).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -220,4 +225,4 @@ atualizado: 2026-12-30
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Falha ejaculatória em 42% dos homens (bula); galactorreia e prolactina alta (CIMA) |
 | **Coração** | Alonga a condução: QRS, QT e PQ (CIMA) | QRS de 0,10 s ou mais indica gravidade na superdose; bicarbonato EV (bula) |
 
-**Fontes:** fda-clomipramina, cima-clomipramina, rename-2024, anvisa-rdc-985-2025, chembl, del-casale-2019, jalal-2023, atmaca-2020
+**Fontes:** fda-clomipramina, cima-clomipramina, rename-2024, anvisa-rdc-985-2025, chembl, del-casale-2019, jalal-2023, atmaca-2020, btocs-toc-2023

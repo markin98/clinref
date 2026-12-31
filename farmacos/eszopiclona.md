@@ -35,6 +35,11 @@ atualizado: 2026-12-30
 - **EUA (Lunesta):** comprimidos de 1, 2 e 3 mg (bula EUA).
 - Não está na RENAME (RENAME). A bula brasileira foi lida em cópia de terceiros; a versão vigente no bulário da Anvisa não foi conferida.
 
+### Associações
+
+- Com antidepressivo: insônia com depressão; TEPT com insônia (CANMAT 2ª linha).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Idoso
@@ -140,4 +145,4 @@ atualizado: 2026-12-30
 - Em benzodiazepínicos, a modulação de α1 se relaciona à sedação e a de α2 ao efeito ansiolítico (Engin 2022). Não há, nas fontes desta ficha, dado que aplique isso à eszopiclona.
 - O risco de abuso e dependência cresce com a dose e a duração (bula EUA).
 
-**Fontes:** fda-lunesta, anvisa-prysma, rename-2024, anvisa-rdc-985-2025, engin-2022
+**Fontes:** fda-lunesta, anvisa-prysma, rename-2024, anvisa-rdc-985-2025, engin-2022, abs-insonia-2023, canmat-ansiedade-2014

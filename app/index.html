@@ -245,14 +245,19 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .dose-pill{width:fit-content;max-width:100%;padding:8px 14px;margin:4px 0 10px;border:1px solid var(--acc);border-radius:18px;background:var(--acc-s);color:var(--acc);font-size:14px;font-weight:650;line-height:1.35}
 .tema-head{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .tema-head .meta{margin:0}
-.peso{margin:0 0 10px auto;width:fit-content;max-width:100%;display:flex;flex-direction:column;align-items:flex-end;gap:6px;background:none}
+.barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin:8px 0}
+.barra .abrir{margin-left:auto}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.barra .abrir[hidden]{display:none}
+.peso{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:none;max-width:100%}
+.tema-head .peso{margin-left:auto}
 .peso-btn{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:var(--card);color:inherit;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .peso-btn.com{background:var(--acc-s);border-color:var(--acc)}
 .peso .pr{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600}
 .peso .pr[hidden]{display:none}
-.peso input{width:5em;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 8px;font-size:16px;font-weight:600}
+.peso input{width:4.6em;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 8px;font-size:16px;font-weight:600}
 .peso .ib{width:44px;height:44px}
-.peso p{margin:0;font-size:13px;line-height:1.25;color:var(--mut)}
+.peso p{flex-basis:100%;margin:0;font-size:13px;line-height:1.25;color:var(--mut)}
 .alerta{margin:10px 0;border-radius:16px;background:var(--red-s);color:var(--ink);border-left:5px solid var(--red);font-size:14px}
 .alerta>summary{min-height:44px;display:flex;align-items:center;gap:8px;padding:8px 12px;cursor:pointer;list-style:none;font-weight:600;font-size:13px;line-height:1.35}
 .alerta>summary::-webkit-details-marker{display:none}
@@ -260,6 +265,10 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .alerta>summary .cv{flex:none}
 .alerta[open]>summary .cv{transform:rotate(180deg)}
 .alerta>div{padding:0 12px 12px;line-height:1.5}
+.alerta{position:relative}
+.alerta[open]>summary{position:absolute;top:0;right:0;width:44px;justify-content:center;padding:0}
+.alerta[open]>summary span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.alerta[open]>div{padding:12px 44px 12px 12px}
 .tag.kg{background:var(--acc);color:var(--card)}
 .wv{font-variant-numeric:tabular-nums}
 </style>
@@ -465,7 +474,7 @@ function pesoTxt(a){
  const faixa=(f,c)=>nf(f(k1),c)+(k2===undefined?'':'–'+nf(f(k2),c));
  const ref=faixa(x=>x,4)+' '+porKg(u)+(max===null?'':', máx '+nf(max,4)+' '+u);
  return peso?faixa(x=>max===null?x*peso:Math.min(x*peso,max),casas)+' '+u+' ('+ref+')':ref}
-function pesoCampo(){return`<div class="peso"><button type="button" class="peso-btn" aria-expanded="false" aria-controls="pw">Peso</button><div class="pr" id="pw" hidden><label for="pi">kg</label><input id="pi" type="number" inputmode="decimal" min="${PESO_MIN}" max="${PESO_MAX}" step="0.1" value="${peso??''}" placeholder="—" aria-describedby="ps"><button type="button" class="ib" id="px" aria-label="Limpar peso"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><p id="ps"></p></div>`}
+function pesoCampo(){return`<div class="peso"><button type="button" class="peso-btn" aria-expanded="false" aria-controls="pw">Peso</button><div class="pr" id="pw" hidden><label for="pi" class="so-leitor">Peso em kg</label><input id="pi" type="number" inputmode="decimal" min="${PESO_MIN}" max="${PESO_MAX}" step="0.1" value="${peso??''}" placeholder="kg" aria-describedby="ps"><button type="button" class="ib" id="px" aria-label="Limpar peso"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><p id="ps"></p></div>`}
 function pesoAplicar(el){
  const bt=el.querySelector('.peso-btn');if(bt){bt.textContent=peso?'Peso: '+nf(peso,1)+' kg':'Peso';bt.classList.toggle('com',!!peso)}
  el.querySelectorAll('.wv').forEach(s=>s.textContent=pesoTxt(s.dataset.p));
@@ -601,7 +610,7 @@ function fichaCards(b){
  const html=cards.map(c=>{const i=c.blocks.findIndex(z=>z.t==='dose'),pill=i<0?'':c.blocks[i].x,corpo=c.blocks.filter((_,j)=>j!==i);
   const tit=`<span class="tit"><h3>${md(c.title)}</h3>${pill?`<span class="dose-pill">${md(pill)}</span>`:''}</span>`;
   return corpo.length?`<details class="conduta-section passo ficha"${CARD_ABERTO.includes(c.title)?' open':''}><summary>${tit}<span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`:`<div class="conduta-section ficha so">${tit}</div>`}).join('');
- return blocks(intro)+(cards.length>2?'<div class="passos-hd"><span></span><button type="button" class="abrir">Abrir tudo</button></div>':'')+html;
+ return blocks(intro)+html;
 }
 function alertaFicha(al){const n=[...al.matchAll(/\*\*(.+?)\*\*/g)].map(m=>m[1].replace(/[.:]+$/,''));
  return`<details class="alerta"><summary><span>⚠ ${esc(n.join(' · ')||'Alertas')}</span>${I.down}</summary><div>${md(al)}</div></details>`}
@@ -611,12 +620,12 @@ function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
  const em=(x.em||[]).length?`<h3>Usado nas condutas</h3><div class="rows">${x.em.map(k=>row('tema-'+k,{t:T[k].t,s:areaName(T[k].a),ic:I.list},'',paletteForArea(T[k].a))).join('')}</div>`:'';
  const meta=`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span>${sel}</div>`;
  const sobre=`<p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:14px">${esc(x.b)}</p>`;
- const head=meta+(x.abas?'':sobre)+(JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():'');
+ const campo=JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():'',head=meta+(x.abas?'':sobre+campo);
  if(x.abas){const n=x.abas.length;
   /* Ficha com abas: para que serve e nomes comerciais descem para "Sobre", para a dose aparecer primeiro. */
   const is=Math.max(x.abas.findIndex(a=>a.t==='Sobre'),0),temNomes=x.abas[is].b.some(z=>z.t==='h3'&&z.x==='Nomes comerciais');
   const extra=`<h3>Para que serve</h3><p>${esc(x.u)}</p>${x.b&&!temNomes?`<h3>Nomes comerciais</h3><p>${esc(x.b)}</p>`:''}`;
-  return{title:x.n,html:`${head}${alertaFicha(x.al)}<div class="abas" role="tablist" aria-label="Seções da ficha" style="grid-template-columns:repeat(${n},minmax(min-content,1fr))">${x.abas.map((a,i)=>`<button type="button" role="tab" id="ab-${i}" aria-controls="ap-${i}" aria-selected="${i===0}" data-aba="${i}">${esc(a.t)}</button>`).join('')}</div>${x.abas.map((a,i)=>`<section class="aba" role="tabpanel" id="ap-${i}" aria-labelledby="ab-${i}"${i?' hidden':''}>${i===is?extra:''}${fichaCards(a.b)}${i===0?em:''}</section>`).join('')}${fontes(x.f,x.src,x.up)}`}}
+  return{title:x.n,html:`${head}${alertaFicha(x.al)}<div class="abas" role="tablist" aria-label="Seções da ficha" style="grid-template-columns:repeat(${n},minmax(min-content,1fr))">${x.abas.map((a,i)=>`<button type="button" role="tab" id="ab-${i}" aria-controls="ap-${i}" aria-selected="${i===0}" data-aba="${i}">${esc(a.t)}</button>`).join('')}</div><div class="barra">${campo}<button type="button" class="abrir">Abrir tudo</button></div>${x.abas.map((a,i)=>`<section class="aba" role="tabpanel" id="ap-${i}" aria-labelledby="ab-${i}"${i?' hidden':''}>${i===is?extra:''}${fichaCards(a.b)}${i===0?em:''}</section>`).join('')}${fontes(x.f,x.src,x.up)}`}}
  return{title:x.n,html:`${head}<h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${em}${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}${fontes(x.f,x.src,x.up)}`}}
 
 /* Escalas do paciente crítico: itens, pontos e cortes idênticos ao guia anterior (seção escalas).
@@ -927,7 +936,7 @@ let last='inicio';
 let rotaFeita=false;
 const vistas={};let telaAtual='';
 history.scrollRestoration='manual';
-function rotuloAbrir(d){d.querySelectorAll('.abrir').forEach(b=>b.textContent=(b.closest('.aba')||d).querySelector('.passo:not([open])')?'Abrir tudo':'Fechar tudo')}
+function rotuloAbrir(d){const aba=d.querySelector('.aba:not([hidden])');d.querySelectorAll('.abrir').forEach(b=>{if(aba)b.hidden=aba.querySelectorAll('.passo').length<3;b.textContent=(aba||d).querySelector('.passo:not([open])')?'Abrir tudo':'Fechar tudo'})}
 function guardarTela(){if(!telaAtual)return;const d=$('v-det'),aba=d.querySelector('[data-aba][aria-selected=true]');
  vistas[telaAtual]={abertos:[...d.querySelectorAll('details.conduta-section')].map(x=>x.open),aba:aba&&aba.dataset.aba,y:window.scrollY}}
 function voltarTela(v){const d=$('v-det');d.querySelectorAll('details.conduta-section').forEach((x,i)=>x.open=!!v.abertos[i]);
@@ -948,7 +957,7 @@ function route(){
   det.innerHTML=v.html;if(v.tone===undefined)delete det.dataset.tone;else det.dataset.tone=v.tone;det.classList.add('on');$('ttl').textContent=v.title;top.classList.add('sub');$('back').hidden=false;$('fav').hidden=false;
   $('fav').setAttribute('aria-pressed',favs.includes(h));$('fav').setAttribute('aria-label',favs.includes(h)?'Remover dos favoritos':'Favoritar');
   if(k==='ferramenta')TOOL[id].bind(det);
-  if(k==='tema'||k==='farmaco')pesoLigar(det);
+  if(k==='tema'||k==='farmaco'){pesoLigar(det);rotuloAbrir(det)}
   if(!(inicial&&recs[0]===h)){usos[h]=(usos[h]||0)+1;LS.set('usos',usos)}  // recarregar no mesmo item não conta
   recs=[h,...recs.filter(x=>x!==h)].slice(0,8);LS.set('recs',recs);}
  document.querySelectorAll('.nav a').forEach(a=>{const on=a.dataset.tab===(parent||h);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
@@ -957,9 +966,9 @@ function route(){
 }
 $('back').addEventListener('click',()=>{history.length>1?history.back():location.hash=last});
 $('fav').addEventListener('click',()=>{const h=location.hash.slice(1);favs=favs.includes(h)?favs.filter(x=>x!==h):[h,...favs];LS.set('favs',favs);route()});
-document.addEventListener('click',e=>{const ab=e.target.closest('[data-aba]');if(ab){const d=ab.closest('.doc')||document;d.querySelectorAll('[data-aba]').forEach(b=>b.setAttribute('aria-selected',b===ab));d.querySelectorAll('.aba').forEach((p,i)=>p.hidden=String(i)!==ab.dataset.aba);return}
+document.addEventListener('click',e=>{const ab=e.target.closest('[data-aba]');if(ab){const d=ab.closest('.doc')||document;d.querySelectorAll('[data-aba]').forEach(b=>b.setAttribute('aria-selected',b===ab));d.querySelectorAll('.aba').forEach((p,i)=>p.hidden=String(i)!==ab.dataset.aba);if(d.querySelector)rotuloAbrir(d);return}
  const g=e.target.closest('[data-go=busca]');if(g){e.preventDefault();openS()}
- const ab2=e.target.closest('.abrir');if(ab2){const d=ab2.closest('.aba')||ab2.closest('.doc'),abrir=!!d.querySelector('.passo:not([open])');d.querySelectorAll('.passo').forEach(x=>x.open=abrir);rotuloAbrir(ab2.closest('.doc'));return}
+ const ab2=e.target.closest('.abrir');if(ab2){const d=ab2.closest('.doc').querySelector('.aba:not([hidden])')||ab2.closest('.doc'),abrir=!!d.querySelector('.passo:not([open])');d.querySelectorAll('.passo').forEach(x=>x.open=abrir);rotuloAbrir(ab2.closest('.doc'));return}
  const c=e.target.closest('#fchips button');if(c){fcls=c.dataset.k;farmacos()}});
 document.addEventListener('keydown',e=>{const ab=e.target.closest('[data-aba]');if(!ab||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
  const bs=[...ab.parentElement.querySelectorAll('[data-aba]')],i=bs.indexOf(ab),n=bs.length,k={ArrowLeft:(i+n-1)%n,ArrowRight:(i+1)%n,Home:0,End:n-1}[e.key];e.preventDefault();bs[k].focus();bs[k].click()});

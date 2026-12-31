@@ -1,7 +1,7 @@
 ---
 titulo: Olho vermelho — o que não pode passar
-area: infecto
-ordem: 12
+area: oftalmo
+ordem: 1
 tags: olho vermelho conjuntivite glaucoma agudo ângulo fechado uveíte irite ceratite úlcera de córnea esclerite episclerite lente de contato hemorragia subconjuntival oftalmologia fotofobia acetazolamida fluoresceína
 fontes: westjem-olho-vermelho, see-angulo-fechado, azari-conjuntivite, tarlan-hsa
 status: revisado
@@ -45,6 +45,7 @@ Dor intensa, náusea e vômito (simula abdome agudo ou enxaqueca), visão turva 
 - Analgesia e antiemético. **Não usar fenilefrina nem dilatar.**
 - Rever medicamento desencadeante (ex.: topiramato).
 - **Oftalmologista imediatamente:** o tratamento definitivo costuma ser iridotomia a laser.
+- Doses e esquema brasileiro: [glaucoma](#tema-glaucoma).
 
 ### 3. Outros que ameaçam a visão
 
@@ -68,7 +69,7 @@ Dor intensa, náusea e vômito (simula abdome agudo ou enxaqueca), visão turva 
 |---|---|
 | Conjuntivite viral | Lacrimejamento, sintomas de resfriado. Lágrima artificial, compressa fria, higiene das mãos (muito contagiosa) |
 | Conjuntivite bacteriana | Pálpebras grudadas, secreção purulenta, sem coceira. Autolimitada; antibiótico tópico encurta o curso |
-| Conjuntivite alérgica | Coceira. Colírio anti-histamínico |
+| Conjuntivite alérgica | Coceira. Colírio anti-histamínico ([mais](#tema-olho-seco-alergia)) |
 | Secreção purulenta abundante e de início muito rápido | Pensar em **gonococo**: tratamento sistêmico (e clamídia junto) e oftalmologista |
 | Hemorragia subconjuntival | Mancha bem delimitada, indolor. Lubrificante; medir PA; INR se usa varfarina; recorrente: investigar |
 | Episclerite | Vermelhidão em setor, desconforto leve. Lubrificante, anti-inflamatório oral se precisar |
@@ -85,5 +86,13 @@ Olho vermelho agudo é a hiperemia da conjuntiva ou da esclera; vai da hemorragi
 No glaucoma agudo, o fechamento do ângulo impede a drenagem do humor aquoso, a pressão sobe e lesa o nervo óptico.
 
 ## Em outras condutas
+
+[→ Glaucoma e crise aguda](#tema-glaucoma)
+
+[→ Urgências oculares](#tema-urgencias-oculares)
+
+[→ Blefarite, hordéolo e calázio](#tema-blefarite-hordeolo-calazio)
+
+[→ Olho seco e conjuntivite alérgica](#tema-olho-seco-alergia)
 
 [→ Otite, sinusite, conjuntivite e herpes](#tema-orl-oftalmo-pele)
