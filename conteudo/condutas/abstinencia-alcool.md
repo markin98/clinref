@@ -3,9 +3,9 @@ titulo: Abstinência alcoólica
 area: dep
 ordem: 1
 tags: CIWA delirium tremens convulsão tiamina wernicke diazepam lorazepam
-fontes: ciwa-cows · Guia de psiquiatria ClinRef · guia-plantao
+fontes: asam-alcool-abstinencia-2020, asam-delirium-alcool-2004, ciwa-cows · Guia de psiquiatria ClinRef · guia-plantao
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-30
 ---
 
 ## Linha do tempo
@@ -22,8 +22,8 @@ atualizado: 2026-12-07
 ## Tratamento
 
 - **Diazepam 10–20 mg VO** guiado por sintomas (CIWA-Ar), reavaliando a cada 1–2 h — menos dose total que horário fixo. Se for usar horário fixo: 10 mg VO 6/6–8/8 h
-- **Grave ou sem via oral:** diazepam 10 mg EV lento, repetir a cada 15–60 min conforme CIWA-Ar até controle
-- **Delirium tremens** (48–96 h, com confusão, tremor e disautonomia ± febre): benzodiazepínico EV em doses altas + suporte intensivo; se refratário, associar [fenobarbital](#farmaco-fenobarbital) e manejar em urgência/CTI, conforme o Guia de Plantão.
+- **Delirium ou sem via oral:** [diazepam](#farmaco-diazepam) **5 mg EV** (2,5 mg/min); repetir em 5–10 min; se a 2ª dose não bastar, 10 mg na 3ª e na 4ª e **20 mg da 5ª em diante**, a cada 5–10 min, até sedar. Depois, 5–20 mg/h se preciso, para manter sonolência leve (ASAM 2004)
+- **Delirium tremens** (48–96 h, com confusão, tremor e disautonomia ± febre): benzodiazepínico, de preferência EV, até sonolência leve, com suporte intensivo (ASAM 2020); refratário (mais de 150–200 mg de diazepam em 3–4 h), associar [fenobarbital](#farmaco-fenobarbital) e manejar em urgência/CTI (ASAM 2020).
 - **Hepatopatia grave ou idoso:** [lorazepam](#farmaco-lorazepam) 1–4 mg
 - **[Tiamina](#farmaco-tiamina) antes de qualquer glicose:** profilaxia 300 mg/dia; suspeita de Wernicke, dose alta EV — esquema em [Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas)
 - Repor K⁺, Mg²⁺ e fósforo; hidratação cuidadosa

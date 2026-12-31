@@ -5,7 +5,7 @@ ordem: 4
 tags: guia de plantão anafilaxia alergia
 fontes: Guia de Plantão ClinRef, rcuk-anafilaxia-2021, bula-difenidrin
 status: migrado
-atualizado: 2026-12-08
+atualizado: 2026-12-30
 ---
 
 Use diante de anafilaxia ou reação alérgica que exija tratamento e observação no plantão.
@@ -15,7 +15,7 @@ Use diante de anafilaxia ou reação alérgica que exija tratamento e observaç�
 | Droga | Dose |
 |---|---|
 | [Adrenalina](#farmaco-adrenalina) IM 1:1000 (1ª opção), na coxa | Adulto e > 12 anos: **0,5 mg**; 6–12 anos: 0,3 mg; 6 meses a 6 anos: 0,15 mg; < 6 meses: 0,1–0,15 mg. **Repetir após 5 min** se não melhorar (RCUK) |
-| Adrenalina IV (casos graves/PCR) | Diluir 1amp em 9mL SF0,9%, fazer 0,1–0,3mL em 5min |
+| [Adrenalina](#farmaco-adrenalina) EV em infusão: só se refratária (sem resposta a 2 doses IM), com monitor | **1 mg (1 mL) em 100 mL de SF 0,9%** (10 mcg/mL), em bomba, via própria: começar com {peso:0.5-1:mL/h:0} (0,5–1 mL/kg/h) e titular (RCUK). **Sem bolus fora da PCR** ([dose na parada](#tema-parada-cardiorrespiratoria)) |
 | [Metilprednisolona](#farmaco-metilprednisolona) ou [hidrocortisona](#farmaco-hidrocortisona) | 125mg ou 500mg EV |
 | [Difenidramina](#farmaco-difenidramina) ou [Prometazina](#farmaco-prometazina) (Fenergan) | Difenidramina: 10–50 mg IM profunda ou EV, máx. 400 mg/dia (bula). **A bula contraindica na asma aguda e na insuficiência hepática**. Prometazina: IM |
 | Famotidina (anti-H2 adjuvante) | 20mg EV — a ranitidina foi retirada do mercado |

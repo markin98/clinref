@@ -20,12 +20,14 @@ atualizado: 2026-12-30
 > [!dose] 0,5 mg IM na coxa · repetir após 5 min se não melhorar (RCUK)
 - **Adulto e > 12 anos:** 0,5 mL da ampola de 1 mg/mL, sem diluir; 0,3 mg se criança pequena ou pré-púbere (RCUK).
 - Sem resposta após 2 doses IM: anafilaxia refratária, adrenalina EV em infusão (RCUK).
+- **Infusão:** 1 mg (1 mL de 1 mg/mL) em 100 mL de SF 0,9% (10 mcg/mL), em bomba e via própria; começar com {peso:0.5-1:mL/h:0} (0,5–1 mL/kg/h, adulto e criança) e titular; pode ser em veia periférica, com ECG, oximetria e PA a cada 5 min (RCUK).
+- **Bolus EV não é recomendado fora da PCR**; só quem tem prática com vasopressor, enquanto prepara a infusão (RCUK).
 - Bulas: 0,3–0,5 mg; uma das brasileiras espaça 15–20 min (bula BR; bula EUA).
 - Ao repetir, vigiar a gravidade da reação e o efeito cardíaco (bula EUA).
 - Coxa (vasto lateral), com agulha de pelo menos 1/2 polegada para chegar ao músculo; pode ser através da roupa (bula EUA).
 - **Não aplicar no deltoide, na nádega, nos dedos, nas mãos nem nos pés**; não repetir no mesmo ponto (necrose) (bula EUA).
 - Também pode ser SC (bula BR).
-- Se for EV: **sempre diluída (1:10.000) e bem devagar** — 0,5 mg no adulto, a 1 mL/min ou menos (bula BR).
+- A bula brasileira admite 0,5 mg EV diluída a 1:10.000, a 1 mL/min ou menos (bula BR).
 - Conduta: [Anafilaxia e alergias](#tema-anafilaxia-alergia).
 
 ### Parada cardiorrespiratória

@@ -29,6 +29,7 @@ atualizado: 2026-12-30
 > [!dose] 5–50 mcg/kg/min (0,3–3 mg/kg/h) (SATI 2021)
 
 - Bula brasileira: 0,3–4 mg/kg/h (5–66 mcg/kg/min), máximo 4 mg/kg/h (bula BR).
+- **Limite da fonte:** a faixa de 5–50 é de um consenso argentino para SDRA por covid (SATI 2021); não achei diretriz geral de UTI aberta com dose.
 
 - Começar em 5 mcg/kg/min (0,3 mg/kg/h), sem bolus, subindo 5–10 a cada ≥ 5 min (bula EUA).
 - O teto só se ultrapassa se o benefício superar o risco (bula BR).

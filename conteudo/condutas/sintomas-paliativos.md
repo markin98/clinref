@@ -2,58 +2,72 @@
 titulo: Sintomas no paciente em cuidados paliativos
 area: pal
 ordem: 20
-tags: cuidados paliativos dispneia náusea vômito delirium agitação terminal sororoca death rattle secreção tosse escopolamina buscopan octreotide haloperidol midazolam levomepromazina
-fontes: guia-plantao, ancp-paliativos
-status: migrado
-atualizado: 2026-12-08
+tags: cuidados paliativos dispneia náusea vômito delirium agitação terminal sororoca secreção tosse broncorreia escopolamina octreotida haloperidol
+fontes: ms-cp-2023
+status: revisado
+atualizado: 2026-12-30
 ---
 
-Use para controlar dispneia, náusea, delirium e secreção no paciente em cuidados paliativos. Dose de opioide e resgate em [Opioides na dor](#tema-opioides-dor-paliativa).
+Use para controlar dispneia, náusea, delirium e secreção em cuidados paliativos. Opioide e resgate: [Opioides na dor](#tema-opioides-dor-paliativa).
 
-## Dispneia
+## Conduta
 
-| Droga | Dose |
+### 1. Dispneia
+
+> [!resumo] tratar causa · opioide em dose baixa · O₂ só se hipoxemia
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Morfina](#farmaco-morfina) | 5 mg VO ou 2 mg EV/SC a cada 4–6 h; ajustar a cada 24 h | Virgem de opioide, dispneia moderada a intensa | Constipação e sonolência. |
+| Codeína | 30 mg VO a cada 4–6 h | Dispneia leve | Constipação. |
+| Opioide em uso | Aumentar 25%; nas crises, resgate de morfina de 10–15% da dose diária | Já usa opioide | Reavaliar. |
+| [Lorazepam](#farmaco-lorazepam) | 0,5–1 mg VO até 6/6 h | Ansiedade associada | Não usar sem o opioide. |
+
+- **O₂ só no hipoxêmico.** Ventilador, janela aberta, posição e técnicas de respiração ajudam.
+- Refratária: considerar [sedação paliativa](#tema-sedacao-paliativa-fim-de-vida).
+
+### 2. Náusea e vômito
+
+> [!resumo] escolher pela causa · na obstrução, sem procinético
+
+| Situação | O que fazer |
 |---|---|
-| Morfina (1ª linha) — virgem de opioide | 2,5–5 mg VO ou 1–2 mg SC/EV, 4/4 h; titular conforme resposta |
-| Morfina — já em uso de opioide | Aumentar a dose basal em 25–50% |
-| [Midazolam](#farmaco-midazolam) (se ansiedade associada) | 2,5–5 mg SC/EV, ou 5–15 mg/24 h em infusão |
-| O₂ suplementar | **Só se hipoxemia** — no normoxêmico, ventilador ou ar corrente no rosto tem efeito semelhante |
+| Por opioide | [Haloperidol](#farmaco-haloperidol) em dose baixa; [metoclopramida](#farmaco-metoclopramida) se gastroparesia; se persistir, rotacionar o opioide. |
+| Química (fármaco, metabólica) | Haloperidol 1–2 mg EV/SC 2–3×/dia; metoclopramida 10 mg EV/VO 8/8 h; ou [ondansetrona](#farmaco-ondansetrona) 4–8 mg EV 8/8 h. |
+| Estase gástrica | Metoclopramida 10 mg 8/8 h ou bromoprida 10 mg 3×/dia. |
+| Obstrução intestinal maligna | Haloperidol 2–6 mg/dia; somar ondansetrona (até 24 mg/dia) ou dimenidrinato (até 400 mg/dia); [octreotida](#farmaco-octreotida) 50–100 mcg SC a cada 8–12 h ou escopolamina; corticoide; pouca hidratação, considerar sonda. |
+| Hipertensão intracraniana | Corticoide ([dexametasona](#farmaco-dexametasona)). |
 
-Medidas não farmacológicas: cabeceira elevada, ambiente ventilado, técnicas de respiração, presença tranquilizadora.
+- Não somar mecanismos opostos (metoclopramida com escopolamina ou com ondansetrona).
 
-## Náusea e vômito — pela causa provável
+### 3. Delirium e agitação
 
-| Causa provável | Droga de escolha |
-|---|---|
-| Induzida por opioide / gastroparesia | [Metoclopramida](#farmaco-metoclopramida) 10 mg (amp 2 mL = 10 mg) VO/SC/EV 8/8 h |
-| Metabólica (uremia, hipercalcemia, drogas) | [Haloperidol](#farmaco-haloperidol) 1–2 mg (amp 1 mL = 5 mg) VO/SC à noite (ou 0,5–1 mg 12/12 h) |
-| Hipertensão intracraniana | [Dexametasona](#farmaco-dexametasona) 4–8 mg/dia |
-| Obstrução intestinal maligna | Octreotide 100 mcg SC 8/8 h + dexametasona + antiemético; **evitar procinético se obstrução completa** |
-| Refratária / multifatorial | [Ondansetrona](#farmaco-ondansetrona) 4–8 mg (amp 4 mL = 8 mg) 8/8 h; considerar associar classes diferentes |
+> [!resumo] causa reversível · medidas não farmacológicas · haloperidol
 
-## Delirium e agitação terminal
+> [!aviso] **Antes, procurar causa reversível:** dor, retenção urinária, fecaloma, hipoxemia, hipoglicemia, hipercalcemia, infecção, abstinência, efeito de droga.
 
-> [!aviso] **Antes, buscar causas reversíveis:** dor não controlada, retenção urinária, fecaloma, hipoxemia, hipoglicemia, hipercalcemia, infecção, abstinência, efeito de droga.
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Haloperidol](#farmaco-haloperidol) | Idoso 0,5–1 mg; jovem 1–2 mg VO/SC/EV/IM; repetir em 45–60 min; depois a mesma dose 8/8 ou 12/12 h | Delirium hiperativo com risco | Extrapiramidal acima de 4,5 mg/dia; SC é uso fora da bula. |
+| [Risperidona](#farmaco-risperidona) | 0,5–2 mg VO 12/12 h | Alternativa oral | Mais sonolência. |
+| [Quetiapina](#farmaco-quetiapina) | 12,5–100 mg VO até 8/8 h | Alternativa oral | Sonolência. |
 
-| Droga | Dose |
-|---|---|
-| [Haloperidol](#farmaco-haloperidol) (1ª linha) | 0,5–2 mg VO/SC/EV, repetir a cada 30–60 min se necessário; manutenção 1–5 mg/24 h |
-| [Risperidona](#farmaco-risperidona) (VO, delirium hipoativo/leve) | 0,5–1 mg 12/12 h |
-| [Midazolam](#farmaco-midazolam) (agitação refratária) | 2,5–5 mg SC/EV, ou infusão 10–30 mg/24 h |
-| [Levomepromazina](#farmaco-levomepromazina) (refratário) | 6,25–12,5 mg SC 12/12 h |
+- Benzodiazepínico não trata delirium (exceto abstinência ou sedação paliativa).
+- Refratário: considerar sedação paliativa.
 
-> [!nota] **Uso fora da bula:** as bulas de haloperidol (BR, EUA e CIMA) não trazem dose subcutânea nem para delirium, e a via EV não é aprovada nos EUA (ECG se usada). As bulas de levomepromazina não trazem dose SC. A risperidona no delirium também não tem indicação em bula. As doses desta tabela são de prática paliativa (fonte da conduta), não de bula.
+### 4. Sororoca, broncorreia e tosse
 
-## Sororoca e tosse
+> [!resumo] decúbito lateral · menos volume · antimuscarínico
 
-| Sintoma | Droga e dose |
-|---|---|
-| Sororoca (*death rattle*) | Butilbrometo de escopolamina (Buscopan) 20 mg SC/EV 6/6 h, ou 60–120 mg/24 h em infusão |
-| Sororoca (*death rattle*) | Ipratrópio inalatório 40 gotas 4/4 h |
-| Tosse | Codeína 10–20 mg VO 4/4 h; se já usa morfina, aumentar a dose basal |
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Escopolamina](#farmaco-escopolamina) | 20 mg EV ou SC até 6/6 h; infusão SC 40–120 mg/dia | Sororoca; broncorreia | **A bula limita a 100 mg/dia** (uso em cólica). |
+| Atropina colírio 1% | 2 gotas sublinguais até 2/2 h | Sororoca, alternativa | Uso fora da bula. |
+| [Ipratrópio](#farmaco-ipratropio) inalatório | Até 40 gotas 4/4 h | Broncorreia | — |
+| Codeína | 10–20 mg VO até 4/4 h | Tosse | Já em morfina: aumentar até 25% da dose diária. |
 
-Na sororoca, **iniciar o antimuscarínico cedo**: reduz a produção de secreção nova, mas não elimina a já acumulada. Reduzir a hidratação parenteral e posicionar em decúbito lateral. Explicar à família que o ruído em geral não causa sofrimento ao paciente — o desconforto é sobretudo de quem assiste.
+- Na sororoca, rever hidratação e dieta enteral que aumentam a secreção, e explicar à família.
 
 ## Em outras condutas
 
-[Opioides na dor](#tema-opioides-dor-paliativa) | [Via subcutânea (hipodermóclise)](#tema-hipodermoclise) | [Sedação paliativa e últimos dias de vida](#tema-sedacao-paliativa-fim-de-vida) | [Sintomas gastrointestinais](#tema-sintomas-gastrointestinais)
+[Opioides na dor](#tema-opioides-dor-paliativa) · [Hipodermóclise](#tema-hipodermoclise) · [Sedação paliativa](#tema-sedacao-paliativa-fim-de-vida) · [Sintomas gastrointestinais](#tema-sintomas-gastrointestinais)

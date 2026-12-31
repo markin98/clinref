@@ -28,7 +28,9 @@ atualizado: 2026-12-30
 > [!dose] VO 10 mg 3–4×/dia por 24 h → 5 mg 3–4×/dia (bula EUA; CIMA)
 
 - Via oral, depois das primeiras 24 h: conforme a necessidade (bula EUA; CIMA).
-- IM ou EV: 10 mg; depois, 5–10 mg em 3–4 h se preciso (bula EUA).
+- **Delirium ou sem via oral:** 5 mg EV (2,5 mg/min); repetir em 5–10 min; se a 2ª dose não bastar, 10 mg na 3ª e na 4ª e 20 mg da 5ª em diante, a cada 5–10 min, até sedar. Depois, 5–20 mg/h se preciso, para manter sonolência leve (ASAM 2004).
+- Via EV preferida no delirium; vigiar sódio e acidose metabólica nas doses altas repetidas. Mais de 150–200 mg em 3–4 h sem controle: refratário, associar [fenobarbital](#farmaco-fenobarbital) (ASAM 2020).
+- A bula americana dá menos: 10 mg IM ou EV, depois 5–10 mg em 3–4 h (bula EUA).
 - Bula brasileira (agitação, delirium tremens): 0,1–0,2 mg/kg EV a cada 8 h até ceder; depois, VO (bula BR).
 - Conduta: [abstinência alcoólica](#tema-abstinencia-alcool).
 
@@ -201,4 +203,4 @@ atualizado: 2026-12-30
 | **Área tegmentar ventral → núcleo accumbens** | Inibe os interneurônios GABA da área tegmentar ventral pelo α1 e libera os neurônios de dopamina; α2 e talvez α3 também participam do reforço, em camundongos (Engin 2022) | Reforço e risco de abuso (bula EUA) |
 | **Hipocampo** | Reforça a inibição; em camundongos, a tolerância à sedação veio com menos α5 no giro denteado (Engin 2022) | Amnésia anterógrada, maior com a dose (bula EUA) |
 
-**Fontes:** cristalia-compaz, fda-diazepam, fda-diazepam-inj, cima-diazepam, cima-diazepam-inj, rename-2024, anvisa-rdc-985-2025, engin-2022, aes-estado-de-mal
+**Fontes:** asam-alcool-abstinencia-2020, asam-delirium-alcool-2004, cristalia-compaz, fda-diazepam, fda-diazepam-inj, cima-diazepam, cima-diazepam-inj, rename-2024, anvisa-rdc-985-2025, engin-2022, aes-estado-de-mal

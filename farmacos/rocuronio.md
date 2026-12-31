@@ -29,9 +29,9 @@ atualizado: 2026-12-30
 
 ### Manutenção
 
-> [!dose] Infusão: 8–12 mcg/kg/min (0,5–0,72 mg/kg/h) (SATI 2021)
+> [!dose] Infusão: 0,3–0,6 mg/kg/h (5–10 mcg/kg/min) (AMIB/SBPT 2024; bula BR)
 
-- Bula brasileira: infusão de 0,3–0,6 mg/kg/h, ou bolus de 0,15 mg/kg (bula BR).
+- Alternativa à infusão: bolus de 0,15 mg/kg (bula BR).
 
 - Bolus com 25% de recuperação ou 2–3 respostas no TOF (bula BR).
 - Idoso, hepatopatia ou insuficiência renal: bolus 0,075–0,1 mg/kg e infusão 0,3–0,4 mg/kg/h (bula BR).
@@ -118,4 +118,4 @@ atualizado: 2026-12-30
 
 - Esmeron, Rocuron; genéricos.
 
-**Fontes:** cristalia-rocuron, fda-rocuronio, fda-sugamadex, das-2025, sccm-sri-2023, ismp-alta-vigilancia, sati-sedacao-2021
+**Fontes:** cristalia-rocuron, fda-rocuronio, fda-sugamadex, das-2025, sccm-sri-2023, ismp-alta-vigilancia, amib-sbpt-vm-2024

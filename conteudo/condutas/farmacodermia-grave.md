@@ -2,31 +2,80 @@
 titulo: Farmacodermia grave — SSJ/NET e DRESS
 area: pal
 ordem: 17
-tags: guia de plantão farmacodermia grave
-fontes: Guia de Plantão ClinRef
-status: migrado
-atualizado: 2026-12-08
+tags: guia de plantão farmacodermia grave Stevens-Johnson necrólise epidérmica DRESS rash exantema
+fontes: ramb-ssj-net-2016, abd-dress-2025
+status: revisado
+atualizado: 2026-12-30
 ---
 
 Use diante de exantema associado a medicamento com sinais de gravidade ou suspeita de SSJ/NET ou DRESS.
 
 ## Conduta
 
-> [!aviso] **Sinais de alarme em qualquer exantema por droga:** acometimento de **mucosa** (boca, olhos, genital) · dor cutânea desproporcional · bolhas ou descolamento · **sinal de Nikolsky** · edema de face · febre alta · linfonodomegalia · eosinofilia ou transaminases alteradas. Qualquer um deles muda o quadro de "alergia leve" para emergência.
+### 1. Reconhecer o sinal de alarme
 
-|  | SSJ / NET | DRESS |
+> [!resumo] mucosa · dor na pele · bolhas · face · febre · exames
+
+> [!aviso] **Não é "alergia leve" se houver:** lesão de **mucosa** (boca, olhos, genital), dor na pele, bolhas ou descolamento, **Nikolsky**, edema de face, febre, linfonodomegalia, eosinofilia ou transaminases alteradas.
+
+- Listar **todos** os medicamentos e a data de início de cada um.
+- Colher hemograma, função hepática e renal.
+
+### 2. Suspender a droga
+
+> [!resumo] parar já · na dúvida, tirar o que não é essencial
+
+- **Suspender imediatamente.** Sem culpado claro, suspender tudo que não for essencial.
+- Não fazer teste de provocação. Registrar a alergia no prontuário e orientar o paciente.
+
+### 3. SSJ ou NET — tratar como queimado
+
+> [!resumo] UTI ou queimados · suporte · olhos · sem corticoide de rotina
+
+| Situação | O que fazer |
+|---|---|
+| Local | Transferir cedo para **centro de queimados ou UTI** |
+| Suporte | Volume e eletrólitos, temperatura, via aérea, analgesia, nutrição, cuidado da pele como grande queimado; acesso longe das lesões |
+| Olhos | **Avaliação oftalmológica precoce e diária** |
+| Antibiótico | Só com infecção ou piora; **sem profilaxia** |
+| Corticoide, imunoglobulina, ciclosporina | Sem rotina: benefício incerto; decidir com especialista |
+
+### 4. DRESS — corticoide e desmame lento
+
+> [!resumo] prednisona se moderado ou grave · retirada em 1 a 2 meses
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| Corticoide tópico | — | Caso leve, com emoliente e anti-histamínico | Vigiar órgãos. |
+| [Prednisona](#farmaco-prednisona) | {peso:1-1.5:mg:0} VO por dia | Moderado ou grave | **Desmame lento, em 1 a 2 meses**: retirada brusca causa recaída. |
+
+- Repetir hemograma, função hepática e renal; sorologia ou PCR de HHV-6, HHV-7, EBV e CMV.
+- Sem resposta ou com sinais de alarme: especialista (ciclosporina, imunoglobulina, plasmaférese ou pulso de metilprednisolona).
+
+## Definição
+
+| | SSJ / NET | DRESS |
 |---|---|---|
-| Início após a droga | 4 dias a 4 semanas | **2 a 8 semanas** — tardio, e por isso a droga costuma não ser suspeitada |
-| Pele | Máculas dolorosas que confluem, bolhas e **descolamento**. SSJ <10% · sobreposição 10–30% · **NET >30%** da superfície | Exantema morbiliforme extenso, infiltrado, com **edema facial** característico |
-| Mucosa | **Sempre acometida** — ao menos dois sítios: oral, ocular, genital | Pouco ou não acometida |
-| Sistêmico | Febre, desidratação, infecção secundária — comporta-se como grande queimado | **Eosinofilia**, linfócitos atípicos, **hepatite**, nefrite, miocardite, tireoidite tardia |
-| Conduta | **Suspender a droga imediatamente** · cuidado de ferida e reposição volêmica como em queimadura · analgesia · **avaliação oftalmológica precoce** (sequela cega) · transferir para centro de queimados ou UTI · antibiótico só se infecção | **Suspender a droga** · **corticoide sistêmico** ([prednisona](#farmaco-prednisona) 0,5–1mg/kg/dia) com desmame lento, de semanas · monitorar função hepática, renal e cardíaca · vigiar recidiva ao reduzir |
+| Início após a droga | 4 a 28 dias | **2 semanas a 2 meses** |
+| Pele | Máculas dolorosas, bolhas e **descolamento**: SSJ < 10% · sobreposição 10–30% · **NET > 30%** da superfície | Exantema maculopapular extenso com **edema de face** |
+| Mucosa | Em geral dois sítios ou mais | Pouco acometida |
+| Sistêmico | Perda de líquido, infecção | **Eosinofilia**, linfócitos atípicos, fígado, rim, pulmão |
 
-| Drogas mais implicadas |
-|---|
-| **Anticonvulsivantes** — carbamazepina, **lamotrigina**, fenitoína, fenobarbital · **alopurinol** · sulfas (SMX-TMP) · **nevirapina** · AINEs oxicam · antibióticos betalactâmicos · dapsona · [vancomicina](#farmaco-vancomicina) (DRESS) |
+## Quadro clínico
 
-> [!aviso] **Cruzada com [Estabilizadores de humor](#tema-estabilizadores-humor):** a titulação lenta da lamotrigina existe por causa disso, e a associação com valproato dobra o risco. **Rash nas primeiras 8 semanas de lamotrigina: suspender e não reintroduzir.** Registrar a alergia em prontuário e orientar o paciente a nunca mais usar a classe.
+- **SSJ/NET:** pródromo gripal de até uma semana; a lesão começa no tronco, com alvos atípicos e máculas purpúricas que viram bolhas flácidas.
+- **DRESS:** febre, exantema, edema de face, linfonodos e acometimento de órgão, sobretudo o fígado.
+- **Drogas de maior risco:** alopurinol, carbamazepina, [lamotrigina](#farmaco-lamotrigina), fenitoína, fenobarbital, sulfas (SMX-TMP), sulfassalazina, nevirapina, AINE oxicam (SSJ/NET); no DRESS também dapsona, betalactâmicos, minociclina e [vancomicina](#farmaco-vancomicina).
+
+## Diagnóstico diferencial
+
+- Eritema multiforme, pustulose exantemática aguda, pele escaldada estafilocócica, viroses (EBV, CMV, HIV, dengue), doenças autoimunes e hematológicas.
+
+## Complicações e prognóstico
+
+- **SSJ/NET:** sepse é a principal causa de morte; mortalidade em torno de 30% na NET. Sequela ocular, de mucosas e de pele.
+- **DRESS:** mortalidade de 3 a 20%. Meses depois pode surgir tireoidite, diabetes tipo 1 fulminante ou anemia hemolítica: manter seguimento.
+
 ## Em outras condutas
 
-[Anafilaxia e alergias](#tema-anafilaxia-alergia)
+[Anafilaxia e alergias](#tema-anafilaxia-alergia) | [Estabilizadores de humor](#tema-estabilizadores-humor)
