@@ -45,6 +45,13 @@ atualizado: 2026-12-30
 - São 90 mg/kg/dia de amoxicilina, de 3 meses a 12 anos (bula EUA).
 - Para quem usou antibiótico por otite nos últimos 3 meses e tem até 2 anos ou frequenta creche (bula EUA).
 
+### Pele e mordedura — criança, VO
+
+> [!dose] {peso:40-45:mg:0:1000} de 12/12 h (OMS AWaRe 2022)
+
+- São 80–90 mg/kg/dia de amoxicilina. Usar a suspensão de 600 mg/5 mL, como na otite (bula EUA), para não sobrar clavulanato.
+- Duração e quando usar: [Pele e partes moles](#tema-pele-partes-moles).
+
 ### Criança, EV
 
 > [!dose] 30 mg/kg (25 + 5) de 8/8 h · grave: 6/6 h (bula BR)
@@ -118,4 +125,4 @@ EV, adulto (bula BR):
 - **Anticoncepcional oral:** pode perder eficácia (bula EUA).
 - **Probenecida:** não associar (bula EUA).
 
-**Fontes:** br-amoxiclav-fresenius, fda-amoxicilina-clavulanato, fda-augmentin-es, cima-amoxiclav-ev
+**Fontes:** oms-aware-2022, br-amoxiclav-fresenius, fda-amoxicilina-clavulanato, fda-augmentin-es, cima-amoxiclav-ev
