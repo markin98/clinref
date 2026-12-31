@@ -8,7 +8,7 @@ status: revisado
 atualizado: 2026-12-30
 ---
 
-Use diante de crise convulsiva em curso ou crises repetidas. **Crise convulsiva por 5 min ou mais é estado de mal**: tratar.
+Use diante de crise convulsiva em curso ou crises repetidas. **Crise convulsiva por 5 min ou mais é estado de mal**: tratar. Na criança com febre, ver [Emergências pediátricas](#tema-emergencias-pediatricas).
 
 ## Conduta
 
