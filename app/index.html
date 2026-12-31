@@ -37,7 +37,7 @@
 [data-tone="9"]{--cat:light-dark(#A35A08,#E5A048);--cat-s:light-dark(#FCEFE0,#3A2710)}
 [data-tone="10"]{--cat:light-dark(#B5308C,#EE7BA8);--cat-s:light-dark(#FBE9F0,#3A1526)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:8px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -71,8 +71,8 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 
 <style>
 .hello{margin:0 4px 14px;font-size:14px;color:var(--mut)}
-.sbox{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 18px;border-radius:28px;border:1px solid var(--line);background:var(--card2);color:var(--mut);font-size:15px;cursor:pointer;text-align:left}
-.sh{font-size:17px;font-weight:600;margin:26px 4px 12px}
+.sbox{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 18px;border-radius:28px;border:1px solid var(--line);background:var(--card2);color:var(--mut);font-size:14px;cursor:pointer;text-align:left}
+.sh{font-size:16px;font-weight:600;margin:26px 4px 12px}
 .quick-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .quick-head .ib{width:44px;height:44px;color:var(--mut)}
 .quick-head .ib:hover{color:var(--acc)}
@@ -83,7 +83,7 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .tile[data-tone]{transition:border-color .15s ease}
 .tile[data-tone]:hover{border-color:var(--mut);background:color-mix(in srgb,var(--cat-s) 82%,var(--cat))}
 .tile .ic{flex:none;width:36px;height:36px;border-radius:11px;background:var(--line);display:grid;place-items:center;color:var(--ink)}
-.tile .lb{min-width:0;font-size:14.5px;font-weight:500;line-height:1.25;overflow-wrap:anywhere}
+.tile .lb{min-width:0;font-size:14px;font-weight:500;line-height:1.25;overflow-wrap:anywhere}
 .tile:hover{border-color:var(--mut)}
 .tile .ic svg.i{width:20px;height:20px}
 .quick-editor{width:min(560px,calc(100vw - 24px));max-height:min(84vh,760px);padding:0;border:1px solid var(--line);border-radius:24px;background:var(--card);color:var(--ink);box-shadow:0 16px 48px rgba(0,0,0,.28)}
@@ -125,12 +125,12 @@ details.est[open]>summary .cv{transform:rotate(180deg)}
 details.conduta-section{margin:10px 0;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
 details.conduta-section>summary{min-height:58px;padding:12px 14px;display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none}
 details.conduta-section>summary::-webkit-details-marker{display:none}
-details.conduta-section>summary h2{font-size:17px;line-height:1.3;margin:0;flex:1}
+details.conduta-section>summary h2{font-size:16px;line-height:1.3;margin:0;flex:1}
 details.conduta-section>summary .cv{margin-left:auto;color:var(--cat);transition:transform .2s}
 details.conduta-section[open]>summary .cv{transform:rotate(180deg)}
 details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
 .conduta-section-body{padding:4px 14px 14px}
-.conduta-section .selo{flex:none;width:32px;height:32px;border-radius:10px;background:var(--cat-s,var(--acc-s));color:var(--cat,var(--acc));display:grid;place-items:center;font-weight:700;font-size:15px}
+.conduta-section .selo{flex:none;width:32px;height:32px;border-radius:10px;background:var(--cat-s,var(--acc-s));color:var(--cat,var(--acc));display:grid;place-items:center;font-weight:700;font-size:14px}
 .conduta-section.passo>summary h2{border:0;padding-left:0}
 .conduta-section .tit{flex:1;min-width:0}
 .conduta-section .resumo{display:block;margin-top:2px;font-size:13px;line-height:1.35;color:var(--mut)}
@@ -144,16 +144,16 @@ details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
 .sa tr{padding:10px 12px;border-bottom:1px solid var(--line)}
 .sa tr:last-child{border-bottom:0}
 .mt.sa tbody th,.mt.sa td{padding:0;border:0}
-.sa td{margin-top:3px;font-size:15px}
+.sa td{margin-top:3px;font-size:14px}
 .mt.sa tbody th{font-size:13.5px;color:var(--mut)}
 .mt{border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:10px 0;background:var(--card)}
-.mt table{width:100%;border-collapse:collapse;font-size:14.5px}
+.mt table{width:100%;border-collapse:collapse;font-size:14px}
 .mt th,.mt td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .mt thead th{font-size:13px;color:var(--mut);font-weight:600;background:var(--card2)}
 .mt tbody th{font-weight:600}
 .mt tr:last-child>*{border-bottom:0}
 .top.sub h1{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.doc h3{font-size:16px;font-weight:600;margin:20px 2px 8px}
+.doc h3{font-size:15px;font-weight:600;margin:20px 2px 8px}
 </style>
 <main id="main">
 
@@ -173,7 +173,7 @@ details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
 
 <style>
 details.ar{border-bottom:1px solid var(--line)}
-details.ar summary{list-style:none;display:flex;align-items:center;gap:14px;min-height:64px;padding:8px 4px;cursor:pointer;font-size:17px;font-weight:500}
+details.ar summary{list-style:none;display:flex;align-items:center;gap:14px;min-height:64px;padding:8px 4px;cursor:pointer;font-size:16px;font-weight:500}
 details.ar summary .area-icon{width:36px;height:36px;border-radius:11px;background:var(--cat-s);color:var(--cat);display:grid;place-items:center;flex:none}
 details.ar summary .area-name{color:var(--cat)}
 details.ar summary::-webkit-details-marker{display:none}
@@ -195,7 +195,7 @@ details.ar .row:hover{border-left-color:var(--cat)}
 <section class="view sheet" id="v-condutas" aria-label="Condutas"><div id="areas"></div></section>
 
 <style>
-.fi{width:100%;min-height:52px;padding:0 18px;border-radius:26px;border:1px solid var(--line);background:var(--card2);font-size:16px}
+.fi{width:100%;min-height:52px;padding:0 18px;border-radius:26px;border:1px solid var(--line);background:var(--card2);font-size:15px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 6px;scrollbar-width:none}
 .chips button{flex:none;min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:var(--card);font-weight:500;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--acc-s);border-color:var(--acc-s);color:var(--acc)}
@@ -214,7 +214,7 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .doc h2:first-child{margin-top:4px}
 .doc[data-tone] h2{border-left:4px solid var(--cat);padding-left:10px;color:var(--cat)}
 .doc[data-tone] .meta .tag:first-child{background:var(--cat-s);color:var(--cat)}
-.doc[data-tone] .dose,.doc[data-tone] .peso{background:var(--cat-s);color:var(--cat)}
+.doc[data-tone] .dose{background:var(--cat-s);color:var(--cat)}
 .doc[data-tone] .steps li::before{background:var(--cat-s);color:var(--cat)}
 .doc[data-tone] a:not(.go):not(.row){color:var(--cat)}
 .doc[data-tone] .item{border-color:var(--cat-s)}
@@ -222,18 +222,18 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .doc[data-tone] .seg button[aria-pressed=true]{background:var(--cat);border-color:var(--cat);color:var(--bg)}
 .doc[data-tone] .chk input{accent-color:var(--cat)}
 .doc[data-tone] .res{border-left:5px solid var(--cat)}
-.doc p,.doc li{font-size:15px}
+.doc p,.doc li{font-size:14px}
 .doc ul{margin:6px 0;padding-left:20px}.doc li{margin:6px 0}
 .doc b{font-weight:600}
-.cl{border-radius:18px;padding:14px 16px;margin:12px 0;background:var(--card2);font-size:14.5px}
+.cl{border-radius:18px;padding:14px 16px;margin:12px 0;background:var(--card2);font-size:14px}
 .cl.warn{background:var(--red-s);color:var(--ink);border-left:5px solid var(--red)}
 .cl.info{background:var(--acc-s)}
 .cl.ok{background:var(--ok-s)}
 .tc{border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 0;background:var(--card)}
-.tc .k{font-weight:600;font-size:15.5px;margin-bottom:4px}
+.tc .k{font-weight:600;font-size:15px;margin-bottom:4px}
 .tc dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
 .tc dt{font-size:13px;color:var(--mut);font-weight:600;margin-top:6px}
-.tc dd{margin:0;font-size:14.5px}
+.tc dd{margin:0;font-size:14px}
 .steps{counter-reset:s;list-style:none;padding:0!important}
 .steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;margin:10px 0!important}
 .steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--acc-s);color:var(--acc);display:grid;place-items:center;font-weight:600;font-size:14px}
@@ -241,16 +241,25 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .go svg{margin-left:auto}
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .src{font-size:13px;color:var(--mut);margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
-.dose{font-size:16px;font-weight:500;background:var(--acc-s);border-radius:18px;padding:14px 16px}
+.dose{font-size:15px;font-weight:500;background:var(--acc-s);border-radius:18px;padding:14px 16px}
 .dose-pill{width:fit-content;max-width:100%;padding:8px 14px;margin:4px 0 10px;border:1px solid var(--acc);border-radius:18px;background:var(--acc-s);color:var(--acc);font-size:14px;font-weight:650;line-height:1.35}
 .tema-head{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .tema-head .meta{margin:0}
-.peso{width:148px;flex:0 0 148px;background:var(--acc-s);border-radius:14px;padding:8px 10px;margin:0 0 0 auto}
-.peso label{display:block;font-size:13px;font-weight:600}
-.peso .pr{display:flex;align-items:center;gap:4px;margin-top:4px}
+.peso{margin:0 0 10px auto;width:fit-content;max-width:100%;display:flex;flex-direction:column;align-items:flex-end;gap:6px;background:none}
+.peso-btn{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:var(--card);color:inherit;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.peso-btn.com{background:var(--acc-s);border-color:var(--acc)}
+.peso .pr{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600}
+.peso .pr[hidden]{display:none}
 .peso input{width:5em;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 8px;font-size:16px;font-weight:600}
 .peso .ib{width:44px;height:44px}
-.peso p{margin:4px 0 0;font-size:13px;line-height:1.25;color:var(--mut)}
+.peso p{margin:0;font-size:13px;line-height:1.25;color:var(--mut)}
+.alerta{margin:10px 0;border-radius:16px;background:var(--red-s);color:var(--ink);border-left:5px solid var(--red);font-size:14px}
+.alerta>summary{min-height:44px;display:flex;align-items:center;gap:8px;padding:8px 12px;cursor:pointer;list-style:none;font-weight:600;font-size:13px;line-height:1.35}
+.alerta>summary::-webkit-details-marker{display:none}
+.alerta>summary span{flex:1}
+.alerta>summary .cv{flex:none}
+.alerta[open]>summary .cv{transform:rotate(180deg)}
+.alerta>div{padding:0 12px 12px;line-height:1.5}
 .tag.kg{background:var(--acc);color:var(--card)}
 .wv{font-variant-numeric:tabular-nums}
 </style>
@@ -268,7 +277,7 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .seg button{min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card2);font-size:13px;line-height:1.2;padding:4px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--acc);color:var(--card);border-color:var(--acc)}
-.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer;font-size:14px}
 .chk input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--acc);flex:none}
 .res{position:sticky;bottom:calc(96px + env(safe-area-inset-bottom));z-index:3;margin:16px 0;border-radius:22px;padding:14px 18px;background:var(--ink);color:var(--bg);display:flex;align-items:center;gap:14px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
 .res .sc{font-size:34px;font-weight:700;line-height:1}
@@ -278,8 +287,8 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .fld select,.fld input{min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--card2);padding:0 14px;font-size:16px}
 .big{font-size:28px;font-weight:700;line-height:1.1}
 .seg.v{grid-template-columns:minmax(0,1fr)}
-.seg.v button{display:flex;align-items:center;gap:12px;text-align:left;padding:8px 14px;font-size:15px}
-.seg.v b{min-width:1.1em;font-size:17px;font-variant-numeric:tabular-nums}
+.seg.v button{display:flex;align-items:center;gap:12px;text-align:left;padding:8px 14px;font-size:14px}
+.seg.v b{min-width:1.1em;font-size:16px;font-variant-numeric:tabular-nums}
 .chk .pt{margin-left:auto;padding-left:8px;min-width:3.4em;text-align:right;color:var(--mut);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
 </style>
 
@@ -320,6 +329,11 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .srch input{flex:1;min-height:52px;border-radius:26px;border:1px solid var(--line);background:var(--card);padding:0 18px;font-size:16px}
 .srch .bd{flex:1;overflow-y:auto;padding:0 16px 40px;max-width:640px;width:100%;margin:0 auto}
 .srch h3{font-size:13px;color:var(--mut);font-weight:600;margin:18px 4px 4px}
+.ficha{margin:8px 0}
+.ficha .tit{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0;flex:1}
+.ficha h3{margin:0;font-size:15px}
+.ficha .dose-pill{margin:0}
+.ficha.so{display:flex;padding:12px 14px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
 </style>
 <div class="srch" id="srch" role="dialog" aria-modal="true" aria-label="Busca">
   <div class="hd"><button class="ib" id="sx" aria-label="Fechar busca"><svg class="i" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button><input id="sq" type="search" placeholder="Conduta, fármaco, escala, sintoma…" aria-label="Buscar" autocomplete="off"></div>
@@ -360,7 +374,7 @@ const CR=window.CR||{areas:[],T:{},D:[]};
 const T=CR.T,D=CR.D,R=CR.R||{};
 const AREAS=CR.areas.map(a=>[a.id,a.nome,I[a.icone]||I.list,Object.keys(T).filter(k=>T[k].a===a.id).sort((x,y)=>T[x].o-T[y].o||T[x].t.localeCompare(T[y].t,'pt')),a.pendentes||[]]);
 /* Mapeamento das seções antigas para as categorias novas. IDs futuros usam hash estável. */
-const AREA_TONE={emerg:0,cardio:1,resp:2,neuro:3,psiq:5,dep:9,tox:4,infecto:6,gi:7,renal:10,pal:8,cir:4,hemato:0,div:2};
+const AREA_TONE={emerg:0,cardio:1,resp:2,neuro:3,psiq:5,dep:9,tox:4,infecto:6,gi:7,renal:10,pal:8,cir:4,hemato:0,div:2,uro:7,gine:1,oftalmo:6};
 function paletteForArea(id){if(AREA_TONE[id]!==undefined)return AREA_TONE[id];let hash=0;for(const c of String(id))hash=(hash*31+c.charCodeAt(0))>>>0;return hash%11}
 /* Categoria de cada escala, checklist e calculadora (ids das áreas de conteudo/areas.json). */
 const TOOLS_POR_AREA={
@@ -373,7 +387,7 @@ const TOOLS_POR_AREA={
  renal:'sodio potassio calcio-corrigido bicarbonato osmolaridade anion-gap tfg',
  infecto:'dengue'};
 function areaForTool(id){return Object.keys(TOOLS_POR_AREA).find(a=>TOOLS_POR_AREA[a].split(' ').includes(id))}
-const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',SV:'Sono e vigília',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',TX:'Antídotos e reversores',AC:'Anticonvulsivantes',IN:'Diabetes e insulinas',CM:'Pressão, coração e lipídios',RE:'Respiratórios',AH:'Anti-histamínicos',GI:'Gastrointestinais',HO:'Hormônios, tireoide e obstetrícia',RM:'Reumatologia, gota e osso',UR:'Urologia',NE:'Neurologia',EN:'Corticoides',AT:'Coagulação',AB:'Antimicrobianos',ED:'Reposição e eletrólitos',SX:'Sintomáticos: dor, febre e náusea'};
+const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',SV:'Sono e vigília',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',TX:'Antídotos e reversores',AC:'Anticonvulsivantes',IN:'Diabetes e insulinas',CM:'Pressão, coração e lipídios',RE:'Respiratórios',OF:'Oftalmologia',AH:'Anti-histamínicos',GI:'Gastrointestinais',HO:'Hormônios, tireoide e obstetrícia',RM:'Reumatologia, gota e osso',UR:'Urologia',NE:'Neurologia',EN:'Corticoides',AT:'Coagulação',AB:'Antimicrobianos',ED:'Reposição e eletrólitos',SX:'Sintomáticos: dor, febre e náusea'};
 const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
 const QUICK_DEFAULTS=['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-opioides','tema-desmame-bzd','tema-fissura'];
 const QUICK_ICON={'tema-agitacao':I.alert,'tema-abstinencia-alcool':I.bottle,'ferramenta-ciwa':I.calc,'tema-opioides':I.list,'tema-desmame-bzd':I.swap,'tema-fissura':I.bolt};
@@ -451,8 +465,9 @@ function pesoTxt(a){
  const faixa=(f,c)=>nf(f(k1),c)+(k2===undefined?'':'–'+nf(f(k2),c));
  const ref=faixa(x=>x,4)+' '+porKg(u)+(max===null?'':', máx '+nf(max,4)+' '+u);
  return peso?faixa(x=>max===null?x*peso:Math.min(x*peso,max),casas)+' '+u+' ('+ref+')':ref}
-function pesoCampo(){return`<div class="peso"><label for="pi">Peso (kg)</label><div class="pr"><input id="pi" type="number" inputmode="decimal" min="${PESO_MIN}" max="${PESO_MAX}" step="0.1" value="${peso??''}" placeholder="—" aria-describedby="ps"><button type="button" class="ib" id="px" aria-label="Limpar peso"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><p id="ps"></p></div>`}
+function pesoCampo(){return`<div class="peso"><button type="button" class="peso-btn" aria-expanded="false" aria-controls="pw">Peso</button><div class="pr" id="pw" hidden><label for="pi">kg</label><input id="pi" type="number" inputmode="decimal" min="${PESO_MIN}" max="${PESO_MAX}" step="0.1" value="${peso??''}" placeholder="—" aria-describedby="ps"><button type="button" class="ib" id="px" aria-label="Limpar peso"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><p id="ps"></p></div>`}
 function pesoAplicar(el){
+ const bt=el.querySelector('.peso-btn');if(bt){bt.textContent=peso?'Peso: '+nf(peso,1)+' kg':'Peso';bt.classList.toggle('com',!!peso)}
  el.querySelectorAll('.wv').forEach(s=>s.textContent=pesoTxt(s.dataset.p));
  const st=el.querySelector('#ps'),v=el.querySelector('#pi');
  if(st){const invalido=v&&v.value&&!peso;st.hidden=!invalido;st.textContent=invalido?`Use ${PESO_MIN}–${PESO_MAX} kg`:''}
@@ -463,6 +478,8 @@ function pesoLigar(el){
  v.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(salvar,350)});
  v.addEventListener('change',()=>{clearTimeout(t);salvar()});
  el.querySelector('#px').addEventListener('click',()=>{v.value='';salvar();v.focus()});
+ const bt=el.querySelector('.peso-btn'),caixa=el.querySelector('#pw');
+ bt.addEventListener('click',()=>{const abrir=caixa.hidden;caixa.hidden=!abrir;bt.setAttribute('aria-expanded',abrir);if(abrir)v.focus()});
  pesoAplicar(el)}
 const ref=h=>{const[k,...r]=h.split('-');const id=r.join('-');
  if(k==='tema'&&T[id])return{t:T[id].t,s:areaName(T[id].a),ic:I.list};
@@ -575,18 +592,31 @@ function referencia(k){const r=R[k];if(!r)return null;const d=(l,v)=>v&&v!=='—
  return{title:r.n,html:`<div class="meta"><span class="tag">${esc(r.g)}</span></div><div class="tc"><dl>${d('Fonte',r.n)}${d('Versão',r.v)}${d('Situação',r.s)}</dl></div>${r.u?`<a class="go" href="${esc(r.u)}" target="_blank" rel="noopener">Abrir a fonte original ↗${I.chev}</a>`:'<p class="src">Link ainda não registrado.</p>'}<h2>Citada em</h2>${r.c.length?`<div class="rows">${r.c.map(h=>{const o=ref(h);return o?row(h,o):''}).join('')}</div>`:'<p class="src">Ainda não citada em nenhuma conduta ou ficha.</p>'}`}}
 function referencias(){const G={};Object.entries(R).forEach(([k,r])=>(G[r.g]=G[r.g]||[]).push([k,r]));
  return{title:'Referências',html:`<p>Todas as fontes do app: cada uma leva ao link original e às condutas e fichas que a citam.</p>${Object.entries(G).map(([g,l])=>`<h2>${esc(g)}</h2><div class="rows">${l.map(([k,r])=>row('referencia-'+k,{t:r.n,s:(r.c.length?r.c.length+(r.c.length>1?' citações':' citação'):'Sem citação ainda')+(r.u?'':' · sem link'),ic:I.book})).join('')}</div>`).join('')}`}}
+/* Cada subtítulo (###) de uma aba vira um card que abre e fecha; a dose fica visível no cabeçalho. */
+const CARD_ABERTO=['Contraindicações','Alertas graves'];
+function fichaCards(b){
+ const intro=[],cards=[];
+ for(const x of b){if(x.t==='h3')cards.push({title:x.x,blocks:[]});else(cards.length?cards[cards.length-1].blocks:intro).push(x)}
+ if(!cards.length)return blocks(b);
+ const html=cards.map(c=>{const i=c.blocks.findIndex(z=>z.t==='dose'),pill=i<0?'':c.blocks[i].x,corpo=c.blocks.filter((_,j)=>j!==i);
+  const tit=`<span class="tit"><h3>${md(c.title)}</h3>${pill?`<span class="dose-pill">${md(pill)}</span>`:''}</span>`;
+  return corpo.length?`<details class="conduta-section passo ficha"${CARD_ABERTO.includes(c.title)?' open':''}><summary>${tit}<span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`:`<div class="conduta-section ficha so">${tit}</div>`}).join('');
+ return blocks(intro)+(cards.length>2?'<div class="passos-hd"><span></span><button type="button" class="abrir">Abrir tudo</button></div>':'')+html;
+}
+function alertaFicha(al){const n=[...al.matchAll(/\*\*(.+?)\*\*/g)].map(m=>m[1].replace(/[.:]+$/,''));
+ return`<details class="alerta"><summary><span>⚠ ${esc(n.join(' · ')||'Alertas')}</span>${I.down}</summary><div>${md(al)}</div></details>`}
 function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
  const r=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:'';
  const sel=(x.sel||[]).map(([n,v])=>`<span class="tag sel">${esc(n)}${v?': '+esc(v):''}</span>`).join('');
  const em=(x.em||[]).length?`<h3>Usado nas condutas</h3><div class="rows">${x.em.map(k=>row('tema-'+k,{t:T[k].t,s:areaName(T[k].a),ic:I.list},'',paletteForArea(T[k].a))).join('')}</div>`:'';
  const meta=`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span>${sel}</div>`;
- const sobre=`<p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:15px">${esc(x.b)}</p>`;
+ const sobre=`<p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:14px">${esc(x.b)}</p>`;
  const head=meta+(x.abas?'':sobre)+(JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():'');
  if(x.abas){const n=x.abas.length;
   /* Ficha com abas: para que serve e nomes comerciais descem para "Sobre", para a dose aparecer primeiro. */
   const is=Math.max(x.abas.findIndex(a=>a.t==='Sobre'),0),temNomes=x.abas[is].b.some(z=>z.t==='h3'&&z.x==='Nomes comerciais');
   const extra=`<h3>Para que serve</h3><p>${esc(x.u)}</p>${x.b&&!temNomes?`<h3>Nomes comerciais</h3><p>${esc(x.b)}</p>`:''}`;
-  return{title:x.n,html:`${head}<div class="cl warn">${md(x.al)}</div><div class="abas" role="tablist" aria-label="Seções da ficha" style="grid-template-columns:repeat(${n},minmax(min-content,1fr))">${x.abas.map((a,i)=>`<button type="button" role="tab" id="ab-${i}" aria-controls="ap-${i}" aria-selected="${i===0}" data-aba="${i}">${esc(a.t)}</button>`).join('')}</div>${x.abas.map((a,i)=>`<section class="aba" role="tabpanel" id="ap-${i}" aria-labelledby="ab-${i}"${i?' hidden':''}>${i===is?extra:''}${blocks(a.b)}${i===0?em:''}</section>`).join('')}${fontes(x.f,x.src,x.up)}`}}
+  return{title:x.n,html:`${head}${alertaFicha(x.al)}<div class="abas" role="tablist" aria-label="Seções da ficha" style="grid-template-columns:repeat(${n},minmax(min-content,1fr))">${x.abas.map((a,i)=>`<button type="button" role="tab" id="ab-${i}" aria-controls="ap-${i}" aria-selected="${i===0}" data-aba="${i}">${esc(a.t)}</button>`).join('')}</div>${x.abas.map((a,i)=>`<section class="aba" role="tabpanel" id="ap-${i}" aria-labelledby="ab-${i}"${i?' hidden':''}>${i===is?extra:''}${fichaCards(a.b)}${i===0?em:''}</section>`).join('')}${fontes(x.f,x.src,x.up)}`}}
  return{title:x.n,html:`${head}<h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${em}${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}${fontes(x.f,x.src,x.up)}`}}
 
 /* Escalas do paciente crítico: itens, pontos e cortes idênticos ao guia anterior (seção escalas).
@@ -897,7 +927,7 @@ let last='inicio';
 let rotaFeita=false;
 const vistas={};let telaAtual='';
 history.scrollRestoration='manual';
-function rotuloAbrir(d){const b=d.querySelector('.abrir');if(b)b.textContent=d.querySelector('.passo:not([open])')?'Abrir tudo':'Fechar tudo'}
+function rotuloAbrir(d){d.querySelectorAll('.abrir').forEach(b=>b.textContent=(b.closest('.aba')||d).querySelector('.passo:not([open])')?'Abrir tudo':'Fechar tudo')}
 function guardarTela(){if(!telaAtual)return;const d=$('v-det'),aba=d.querySelector('[data-aba][aria-selected=true]');
  vistas[telaAtual]={abertos:[...d.querySelectorAll('details.conduta-section')].map(x=>x.open),aba:aba&&aba.dataset.aba,y:window.scrollY}}
 function voltarTela(v){const d=$('v-det');d.querySelectorAll('details.conduta-section').forEach((x,i)=>x.open=!!v.abertos[i]);
@@ -923,13 +953,13 @@ function route(){
   recs=[h,...recs.filter(x=>x!==h)].slice(0,8);LS.set('recs',recs);}
  document.querySelectorAll('.nav a').forEach(a=>{const on=a.dataset.tab===(parent||h);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
  window.scrollTo(0,0);document.title=$('ttl').textContent+' · ClinRef';
- if(!TABS.includes(h)){telaAtual=h;if(volta&&vistas[h])voltarTela(vistas[h])}
+ if(!TABS.includes(h)){telaAtual=h;if(volta&&vistas[h])voltarTela(vistas[h]);else if(h.startsWith('farmaco-'))abrirAchado(det,$('ttl').textContent)}
 }
 $('back').addEventListener('click',()=>{history.length>1?history.back():location.hash=last});
 $('fav').addEventListener('click',()=>{const h=location.hash.slice(1);favs=favs.includes(h)?favs.filter(x=>x!==h):[h,...favs];LS.set('favs',favs);route()});
 document.addEventListener('click',e=>{const ab=e.target.closest('[data-aba]');if(ab){const d=ab.closest('.doc')||document;d.querySelectorAll('[data-aba]').forEach(b=>b.setAttribute('aria-selected',b===ab));d.querySelectorAll('.aba').forEach((p,i)=>p.hidden=String(i)!==ab.dataset.aba);return}
  const g=e.target.closest('[data-go=busca]');if(g){e.preventDefault();openS()}
- const ab2=e.target.closest('.abrir');if(ab2){const d=ab2.closest('.doc'),abrir=!!d.querySelector('.passo:not([open])');d.querySelectorAll('.passo').forEach(x=>x.open=abrir);rotuloAbrir(d);return}
+ const ab2=e.target.closest('.abrir');if(ab2){const d=ab2.closest('.aba')||ab2.closest('.doc'),abrir=!!d.querySelector('.passo:not([open])');d.querySelectorAll('.passo').forEach(x=>x.open=abrir);rotuloAbrir(ab2.closest('.doc'));return}
  const c=e.target.closest('#fchips button');if(c){fcls=c.dataset.k;farmacos()}});
 document.addEventListener('keydown',e=>{const ab=e.target.closest('[data-aba]');if(!ab||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
  const bs=[...ab.parentElement.querySelectorAll('[data-aba]')],i=bs.indexOf(ab),n=bs.length,k={ArrowLeft:(i+n-1)%n,ArrowRight:(i+1)%n,Home:0,End:n-1}[e.key];e.preventDefault();bs[k].focus();bs[k].click()});
@@ -937,6 +967,11 @@ $('fq').addEventListener('input',farmacos);
 document.addEventListener('toggle',e=>{if(e.target.classList?.contains('passo'))rotuloAbrir(e.target.closest('.doc'))},true);
 
 /* ---------- BUSCA ---------- */
+let termoBusca='';
+function abrirAchado(d,titulo){const q=termoBusca;termoBusca='';const t=q.split(/\s+/).filter(w=>w&&!norm(titulo).includes(w));if(!t.length)return;
+ const c=[...d.querySelectorAll('.ficha')].find(x=>{const s=norm(x.textContent);return t.every(w=>s.includes(w))});if(!c)return;
+ const aba=c.closest('.aba');if(aba)d.querySelector(`[aria-controls="${aba.id}"]`)?.click();c.open=true;c.scrollIntoView({block:'center'})}
+document.addEventListener('click',e=>{if(e.target.closest('#srch a'))termoBusca=norm($('sq').value).trim()},true);
 const IDX=[...Object.entries(T).map(([id,t])=>({h:'tema-'+id,t:t.t,s:areaName(t.a),g:'Condutas',x:norm(t.t+' '+t.tags+' '+JSON.stringify(t.b))})),
  ...D.map(d=>({h:'farmaco-'+d.id,t:d.n,s:d.s+' · '+d.b,g:'Fármacos',x:norm([d.n,d.b,d.s,d.u,d.d,d.al,d.ix,d.g,d.w,d.a,d.p].join(' ')+' '+(d.est?JSON.stringify(d.est):''))})),
  ...TOOLS.flatMap(([g,l])=>l.filter(x=>x[0]&&x[0][0]!=='@').map(([id,n,s])=>({h:'ferramenta-'+id,t:n,s,g:'Ferramentas',x:norm(n+' '+s)}))),

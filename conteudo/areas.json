@@ -66,6 +66,18 @@
   "pendentes": []
  },
  {
+  "id": "uro",
+  "nome": "Urologia",
+  "icone": "drop",
+  "pendentes": []
+ },
+ {
+  "id": "gine",
+  "nome": "Ginecologia e obstetrícia",
+  "icone": "heart",
+  "pendentes": []
+ },
+ {
   "id": "pal",
   "nome": "Dor e paliativos",
   "icone": "leaf",

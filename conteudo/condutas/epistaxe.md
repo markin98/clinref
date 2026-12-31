@@ -1,7 +1,7 @@
 ---
 titulo: Epistaxe
 area: infecto
-ordem: 13
+ordem: 14
 tags: epistaxe sangramento nasal nariz tamponamento nasal anterior posterior cauterização nitrato de prata oximetazolina ácido tranexâmico Kiesselbach área de Little otorrino anticoagulante
 fontes: cmaj-epistaxe, tran-tamponamento-nasal, koskinas-epistaxe, mcclurg-epistaxe
 status: revisado
