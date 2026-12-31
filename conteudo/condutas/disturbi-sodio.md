@@ -2,35 +2,106 @@
 titulo: Distúrbios do sódio
 area: renal
 ordem: 2
-tags: hiponatremia hipernatremia eletrólitos
-fontes: guia-plantao, ese-hiponatremia
-status: migrado
-atualizado: 2026-12-07
+tags: hiponatremia hipernatremia SIADH desmielinização eletrólitos
+fontes: ese-hiponatremia, rmrp-hidroeletrolitico-2003
+status: revisado
+atualizado: 2026-12-31
 ---
 
-Use esta conduta para apoiar o manejo inicial dos distúrbios de sódio, com atenção à velocidade de correção.
+Use diante de sódio sérico fora de 135–145 mEq/L. **O sintoma decide a urgência; a velocidade de correção decide a segurança.**
 
-## Escolha a conduta pelo quadro
+## Conduta
 
-| Situação | Esquema |
+### 1. Hiponatremia — sintoma, tempo e volemia
+
+> [!resumo] sintoma primeiro · descartar glicose alta · volemia
+
+| Situação | O que fazer |
 |---|---|
-| Hiponatremia crônica assintomática (120–129) | Considerar furosemida 40 mg (ampola de 2 mL = 20 mg) 2 vezes ao dia se não houver hipovolemia |
-| Hiponatremia com sintomas graves (vômito, convulsão, rebaixamento) | [NaCl 3%](#farmaco-cloreto-sodio-hipertonico) 150 mL EV em 20 min; dosar Na e repetir 150 mL em 20 min — até 3 vezes, até subir 5 mmol/L; então parar a salina (ESE) |
-| Hiponatremia com sintomas moderadamente graves (náusea, confusão, cefaleia) | NaCl 3% 150 mL EV em 20 min, uma vez; alvo de +5 mmol/L em 24 h (ESE) |
-| Preparo do NaCl 3% | 75 mL de NaCl 20% + 425 mL de água destilada (ou 30 ampolas de NaCl 10% em 700 mL de AD) |
-| Hipernatremia | Água filtrada por SNE 200 mL a cada 6 h, ou NaCl 0,45%, ou SGI 5% a 60 mL/h; correção máxima de 10 mEq/L em 24 h |
+| Vômito, convulsão, sonolência profunda, coma ou desconforto cardiorrespiratório | **Grave:** passo 2. |
+| Náusea, confusão, cefaleia | **Moderadamente grave:** passo 2, um bolus. |
+| Glicose muito alta ou manitol | Hiponatremia hipertônica: tratar a causa. |
+| Sem sintoma importante | Passo 3. |
 
-## Monitorização e segurança da correção
+### 2. Hiponatremia com sintoma — salina 3%
 
-Fórmulas do guia: água corporal total (ACT) ≈ peso × 0,6 (homem) ou × 0,5 (mulher); na hiponatremia, déficit ≈ ACT × elevação desejada do Na (limitada a 8 mEq/L/24 h), volume estimado de NaCl 3% ≈ déficit ÷ 0,513 mEq/mL; na hipernatremia, déficit de água livre ≈ ACT × (Na atual/140 − 1).
+> [!resumo] bolus de NaCl 3% · dosar Na a cada bolus · parar no alvo
 
-O limite de 8–10 mEq/L em 24 h é de segurança. Corrigir hiponatremia crônica rápido demais pode causar síndrome de desmielinização osmótica, que pode surgir 2–6 dias depois com disartria, disfagia, tetraparesia ou síndrome do cativeiro e pode ser irreversível.
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [NaCl 3%](#farmaco-cloreto-sodio-hipertonico) | 150 mL EV em 20 min; dosar Na e repetir até 3 vezes | Sintoma grave | Alvo: subir 5 mmol/L; então parar a salina. |
+| [NaCl 3%](#farmaco-cloreto-sodio-hipertonico) | 150 mL EV em 20 min, uma vez | Moderadamente grave | Alvo: subir 5 mmol/L em 24 h. |
 
-Use limite mais rígido (máximo 8 mEq/24 h) se Na <105, etilismo, desnutrição, hepatopatia ou hipocalemia. Durante correção ativa, dosar sódio a cada 2–4 h.
+- Preparo: 75 mL de NaCl 20% + 425 mL de água destilada (ou 30 ampolas de NaCl 10% + 700 mL de água destilada).
 
-Teto da ESE: no máximo 10 mmol/L nas primeiras 24 h e 8 mmol/L a cada 24 h seguintes, até 130 mmol/L. Se passar, parar o tratamento ativo e discutir com especialista água livre (SG 5%) 10 mL/kg em 1 h e desmopressina 2 mcg EV (não repetir antes de 8 h); o resgate nas primeiras horas ainda pode evitar a lesão.
+### 3. Hiponatremia sem sintoma grave — pela volemia
 
-A correção rápida demais da hipernatremia pode causar edema cerebral.
+> [!resumo] hipovolêmico: salina · eu ou hiper: restringir água
+
+| Situação | O que fazer |
+|---|---|
+| Hipovolêmico (diarreia, vômito, diurético) | SF 0,9% e tratar a perda; suspender o diurético. |
+| Euvolêmico (SIADH, hipotireoidismo, corticoide, drogas) | Restrição hídrica e tratar a causa; diurético de alça conforme o caso. |
+| Hipervolêmico (IC, cirrose, rim) | Restrição hídrica, tratar a doença de base, diurético de alça; **não dar salina hipertônica** de rotina. |
+
+### 4. Limite de correção e resgate
+
+> [!resumo] teto em 24 h · dosar a cada 2–4 h · resgate se passar
+
+- **Teto (ESE):** +10 mmol/L nas primeiras 24 h e +8 a cada 24 h depois, até 130 mmol/L.
+- **Máximo de 8 mEq/L em 24 h** se Na < 105, etilismo, desnutrição, hepatopatia ou hipocalemia.
+- Corrigindo ativamente: sódio a cada 2–4 h.
+- **Passou do teto:** parar o tratamento e discutir com especialista água livre (SG 5%) 10 mL/kg em 1 h e desmopressina 2 mcg EV (não repetir antes de 8 h).
+- **Desmielinização osmótica:** aparece em 2 a 6 dias (disartria, disfagia, tetraparesia, síndrome do cativeiro); pode ser irreversível.
+
+### 5. Hipernatremia
+
+> [!resumo] água pela via enteral · cair devagar · SF só se instável
+
+| Situação | O que fazer |
+|---|---|
+| Instável por perda de volume | SF 0,9% até estabilizar; depois solução hipotônica. |
+| Via enteral disponível | Água por boca ou sonda (preferida). |
+| Sem via enteral | SG 5% ou NaCl 0,45%; quanto mais hipotônica, mais devagar. |
+| Instalada em poucas horas | Pode cair 1 mEq/L por hora. |
+| Crônica ou de duração desconhecida | 0,5 mEq/L por hora; **no máximo 10 mEq/L em 24 h**. |
+
+- Volume: déficit de água livre abaixo, mais as perdas. Alvo: 145 mEq/L.
+- **Cair rápido demais causa edema cerebral** e convulsão.
+
+## Fórmulas
+
+- Água corporal total (ACT) ≈ peso × 0,6 (homem) ou 0,5 (mulher); no idoso, 0,5 e 0,45.
+- Quanto 1 L de solução muda o Na = (Na da solução − Na sérico) ÷ (ACT + 1).
+- Déficit de sódio ≈ ACT × elevação desejada; volume de NaCl 3% ≈ déficit ÷ 0,513 mEq/mL.
+- Déficit de água livre ≈ ACT × (Na atual ÷ 140 − 1).
+- Sódio por litro (mEq): NaCl 3% 513 · SF 0,9% 154 · Ringer lactato 130 · NaCl 0,45% 77 · SG 5% 0.
+- As fórmulas só estimam: **conferir com o sódio dosado**.
+
+## Definição
+
+- **Hiponatremia:** Na < 136 mEq/L. **Hipernatremia:** Na > 145 mEq/L.
+
+## Fisiopatologia
+
+- Hiponatremia costuma ser excesso de água (SIADH, rim que não excreta); a água entra no neurônio (edema cerebral).
+- Hipernatremia é falta de água ou ganho de sódio; o neurônio desidrata. Mais comum em quem não consegue beber.
+
+## Quadro clínico
+
+- Em geral não há sintoma até cerca de 125 mEq/L; o quadro é neurológico e pesa mais quando a mudança é rápida.
+- Hipernatremia: agitação, letargia, irritabilidade, depois tremor, hiperreflexia e ataxia.
+
+## Diagnóstico
+
+- Glicemia, osmolaridade, função renal; volemia ao exame.
+- Sódio urinário: < 20 mEq/L sugere perda fora do rim; > 20, perda renal, SIADH ou diurético.
+- Osmolalidade urinária > 200 mOsm/kg mostra urina inapropriadamente concentrada.
+- Pensar em tiazídico, pós-operatório, SIADH, polidipsia, hipotireoidismo e insuficiência adrenal.
+
+## Diagnóstico diferencial
+
+- Pseudo-hiponatremia: triglicéride, colesterol ou proteína muito altos.
 
 ## Em outras condutas
 

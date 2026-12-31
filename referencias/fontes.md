@@ -1450,3 +1450,24 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | sbd-hh-critico-2025 | Sociedade Brasileira de Diabetes — Hiperglicemia hospitalar no paciente crítico (08/2025) | 2025 | vigente | https://diretriz.diabetes.org.br/hiperglicemia-hospitalar-no-paciente-critico/ |
 | sbd-hh-naocritico-2025 | Sociedade Brasileira de Diabetes — Manejo da hiperglicemia hospitalar em pacientes não críticos (07/2025) | 2025 | vigente | https://diretriz.diabetes.org.br/manejo-da-hiperglicemia-hospitalar-em-pacientes-nao-criticos/ |
 | sbd-shh-2025 | Sociedade Brasileira de Diabetes — Manejo da síndrome hiperglicêmica hiperosmolar não cetótica (06/2025) | 2025 | vigente | https://diretriz.diabetes.org.br/manejo-da-sindrome-hiperglicemica-hiperosmolar-nao-cetotica-shhnc/ |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| aabb-hemacias-2023 | Carson JL et al. — Red Blood Cell Transfusion: 2023 AABB International Guidelines, JAMA 2023 (resumo) | 2023 | vigente | https://doi.org/10.1001/jama.2023.12914 |
+| anvisa-hemovigilancia-2022 | ANVISA — Manual para o Sistema Nacional de Hemovigilância no Brasil (IN 196/2022), cópia do Hemocentro de Ribeirão Preto | 2022 | vigente | https://www.hemocentro.fmrp.usp.br/wp-content/uploads/2022/12/Marco-Nacional-de-Hemovigila%CC%82ncia-2022.pdf |
+| conitec-dmo-drc-2022 | Conitec — Relatório de recomendação do PCDT DMO-DRC (cita os critérios de paratireoidectomia da diretriz da SBN de 2021) | 2022 | vigente | https://www.gov.br/conitec/pt-br/midias/relatorios/2022/Relatrioderecomendao_PCDTDMODRC_FINAL.pdf/@@download/file |
+| fresenius-bicarbonato | Fresenius Kabi Brasil — bicarbonato de sódio 84 mg/mL: bula do profissional (aprovada pela Anvisa em 25/06/2026) | 2026 | vigente | https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Bicarbonato%20de%20Sodio%20-%20Bula%20Profissional%20da%20Sa%C3%BAde.pdf.coredownload.inline.pdf |
+| hcrp-hipomagnesemia | Okino VT — Hipomagnesemia na sala de urgência, Revista QualidadeHC (HC-FMRP-USP), atualização de 2017 | 2017 | vigente | https://www.hcrp.usp.br/revistaqualidade/uploads/Artigos/215/215.pdf |
+| ionclor-bula-br | Ionclor (cloreto de potássio 60 mg/mL, solução oral): bula em cópia do Consulta Remédios; data de aprovação e versão vigente não conferidas | consultada em 2026-12 | vigente | https://consultaremedios.com.br/ionclor/bula |
+| kdigo-lra-2012 | KDIGO — Clinical Practice Guideline for Acute Kidney Injury, Kidney Int Suppl 2012;2:1-138 | 2012 | vigente | https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf |
+| mint-2023 | Carson JL et al. — Restrictive or Liberal Transfusion Strategy in Myocardial Infarction and Anemia (MINT), N Engl J Med 2023 (resumo) | 2023 | vigente | https://doi.org/10.1056/NEJMoa2307983 |
+| ms-hemocomponentes-2015 | Brasil, Ministério da Saúde — Guia para o uso de hemocomponentes, 2ª ed., 1ª reimpressão | 2015 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/guia_uso_hemocomponentes_2ed.pdf |
+| pamidrom-bula-br | Cristália — Pamidrom (pamidronato dissódico): bula do profissional (Brasil, aprovada pela Anvisa em 27/05/2026) | 2026 | vigente | https://www.cristalia.com.br/produto/268/bula-profissional |
+| pcdt-dmo-drc-2022 | Ministério da Saúde — PCDT do Distúrbio Mineral Ósseo na DRC, versão resumida (Portaria Conjunta nº 15/2022) | 2022 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/resumidos/20230213_PCDT_Resumido_DMO_DRC_final.pdf/@@download/file |
+| rmrp-acido-base-2012 | Carlotti APCP — Abordagem clínica dos distúrbios do equilíbrio ácido-base, Medicina (Ribeirão Preto) 2012;45:244-262 | 2012 | vigente | https://www.revistas.usp.br/rmrp/article/download/47601/51341/57595 |
+| rmrp-calcio-2003 | Paula FJA, Foss MC — Tratamento da hipercalcemia e hipocalcemia, Medicina (Ribeirão Preto) 2003;36:370-374 | 2003 | vigente | https://revistas.usp.br/rmrp/article/download/736/750/1438 |
+| rmrp-hidroeletrolitico-2003 | Vieira Neto OM, Moysés Neto M — Distúrbios do equilíbrio hidroeletrolítico (sódio e potássio), Medicina (Ribeirão Preto) 2003;36:325-337 | 2003 | vigente | https://revistas.usp.br/rmrp/article/download/730/744/1426 |
+| rollin-cushing-2003 | Rollin GAFS, Czepielewski MA — Síndrome de Cushing: é possível simplificar e padronizar sua abordagem diagnóstica?, Arq Bras Endocrinol Metab 2003;47(4) | 2003 | vigente | https://www.scielo.br/j/abem/a/kV5zj4wPVNjY9ph36CDMNdC/?lang=pt |
+| slowk-bula-br | Slow-K (cloreto de potássio 600 mg, GSK Brasil): bula aprovada pela Anvisa em jul/2018, cópia hospedada pela Drogasil; versão vigente não conferida no bulário | 2018 | vigente | https://img.drogasil.com.br/raiadrogasil_bula/Slow-K.pdf |
