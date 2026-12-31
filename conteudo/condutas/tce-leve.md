@@ -3,7 +3,7 @@ titulo: TCE leve
 area: emerg
 ordem: 42
 tags: traumatismo cranioencefálico trauma de crânio batida na cabeça concussão Glasgow tomografia criança PECARN anticoagulado idoso alta observação
-fontes: msd-tce, es-hinsg-tce-2026
+fontes: msd-tce, es-hinsg-tce-2026, iff-tce-leve-2026
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -48,6 +48,8 @@ Politrauma: [avaliação inicial](#tema-avaliacao-inicial-xabcde).
 | Baixo risco de lesão importante | Alta com orientação |
 | Com risco | TC de crânio |
 | Com risco, mas sem alteração mental, sinal de fratura ou Glasgow 14 | Observar 4–6 h pode substituir a TC |
+| Glasgow 15 com fratura palpável, hematoma não frontal, desmaio > 5 s ou mecanismo grave | Observar cerca de 6 h desde o trauma |
+| Suspeita de maus-tratos | TC, mesmo no trauma leve |
 | Distúrbio de coagulação (ex.: hemofilia) | TC sempre |
 | Moderado ou grave | TC e UTI pediátrica |
 

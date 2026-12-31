@@ -28,7 +28,7 @@ atualizado: 2026-12-30
 
 ### Criança (≥ 2 meses, até 40 kg): apendicite ou peritonite
 
-> [!dose] 2–12 anos: {peso:112.5:mg} por dose, de 8/8 h (bula BR)
+> [!dose] 2–12 anos: {peso:112.5:mg:0:4500} por dose, de 8/8 h (bula BR)
 
 - De 5 a 14 dias, pelo menos 48 h depois de resolvido (bula BR).
 - **2 a 9 meses:** 90 mg/kg por dose, de 8/8 h (bula EUA).
@@ -37,7 +37,7 @@ atualizado: 2026-12-30
 
 ### Criança (≥ 2 meses, até 40 kg): pneumonia hospitalar
 
-> [!dose] Acima de 9 meses: {peso:112.5:mg} por dose, de 6/6 h (bula EUA)
+> [!dose] Acima de 9 meses: {peso:112.5:mg:0:4500} por dose, de 6/6 h (bula EUA)
 
 - **2 a 9 meses:** 90 mg/kg por dose, de 6/6 h (bula EUA).
 

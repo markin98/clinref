@@ -32,4 +32,4 @@ atualizado: 2026-12-31
 
 - Tomar com 2 horas de intervalo de outros medicamentos (br-metamucil).
 
-**Fontes:** br-metamucil
+**Fontes:** br-metamucil, cmed-pmc-2026

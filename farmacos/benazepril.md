@@ -20,7 +20,7 @@ atualizado: 2026-12-31
 
 ### Pediatria
 
-- A partir de 6 anos, com TFG > 30: {peso:0.2:mg} 1×/dia; máx. 0,6 mg/kg (fda-benazepril).
+- A partir de 6 anos, com TFG > 30: {peso:0.2:mg:1:40} 1×/dia; máx. 0,6 mg/kg (fda-benazepril).
 
 ## Ajustes
 
@@ -38,4 +38,4 @@ atualizado: 2026-12-31
 
 - Hipersensibilidade a IECA; angioedema prévio; sacubitril (intervalo de 36 h) (fda-benazepril).
 
-**Fontes:** sbc-has-2025, fda-benazepril
+**Fontes:** sbc-has-2025, fda-benazepril, anvisa-cmed

@@ -24,4 +24,4 @@ atualizado: 2026-12-31
 
 - Cetoacidose, cirrose, doença inflamatória intestinal, úlcera colônica, obstrução parcial ou predisposição a obstrução (fda-acarbose).
 
-**Fontes:** fda-acarbose
+**Fontes:** fda-acarbose, anvisa-cmed

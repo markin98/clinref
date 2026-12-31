@@ -28,4 +28,4 @@ atualizado: 2026-12-31
 
 - Menores de 18 anos (br-zanidip).
 
-**Fontes:** br-zanidip, sbc-has-2025
+**Fontes:** br-zanidip, sbc-has-2025, cmed-pmc-2026

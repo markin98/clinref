@@ -23,4 +23,4 @@ atualizado: 2026-12-31
 
 - Hipersensibilidade; coagulopatia, anticoagulante ou antiagregante exigem vigilância (br-tebonin).
 
-**Fontes:** br-tebonin
+**Fontes:** br-tebonin, cmed-pmc-2026

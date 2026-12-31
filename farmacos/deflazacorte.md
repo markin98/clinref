@@ -36,4 +36,4 @@ atualizado: 2026-12-31
 
 - Infecções mascaradas ou novas; vacinas vivas; supressão do eixo (br-calcort).
 
-**Fontes:** br-calcort
+**Fontes:** br-calcort, cmed-pmc-2026, anvisa-cmed

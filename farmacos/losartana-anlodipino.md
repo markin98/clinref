@@ -30,4 +30,4 @@ atualizado: 2026-12-31
 
 - Alergia aos componentes; angioedema prévio com BRA ou antagonista de cálcio; choque cardiogênico, estenose aórtica, angina instável (br-branta).
 
-**Fontes:** br-branta
+**Fontes:** br-branta, cmed-pmc-2026

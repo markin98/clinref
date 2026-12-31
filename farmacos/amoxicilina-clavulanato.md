@@ -40,7 +40,7 @@ atualizado: 2026-12-30
 
 ### Otite média recorrente ou persistente — criança até 40 kg
 
-> [!dose] {peso:45:mg} de 12/12 h por 10 dias, suspensão 600 mg/5 mL (bula EUA)
+> [!dose] {peso:45:mg:0:1000} de 12/12 h por 10 dias, suspensão 600 mg/5 mL (bula EUA)
 
 - São 90 mg/kg/dia de amoxicilina, de 3 meses a 12 anos (bula EUA).
 - Para quem usou antibiótico por otite nos últimos 3 meses e tem até 2 anos ou frequenta creche (bula EUA).

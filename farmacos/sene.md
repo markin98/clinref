@@ -30,4 +30,4 @@ atualizado: 2026-12-31
 
 - Constipação crônica, obstrução, estenose, atonia, doença inflamatória intestinal, hipersensibilidade (br-naturetti).
 
-**Fontes:** br-naturetti
+**Fontes:** br-naturetti, cmed-pmc-2026

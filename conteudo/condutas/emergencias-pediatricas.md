@@ -51,7 +51,9 @@ Use na criança com convulsão com febre, reação alérgica grave ou parada.
 
 > [!resumo] RCP já · chamar ajuda
 
-> [!aviso] A conduta de PCR do app é **de adulto**: não usar as doses nem as cargas dela na criança. Seguir o protocolo pediátrico do serviço (PALS).
+> [!aviso] Doses e cargas da criança estão na conduta pediátrica; **não usar as de adulto**.
+
+[→ PCR na criança](#tema-pcr-crianca)
 
 [→ Parada cardiorrespiratória (adulto)](#tema-parada-cardiorrespiratoria)
 

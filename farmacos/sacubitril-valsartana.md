@@ -27,7 +27,7 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] A partir de 1 ano, < 40 kg: {peso:1.6:mg:0} 12/12 h (bula EUA)
+> [!dose] A partir de 1 ano, < 40 kg: {peso:1.6:mg:0:200} 12/12 h (bula EUA)
 
 - Alvo de 3,1 mg/kg (soma dos dois), com ajuste a cada 2 semanas; abaixo de 40 kg, preferir a suspensão; a partir de 40 kg há tabela própria na bula (bula EUA).
 

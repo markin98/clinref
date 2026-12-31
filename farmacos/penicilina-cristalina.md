@@ -29,7 +29,7 @@ atualizado: 2026-12-30
 
 ### Criança
 
-> [!dose] {peso:100000-250000:UI:0}/dia EV, de 6/6 h (bula BR)
+> [!dose] {peso:100000-250000:UI:0:30000000}/dia EV, de 6/6 h (bula BR)
 
 - **Meningite:** 250.000 UI/kg/dia, a cada 3–6 h; no neonato, 150.000–250.000 a cada 4–6 h (bula BR).
 - **Recém-nascido até 7 dias:** < 2 kg, 50.000 UI/kg/dia 12/12 h; > 2 kg, 75.000 8/8 h (bula BR).

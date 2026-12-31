@@ -23,7 +23,7 @@ atualizado: 2026-12-31
 > [!dose] 6–12 anos: 50 mg 12/12 h · 3–6 anos: 25 mg 12/12 h (bula)
 
 - Xarope pediátrico: 10 mL e 5 mL (bula-brondilat).
-- 2–3 anos: 2 mg/kg/dia em 2 tomadas; por dia: {peso:2:mg:0} (bula-brondilat).
+- 2–3 anos: 2 mg/kg/dia em 2 tomadas; por dia: {peso:2:mg:0:200} (bula-brondilat).
 - Menor de 2 anos: contraindicado (bula-brondilat).
 
 ### Apresentações

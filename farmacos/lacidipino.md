@@ -30,4 +30,4 @@ atualizado: 2026-12-31
 
 - Hipersensibilidade; estenose aórtica grave (br-lacipil).
 
-**Fontes:** br-lacipil, sbc-has-2025
+**Fontes:** br-lacipil, sbc-has-2025, cmed-pmc-2026

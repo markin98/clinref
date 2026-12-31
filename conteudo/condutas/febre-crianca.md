@@ -54,7 +54,7 @@ A altura da febre não serve sozinha para dizer que é grave.
 | Sem ITU, com leucócitos ≥ 20.000 ou neutrófilos ≥ 10.000 | Hemocultura e radiografia de tórax |
 
 - Radiografia alterada: tratar pneumonia.
-- Radiografia normal (risco de bacteremia oculta): [ceftriaxona](#farmaco-ceftriaxona) {peso:50:mg:0} IM 1×/dia, reavaliando todo dia até sair a cultura.
+- Radiografia normal (risco de bacteremia oculta): [ceftriaxona](#farmaco-ceftriaxona) {peso:50:mg:0:4000} IM 1×/dia, reavaliando todo dia até sair a cultura.
 
 ### 4. Antitérmico — pelo desconforto
 
@@ -65,8 +65,8 @@ Dar quando a febre traz desconforto (choro, irritabilidade, menos atividade, ape
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Paracetamol](#farmaco-paracetamol)** | {peso:15:mg:0:480} VO 6/6 h | Único indicado abaixo de 1 mês (dose pela idade gestacional) | Máximo diário e faixas de peso na ficha |
-| [Dipirona](#farmaco-dipirona) | {peso:10:mg:0} por dose, 6/6 a 8/8 h | Alternativa | **Contraindicada < 3 meses ou < 5 kg**; conferir mg por gota |
-| [Ibuprofeno](#farmaco-ibuprofeno) | {peso:20-30:mg:0}/dia, em doses de 6/6 a 8/8 h | A partir de 3 meses e 5 kg | **Não usar na suspeita de dengue** |
+| [Dipirona](#farmaco-dipirona) | {peso:10:mg:0:1000} por dose, 6/6 a 8/8 h | Alternativa | **Contraindicada < 3 meses ou < 5 kg**; conferir mg por gota |
+| [Ibuprofeno](#farmaco-ibuprofeno) | {peso:20-30:mg:0:2400}/dia, em doses de 6/6 a 8/8 h | A partir de 3 meses e 5 kg | **Não usar na suspeita de dengue** |
 
 ### 5. Alta e retorno
 

@@ -34,4 +34,4 @@ atualizado: 2026-12-31
 
 - Pode exigir suspensão no contraste iodado (fda-lina-met).
 
-**Fontes:** fda-lina-met
+**Fontes:** fda-lina-met, cmed-pmc-2026

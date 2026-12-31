@@ -81,6 +81,7 @@ atualizado: 2026-12-30
 ### Lactação
 
 - **Contraindicada na amamentação**: passa para o leite (bula BR).
+- Na prática: não usar de rotina. Bula: contraindicada; MS 2010: uso criterioso; SBP 2017: compatível.
 
 ## Segurança
 

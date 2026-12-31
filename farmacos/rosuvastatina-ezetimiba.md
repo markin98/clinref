@@ -30,4 +30,4 @@ atualizado: 2026-12-31
 
 - Ciclosporina, hepatopatia ativa ou transaminases > 3× o limite, TFG < 30, miopatia (br-trezete).
 
-**Fontes:** br-trezete
+**Fontes:** br-trezete, cmed-pmc-2026

@@ -37,4 +37,4 @@ atualizado: 2026-12-31
 
 - Evitar álcool, sultoprida e levodopa (br-neuleptil).
 
-**Fontes:** br-neuleptil
+**Fontes:** br-neuleptil, cmed-pmc-2026

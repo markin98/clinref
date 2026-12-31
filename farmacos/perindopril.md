@@ -42,4 +42,4 @@ atualizado: 2026-12-31
 - Angioedema prévio (com IECA, hereditário ou idiopático); hipersensibilidade (fda-perindopril).
 - Alisquireno em diabético (fda-perindopril).
 
-**Fontes:** sbc-has-2025, fda-perindopril
+**Fontes:** sbc-has-2025, fda-perindopril, cmed-pmc-2026

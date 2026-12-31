@@ -51,6 +51,7 @@ atualizado: 2026-12-30
 ### Lactação
 
 - Passa para o leite: suspender a amamentação ou o remédio (bula).
+- Na prática: evitar se der. Bula: suspender o remédio ou o peito; MS 2010: uso criterioso; SBP 2017: compatível.
 
 ## Segurança
 

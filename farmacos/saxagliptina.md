@@ -31,4 +31,4 @@ atualizado: 2026-12-31
 
 - Reação de hipersensibilidade grave prévia (fda-saxagliptina).
 
-**Fontes:** fda-saxagliptina
+**Fontes:** fda-saxagliptina, cmed-pmc-2026

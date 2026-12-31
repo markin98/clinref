@@ -3,7 +3,7 @@ titulo: Medicamentos na gestação e amamentação
 area: gine
 ordem: 6
 tags: grávida lactante teratogênico analgésico náusea azia antibiótico leite materno contraindicado
-fontes: ms-amamentacao-medicamentos, ms-cab32-prenatal, ms-gestacao-alto-risco
+fontes: ms-amamentacao-medicamentos, ms-cab32-prenatal, ms-gestacao-alto-risco, sbp-amamentacao-2017
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -39,18 +39,25 @@ Use antes de prescrever para gestante ou lactante. Conferir a ficha do fármaco;
 
 ### 3. Na amamentação
 
-> [!resumo] quase sempre dá para manter · escolher o compatível
+> [!resumo] quase sempre dá para manter · preferir o sem restrição
 
-Classificação do MS. Vigiar o lactente; prematuro e recém-nascido pedem mais cautela.
+Classificação do MS (dipirona: ver abaixo). Vigiar o lactente; prematuro e recém-nascido pedem mais cautela.
 
 | Situação | Fármacos |
 |---|---|
-| **Compatíveis** | Paracetamol, dipirona, ibuprofeno, amoxicilina, cefalexina, metronidazol, fluconazol, metildopa, propranolol, prednisona, insulina, levotiroxina |
-| **Uso criterioso** | Codeína, tramadol, nifedipino, ciprofloxacino, doxiciclina, sulfametoxazol-trimetoprima (melhor no bebê a termo e após o período neonatal), metoclopramida, loratadina |
+| **Compatíveis** | Paracetamol, ibuprofeno, amoxicilina, cefalexina, metronidazol, fluconazol, metildopa, propranolol, prednisona, insulina, levotiroxina |
+| **Uso criterioso** | Codeína, tramadol, dipirona, nifedipino, ciprofloxacino, doxiciclina, sulfametoxazol-trimetoprima (melhor no bebê a termo e após o período neonatal), metoclopramida, loratadina |
 | **Contraindicados** | Amiodarona, quimioterápicos, radioiodo (I-131) |
 | Reduzem o leite | Cabergolina, bromocriptina, anticoncepcional com estrogênio |
 
-> [!aviso] Bulas brasileiras são mais restritivas que o MS para [dipirona](#farmaco-dipirona), [metoclopramida](#farmaco-metoclopramida), [nifedipino](#farmaco-nifedipino) e [loratadina](#farmaco-loratadina): ver a ficha e decidir caso a caso.
+**Quando a bula é mais restritiva:** a bula vale para a contraindicação. Na prática, não começar por estes; se a mãe já tomou, o MS não manda suspender a amamentação.
+
+| Fármaco | Bula × diretriz | Na prática |
+|---|---|---|
+| [Dipirona](#farmaco-dipirona) | Bula: não amamentar até 48 h após; MS: compatível; SBP: possivelmente perigosa | Usar paracetamol ou ibuprofeno |
+| [Metoclopramida](#farmaco-metoclopramida) | Bula: contraindicada; MS: criterioso; SBP: compatível | Medidas sem remédio primeiro |
+| [Nifedipino](#farmaco-nifedipino) | Bula: contraindicado; MS: criterioso; SBP: compatível | Preferir metildopa |
+| [Loratadina](#farmaco-loratadina) | Bula: suspender o remédio ou o peito; MS: criterioso; SBP: compatível | Evitar o remédio se der |
 
 - Anticoncepção no puerpério: [contracepção](#tema-contracepcao-sua).
 

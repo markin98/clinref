@@ -33,7 +33,7 @@ atualizado: 2026-12-30
 > [!dose] {peso:150:mg:0:12000}/dia EV (soma dos dois), a cada 6–8 h (bula BR)
 
 - São 100 mg/kg de ampicilina + 50 mg/kg de sulbactam; vale também para lactente e recém-nascido (bula BR).
-- **Recém-nascido na 1ª semana:** {peso:75:mg:0}/dia, a cada 12 h (bula BR).
+- **Recém-nascido na 1ª semana:** {peso:75:mg:0:12000}/dia, a cada 12 h (bula BR).
 - **Divergência:** a americana usa 300 mg/kg/dia de 6/6 h em ≥ 1 ano, para pele, por até 14 dias EV (bula EUA).
 
 ### Apresentações e preparo

@@ -30,4 +30,4 @@ atualizado: 2026-12-31
 
 - TFG < 30, acidose metabólica ou cetoacidose, bosentana, hipersensibilidade (fda-met-glib).
 
-**Fontes:** fda-met-glib
+**Fontes:** fda-met-glib, cmed-pmc-2026

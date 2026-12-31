@@ -29,4 +29,4 @@ atualizado: 2026-12-31
 
 - Bradicardia sinusal, bloqueio AV acima do 1º grau, choque cardiogênico, insuficiência cardíaca manifesta, anúria, alergia a sulfonamidas (fda-atenolol-clortalidona).
 
-**Fontes:** fda-atenolol-clortalidona
+**Fontes:** fda-atenolol-clortalidona, cmed-pmc-2026, anvisa-cmed

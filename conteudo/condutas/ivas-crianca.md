@@ -32,8 +32,8 @@ Use na criança com dor de ouvido, dor de garganta ou coriza prolongada. Doses d
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **[Amoxicilina](#farmaco-amoxicilina)** | {peso:45:mg:0}/dia, 12/12 h | 1ª escolha | 7 dias no leve, 10 nos demais |
-| [Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato) | {peso:90:mg:0}/dia de amoxicilina (suspensão 600 mg/5 mL) | Recorrente ou persistente; antibiótico nos últimos 3 meses até 2 anos ou em creche | Doses e limites na ficha |
+| **[Amoxicilina](#farmaco-amoxicilina)** | {peso:45:mg:0:1750}/dia, 12/12 h | 1ª escolha | 7 dias no leve, 10 nos demais |
+| [Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato) | {peso:90:mg:0:2000}/dia de amoxicilina (suspensão 600 mg/5 mL) | Recorrente ou persistente; antibiótico nos últimos 3 meses até 2 anos ou em creche | Doses e limites na ficha |
 
 - Membrana ainda alterada no fim, com a criança bem: não trocar antibiótico. Sem profilaxia na recorrente; vacina pneumocócica ajuda.
 
@@ -47,7 +47,7 @@ Use na criança com dor de ouvido, dor de garganta ou coriza prolongada. Doses d
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Penicilina benzatina](#farmaco-penicilina-benzatina)** | ≤ 27 kg: 600.000 UI IM; > 27 kg: 1.200.000 UI | 1ª escolha; garante a adesão | Dose única, só IM |
-| [Amoxicilina](#farmaco-amoxicilina) | {peso:25:mg:0}/dia, 12/12 h | Via oral | **10 dias**; evitar se suspeita de mononucleose |
+| [Amoxicilina](#farmaco-amoxicilina) | {peso:25:mg:0:1750}/dia, 12/12 h | Via oral | **10 dias**; evitar se suspeita de mononucleose |
 
 - Alergia: opções em [IVAS e faringoamigdalite](#tema-faringoamigdalite), com dose pediátrica na ficha de cada fármaco. Prevenção em [Febre reumática](#tema-febre-reumatica).
 
@@ -61,7 +61,7 @@ Use na criança com dor de ouvido, dor de garganta ou coriza prolongada. Doses d
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Amoxicilina](#farmaco-amoxicilina)** | {peso:25:mg:0}/dia 12/12 h; grave, {peso:45:mg:0}/dia | Sinusite bacteriana | Manter 48–72 h além dos sintomas (bula, na ficha) |
+| **[Amoxicilina](#farmaco-amoxicilina)** | {peso:25:mg:0:1750}/dia 12/12 h; grave, {peso:45:mg:0:1750}/dia | Sinusite bacteriana | Manter 48–72 h além dos sintomas (bula, na ficha) |
 
 ## Em outras condutas
 

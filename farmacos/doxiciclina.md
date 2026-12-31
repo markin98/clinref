@@ -34,7 +34,7 @@ atualizado: 2026-12-30
 
 ### Criança > 8 anos e < 45 kg — menos grave
 
-> [!dose] {peso:4.4:mg:0} no 1º dia (2 doses); depois {peso:2.2:mg:0}/dia (bula)
+> [!dose] {peso:4.4:mg:0:200} no 1º dia (2 doses); depois {peso:2.2:mg:0:100}/dia (bula)
 
 - Manutenção em 1 ou 2 tomadas (bula).
 

@@ -50,4 +50,4 @@ atualizado: 2026-12-31
 
 - Angioedema prévio por IECA, hereditário ou idiopático; sacubitril (intervalo de 36 h) (fda-lisinopril).
 
-**Fontes:** sbc-has-2025, fda-lisinopril
+**Fontes:** sbc-has-2025, fda-lisinopril, anvisa-cmed

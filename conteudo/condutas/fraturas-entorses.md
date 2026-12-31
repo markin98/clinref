@@ -3,7 +3,7 @@ titulo: Entorses, contusões e fraturas
 area: emerg
 ordem: 40
 tags: ortopedia trauma entorse torção tornozelo pé joelho Ottawa contusão fratura exposta tala gesso imobilização PRICE síndrome compartimental fasciotomia escafoide encaminhar ortopedista
-fontes: msd-fraturas, msd-entorse-tornozelo, ramb-entorse-2009, cbr-trauma-joelho, msd-compartimental
+fontes: msd-fraturas, msd-entorse-tornozelo, ramb-entorse-2009, cbr-trauma-joelho, msd-compartimental, bvs-fratura-exposta
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -24,7 +24,9 @@ Avaliar **perfusão, sensibilidade e movimento distais** à lesão, e a articula
 | Fratura exposta | Curativo estéril, antibiótico EV (ideal na 1ª hora), [tétano](#tema-acidente-perfurocortante) e cirurgia |
 | Suspeita de síndrome compartimental | Passo 2 |
 
-> [!nota] Fratura exposta: o MSD cita como exemplo cefalosporina de 2ª geração ([cefuroxima](#farmaco-cefuroxima)) com aminoglicosídeo ([gentamicina](#farmaco-gentamicina)).
+> [!nota] **Fratura exposta:** no adulto, [cefazolina](#farmaco-cefazolina) 2 g EV a cada 8 h (Gustilo I–II); no tipo III, somar [gentamicina](#farmaco-gentamicina) 240 mg/dia. Manter nas primeiras 24 h, sem passar de 72 h.
+
+- Na sala de emergência: tirar só a sujeira grosseira, curativo estéril e imobilizar. Lavagem exaustiva e desbridamento são no centro cirúrgico.
 
 ### 2. Síndrome compartimental
 

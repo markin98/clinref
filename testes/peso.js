@@ -59,7 +59,9 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     ok(await page.inputValue('#pi') === '' && (await doses())[0] === '1–1,5 mg/kg', 'peso de mais de 12 h atrás não vale mais');
 
     await digitar('500');
-    ok(await page.locator('#ps').isVisible() && /30–250 kg/.test(await status()) && (await doses())[0] === '1–1,5 mg/kg', 'peso 500: avisa a faixa e não calcula', await status());
+    ok(await page.locator('#ps').isVisible() && /2–250 kg/.test(await status()) && (await doses())[0] === '1–1,5 mg/kg', 'peso 500: avisa a faixa e não calcula', await status());
+    await digitar('12');
+    ok((await page.locator('.wv').first().textContent()).startsWith('12–18 mg'), 'peso de criança (12 kg) calcula');
     await digitar('82.5');
     ok((await doses())[0] === '82,5–123,8 mg (1–1,5 mg/kg)', 'peso com decimal', (await doses())[0]);
     await page.click('#px');
