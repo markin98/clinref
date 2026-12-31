@@ -2,38 +2,53 @@
 titulo: Coagulograma alterado e vitamina K
 area: hemato
 ordem: 4
-tags: guia de plantão coagulograma vitamina k
-fontes: Guia de Plantão ClinRef
-status: migrado
-atualizado: 2026-12-07
+tags: coagulograma TP INR TTPa plaquetas CIVD hemofilia anticoagulante lúpico vitamina K fitomenadiona Kanakion
+fontes: msd-sangramento, fda-vitamina-k, bula-kanakion-br, bula-kanakion-ped-br, fda-heparina
+status: revisado
+atualizado: 2026-12-30
 ---
 
-Use para interpretar padrões de coagulograma alterado e consultar o esquema de vitamina K do guia.
+Use para interpretar TP/INR, TTPa e plaquetas alterados e decidir se a vitamina K ajuda.
 
 ## Conduta
 
-| Padrão | Via afetada | Causas mais comuns |
-|---|---|---|
-| **TP/RNI alargado isolado** | Extrínseca — fator VII, o de meia-vida mais curta | Varfarina (é o primeiro a alterar), **deficiência de vitamina K**, hepatopatia inicial |
-| **TTPa alargado isolado** | Intrínseca — VIII, IX, XI, XII | Heparina, hemofilia, doença de von Willebrand, **anticoagulante lúpico** (paradoxalmente trombogênico), deficiência de XII (não sangra) |
-| **Os dois alargados** | Via comum ou déficit global | Hepatopatia avançada, CIVD, deficiência grave de vitamina K, anticoagulação plena, transfusão maciça, hipofibrinogenemia |
-| Só plaquetas baixas | Plaquetária | PTI, sepse, hiperesplenismo, drogas, dengue, **HIT** (se heparina há 5–10 dias) |
-| Sangramento com coagulograma normal | Função plaquetária ou vascular | Antiagregante, uremia, von Willebrand leve, fragilidade vascular |
+### 1. Ler o padrão
 
-> [!nota] **Teste que separa deficiência de vitamina K de hepatopatia:** na deficiência de vitamina K o **fator V é normal** (não depende dela) e o RNI corrige com a reposição em 12–24h. Na hepatopatia o fator V também cai e a reposição corrige pouco. Na prática: se o RNI melhora com vitamina K, o fígado está razoável.
+> [!resumo] TP · TTPa · plaquetas
 
-**[Vitamina K](#farmaco-vitamina-k) = fitomenadiona (vitamina K₁).** É esse o nome no rótulo e na farmácia — daí a dificuldade de encontrá-la nos manuais quando se procura por "vitamina K".
-
-| Item | Detalhe |
+| Padrão | Pensar em |
 |---|---|
-| Apresentação | amp 1mL = 10mg (10mg/mL) — nomes comerciais correntes: Kanakion MM, Kavit, Eskavit. Existe apresentação de 2mg/0,2mL para doses pequenas |
-| Indicações além da varfarina | **Hepatopatia** com RNI alargado · **desnutrição** e etilismo · **antibioticoterapia prolongada** (reduz a flora produtora) · **colestase e má absorção** (icterícia obstrutiva, fístula biliar, doença celíaca, ressecção intestinal, fibrose cística) · nutrição parenteral sem reposição · recém-nascido |
-| Dose usual | Deficiência sem sangramento: **10mg VO ou EV 1×/dia por 3 dias**. Sangramento grave: **10mg EV lento** + complexo protrombínico ou plasma. RNI alto sem sangramento: 2,5–5mg VO |
-| Como administrar EV | **Diluir em 50–100mL de SF 0,9% e correr em 20–30min.** Injeção rápida causa reação anafilactoide. Fotossensível — proteger a bolsa e usar logo após abrir a ampola |
-| Atenção à apresentação | A formulação em **micelas mistas** é a liberada para uso endovenoso. Algumas apresentações em propilenoglicol trazem a via EV como contraindicada e são de uso IM — **conferir a bula da ampola que está na sua mão** |
-| Tempo de resposta | RNI começa a cair em **6–12h** e normaliza em 24h. Se o sangramento é grave, a vitamina K **não é o tratamento imediato** — é o complexo protrombínico ou o plasma; ela impede o retorno do RNI depois |
+| **TP/INR alargado isolado** | Início de varfarina, deficiência precoce de vitamina K, doença hepática inicial (o fator VII tem meia-vida curta); deficiência de fator VII (rara) |
+| **TTPa alargado isolado** | Heparina; hemofilia A ou B (fatores VIII, IX) ou fator XI; **anticoagulante lúpico** (associado a **trombose**, não a sangramento); anticorpo contra o fator VIII |
+| **TP e/ou TTPa alargados, plaquetas normais** | Doença hepática, deficiência de vitamina K, varfarina, heparina, anticoagulante direto |
+| **TP e TTPa alargados com plaquetas baixas** | **CIVD** (sepse, obstetrícia, câncer, choque); cirrose |
+| Só plaquetas baixas | Fármacos (inclusive **heparina: HIT**), HIV, hemólise (CIVD, PTT, SHU), gestação; sem outra causa: PTI |
+| **Sangramento com TP, TTPa e plaquetas normais** | Não afasta doença: **von Willebrand**, disfunção plaquetária (AAS, clopidogrel, AINE, uremia), defeito vascular, telangiectasia hereditária |
 
-> [!aviso] Dose alta de vitamina K em quem precisa voltar a anticoagular deixa o paciente **resistente à varfarina por dias**. No RNI alto sem sangramento, prefira a via oral e a menor dose eficaz.
+### 2. Confirmar
+
+> [!resumo] mistura · fibrinogênio · D-dímero
+
+- **TTPa que não corrige na mistura 1:1** com plasma normal: inibidor (anticoagulante lúpico ou anti-VIII). Corrigiu: falta de fator.
+- Suspeita de CIVD: D-dímero alto e **fibrinogênio caindo** em exames seriados.
+- Suspeita de fígado: transaminases, bilirrubinas e hepatites.
+- HIT com heparina: plaquetas caindo, em geral 5–9 dias depois do início. Conduta na ficha da [heparina](#farmaco-heparina).
+
+### 3. Vitamina K — quando e como
+
+> [!resumo] falta de vitamina K · varfarina · não age na hora
+
+| Situação | Dose ([ficha](#farmaco-vitamina-k)) | Observação |
+|---|---|---|
+| Falta de vitamina K: antibiótico, má absorção, colestase, fístula biliar, doença intestinal | **2,5–25 mg** EV, IM ou SC (até 50 mg) | Reavaliar o INR em 6–8 h; repetir se seguir alargado |
+| Doença hepática com INR alargado | A mesma, 1 dose | **Sem resposta à 1ª dose, não repetir dose alta** |
+| Excesso de varfarina sem sangramento | **2,5–10 mg** VO ou injetável, a menor eficaz | Dose alta: resistência à varfarina por dias e risco de trombose |
+| Sangramento grave | [Reversão de anticoagulação](#tema-reversao-anticoagulacao) | **Complexo protrombínico ou plasma**; a vitamina K só age em horas |
+
+- **EV:** diluir em SF 0,9% ou SG 5% e infundir **a no máximo 1 mg/min**, logo após diluir, protegida da luz. Risco de anafilaxia.
+- **Conferir a ampola:** Kanakion MM 10 mg/1 mL (adulto) é para **via intravenosa, não IM**; o pediátrico (2 mg/0,2 mL) aceita EV, IM ou oral. Outras apresentações: seguir a própria bula.
+
 ## Em outras condutas
 
-[Reversão de anticoagulação](#tema-reversao-anticoagulacao)
+- [Reversão de anticoagulação](#tema-reversao-anticoagulacao)
+- [Hemocomponentes](#tema-hemocomponentes)

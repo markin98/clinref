@@ -2,29 +2,55 @@
 titulo: Idoso internado
 area: neuro
 ordem: 12
-tags: guia de plantão idoso internado
-fontes: Guia de Plantão ClinRef
-status: migrado
-atualizado: 2026-12-07
+tags: idoso geriatria delirium queda desprescrição medicamentos potencialmente inapropriados Beers
+fontes: cbmpi-2016, cerveira-delirium-2017, ms-quedas-2013
+status: revisado
+atualizado: 2026-12-31
 ---
 
-Use na revisão de prescrição, prevenção de delirium e avaliação de quedas durante internação de pessoa idosa.
+Use na internação de pessoa idosa: revisar a prescrição, prevenir delirium e prevenir quedas.
 
 ## Conduta
 
-| Classe | Por que evitar no idoso | Alternativa |
-|---|---|---|
-| **Benzodiazepínicos** | Queda, fratura, confusão, piora cognitiva | Higiene do sono; trazodona em dose baixa se indispensável |
-| Anticolinérgicos (amitriptilina, prometazina, hioscina, difenidramina) | Delirium, retenção urinária, constipação, glaucoma, queda | Trocar por opção sem carga anticolinérgica |
-| AINEs | Injúria renal, sangramento digestivo, descompensação de IC e HAS | Dipirona, paracetamol, opioide fraco |
-| Antipsicóticos em demência | Aumento de mortalidade e de AVE | Medidas não farmacológicas; se inevitável, menor dose e menor tempo |
-| Sulfonilureia de longa ação | Hipoglicemia prolongada | Metformina se função renal permitir; alvos glicêmicos mais frouxos |
-| Inibidor de bomba crônico sem indicação | Fratura, *C. difficile*, hipomagnesemia | Rever indicação e suspender |
+### 1. Revisar a prescrição
 
-- **Delirium não é esperado por ser idoso.** Agudo, flutuante, com desatenção — procurar causa: infecção, dor, retenção urinária, fecaloma, droga nova, distúrbio metabólico, abstinência. Tratar a causa; antipsicótico só se risco
-- **Prevenção que funciona:** orientar no tempo, óculos e aparelho auditivo disponíveis, mobilizar cedo, dormir sem interrupção, hidratar, evitar sonda e contenção
-- **Queda:** revisar toda a prescrição, medir PA deitado e em pé, avaliar visão, marcha e calçado, ambiente sem obstáculos. Após uma queda, procurar fratura e **hematoma subdural** — em idoso anticoagulado pode ser tardio
-- **Na alta:** a lista de medicações é uma oportunidade — cada droga precisa de indicação ativa. Desprescrever é ato clínico, não omissão
+> [!resumo] benzodiazepínico · anticolinérgico · AINE · antipsicótico
+
+| Evitar | Por quê |
+|---|---|
+| **Benzodiazepínicos** para insônia, agitação ou delirium | Delirium, quedas, fraturas, piora cognitiva. Cabem em crise convulsiva, abstinência de álcool ou de benzodiazepínico, distúrbio do sono REM, ansiedade generalizada grave, anestesia e paliativos |
+| Zolpidem por mais de 90 dias | Delirium, quedas, fraturas |
+| Anti-histamínico de 1ª geração (difenidramina, hidroxizina, [prometazina](#farmaco-prometazina)) como hipnótico | Anticolinérgico: confusão, boca seca, constipação |
+| Antidepressivo tricíclico | Muito anticolinérgico e sedativo; hipotensão ortostática |
+| Antipsicótico para comportamento na demência | Mais AVC e morte; só se falhar o não farmacológico ou houver risco a si ou a outros |
+| AINE em uso prolongado | Úlcera e sangramento, sobretudo acima de 75 anos, com corticoide ou antitrombótico |
+| Relaxante muscular (carisoprodol, ciclobenzaprina, orfenadrina) | Anticolinérgico, sedação, fratura |
+| [Glibenclamida](#farmaco-glibenclamida) e clorpropamida | Hipoglicemia prolongada e grave |
+| [Metoclopramida](#farmaco-metoclopramida) | Extrapiramidalismo e discinesia tardia |
+| Inibidor de bomba em dose plena por mais de 8 semanas (úlcera) | Fratura, demência, lesão renal |
+
+- Cada remédio precisa de indicação ativa: rever na admissão e na alta.
+
+### 2. Delirium
+
+> [!resumo] procurar causa · medidas sem remédio · sem benzodiazepínico
+
+- **Fatores de risco:** demência (o principal), 5 ou mais remédios (o reversível mais comum), sedativos, analgésicos, anticolinérgicos, infecção, gravidade da doença, fratura, contenção física.
+- Remédios que podem induzir ou piorar: anticolinérgicos, benzodiazepínicos, zolpidem, petidina, corticoide, antagonista H2.
+- **Prevenir:** manejo cognitivo e reorientação, higiene do sono, mobilização precoce, óculos e aparelho auditivo, hidratação (pacote HELP).
+- Remédio para prevenir delirium: sem evidência suficiente.
+- **Sem benzodiazepínico** fora da abstinência de álcool.
+- Se precisar de antipsicótico: [haloperidol](#farmaco-haloperidol) na menor dose pelo menor tempo.
+
+### 3. Quedas
+
+> [!resumo] avaliar risco na admissão · rever remédios · reavaliar
+
+- **Risco:** queda prévia, declínio cognitivo, hipotensão postural, tontura, síncope, fraqueza, marcha alterada, déficit visual ou auditivo, incontinência, 4 ou mais remédios (benzodiazepínico, antipsicótico, antidepressivo, vasodilatador, diurético, insulina, hipoglicemiante).
+- **Prevenir:** ambiente sem obstáculo e iluminado, calçado adequado, óculos e aparelho auditivo ao sair da cama, levantar acompanhado, revisar a prescrição.
+- **Osteoporose, fratura anterior ou anticoagulante:** queda causa mais dano.
+- **Caiu:** avaliar e atender na hora, notificar e reavaliar o risco.
+
 ## Em outras condutas
 
-[Avaliação inicial — XABCDE](#tema-avaliacao-inicial-xabcde)
+[Agitação aguda](#tema-agitacao) | [Avaliação inicial — XABCDE](#tema-avaliacao-inicial-xabcde)

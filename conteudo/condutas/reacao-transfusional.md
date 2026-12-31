@@ -2,29 +2,70 @@
 titulo: Reação transfusional aguda
 area: hemato
 ordem: 2
-tags: guia de plantão reacao transfusional
-fontes: Guia de Plantão ClinRef
-status: migrado
-atualizado: 2026-12-07
+tags: reação transfusional febril hemolítica TRALI TACO sobrecarga anafilaxia urticária contaminação bacteriana hemovigilância
+fontes: anvisa-hemovigilancia-2022, ms-hemocomponentes-2015
+status: revisado
+atualizado: 2026-12-30
 ---
 
-Use diante de sintomas durante ou após transfusão para interromper o procedimento e reconhecer a reação.
+Use diante de qualquer sintoma durante a transfusão ou nas horas seguintes.
 
 ## Conduta
 
-> [!aviso] **Primeira medida, em qualquer reação: parar a transfusão**, manter o acesso com SF 0,9%, checar a identificação da bolsa e do paciente, aferir sinais vitais e comunicar o banco de sangue. Não retomar a mesma bolsa.
+### 1. Parar — em qualquer reação
 
-| Reação | Quadro | Conduta |
+> [!resumo] parar · manter acesso · conferir bolsa e paciente · avisar
+
+- **Interromper a transfusão** e chamar o médico responsável.
+- Manter o acesso com **SF 0,9%**; sinais vitais e estado cardiorrespiratório.
+- **Conferir à beira do leito** identificação, registros e bolsa: é o hemocomponente daquele paciente?
+- **Guardar bolsa e equipo** e devolver ao serviço de hemoterapia.
+- Se puder ser hemolítica, TRALI, anafilaxia ou sepse: colher amostra pós-transfusional (de outro acesso) e enviar com a bolsa e os equipos; dispensável na urticária e na sobrecarga.
+- Registrar no prontuário e **notificar a hemoterapia** (hemovigilância).
+
+### 2. Classificar — o sintoma que manda
+
+> [!resumo] febre · dispneia · pele · pressão
+
+| Quadro | Pensar em |
+|---|---|
+| Febre ≥ 38 °C (subiu ≥ 1 °C), calafrio, sem hipotensão nem hemólise; até 4 h | Febril não hemolítica (**exclusão**) |
+| Dor lombar, no tórax ou no local da punção, agitação, hipotensão, urina escura, sangramento; até 24 h | **Hemolítica aguda** |
+| Febre com subida ≥ 2 °C, tremores, hipotensão, choque; até 24 h | **Contaminação bacteriana** |
+| Prurido, urticária | Alérgica leve |
+| Broncoespasmo, rouquidão, hipotensão, choque, muitas vezes sem febre | **Anafilática** |
+| Dispneia, hipoxemia e infiltrado bilateral **até 6 h**, sem hipertensão atrial esquerda | **TRALI** |
+| Dispneia com hipertensão, taquicardia, jugular cheia, B3 ou balanço positivo **até 12 h** | **Sobrecarga (TACO)** |
+| Queda da PAS ≥ 30 mmHg para ≤ 80 em até 1 h, sem outra causa | Hipotensão relacionada à transfusão |
+| Parestesia, tetania, arritmia, QT longo (transfusão maciça) | Hipocalcemia ou hipomagnesemia |
+
+### 3. Tratar
+
+> [!resumo] suporte pela reação · quando dá para retomar
+
+| Reação | O que fazer | Nas próximas |
 |---|---|---|
-| **Febril não hemolítica** (a mais comum) | Febre ≥1°C acima do basal, calafrio, sem hipotensão nem hemólise | Parar, antitérmico. **Diagnóstico de exclusão** — só assuma depois de descartar hemolítica e sepse. Nas próximas, hemácias desleucocitadas |
-| **Hemolítica aguda** (a mais grave) | Febre, dor lombar e no trajeto da veia, hipotensão, **urina escura**, sangramento por CIVD, injúria renal. Costuma começar nos primeiros mL | Parar imediatamente · **hidratação vigorosa** para proteger o rim · suporte hemodinâmico · devolver bolsa e colher amostras para reteste · monitorar função renal, LDH, bilirrubina, haptoglobina e coagulograma |
-| Alérgica leve (urticária) | Prurido e placas, sem sintoma sistêmico | Pausar, anti-histamínico; **única reação em que se pode retomar** lentamente se houver resolução completa |
-| Anafilática | Broncoespasmo, angioedema, hipotensão. Suspeitar de **deficiência de IgA** se recorrente | Parar · adrenalina IM · [manejo de anafilaxia](#tema-anafilaxia-alergia) · nas próximas, hemocomponente lavado |
-| **TRALI** | Dispneia e hipoxemia com **infiltrado bilateral em até 6h**, sem sinal de sobrecarga — jugulares planas, PA normal ou baixa | Parar · suporte ventilatório, oxigênio, muitas vezes VNI ou IOT · **não é sobrecarga: diurético não ajuda** · notificar a hemoterapia |
-| **TACO** (sobrecarga) | Dispneia com **hipertensão, turgência jugular e B3**, geralmente em idoso, cardiopata ou transfusão rápida | Parar · sentar o paciente · **furosemida EV** · oxigênio. Prevenir transfundindo devagar, uma bolsa por vez |
-| Contaminação bacteriana | Febre alta, calafrio intenso e choque logo no início — mais comum com plaquetas | Parar · hemocultura do paciente e da bolsa · **antibiótico de amplo espectro imediato** · suporte |
+| **Febril não hemolítica** | Antitérmico; calafrio intenso: meperidina. Só assumir depois de afastar hemólise e bactéria | Desleucocitado se recorrente |
+| **Hemolítica aguda** | **Hidratar para diurese de 100 mL/h**; terapia intensiva; repetir testes imuno-hematológicos; vigiar rim, hemólise e coagulação | Conferência rigorosa em todas as etapas |
+| **Contaminação bacteriana** | **Antibiótico de amplo espectro já**; cultura do paciente e da bolsa; suporte | — |
+| Alérgica leve | Anti-histamínico; **pode reinstalar** a mesma bolsa se resolver | Pré-medicar com anti-histamínico |
+| **Anafilática** | [Adrenalina](#farmaco-adrenalina) e [manejo da anafilaxia](#tema-anafilaxia-alergia), anti-histamínico, corticoide; terapia intensiva | Componente **lavado**; dosar IgA (anti-IgA) |
+| **TRALI** | **Suporte respiratório** e O₂ (VNI ou intubação se preciso); terapia intensiva. Não é sobrecarga: não contar com diurético | Avisar o banco **com urgência**: investigar o doador |
+| **Sobrecarga (TACO)** | Sentar, O₂ e **diurético** ([furosemida](#farmaco-furosemida)) | Transfundir devagar, 1 unidade por vez |
+| Hipotensão | Parar costuma resolver em minutos; suporte | Componente filtrado antes do armazenamento se usa IECA |
+| Hipocalcemia ou hipomagnesemia | Infundir cálcio ou magnésio com monitorização | Vigiar níveis na transfusão maciça |
 
-> [!nota] **Dispneia durante a transfusão — como separar:** TACO tem **hipertensão e jugular cheia** e responde a diurético; TRALI tem **PA normal ou baixa e jugular plana** e piora com diurético. É a mesma distinção de congestão versus lesão pulmonar.
+> [!aviso] Só na **alérgica leve** se retoma a bolsa. Nas demais, não reinstalar.
+
+> [!nota] **Dispneia — TACO ou TRALI:** sobrecarga tem hipertensão, jugular cheia, BNP > 1,5× o valor de antes e melhora com diurético. TRALI é edema não cardiogênico, sem sinal de sobrecarga.
+
+## Prevenção
+
+- Identificar paciente e amostra; conferir a bolsa à beira do leito.
+- **Infundir devagar os primeiros 50 mL**, observando.
+- Perguntar por transfusões, gestações e reações anteriores.
+
 ## Em outras condutas
 
-[Hemocomponentes](#tema-hemocomponentes)
+- [Hemocomponentes](#tema-hemocomponentes)
+- [Anafilaxia e alergia](#tema-anafilaxia-alergia)

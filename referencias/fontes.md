@@ -1450,3 +1450,80 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | sbd-hh-critico-2025 | Sociedade Brasileira de Diabetes — Hiperglicemia hospitalar no paciente crítico (08/2025) | 2025 | vigente | https://diretriz.diabetes.org.br/hiperglicemia-hospitalar-no-paciente-critico/ |
 | sbd-hh-naocritico-2025 | Sociedade Brasileira de Diabetes — Manejo da hiperglicemia hospitalar em pacientes não críticos (07/2025) | 2025 | vigente | https://diretriz.diabetes.org.br/manejo-da-hiperglicemia-hospitalar-em-pacientes-nao-criticos/ |
 | sbd-shh-2025 | Sociedade Brasileira de Diabetes — Manejo da síndrome hiperglicêmica hiperosmolar não cetótica (06/2025) | 2025 | vigente | https://diretriz.diabetes.org.br/manejo-da-sindrome-hiperglicemica-hiperosmolar-nao-cetotica-shhnc/ |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| aabb-hemacias-2023 | Carson JL et al. — Red Blood Cell Transfusion: 2023 AABB International Guidelines, JAMA 2023 (resumo) | 2023 | vigente | https://doi.org/10.1001/jama.2023.12914 |
+| anvisa-hemovigilancia-2022 | ANVISA — Manual para o Sistema Nacional de Hemovigilância no Brasil (IN 196/2022), cópia do Hemocentro de Ribeirão Preto | 2022 | vigente | https://www.hemocentro.fmrp.usp.br/wp-content/uploads/2022/12/Marco-Nacional-de-Hemovigila%CC%82ncia-2022.pdf |
+| conitec-dmo-drc-2022 | Conitec — Relatório de recomendação do PCDT DMO-DRC (cita os critérios de paratireoidectomia da diretriz da SBN de 2021) | 2022 | vigente | https://www.gov.br/conitec/pt-br/midias/relatorios/2022/Relatrioderecomendao_PCDTDMODRC_FINAL.pdf/@@download/file |
+| fresenius-bicarbonato | Fresenius Kabi Brasil — bicarbonato de sódio 84 mg/mL: bula do profissional (aprovada pela Anvisa em 25/06/2026) | 2026 | vigente | https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Bicarbonato%20de%20Sodio%20-%20Bula%20Profissional%20da%20Sa%C3%BAde.pdf.coredownload.inline.pdf |
+| hcrp-hipomagnesemia | Okino VT — Hipomagnesemia na sala de urgência, Revista QualidadeHC (HC-FMRP-USP), atualização de 2017 | 2017 | vigente | https://www.hcrp.usp.br/revistaqualidade/uploads/Artigos/215/215.pdf |
+| ionclor-bula-br | Ionclor (cloreto de potássio 60 mg/mL, solução oral): bula em cópia do Consulta Remédios; data de aprovação e versão vigente não conferidas | consultada em 2026-12 | vigente | https://consultaremedios.com.br/ionclor/bula |
+| kdigo-lra-2012 | KDIGO — Clinical Practice Guideline for Acute Kidney Injury, Kidney Int Suppl 2012;2:1-138 | 2012 | vigente | https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf |
+| mint-2023 | Carson JL et al. — Restrictive or Liberal Transfusion Strategy in Myocardial Infarction and Anemia (MINT), N Engl J Med 2023 (resumo) | 2023 | vigente | https://doi.org/10.1056/NEJMoa2307983 |
+| ms-hemocomponentes-2015 | Brasil, Ministério da Saúde — Guia para o uso de hemocomponentes, 2ª ed., 1ª reimpressão | 2015 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/guia_uso_hemocomponentes_2ed.pdf |
+| pamidrom-bula-br | Cristália — Pamidrom (pamidronato dissódico): bula do profissional (Brasil, aprovada pela Anvisa em 27/05/2026) | 2026 | vigente | https://www.cristalia.com.br/produto/268/bula-profissional |
+| pcdt-dmo-drc-2022 | Ministério da Saúde — PCDT do Distúrbio Mineral Ósseo na DRC, versão resumida (Portaria Conjunta nº 15/2022) | 2022 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/resumidos/20230213_PCDT_Resumido_DMO_DRC_final.pdf/@@download/file |
+| rmrp-acido-base-2012 | Carlotti APCP — Abordagem clínica dos distúrbios do equilíbrio ácido-base, Medicina (Ribeirão Preto) 2012;45:244-262 | 2012 | vigente | https://www.revistas.usp.br/rmrp/article/download/47601/51341/57595 |
+| rmrp-calcio-2003 | Paula FJA, Foss MC — Tratamento da hipercalcemia e hipocalcemia, Medicina (Ribeirão Preto) 2003;36:370-374 | 2003 | vigente | https://revistas.usp.br/rmrp/article/download/736/750/1438 |
+| rmrp-hidroeletrolitico-2003 | Vieira Neto OM, Moysés Neto M — Distúrbios do equilíbrio hidroeletrolítico (sódio e potássio), Medicina (Ribeirão Preto) 2003;36:325-337 | 2003 | vigente | https://revistas.usp.br/rmrp/article/download/730/744/1426 |
+| rollin-cushing-2003 | Rollin GAFS, Czepielewski MA — Síndrome de Cushing: é possível simplificar e padronizar sua abordagem diagnóstica?, Arq Bras Endocrinol Metab 2003;47(4) | 2003 | vigente | https://www.scielo.br/j/abem/a/kV5zj4wPVNjY9ph36CDMNdC/?lang=pt |
+| slowk-bula-br | Slow-K (cloreto de potássio 600 mg, GSK Brasil): bula aprovada pela Anvisa em jul/2018, cópia hospedada pela Drogasil; versão vigente não conferida no bulário | 2018 | vigente | https://img.drogasil.com.br/raiadrogasil_bula/Slow-K.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| abp-saa-2000 | Laranjeira R, Nicastri S, Jerônimo C, Marques AC — Consenso sobre a Síndrome de Abstinência do Álcool e o seu tratamento (ABP), Rev Bras Psiquiatr 2000;22:62-71 | 2000 | vigente (única diretriz da ABP achada) | https://www.fmb.unesp.br/Home/ensino/Departamentos/Neurologia,PsicologiaePsiquiatria/ViverBem/Consenso_abstinencia_do_alcool.pdf |
+| amb-cocaina | AMB/CFM, Projeto Diretrizes (ABP) — Abuso e dependência da cocaína | 2002 | vigente (única diretriz da AMB achada) | https://amb.org.br/files/_BibliotecaAntiga/abuso-e-dependencia-da-cocaina.pdf |
+| amb-maconha | AMB, Projeto Diretrizes — Abuso e dependência de maconha | 2012 | vigente | https://amb.org.br/files/_BibliotecaAntiga/abuso_e_depende%cc%82ncia_de_maconha.pdf |
+| ash-dor-falciforme-2020 | Brandow AM et al. — American Society of Hematology 2020 guidelines for sickle cell disease: management of acute and chronic pain, Blood Advances 2020 | 2020 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7322963/ |
+| baltieri-opioides-2004 | Baltieri DA et al. — Diretrizes para o tratamento de pacientes com síndrome de dependência de opióides no Brasil (ABP), Rev Bras Psiquiatr 2004;26:259-269 | 2004 | vigente (contexto brasileiro; doses superadas pelas fichas) | https://www.scielo.br/j/rbp/a/WgydX8WD8rnKSdNK4HctPfn/ |
+| bula-beriplex-br | CSL Behring — Beriplex P/N (complexo protrombínico humano): bula do profissional (Brasil, aprovada pela Anvisa em 19/12/2025) | 2025 | vigente | https://labeling.cslbehring.com/pi/br/beriplex-pn/pt/beriplex-pn-bula-prof-saude.pdf |
+| bula-kanakion-br | Kanakion MM 10 mg/mL (fitomenadiona): bula do paciente (Brasil), reprodução em bulas.med.br; bula do profissional não lida | consultada em 2026-12 | vigente | https://www.bulas.med.br/bula/kanakion-mm |
+| bula-kanakion-ped-br | Kanakion MM pediátrico 2 mg/0,2 mL (fitomenadiona): bula (Brasil), reprodução em bula.com.br; versão vigente não conferida no bulário | 2025 | vigente | https://bula.com.br/original/kanakion-mm-pediatrico |
+| bula-praxbind-br | Boehringer Ingelheim do Brasil — Praxbind (idarucizumabe): bula do profissional, em cópia do bula.gratis; versão vigente não conferida no bulário | 2023 | vigente | https://www.bula.gratis/pdfs/bula_1697167716115.pdf |
+| bula-protamina-br | Cellera — Protamina 1000 (cloridrato de protamina 10 mg/mL): bula (Brasil, texto em linguagem de paciente), PDF do fabricante | 2024 | vigente | https://cellerafarma.com.br/wp-content/uploads/2024/05/PROTAMINA-bula_1715779998119.pdf |
+| cfm-crack | CFM — Diretrizes gerais médicas para assistência integral ao crack | 2011 | vigente | https://www.sbp.com.br/fileadmin/user_upload/pdfs/diretrizes-medicas-integral-crack-cfm.pdf |
+| chs-karger-2024 | Goodin A et al. — Cannabis Hyperemesis Syndrome: What Do We Know? (relatos e séries de casos), Med Cannabis Cannabinoids 2024 | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11250556/ |
+| chs-pergolizzi-2018 | Pergolizzi JV et al. — Cannabinoid Hyperemesis, Med Cannabis Cannabinoids 2018;1:73-95 | 2018 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8489348/ |
+| ehra-noac-2021 | Steffel J et al. — 2021 EHRA Practical Guide on the use of NOACs in patients with atrial fibrillation (manuscrito aceito, repositório SGUL) | 2021 | vigente | https://openaccess.sgul.ac.uk/id/eprint/113215/ |
+| hcufmg-saa-2023 | HC-UFMG/EBSERH — Protocolo assistencial 355: síndrome de abstinência alcoólica | 2023 | vigente | https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/hc-ufmg/saude/protocolos-assistenciais-hc-ufmg-ebserh/PR_355_Sindrome_abstinencia_alcoolica_V01.pdf |
+| ms-falciforme-eventos-2009 | Brasil, MS — Manual de eventos agudos em doença falciforme (cópia da SBP) | 2009 | antigo; sem sucessor achado | https://www.sbp.com.br/fileadmin/user_upload/pdfs/Eventos_Agudos_%20Falciforme_MS%20%282%29.pdf |
+| ms-pcdt-falciforme-2024 | Brasil, MS — PCDT da Doença Falciforme (Portaria Conjunta SAES/SECTICS nº 16, de 01/11/2024) | 2024 | vigente | https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-falciforme |
+| msd-sangramento | Manual MSD, edição em português (versão para profissionais) — Sangramento excessivo (padrões de TP, TTPa e plaquetas; teste da mistura) | consultada em 2026-12 | vigente | https://www.msdmanuals.com/pt/profissional/hematologia-e-oncologia/hemostasia/sangramento-excessivo |
+| pcdt-tabagismo-2020 | Ministério da Saúde/Conitec — Protocolo Clínico e Diretrizes Terapêuticas do Tabagismo (Portaria Conjunta SCTIE/SAES nº 10/2020) | 2020 | vigente | https://ninho.inca.gov.br/jspui/bitstream/123456789/4842/1/Protocolo%20Cl%c3%adnico%20e%20Diretrizes%20Terap%c3%aauticas%20do%20Tabagismo.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| bula-antietanol | Sanofi — Antietanol (dissulfiram) 250 mg: bula (cópia hospedada em saudedireta.com.br) | IB201101B | vigência não conferida na Anvisa | https://www.saudedireta.com.br/catinc/drugs/bulas/antietanol.pdf |
+| cbmpi-2016 | Oliveira MG et al. — Consenso brasileiro de medicamentos potencialmente inapropriados para idosos, Geriatr Gerontol Aging 2016;10(4):168-81 | 2016 | vigente | https://ggaging.com/export-pdf/397/v10n4a02.pdf |
+| cerveira-delirium-2017 | Cerveira CCT et al. — Delirium in the elderly: a systematic review of pharmacological and non-pharmacological treatments, Dement Neuropsychol 2017;11(3) | 2017 | vigente | https://doi.org/10.1590/1980-57642016dn11-030009 |
+| cima-vareniclina | AEMPS/EMA — Champix (vareniclina) 0,5 e 1 mg: ficha técnica (CIMA) | 2023 | vigente | https://cima.aemps.es/cima/dochtml/ft/06360003/FT_06360003.html |
+| ms-manual-do-2022 | Ministério da Saúde — Declaração de Óbito: manual de instruções para preenchimento (Portaria SVS/MS 116/2009; Resolução CFM 1.779/2005) | 2022 | vigente | http://bvsms.saude.gov.br/bvs/publicacoes/declaracao_obito_manual_preenchimento.pdf |
+| ms-quedas-2013 | Ministério da Saúde/Anvisa/Fiocruz — Protocolo de prevenção de quedas (Programa Nacional de Segurança do Paciente) | 2013 | vigente | https://proqualis.fiocruz.br/sites/proqualis.fiocruz.br/files/Protocolo%20-%20Preven%C3%A7%C3%A3o%20de%20Quedas.pdf |
+| sbc-perioperatorio-2017 | 3ª Diretriz de Avaliação Cardiovascular Perioperatória da SBC, Arq Bras Cardiol 2017;109(3 Supl.1):1-104 (exames laboratoriais, raio X, diabetes) | 2017 | vigente | https://scielo.br/pdf/abc/v109n3s1/pt_0066-782X-abc-109-03-s1-0001.pdf |
+| sbc-perioperatorio-2024 | Gualandro DM et al. — Diretriz de Avaliação Cardiovascular Perioperatória da Sociedade Brasileira de Cardiologia, Arq Bras Cardiol 2024;121(9):e20240590 | 2024 | vigente | https://abccardiol.org/wp-content/uploads/articles_xml/0066-782X-abc-121-09-e20240590/0066-782X-abc-121-09-e20240590.x66747.pdf |
+| ufpel-do | UFPel, Departamento de Medicina Social — Atenção domiciliar e cuidados paliativos: preenchimento da declaração de óbito (modos de morrer) | consultada em 2026-12 | vigente | https://dms.ufpel.edu.br/static/bib/apoio/declaracao_obito_orientacoes_preenchimento.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| hu-ufgd-noripurum-2025 | HU-UFGD/Ebserh — PRT.SFH.001: prescrição, preparo, administração e monitoramento de sacarato de óxido férrico (Noripurum) | 2025 | vigente | https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-centro-oeste/hu-ufgd/acesso-a-informacao/pops-protocolos-e-processos/gad/prt-sfh-001-prescricao-preparo-administracao-e-monitoramento-de-sacarato-de-oxido-ferrico-noripurum.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| sbd-urticaria-2019 | Criado PR et al. — Diagnóstico e tratamento da urticária crônica espontânea no adulto: consenso da Sociedade Brasileira de Dermatologia, An Bras Dermatol 2019 | 2019 | vigente | https://www.scielo.br/j/abd/a/bcWZgmS7S79Wwzwr7pTw4RG/?lang=en |
+| sbp-anafilaxia-2016 | Sociedade Brasileira de Pediatria, Departamento de Alergia — Guia prático de atualização: anafilaxia (gestão 2016–2018) | 2016 | vigente | https://www.sbp.com.br/fileadmin/user_upload/2012/12/Alergia-GuiaPratico-Anafilaxia-Final.pdf |

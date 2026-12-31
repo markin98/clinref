@@ -2,28 +2,90 @@
 titulo: Reversão de anticoagulação — sangramento grave
 area: hemato
 ordem: 3
-tags: guia de plantão reversao anticoagulacao
-fontes: Guia de Plantão ClinRef
-status: migrado
-atualizado: 2026-12-08
+tags: reversão anticoagulação sangramento varfarina INR dabigatrana idarucizumabe rivaroxabana apixabana andexanete heparina enoxaparina protamina trombolítico antiagregante complexo protrombínico
+fontes: bula-beriplex-br, bula-praxbind-br, bula-protamina-br, bula-kanakion-br, ehra-noac-2021, eso-eans-hic-2025, aemps-actilyse, ms-hemocomponentes-2015, fda-enoxaparina, fda-heparina, fda-apixabana, fda-rivaroxabana, fda-vitamina-k
+status: revisado
+atualizado: 2026-12-30
 ---
 
-Use diante de sangramento grave em pessoa em uso de anticoagulante ou antiagregante.
+Use diante de sangramento grave em quem usa anticoagulante, antiagregante ou recebeu trombolítico.
 
 ## Conduta
 
-| Situação | Conduta |
-|---|---|
-| [Varfarina](#farmaco-varfarina) — sangramento grave / AVCh | Suspender + [Vitamina K](#farmaco-vitamina-k) 10mg EV diluída, em 20–30min (anafilactoide se rápido) + **[Complexo protrombínico](#farmaco-complexo-protrombinico) 4F** 25–50 U/kg (≈25 se INR 2–4 · 35 se 4–6 · 50 se >6). Sem CCP: PFC 10–15mL/kg |
-| Varfarina — INR>10 sem sangramento | Suspender + Vitamina K 2,5–5mg VO; reavaliar INR em 24–48h |
-| [Dabigatrana](#farmaco-dabigatrana) | Idarucizumabe 5g EV (2 frascos de 2,5g); indisponível → CCP + considerar hemodiálise (é dialisável) |
-| [Rivaroxabana](#farmaco-rivaroxabana) / [Apixabana](#farmaco-apixabana) / Edoxabana | CCP 4F 50 U/kg (andexanet raramente disponível); ingestão <2h → carvão ativado |
-| [Heparina não fracionada](#farmaco-heparina) | Protamina 1mg por 100U de HNF das últimas 2–3h, EV lento (máx 50mg) — hipotensão/anafilaxia se infusão rápida |
-| [Enoxaparina](#farmaco-enoxaparina) | Protamina 1mg por 1mg de enoxaparina se <8h da dose (0,5mg/1mg se 8–12h) — reversão parcial (~60%) |
-| Sangramento pós-trombolítico | Crioprecipitado 10U ou [fibrinogênio](#farmaco-fibrinogenio) + [Ácido tranexâmico](#farmaco-acido-tranexamico) 1g EV; alvo fibrinogênio >150 |
-| Antiplaquetários (AAS/clopidogrel) | Plaquetas **não** de rotina no AVCh (estudo PATCH: pior desfecho) — considerar só se neurocirurgia; DDAVP 0,3mcg/kg pode ser considerada |
+### 1. Primeiro, em qualquer droga
 
-> [!nota] Sempre associar compressão/medida local e hemostasia dirigida. Registrar o motivo da reversão e planejar com a equipe o momento de reintroduzir a anticoagulação.
+> [!resumo] suspender · hora da última dose · exames · hemostasia local
+
+- **Suspender o anticoagulante**; anotar fármaco, dose e **hora da última tomada**.
+- Hemograma, TP/INR, TTPa, fibrinogênio, creatinina e função hepática.
+- Compressão, hemostasia cirúrgica ou endoscópica, volume e [hemocomponentes](#tema-hemocomponentes).
+- Sangramento intracraniano: ver também [Hemorragia intracraniana](#tema-hemorragia-intracraniana).
+
+### 2. Varfarina
+
+> [!resumo] complexo protrombínico + vitamina K
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| **[Complexo protrombínico](#farmaco-complexo-protrombinico)** 4 fatores | **INR 2–3,9: {peso:25:UI:0:2500} · INR 4–6: {peso:35:UI:0:3500} · INR > 6: {peso:50:UI:0:5000}** | Sangramento maior ou cirurgia urgente | Colher o INR antes; peso máximo 100 kg; ≤ 3 UI/kg/min (até 210 UI/min); age em ~30 min; não repetir. **Contraindicado em HIT**; na CIVD, só após o consumo |
+| **[Vitamina K](#farmaco-vitamina-k)** | **10 mg EV**, diluída, a no máximo 1 mg/min | **Junto com o complexo** (ele acaba antes da varfarina) | Anafilaxia; só começa em horas. Kanakion MM: não fazer IM |
+| Plasma fresco | 10–20 mL/kg | **Sem complexo protrombínico** | Mais volume; cada bolsa em até 1 h |
+
+- **INR alto sem sangramento:** suspender ou reduzir a varfarina e, se preciso, [vitamina K](#farmaco-vitamina-k) VO na **menor dose eficaz** (faixa na ficha); reavaliar o INR em 12–48 h.
+- Na hemorragia intracraniana: alvo **INR < 1,3**.
+
+### 3. Anticoagulantes diretos
+
+> [!resumo] reversor específico · senão complexo protrombínico
+
+| Em uso de | Dose | Cuidados |
+|---|---|---|
+| **[Dabigatrana](#farmaco-dabigatrana)** → idarucizumabe | **5 g EV** (2 frascos de 2,5 g/50 mL), 5–10 min cada ou em bolus | 2ª dose de 5 g se voltar a sangrar, ou nova cirurgia urgente, com coagulação alargada. Contém sorbitol (intolerância à frutose) |
+| Dabigatrana **sem idarucizumabe** | Complexo protrombínico pode ser considerado | **Hemodiálise** remove a dabigatrana |
+| **[Rivaroxabana](#farmaco-rivaroxabana)**, **[apixabana](#farmaco-apixabana)** ou edoxabana → andexanete (se houver) | **400 mg em bolus (30 mg/min) + 4 mg/min por 2 h**; dose alta: **800 mg + 8 mg/min** | Dose alta: apixabana > 5 mg, rivaroxabana > 10 mg ou edoxabana > 30 mg tomada há < 8 h. Pouca disponibilidade |
+| Os mesmos, **sem andexanete** | **Complexo protrombínico {peso:50:UI:0}**; mais {peso:25:UI:0} se preciso | Fora da indicação da bula brasileira; exames não medem a reversão |
+
+- [Ácido tranexâmico](#farmaco-acido-tranexamico) pode ser adjuvante.
+- Ingestão recente de rivaroxabana ou apixabana: **carvão ativado** (mais útil nas primeiras 2 h).
+
+### 4. Heparinas
+
+> [!resumo] protamina · parcial na enoxaparina
+
+| Em uso de | Dose de protamina | Cuidados |
+|---|---|---|
+| **[Heparina não fracionada](#farmaco-heparina)** | **1 mg para cada ~100 UI** (1 mL = 10 mg = 1.000 UI) | Máximo **50 mg em 10 min**. A meia-vida da heparina é de ~30 min: a necessidade cai com o tempo |
+| **[Enoxaparina](#farmaco-enoxaparina)** há < 8 h | **1 mg para cada 1 mg** | Reverte só ~60% do anti-Xa |
+| Enoxaparina há > 8 h, ou 2ª dose | 0,5 mg para cada 1 mg | Há > 12 h: pode não precisar |
+
+> [!aviso] **Protamina rápida (> 1 mL/min) derruba a PA e pode causar anafilaxia.** Mais risco com alergia a peixe, uso de insulina NPH, exposição prévia e vasectomia. Excesso de protamina também anticoagula.
+
+### 5. Depois do trombolítico
+
+> [!resumo] parar · fibrinogênio · plasma · plaquetas
+
+- **Parar o trombolítico e a heparina**; repor volume e comprimir.
+- Heparina nas últimas 4 h: considerar protamina.
+- Sem controle: **crioprecipitado** (dose em [Hemocomponentes](#tema-hemocomponentes)) com alvo de **fibrinogênio ≥ 100 mg/dL**, ou [concentrado de fibrinogênio](#farmaco-fibrinogenio); plasma e plaquetas pela reavaliação clínica e laboratorial.
+- Antifibrinolítico ([ácido tranexâmico](#farmaco-acido-tranexamico)): **última alternativa**.
+
+### 6. Antiagregantes (AAS, clopidogrel)
+
+> [!resumo] sem plaquetas de rotina na hemorragia intracraniana
+
+- Hemorragia intracraniana: **não transfundir plaquetas** de rotina.
+- Desmopressina: benefício e risco incertos; não usar de rotina.
+
+### 7. Depois de controlar
+
+> [!resumo] registrar o motivo · quando voltar a anticoagular
+
+- Registrar a reversão; vigiar trombose (a reversão expõe ao risco da doença de base).
+- Decidir com a equipe **quando retomar** a anticoagulação; rever a indicação, a dose e os fatores de sangramento.
+
 ## Em outras condutas
 
-[Hemorragia intracraniana](#tema-hemorragia-intracraniana)
+- [Hemorragia intracraniana](#tema-hemorragia-intracraniana)
+- [Hemorragia digestiva](#tema-hemorragia-digestiva)
+- [Coagulograma alterado e vitamina K](#tema-coagulograma-vitamina-k)
+- [Hemocomponentes](#tema-hemocomponentes)

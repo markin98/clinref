@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### TSVP (adulto e criança ≥ 50 kg)
 
-> [!dose] 6 mg EV em bolus rápido · sem reverter, 12 mg até 2 vezes (bula BR)
+> [!dose] 6 mg EV rápido + flush · se persistir: 12 mg, até 2× (bula BR)
 
 - Tentar antes a manobra vagal (Valsalva), quando cabível (bula BR).
 - Bolus em 1–2 s; 2ª e 3ª doses (12 mg = 2 ampolas) após 1–2 min se a taquicardia persistir (bula BR).
