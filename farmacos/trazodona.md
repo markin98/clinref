@@ -47,6 +47,11 @@ atualizado: 2026-12-30
 - **Logo depois de uma refeição ou lanche** (bula).
 - O comprimido sulcado pode ser partido ao meio (bula).
 
+### Associações
+
+- Somada ao antidepressivo: insônia com depressão, 25–150 mg ao deitar; vigiar síndrome serotoninérgica (diretriz brasileira).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -149,4 +154,4 @@ atualizado: 2026-12-30
 | **Corpos cavernosos** (α1) | Bloqueio α1: vasodilatação e retenção de sangue no pênis (Cuomo 2026) | Priapismo (bula) |
 | **Rafe e sinapses serotoninérgicas** (SERT) | Inibição só em dose maior (Cuomo 2026) | Efeito antidepressivo com 150–300 mg (Cuomo 2026) |
 
-**Fontes:** fda-trazodona, rename-2024, anvisa-rdc-985-2025, cuomo-2026
+**Fontes:** fda-trazodona, rename-2024, anvisa-rdc-985-2025, cuomo-2026, abs-insonia-2023

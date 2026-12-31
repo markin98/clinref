@@ -43,6 +43,11 @@ atualizado: 2026-12-30
 - A comida pode atrasar o pico em cerca de 1 h, sem alterar a biodisponibilidade total (bula BR; bula EUA).
 - O comprimido não deve ser partido, aberto ou mastigado (bula BR).
 
+### Associações
+
+- Com antidepressivo: depressão com fadiga (CANMAT 2ª linha, efeito pequeno).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -143,4 +148,4 @@ atualizado: 2026-12-30
 
 - Brasil: Stavigile; EUA: Provigil. O armodafinil (enantiômero R) é outro produto.
 
-**Fontes:** fda-provigil, anvisa-stavigile, rename-2024, anvisa-rdc-985-2025
+**Fontes:** fda-provigil, anvisa-stavigile, rename-2024, anvisa-rdc-985-2025, canmat-depressao-2023

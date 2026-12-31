@@ -69,6 +69,11 @@ atualizado: 2026-12-30
 - SUS: cápsula e comprimido de 20 mg (RENAME).
 - Cápsulas de 10, 20 e 40 mg (bula americana).
 
+### Associações
+
+- Com [olanzapina](#farmaco-olanzapina): depressão bipolar e depressão resistente, à noite 5 mg + 20 mg (bula EUA).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal

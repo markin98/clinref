@@ -2,7 +2,7 @@
 farmaco: Prednisolona
 classe_app: EN
 subclasse: Corticoide de ação intermediária
-marcas: genéricos
+marcas: genéricos, Pred Fort (colírio)
 uso: Doenças inflamatórias, alérgicas e autoimunes; o corticoide oral líquido da criança.
 alertas: **Infecção fúngica sistêmica ou infecção não controlada contraindicam.** Não suspender de repente após uso prolongado (bula).
 status: rascunho
@@ -45,6 +45,15 @@ atualizado: 2026-12-31
 
 - Solução oral 3 mg/mL (4,02 mg do fosfato sódico), frascos de 60, 100 ou 120 mL com seringa (bula-prednisolona-uniaoquimica).
 
+### Colírio (acetato 1%) — inflamação ocular
+
+> [!dose] 1–2 gotas 2–4×/dia (bula)
+
+- Nas primeiras 24–48 h, até 2 gotas por hora; retirar aos poucos (bula Pred Fort). Agitar antes.
+- Mais de 10 dias só com oftalmologista medindo a pressão (bula Pred Fort).
+- **Contraindicado em herpes e outras viroses da córnea, fungo e micobactéria**; contém sulfito (bula Pred Fort).
+- Suspensão 10 mg/mL, 5 mL; bula: uso adulto; gestação categoria C (bula Pred Fort).
+
 ## Ajustes
 
 ### Gestação
@@ -83,4 +92,4 @@ atualizado: 2026-12-31
 
 - Glicemia, pressão e potássio; crescimento na criança (bula-prednisolona-uniaoquimica).
 
-**Fontes:** gina-2024, bula-prednisolona-uniaoquimica, liu-corticoides-2013
+**Fontes:** gina-2024, bula-prednisolona-uniaoquimica, liu-corticoides-2013, bula-predfort

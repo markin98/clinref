@@ -30,6 +30,11 @@ atualizado: 2026-12-30
 - Comprimidos sublinguais de 2,5, 5 e 10 mg. Colocar sob a língua até dissolver; não mastigar, esmagar nem engolir. Não comer nem beber por 10 minutos (bula).
 - A ingestão oral reduz acentuadamente a biodisponibilidade; a via sublingual e o intervalo sem alimento ou bebida são necessários (bula).
 
+### Associações
+
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania, 5 mg SL 12/12 h (CANMAT 1ª linha).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -81,4 +86,4 @@ O perfil liga-se a muitos receptores; afinidade in vitro não equivale a ocupaç
 - A apresentação sublingual contorna o metabolismo de primeira passagem. Engolir reduz a biodisponibilidade a menos de 2%, e comer ou beber nos 10 minutos seguintes pode atrapalhar a absorção (bula; Musselman et al.).
 - O perfil multirreceptor acompanha efeitos como sonolência, acatisia, tontura e hipoestesia oral; o mecanismo específico de cada efeito não está estabelecido (bula).
 
-**Fontes:** fda-saphris, musselman-asenapina-2021
+**Fontes:** fda-saphris, musselman-asenapina-2021, canmat-bipolar-2018

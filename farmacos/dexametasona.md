@@ -2,7 +2,7 @@
 farmaco: Dexametasona
 classe_app: EN
 subclasse: Corticoide de ação longa, sem efeito mineralocorticoide
-marcas: Decadron; genéricos (fosfato dissódico de dexametasona)
+marcas: Decadron; genéricos (fosfato dissódico de dexametasona), Maxidex (colírio)
 uso: Meningite bacteriana (adjuvante), edema cerebral por tumor, crise grave de asma, COVID-19 com oxigênio, náusea e vômito.
 alertas: **Não repõe mineralocorticoide:** na crise adrenal, usar hidrocortisona. **Imunossupressão:** infecção grave e mascarada (bula ES/EUA).
 status: revisado
@@ -80,6 +80,15 @@ Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de ba
 - Creme 0,1%, colírio e pomada oftálmica 0,1% (RENAME).
 - **EV em 2–3 min** (rápido dá formigamento); pode ser IM ou diluída em SF ou SG (bula ES/EUA).
 
+### Colírio e pomada 0,1% — inflamação ocular
+
+> [!dose] Leve: 1–2 gotas 4–6×/dia; grave: de 1/1 h (bula)
+
+- Reduzir aos poucos ao melhorar. Pomada: cerca de 2 cm até 4×/dia (bula Maxidex).
+- **Contraindicado em ceratite herpética e viroses, fungo, tuberculose ocular** e após retirada simples de corpo estranho (bula Maxidex).
+- Uso prolongado: glaucoma, catarata, infecção e perfuração; medir a pressão intraocular (bula Maxidex).
+- Suspensão 5 mL e pomada 3,5 g (bula Maxidex).
+
 ## Ajustes
 
 ### Renal
@@ -150,4 +159,4 @@ Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de ba
 
 - Meia-vida no soro de cerca de 4 h; efeito biológico de cerca de 36 h (bula ES/EUA).
 
-**Fontes:** aemps-dexametasona, fda-dexametasona, nice-meningite, rename-2024, liu-corticoides-2013, ese-es-gc-2024, hypofarma-dexametasona
+**Fontes:** aemps-dexametasona, fda-dexametasona, nice-meningite, rename-2024, liu-corticoides-2013, ese-es-gc-2024, hypofarma-dexametasona, bula-maxidex

@@ -134,6 +134,11 @@ atualizado: 2026-12-30
 - Está na RENAME: comprimidos de 1 e 5 mg e soluções oral e injetável (RENAME). A tabela extraída está desalinhada; a concentração de cada forma e o decanoato por nome não foram conferidos.
 - As bulas brasileiras foram lidas em cópia de terceiros; a versão vigente no bulário da Anvisa não foi conferida, e a bula brasileira do injetável de lactato não foi encontrada.
 
+### Associações
+
+- Com ISRS: TOC refratário, sobretudo com tiques, 0,5–5 mg/dia (diretriz brasileira).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -299,4 +304,4 @@ atualizado: 2026-12-30
 | **Zona de gatilho quimiorreceptora (área postrema)** | Bloqueia a dopamina na zona de gatilho | Efeito antiemético (bula BR) |
 | **Canais cardíacos hERG** | Bloqueia o canal em estudos in vitro; em animais, cerca de 0,3 mg/kg EV prolongou o QTc, com Cmáx 4–8 vezes a máxima terapêutica | Prolongamento de QTc e risco de torsades, maior com dose alta e via EV (bula BR; bula EUA) |
 
-**Fontes:** fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023
+**Fontes:** fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023

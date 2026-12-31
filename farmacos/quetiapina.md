@@ -98,6 +98,13 @@ atualizado: 2026-12-30
 - **Seroquel XR:** engolir inteiro, sem partir, mastigar ou esmagar; **uma vez ao dia, de preferência à noite**; em jejum ou com refeição leve (cerca de 300 kcal) (bula EUA, XR).
 - Depressão bipolar com o comprimido comum: tomar à noite, em dose única (bula BR).
 
+### Associações
+
+- XR com antidepressivo: depressão resistente, 150–300 mg/dia (CANMAT 2ª linha).
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania e manutenção, 400–800 mg/dia (CANMAT 1ª linha).
+- Somada ao antidepressivo: TEPT refratário (evidência fraca).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -258,4 +265,4 @@ atualizado: 2026-12-30
 
 - Brasil: Seroquel, Seroquel XRO; EUA: Seroquel, Seroquel XR.
 
-**Fontes:** fda-seroquel, fda-seroquel-xr, anvisa-seroquel, rename-2024, anvisa-rdc-985-2025
+**Fontes:** fda-seroquel, fda-seroquel-xr, anvisa-seroquel, rename-2024, anvisa-rdc-985-2025, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014

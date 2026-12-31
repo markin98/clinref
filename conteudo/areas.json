@@ -78,6 +78,12 @@
   "pendentes": []
  },
  {
+  "id": "oftalmo",
+  "nome": "Oftalmologia",
+  "icone": "leaf",
+  "pendentes": []
+ },
+ {
   "id": "pal",
   "nome": "Dor e paliativos",
   "icone": "leaf",

@@ -56,6 +56,13 @@ atualizado: 2026-12-30
 - Do comprimido comum ou SR para o XL: mesma dose diária, quando possível (bula).
 - Não associar com outros produtos de bupropiona (bula).
 
+### Associações
+
+- Com ISRS ou IRSN: depressão resistente, XL 150 até 300 mg/dia (CANMAT 2ª linha).
+- Com estabilizador: depressão bipolar (2ª linha).
+- Com reposição de nicotina: tabagismo; medir a PA.
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -167,4 +174,4 @@ atualizado: 2026-12-30
 | **Vias serotoninérgicas** | Não mexe na serotonina, nem antes nem depois da sinapse (Stahl 2004) | Sem disfunção sexual, ganho de peso e sedação acima do placebo (Stahl 2004) |
 | **Simpático** | Ação noradrenérgica central na dose terapêutica (Stahl 2004) | A PA pode subir, mais com IMAO ou adesivo de nicotina (bula) |
 
-**Fontes:** fda-bupropiona, cima-bupropiona, rename-2024, anvisa-rdc-985-2025, chembl, stahl-2004, moron-2002
+**Fontes:** fda-bupropiona, cima-bupropiona, rename-2024, anvisa-rdc-985-2025, chembl, stahl-2004, moron-2002, canmat-depressao-2023, canmat-bipolar-2018

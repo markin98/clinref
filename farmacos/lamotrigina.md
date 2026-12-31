@@ -74,6 +74,14 @@ atualizado: 2026-12-30
 - Comprimido de 25, 50 e 100 mg (bula, RENAME). Não partir nem mastigar.
 - Dispersível de 5, 25, 50, 100 e 200 mg (Lamictal): a partir de 2 anos (bula).
 
+
+### Associações
+
+- Somada ao estabilizador: depressão bipolar (CANMAT 1ª linha).
+- Somada ao antidepressivo: depressão resistente (fraca, 3ª linha).
+- Com [aripiprazol](#farmaco-aripiprazol): manutenção do bipolar (fraca, 3ª linha).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -140,4 +148,4 @@ atualizado: 2026-12-30
 
 - Lamictal (GSK); Neural (Cristália).
 
-**Fontes:** gsk-lamictal-disp-br, cristalia-neural, fda-lamictal-ir, nice-cg192, rename-2024
+**Fontes:** gsk-lamictal-disp-br, cristalia-neural, fda-lamictal-ir, nice-cg192, rename-2024, canmat-depressao-2023, canmat-bipolar-2018

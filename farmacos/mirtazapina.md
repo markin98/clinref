@@ -37,6 +37,12 @@ atualizado: 2026-12-30
 - As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
 - O orodispersível só sai do blíster na hora, com as mãos secas; vai inteiro na língua, sem mastigar nem partir, e se desfaz na saliva (bula).
 
+### Associações
+
+- Com ISRS ou IRSN: depressão resistente, 15–45 mg/dia (CANMAT 2ª linha).
+- Somada ao antidepressivo: insônia com depressão, 15 mg à noite.
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ## Ajustes
 
 ### Renal
@@ -141,4 +147,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** (5-HT3) | Bloqueia o 5-HT3 (bula), o receptor dos aferentes vagais ligados a náusea e vômito (Browning 2015) | Náusea não está entre os efeitos comuns (bula) |
 | **Função sexual** | Bloqueia o 5-HT2 (bula) | Sem efeito sexual, ao contrário dos ISRS (Anttila 2001) |
 
-**Fontes:** fda-mirtazapina, rename-2024, anvisa-rdc-985-2025, chembl, anttila-2001, browning-2015
+**Fontes:** fda-mirtazapina, rename-2024, anvisa-rdc-985-2025, chembl, anttila-2001, browning-2015, canmat-depressao-2023, abs-insonia-2023
