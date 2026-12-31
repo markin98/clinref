@@ -13,9 +13,9 @@ atualizado: 2026-12-30
 
 ### Distonia e sintomas extrapiramidais agudos — adulto
 
-> [!dose] 2,5–5 mg IM ou EV lenta; repetir em 30 min se preciso (CIMA)
+> [!dose] 2,5–5 mg IM ou EV lenta; repetir em 30 min se preciso (bula BR)
 
-- **Máximo de 10–20 mg/dia** (CIMA).
+- **Máximo de 10–20 mg/dia** (bula BR).
 - Os sintomas podem sumir durante a injeção; nesse caso, parar de injetar (CIMA).
 - Conduta: [Emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas).
 
@@ -24,12 +24,13 @@ atualizado: 2026-12-30
 > [!dose] 1–2 mg VO 2–3 vezes ao dia (CIMA)
 
 - Ajustar pela gravidade; tomar durante ou após a refeição (CIMA).
+- Faixa da bula brasileira: 1–4 mg VO 1–4 vezes ao dia (bula BR).
 
 ### Síndromes parkinsonianas
 
-> [!dose] 1 mg VO 2×/dia; até 2 mg 3–4×/dia; máx. 16 mg/dia (CIMA)
+> [!dose] 1 mg VO 2×/dia; até 2 mg 3–4×/dia; máx. 16 mg/dia (bula BR)
 
-- Caso grave ou crise oculógira: 10–20 mg/dia injetável, divididos ao longo do dia (CIMA).
+- Caso grave e fase aguda: 10–20 mg/dia IM ou EV lenta, divididos ao longo do dia (bula BR).
 
 ### Repetição e infusão
 
@@ -38,11 +39,14 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-- Segurança e eficácia não estabelecidas abaixo de 18 anos (CIMA).
+- Injetável IM ou EV lenta, teto por dose: < 1 ano 1 mg; até 6 anos 2 mg; até 10 anos 3 mg; pode repetir em 30 min (bula BR).
+- Distonia: 1–2 mg EV lento; ou 0,04 mg/kg IM, a cada 30 min, até 4 doses ao dia (bula BR).
+- VO, 3–15 anos: 1–2 mg, 1–3 vezes ao dia (bula BR).
+- A bula espanhola considera segurança e eficácia não estabelecidas abaixo de 18 anos (CIMA).
 
 ### Apresentações e preparo
 
-- Ampola de 1 mL = 5 mg (lactato de biperideno) (CIMA).
+- Ampola de 1 mL = 5 mg (lactato de biperideno) (bula BR).
 - Comprimido de 2 mg (cloridrato), divisível (CIMA); liberação prolongada de 4 mg (RENAME).
 - Via IM ou EV lenta; desprezar a sobra da ampola (CIMA).
 
@@ -72,6 +76,7 @@ atualizado: 2026-12-30
 
 ### Contraindicações
 
+- Bula brasileira: hipersensibilidade; glaucoma agudo não tratado; obstrução mecânica gastrointestinal; megacólon; **adenoma de próstata**; doença que possa causar taquicardia grave (bula BR).
 - Hipersensibilidade; glaucoma de ângulo fechado; obstrução gastrointestinal, megacolon ou íleo (CIMA).
 
 ### Alertas graves
@@ -114,4 +119,4 @@ atualizado: 2026-12-30
 
 - Akineton; genéricos.
 
-**Fontes:** aemps-biperideno, aemps-biperideno-cp, rename-2024
+**Fontes:** aemps-biperideno, aemps-biperideno-cp, rename-2024, cristalia-cinetol, cristalia-cinetol-cp

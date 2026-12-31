@@ -275,3 +275,9 @@ Cada ficha declara no front matter:
 
 Ver `referencias/fontes.md` — registro central compartilhado com `procedimentos/` e
 `escalas/`. Toda ficha cita por chave (`**Fontes:** stahl, pdsp-ki`), nunca por extenso.
+
+## Qual fonte manda (decidido em 2026-12-30)
+
+- **Dose:** a da diretriz respeitada mais atual, em destaque e com a fonte. Vale também para as condutas.
+- **Apresentação, via, diluição, velocidade, contraindicações e marcas:** bula brasileira.
+- Dose da bula: só em uma linha curta, quando divergir de forma que importe. Sem diretriz para a indicação, vale a bula.

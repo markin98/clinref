@@ -5,7 +5,7 @@ classe_app: SX
 subclasse: Anti-histamínico H1 fenotiazínico (sedativo, antiemético, anticolinérgico)
 marcas: Fenergan
 uso: Alergia, náusea e vômito e sedação (na agitação, junto com haloperidol).
-alertas: **Lesão tecidual grave, até gangrena,** por via parenteral; nunca intra-arterial, subcutânea ou EV acima de 1 mg/mL (bula). **Depressão respiratória fatal em < 2 anos:** contraindicada (bula).
+alertas: **Lesão tecidual grave, até gangrena,** por via parenteral; nunca intra-arterial, subcutânea ou EV acima de 1 mg/mL (bula EUA). **Depressão respiratória fatal em < 2 anos:** contraindicada (bula EUA).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -14,104 +14,109 @@ atualizado: 2026-12-30
 
 ### Alergia — adulto
 
-> [!dose] 25 mg IM; repetir em 2 h se preciso (bula)
+> [!dose] 25–50 mg IM profunda · máx. 100 mg/dia (bula BR)
 
-- Passar para VO assim que der (bula).
-- Na anafilaxia, só adjuvante: **depois da adrenalina** e do quadro agudo controlado (bula). Ver [Anafilaxia e alergia](#tema-anafilaxia-alergia).
-- VO: 25 mg ao deitar, ou 6,25–12,5 mg 3×/dia (bula oral).
+- Injetável só na urgência; passar para VO assim que der (bula BR).
+- A bula americana admite repetir 25 mg em 2 h (bula EUA).
+- Na anafilaxia, só adjuvante: **depois da adrenalina** e do quadro agudo controlado (bula EUA). Ver [Anafilaxia e alergia](#tema-anafilaxia-alergia).
+- VO: 25 mg ao deitar, ou 6,25–12,5 mg 3×/dia (bula oral EUA).
 
 ### Náusea e vômito — adulto
 
-> [!dose] 12,5–25 mg IM, no mínimo a cada 4 h (bula)
+> [!dose] 12,5–25 mg IM, no mínimo a cada 4 h (bula EUA)
 
-- VO: 25 mg; repetir 12,5–25 mg a cada 4–6 h se preciso (bula oral).
+- VO: 25 mg; repetir 12,5–25 mg a cada 4–6 h se preciso (bula oral EUA).
 
 ### Sedação e agitação — adulto
 
-> [!dose] 25–50 mg IM (bula)
+> [!dose] 25–50 mg IM · máx. 100 mg/dia (bula BR)
 
 - Agitação, com haloperidol: ver [Agitação](#tema-agitacao).
 
 ### Máximo diário
 
-- A bula não fixa máximo fora do trabalho de parto (100 mg em 24 h nessa situação): usar a menor dose que resolva (bula).
+- **Injetável: não passar de 100 mg/dia** (bula BR). A bula americana só fixa esse teto no trabalho de parto (bula EUA).
 
 ### Pediatria
 
-- **< 2 anos: contraindicada** (bula).
-- ≥ 2 anos: menor dose eficaz, **no máximo metade da dose do adulto**; evitar outros depressores respiratórios (bula).
-- Não usar como antiemético no vômito de causa desconhecida; evitar se houver suspeita de Reye ou hepatopatia (bula).
+- **< 2 anos: contraindicada** (bula BR). A injetável brasileira é registrada para uso adulto (bula BR).
+- ≥ 2 anos: menor dose eficaz, **no máximo metade da dose do adulto**; evitar outros depressores respiratórios (bula EUA).
+- Não usar como antiemético no vômito de causa desconhecida; evitar se houver suspeita de Reye ou hepatopatia (bula EUA).
 
 ### Apresentações e preparo
 
 - Ampola de 2 mL = 50 mg (25 mg/mL) · comprimido de 25 mg (RENAME).
-- **Via preferida: IM profunda** (bula).
-- **EV só diluída em SF 0,9%:** 12,5–50 mg em 50 mL (≤ 1 mg/mL), em 20–40 min, no máximo 2,5 mL/min (bula).
-- Veia calibrosa, de preferência central; **nunca na mão ou no punho**. Dor no local: parar na hora (bula).
+- **Via preferida: IM profunda** (bula EUA).
+- **Brasil: somente IM; a via EV não é recomendada** e a SC e a intra-arterial não devem ser usadas (bula BR).
+- A bula americana admite EV diluída em SF 0,9%: 12,5–50 mg em 50 mL (≤ 1 mg/mL), em 20–40 min, no máximo 2,5 mL/min (bula EUA).
+- Se EV mesmo assim: veia calibrosa, de preferência central; **nunca na mão ou no punho**. Dor no local: parar na hora (bula EUA).
 
 ## Ajustes
 
 ### Hepático
 
-- Cautela (bula).
+- Cautela (bula EUA).
 
 ### Idoso
 
-- ≥ 60 anos: reduzir a dose (bula).
+- ≥ 60 anos: reduzir a dose (bula EUA).
 
 ### Gestação
 
-- Sem estudo controlado; usar se o benefício justificar o risco (bula).
-- Nas 2 semanas antes do parto, pode inibir a agregação plaquetária do recém-nascido (bula).
+- A bula brasileira recomenda não usar no 1º trimestre (bula BR).
+- Sem estudo controlado; usar se o benefício justificar o risco (bula EUA).
+- Nas 2 semanas antes do parto, pode inibir a agregação plaquetária do recém-nascido (bula EUA).
 
 ### Lactação
 
-- Excreção no leite desconhecida; decidir entre suspender a amamentação ou o fármaco (bula).
+- **Contraindicada na amamentação** (bula BR). A bula americana deixa decidir entre suspender a amamentação ou o fármaco (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- < 2 anos; coma; hipersensibilidade a prometazina ou outra fenotiazina (bula).
-- Via intra-arterial, subcutânea ou EV acima de 1 mg/mL (bula).
-- Anti-histamínico não serve para sintoma respiratório baixo, inclusive asma (bula oral).
+- Bula brasileira: também discrasia sanguínea ou agranulocitose por fenotiazínico, risco de retenção urinária, glaucoma de ângulo fechado, depressão do SNC, **amamentação** e associação com álcool ou sultoprida; evitar até 14 dias após IMAO (bula BR).
+- < 2 anos; coma ou depressão do SNC; hipersensibilidade a prometazina ou outra fenotiazina; amamentação (bula BR).
+- Discrasia sanguínea ou agranulocitose prévia por fenotiazina; risco de retenção urinária; glaucoma de ângulo fechado; álcool ou sultoprida (bula BR).
+- Via intra-arterial, subcutânea ou EV acima de 1 mg/mL (bula EUA).
+- Anti-histamínico não serve para sintoma respiratório baixo, inclusive asma (bula oral EUA).
 
 ### Alertas graves
 
-- **Extravasamento ou injeção arterial:** necrose, gangrena, amputação (bula).
-- **Depressão respiratória:** evitar em DPOC, apneia do sono e risco de insuficiência respiratória (bula).
-- Baixa o limiar convulsivo; síndrome neuroléptica maligna; depressão medular (bula).
-- A ampola pode conter sulfito (reação alérgica) (bula).
+- **Extravasamento ou injeção arterial:** necrose, gangrena, amputação (bula EUA).
+- **Depressão respiratória:** evitar em DPOC, apneia do sono e risco de insuficiência respiratória (bula EUA).
+- Baixa o limiar convulsivo; síndrome neuroléptica maligna; depressão medular (bula EUA).
+- A ampola pode conter sulfito (reação alérgica) (bula EUA).
 
 ### Efeitos adversos
 
-- Sonolência (o mais comum), confusão, sintomas extrapiramidais, alteração de PA e FC (bula).
-- Anticolinérgicos: cautela no glaucoma de ângulo estreito, hiperplasia prostática e obstrução piloroduodenal (bula).
+- Sonolência (o mais comum), confusão, sintomas extrapiramidais, alteração de PA e FC (bula EUA).
+- Anticolinérgicos: cautela no glaucoma de ângulo estreito, hiperplasia prostática e obstrução piloroduodenal (bula EUA).
 
 ### Interações
 
-- Álcool, BZD, barbitúricos, opioides, tricíclicos e anestésicos: somam sedação. Reduzir o opioide em 25–50% e o barbitúrico em 50% (bula).
-- IMAO: mais efeitos extrapiramidais (bula).
-- Anticolinérgicos: somam (bula).
+- Álcool, BZD, barbitúricos, opioides, tricíclicos e anestésicos: somam sedação. Reduzir o opioide em 25–50% e o barbitúrico em 50% (bula EUA).
+- IMAO: mais efeitos extrapiramidais (bula EUA).
+- Anticolinérgicos: somam (bula EUA).
 
 ### Superdose e reversão
 
-- De sonolência a hipotensão, depressão respiratória, coma; agitação e convulsão, sobretudo em criança e idoso (bula).
-- Suporte; diazepam na convulsão. **Naloxona não reverte** (bula).
-- Hipotensão: volume; se persistir, noradrenalina ou fenilefrina. **Nunca adrenalina** (efeito paradoxal) (bula).
+- De sonolência a hipotensão, depressão respiratória, coma; agitação e convulsão, sobretudo em criança e idoso (bula EUA).
+- Suporte; diazepam na convulsão. **Naloxona não reverte** (bula EUA).
+- Hipotensão: volume; se persistir, noradrenalina ou fenilefrina. **Nunca adrenalina** (efeito paradoxal) (bula EUA).
 
 ## Sobre
 
 ### Mecanismo
 
-- Antagonista H1 competitivo, com ação sedativa, antiemética e anticolinérgica; pouco antagonismo dopaminérgico (bula).
+- Antagonista H1 competitivo, com ação sedativa, antiemética e anticolinérgica; pouco antagonismo dopaminérgico (bula EUA).
 
 ### Farmacocinética
 
-- Início em 5 min EV e 20 min IM; dura 4–6 h (até 12 h); meia-vida de 9–16 h; metabolismo hepático (bula).
+- Início em 5 min EV e 20 min IM; dura 4–6 h (até 12 h); meia-vida de 9–16 h; metabolismo hepático (bula EUA).
 
 ### Nomes comerciais
 
 - Fenergan; genéricos.
 
-**Fontes:** fda-prometazina, fda-prometazina-oral, rename-2024
+**Fontes:** cristalia-pamergan, anvisa-fenergan-inj, fda-prometazina, fda-prometazina-oral, rename-2024

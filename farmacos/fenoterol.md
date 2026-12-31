@@ -22,7 +22,10 @@ atualizado: 2026-12-30
 
 - Conduta completa: [crise de asma e DPOC](#tema-asma-dpoc-crise) (usa salbutamol como beta-2).
 - **Spray com espaçador:** adulto 4–8 jatos de 100 mcg a cada 15 min; criança 50 mcg/kg (1 jato para cada 2 kg) a cada 20 min na 1ª hora (MS 2009).
-- **Nebulização, criança:** 1 gota para cada 3 kg (máximo **10 gotas**) a cada 20 min, até 3 vezes; solução 5 mg/mL, 1 gota = 0,25 mg (MS 2009).
+- **Nebulização (5 mg/mL, 1 gota = 0,25 mg), > 12 anos:** 2 gotas; grave, até 5 gotas, máx. 8 gotas/dia; repetir após 4 h no mínimo (bula).
+- **6–12 anos:** 1–2 gotas; grave, até 4 gotas (muito grave, 6 gotas, até 3×/dia) (bula).
+- **< 6 anos:** 0,05 mg/kg por dose (≈ 1 gota para cada 5 kg), máx. 4 gotas, até 3×/dia (bula).
+- **Divergência:** o MS 2009 traz para criança 1 gota para cada 3 kg (máx. 10) a cada 20 min, até 3 vezes, **acima da bula**.
 
 ### Dispositivo e técnica
 
@@ -37,9 +40,13 @@ atualizado: 2026-12-30
 ### Apresentações
 
 - No SUS: aerossol 100 mcg/dose, componente especializado (RENAME).
-- Também: spray de 200 mcg e solução para nebulização 5 mg/mL (MS 2009).
+- Também: spray de 200 mcg (MS 2009) e solução em gotas 5 mg/mL para inalação ou via oral (bula). Diluir em SF 0,9% para inalar.
 
 ## Segurança
+
+### Contraindicações
+
+- Cardiomiopatia obstrutiva hipertrófica, taquiarritmia e hipersensibilidade (bula).
 
 ### Efeitos adversos
 
@@ -59,4 +66,4 @@ atualizado: 2026-12-30
 
 - Berotec (MS 2009).
 
-**Fontes:** ms-cab25-drc, sbpt-asma-2020, rename-2024
+**Fontes:** bula-fenoterol-teuto, ms-cab25-drc, sbpt-asma-2020, rename-2024

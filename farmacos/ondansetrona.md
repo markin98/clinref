@@ -3,9 +3,9 @@ farmaco: Ondansetrona
 guias_relacionados: [paciente_critico, plantao]
 classe_app: SX
 subclasse: Antiemético antagonista 5-HT3
-marcas: Zofran
+marcas: Zofran, Nausedron; genéricos
 uso: Náusea e vômito da quimioterapia, radioterapia e pós-operatório; em outras causas, fora da bula.
-alertas: **QT longo dependente da dose, com torsades:** evitar no QT longo congênito e corrigir K e Mg antes (bula; CIMA). **Nunca com apomorfina** (hipotensão profunda e perda da consciência) (bula).
+alertas: **QT longo dependente da dose, com torsades:** evitar no QT longo congênito e corrigir K e Mg antes (bula BR). **Nunca com apomorfina** (hipotensão profunda e perda da consciência) (bula BR).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -14,20 +14,22 @@ atualizado: 2026-12-30
 
 ### Pós-operatório — adulto
 
-> [!dose] 4 mg EV ou IM, dose única (bula)
+> [!dose] 4 mg EV lento ou IM, dose única (bula BR)
 
-- Sem diluir; EV em ≥ 30 s, de preferência em 2–5 min (bula).
-- Profilaxia na indução, ou tratamento da náusea estabelecida (bula; CIMA).
-- Repetir 4 mg depois de falha da profilaxia não ajuda (bula).
+- Sem diluir; EV em ≥ 30 s (bula BR), de preferência em 2–5 min (bula EUA).
+- Profilaxia na indução, ou tratamento da náusea estabelecida (bula BR).
+- Repetir 4 mg depois de falha da profilaxia não ajuda (bula EUA).
 - Profilaxia VO: 16 mg, 1 h antes da anestesia (CIMA).
 
 ### Quimioterapia — adulto
 
-> [!dose] 0,15 mg/kg EV, 3 doses · máx. 16 mg por dose (bula)
+> [!dose] 8 mg EV lento ou IM antes · máx. 16 mg por dose (bula BR)
 
-- Diluir em 50 mL de SF 0,9% ou SG 5% e correr em 15 min; 1ª dose 30 min antes, depois 4 e 8 h (bula).
+- Depois: 2 doses de 8 mg com 2 ou 4 h de intervalo, ou infusão de 1 mg/h por até 24 h (bula BR).
+- Acima de 8 mg: diluir em 50–100 mL de SF 0,9% ou SG 5% e correr em ≥ 15 min (bula BR).
+- A bula americana usa 0,15 mg/kg, 30 min antes e em 4 e 8 h (bula EUA).
 - Esquema europeu: 8 mg EV lento ou IM antes, depois 8 mg VO 12/12 h; na tardia, manter por até 5 dias (CIMA).
-- Na altamente emetogênica, a dose inicial pode ser de 16 mg diluída, em ≥ 15 min; **nunca mais que 16 mg** (CIMA).
+- Na altamente emetogênica, a dose inicial pode ser de 16 mg diluída, em ≥ 15 min; **nunca mais que 16 mg** de uma vez (bula BR).
 - Radioterapia: mesmo esquema de 8 mg (CIMA).
 
 ### Náusea de outras causas
@@ -37,79 +39,83 @@ atualizado: 2026-12-30
 ### Máximo diário
 
 - Quimioterapia: **32 mg/dia** (CIMA).
-- Insuficiência hepática grave: **8 mg/dia** (bula).
+- Insuficiência hepática moderada ou grave: **8 mg/dia** (bula BR).
 
 ### Pediatria
 
-> [!dose] Pós-op: {peso:0.1:mg:1:4} EV, dose única (bula)
+> [!dose] Pós-op: {peso:0.1:mg:1:4} EV lento, dose única (bula BR)
 
-- ≥ 1 mês: 0,1 mg/kg em ≥ 30 s; > 40 kg, 4 mg (bula). Sem dados de tratamento (não profilaxia) < 2 anos (CIMA).
-- Quimioterapia (≥ 6 meses): 0,15 mg/kg por dose, 30 min antes e em 4 e 8 h, em 15 min (bula). Máximo por dose: 8 mg na Europa (CIMA), 16 mg nos EUA (bula).
-- < 4 meses: eliminação mais lenta, monitorar (bula).
+- A partir de 1 mês: 0,1 mg/kg, máx. 4 mg (bula BR). Sem dados de tratamento (não profilaxia) < 2 anos (CIMA).
+- Quimioterapia (a partir de 6 meses): 0,15 mg/kg por dose, até 3 doses a cada 4 h, **máx. 8 mg por dose**, diluída, em ≥ 15 min (bula BR).
+- < 4 meses: eliminação mais lenta, monitorar (bula EUA).
 
 ### Apresentações e preparo
 
-- Ampola de 2 mg/mL: 2 mL = 4 mg e 4 mL = 8 mg · comprimido e orodispersível de 4 e 8 mg (CIMA; RENAME).
+- Ampola de 2 mg/mL: 2 mL = 4 mg e 4 mL = 8 mg, EV ou IM · comprimido e orodispersível de 4 e 8 mg (bula BR; RENAME).
+- Não misturar na mesma seringa ou bolsa com outro remédio; diluída em SF, SG 5% ou Ringer é estável (bula BR).
 
 ## Ajustes
 
 ### Renal
 
-- Sem ajuste (bula).
+- Sem ajuste (bula BR).
 
 ### Hepático
 
-- Child-Pugh ≥ 10: **máx. 8 mg/dia** (bula). A bula europeia já aplica o limite na insuficiência moderada (CIMA).
+- Moderada ou grave: **máx. 8 mg/dia** (bula BR; CIMA). A americana só limita na grave, Child-Pugh ≥ 10 (bula EUA).
 
 ### Idoso
 
-- 65–74 anos: dose do adulto (CIMA).
-- **≥ 75 anos, quimioterapia:** dose inicial EV até 8 mg, sempre diluída e em ≥ 15 min; maior efeito no QT (CIMA).
+- **A partir de 65 anos, na quimioterapia: toda dose EV diluída, em 15 min**, com ≥ 4 h entre elas (bula BR).
+- 65–74 anos: inicial de 8 ou 16 mg, depois 2 de 8 mg (bula BR).
+- **≥ 75 anos: inicial até 8 mg**; maior efeito no QT (bula BR).
 
 ### Gestação
 
+- **A bula brasileira não recomenda o uso na gravidez** (fendas orofaciais no 1º trimestre) (bula BR).
 - **A bula europeia manda não usar no 1º trimestre:** suspeita de fenda oral (cerca de 3 casos a mais por 10 mil) (CIMA).
-- A bula americana considera os estudos inconsistentes, sem conclusão (bula).
+- A bula americana considera os estudos inconsistentes, sem conclusão (bula EUA).
+- Categoria B; a bula brasileira pede teste de gravidez antes e contracepção durante e por 2 dias (bula BR).
 
 ### Lactação
 
-- EV até 4 mg/dia: exposição do lactente sem relevância clínica (bula).
-- A bula europeia recomenda não amamentar durante o uso (CIMA).
+- **Não amamentar durante o uso** (bula BR; CIMA).
+- EV até 4 mg/dia: exposição do lactente sem relevância clínica (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
 - Hipersensibilidade a ondansetrona ou outro antagonista 5-HT3 (CIMA).
-- Uso com apomorfina (bula).
+- Uso com apomorfina (bula BR).
 
 ### Alertas graves
 
-- **QT e torsades:** ECG se hipocalemia, hipomagnesemia, IC, bradiarritmia ou outro fármaco que alonga o QT (bula).
-- **Síndrome serotoninérgica**, sobretudo com outros serotoninérgicos (bula).
-- **Isquemia miocárdica**, sobretudo logo após a dose EV; respeitar a velocidade (bula; CIMA).
-- Anafilaxia e broncoespasmo (bula).
+- **QT e torsades:** ECG se hipocalemia, hipomagnesemia, IC, bradiarritmia ou outro fármaco que alonga o QT (bula EUA).
+- **Síndrome serotoninérgica**, sobretudo com outros serotoninérgicos (bula EUA).
+- **Isquemia miocárdica**, sobretudo logo após a dose EV; respeitar a velocidade (bula EUA; CIMA).
+- Anafilaxia e broncoespasmo (bula EUA).
 
 ### Efeitos adversos
 
-- Mascara íleo e distensão gástrica (bula); pode esconder sangramento após adenoamigdalectomia (CIMA).
+- Mascara íleo e distensão gástrica (bula EUA); pode esconder sangramento após adenoamigdalectomia (CIMA).
 
 ### Interações
 
-- Apomorfina: contraindicada (bula).
-- ISRS, IRSN, IMAO, mirtazapina, fentanil, lítio, tramadol, buprenorfina, azul de metileno EV: síndrome serotoninérgica (bula; CIMA).
+- Apomorfina: contraindicada (bula EUA).
+- ISRS, IRSN, IMAO, mirtazapina, fentanil, lítio, tramadol, buprenorfina, azul de metileno EV: síndrome serotoninérgica (bula EUA; CIMA).
 - Fármacos que alongam o QT ou causam distúrbio eletrolítico (amiodarona, eritromicina, antraciclinas): somam risco (CIMA).
 - Pode reduzir a analgesia do tramadol (CIMA).
 - Indutores do CYP3A4 (fenitoína, carbamazepina, rifampicina) reduzem o nível (CIMA).
 
 ### Monitorização
 
-- ECG nos grupos de risco para QT; ritmo intestinal no pós-operatório (bula).
+- ECG nos grupos de risco para QT; ritmo intestinal no pós-operatório (bula EUA).
 
 ### Superdose e reversão
 
 - Alteração visual, constipação grave, hipotensão, BAV transitório; monitorar ECG. Sem antídoto (CIMA).
-- Criança pequena com ingestão acidental pode fazer síndrome serotoninérgica (CIMA; bula).
+- Criança pequena com ingestão acidental pode fazer síndrome serotoninérgica (CIMA; bula EUA).
 
 ## Sobre
 
@@ -123,6 +129,6 @@ atualizado: 2026-12-30
 
 ### Nomes comerciais
 
-- Zofran; genéricos.
+- Zofran, Nausedron; genéricos.
 
-**Fontes:** fda-ondansetrona, cima-ondansetrona, rename-2024
+**Fontes:** cristalia-nausedron, fda-ondansetrona, cima-ondansetrona, rename-2024, hypofarma-ondansetrona

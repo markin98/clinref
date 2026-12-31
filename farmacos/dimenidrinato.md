@@ -4,7 +4,7 @@ classe_app: SX
 subclasse: Anti-histamínico H1 anticolinérgico, antiemético e antivertiginoso
 marcas: Dramin; genéricos
 uso: Náusea, vômito, vertigem e cinetose.
-alertas: **Sedação e efeito anticolinérgico:** cuidado no idoso, em prostatismo e glaucoma de ângulo fechado. **Neonato:** contraindicado (a injetável da bula FDA tem álcool benzílico).
+alertas: **Sedação e efeito anticolinérgico:** cuidado no idoso, em prostatismo e glaucoma de ângulo fechado. **Menor de 2 anos:** contraindicada a ampola EV brasileira (bula BR).
 status: rascunho
 atualizado: 2026-12-30
 ---
@@ -21,7 +21,10 @@ atualizado: 2026-12-30
 
 ### Via oral impossível — adulto, EV ou IM
 
-> [!dose] 50 mg a cada 4 h (bula FDA)
+> [!dose] 30 mg EV a cada 4–6 h (bula BR)
+
+- Ampola de 10 mL com piridoxina e glicose (Dramin B6 DL): diluir em 10 mL de SF 0,9% e injetar em pelo menos 2 min; só EV (bula BR).
+- Bula americana, com ampola de 50 mg/mL: 50 mg a cada 4 h (bula FDA).
 
 - 100 mg a cada 4 h se a sonolência for aceitável ou desejada (bula FDA).
 - **EV:** diluir cada 50 mg (1 mL) em 10 mL de SF 0,9% e injetar em 2 min (bula FDA).
@@ -32,9 +35,13 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] IM: {peso:1.25:mg:1:75} 4x/dia; máx. 300 mg/dia (bula FDA)
+> [!dose] EV: {peso:1.25:mg:1:30} a cada 6 h; máx. 300 mg/dia (bula BR)
 
-- Teto por dose no cálculo: 75 mg, para não passar de 300 mg em 4 doses.
+- Acima de 2 anos; diluir em 10 mL de SF 0,9% e injetar em pelo menos 2 min (bula BR).
+- **Menores de 2 anos: contraindicado** (bula BR).
+- Via IM, a bula americana usa a mesma dose por peso (bula FDA).
+
+- Teto por dose no cálculo: 30 mg, a dose do adulto na bula brasileira.
 - Não usar em neonato (bula FDA). VO, segurança não estabelecida < 2 anos (bula ES).
 - Criança pequena pode ter excitação; superdose causa alucinação e convulsão (bula FDA).
 
@@ -66,6 +73,7 @@ atualizado: 2026-12-30
 ### Lactação
 
 - Não recomendado; passa ao leite e pode inibir a lactação (bula ES).
+- A bula brasileira do injetável considera seguro, sob avaliação médica (bula BR).
 
 ## Segurança
 
@@ -73,6 +81,8 @@ atualizado: 2026-12-30
 
 - Alergia a dimenidrinato ou difenidramina; porfiria; crise de asma (bula ES).
 - Neonato (bula FDA).
+- Bula brasileira: hipersensibilidade, porfiria, menores de 2 anos; a fórmula com frutose pode ser fatal na intolerância hereditária à frutose (bula BR).
+- Não usar em quem tem gota; cautela em asma, glaucoma, DPOC, retenção urinária e epilepsia (bula BR).
 
 ### Alertas graves
 
@@ -86,7 +96,7 @@ atualizado: 2026-12-30
 
 - Álcool, benzodiazepínico, opioide: somam sedação (bula ES).
 - Anticolinérgicos: somam, com risco de íleo (bula ES).
-- Aminoglicosídeo e outros ototóxicos: mascara os sinais iniciais (bula).
+- Aminoglicosídeo e outros ototóxicos: mascara os sinais iniciais (bula ES).
 
 ### Superdose e reversão
 
@@ -99,4 +109,4 @@ atualizado: 2026-12-30
 
 - VO: início em 15–30 min, máximo em 1–2 h, duração de 3–6 h; metabolismo hepático e eliminação urinária (bula ES).
 
-**Fontes:** cima-dimenidrinato, fda-dimenidrinato
+**Fontes:** cima-dimenidrinato, fda-dimenidrinato, cosmed-dramin-dl

@@ -29,7 +29,7 @@ atualizado: 2026-12-30
 - Reavaliar durante o tratamento; se continuar desidratado, sonda nasogástrica (MS).
 - Vômito persistente: [ondansetrona](#farmaco-ondansetrona), uma dose; não usar em gestante (MS).
 - Evoluiu para desidratação grave: Plano C, EV (MS).
-- Conduta: [diarreia](#tema-constipacao-diarreia-colera-rabdomiolise).
+- Conduta: [diarreia](#tema-diarreia).
 
 ### Preparo
 

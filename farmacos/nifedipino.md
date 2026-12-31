@@ -2,7 +2,7 @@
 farmaco: Nifedipino
 classe_app: CM
 subclasse: Bloqueador de canal de cálcio di-hidropiridínico
-marcas: Adalat
+marcas: Adalat, Loncord
 sus: RENAME
 uso: Hipertensão e angina (liberação prolongada); PA grave na gestação.
 alertas: **Hipotensão excessiva**, sobretudo ao iniciar, com betabloqueador e em anestesia com fentanil em dose alta (bula). Liberação imediata **não** serve para baixar PA na crise fora da gestação (ver [crise hipertensiva](#tema-crise-hipertensiva)).
@@ -12,13 +12,20 @@ atualizado: 2026-12-30
 
 ## Dose
 
-### Hipertensão e angina (liberação prolongada)
+### Cápsula de ação de 12 h (Loncord)
 
-> [!dose] Início 30–60 mg 1×/dia · máx. 120 mg/dia (bula)
+> [!dose] Início 20 mg 1×/dia · manutenção 20 mg 12/12 h · máx. 60 mg/dia (bula BR)
 
-- Titular a cada 7–14 dias (bula).
-- Acima de 90 mg na angina: pouca experiência, usar com cautela (bula).
-- Engolir inteiro: não partir, mastigar nem triturar (bula).
+- Antes das refeições, inteira; intervalo mínimo de 4 h; sem toranja (bula BR).
+- Retirar aos poucos (bula BR).
+
+### Liberação prolongada 1×/dia
+
+> [!dose] Início 30–60 mg 1×/dia · máx. 120 mg/dia (bula EUA)
+
+- Titular a cada 7–14 dias (bula EUA).
+- Acima de 90 mg na angina: pouca experiência, usar com cautela (bula EUA).
+- Engolir inteiro: não partir, mastigar nem triturar (bula EUA).
 
 ### PA grave na gestação
 
@@ -26,52 +33,66 @@ atualizado: 2026-12-30
 
 ### Suspensão
 
-- Sem efeito rebote descrito; ainda assim, reduzir aos poucos (bula).
+- Sem efeito rebote descrito; ainda assim, reduzir aos poucos (bula EUA).
 
 ### Apresentações
 
-- Liberação prolongada de 30 mg na bula americana lida; as apresentações brasileiras não foram conferidas.
+- Loncord: cápsulas de 20 e 40 mg (bula BR).
+- Comprimido de liberação prolongada de 30 mg (bula EUA).
 
 ## Ajustes
 
+### Renal
+
+- Sem ajuste (bula BR).
+
 ### Hepático
 
-- Depuração reduzida na hepatopatia (bula).
+- Monitorar; na doença grave pode ser preciso reduzir (bula BR).
+- Depuração reduzida na hepatopatia (bula EUA).
 
 ### Idoso
 
-- Depuração menor, exposição maior (bula).
+- Depuração menor, exposição maior (bula EUA).
+
+### Gestação
+
+- Loncord: **contraindicado antes da 20ª semana** (bula BR).
+
+### Lactação
+
+- Contraindicado; passa para o leite (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- Hipersensibilidade ao nifedipino (bula).
+- Choque cardiovascular, hipersensibilidade, gestação antes da 20ª semana, amamentação e **rifampicina** (bula BR).
 
 ### Alertas graves
 
-- Raramente, piora de angina ou IAM ao iniciar ou aumentar, na coronariopatia obstrutiva grave (bula).
+- Raramente, piora de angina ou IAM ao iniciar ou aumentar, na coronariopatia obstrutiva grave (bula EUA).
 
 ### Efeitos adversos
 
-- **Edema periférico** dependente da dose (10–30%), cefaleia, fadiga, tontura, constipação (bula).
+- **Edema periférico** dependente da dose (10–30%), cefaleia, fadiga, tontura, constipação (bula EUA).
 
 ### Interações
 
-- Evitar suco de toranja (bula).
+- Evitar suco de toranja (bula EUA).
 
 ### Superdose e reversão
 
-- Hipotensão: suporte, cálcio EV, vasopressor e fluidos. Diálise não ajuda (bula).
+- Hipotensão: suporte, cálcio EV, vasopressor e fluidos. Diálise não ajuda (bula EUA).
 
 ### Perioperatório
 
-- Cirurgia com fentanil em dose alta: se der, suspender 36 h antes (bula).
+- Cirurgia com fentanil em dose alta: se der, suspender 36 h antes (bula EUA).
 
 ## Sobre
 
 ### Mecanismo
 
-- Bloqueia a entrada de cálcio no músculo liso vascular e cardíaco: vasodilata artérias e coronárias (bula).
+- Bloqueia a entrada de cálcio no músculo liso vascular e cardíaco: vasodilata artérias e coronárias (bula EUA).
 
-**Fontes:** fda-nifedipino, rename-2024
+**Fontes:** br-loncord, fda-nifedipino, rename-2024

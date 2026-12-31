@@ -13,21 +13,21 @@ atualizado: 2026-12-30
 
 ### Angina (liberação imediata)
 
-> [!dose] Início 30 mg 6/6 h · usual 180–360 mg/dia (bula)
+> [!dose] Início 30 mg 6/6 h · usual 180–360 mg/dia (bula EUA)
 
-- Antes das refeições e ao deitar; subir a cada 1–2 dias, em 3–4 tomadas (bula).
+- Antes das refeições e ao deitar; subir a cada 1–2 dias, em 3–4 tomadas (bula EUA).
 
 ### Hipertensão (liberação prolongada 1×/dia)
 
-> [!dose] Início 180–240 mg 1×/dia · máx. 540 mg/dia (bula)
+> [!dose] Início 180–240 mg 1×/dia · máx. 540 mg/dia (bula EUA)
 
-- Efeito máximo em ~14 dias; não partir nem mastigar (bula).
+- Efeito máximo em ~14 dias; não partir nem mastigar (bula EUA).
 
 ### Angina (liberação prolongada 1×/dia)
 
-> [!dose] 180 mg 1×/dia · máx. 360 mg/dia (bula)
+> [!dose] 180 mg 1×/dia · máx. 360 mg/dia (bula EUA)
 
-- Subir a cada 7–14 dias (bula).
+- Subir a cada 7–14 dias (bula EUA).
 
 ### Arritmias (EV)
 
@@ -41,40 +41,40 @@ atualizado: 2026-12-30
 
 ### Renal
 
-- Sem dados de dose; titular com cautela (bula).
+- Sem dados de dose; titular com cautela (bula EUA).
 
 ### Hepático
 
-- Titular com cautela (bula).
+- Titular com cautela (bula EUA).
 
 ### Lactação
 
-- Passa para o leite, em níveis que podem chegar aos do plasma; usar outra alimentação ou outro fármaco (bula).
+- Passa para o leite, em níveis que podem chegar aos do plasma; usar outra alimentação ou outro fármaco (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- Doença do nó sinusal ou BAV de 2º/3º grau sem marca-passo; PAS < 90; hipersensibilidade (bula).
-- IAM com congestão pulmonar (bula).
+- Doença do nó sinusal ou BAV de 2º/3º grau sem marca-passo; PAS < 90; hipersensibilidade (bula EUA).
+- IAM com congestão pulmonar (bula EUA).
 
 ### Alertas graves
 
-- Bradicardia e bloqueio, mais com betabloqueador ou digital (bula).
-- Cautela na disfunção de VE; hipotensão; lesão hepática aguda rara (bula).
+- Bradicardia e bloqueio, mais com betabloqueador ou digital (bula EUA).
+- Cautela na disfunção de VE; hipotensão; lesão hepática aguda rara (bula EUA).
 
 ### Efeitos adversos
 
-- Edema, cefaleia, tontura, bradicardia, BAV de 1º grau (bula).
+- Edema, cefaleia, tontura, bradicardia, BAV de 1º grau (bula EUA).
 
 ### Interações
 
-- Inibe CYP3A4 e P-gp: midazolam e triazolam sobem 3–4 vezes (bula).
-- Anestésicos: titular os dois (bula).
-- **Sinvastatina: máx. 10 mg/dia** (bula).
+- Inibe CYP3A4 e P-gp: midazolam e triazolam sobem 3–4 vezes (bula EUA).
+- Anestésicos: titular os dois (bula EUA).
+- **Sinvastatina: máx. 20 mg/dia** (bula BR da sinvastatina); 10 mg na americana (bula EUA).
 
 ### Superdose e reversão
 
-- Bradicardia, bloqueio, hipotensão: atropina, marca-passo, fluidos, vasopressor, inotrópico, cálcio EV (bula).
+- Bradicardia, bloqueio, hipotensão: atropina, marca-passo, fluidos, vasopressor, inotrópico, cálcio EV (bula EUA).
 
-**Fontes:** fda-diltiazem, fda-diltiazem-comprimido, fda-sinvastatina, rename-2024
+**Fontes:** br-sinvastatina, fda-diltiazem, fda-diltiazem-comprimido, fda-sinvastatina, rename-2024

@@ -15,11 +15,13 @@ atualizado: 2026-12-30
 
 ### Insônia (adulto)
 
-> [!dose] Stilnox < 65 anos: 10 mg (bula BR) · mulher: inicie 5 mg (bula EUA)
+> [!dose] < 65 anos: 10 mg · CR: 12,5 mg (bula BR)
 
 - **Brasil, Stilnox CR:** adulto com menos de 65 anos, 2 comprimidos de 6,25 mg (12,5 mg) por dia (bula BR).
 - **Brasil, Patz SL:** adulto com menos de 65 anos, 1 comprimido sublingual de 5 mg, uma vez ao dia, imediatamente antes de deitar (bula BR).
-- **Dose única por noite; não repetir na mesma noite**, e a dose diária não passa de 10 mg (bula BR; bula EUA).
+- **Dose única por noite; não repetir na mesma noite** (bula BR).
+- **Máximo por noite:** 10 mg no comprimido comum e 12,5 mg no CR (bula BR).
+- Mulher: a bula americana começa com 5 mg (CR: 6,25 mg) (bula EUA).
 - **EUA (Ambien):** homens podem começar com 5 ou 10 mg; só com pelo menos 7–8 h de sono restantes; se 5 mg não bastar, subir a 10 mg. A depuração é menor nas mulheres e a Cmax e a AUC são cerca de 45% maiores na mesma dose (bula EUA).
 - **EUA (Ambien CR):** 6,25 mg para mulheres e 6,25 ou 12,5 mg para homens; máximo de 12,5 mg por noite (bula EUA).
 - A bula brasileira não diferencia a dose inicial pelo sexo (bula BR).

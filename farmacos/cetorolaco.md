@@ -13,90 +13,99 @@ atualizado: 2026-12-30
 
 ### Dor aguda — adulto, EV ou IM
 
-> [!dose] 10 mg, depois 10–30 mg a cada 4–6 h (bula)
+> [!dose] 10–30 mg a cada 4–6 h (IM) ou 6 h (EV); máx. 90 mg/dia (bula BR)
 
-- Dor intensa: começar com 30 mg (bula).
-- Máximo 90 mg/dia; no idoso, 60 mg/dia (bula).
-- Injetável por no máximo 2 dias, com início no hospital (bula).
+- Dose única: 10–60 mg IM ou 10–30 mg EV; a partir de 65 anos ou com insuficiência renal, 10–30 mg IM ou 10–15 mg EV (bula BR).
+- Doses repetidas no idoso ou renal: 10–15 mg (bula BR).
+- Infusão: 30 mg EV e depois até 3,75 mg/h, por no máximo 24 h (bula BR).
+- A bula espanhola começa com 10 mg (bula ES).
+
+- Dor intensa: começar com 30 mg (bula ES).
+- Máximo 90 mg/dia; no idoso, 60 mg/dia (bula ES).
+- Injetável por no máximo 2 dias (bula BR), com início no hospital (bula ES).
 
 ### Cólica nefrética
 
-> [!dose] 30 mg EV ou IM, dose única (bula)
+> [!dose] 30 mg EV ou IM, dose única (bula ES)
 
 - Ver [Cólica nefrética e gota](#tema-colica-nefretica-gota).
 
 ### Continuação VO
 
-> [!dose] 10 mg a cada 4–6 h; máx. 40 mg/dia (bula VO)
+> [!dose] 10 mg a cada 4–6 h; máx. 40 mg/dia (bula ES, VO)
 
-- Somando VO e injetável no mesmo dia: máximo 90 mg (idoso: 60 mg) (bula).
-- Total do tratamento, injetável mais oral: até 7 dias (bula).
+- Somando VO e injetável no mesmo dia: máximo 90 mg (idoso: 60 mg) (bula ES).
+- Total do tratamento, injetável mais oral: até 7 dias (bula ES).
 
 ### Máximo diário
 
-- Parenteral: **90 mg**; idoso: **60 mg** (bula).
-- Só VO: **40 mg** (bula VO).
+- Parenteral: **90 mg**; idoso: **60 mg** (bula BR).
+- Insuficiência renal: **45 mg** (bula BR); a bula espanhola permite 60 mg na leve (bula ES).
+- Só VO: **40 mg** (bula ES, VO).
 
 ### Pediatria
 
-- Não recomendado abaixo de 16 anos (bula).
+- Só acima de 16 anos (bula BR).
+- 16 anos ou mais: 1 mg/kg IM (máx. 30 mg) ou 0,5–1 mg/kg EV (máx. 15 mg); máximo 90 mg/dia, ou 60 mg se < 50 kg ou renal (bula BR).
 
 ### Apresentações e preparo
 
-- Ampola de 30 mg/1 mL; comprimido de 10 mg (bula).
-- EV em bolus em no mínimo 15 s; IM lenta e profunda (bula).
-- Não misturar na mesma seringa com morfina, petidina, prometazina ou hidroxizina: precipita (bula).
+- Ampola de 30 mg/1 mL; comprimido de 10 mg (bula ES).
+- EV em bolus em no mínimo 15 s; IM lenta e profunda (bula BR).
+- Infusão: 30 mg em 50 mL de SF 0,9%, SG 5% ou Ringer; usar em até 24 h (bula BR).
+- Não misturar na mesma seringa com morfina, petidina, prometazina ou hidroxizina: precipita (bula BR).
 
 ## Ajustes
 
 ### Renal
 
-- Insuficiência leve: metade da dose, até 60 mg/dia, acompanhando a função renal (bula).
-- **Moderada ou grave: contraindicado**; a diálise quase não remove (bula).
+- Máximo 45 mg/dia (bula BR). Na leve, a bula espanhola usa metade da dose, até 60 mg/dia (bula ES).
+- **Moderada ou grave (TFG ≤ 59): contraindicado** (bula BR); a diálise quase não remove (bula BR).
 
 ### Idoso
 
-- Usar o limite inferior da faixa; máximo 60 mg/dia (bula).
+- Usar o limite inferior da faixa; máximo 60 mg/dia (bula ES).
 
 ### Gestação
 
-- 1º e 2º trimestres: só se estritamente necessário; a partir de 20 semanas, oligoidrâmnio e constrição do canal arterial (bula).
-- **Contraindicado no 3º trimestre e no parto** (bula).
+- 1º e 2º trimestres: só se estritamente necessário; a partir de 20 semanas, oligoidrâmnio e constrição do canal arterial (bula ES).
+- **Contraindicado no 3º trimestre e no parto** (bula ES).
 
 ### Lactação
 
-- Contraindicado (bula).
+- Contraindicado (bula ES).
 
 ## Segurança
 
 ### Contraindicações
 
-- Úlcera péptica ou história de sangramento, úlcera ou perfuração digestiva (bula).
-- Alergia a AINE ou AAS; IC grave (bula).
-- Diátese hemorrágica, coagulopatia ou hemorragia cerebral (bula).
-- Heparina em dose plena (bula).
-- Via epidural ou intratecal (contém álcool) (bula).
+- Úlcera péptica ou história de sangramento, úlcera ou perfuração digestiva (bula ES).
+- Alergia a AINE ou AAS; IC grave (bula ES).
+- Diátese hemorrágica, coagulopatia ou hemorragia cerebral (bula ES).
+- Heparina em dose plena (bula ES).
+- Via epidural ou intratecal (contém álcool) (bula ES).
+- Também na bula brasileira: asma, doença cardiovascular ou risco cardiovascular aumentado, infarto, AVC, **fumantes**, colite ulcerativa, hipovolemia ou desidratação e **suspeita de dengue** (bula BR).
 
 ### Alertas graves
 
-- Anafilaxia e broncoespasmo: ter como tratar já na primeira dose (bula).
+- Anafilaxia e broncoespasmo: ter como tratar já na primeira dose (bula ES).
 
 ### Interações
 
-- Outro AINE ou AAS, antiagregante e anticoagulante: não associar (bula).
+- Outro AINE ou AAS, antiagregante e anticoagulante: não associar (bula ES).
 
 ### Superdose e reversão
 
-- Dor abdominal, vômito, úlcera, injúria renal; sem antídoto, suporte (bula).
+- Dor abdominal, vômito, úlcera, injúria renal; sem antídoto, suporte (bula ES).
 
 ### Perioperatório
 
-- **Não usar como analgesia profilática antes ou durante a cirurgia** (bula).
+- **Não usar como analgesia profilática antes ou durante a cirurgia** (bula ES).
 
 ## Sobre
 
 ### Farmacocinética
 
-- IM: efeito em 30 min, máximo em 1–2 h, duração de 4–6 h; mais de 99% ligado a proteínas; metabolismo hepático e eliminação renal (bula).
+- IM: efeito em 30 min, máximo em 1–2 h, duração de 4–6 h; mais de 99% ligado a proteínas; metabolismo hepático e eliminação renal (bula ES).
 
-**Fontes:** cima-cetorolaco, cima-cetorolaco-vo
+**Fontes:** cima-cetorolaco, cima-cetorolaco-vo, blau-cetorolaco

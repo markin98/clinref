@@ -3,9 +3,9 @@ titulo: Cólica nefrética e gota
 area: pal
 ordem: 9
 tags: guia de plantão colica nefretica gota
-fontes: Guia de Plantão ClinRef
+fontes: guia-plantao, cima-colchicina
 status: migrado
-atualizado: 2026-12-07
+atualizado: 2026-12-30
 ---
 
 Use para consultar os esquemas do guia para cólica nefrética e crise de gota.
@@ -23,7 +23,7 @@ Use para consultar os esquemas do guia para cólica nefrética e crise de gota.
 | Droga | Dose |
 |---|---|
 | Cetoprofeno ou Naproxeno | 50mg 8/8h ou 550mg 12/12h×5–7d |
-| Colchicina (2ª linha) | 0,5–1mg ataque + 0,5mg 1h depois (máx 1,5–2mg/dia) |
+| [Colchicina](#farmaco-colchicina) (2ª linha) | 1 mg no início; 0,5–1 mg após 1–2 h; máx. 2 mg/24 h. Ajuste renal e interações na ficha |
 
 Evitar AAS/alopurinol na crise.
 

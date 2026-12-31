@@ -23,7 +23,7 @@ atualizado: 2026-12-30
 
 - [Pneumonia](#tema-pneumonia-comunitaria) e [Asma e DPOC](#tema-asma-dpoc-crise).
 - [IST](#tema-ist) (clamídia, DIP, LGV, donovanose) e [Sífilis](#tema-sifilis).
-- [Leptospirose](#tema-sindromes-febris), [Cólera](#tema-constipacao-diarreia-colera-rabdomiolise) e [ORL](#tema-orl-oftalmo-pele).
+- [Leptospirose](#tema-sindromes-febris), [Cólera](#tema-colera) e [ORL](#tema-orl-oftalmo-pele).
 
 ### Criança < 45 kg — infecção grave (ex.: riquetsiose)
 

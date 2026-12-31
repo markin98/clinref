@@ -84,4 +84,4 @@ atualizado: 2026-12-30
 
 - Labirin (Apsen).
 
-**Fontes:** bula-labirin, cima-betaistina
+**Fontes:** bula-labirin

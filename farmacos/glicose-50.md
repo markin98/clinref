@@ -8,7 +8,7 @@ marcas: Genéricos
 sus: RENAME
 alta_vigilancia: sim
 uso: Hipoglicemia; junto da insulina no tratamento da hipercalemia.
-alertas: **Contraindicada:** hemorragia intracraniana ou intrarraquiana; delirium tremens com desidratação (bula). **No etilista ou desnutrido, tiamina antes** (AES 2016).
+alertas: **Contraindicada:** hemorragia intracraniana ou intrarraquiana; delirium tremens com desidratação (bula EUA). **No etilista ou desnutrido, tiamina antes** (AES 2016).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -17,9 +17,9 @@ atualizado: 2026-12-30
 
 ### Hipoglicemia — adulto
 
-> [!dose] 10–25 g = 20–50 mL de SG 50% EV lento (bula)
+> [!dose] 10–25 g = 20–50 mL de SG 50% EV lento (bula EUA)
 
-- Colher a glicemia antes, sem esperar o resultado para dar; repetir se preciso (bula).
+- Colher a glicemia antes, sem esperar o resultado para dar; repetir se preciso (bula EUA).
 - No etilista ou desnutrido, [tiamina](#farmaco-tiamina) 100 mg EV antes (AES 2016).
 - Conduta: [Cetoacidose, hipoglicemia e controle glicêmico](#tema-cetoacidose-hipoglicemia-diabetes).
 
@@ -33,13 +33,13 @@ atualizado: 2026-12-30
 ### Diluição e acesso
 
 - Ampola de 10 mL = 5 g (500 mg/mL); no SUS também há SG 5% e 10% (RENAME).
-- **Hipertônica:** em veia periférica, veia calibrosa, agulha fina e devagar; em infusão por cateter central, diluir antes (bula).
-- **Não fazer SC nem IM** (bula).
-- Não correr no mesmo equipo que sangue (pseudoaglutinação) (bula).
+- **Hipertônica, só EV:** em veia periférica, veia calibrosa, agulha fina e devagar; em infusão por cateter central, diluir antes (bula BR).
+- **Não fazer SC nem IM** (bula EUA).
+- Não correr no mesmo equipo que sangue (pseudoaglutinação) (bula EUA).
 
 ### Velocidade máxima
 
-- Injetar lentamente (bula). Acima de 0,5 g/kg/h aparece glicosúria; rápido demais, hiperosmolaridade (bula).
+- Injetar lentamente (bula EUA). Acima de 0,5 g/kg/h aparece glicosúria (bula BR); rápido demais, hiperosmolaridade (bula BR).
 
 ### Quando redosar o exame
 
@@ -49,41 +49,42 @@ atualizado: 2026-12-30
 
 ### Renal
 
-- Renal crônico: atenção à síndrome hiperosmolar (bula).
+- Renal crônico: atenção à síndrome hiperosmolar (bula EUA).
 
 ### Gestação
 
-- Sem estudos; só se claramente necessário (bula).
+- Sem estudos; só se claramente necessário (bula EUA).
 
 ### Lactação
 
-- Não se sabe se passa ao leite; cautela (bula).
+- Não se sabe se passa ao leite; cautela (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- **Hemorragia intracraniana ou intrarraquiana** (bula).
-- **Delirium tremens já desidratado** (bula).
+- **Hemorragia intracraniana ou intrarraquiana** (bula EUA).
+- **Delirium tremens já desidratado** (bula EUA).
+- A bula brasileira também contraindica a solução hipertônica em desidratação, hiper-hidratação, hiperglicemia, hipocalemia, diabetes e acidose (bula BR). A mesma bula indica a glicose na hipoglicemia aguda sintomática (bula BR).
 
 ### Alertas graves
 
-- Síndrome hiperosmolar (confusão, perda de consciência) na infusão rápida (bula).
-- Sobrecarga de volume e edema pulmonar (bula).
+- Síndrome hiperosmolar (confusão, perda de consciência) na infusão rápida (bula EUA).
+- Sobrecarga de volume e edema pulmonar (bula EUA).
 
 ### Efeitos adversos
 
-- Flebite e trombose no local, extravasamento, febre, hiperglicemia (bula).
+- Flebite e trombose no local, extravasamento, febre, hiperglicemia (bula EUA).
 
 ### Monitorização
 
-- Glicemia; em uso prolongado, potássio, fosfato e balanço hídrico (bula).
-- Ao suspender infusão concentrada, seguir com SG 5% ou 10% para evitar hipoglicemia rebote (bula).
+- Glicemia; em uso prolongado, potássio, fosfato e balanço hídrico (bula EUA).
+- Ao suspender infusão concentrada, seguir com SG 5% ou 10% para evitar hipoglicemia rebote (bula EUA).
 
 ## Sobre
 
 ### Mecanismo
 
-- Restaura a glicemia e fornece 3,4 kcal/g (bula).
+- Restaura a glicemia e fornece 3,4 kcal/g (bula EUA).
 
-**Fontes:** fda-glicose-50, aes-estado-de-mal, ukka-hipercalemia, rename-2024, ismp-alta-vigilancia
+**Fontes:** fda-glicose-50, aes-estado-de-mal, ukka-hipercalemia, rename-2024, ismp-alta-vigilancia, samtec-glicose

@@ -3,7 +3,7 @@ titulo: Infecção do trato urinário
 area: infecto
 ordem: 3
 tags: ITU cistite pielonefrite disúria polaciúria Giordano bacteriúria assintomática gestante homem fosfomicina nitrofurantoína cefuroxima amoxicilina clavulanato cefalexina ciprofloxacino levofloxacino ceftriaxona fenazopiridina profilaxia recorrente urocultura sonda
-fontes: sbi-itu-2020, idsa-itu-complicada-2025, nice-itu-baixa, nice-pielonefrite, nice-itu-recorrente, idsa-bacteriuria-2019, fda-levofloxacino, flores-mireles-itu-2015
+fontes: anvisa-macrodantina, sbi-itu-2020, idsa-itu-complicada-2025, nice-itu-baixa, nice-pielonefrite, nice-itu-recorrente, idsa-bacteriuria-2019, fda-levofloxacino, flores-mireles-itu-2015
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -35,7 +35,7 @@ Use diante de sintoma urinário, febre de foco urinário ou urocultura positiva 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **Fosfomicina trometamol** | 3 g VO, dose única | 1ª escolha | Não serve para pielonefrite |
-| **Nitrofurantoína** | 100 mg VO 6/6 h por 5 dias | 1ª escolha | Não serve para pielonefrite. Evitar com TFG < 45 mL/min |
+| **Nitrofurantoína** | 100 mg VO 6/6 h por 5 dias | 1ª escolha | Não serve para pielonefrite. Bula brasileira: contraindicada com ClCr < 60; o NICE evita só abaixo de 45 |
 | Cefuroxima | 250 mg VO 12/12 h por 7 dias | 2ª linha | Betalactâmico falha mais |
 | [Amoxicilina](#farmaco-amoxicilina) + clavulanato | 500/125 mg VO 8/8 h ou 875/125 mg 12/12 h por 7 dias | 2ª linha | Idem |
 | Fenazopiridina | 200 mg VO 8/8 h por até 48 h | Disúria intensa | Só alivia o sintoma |
@@ -132,7 +132,7 @@ Outras doses e ajuste renal: [Antimicrobianos EV](#tema-antimicrobianos-ev).
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Nitrofurantoína | 50–100 mg VO à noite; ou 100 mg após o gatilho | Contínua ou pós-coito | Toxicidade pulmonar e hepática; TFG ≥ 45 |
+| Nitrofurantoína | 50–100 mg VO à noite; ou 100 mg após o gatilho | Contínua ou pós-coito | Toxicidade pulmonar e hepática: vigiar. ClCr ≥ 60 (bula brasileira; NICE aceita ≥ 45) |
 | Fosfomicina trometamol | 3 g VO a cada 10 dias | Contínua | — |
 | Cefalexina | 125 mg VO à noite; ou 500 mg após o gatilho | 2ª escolha | — |
 | [Amoxicilina](#farmaco-amoxicilina) | 250 mg VO à noite; ou 500 mg após o gatilho | 2ª escolha | — |

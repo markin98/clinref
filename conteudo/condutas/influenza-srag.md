@@ -3,7 +3,7 @@ titulo: Influenza e síndrome respiratória aguda grave
 area: infecto
 ordem: 9
 tags: influenza gripe síndrome gripal SRAG oseltamivir Tamiflu swab notificação precaução gotículas quimioprofilaxia
-fontes: ms-influenza-2023, ms-nt27-2026, idsa-influenza-2018
+fontes: anvisa-tamiflu, ms-influenza-2023, ms-nt27-2026, idsa-influenza-2018
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -51,7 +51,7 @@ Use diante de síndrome gripal, de falta de ar com febre em época de influenza 
 |---|---|---|---|
 | **Oseltamivir** | **75 mg VO 12/12 h por 5 dias** | Adulto e criança > 40 kg | Vomitou em até 1 h: repetir a dose. Liberado na gestação |
 | Oseltamivir | ≤ 15 kg: 30 mg; > 15–23 kg: 45 mg; > 23–40 kg: 60 mg, 12/12 h por 5 dias | Criança ≥ 1 ano | — |
-| Oseltamivir | 0–8 meses: 3 mg/kg; 9–11 meses: 3,5 mg/kg, 12/12 h por 5 dias | Menor de 1 ano | Recém-nascido e prematuro têm dose menor (guia do MS) |
+| Oseltamivir | 0–8 meses: 3 mg/kg; 9–11 meses: 3,5 mg/kg, 12/12 h por 5 dias | Menor de 1 ano | Dose do MS; a bula brasileira não libera < 1 ano e a americana usa 3 mg/kg até 11 meses. Recém-nascido e prematuro têm dose menor |
 
 | Clearance de creatinina | Dose de tratamento no adulto |
 |---|---|

@@ -26,6 +26,14 @@ atualizado: 2026-12-30
 
 > [!dose] {peso:100:mg:0:10000} (100 mg/kg) EV em 16 h (bula)
 
+### Esquema de 12 h (SNAP)
+
+> [!dose] {peso:100:mg:0:10000} em 2 h · depois {peso:200:mg:0:20000} em 10 h (SNAP)
+
+- Mesma dose total do esquema de 21 h, com eficácia semelhante e menos reação anafilactoide, em estudo antes e depois no Reino Unido (SNAP).
+- **Não está na bula brasileira** (bula).
+- Calcular com no máximo 100 kg (consenso EUA/Canadá, 2023).
+
 ### Esquema de duas bolsas (EUA)
 
 - 200 mg/kg em 4 h e depois 100 mg/kg em 16 h (bula FDA). Não está na bula brasileira.
@@ -103,4 +111,4 @@ atualizado: 2026-12-30
 
 - Fluimucil injetável, Zambon (bula).
 
-**Fontes:** bula-fluimucil-inj, fda-acetilcisteina
+**Fontes:** pettie-snap-2019, dart-paracetamol, bula-fluimucil-inj, fda-acetilcisteina

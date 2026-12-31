@@ -5,7 +5,7 @@ classe_app: AB
 subclasse: Glicopeptídeo
 marcas:
 uso: Infecções graves por gram-positivos resistentes (MRSA), alergia a betalactâmico; oral na colite por *C. difficile*.
-alertas: **Infundir em pelo menos 60 min**: rápido causa hipotensão, choque e raramente parada (bula). **Nefrotóxica**: dosar nível (bula).
+alertas: **Infundir em pelo menos 60 min**: rápido causa hipotensão, choque e raramente parada (bula EUA). **Nefrotóxica**: dosar nível (bula EUA).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -23,7 +23,7 @@ atualizado: 2026-12-30
 > [!dose] {peso:15-20:mg:0} EV a cada 8–12 h (ASHP/IDSA 2020)
 
 - Peso real; supõe função renal normal e CIM 1 (ASHP/IDSA 2020).
-- A bula traz dose fixa (500 mg 6/6 h ou 1 g 12/12 h), que o guia de 2020 substitui por peso e nível.
+- A bula brasileira traz dose fixa, 500 mg 6/6 h ou 1 g 12/12 h (bula BR), que o guia de 2020 substitui por peso e nível.
 - Alvo e nível sérico: ver [Antimicrobianos EV](#tema-antimicrobianos-ev).
 - Por foco: [Meningite](#tema-meningite), [Endocardite](#tema-endocardite), [Pneumonia](#tema-pneumonia-comunitaria), [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral).
 
@@ -36,29 +36,31 @@ atualizado: 2026-12-30
 > [!dose] {peso:60-80:mg:0:3600}/dia, a cada 6–8 h (ASHP/IDSA 2020)
 
 - Ajustar por AUC; em geral não passar de 3 g/dia, máximo 3,6 g (ASHP/IDSA 2020).
-- A bula traz 10 mg/kg 6/6 h, abaixo do guia.
+- A bula brasileira traz 10 mg/kg 6/6 h ou 20 mg/kg 12/12 h, abaixo do guia (bula BR).
 - Meningite: ver [Meningite](#tema-meningite).
 
 ### Recém-nascido
 
-> [!dose] 15 mg/kg, depois 10 mg/kg 12/12 h (1ª semana) (bula)
+> [!dose] 15 mg/kg, depois 10 mg/kg 12/12 h (1ª semana) (bula BR)
 
-- Depois da 1ª semana até 1 mês: 10 mg/kg a cada 8 h; prematuro pede intervalo maior (bula).
-- Dosar nível (bula).
+- Da 2ª semana até 1 mês: 10 mg/kg a cada 8 h, após o ataque de 15 mg/kg (bula BR); prematuro pede intervalo maior (bula EUA).
+- Dosar nível (bula BR).
 
 ### Colite por C. difficile — oral
 
-> [!dose] 500 mg a 2 g/dia VO, em 3–4 doses, 7–10 dias (bula)
+> [!dose] 500 mg a 2 g/dia VO, em 3–4 doses, 7–10 dias (bula EUA)
 
-- Criança: {peso:40:mg:0:2000}/dia em 3–4 doses (bula).
-- **A oral não trata infecção sistêmica, e a EV sozinha não trata a colite** (bula).
+- Criança: {peso:40:mg:0:2000}/dia em 3–4 doses (bula EUA).
+- **A oral não trata infecção sistêmica, e a EV sozinha não trata a colite** (bula EUA).
 
 ### Apresentações e preparo
 
-- Frascos variam; há frascos-ampola de 5 e 10 g para a farmácia (bula americana).
-- Reconstituir e **diluir até no máximo 5 mg/mL** (10 mg/mL se restrição hídrica); 1 g em pelo menos 200 mL (bula).
-- Velocidade de até 10 mg/min, nunca menos de 60 min (bula).
-- Não misturar com betalactâmico: lavar a linha (bula). Não fazer IM (dor e necrose) (bula).
+- Frascos de 500 mg e 1 g (bula BR); há de 5 e 10 g para a farmácia (bula EUA).
+- Reconstituir com 10 mL (500 mg) ou 20 mL (1 g) de água; diluir em 100 ou 200 mL de SF, SG 5% ou Ringer lactato (bula BR).
+- **Até 5 mg/mL** (10 mg/mL se restrição hídrica) e até 10 mg/min (bula BR).
+- **Nunca menos de 60 min**; a brasileira indica 2 h para 1 g (bula BR).
+- Não misturar com betalactâmico, heparina, omeprazol e outros: lavar a linha (bula BR).
+- Não fazer IM (necrose) nem EV direta (bula BR).
 
 ## Ajustes
 
@@ -66,7 +68,7 @@ atualizado: 2026-12-30
 
 - Ataque não se reduz; na manutenção, guiar por nível (ASHP/IDSA 2020).
 
-| ClCr (mL/min) | Dose total em 24 h (nomograma da bula) |
+| ClCr (mL/min) | Dose total em 24 h (nomograma da bula americana) |
 |---|---|
 | 100 | 1.545 mg |
 | 70 | 1.080 mg |
@@ -75,13 +77,14 @@ atualizado: 2026-12-30
 | 20 | 310 mg |
 | 10 | 155 mg |
 
-- Primeira dose nunca menor que 15 mg/kg. Anúrico: 15 mg/kg e depois 1,9 mg/kg/dia, ou 1 g a cada 7–10 dias (bula).
+- Primeira dose de 15 mg/kg. Anúrico: depois 1,9 mg/kg/dia, ou 1 g a cada 7–10 dias (bula BR).
+- **Divergência:** a brasileira usa outra tabela: ClCr 50–80, 1 g a cada 1–3 dias; 10–50, a cada 3–7 dias; < 10, a cada 7–14 dias (bula BR).
 - **Hemodiálise:** nível pré-diálise de 15–20 mg/L, ao menos semanal (ASHP/IDSA 2020).
 - **Diálise contínua:** ataque de 20–25 mg/kg e 7,5–10 mg/kg 12/12 h (ASHP/IDSA 2020).
 
 ### Idoso
 
-- Depuração menor: reduzir a dose e dosar nível (bula).
+- Depuração menor: reduzir a dose e dosar nível (bula EUA).
 
 ### Peso extremo
 
@@ -89,52 +92,52 @@ atualizado: 2026-12-30
 
 ### Gestação
 
-- Chega ao cordão; sem ototoxicidade ou nefrotoxicidade atribuída em estudo pequeno. Só se claramente necessária (bula).
+- Chega ao cordão; sem ototoxicidade ou nefrotoxicidade atribuída em estudo pequeno. Só se claramente necessária (bula EUA).
 
 ### Lactação
 
-- Passa para o leite: cautela (bula).
+- Passa para o leite: cautela (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- Alergia à vancomicina (bula).
+- Alergia à vancomicina ou a outro glicopeptídeo (bula BR).
 
 ### Alertas graves
 
-- **Reação infusional** (rubor de pescoço e tronco, prurido, hipotensão): parar a infusão; correr mais lento (bula).
-- **Lesão renal aguda**, maior quanto maior a exposição (bula).
-- **Ototoxicidade**, às vezes permanente (bula).
-- **Reações cutâneas graves** (Stevens-Johnson, necrólise, DRESS, IgA linear): suspender (bula).
+- **Reação infusional** (rubor de pescoço e tronco, prurido, hipotensão): parar a infusão; correr mais lento (bula EUA).
+- **Lesão renal aguda**, maior quanto maior a exposição (bula EUA).
+- **Ototoxicidade**, às vezes permanente (bula EUA).
+- **Reações cutâneas graves** (Stevens-Johnson, necrólise, DRESS, IgA linear): suspender (bula EUA).
 
 ### Efeitos adversos
 
-- Flebite; neutropenia reversível após 1 semana ou mais de 25 g; trombocitopenia rara (bula).
+- Flebite; neutropenia reversível após 1 semana ou mais de 25 g; trombocitopenia rara (bula EUA).
 
 ### Interações
 
-- Nefro e ototóxicos (aminoglicosídeo, anfotericina, polimixina, cisplatina) (bula).
-- Anestésicos aumentam a reação infusional: correr antes da indução (bula).
+- Nefro e ototóxicos (aminoglicosídeo, anfotericina, polimixina, cisplatina) (bula EUA).
+- Anestésicos aumentam a reação infusional: correr antes da indução (bula EUA).
 
 ### Monitorização
 
 - Creatinina seriada e nível/AUC (bula; ASHP/IDSA 2020).
-- Leucócitos no uso prolongado; audição se houver risco (bula).
+- Leucócitos no uso prolongado; audição se houver risco (bula EUA).
 
 ### Superdose e reversão
 
-- Suporte; a diálise remove mal, hemofiltração com polissulfona aumenta a depuração (bula).
+- Suporte; a diálise remove mal, hemofiltração com polissulfona aumenta a depuração (bula EUA).
 
 ## Sobre
 
 ### Espectro
 
-- Só gram-positivos: estafilococos (inclusive MRSA), estreptococos, enterococo sensível, *C. difficile* por via oral. Nada contra gram-negativo (bula).
+- Só gram-positivos: estafilococos (inclusive MRSA), estreptococos, enterococo sensível, *C. difficile* por via oral. Nada contra gram-negativo (bula EUA).
 
 ### Farmacocinética
 
-- Meia-vida de 4–6 h; cerca de 7,5 dias no anúrico (bula).
-- Quase não é absorvida por via oral; entra no líquor só com meninge inflamada (bula).
+- Meia-vida de 4–6 h; cerca de 7,5 dias no anúrico (bula EUA).
+- Quase não é absorvida por via oral; entra no líquor só com meninge inflamada (bula EUA).
 
-**Fontes:** fda-vancomicina, vancomicina-2020
+**Fontes:** br-vancomicina-abl, fda-vancomicina, vancomicina-2020

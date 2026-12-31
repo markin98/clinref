@@ -5,7 +5,7 @@ classe_app: AB
 subclasse: Fluoroquinolona
 marcas:
 uso: Infecções urinárias complicadas, abdominais (com metronidazol), ósseas, de pele e respiratórias quando não há opção melhor.
-alertas: **Tendão, neuropatia e sistema nervoso**: lesão incapacitante e às vezes irreversível; **evitar na miastenia** (bula). **Contraindicado com tizanidina** (bula).
+alertas: **Tendão, neuropatia e sistema nervoso**: lesão incapacitante e às vezes irreversível; **evitar na miastenia** (bula EUA). **Contraindicado com tizanidina** (bula BR).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -14,25 +14,27 @@ atualizado: 2026-12-30
 
 ### Adulto — EV
 
-> [!dose] 200–400 mg EV a cada 8–12 h, conforme o foco (bula)
+> [!dose] 200–400 mg EV a cada 8–12 h, conforme o foco (bula BR)
 
-| Foco | Dose EV | Duração |
+| Foco | Dose EV (bula BR) | Na americana (bula EUA) |
 |---|---|---|
-| Urinário | 200–400 mg 8–12 h | 7–14 dias |
-| Intra-abdominal complicada (+ metronidazol) | 400 mg 12/12 h | 7–14 dias |
-| Respiratório inferior, pele | 400 mg 8–12 h | 7–14 dias |
-| Osso e articulação | 400 mg 8–12 h | 4–8 semanas |
-| Pneumonia hospitalar | 400 mg 8/8 h | 10–14 dias |
-| Prostatite bacteriana crônica | 400 mg 12/12 h | 28 dias |
+| Urinário complicado | 200 mg 12/12 h | 200–400 mg 8–12 h |
+| Intra-abdominal (+ metronidazol) | 200–400 mg 12/12 h | 400 mg 12/12 h |
+| Respiratório | 200–400 mg 12/12 h | 400 mg 8–12 h |
+| Osso, sepse, peritonite, risco de vida | 400 mg 8/8 h | 400 mg 8–12 h no osso |
+| Pneumonia hospitalar | — | 400 mg 8/8 h, 10–14 dias |
+| Prostatite bacteriana crônica | — | 400 mg 12/12 h, 28 dias |
 
-- Tabela: (bula). Outras doses EV em [Antimicrobianos EV](#tema-antimicrobianos-ev).
+- **Divergência:** a brasileira aceita doses menores; na infecção grave ou por *Pseudomonas*, 400 mg 8/8 h (bula BR).
+- Duração: pelo menos 3 dias após sumir a febre; em geral 7–14 dias, até 2 meses na osteomielite (bula BR).
+- Outras doses EV em [Antimicrobianos EV](#tema-antimicrobianos-ev).
 
 ### Adulto — oral
 
-> [!dose] 500–750 mg VO 12/12 h; urinário 250–500 mg 12/12 h (bula)
+> [!dose] 500–750 mg VO 12/12 h; urinário 250–500 mg 12/12 h (bula EUA)
 
-- 500–750 mg: pele, osso, respiratório inferior. 500 mg: abdominal (+ metronidazol), diarreia infecciosa, prostatite crônica (bula).
-- Esquemas do plantão: [ITU](#tema-itu), [Abdome agudo](#tema-abdome-agudo-cirurgico), [Diarreia](#tema-constipacao-diarreia-colera-rabdomiolise), [Febre tifoide](#tema-sindromes-febris), [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral).
+- 500–750 mg: pele, osso, respiratório inferior. 500 mg: abdominal (+ metronidazol), diarreia infecciosa, prostatite crônica (bula EUA).
+- Esquemas do plantão: [ITU](#tema-itu), [Abdome agudo](#tema-abdome-agudo-cirurgico), [Diarreia](#tema-diarreia), [Febre tifoide](#tema-sindromes-febris), [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral).
 
 ### Quimioprofilaxia de meningococo
 
@@ -46,23 +48,30 @@ atualizado: 2026-12-30
 | 500 mg 12/12 h | 400 mg 12/12 h |
 | 750 mg 12/12 h | 400 mg 8/8 h |
 
-- Tabela: (bula).
+- Tabela: (bula EUA).
 
 ### ITU complicada e pielonefrite — criança de 1 a 17 anos
 
-> [!dose] {peso:6-10:mg:0:400} EV 8/8 h, 10–21 dias (bula)
+> [!dose] {peso:6-10:mg:0:400} EV 8/8 h, 10–21 dias (bula EUA)
 
-- Oral: {peso:10-20:mg:0:750} a cada 12 h (bula).
-- **Não é primeira escolha na criança**: mais efeitos articulares (bula).
+- Oral: {peso:10-20:mg:0:750} a cada 12 h (bula EUA).
+- **Não é primeira escolha na criança**: mais efeitos articulares (bula EUA).
 
 ### Apresentações e preparo
 
-- Bolsa pronta: 200 mg/100 mL e 400 mg/200 mL; comprimido de 250, 500 e 750 mg (bula americana).
-- **Infundir em 60 min**, em veia calibrosa; nunca em bolus. Manter hidratado (bula).
+- Frasco ou bolsa de 200 mg/100 mL e 400 mg/200 mL (2 mg/mL), pronta para uso (bula BR). Comprimido de 250, 500 e 750 mg (bula EUA).
+- **Infundir em pelo menos 60 min**, em veia calibrosa; nunca em bolus (bula BR). Manter hidratado (bula EUA).
+- Tirar da embalagem só na hora (fotossensível) e não refrigerar (bula BR).
 
 ## Ajustes
 
 ### Renal
+
+EV (bula BR):
+
+- ClCr 30–50 ou creatinina 1,4–1,9 mg/dL: máximo **800 mg/dia**.
+- ClCr < 30 ou creatinina ≥ 2: máximo **400 mg/dia**; na hemodiálise, depois da sessão (bula BR).
+- Hepático: sem ajuste (bula BR).
 
 | ClCr (mL/min) | EV | Oral |
 |---|---|---|
@@ -71,68 +80,68 @@ atualizado: 2026-12-30
 | 5–29 | 200–400 mg a cada 18–24 h | 250–500 mg a cada 18 h |
 | Diálise | — | 250–500 mg a cada 24 h, após a sessão |
 
-- Tabela: (bula de cada formulação).
+- Tabela: (bula EUA, de cada formulação).
 
 ### Idoso
 
-- Mais ruptura de tendão (pior com corticoide), aneurisma de aorta e QT longo (bula).
+- Mais ruptura de tendão (pior com corticoide), aneurisma de aorta e QT longo (bula EUA).
 
 ### Gestação
 
-- Estudos observacionais sem aumento de malformação ou aborto, com limitações (bula).
+- Estudos observacionais sem aumento de malformação ou aborto, com limitações (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- Alergia a quinolona (bula).
-- Uso de tizanidina (bula).
+- Alergia a quinolona (bula BR).
+- Uso de tizanidina (bula BR).
 
 ### Alertas graves
 
-- **Tendinite e ruptura de tendão**, até meses depois; risco maior acima de 60 anos, com corticoide e em transplantados (bula).
-- **Neuropatia periférica**, às vezes irreversível (bula).
-- **Convulsão, delirium, psicose e ideação suicida**, já na 1ª dose (bula).
-- **Aneurisma e dissecção de aorta** (bula).
-- **Miastenia:** piora a fraqueza, com mortes (bula).
-- **QT longo e torsades** (bula).
-- Anafilaxia, hepatotoxicidade grave e colite por *C. difficile* (bula).
-- Suspender no primeiro sinal de qualquer um deles (bula).
+- **Tendinite e ruptura de tendão**, até meses depois; risco maior acima de 60 anos, com corticoide e em transplantados (bula EUA).
+- **Neuropatia periférica**, às vezes irreversível (bula EUA).
+- **Convulsão, delirium, psicose e ideação suicida**, já na 1ª dose (bula EUA).
+- **Aneurisma e dissecção de aorta** (bula EUA).
+- **Miastenia:** piora a fraqueza, com mortes (bula EUA).
+- **QT longo e torsades** (bula EUA).
+- Anafilaxia, hepatotoxicidade grave e colite por *C. difficile* (bula EUA).
+- Suspender no primeiro sinal de qualquer um deles (bula EUA).
 
 ### Efeitos adversos
 
-- Náusea, diarreia, vômito, exantema, alteração de enzimas hepáticas; fotossensibilidade (bula).
-- Hipo e hiperglicemia (bula).
+- Náusea, diarreia, vômito, exantema, alteração de enzimas hepáticas; fotossensibilidade (bula EUA).
+- Hipo e hiperglicemia (bula EUA).
 
 ### Interações
 
-- **Tizanidina:** contraindicada. **Teofilina:** evitar (parada cardíaca e convulsão) (bula).
-- Fármacos que prolongam o QT: evitar (bula).
-- Inibe CYP1A2: clozapina (ver [Interações](#tema-monitorizacao-interacoes)), cafeína, zolpidem, ropinirol (bula).
-- Varfarina (subir INR), sulfonilureia (hipoglicemia grave), fenitoína, ciclosporina, metotrexato (bula).
-- Antiácido, sucralfato, ferro, cálcio, zinco e laticínios: tomar o cipro 2 h antes ou 6 h depois (bula).
+- **Tizanidina:** contraindicada. **Teofilina:** evitar (parada cardíaca e convulsão) (bula EUA).
+- Fármacos que prolongam o QT: evitar (bula EUA).
+- Inibe CYP1A2: clozapina (ver [Interações](#tema-monitorizacao-interacoes)), cafeína, zolpidem, ropinirol (bula EUA).
+- Varfarina (subir INR), sulfonilureia (hipoglicemia grave), fenitoína, ciclosporina, metotrexato (bula EUA).
+- Antiácido, sucralfato, ferro, cálcio, zinco e laticínios: tomar o cipro 2 h antes ou 6 h depois (bula EUA).
 
 ### Monitorização
 
-- INR, glicemia e creatinina conforme os fármacos associados (bula).
+- INR, glicemia e creatinina conforme os fármacos associados (bula EUA).
 
 ### Superdose e reversão
 
-- Lesão renal reversível: hidratar e acompanhar; a diálise remove menos de 10% (bula).
+- Lesão renal reversível: hidratar e acompanhar; a diálise remove menos de 10% (bula EUA).
 
 ## Sobre
 
 ### Espectro
 
-- Enterobactérias, *Pseudomonas*, *H. influenzae*; estafilococo só o sensível à meticilina (bula).
-- Não é primeira escolha para pneumococo (bula).
+- Enterobactérias, *Pseudomonas*, *H. influenzae*; estafilococo só o sensível à meticilina (bula EUA).
+- Não é primeira escolha para pneumococo (bula EUA).
 
 ### Mecanismo
 
-- Inibe a DNA girase e a topoisomerase IV; bactericida (bula).
+- Inibe a DNA girase e a topoisomerase IV; bactericida (bula EUA).
 
 ### Farmacocinética
 
-- Biodisponibilidade oral de 70–80%; meia-vida de 5–6 h; 50–70% sai inalterado na urina (bula).
+- Biodisponibilidade oral de 70–80%; meia-vida de 5–6 h; 50–70% sai inalterado na urina (bula EUA).
 
-**Fontes:** fda-ciprofloxacino, fda-ciprofloxacino-oral
+**Fontes:** br-ciprofloxacino-fresenius, fda-ciprofloxacino, fda-ciprofloxacino-oral

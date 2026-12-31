@@ -4,7 +4,7 @@ classe_app: EN
 subclasse: Corticoide de ação curta, com efeito mineralocorticoide
 marcas: Solu-Cortef; genéricos
 uso: Crise adrenal e insuficiência adrenal, choque séptico, crise tireotóxica e coma mixedematoso; adjuvante em anafilaxia e asma.
-alertas: **Crise adrenal não espera exame:** dar na hora (Endocrine Society). **Nunca por via intratecal** (bula).
+alertas: **Crise adrenal não espera exame:** dar na hora (Endocrine Society). **Nunca por via intratecal** (bula EUA).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -37,10 +37,11 @@ atualizado: 2026-12-30
 
 ### Outros usos
 
-> [!dose] 100–500 mg EV, repetir 2/2, 4/4 ou 6/6 h (bula)
+> [!dose] 100–500 mg EV ou IM, repetir 2/2, 4/4 ou 6/6 h (bula BR)
 
-- 100 mg em 30 s; 500 mg ou mais em 10 min (bula).
-- Dose alta só até estabilizar, em geral não além de 48–72 h (bula).
+- EV de preferência; 100 mg em 30 s; 500 mg ou mais em 10 min (bula BR).
+- Manutenção, se necessária, não menor que 25 mg/dia (bula BR).
+- Dose alta só até estabilizar, em geral não além de 48–72 h (bula EUA).
 
 ### Equivalência
 
@@ -48,89 +49,90 @@ atualizado: 2026-12-30
 
 ### Duração e desmame
 
-- Depois de uso prolongado, reduzir aos poucos (bula).
-- A insuficiência pode durar meses: repor no estresse (bula).
+- Depois de uso prolongado, reduzir aos poucos (bula EUA).
+- A insuficiência pode durar meses: repor no estresse (bula EUA).
 - Esquema de redução: ver [prednisona](#farmaco-prednisona).
 
 ### Pediatria
 
 > [!dose] Crise: 50 mg/m², depois 50–100 mg/m²/24 h (Endocrine Society)
 
-- Outros usos: 0,56–8 mg/kg/dia em 3–4 doses (bula).
+- Insuficiência adrenal (manutenção): 0,186–0,28 mg/kg/dia, ou 10–12 mg/m²/dia, divididos (bula BR).
+- Outros usos: 0,666–4 mg/kg IM a cada 12–24 h (bula BR); a bula americana usa 0,56–8 mg/kg/dia em 3–4 doses (bula EUA).
 
 ### Apresentações e preparo
 
 - Frasco-ampola de pó de 100 mg e de 500 mg (RENAME).
 - Creme de acetato de hidrocortisona 1% (RENAME).
-- EV direta ou IM: reconstituir o de 100 mg com até 2 mL de água ou SF bacteriostáticos (bula).
-- Infusão: depois de reconstituir, diluir em 100–1.000 mL de SG 5% ou SF (bula).
-- Não misturar com outros fármacos (bula).
+- Reconstituir em água para injetáveis: 100 mg em 2 mL, 500 mg em 4 mL; usar em 24 h (bula BR).
+- Infusão: depois de reconstituir, diluir em 100–1.000 mL de SG 5% ou SF (bula BR).
+- Não misturar com outros fármacos (bula EUA).
 
 ## Ajustes
 
 ### Renal
 
-- Cautela: retém sódio e água (bula).
+- Cautela: retém sódio e água (bula EUA).
 
 ### Hepático
 
-- Cirrose aumenta o efeito (bula).
+- Cirrose aumenta o efeito (bula EUA).
 
 ### Idoso
 
-- Começar pela parte baixa da faixa (bula).
+- Começar pela parte baixa da faixa (bula EUA).
 
 ### Gestação
 
-- Sem estudo controlado; fenda palatina em animais: usar se o benefício justificar (bula).
-- Observar hipoadrenalismo no recém-nascido (bula).
+- Sem estudo controlado; fenda palatina em animais: usar se o benefício justificar (bula EUA).
+- Observar hipoadrenalismo no recém-nascido (bula EUA).
 
 ### Lactação
 
-- Passa para o leite e pode afetar o lactente: decidir entre amamentar e tratar (bula).
+- Passa para o leite e pode afetar o lactente: decidir entre amamentar e tratar (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- Infecção fúngica sistêmica; hipersensibilidade (bula).
-- Via intratecal; IM na púrpura trombocitopênica imune (bula).
+- Infecção fúngica sistêmica; hipersensibilidade (bula BR).
+- Via intratecal; IM na púrpura trombocitopênica imune (bula EUA).
 
 ### Alertas graves
 
-- **Dose alta por mais de 48–72 h:** hipernatremia; considerar trocar por metilprednisolona (bula).
-- Infecção nova, reativação (tuberculose, hepatite B) e disseminação de estrongiloides (bula).
-- **Não usar em dose alta no traumatismo craniano** (bula).
-- Via epidural: infarto medular, paralisia, AVC e morte (bula).
+- **Dose alta por mais de 48–72 h:** hipernatremia; considerar trocar por metilprednisolona (bula EUA).
+- Infecção nova, reativação (tuberculose, hepatite B) e disseminação de estrongiloides (bula EUA).
+- **Não usar em dose alta no traumatismo craniano** (bula EUA).
+- Via epidural: infarto medular, paralisia, AVC e morte (bula EUA).
 
 ### Efeitos adversos
 
-- Retenção de sal e água, hipertensão, perda de potássio e hiperglicemia (bula).
-- Miopatia aguda em dose alta, sobretudo com bloqueador neuromuscular ou na miastenia (bula).
-- Úlcera e perfuração digestiva (bula).
-- Alterações psiquiátricas, de euforia a psicose (bula).
+- Retenção de sal e água, hipertensão, perda de potássio e hiperglicemia (bula EUA).
+- Miopatia aguda em dose alta, sobretudo com bloqueador neuromuscular ou na miastenia (bula EUA).
+- Úlcera e perfuração digestiva (bula EUA).
+- Alterações psiquiátricas, de euforia a psicose (bula EUA).
 
 ### Interações
 
-- Diurético e anfotericina B: hipocalemia; com anfotericina, relatos de cardiomegalia e IC (bula).
-- Indutores do CYP3A4 (rifampicina, fenitoína, carbamazepina, barbitúricos) reduzem o efeito (bula).
-- Cetoconazol e macrolídeos aumentam o efeito (bula).
-- Anticolinesterásico: fraqueza grave na miastenia (bula).
-- AINE: mais efeito adverso digestivo; antidiabéticos podem precisar de ajuste (bula).
+- Diurético e anfotericina B: hipocalemia; com anfotericina, relatos de cardiomegalia e IC (bula EUA).
+- Indutores do CYP3A4 (rifampicina, fenitoína, carbamazepina, barbitúricos) reduzem o efeito (bula EUA).
+- Cetoconazol e macrolídeos aumentam o efeito (bula EUA).
+- Anticolinesterásico: fraqueza grave na miastenia (bula EUA).
+- AINE: mais efeito adverso digestivo; antidiabéticos podem precisar de ajuste (bula EUA).
 
 ### Monitorização
 
-- Glicemia, pressão, sódio, potássio e sinais de infecção (bula).
-- Uso por mais de 6 semanas: pressão intraocular (bula).
+- Glicemia, pressão, sódio, potássio e sinais de infecção (bula EUA).
+- Uso por mais de 6 semanas: pressão intraocular (bula EUA).
 
 ## Sobre
 
 ### Mecanismo
 
-- É o cortisol: efeito glicocorticoide e retenção de sal (bula).
+- É o cortisol: efeito glicocorticoide e retenção de sal (bula EUA).
 
 ### Farmacocinética
 
-- EV: efeito em até 1 h; excreção quase completa em 12 h (bula).
+- EV: efeito em até 1 h; excreção quase completa em 12 h (bula EUA).
 
-**Fontes:** fda-hidrocortisona, es-insuficiencia-adrenal, ese-es-gc-2024, rename-2024, liu-corticoides-2013
+**Fontes:** fda-hidrocortisona, es-insuficiencia-adrenal, ese-es-gc-2024, rename-2024, liu-corticoides-2013, blau-hidrocortisona, fresenius-gliocort

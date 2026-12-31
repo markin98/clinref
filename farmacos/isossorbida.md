@@ -14,16 +14,16 @@ atualizado: 2026-12-30
 
 ### Angina: mononitrato oral
 
-> [!dose] 20 mg 2×/dia, com 7 h entre as doses (bula)
+> [!dose] ½ a 1 comprimido (20 ou 40 mg) 2–3×/dia (bula BR)
 
-- O intervalo desigual cria o período sem nitrato que evita tolerância (bula).
-- Pessoa muito pequena: 5 mg no 1º dia, chegando a 10 mg no 2º ou 3º (bula).
+- Começar baixo e subir conforme tolerância; engolir sem mastigar (bula BR).
+- Para evitar tolerância: 20 mg 2×/dia com 7 h entre as doses (bula EUA).
 
 ### Angina: dinitrato oral
 
-> [!dose] Início 5–20 mg 2–3×/dia · manutenção 10–40 mg (bula)
+> [!dose] Início 5–20 mg 2–3×/dia · manutenção 10–40 mg (bula EUA)
 
-- Deixar pelo menos **14 h** por dia sem dose (bula).
+- Deixar pelo menos **14 h** por dia sem dose (bula EUA).
 
 ### Dor anginosa aguda (dinitrato SL)
 
@@ -31,50 +31,56 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Mononitrato 10 e 20 mg; dinitrato 40 mg na bula americana lida. Na RENAME há outras concentrações, inclusive dinitrato 5 mg (RENAME).
+- Mononitrato: comprimidos de 20 e 40 mg (bula BR).
+- Mononitrato 10 mg e dinitrato 40 mg (bula EUA). A RENAME traz dinitrato 5 mg (RENAME).
 
 ## Ajustes
 
 ### Renal
 
-- Mononitrato: sem ajuste (bula).
+- Mononitrato: sem ajuste (bula EUA).
 
 ### Hepático
 
-- Mononitrato: sem ajuste (bula).
+- Mononitrato: sem ajuste (bula EUA).
 
 ### Idoso
 
-- Mononitrato: sem ajuste (bula).
+- Mononitrato: sem ajuste (bula EUA).
 
 ### Lactação
 
-- Não se sabe se passa para o leite; cautela (bula).
+- Não se sabe se passa para o leite; cautela (bula EUA).
+
+### Gestação
+
+- Categoria C (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- Inibidor de fosfodiesterase 5, riociguate, alergia ao nitrato (bula).
+- **Sildenafila, tadalafila, vardenafila ou lodenafila**; hipotensão arterial grave; hipersensibilidade (bula BR).
+- Inibidor de fosfodiesterase 5, riociguate, alergia ao nitrato (bula EUA).
 
 ### Alertas graves
 
-- Hipotensão, sobretudo em pé ou hipovolêmico, às vezes com bradicardia paradoxal e mais angina (bula).
-- Pode piorar a angina da cardiomiopatia hipertrófica (bula).
-- IAM e IC aguda: efeito difícil de interromper; o oral não é a escolha (bula).
+- Hipotensão, sobretudo em pé ou hipovolêmico, às vezes com bradicardia paradoxal e mais angina (bula EUA).
+- Pode piorar a angina da cardiomiopatia hipertrófica (bula EUA).
+- IAM e IC aguda: efeito difícil de interromper; o oral não é a escolha (bula EUA).
 
 ### Efeitos adversos
 
-- **Cefaleia** (a mais comum), tontura; metemoglobinemia raríssima (bula).
+- **Cefaleia** (a mais comum), tontura; metemoglobinemia raríssima (bula EUA).
 
 ### Superdose e reversão
 
-- Vasodilatação, hipotensão, síncope, convulsão; elevar as pernas e expandir volume (bula).
+- Vasodilatação, hipotensão, síncope, convulsão; elevar as pernas e expandir volume (bula EUA).
 
 ## Sobre
 
 ### Mecanismo
 
-- Relaxa o músculo liso, mais nas veias: reduz a pré-carga; dilata coronárias (bula).
+- Relaxa o músculo liso, mais nas veias: reduz a pré-carga; dilata coronárias (bula EUA).
 
-**Fontes:** fda-isossorbida-mononitrato, fda-isossorbida-dinitrato, rename-2024
+**Fontes:** br-isossorbida, fda-isossorbida-mononitrato, fda-isossorbida-dinitrato, rename-2024

@@ -8,7 +8,7 @@ marcas: Genéricos
 sus: RENAME
 alta_vigilancia: sim
 uso: Hiponatremia com sintomas graves ou moderadamente graves; hipertensão intracraniana; aditivo de soro.
-alertas: **Desmielinização osmótica** se a hiponatremia crônica for corrigida rápido demais (ESE). **Concentrado sem diluir por engano:** hipernatremia súbita, choque, hemólise (bula).
+alertas: **Desmielinização osmótica** se a hiponatremia crônica for corrigida rápido demais (ESE). **Concentrado sem diluir por engano:** hipernatremia súbita, choque, hemólise (bula EUA).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -48,6 +48,7 @@ atualizado: 2026-12-30
 
 - **NaCl 3%** (≈ 0,51 mEq/mL): 75 mL de NaCl 20% + 425 mL de água destilada = 500 mL.
 - Ampola de 10 mL de NaCl **20%** = 34 mEq de Na⁺ (3,4 mEq/mL) (RENAME). SF 0,9% = 0,154 mEq/mL.
+- Ampolas de 10 e 20 mL a 20% e de 10 mL a 10% (1,71 mEq/mL); só EV, dose individualizada (bula BR).
 
 ### Velocidade máxima
 
@@ -59,49 +60,51 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-- Concentrado: segurança e eficácia não estabelecidas (bula).
+- Concentrado: segurança e eficácia não estabelecidas (bula EUA).
 
 ## Ajustes
 
 ### Renal
 
-- Insuficiência renal: retém sódio e água; edema e congestão (bula).
+- Insuficiência renal: retém sódio e água; edema e congestão (bula EUA).
 
 ### Gestação
 
-- Sem estudos; só se claramente necessário (bula).
+- Sem estudos; só se claramente necessário (bula EUA).
 
 ### Lactação
 
-- Não se sabe se passa ao leite; cautela (bula).
+- Não se sabe se passa ao leite; cautela (bula EUA).
 
 ## Segurança
 
 ### Alertas graves
 
 - **Desmielinização osmótica** na correção rápida (ESE).
-- **IC, edema pulmonar:** risco maior em cardiopata, renal e com corticoide (bula).
+- **IC, edema pulmonar:** risco maior em cardiopata, renal e com corticoide (bula EUA).
+- **Contraindicado** em hipernatremia, retenção hídrica e hipercloremia (bula BR). Na hiponatremia, o uso segue o alvo e o teto acima.
 
 ### Efeitos adversos
 
-- Sobrecarga de volume, hipocalemia e acidose no excesso (bula).
+- Sobrecarga de volume, hipocalemia e acidose no excesso (bula EUA).
 
 ### Interações
 
-- Corticoide, corticotropina e outros que retêm sódio: somam sobrecarga (bula).
+- Corticoide, corticotropina e outros que retêm sódio: somam sobrecarga (bula EUA).
+- Incompatível com anfotericina B (precipita) e glucagon (bula BR).
 
 ### Monitorização
 
-- Na seriado, volemia, diurese e K (ESE; bula).
+- Na seriado, volemia, diurese e K (ESE; bula EUA).
 
 ### Superdose e reversão
 
-- Retenção de água, edema, perda de potássio e piora da acidose (bula). Correção rápida demais: ver o teto acima.
+- Retenção de água, edema, perda de potássio e piora da acidose (bula EUA). Correção rápida demais: ver o teto acima.
 
 ## Sobre
 
 ### Mecanismo
 
-- O sódio determina a pressão osmótica do líquido extracelular (bula).
+- O sódio determina a pressão osmótica do líquido extracelular (bula EUA).
 
-**Fontes:** fda-nacl-23, ese-hiponatremia, rename-2024, ismp-alta-vigilancia
+**Fontes:** fda-nacl-23, ese-hiponatremia, rename-2024, ismp-alta-vigilancia, samtec-nacl

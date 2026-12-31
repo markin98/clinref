@@ -16,6 +16,8 @@ atualizado: 2026-12-30
 
 > [!dose] 20 mg 1×/dia · máx. 40 mg/dia (bula)
 
+- **Máximo de 20 mg/dia:** idoso (> 65 anos), insuficiência hepática leve a moderada e metabolizador lento do CYP2C19 (nestes dois, começar com 10 mg por 2 semanas) (bula BR).
+- A bula americana usa o mesmo teto de 20 mg acima de 60 anos e com inibidor do CYP2C19 (bula EUA).
 - Com ou sem comida (bula).
 - Subir só se preciso, com pelo menos 1 semana entre ajustes; acima do máximo, o risco de QT longo não compensa (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
@@ -142,4 +144,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea está entre os efeitos mais comuns (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** fda-citalopram, fda-escitalopram, rename-2024, anvisa-rdc-985-2025, chembl, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020
+**Fontes:** anvisa-cipramil, fda-citalopram, fda-escitalopram, rename-2024, anvisa-rdc-985-2025, chembl, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020

@@ -14,13 +14,19 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 50 mg 1×/dia · máx. útil 100 mg/dia (bula)
+> [!dose] 50–100 mg 1×/dia (bula BR)
 
-- Efeito pleno em 1–2 semanas (bula).
+- Efeito pleno em 1–2 semanas (bula BR).
 
 ### Angina
 
-> [!dose] 50 mg 1×/dia · subir a 100 mg em 1 semana · até 200 mg (bula)
+> [!dose] 100 mg 1×/dia ou 50 mg 12/12 h (bula BR)
+
+- Acima disso é improvável ganho (bula BR); a americana vai até 200 mg (bula EUA).
+
+### Arritmias
+
+> [!dose] Manutenção 50–100 mg 1×/dia, com a arritmia controlada (bula BR)
 
 ### Infarto agudo
 
@@ -28,59 +34,65 @@ atualizado: 2026-12-30
 
 ### Suspensão
 
-- Reduzir gradualmente e limitar esforço; se a angina piorar, voltar (bula).
+- Reduzir gradualmente e limitar esforço; se a angina piorar, voltar (bula EUA).
 
 ### Apresentações
 
-- Comprimido de 25 mg na bula americana lida; as apresentações brasileiras não foram conferidas.
+- Comprimidos de 25, 50 e 100 mg; não partir nem mastigar (bula BR).
 
 ## Ajustes
 
 ### Renal
 
-- ClCr 15–35: **máx. 50 mg/dia**; ClCr < 15: **máx. 25 mg/dia** (bula).
-- Hemodiálise: 25 ou 50 mg após cada sessão, sob supervisão (bula).
+- ClCr 15–35: 50 mg/dia; ClCr < 15: **25 mg/dia** ou 50 mg em dias alternados (bula BR).
+- Hemodiálise: 50 mg após cada sessão, com supervisão hospitalar (bula BR); a americana admite 25 ou 50 mg (bula EUA).
 
 ### Idoso
 
-- Pode precisar começar com 25 mg (bula).
+- Pode precisar de dose menor, sobretudo com função renal reduzida (bula BR).
+
+### Gestação
+
+- Categoria D; risco de hipoglicemia e bradicardia no neonato (bula BR).
 
 ### Lactação
 
-- Concentra no leite (1,5 a 6,8 vezes o plasma); já houve bradicardia no lactente, mais em prematuro (bula).
+- Acumula no leite; risco de hipoglicemia e bradicardia no neonato (bula BR).
+- Concentra no leite (1,5 a 6,8 vezes o plasma); já houve bradicardia no lactente, mais em prematuro (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- Bradicardia sinusal, BAV acima do 1º grau, choque cardiogênico, IC manifesta (bula).
+- Bradicardia, choque cardiogênico, hipotensão, BAV de 2º ou 3º grau, doença do nó sinusal, IC descompensada (bula BR).
+- Acidose metabólica, doença arterial periférica grave, feocromocitoma não tratado, hipersensibilidade (bula BR).
 
 ### Alertas graves
 
-- Pode precipitar insuficiência cardíaca (bula).
-- Hipoglicemia em jejum ou com vômitos (bula).
+- Pode precipitar insuficiência cardíaca (bula EUA).
+- Hipoglicemia em jejum ou com vômitos (bula EUA).
 
 ### Efeitos adversos
 
-- Cansaço, tontura, extremidades frias, bradicardia, depressão (bula).
+- Cansaço, tontura, extremidades frias, bradicardia, depressão (bula EUA).
 
 ### Interações
 
-- Bloqueadores de canal de cálcio, disopiramida e amiodarona: somam bradicardia e depressão cardíaca (bula).
-- Clonidina: retirar o betabloqueador dias antes da clonidina (bula).
+- Bloqueadores de canal de cálcio, disopiramida e amiodarona: somam bradicardia e depressão cardíaca (bula EUA).
+- Clonidina: retirar o betabloqueador dias antes da clonidina (bula EUA).
 
 ### Superdose e reversão
 
-- Bradicardia, bloqueio, hipotensão, broncoespasmo, hipoglicemia: atropina, isoproterenol ou marca-passo, glucagon, vasopressor, glicose. Sai com hemodiálise (bula).
+- Bradicardia, bloqueio, hipotensão, broncoespasmo, hipoglicemia: atropina, isoproterenol ou marca-passo, glucagon, vasopressor, glicose. Sai com hemodiálise (bula EUA).
 
 ## Sobre
 
 ### Mecanismo
 
-- Bloqueio β1 preferencial; em dose alta pega β2 (bula).
+- Bloqueio β1 preferencial; em dose alta pega β2 (bula EUA).
 
 ### Farmacocinética
 
-- Absorção ~50%; pico em 2–4 h; meia-vida 6–7 h; eliminação renal (bula).
+- Absorção ~50%; pico em 2–4 h; meia-vida 6–7 h; eliminação renal (bula EUA).
 
-**Fontes:** fda-atenolol, rename-2024
+**Fontes:** br-atenolol, fda-atenolol, rename-2024

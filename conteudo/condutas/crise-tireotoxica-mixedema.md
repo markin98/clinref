@@ -3,7 +3,7 @@ titulo: Crise tireotóxica e coma mixedematoso
 area: renal
 ordem: 8
 tags: tireotoxicose hipotireoidismo emergência endócrina
-fontes: guia-plantao, eta-crise-tireotoxica, ata-hipotireoidismo
+fontes: guia-plantao, eta-crise-tireotoxica, ata-hipotireoidismo, fda-levotiroxina-inj
 status: migrado
 atualizado: 2026-12-07
 ---
@@ -30,7 +30,7 @@ Use esta conduta diante de suspeita de crise tireotóxica ou coma mixedematoso; 
 
 ## Conduta no coma mixedematoso
 
-1. Levotiroxina **EV, 200–400 mcg de ataque** (menos no idoso, no baixo peso e no coronariopata ou com arritmia), depois **1,6 mcg/kg/dia × 0,75** enquanto EV; passar para VO ou SNG quando melhorar (ATA 2014). Sem formulação EV, dose alta por SNG (guia; não conferido).
+1. Levotiroxina **EV, 200–400 mcg de ataque** (menos no idoso, no baixo peso e no coronariopata ou com arritmia; a bula americana do injetável usa 300–500 mcg), depois **1,6 mcg/kg/dia × 0,75** enquanto EV; passar para VO ou SNG quando melhorar (ATA 2014). Sem formulação EV, dose alta por SNG (guia; não conferido).
 2. **Hidrocortisona EV em dose de estresse antes da levotiroxina** (ATA 2014; esquema da crise adrenal na [ficha](#farmaco-hidrocortisona)): insuficiência adrenal associada é frequente e levotiroxina isolada pode precipitar crise.
 3. Aquecimento passivo, suporte ventilatório, corrigir sódio e glicose com cautela.
 4. Tratar o gatilho.

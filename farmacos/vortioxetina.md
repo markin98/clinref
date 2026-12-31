@@ -16,6 +16,8 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 10 mg 1×/dia; 20 mg/dia se tolerar (bula)
 
+- **Metabolizador lento do CYP2D6: máximo 10 mg/dia** (bula EUA). A bula brasileira não fixa esse teto, só manda ajustar pela resposta (bula BR).
+- Inibidor forte do CYP2D6: metade da dose (bula EUA); a brasileira diz que se pode considerar dose menor (bula BR).
 - Com ou sem comida (bula).
 - Acima de 20 mg/dia não foi estudada; quem não tolera pode baixar para 5 mg/dia (bula).
 - O efeito começa por volta da 2ª semana; o efeito pleno, da 4ª em diante (bula).
@@ -88,7 +90,7 @@ atualizado: 2026-12-30
 
 ### Interações
 
-- **Metabolizador lento do CYP2D6: máximo 10 mg/dia** (bula).
+- **Metabolizador lento do CYP2D6: máximo 10 mg/dia** (bula EUA; a brasileira não fixa).
 - Inibidor forte do CYP2D6 (bupropiona, fluoxetina, paroxetina, quinidina): **metade da dose**; ao parar o inibidor, voltar à dose anterior (bula).
 - Indutor forte (rifampicina, carbamazepina, fenitoína) por mais de 14 dias: considerar subir, até 3× a dose original; voltar em até 14 dias depois de parar o indutor (bula).
 - Não inibe nem induz os principais CYP e transportadores (bula).
@@ -134,4 +136,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | Bloqueia o 5-HT3 (bula), o receptor dos aferentes vagais ligados a náusea e vômito (Browning 2015), mas também aumenta a serotonina pelo SERT (bula) | Mesmo assim, a náusea é o efeito mais comum, sobretudo na 1ª semana (bula) |
 | **Vias da função sexual** | Inibe o SERT, como os ISRS (bula) | Melhor que o escitalopram na disfunção sexual de quem vinha de um ISRS (bula) |
 
-**Fontes:** fda-vortioxetina, rename-2024, anvisa-rdc-985-2025, katona-2014, browning-2015
+**Fontes:** anvisa-brintellix, fda-vortioxetina, rename-2024, anvisa-rdc-985-2025, katona-2014, browning-2015

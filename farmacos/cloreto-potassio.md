@@ -8,7 +8,7 @@ marcas: Genéricos; Slow-K (drágea)
 sus: RENAME
 alta_vigilancia: sim
 uso: Hipocalemia; manutenção em soro e nutrição parenteral.
-alertas: **Nunca EV sem diluir:** injeção direta da solução concentrada pode matar na hora (arritmia, parada) (bula). **Contraindicado:** hipercalemia, insuficiência renal, retenção de potássio (bula).
+alertas: **Nunca EV sem diluir:** injeção direta da solução concentrada pode matar na hora (arritmia, parada) (bula EUA). **Contraindicado:** hipercalemia, insuficiência renal, retenção de potássio (bula EUA).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -17,15 +17,18 @@ atualizado: 2026-12-30
 
 ### Hipocalemia com K > 2,5 — adulto, EV
 
-> [!dose] Até 10 mEq/h · até 40 mEq/L · máx. 200 mEq/24 h (bula)
+> [!dose] K > 2,5: 10–15 mEq/h · máx. 200 mEq/24 h (bula BR)
+
+- Velocidade habitual de 5–10 mEq/h, sem passar de 40 (bula BR).
+- A bula americana limita a 10 mEq/h e 40 mEq/L (bula EUA).
 
 - Esquema pronto em soro: [Distúrbios do potássio](#tema-disturbi-potasio).
 
 ### Urgência: K < 2,0 com alteração no ECG ou paralisia
 
-> [!dose] Até 40 mEq/h · até 400 mEq/24 h (bula)
+> [!dose] K < 2,0: 20–40 mEq/h · máx. 400 mEq/24 h (bula BR)
 
-- Com muita cautela e **monitor cardíaco contínuo** (bula).
+- **Monitor cardíaco contínuo** (bula BR).
 
 ### Via oral
 
@@ -34,70 +37,79 @@ atualizado: 2026-12-30
 ### Cálculo do déficit
 
 - Converter mEq em volume de cada apresentação: [calculadora de potássio](#ferramenta-potassio).
-- O K sérico não reflete bem o potássio dos tecidos; guiar também pelo ECG (bula).
+- O K sérico não reflete bem o potássio dos tecidos; guiar também pelo ECG (bula EUA).
 
 ### Diluição e acesso
 
-- **Sempre diluir** e misturar bem, sobretudo em bolsa (bula).
-- **Preferir SF 0,9%** nas situações críticas: soro glicosado pode baixar o K (bula).
+- **Sempre diluir** (bula BR) e misturar bem, sobretudo em bolsa (bula EUA).
+- **Preferir SF 0,9%** nas situações críticas: soro glicosado pode baixar o K (bula EUA).
 - Ampola de 10 mL a **19,1%** = 25,6 mEq (2,56 mEq/mL) (RENAME); a **10%** = 13,4 mEq (1,34 mEq/mL). Conferir o rótulo.
 - Xarope 6% ≈ 0,8 mEq/mL; drágea de 600 mg = 8 mEq (74,55 mg = 1 mEq).
 
 ### Velocidade máxima
 
-- **10 mEq/h** no esquema habitual; **40 mEq/h** só na urgência com monitor. Não correr rápido (bula).
+- **10–15 mEq/h** com K > 2,5; **40 mEq/h** só na urgência com monitor (bula BR). A bula americana fixa 10 mEq/h no habitual (bula EUA).
 
 ### Quando redosar o exame
 
-- K seriado e ECG, sobretudo em dose alta, cardiopata, renal ou quem usa digitálico (bula).
+- K seriado e ECG, sobretudo em dose alta, cardiopata, renal ou quem usa digitálico (bula EUA).
+
+### Pediatria
+
+> [!dose] {peso:1:mEq:0:30} EV em 2 h (bula BR)
+
+- Repetir conforme a necessidade; não passar de 1 mEq/kg/h nem de 40 mEq/h (bula BR).
+- Intermitente: 0,5–1 mEq/kg por dose, a 0,3–0,5 mEq/kg/h; **máx. 30 mEq por dose e 3 mEq/kg/dia** (bula BR).
 
 ## Ajustes
 
 ### Renal
 
-- **Contraindicado na insuficiência renal:** risco de hipercalemia fatal (bula).
+- **Contraindicado na insuficiência renal:** risco de hipercalemia fatal (bula EUA).
 
 ### Gestação
 
-- Sem estudos; só se claramente necessário (bula).
+- Sem estudos; só se claramente necessário (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- **Hipercalemia, insuficiência renal** e qualquer condição com retenção de potássio (bula).
+- Bula brasileira: insuficiência renal aguda ou crônica, hipercalemia, **anemia falciforme**, Addison descompensada, paralisia periódica familiar, desidratação aguda com hipovolemia, diarreia grave, nefropatia perdedora de potássio, choque térmico e politrauma (bula BR).
+- **Hipercalemia, insuficiência renal** e qualquer condição com retenção de potássio (bula EUA).
 
 ### Alertas graves
 
-- **Injeção sem diluir é fatal** (bula).
-- Infusão rápida: intoxicação por potássio (bula).
-- Sobrecarga de volume, conforme o soro (bula).
+- **Injeção sem diluir é fatal** (bula EUA).
+- Infusão rápida: intoxicação por potássio (bula EUA).
+- Sobrecarga de volume, conforme o soro (bula EUA).
 
 ### Efeitos adversos
 
-- Dor local, flebite, trombose venosa, extravasamento, hipervolemia e hipercalemia (bula).
+- Dor local, flebite, trombose venosa, extravasamento, hipervolemia e hipercalemia (bula EUA).
 
 ### Interações
 
-- **Digitálico:** guiar pelo ECG; ao tratar hipercalemia, baixar o K rápido demais pode causar intoxicação digitálica (bula).
+- **Digitálico:** guiar pelo ECG; ao tratar hipercalemia, baixar o K rápido demais pode causar intoxicação digitálica (bula EUA).
+- IECA, AINE, betabloqueador, heparina, ciclosporina e poupador de potássio: hipercalemia (bula BR).
 
 ### Monitorização
 
-- ECG, K, balanço hídrico e ácido-base (bula).
+- ECG, K, balanço hídrico e ácido-base (bula EUA).
 
 ### Superdose e reversão
 
-- Sinais: parestesia, arreflexia, fraqueza ou paralisia, bloqueio, arritmia e parada (bula).
+- Sinais: parestesia, arreflexia, fraqueza ou paralisia, bloqueio, arritmia e parada (bula EUA).
 - **Parar a infusão** e tratar a hipercalemia: [Distúrbios do potássio](#tema-disturbi-potasio).
 
 ## Sobre
 
 ### Mecanismo
 
-- Principal cátion intracelular; essencial na condução nervosa e na contração muscular, sobretudo cardíaca (bula).
+- Principal cátion intracelular; essencial na condução nervosa e na contração muscular, sobretudo cardíaca (bula EUA).
 
 ### Farmacocinética
 
-- 80–90% eliminados pelo rim, que poupa mal o potássio (bula).
+- 80–90% eliminados pelo rim, que poupa mal o potássio (bula EUA).
 
-**Fontes:** fda-kcl, rename-2024, ismp-alta-vigilancia
+**Fontes:** fda-kcl, rename-2024, ismp-alta-vigilancia, samtec-kcl

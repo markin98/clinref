@@ -16,8 +16,11 @@ atualizado: 2026-12-30
 
 ### SCA (com ou sem supra)
 
-> [!dose] 300 mg VO de ataque · depois 100 mg/dia (NICE)
+> [!dose] 150–300 mg de ataque · depois 75–100 mg/dia (SBC)
 
+- Usual: 300 mg mastigados e depois 100 mg/dia (SBC; NICE).
+- A bula brasileira aceita 100–300 mg/dia nos primeiros 30 dias depois do infarto (bula BR).
+- Com ticagrelor, manutenção **até 100 mg/dia**: ver [Ticagrelor](#farmaco-ticagrelor).
 - **Ataque o quanto antes** (NICE); o gastrorresistente, **mastigado ou triturado** (ficha técnica).
 - Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 
@@ -129,4 +132,4 @@ atualizado: 2026-12-30
 
 - Aspirina, AAS; genéricos.
 
-**Fontes:** nice-sca, nice-avc, aemps-aas, rename-2024
+**Fontes:** sbc-scassst-2021, anvisa-aas-protect, nice-sca, nice-avc, aemps-aas, rename-2024

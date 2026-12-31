@@ -7,7 +7,7 @@ subclasse: Hipnótico de indução (sem analgesia)
 marcas: Hypnomidate; genéricos
 alta_vigilancia: sim
 uso: Indução da intubação e da anestesia, sobretudo quando se quer preservar a PA; não tem efeito analgésico.
-alertas: **Suprime cortisol e aldosterona por 6–8 h, sem resposta ao ACTH: só dose única, nunca em infusão** (bula). Mioclonias são frequentes (~32%) (bula).
+alertas: **Suprime cortisol e aldosterona por 6–8 h, sem resposta ao ACTH: só dose única, nunca em infusão** (bula BR). Mioclonias são frequentes (bula BR).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -16,79 +16,79 @@ atualizado: 2026-12-30
 
 ### Indução da intubação (sequência rápida)
 
-> [!dose] {peso:0.3:mg:0} EV em 30–60 s, dose usual (bula)
+> [!dose] {peso:0.2-0.3:mg:0} EV lento (bula BR)
 
-- Faixa da bula: 0,2–0,6 mg/kg, individualizada (bula).
-- Idoso pode precisar de menos (bula).
-- Opioide antes reduz a dose necessária; fentanil 100 mcg logo antes da indução reduz as mioclonias incômodas (bula).
-- Contra os outros indutores, mortalidade e hipotensão foram iguais (SCCM). Não dar corticoide para compensar a supressão adrenal (SCCM).
+- Dose hipnótica: 0,2–0,3 mg/kg, com 4–5 min de hipnose; **no máximo 60 mg** (3 ampolas) (bula BR). A americana vai a 0,6 mg/kg (bula EUA).
+- **Idoso: 0,15–0,2 mg/kg** (bula BR). Reduzir também na cirrose e após neuroléptico, opioide ou sedativo (bula BR).
+- Fentanil 50–100 mcg EV 1–2 min antes reduz as mioclonias e a dor (bula BR).
+- Contra os outros indutores, mortalidade e hipotensão foram iguais (SCCM). Não dar corticoide para compensar a supressão adrenal (SCCM); a bula brasileira manda considerar cortisol em estresse grave, sobretudo com disfunção adrenal (bula BR).
 - Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
 
 ### Pediatria
 
-- Sem dado para dose em menores de 10 anos: não recomendado (bula).
+- Menor de 15 anos: pode precisar de até 30% a mais que o adulto (bula BR). A bula americana não recomenda abaixo de 10 anos (bula EUA).
 
 ### Apresentações e preparo
 
-- Ampola de **20 mg/10 mL (2 mg/mL)**; também 40 mg/20 mL (bula). {peso:0.15:mL:1} = 0,3 mg/kg.
-- Só EV; usar só se a solução estiver límpida; descartar a sobra (bula).
-- A dor na injeção é menor em veia calibrosa e proximal do braço (bula).
+- Ampola de **20 mg/10 mL (2 mg/mL)**, pronta para uso (bula BR). {peso:0.15:mL:1} = 0,3 mg/kg.
+- Só EV; não misturar com outros produtos (bula BR).
+- Dói mais em veia fina (bula BR). No debilitado, injetar lento (10 mL em 1 min), deitado e com acesso garantido (bula BR).
 
 ## Ajustes
 
 ### Idoso
 
-- Pode deprimir o coração, sobretudo no hipertenso; menor volume de distribuição e depuração: usar dose menor (bula).
+- Pode deprimir o coração, sobretudo no hipertenso; menor volume de distribuição e depuração: usar dose menor (bula EUA).
 
 ### Hepático
 
-- Na cirrose com varizes, o volume de distribuição e a meia-vida dobram (bula).
+- Na cirrose com varizes, o volume de distribuição e a meia-vida dobram (bula EUA).
 
 ### Gestação
 
-- Sem dado que apoie o uso em obstetrícia, inclusive na cesárea (bula).
-- Anestésico por mais de 3 h no 3º trimestre preocupa pelo neurodesenvolvimento do feto (dado animal) (bula).
+- Categoria B; atravessa a placenta e baixa o cortisol do recém-nascido por ~6 h, dentro do normal (bula BR).
+- Anestésico por mais de 3 h no 3º trimestre preocupa pelo neurodesenvolvimento do feto (dado animal) (bula EUA).
 
 ### Lactação
 
-- Não se sabe se passa para o leite: cautela (bula).
+- **Passa para o leite: suspender a amamentação por ~24 h** (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- Alergia ao etomidato (bula).
+- Alergia ao etomidato ou a excipiente (bula BR).
 
 ### Alertas graves
 
-- **Supressão adrenal:** cortisol e aldosterona baixos por 6–8 h após a dose de indução, sem resposta ao ACTH (bloqueio da 11-beta-hidroxilase) — **não usar em infusão** (bula).
-- Só quem sabe manejar via aérea e anestesia geral (bula).
-- Injeção rápida ou repetida pode baixar a PA (bula).
+- **Supressão adrenal:** cortisol e aldosterona baixos por 6–8 h após a dose de indução, sem resposta ao ACTH (bloqueio da 11-beta-hidroxilase) — **não usar em infusão** (bula BR).
+- Só quem sabe manejar via aérea e anestesia geral (bula EUA).
+- Injeção rápida ou repetida pode baixar a PA (bula EUA).
 
 ### Efeitos adversos
 
-- **Mioclonias e outros movimentos transitórios:** ~32% (bula).
-- Dor na veia ao injetar: ~20% (bula).
-- Apneia curta (5–90 s), laringoespasmo, soluço; hipertensão, hipotensão, taquicardia, bradicardia (bula).
-- Náusea e vômito pós-operatórios (bula).
+- **Mioclonias e discinesia:** ~10% nos estudos da bula brasileira (bula BR); ~32% na americana (bula EUA).
+- Dor na veia ao injetar: ~8% (bula BR); ~20% na americana (bula EUA).
+- Apneia curta (5–90 s), laringoespasmo, soluço; hipertensão, hipotensão, taquicardia, bradicardia (bula EUA).
+- Náusea e vômito pós-operatórios (bula EUA).
 
 ### Interações
 
-- Fentanil e outros depressores do SNC mudam a dose necessária (bula).
+- Fentanil reduz a depuração do etomidato: pode precisar de dose menor; sedativos potencializam (bula BR).
 
 ## Sobre
 
 ### Mecanismo
 
-- Hipnótico de ação curta, sem efeito analgésico (bula).
+- Hipnótico de ação curta, sem efeito analgésico (bula BR).
 
 ### Farmacocinética
 
-- Início em até 1 min; efeito de 3–5 min com 0,3 mg/kg: planejar a sedação seguinte antes de o paciente acordar (bula).
-- Metabolismo hepático por hidrólise; ~80% da excreção urinária é do metabólito (bula).
+- Início em até 1 min; efeito de 3–5 min com 0,3 mg/kg: planejar a sedação seguinte antes de o paciente acordar (bula EUA).
+- Metabolismo hepático por hidrólise; ~80% da excreção urinária é do metabólito (bula EUA).
 
 ### Nomes comerciais
 
-- Hypnomidate; genéricos.
+- Hypnomidate; genéricos (Cristália).
 
-**Fontes:** fda-etomidato, sccm-sri-2023, ismp-alta-vigilancia
+**Fontes:** cristalia-etomidato, fda-etomidato, sccm-sri-2023, ismp-alta-vigilancia

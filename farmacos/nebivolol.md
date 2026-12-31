@@ -3,7 +3,7 @@ farmaco: Nebivolol
 classe_app: CM
 subclasse: Betabloqueador
 marcas: Nebilet
-uso: Hipertensão arterial no adulto.
+uso: Hipertensão arterial e insuficiência cardíaca estável.
 alertas: **Não suspender de repente**, sobretudo na doença coronariana: infarto e arritmia ventricular (bula).
 status: rascunho
 atualizado: 2026-12-30
@@ -13,91 +13,98 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 5 mg 1×/dia · máx. 40 mg/dia (bula)
+> [!dose] 5 mg 1×/dia (bula BR)
 
-- Subir a cada 2 semanas; dividir a dose não ajuda (bula).
+- Efeito em 1–2 semanas, às vezes só em 4 (bula BR).
+- A bula americana sobe até 40 mg/dia (bula EUA).
+
+### Insuficiência cardíaca
+
+> [!dose] Início 1,25 mg 1×/dia · máx. 10 mg/dia (bula BR)
+
+- IC estável há 6 semanas; 1,25 → 2,5 → 5 → 10 mg a cada 1–2 semanas; observar 2 h em cada aumento (bula BR).
 
 ### Suspensão
 
-- Reduzir ao longo de 1–2 semanas, com pouca atividade física; se a angina piorar, voltar (bula).
-- No perioperatório, em geral manter (bula).
+- Reduzir ao longo de 1–2 semanas, com pouca atividade física; se a angina piorar, voltar (bula EUA).
+- No perioperatório, em geral manter (bula EUA).
 
 ### Pediatria
 
-- Segurança e eficácia não estabelecidas (bula).
+- Segurança e eficácia não estabelecidas (bula EUA).
 
 ### Apresentações
 
-- Comprimidos de 2,5, 5, 10 e 20 mg, com ou sem alimento (bula americana; as apresentações brasileiras não foram conferidas).
+- Comprimido de 5 mg, divisível em 4 (bula BR, Aché).
+- Comprimidos de 2,5, 10 e 20 mg (bula EUA).
 
 ## Ajustes
 
 ### Renal
 
-- ClCr abaixo de 30: começar com 2,5 mg/dia e subir devagar. Em diálise não foi estudado (bula).
+- Início 2,5 mg/dia, até 5 mg (bula BR). A mesma bula lista insuficiência renal grave como contraindicação (bula BR).
 
 ### Hepático
 
-- Insuficiência moderada: começar com 2,5 mg/dia (bula).
-- Grave (Child-Pugh acima de B): contraindicado (bula).
+- **Contraindicado** na insuficiência ou função hepática reduzida (bula BR). A americana admite 2,5 mg na moderada (bula EUA).
 
 ### Idoso
 
-- Sem ajuste (bula).
+- Acima de 65 anos: início 2,5 mg, até 5 mg; cautela acima de 75 (bula BR).
 
 ### Gestação
 
-- Dados insuficientes; no 3º trimestre, o recém-nascido pode ter hipotensão, bradicardia, hipoglicemia e depressão respiratória (bula).
+- **Contraindicado** (bula BR).
 
 ### Lactação
 
-- Amamentação não recomendada (bula).
+- **Contraindicado** (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- Bradicardia grave, bloqueio AV acima de 1º grau, doença do nó sinusal sem marca-passo (bula).
-- Choque cardiogênico ou IC descompensada (bula).
-- Insuficiência hepática grave ou hipersensibilidade (bula).
+- Gestação, amamentação, insuficiência hepática, insuficiência renal grave, hipersensibilidade (bula BR).
+- IC aguda ou descompensada com inotrópico, choque cardiogênico, doença do nó sinusal, BAV de 2º/3º grau sem marca-passo (bula BR).
+- História de broncoespasmo e asma, feocromocitoma não tratado, acidose metabólica, FC < 60, PAS < 90, doença circulatória periférica grave (bula BR).
 
 ### Alertas graves
 
-- **Broncoespasmo:** em geral, não usar betabloqueador em doença broncoespástica (bula).
-- **Hipoglicemia mascarada** e mais grave, sobretudo no diabético e em jejum (bula).
-- Mascara a tireotoxicose; a parada brusca pode precipitar crise tireotóxica (bula).
-- Feocromocitoma: alfabloqueador antes (bula).
-- Anafilaxia pode não responder à dose usual de adrenalina (bula).
-- Pode piorar a insuficiência arterial periférica (bula).
+- **Broncoespasmo:** em geral, não usar betabloqueador em doença broncoespástica (bula EUA).
+- **Hipoglicemia mascarada** e mais grave, sobretudo no diabético e em jejum (bula EUA).
+- Mascara a tireotoxicose; a parada brusca pode precipitar crise tireotóxica (bula EUA).
+- Feocromocitoma: alfabloqueador antes (bula EUA).
+- Anafilaxia pode não responder à dose usual de adrenalina (bula EUA).
+- Pode piorar a insuficiência arterial periférica (bula EUA).
 
 ### Efeitos adversos
 
-- Cefaleia e fadiga; bradicardia (bula).
+- Cefaleia e fadiga; bradicardia (bula EUA).
 
 ### Interações
 
-- Fluoxetina, paroxetina, propafenona, quinidina e outros inibidores do CYP2D6: sobem o nível (bula).
-- Verapamil, diltiazem, disopiramida e digital: bradicardia e depressão cardíaca; monitorar ECG e pressão (bula).
-- Outro betabloqueador: não associar (bula).
-- Clonidina: suspender o nebivolol dias antes de desmamar a clonidina (bula).
-- Reserpina e guanetidina: excesso de bloqueio simpático (bula).
+- Fluoxetina, paroxetina, propafenona, quinidina e outros inibidores do CYP2D6: sobem o nível (bula EUA).
+- Verapamil, diltiazem, disopiramida e digital: bradicardia e depressão cardíaca; monitorar ECG e pressão (bula EUA).
+- Outro betabloqueador: não associar (bula EUA).
+- Clonidina: suspender o nebivolol dias antes de desmamar a clonidina (bula EUA).
+- Reserpina e guanetidina: excesso de bloqueio simpático (bula EUA).
 
 ### Monitorização
 
-- Frequência cardíaca, pressão e glicemia no diabético (bula).
+- Frequência cardíaca, pressão e glicemia no diabético (bula EUA).
 
 ### Superdose
 
-- Bradicardia, hipotensão, IC, hipoglicemia, broncoespasmo e bloqueio (bula). Manejo: [toxíndromes e antídotos](#tema-toxindromes-antidotos).
+- Bradicardia, hipotensão, IC, hipoglicemia, broncoespasmo e bloqueio (bula EUA). Manejo: [toxíndromes e antídotos](#tema-toxindromes-antidotos).
 
 ## Sobre
 
 ### Mecanismo
 
-- Betabloqueador; o mecanismo anti-hipertensivo não está definido (bula).
+- Betabloqueador; o mecanismo anti-hipertensivo não está definido (bula EUA).
 
 ### Farmacocinética
 
-- Meia-vida ~12 h (19 h em metabolizador lento do CYP2D6); pico em 1,5–4 h (bula).
+- Meia-vida ~12 h (19 h em metabolizador lento do CYP2D6); pico em 1,5–4 h (bula EUA).
 
-**Fontes:** fda-nebivolol
+**Fontes:** br-nebivolol, fda-nebivolol

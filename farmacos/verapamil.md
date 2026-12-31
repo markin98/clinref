@@ -14,22 +14,25 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] 80 mg 8/8 h · máx. 480 mg/dia (bula)
+> [!dose] 120–480 mg/dia, em 3 tomadas (bula BR)
 
-- Idoso ou pequeno: começar com 40 mg 8/8 h; acima de 360 mg/dia não há ganho claro (bula).
+- Dose média 240–360 mg; acima de 480 mg/dia só por curto prazo (bula BR).
+- Idoso ou hepatopata: começar com 40 mg (bula BR).
 
 ### Angina
 
-> [!dose] 80–120 mg 8/8 h (bula)
-
-- 40 mg 8/8 h em idoso ou hepatopata (bula).
+> [!dose] 120–480 mg/dia, em 3–4 tomadas (bula BR)
 
 ### Arritmias (VO)
 
-> [!dose] 240–480 mg/dia, em 3–4 tomadas (bula)
+> [!dose] 120–480 mg/dia, em 3–4 tomadas (bula BR)
 
-- Faixa da profilaxia de TPSV; na FA crônica com digital, 240–320 mg/dia (bula).
+- TPSV, flutter e FA (bula BR). Americana: 240–480 mg na TPSV; 240–320 mg na FA crônica com digital (bula EUA).
 - Uso EV na emergência: [arritmias e ECG](#tema-arritmias-ecg).
+
+### Pediatria
+
+> [!dose] Só arritmia: até 6 anos 80–120 mg/dia; 6–14 anos 80–360 mg/dia (bula BR)
 
 ### Cefaleia em salvas
 
@@ -37,42 +40,53 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimidos de 40, 80 e 120 mg (bula americana). Há formas de liberação prolongada, com dose própria (bula).
+- Dilacoron: comprimido de 80 mg, com ou após alimento; não mastigar (bula BR).
+- Comprimidos de 40 e 120 mg e formas de liberação prolongada, com dose própria (bula EUA).
 
 ## Ajustes
 
 ### Hepático
 
-- Disfunção grave: dar cerca de **30%** da dose e vigiar o PR (bula).
+- Iniciar com dose reduzida (bula BR).
+- Disfunção grave: dar cerca de **30%** da dose e vigiar o PR (bula EUA).
 
 ### Lactação
 
-- Passa para o leite: interromper a amamentação durante o uso (bula).
+- Só se essencial; dose relativa baixa, 0,1–1% (bula BR). A americana manda interromper a amamentação (bula EUA).
+
+### Renal
+
+- Cautela e acompanhamento (bula BR).
+
+### Gestação
+
+- Categoria C (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- Disfunção grave de VE; PAS < 90 ou choque cardiogênico (bula).
-- Doença do nó sinusal ou BAV de 2º/3º grau sem marca-passo (bula).
-- FA ou flutter com via acessória (WPW) (bula).
+- **FE < 35%** (bula BR).
+- Disfunção grave de VE; PAS < 90 ou choque cardiogênico (bula EUA).
+- Doença do nó sinusal ou BAV de 2º/3º grau sem marca-passo (bula EUA).
+- FA ou flutter com via acessória (WPW) (bula EUA).
 
 ### Alertas graves
 
-- Insuficiência cardíaca: evitar com FE < 30% e em qualquer disfunção se houver betabloqueador (bula).
-- Hipotensão; elevação de transaminases (bula).
+- Insuficiência cardíaca: evitar com FE < 30% e em qualquer disfunção se houver betabloqueador (bula EUA).
+- Hipotensão; elevação de transaminases (bula EUA).
 
 ### Efeitos adversos
 
-- **Constipação** (7%), tontura, náusea, hipotensão, cefaleia, edema, bradicardia e BAV (bula).
+- **Constipação** (7%), tontura, náusea, hipotensão, cefaleia, edema, bradicardia e BAV (bula EUA).
 
 ### Interações
 
-- Betabloqueador: efeito somado no coração (bula).
-- **Sinvastatina: máx. 10 mg/dia** (bula).
+- Betabloqueador: efeito somado no coração (bula EUA).
+- **Sinvastatina: máx. 20 mg/dia** (bula BR da sinvastatina); 10 mg na americana (bula EUA).
 
 ### Superdose e reversão
 
-- Observar pelo menos 48 h (liberação lenta atrasa); cálcio EV, β-agonista, vasopressor, marca-passo. Não dialisa (bula).
+- Observar pelo menos 48 h (liberação lenta atrasa); cálcio EV, β-agonista, vasopressor, marca-passo. Não dialisa (bula EUA).
 
-**Fontes:** fda-verapamil, fda-verapamil-comprimido, fda-sinvastatina, rename-2024
+**Fontes:** br-dilacoron, br-sinvastatina, fda-verapamil, fda-verapamil-comprimido, fda-sinvastatina, rename-2024

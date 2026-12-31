@@ -14,24 +14,31 @@ atualizado: 2026-12-30
 
 ### Insuficiência cardíaca
 
-> [!dose] 3,125 mg 12/12 h por 2 semanas · dobrar até 25 mg 12/12 h (bula)
+> [!dose] 3,125 mg 12/12 h por 2 semanas · dobrar até 25 mg 12/12 h (bula BR)
 
-- Intervalos de pelo menos 2 semanas; ficar na maior dose tolerada (bula).
-- IC leve a moderada com mais de 85 kg: até 50 mg 12/12 h (bula).
-- Compensar a volemia antes; retenção de líquido pede mais diurético; FC < 55 pede reduzir (bula).
-- Não subir enquanto houver piora da IC ou vasodilatação sintomática (bula).
+- Intervalos de pelo menos 2 semanas; maior dose tolerada (bula BR).
+- IC leve a moderada com mais de 85 kg: até 50 mg 12/12 h (bula BR).
+- Retenção de líquido pede mais diurético (bula BR); FC < 55 pede reduzir (bula EUA).
+- Parou por mais de 2 semanas: recomeçar de 3,125 mg (bula BR).
+- Não subir com piora da IC ou vasodilatação sintomática (bula BR).
 
 ### Disfunção de VE pós-infarto
 
-> [!dose] 6,25 mg 12/12 h · alvo 25 mg 12/12 h (bula)
+> [!dose] 6,25 mg 12/12 h · alvo 25 mg 12/12 h (bula EUA)
 
-- Com o paciente estável; subir a cada 3–10 dias; pode começar com 3,125 mg (bula).
+- Com o paciente estável; subir a cada 3–10 dias; pode começar com 3,125 mg (bula EUA).
 
 ### Hipertensão
 
-> [!dose] 6,25 mg 12/12 h · máx. 25 mg 12/12 h (bula)
+> [!dose] 12,5 mg 1×/dia por 2 dias, depois 25 mg 1×/dia · máx. 50 mg/dia (bula BR)
 
-- Subir a cada 1–2 semanas (bula).
+- Subir a cada 2 semanas ou mais; a máxima pode ser dividida em 2 (bula BR). A americana começa com 6,25 mg 12/12 h (bula EUA).
+
+### Angina
+
+> [!dose] 12,5 mg 12/12 h por 2 dias, depois 25 mg 12/12 h · máx. 100 mg/dia (bula BR)
+
+- Idoso: máx. 50 mg/dia (bula BR).
 
 ### Varizes de esôfago
 
@@ -39,56 +46,63 @@ atualizado: 2026-12-30
 
 ### Suspensão
 
-- Retirar em 1–2 semanas (bula).
+- Retirar em 1–2 semanas (bula EUA).
 
 ### Apresentações
 
-- Comprimidos de 3,125, 6,25, 12,5 e 25 mg (bula americana). Tomar com alimento (bula).
+- Comprimidos de 6,25, 12,5 e 25 mg (bula BR, Medley); 3,125 mg (bula BR, Cardilol).
+- Na IC, tomar com alimento (bula BR).
 
 ## Ajustes
 
+### Renal
+
+- Sem ajuste, inclusive na disfunção moderada a grave (bula BR).
+
 ### Hepático
 
-- **Insuficiência hepática grave contraindica** (bula).
+- **Insuficiência hepática clinicamente manifesta contraindica** (bula BR).
 
 ### Gestação
 
-- Dados insuficientes; no 3º trimestre, risco de hipotensão, bradicardia, hipoglicemia e depressão respiratória no recém-nascido (bula).
+- Categoria C (bula BR).
+- Dados insuficientes; no 3º trimestre, risco de hipotensão, bradicardia, hipoglicemia e depressão respiratória no recém-nascido (bula EUA).
 
 ### Lactação
 
-- Sem dados em humanos; pesar benefício (bula).
+- Amamentação não recomendada (bula BR).
+- Sem dados em humanos; pesar benefício (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- Asma ou broncoespasmo; BAV de 2º ou 3º grau; doença do nó sinusal ou bradicardia grave sem marca-passo (bula).
-- Choque cardiogênico ou IC descompensada com inotrópico; hepatopatia grave; reação grave prévia (bula).
+- Asma ou DPOC com broncoespasmo; BAV de 2º/3º grau sem marca-passo; doença do nó sinusal; bradicardia < 50 bpm (bula BR).
+- Choque cardiogênico, PAS < 85, IC descompensada com inotrópico EV, insuficiência hepática manifesta, hipersensibilidade (bula BR).
 
 ### Alertas graves
 
-- Bradicardia, hipotensão, piora da IC (bula).
-- DPOC com broncoespasmo: evitar; se indispensável, menor dose (bula).
-- Diabetes: mascara hipoglicemia e altera a glicemia (bula).
+- Bradicardia, hipotensão, piora da IC (bula EUA).
+- DPOC com broncoespasmo: evitar; se indispensável, menor dose (bula EUA).
+- Diabetes: mascara hipoglicemia e altera a glicemia (bula EUA).
 
 ### Efeitos adversos
 
-- Tontura, fadiga, hipotensão, diarreia, hiperglicemia, bradicardia, ganho de peso (bula).
+- Tontura, fadiga, hipotensão, diarreia, hiperglicemia, bradicardia, ganho de peso (bula EUA).
 
 ### Interações
 
-- Verapamil, diltiazem, digoxina, amiodarona e clonidina: bradicardia e bloqueio (bula).
-- Sobe digoxina e ciclosporina; rifampicina reduz o carvedilol; inibidor de CYP2D6 (fluoxetina, paroxetina) aumenta (bula).
+- Verapamil, diltiazem, digoxina, amiodarona e clonidina: bradicardia e bloqueio (bula EUA).
+- Sobe digoxina e ciclosporina; rifampicina reduz o carvedilol; inibidor de CYP2D6 (fluoxetina, paroxetina) aumenta (bula EUA).
 
 ### Superdose e reversão
 
-- Hipotensão, bradicardia, choque, broncoespasmo, convulsão: atropina 2 mg EV; glucagon 5–10 mg EV em 30 s e 5 mg/h; inotrópico, marca-passo (bula).
+- Hipotensão, bradicardia, choque, broncoespasmo, convulsão: atropina 2 mg EV; glucagon 5–10 mg EV em 30 s e 5 mg/h; inotrópico, marca-passo (bula EUA).
 
 ## Sobre
 
 ### Farmacocinética
 
-- Biodisponibilidade 25–35%; meia-vida 7–10 h; metabolismo hepático (bula).
+- Biodisponibilidade 25–35%; meia-vida 7–10 h; metabolismo hepático (bula EUA).
 
-**Fontes:** fda-carvedilol, rename-2024
+**Fontes:** br-carvedilol, br-cardilol, fda-carvedilol, rename-2024

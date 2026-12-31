@@ -6,7 +6,7 @@ classe_app: CV
 subclasse: Diurético de alça
 marcas: Lasix, genéricos
 uso: Congestão na IC descompensada; adjuvante no edema agudo de pulmão; edema de cirrose e de doença renal.
-alertas: **Contraindicada na anúria** (bula). Diurese excessiva causa hipovolemia, colapso e distúrbio eletrolítico grave: dosar eletrólitos e creatinina (bula).
+alertas: **Contraindicada na anúria, hipovolemia ou desidratação, hipocalemia ou hiponatremia graves e pré-coma hepático** (bula BR). Diurese excessiva causa colapso e distúrbio eletrolítico grave: dosar eletrólitos e creatinina (bula EUA).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -24,106 +24,110 @@ atualizado: 2026-12-30
 
 ### Edema agudo de pulmão
 
-> [!dose] 40 mg EV em 1–2 min; sem resposta em 1 h, 80 mg (bula)
+> [!dose] 40 mg EV; se preciso, mais 20–40 mg após 20 min (bula BR)
 
 ### Edema (IC, cirrose, rim)
 
-> [!dose] 20–40 mg EV (1–2 min) ou IM (bula)
+> [!dose] 20–40 mg EV ou IM (bula BR)
 
-- Se preciso, repetir ou subir 20 mg, **com pelo menos 2 h** entre as doses; achada a dose eficaz, 1–2 vezes ao dia (bula).
-- Passar para VO assim que possível (bula).
+- Sem diurese suficiente: subir 20 mg por vez, **com 2 h** entre as doses; achada a dose, 1–2 vezes ao dia (bula BR).
+- IM só em caso excepcional; passar para VO assim que possível (bula BR).
 
-### Dose alta em infusão
+### Velocidade e dose alta
 
-> [!dose] Infusão de no máximo 4 mg/min (bula)
+> [!dose] No máximo 4 mg/min (bula BR)
 
-- Diluir em SF 0,9%, Ringer lactato ou SG 5%, com pH acima de 5,5 (bula).
+- Creatinina > 5 mg/dL: no máximo 2,5 mg/min (bula BR).
+- Diluente: SF 0,9%; precipita com pH abaixo de 7 (bula BR).
 
 ### Pediatria
 
-> [!dose] 1 mg/kg EV ou IM; máximo 6 mg/kg (bula)
+> [!dose] < 15 anos: {peso:1:mg:0:20} EV ou IM; máx. 20 mg/dia (bula BR)
 
-- Por peso: {peso:1:mg:0}.
-- Sem resposta: subir 1 mg/kg, a cada ≥ 2 h (bula).
-- **Prematuro:** em geral não passar de 1 mg/kg/dia (ototoxicidade); risco de nefrocalcinose e de canal arterial persistente (bula).
+- Na criança, parenteral só em risco de vida (bula BR).
+- A bula americana vai até 6 mg/kg, subindo 1 mg/kg a cada ≥ 2 h (bula EUA).
+- **Prematuro:** em geral não passar de 1 mg/kg/dia (ototoxicidade); risco de nefrocalcinose e de canal arterial persistente (bula EUA).
 
 ### Apresentações e preparo
 
-- Injetável 10 mg/mL; comprimido 40 mg (RENAME). Ampola de 2 mL = 20 mg.
-- **Precipita em meio ácido:** não correr na mesma via com labetalol, ciprofloxacino ou milrinona (bula).
-- Proteger da luz (bula).
+- **Ampola de 2 mL = 20 mg (10 mg/mL)**, EV ou IM (bula BR). No SUS: injetável 10 mg/mL e comprimido 40 mg (RENAME).
+- Não misturar com outros fármacos na seringa nem na infusão (bula BR).
+- **Precipita em meio ácido:** não correr na mesma via com labetalol, ciprofloxacino ou milrinona (bula EUA).
+- Proteger da luz (bula BR).
 
 ## Ajustes
 
 ### Renal
 
-- Doença renal progressiva grave com azotemia e oligúria crescentes: suspender (bula).
-- Ototoxicidade maior na insuficiência renal grave; a hemodiálise não acelera a eliminação (bula).
+- Doença renal progressiva grave com azotemia e oligúria crescentes: suspender (bula EUA).
+- Ototoxicidade maior na insuficiência renal grave; a hemodiálise não acelera a eliminação (bula EUA).
 
 ### Hepático
 
-- Cirrose com ascite: iniciar internado; **não iniciar em coma hepático** — mudança rápida de volume e eletrólitos precipita encefalopatia (bula).
+- Cirrose com ascite: iniciar internado; **não iniciar em coma hepático** — mudança rápida de volume e eletrólitos precipita encefalopatia (bula EUA).
 
 ### Idoso
 
-- Começar pela parte baixa da faixa; mais risco de desidratação e trombose (bula).
+- Começar pela parte baixa da faixa; mais risco de desidratação e trombose (bula EUA).
 
 ### Gestação
 
-- Sem estudos adequados: só se o benefício justificar; acompanhar o crescimento fetal (bula).
+- Sem estudos adequados: só se o benefício justificar; acompanhar o crescimento fetal (bula EUA).
 
 ### Lactação
 
-- Passa para o leite e pode inibir a lactação (bula).
+- Passa para o leite e pode inibir a lactação (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- **Anúria** (bula).
-- Hipersensibilidade à furosemida (bula).
+- **Anúria**; pré-coma ou coma hepático (bula BR).
+- **Hipocalemia ou hiponatremia graves; hipovolemia ou desidratação** (bula BR).
+- Lactação (bula BR).
+- Alergia à furosemida ou a sulfonamidas (bula BR).
 
 ### Alertas graves
 
-- **Hipovolemia e colapso**, trombose e embolia, sobretudo no idoso (bula).
-- **Hipocalemia, hiponatremia, hipomagnesemia e alcalose hipoclorêmica** (bula).
-- **Ototoxicidade** (às vezes irreversível): injeção rápida, dose alta, insuficiência renal grave, hipoproteinemia, aminoglicosídeo (bula).
+- **Hipovolemia e colapso**, trombose e embolia, sobretudo no idoso (bula EUA).
+- **Hipocalemia, hiponatremia, hipomagnesemia e alcalose hipoclorêmica** (bula EUA).
+- **Ototoxicidade** (às vezes irreversível): injeção rápida, dose alta, insuficiência renal grave, hipoproteinemia, aminoglicosídeo (bula EUA).
 
 ### Efeitos adversos
 
-- Hiperglicemia, hiperuricemia, câimbra, hipotensão postural, retenção urinária no prostático, fotossensibilidade (bula).
+- Hiperglicemia, hiperuricemia, câimbra, hipotensão postural, retenção urinária no prostático, fotossensibilidade (bula EUA).
 
 ### Interações
 
-- **Aminoglicosídeo, ácido etacrínico, cisplatina:** ototoxicidade (bula).
-- **Lítio: intoxicação** (bula).
-- IECA ou BRA: hipotensão e piora renal (bula).
-- Digital: a hipocalemia aumenta a toxicidade (bula).
-- Corticoide: mais hipocalemia (bula). AINE pode reduzir a diurese (bula).
-- Reduz a resposta à noradrenalina, que segue eficaz (bula).
-- Fenitoína reduz a ação renal (bula).
+- **Aminoglicosídeo, ácido etacrínico, cisplatina:** ototoxicidade (bula EUA).
+- **Lítio: intoxicação** (bula EUA).
+- IECA ou BRA: hipotensão e piora renal (bula EUA).
+- Digital: a hipocalemia aumenta a toxicidade (bula EUA).
+- Corticoide: mais hipocalemia (bula EUA). AINE pode reduzir a diurese (bula EUA).
+- Reduz a resposta à noradrenalina, que segue eficaz (bula EUA).
+- Fenitoína reduz a ação renal (bula EUA).
 
 ### Monitorização
 
-- Diurese, PA, sódio, potássio, magnésio, cálcio, CO₂, ureia e creatinina (bula).
+- Diurese, PA, sódio, potássio, magnésio, cálcio, CO₂, ureia e creatinina (bula EUA).
 
 ### Superdose e reversão
 
-- Desidratação, hipovolemia, hipotensão e distúrbio eletrolítico: repor volume e eletrólitos (bula).
+- Desidratação, hipovolemia, hipotensão e distúrbio eletrolítico: repor volume e eletrólitos (bula EUA).
 
 ## Sobre
 
 ### Mecanismo
 
-- Inibe a reabsorção de sódio e cloreto na alça de Henle e nos túbulos (bula).
+- Inibe a reabsorção de sódio e cloreto na alça de Henle e nos túbulos (bula EUA).
 
 ### Farmacocinética
 
-- EV: diurese em até 5 min, pico na primeira meia hora, dura ~2 h (bula).
-- Meia-vida ~2 h; excreção sobretudo renal (bula).
+- EV: diurese em até 5 min, pico na primeira meia hora, dura ~2 h (bula EUA).
+- Meia-vida ~2 h; excreção sobretudo renal (bula EUA).
 
 ### Nomes comerciais
 
 - Lasix; genéricos.
 
-**Fontes:** fda-furosemida, dbic-2026, rename-2024
+**Fontes:** fda-furosemida, dbic-2026, rename-2024, hypofarma-furosemida

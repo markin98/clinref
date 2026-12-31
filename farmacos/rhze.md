@@ -22,6 +22,7 @@ atualizado: 2026-12-30
 | 51–70 kg | 4 cp | 4 cp |
 | > 70 kg | 5 cp | 5 cp |
 
+- Faixas de peso iguais na bula do RHZE (Farmanguinhos).
 - O RH também existe em 300/150 mg (metade do número de comprimidos) (MS).
 
 ### Meningoencefálica e osteoarticular — ≥ 10 anos
@@ -85,4 +86,4 @@ atualizado: 2026-12-30
 - Transaminases, função renal e glicemia no início, se disponíveis; obrigatórias com comorbidade (MS).
 - Oferecer teste de HIV (MS).
 
-**Fontes:** ms-tuberculose-2019
+**Fontes:** bula-rhze-farmanguinhos, ms-tuberculose-2019

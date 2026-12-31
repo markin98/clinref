@@ -13,79 +13,81 @@ atualizado: 2026-12-30
 
 ### Dislipidemia
 
-> [!dose] 10 mg 1×/dia, com ou sem alimento (bula)
+> [!dose] 10 mg 1×/dia, com ou sem alimento (bula BR)
 
-- Dosar LDL a partir de 4 semanas (bula).
-- Com colestiramina ou outra resina: tomar 2 h antes ou 4 h depois dela (bula).
+- Dosar LDL a partir de 4 semanas (bula EUA).
+- Com colestiramina ou outra resina: tomar 2 h antes ou 4 h depois dela (bula EUA).
 
 ### Dose esquecida
 
-- Tomar assim que lembrar; não dobrar a seguinte (bula).
+- Tomar assim que lembrar; não dobrar a seguinte (bula EUA).
 
 ### Pediatria
 
-- Hipercolesterolemia familiar, a partir de 10 anos, com estatina; sitosterolemia, a partir de 9 anos (bula).
+- A partir de 6 anos, mesma dose; abaixo disso não recomendada (bula BR). A americana parte de 9–10 anos (bula EUA).
 
 ### Apresentações
 
-- Comprimido de 10 mg (bula americana; as apresentações brasileiras não foram conferidas).
+- Zetia: comprimido de 10 mg; não partir nem mastigar (bula BR).
 
 ## Ajustes
 
 ### Renal
 
-- Sem ajuste (bula).
+- Sem ajuste (bula BR). Com sinvastatina e TFG < 60: sinvastatina 20 mg à noite (bula BR).
 
 ### Hepático
 
-- Child-Pugh B ou C: não recomendada (bula).
+- Leve: sem ajuste; Child-Pugh 7 ou mais: não recomendada (bula BR).
 
 ### Idoso
 
-- Sem ajuste (bula).
+- Sem ajuste (bula EUA).
 
 ### Gestação
 
-- Dados insuficientes; só se o benefício justificar. Junto com estatina, valem as restrições dela (bula).
+- Categoria C (bula BR).
+- Dados insuficientes; só se o benefício justificar. Junto com estatina, valem as restrições dela (bula EUA).
 
 ### Lactação
 
-- Só se o benefício justificar (bula).
+- Só se o benefício justificar (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- Hipersensibilidade, como anafilaxia ou angioedema (bula).
-- Em combinação, valem as contraindicações da estatina ou do fibrato (bula).
+- Hipersensibilidade à fórmula; em associação, ver a estatina ou o fenofibrato (bula BR).
+- Hipersensibilidade, como anafilaxia ou angioedema (bula EUA).
+- Em combinação, valem as contraindicações da estatina ou do fibrato (bula EUA).
 
 ### Alertas graves
 
-- **Miopatia e rabdomiólise:** se suspeitar, suspender (bula).
-- Transaminases altas, sobretudo com estatina: suspender se 3× o normal persistir (bula).
+- **Miopatia e rabdomiólise:** se suspeitar, suspender (bula EUA).
+- Transaminases altas, sobretudo com estatina: suspender se 3× o normal persistir (bula EUA).
 
 ### Efeitos adversos
 
-- Infecção de vias aéreas superiores, diarreia, artralgia, sinusite, dor em membros e fadiga; com estatina, mialgia (bula).
+- Infecção de vias aéreas superiores, diarreia, artralgia, sinusite, dor em membros e fadiga; com estatina, mialgia (bula EUA).
 
 ### Interações
 
-- Ciclosporina: sobem os dois; dosar ciclosporina (bula).
-- Fibrato: colelitíase; só o fenofibrato é aceito (bula).
-- Resinas: menos efeito (bula).
+- Ciclosporina: sobem os dois; dosar ciclosporina (bula EUA).
+- Fibrato: colelitíase; só o fenofibrato é aceito (bula EUA).
+- Resinas: menos efeito (bula EUA).
 
 ### Monitorização
 
-- LDL; enzimas hepáticas quando indicado (bula).
+- LDL; enzimas hepáticas quando indicado (bula EUA).
 
 ## Sobre
 
 ### Mecanismo
 
-- Bloqueia o transportador NPC1L1 e reduz a absorção intestinal de colesterol (bula).
+- Bloqueia o transportador NPC1L1 e reduz a absorção intestinal de colesterol (bula EUA).
 
 ### Farmacocinética
 
-- Meia-vida ~22 h, com circulação êntero-hepática; 78% sai nas fezes (bula).
+- Meia-vida ~22 h, com circulação êntero-hepática; 78% sai nas fezes (bula EUA).
 
-**Fontes:** fda-ezetimiba
+**Fontes:** br-zetia, fda-ezetimiba

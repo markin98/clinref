@@ -13,16 +13,16 @@ atualizado: 2026-12-30
 
 ### Cólica — adulto e > 12 anos, EV, IM ou SC
 
-> [!dose] 20–40 mg, repetindo no dia; máx. 100 mg/dia (bula)
+> [!dose] 20–40 mg, repetindo no dia; máx. 100 mg/dia (bula BR)
 
-- EV lenta (bula).
+- Administrar lentamente por via EV, IM ou SC (bula BR).
 - Ver [Sintomas gastrointestinais](#tema-sintomas-gastrointestinais) para o preparo com dipirona.
 
 ### Cólica — adulto e > 12 anos, VO
 
-> [!dose] 10–20 mg 3–5x/dia; máx. 100 mg/dia (bula VO)
+> [!dose] 10–20 mg 3–5x/dia; máx. 100 mg/dia (bula ES, VO)
 
-- Dor por mais de 3 dias ou piora: investigar (bula VO).
+- Dor por mais de 3 dias ou piora: investigar (bula ES, VO).
 
 ### Secreção em fim de vida
 
@@ -30,68 +30,69 @@ atualizado: 2026-12-30
 
 ### Máximo diário
 
-- Adulto: **100 mg** (bula). Criança: **1,5 mg/kg** (bula).
+- Adulto: **100 mg**. Criança: **1,5 mg/kg** (bula BR).
 
 ### Pediatria
 
-> [!dose] Grave: {peso:0.3-0.6:mg:1:40} EV, IM ou SC por dose (bula)
+> [!dose] Grave: {peso:0.3-0.6:mg:1:40} EV, IM ou SC por dose (bula BR)
 
-- Várias vezes ao dia, sem passar de 1,5 mg/kg/dia (bula).
+- Abaixo de 12 anos; várias vezes ao dia, sem passar de 1,5 mg/kg/dia (bula BR).
 - Teto por dose no cálculo: 40 mg, a dose alta do adulto.
-- Comprimido: não indicado abaixo de 6 anos; de 6 a 12, só sob supervisão médica (bula VO).
+- Comprimido: não indicado abaixo de 6 anos; de 6 a 12, só sob supervisão médica (bula ES, VO).
 
 ### Apresentações e preparo
 
-- Ampola de 20 mg e comprimido de 10 mg (bula).
-- Engolir o comprimido sem mastigar (bula VO).
+- Ampola de 1 mL = 20 mg (bula BR); comprimido de 10 mg (bula ES).
+- Engolir o comprimido sem mastigar (bula ES, VO).
 
 ## Ajustes
 
 ### Renal
 
-- Sem ajuste (bula).
+- Sem ajuste (bula ES).
 
 ### Hepático
 
-- Sem ajuste (bula).
+- Sem ajuste (bula ES).
 
 ### Gestação
 
-- Poucos dados; preferível evitar (bula).
+- Poucos dados; preferível evitar (bula BR).
 
 ### Lactação
 
-- Preferível evitar (bula).
+- Preferível evitar (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- Glaucoma de ângulo estreito não tratado; hiperplasia prostática e retenção urinária (bula).
-- Estenose mecânica do trato gastrointestinal ou do piloro; íleo; megacólon (bula).
-- Taquicardia; miastenia gravis (bula).
-- IM em uso de anticoagulante: usar EV ou SC (bula).
+- Glaucoma de ângulo fechado não tratado; hipertrofia prostática com retenção urinária (bula BR).
+- Estenose mecânica gastrointestinal; íleo paralítico ou obstrutivo; megacólon (bula BR).
+- Taquicardia; miastenia gravis (bula BR).
+- IM em uso de anticoagulante: usar EV ou SC (bula BR).
+- Não indicada na diarreia aguda ou persistente da criança (bula BR).
 
 ### Alertas graves
 
-- Anafilaxia e choque após uso parenteral: observar (bula).
-- Cardiopata em uso parenteral: monitorizar (bula).
-- Dor abdominal grave ou que piora, com febre, hipotensão ou sangue nas fezes: investigar a causa (bula).
+- Anafilaxia e choque após uso parenteral: observar (bula ES).
+- Cardiopata em uso parenteral: monitorizar (bula ES).
+- Dor abdominal grave ou que piora, com febre, hipotensão ou sangue nas fezes: investigar a causa (bula ES).
 
 ### Interações
 
-- Tricíclicos, anti-histamínicos, antipsicóticos e outros anticolinérgicos: somam (bula).
-- Metoclopramida: um reduz o efeito do outro no intestino (bula).
-- Beta-adrenérgicos: mais taquicardia (bula).
+- Tricíclicos, anti-histamínicos, antipsicóticos e outros anticolinérgicos: somam (bula ES).
+- Metoclopramida: um reduz o efeito do outro no intestino (bula ES).
+- Beta-adrenérgicos: mais taquicardia (bula ES).
 
 ### Superdose e reversão
 
-- Síndrome anticolinérgica; suporte e, se necessário, parassimpaticomimético (bula).
+- Síndrome anticolinérgica; suporte e, se necessário, parassimpaticomimético (bula ES).
 
 ## Sobre
 
 ### Farmacocinética
 
-- Meia-vida terminal de ~5 h; eliminação renal e fecal (bula).
+- Meia-vida terminal de ~5 h; eliminação renal e fecal (bula ES).
 
-**Fontes:** cima-escopolamina-injetavel, cima-escopolamina
+**Fontes:** cima-escopolamina-injetavel, cima-escopolamina, hypofarma-escopolamina

@@ -122,7 +122,7 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Fluconazol | 100 mg/dia por 7–14 dias | Candidíase só oral, leve a moderada | Alternativa: nistatina suspensão 5 mL 4–5x/dia |
-| Fluconazol | 200–400 mg/dia VO, ou 400 mg/dia EV se disfagia importante; 7–14 dias | Candidíase esofágica | Refratária: anidulafungina 200 mg/dia ou anfotericina lipídica |
+| Fluconazol | 200–400 mg/dia VO, ou 400 mg/dia EV se disfagia importante; 7–14 dias | Candidíase esofágica | Dose do PCDT (a bula brasileira fala em 50–100 mg/dia por 14–30 dias). Refratária: anidulafungina 200 mg/dia ou anfotericina lipídica |
 | Ganciclovir | {peso:5:mg:0} EV 12/12 h por 3–6 semanas, até resolver | CMV digestivo (CD4 < 50; úlcera bem delimitada) | **Neutropenia**; alternativa VO: valganciclovir 900 mg 12/12 h |
 | [Aciclovir](#farmaco-aciclovir) | 400 mg VO 8/8 h por 7–10 dias | Herpes esofágico (vesículas, úlceras pequenas "em vulcão") | — |
 

@@ -14,70 +14,81 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 25 mg 1×/dia · máx. 50 mg/dia (bula)
+> [!dose] Início 25 mg 1×/dia · máx. 50 mg/dia (bula EUA)
 
-- Acima de 50 mg a hipocalemia cresce muito (bula).
-- Há cápsula de 12,5 mg, 1×/dia (bula).
+- Acima de 50 mg a hipocalemia cresce muito (bula EUA).
+- Há cápsula de 12,5 mg, 1×/dia (bula EUA).
+- A bula brasileira manda começar com 50–100 mg/dia, muito acima (bula BR).
 
 ### Edema
 
-> [!dose] 25–100 mg/dia, em 1–2 tomadas (bula)
+> [!dose] 50–100 mg 1–2×/dia até o peso seco · manutenção 25–200 mg (bula BR)
 
-- Muitos respondem a dias alternados ou 3–5 dias por semana, com menos distúrbio eletrolítico (bula).
+- Dias alternados dão menos distúrbio eletrolítico (bula BR).
 - Congestão refratária na IC: [IC descompensada](#tema-insuficiencia-cardiaca-descompensada).
 
 ### Pediatria
 
-> [!dose] 1–2 mg/kg/dia, em 1–2 tomadas (bula)
+> [!dose] 2–3 mg/kg/dia, em 2 tomadas (bula BR)
 
-- Máx. 37,5 mg/dia até 2 anos e 100 mg/dia dos 2 aos 12; abaixo de 6 meses pode chegar a 3 mg/kg/dia (bula).
+- Até 2 anos: 12,5–25 mg/dia; 2 a 12 anos: 25–100 mg/dia (bula BR). A americana usa 1–2 mg/kg (bula EUA).
+
+### Apresentações
+
+- Comprimidos de 25 e 50 mg (bula BR); cápsula de 12,5 mg (bula EUA).
 
 ## Ajustes
 
 ### Renal
 
-- Cautela na doença renal grave: pode precipitar azotemia e acumular (bula). Anúria contraindica (bula).
+- **ClCr < 30 ou anúria contraindica** (bula BR).
 
 ### Hepático
 
-- Cautela: pequenos distúrbios hidroeletrolíticos podem precipitar coma hepático (bula).
+- Distúrbio hepático grave contraindica (bula BR).
+- Cautela: distúrbios hidroeletrolíticos podem precipitar coma hepático (bula EUA).
+
+### Gestação
+
+- Categoria B; atravessa a placenta; experiência limitada (bula BR).
 
 ### Lactação
 
-- Passa para o leite: escolher entre amamentar e manter o fármaco (bula).
+- Não recomendada; se indispensável, menor dose (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- **Anúria**; alergia ao fármaco ou a derivados de sulfonamida (bula).
+- Anúria, ClCr < 30, doença hepática grave, distúrbio eletrolítico grave, icterícia em criança, hipersensibilidade (bula BR).
+- Alergia a derivados de sulfonamida (bula EUA).
 
 ### Alertas graves
 
-- Hiponatremia, hipocalemia, alcalose hipoclorêmica (bula).
-- **Lítio:** em geral não associar (bula).
+- Hiponatremia, hipocalemia, alcalose hipoclorêmica (bula EUA).
+- **Lítio:** em geral não associar (bula EUA).
 
 ### Efeitos adversos
 
-- Hiperuricemia e gota, hiperglicemia, hipotensão postural, fotossensibilidade, pancreatite (bula).
-- Câncer de pele não melanoma com dose acumulada alta (bula).
+- Hiperuricemia e gota, hiperglicemia, hipotensão postural, fotossensibilidade, pancreatite (bula EUA).
+- Câncer de pele não melanoma com dose acumulada alta (bula EUA).
 
 ### Interações
 
-- Diabético pode precisar ajustar insulina ou hipoglicemiante (bula).
+- Diabético pode precisar ajustar insulina ou hipoglicemiante (bula EUA).
 
 ### Monitorização
 
-- Sódio, potássio e cloro, sobretudo com vômitos ou soro EV (bula).
+- Sódio, potássio e cloro, sobretudo com vômitos ou soro EV (bula EUA).
 
 ### Superdose e reversão
 
-- Depleção de eletrólitos e desidratação; corrigir (bula).
+- Depleção de eletrólitos e desidratação; corrigir (bula EUA).
 
 ## Sobre
 
 ### Farmacocinética
 
-- Diurese começa em 2 h, pico em 4 h, dura 6–12 h; eliminação renal sem metabolismo (bula).
+- Diurese começa em 2 h, pico em 4 h, dura 6–12 h; eliminação renal sem metabolismo (bula EUA).
 
-**Fontes:** fda-hidroclorotiazida, fda-hidroclorotiazida-cp, fda-hidroclorotiazida-capsula, rename-2024
+**Fontes:** br-hidroclorotiazida, fda-hidroclorotiazida, fda-hidroclorotiazida-cp, fda-hidroclorotiazida-capsula, rename-2024

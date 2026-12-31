@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 10 mg 1×/dia · máx. 20 mg/dia (bula)
 
+- **Metabolizador lento do CYP2C19:** 5 mg por 2 semanas, depois até **10 mg/dia** (bula BR). Mesmo esquema na insuficiência hepática leve a moderada (bula BR).
 - No ensaio de dose fixa, 20 mg não superou 10 mg (bula).
 - Subir só se preciso, com pelo menos 1 semana entre ajustes (bula).
 - 12–17 anos: 10 mg/dia, até 20 mg depois de pelo menos 3 semanas (bula).
@@ -175,4 +176,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea está entre os efeitos mais comuns (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** fda-escitalopram, cima-escitalopram, rename-2024, anvisa-rdc-985-2025, chembl, sanchez-2014, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020
+**Fontes:** anvisa-lexapro, fda-escitalopram, cima-escitalopram, rename-2024, anvisa-rdc-985-2025, chembl, sanchez-2014, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020

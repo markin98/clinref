@@ -2,26 +2,51 @@
 titulo: Profilaxia de úlcera de estresse
 area: gi
 ordem: 6
-tags: IBP UTI sangramento digestivo
-fontes: Guia de Plantão ClinRef (seção migrada)
-status: migrado
-atualizado: 2026-12-07
+tags: IBP UTI sangramento digestivo omeprazol pantoprazol famotidina
+fontes: sccm-sup-2024
+status: revisado
+atualizado: 2026-12-30
 ---
 
 Use para decidir se há indicação de profilaxia farmacológica de úlcera de estresse e quando suspendê-la.
 
 ## Conduta
 
-> [!aviso] **Não é para todo paciente internado.** Prescrever inibidor de bomba de rotina em enfermaria aumenta pneumonia, infecção por *C. difficile* e interações, sem benefício demonstrado. A indicação é de **paciente grave com fator de risco**.
+> [!aviso] **Não é para todo internado.** É para o adulto grave com fator de risco.
 
-| Situação | Conduta |
+### 1. Indicar
+
+> [!resumo] coagulopatia · choque · hepatopatia crônica · neurocrítico
+
+| Situação | O que fazer |
 |---|---|
-| **Indicação forte** | Ventilação mecânica >48h · coagulopatia (plaquetas <50.000, RNI >1,5 ou TTPa >2×) · história de úlcera ou sangramento digestivo no último ano |
-| Considerar | Queimadura extensa, TCE grave ou lesão medular, choque ou sepse grave, uso de corticoide em dose alta associado a AINE, disfunção hepática ou renal grave, dois ou mais fatores menores |
-| **Não indicar** | Paciente de enfermaria clinicamente estável, uso isolado de corticoide, "porque está internado", uso isolado de anticoagulante profilático |
-| Droga | Omeprazol 40mg EV 1×/dia, ou pantoprazol 40mg EV 1×/dia. Bloqueador H2 (ranitidina, onde disponível) é alternativa |
-| Quando suspender | Assim que o fator de risco cessar — **extubado e alimentando, suspenda**. Rever na alta: profilaxia iniciada na UTI não deve virar prescrição crônica |
-| Nutrição enteral | Dieta enteral em curso reduz o risco e, em paciente sem outro fator, pode dispensar a profilaxia farmacológica |
+| Paciente grave com **coagulopatia, choque ou doença hepática crônica** | **Fazer profilaxia**, mesmo com dieta enteral |
+| Paciente neurocrítico | Fazer profilaxia |
+| Grave sem fator de risco, em dieta enteral | **Não fazer** (pode aumentar pneumonia) |
+
+- **Nutrição enteral** já reduz o sangramento.
+
+### 2. Escolher
+
+> [!resumo] IBP ou bloqueador H2 · dose baixa · VO ou EV
+
+| Fármaco | Dose máxima na profilaxia | Quando usar | Cuidados |
+|---|---|---|---|
+| [Omeprazol](#farmaco-omeprazol) | 40 mg/dia | 1ª linha; VO/sonda ou EV | |
+| [Pantoprazol](#farmaco-pantoprazol) | 40 mg/dia | 1ª linha; menos interação com clopidogrel | |
+| [Famotidina](#farmaco-famotidina) | 40 mg/dia | 1ª linha, no lugar do IBP | Ajustar na disfunção renal |
+
+- **Usar dose baixa**, não dose alta.
+
+### 3. Suspender
+
+> [!resumo] acabou o risco · antes de sair da UTI
+
+- Suspender quando acabar o fator de risco ou a doença crítica, e **antes da alta da UTI**.
+- Quem já usava antes: rever a indicação; manter se sangramento recente, esofagite erosiva, hipersecreção ou erradicação de *H. pylori*.
 
 ## Em outras condutas
-[Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial)
+
+[→ Hemorragia digestiva](#tema-hemorragia-digestiva)
+
+[→ Ventilação mecânica inicial](#tema-ventilacao-mecanica-inicial)

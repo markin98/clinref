@@ -5,7 +5,7 @@ classe_app: AB
 subclasse: Aminopenicilina
 marcas:
 uso: Infecções por germes sensíveis, com destaque para *Listeria* e enterococo (meningite e endocardite).
-alertas: **Anafilaxia**, às vezes fatal: perguntar por alergia a penicilina e cefalosporina antes da 1ª dose (ficha técnica CIMA).
+alertas: **Anafilaxia**, às vezes fatal: perguntar por alergia a penicilina e cefalosporina antes da 1ª dose (bula BR).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -14,15 +14,18 @@ atualizado: 2026-12-30
 
 ### Infecções em geral — adulto e > 12 anos
 
-> [!dose] 2–6 g/dia EV ou IM, em 2 a 4 doses (CIMA)
+> [!dose] 500 mg EV ou IM a cada 6 h (bula BR)
+
+- **Divergência:** a europeia dá 2–6 g/dia, em 2 a 4 doses (CIMA). A brasileira aceita 200–500 mg no quadro respiratório e doses maiores na infecção grave (bula BR).
 
 - Ajustar ao foco e ao germe; doses por foco em [Antimicrobianos EV](#tema-antimicrobianos-ev).
 - Germe muito sensível ou foco onde o fármaco concentra: dose baixa da faixa, nunca menos de 1 g/dia no adulto (CIMA).
 
 ### Infecção grave e *Listeria* — adulto
 
-> [!dose] 8–16 g/dia EV, em 3 ou 4 doses (CIMA)
+> [!dose] Meningite e endocardite: 2 g EV de 4/4 h (12 g/dia) (diretriz alemã; ESC 2023)
 
+- Bulas: 8–14 g/dia na meningite (bula BR); 8–16 g/dia na infecção grave (CIMA).
 - Meningite (2 g 4/4 h): ver [Meningite](#tema-meningite). Não reduzir a dose quando melhorar (CIMA).
 - Endocardite: ver [Endocardite](#tema-endocardite).
 
@@ -35,28 +38,30 @@ atualizado: 2026-12-30
 
 ### Meningite e septicemia — criança
 
-> [!dose] {peso:150-200:mg:0}/dia, a cada 3–4 h (bula)
+> [!dose] {peso:150-200:mg:0}/dia na meningite (bula EUA)
 
+- A cada 3–4 h (bula EUA). Divergência: a brasileira aceita 100–200 mg/kg/dia (bula BR).
 - Recém-nascido e faixas por idade: ver [Meningite](#tema-meningite).
 
 ### Outras infecções — criança < 40 kg
 
-> [!dose] {peso:25-50:mg:0}/dia, a cada 6–8 h (bula)
+> [!dose] Respiratória: {peso:25-50:mg:0}/dia, a cada 6–8 h (bula BR)
 
-- Respiratórias e partes moles; gastrointestinais e urinárias: {peso:50:mg:0}/dia (bula).
-- ≥ 40 kg: dose de adulto (bula).
+- Digestiva, urinária e pneumonia: {peso:50-100:mg:0}/dia, a cada 6–8 h (bula BR). A americana usa 50 mg/kg/dia na digestiva e urinária (bula EUA).
+- Não passar da dose do adulto (bula BR).
 
 ### Duração
 
 - Estreptococo beta-hemolítico: no mínimo 10 dias. Pneumonia: 10–14 dias. Endocardite: 4–6 semanas (CIMA).
-- Nas demais, manter 48 h além da cura, ou até 7 dias sem febre (CIMA).
+- Nas demais, manter pelo menos 48–72 h depois de sumirem os sintomas ou negativarem as culturas (bula BR).
 
 ### Apresentações e preparo
 
-- Frasco de 2 g na ficha espanhola; frascos de 250 mg a 2 g na bula americana.
-- Reconstituir o frasco de 2 g em 10 mL de água para injeção (CIMA).
-- **EV direta:** em pelo menos 5–10 min. **Infusão:** 20–30 min, diluída em SF até no máximo 30 mg/mL (CIMA).
-- Usar logo após o preparo (CIMA).
+- Frascos de 500 mg e 1 g (bula BR); de 2 g na ficha europeia (CIMA).
+- **EV direta:** reconstituir com 3 mL de água; 500 mg em 3–5 min, **1 g em 10–15 min**; mais rápido pode dar convulsão (bula BR).
+- **IM:** 3 mL de água, no quadrante superior externo do glúteo (bula BR).
+- Frasco de 2 g: 10 mL de água; infusão em 20–30 min, em SF até 30 mg/mL (CIMA).
+- Usar logo após o preparo; não misturar com aminoglicosídeo na mesma seringa (bula BR).
 
 ## Ajustes
 
@@ -70,9 +75,11 @@ atualizado: 2026-12-30
 
 - Insuficiência renal grave: não passar de 1 g a cada 8 h; com ClCr < 10, espaçar para 12–15 h (CIMA).
 - Hemodiálise remove; diálise peritoneal não (CIMA).
+- A brasileira só avisa do acúmulo com ClCr < 30, sem tabela (bula BR); os ajustes acima são da europeia (CIMA).
 
 ### Gestação
 
+- Categoria B; não usar sem orientação médica (bula BR).
 - Dados limitados sem efeito adverso; usar quando estritamente indicada (CIMA).
 
 ### Lactação
@@ -83,6 +90,7 @@ atualizado: 2026-12-30
 
 ### Contraindicações
 
+- Alergia a penicilina; não usar em sensível a cefalosporina, pela reação cruzada (bula BR).
 - Alergia a betalactâmico, confirmada ou presumida (CIMA).
 - Icterícia ou insuficiência hepática por ampicilina no passado (CIMA).
 
@@ -124,4 +132,4 @@ atualizado: 2026-12-30
 - Meia-vida de 1–2 h (8–20 h na oligúria); eliminação renal (CIMA).
 - Líquor: cerca de 5% do plasma com meninge íntegra e até 50% com inflamação (CIMA).
 
-**Fontes:** cima-ampicilina, fda-ampicilina
+**Fontes:** br-ampicilina-blau, cima-ampicilina, fda-ampicilina, dgn-meningite, esc-ei-imazio

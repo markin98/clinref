@@ -14,76 +14,80 @@ atualizado: 2026-12-30
 
 ### Dislipidemia e prevenção cardiovascular
 
-> [!dose] 20–40 mg à noite · máx. 40 mg/dia (bula)
+> [!dose] 20–40 mg à noite (bula BR)
 
-- **80 mg só em quem já usa há 12 meses ou mais sem toxicidade muscular** (bula).
-- Precisa de alta intensidade ou não atinge a meta com 40 mg: trocar de tratamento (bula).
-- Reavaliar o LDL a partir de 4 semanas (bula).
+- Alto risco: 20–40 mg; hipercolesterolemia: 10–20 mg (20–40 se precisa baixar LDL > 45%) (bula BR).
+- Ajustar a cada 4 semanas ou mais (bula BR).
+- **80 mg só em quem já usa há 12 meses ou mais sem toxicidade muscular** (bula EUA).
 
 ### Dose esquecida
 
-- Tomar assim que lembrar; não dobrar (bula).
+- Tomar assim que lembrar; não dobrar (bula EUA).
 
 ### Pediatria
 
-> [!dose] HF heterozigótica, a partir de 10 anos: 10–40 mg/dia (bula)
+> [!dose] HF heterozigótica, a partir de 10 anos: 10–40 mg/dia (bula EUA)
 
 ### Apresentações
 
-- Comprimidos de 5, 10, 20, 40 e 80 mg (bula americana).
+- Comprimido de 20 mg (bula BR, Medley).
+- Comprimidos de 5, 10, 40 e 80 mg (bula EUA).
 
 ## Ajustes
 
 ### Renal
 
-- ClCr 15–29: começar com 5 mg (bula). Leve a moderada: sem ajuste (bula).
+- ClCr < 30: avaliar bem antes de passar de 10 mg (bula BR); a americana começa com 5 mg no ClCr 15–29 (bula EUA).
 
 ### Hepático
 
-- Insuficiência hepática aguda ou cirrose descompensada contraindicam (bula).
+- Insuficiência hepática aguda ou cirrose descompensada contraindicam (bula EUA).
 
 ### Gestação
 
-- Pode causar dano fetal: suspender ao saber da gestação, em geral (bula).
+- **Contraindicada** (bula BR).
+- Pode causar dano fetal: suspender ao saber da gestação, em geral (bula EUA).
 
 ### Lactação
 
-- Amamentação não recomendada (bula).
+- Contraindicada (bula BR).
+- Amamentação não recomendada (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- Inibidor forte de CYP3A4; ciclosporina, danazol, genfibrozila (bula).
-- Hepatopatia aguda ou cirrose descompensada; hipersensibilidade (bula).
+- Inibidor forte de CYP3A4 (azólicos, inibidores de protease, eritromicina, claritromicina, cobicistate); genfibrozila, ciclosporina, danazol (bula BR).
+- Doença hepática ativa ou transaminases persistentemente altas, gestação, lactação, hipersensibilidade (bula BR).
 
 ### Alertas graves
 
-- **Rabdomiólise** com lesão renal; risco maior ≥ 65 anos, hipotireoidismo não controlado, doença renal, dose alta (bula).
-- Miopatia necrosante imunomediada; hepatotoxicidade (bula).
+- **Rabdomiólise** com lesão renal; risco maior ≥ 65 anos, hipotireoidismo não controlado, doença renal, dose alta (bula EUA).
+- Miopatia necrosante imunomediada; hepatotoxicidade (bula EUA).
 
 ### Efeitos adversos
 
-- Infecção de vias aéreas, cefaleia, dor abdominal, constipação, náusea; sobe glicemia e HbA1c (bula).
+- Infecção de vias aéreas, cefaleia, dor abdominal, constipação, náusea; sobe glicemia e HbA1c (bula EUA).
 
 ### Interações
 
-- **Máx. 10 mg/dia** com verapamil, diltiazem ou dronedarona (bula).
-- **Máx. 20 mg/dia** com amiodarona, anlodipino ou ranolazina (bula).
-- Varfarina: INR antes e nos ajustes; digoxina: dosar no início (bula).
+- **Máx. 20 mg/dia** com amiodarona, verapamil ou diltiazem (bula BR); a americana limita verapamil e diltiazem a 10 mg (bula EUA).
+- **Anlodipino: máx. 40 mg/dia** (bula BR); 20 mg na americana (bula EUA).
+- Fibrato que não genfibrozila nem fenofibrato: máx. 10 mg (bula BR). Dronedarona: máx. 10 mg; ranolazina: máx. 20 mg (bula EUA).
+- Varfarina: INR antes e nos ajustes; digoxina: dosar no início (bula EUA).
 
 ### Monitorização
 
-- Enzimas hepáticas antes e se houver suspeita; CK com sintoma muscular (bula).
+- Enzimas hepáticas antes e se houver suspeita; CK com sintoma muscular (bula EUA).
 
 ### Superdose e reversão
 
-- Sem antídoto específico (bula).
+- Sem antídoto específico (bula EUA).
 
 ## Sobre
 
 ### Farmacocinética
 
-- Pró-fármaco; biodisponibilidade < 5%; metabolismo por CYP3A4 (bula).
+- Pró-fármaco; biodisponibilidade < 5%; metabolismo por CYP3A4 (bula EUA).
 
-**Fontes:** fda-sinvastatina, rename-2024
+**Fontes:** br-sinvastatina, fda-sinvastatina, rename-2024

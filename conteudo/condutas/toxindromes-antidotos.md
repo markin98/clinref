@@ -3,7 +3,7 @@ titulo: Toxíndromes e antídotos
 area: tox
 ordem: 1
 tags: intoxicação exógena envenenamento overdose toxíndrome antídoto opioide naloxona flumazenil paracetamol N-acetilcisteína tricíclico bicarbonato anticolinérgico simpatomimético cocaína colinérgico organofosforado carbamato chumbinho atropina pralidoxima lítio metanol etilenoglicol fomepizol betabloqueador bloqueador de canal de cálcio insulina alta dose monóxido de carbono metemoglobinemia azul de metileno serotoninérgica carvão ativado CIATox
-fontes: extrip, extrip-litio, nac-paracetamol, dart-paracetamol, organofosforado, eddleston-organofosforado, ciatox, fda-naloxona, fda-flumazenil
+fontes: ms-agrotoxicos-intox, pettie-snap-2019, extrip, extrip-litio, nac-paracetamol, dart-paracetamol, organofosforado, eddleston-organofosforado, ciatox, fda-naloxona, fda-flumazenil
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -38,7 +38,7 @@ Miose, sudorese e **DUMBELS**: diarreia, poliúria, miose, broncorreia, êmese, 
 
 - **Glicemia capilar em todo rebaixamento**, antes de qualquer antídoto.
 - ECG de 12 derivações em toda intoxicação: procurar **QRS > 100 ms** (bloqueio de canal de sódio) e **QT longo**.
-- **Carvão ativado 50–100 g** VO/SNG no adulto, só se ingestão < 1–2 h, via aérea protegida e substância adsorvível.
+- **[Carvão ativado](#farmaco-carvao-ativado) 50 g** VO/SNG no adulto, dose única (máximo do MS para agrotóxicos), só se ingestão < 1–2 h, via aérea protegida e substância adsorvível.
 - **Não adsorvem ao carvão:** lítio, ferro, álcoois, ácidos e álcalis, hidrocarbonetos, potássio.
 - Lavagem gástrica é exceção, não rotina; xarope de ipeca está abandonado.
 - Hipertermia por agitação: **benzodiazepínico e resfriamento ativo** — antitérmico não funciona, pois não é febre.

@@ -13,75 +13,81 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 5 mg 1×/dia · máx. 20 mg/dia (bula)
+> [!dose] Início 5 mg 1×/dia · máx. 20 mg/dia (bula BR)
 
-- Broncoespasmo: pode começar com 2,5 mg (bula).
-- Subir a 10 e depois 20 mg se preciso (bula). A bula europeia limita a 20 mg e tem 10 mg como usual (CIMA).
+- Se preciso, 10 mg e depois até 20 mg (bula BR). Broncoespasmo: pode começar com 2,5 mg (bula EUA).
 
 ### Angina
 
-> [!dose] Usual 10 mg 1×/dia · máx. 20 mg/dia (CIMA)
+> [!dose] Início 5 mg 1×/dia · máx. 20 mg/dia (bula BR)
+
+- Usual na ficha europeia: 10 mg (CIMA).
 
 ### Insuficiência cardíaca
 
-> [!dose] Início 1,25 mg 1×/dia · alvo 10 mg/dia (CIMA)
+> [!dose] Início 1,25 mg 1×/dia · alvo e máx. 10 mg/dia (bula BR)
 
-- Paciente estável, sem descompensação recente (CIMA).
-- 1,25 → 2,5 → 3,75 mg, 1 semana em cada; 5 e 7,5 mg por 4 semanas cada; depois 10 mg (CIMA).
-- Vigiar FC, PA e piora da IC na titulação (CIMA).
+- Só no paciente estável (bula BR).
+- 1,25 → 2,5 → 3,75 mg, 1 semana em cada; 5 e 7,5 mg por 4 semanas cada; 10 mg da 12ª semana em diante (bula BR).
+- Vigiar FC, PA e piora da IC (bula BR).
 
 ### Suspensão
 
-- Reduzir em cerca de 1 semana (bula).
+- Não interromper de repente, sobretudo na isquemia; reduzir aos poucos (bula BR), em cerca de 1 semana (bula EUA).
 
 ### Apresentações
 
-- As brasileiras não foram conferidas. Não está na RENAME 2024 (RENAME).
+- Comprimidos de 2,5, 5 e 10 mg; 1,25 e 3,75 mg partindo o de 2,5 mg, usado em até 24 h (bula BR). Não está na RENAME 2024 (RENAME).
 
 ## Ajustes
 
 ### Renal
 
-- ClCr < 40: começar com 2,5 mg e titular com cautela; não dialisa de modo relevante (bula).
-- ClCr < 20: máx. 10 mg/dia (CIMA).
+- HAS e angina, ClCr < 20: **máx. 10 mg/dia**; leve a moderada sem ajuste (bula BR).
+- ClCr < 40: começar com 2,5 mg (bula EUA).
 
 ### Hepático
 
-- Cirrose ou hepatite: começar com 2,5 mg (bula).
+- HAS e angina, disfunção grave: **máx. 10 mg/dia** (bula BR).
+- Cirrose ou hepatite: começar com 2,5 mg (bula EUA).
 
 ### Idoso
 
-- Sem ajuste, salvo disfunção renal ou hepática (bula).
+- Sem ajuste, salvo disfunção renal ou hepática (bula EUA).
+
+### Gestação
+
+- Categoria C (bula BR).
 
 ### Lactação
 
-- Não se sabe se passa para o leite; cautela (bula).
+- **Contraindicado** (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- Choque cardiogênico, IC descompensada, BAV de 2º ou 3º grau, bradicardia sinusal importante (bula).
-- Asma grave, doença arterial periférica grave, feocromocitoma não tratado (CIMA).
+- IC aguda ou descompensada com inotrópico EV, choque cardiogênico, BAV de 2º/3º grau sem marca-passo, doença do nó sinusal, bloqueio sinoatrial (bula BR).
+- Bradicardia ou hipotensão sintomáticas, asma grave, doença arterial periférica grave ou Raynaud, feocromocitoma não tratado, acidose metabólica, hipersensibilidade (bula BR).
 
 ### Alertas graves
 
-- Pode precipitar insuficiência cardíaca (bula).
+- Pode precipitar insuficiência cardíaca (bula EUA).
 
 ### Interações
 
-- Não somar outro betabloqueador (bula).
-- Verapamil, diltiazem, disopiramida e digital: bradicardia e bloqueio (bula).
-- Clonidina: retirar o bisoprolol dias antes (bula). Rifampicina encurta a meia-vida (bula).
+- Não somar outro betabloqueador (bula EUA).
+- Verapamil, diltiazem, disopiramida e digital: bradicardia e bloqueio (bula EUA).
+- Clonidina: retirar o bisoprolol dias antes (bula EUA). Rifampicina encurta a meia-vida (bula EUA).
 
 ### Superdose e reversão
 
-- Atropina EV (isoproterenol ou marca-passo se preciso); fluidos, vasopressor, glucagon; broncodilatador; glicose (bula).
+- Atropina EV (isoproterenol ou marca-passo se preciso); fluidos, vasopressor, glucagon; broncodilatador; glicose (bula EUA).
 
 ## Sobre
 
 ### Farmacocinética
 
-- Biodisponibilidade ~80%; pico em 2–4 h; meia-vida 9–12 h (bula).
+- Biodisponibilidade ~80%; pico em 2–4 h; meia-vida 9–12 h (bula EUA).
 
-**Fontes:** fda-bisoprolol, cima-bisoprolol, rename-2024
+**Fontes:** br-bisoprolol, fda-bisoprolol, cima-bisoprolol, rename-2024

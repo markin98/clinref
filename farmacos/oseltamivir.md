@@ -28,9 +28,11 @@ atualizado: 2026-12-30
 
 ### Tratamento — menor de 1 ano
 
-> [!dose] {peso:3:mg:0} VO 12/12 h por 5 dias, a partir de 2 semanas (bula)
+> [!dose] 0–8 meses: {peso:3:mg:0} · 9–11 meses: {peso:3.5:mg:0} VO 12/12 h por 5 dias (MS)
 
-- O guia do Ministério da Saúde usa outra dose de 9 a 11 meses: ver [Influenza](#tema-influenza-srag).
+- **A bula brasileira não libera abaixo de 1 ano:** segurança e eficácia não estabelecidas (bula BR).
+- A bula americana usa 3 mg/kg até antes de 1 ano, a partir de 2 semanas (bula EUA); o Ministério da Saúde sobe para 3,5 mg/kg dos 9 aos 11 meses (MS).
+- Recém-nascido e prematuro: ver o guia do MS; conduta [Influenza](#tema-influenza-srag).
 
 ### Quimioprofilaxia
 
@@ -41,7 +43,7 @@ atualizado: 2026-12-30
 
 ### Apresentações e preparo
 
-- Cápsulas de 30, 45 e 75 mg; pó para suspensão de 6 mg/mL (bula americana).
+- Brasil: cápsulas de 30, 45 e 75 mg (bula BR). Pó para suspensão de 6 mg/mL só nos EUA (bula EUA).
 - Pode tomar com ou sem comida; com comida tolera melhor (bula).
 - Sem a suspensão, abrir a cápsula e misturar em líquido adoçado (bula).
 
@@ -49,12 +51,15 @@ atualizado: 2026-12-30
 
 ### Renal
 
-| ClCr (mL/min), adulto | Tratamento (bula) | Profilaxia (bula) |
+| ClCr (mL/min), adulto | Tratamento (bula BR) | Profilaxia (bula BR) |
 |---|---|---|
 | > 30 a 60 | 30 mg 12/12 h | 30 mg 1×/dia |
 | > 10 a 30 | 30 mg 1×/dia | 30 mg em dias alternados |
-| Hemodiálise | 30 mg já e após cada sessão (até 5 dias) | 30 mg já e a cada duas sessões |
-| CAPD | 30 mg, dose única | 30 mg já e 1×/semana |
+| Hemodiálise | 30 mg antes (sintomas há menos de 48 h) e após cada sessão | 30 mg antes e após sessões alternadas |
+| Diálise peritoneal | 30 mg antes e a cada 5 dias | 30 mg antes e a cada 7 dias |
+
+- ClCr < 10 sem diálise: não há dose recomendada (bula BR).
+- A bula americana é diferente na diálise peritoneal: dose única no tratamento e semanal na profilaxia (bula EUA).
 
 ### Gestação
 
@@ -89,4 +94,4 @@ atualizado: 2026-12-30
 
 - Convertido no fígado; ao menos 75% chega à circulação na forma ativa (bula).
 
-**Fontes:** fda-oseltamivir
+**Fontes:** anvisa-tamiflu, fda-oseltamivir, ms-influenza-2023

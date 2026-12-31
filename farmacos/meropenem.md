@@ -4,7 +4,7 @@ classe_app: AB
 subclasse: Carbapenêmico
 marcas:
 uso: Infecções graves ou por germes resistentes (intra-abdominal, pneumonia hospitalar, meningite, neutropenia febril).
-alertas: **Derruba o nível de ácido valproico** e pode provocar crise convulsiva (bula). **Anafilaxia**; contraindicado após reação anafilática a betalactâmico (bula).
+alertas: **Derruba o nível de ácido valproico** e pode provocar crise convulsiva (bula EUA). **Anafilaxia**; contraindicado após reação anafilática a betalactâmico (bula EUA).
 status: rascunho
 atualizado: 2026-12-30
 ---
@@ -13,40 +13,45 @@ atualizado: 2026-12-30
 
 ### Infecções graves — adulto (pneumonia, ITU, intra-abdominal, pele)
 
-> [!dose] 500 mg a 1 g EV de 8/8 h (CIMA)
+> [!dose] 500 mg a 1 g EV de 8/8 h · faixa 1,5–6 g/dia (bula BR)
 
-- **Intra-abdominal:** 1 g (bula). **Pele:** 500 mg; 1 g se *Pseudomonas* (bula).
+- **Intra-abdominal:** 1 g (bula EUA). **Pele:** 500 mg; 1 g se *Pseudomonas* (bula EUA).
+- **Pseudomonas:** pelo menos 1 g de 8/8 h (bula BR).
 - **Germe menos sensível** (*Pseudomonas*, *Acinetobacter*) **ou infecção muito grave:** até 2 g de 8/8 h (CIMA).
 - Uso no hospital: conduta [Antimicrobianos EV](#tema-antimicrobianos-ev).
 
 ### Meningite — adulto
 
-> [!dose] 2 g EV de 8/8 h (CIMA)
+> [!dose] 2 g EV de 8/8 h (bula BR)
 
 ### Neutropenia febril — adulto
 
-> [!dose] 1 g EV de 8/8 h (CIMA)
+> [!dose] 1 g EV de 8/8 h (bula BR)
 
 - Conduta: [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral).
 
 ### Criança (≥ 3 meses, até 50 kg)
 
-> [!dose] Meningite: {peso:40:mg:0:2000} de 8/8 h (bula)
+> [!dose] Meningite: {peso:40:mg:0:2000} de 8/8 h (bula BR)
 
-- **Intra-abdominal:** 20 mg/kg (máx. 1 g); **pele:** 10 mg/kg (máx. 500 mg), 20 mg/kg se *Pseudomonas*; de 8/8 h (bula).
-- **Pneumonia grave e ITU:** 10–20 mg/kg; **neutropenia febril:** 20 mg/kg; de 8/8 h (CIMA).
-- Acima de 50 kg, dose de adulto (CIMA).
+- **Intra-abdominal:** 20 mg/kg (máx. 1 g); **pele:** 10 mg/kg (máx. 500 mg), 20 mg/kg se *Pseudomonas*; de 8/8 h (bula EUA).
+- Faixa geral: 10–40 mg/kg de 8/8 h; *Pseudomonas*, pelo menos 20 mg/kg (bula BR).
+- **Neutropenia febril:** 20 mg/kg de 8/8 h (bula BR). **Pneumonia grave e ITU:** 10–20 mg/kg (CIMA).
+- Acima de 50 kg, dose de adulto (bula BR).
 
 ### Apresentações e preparo
 
-- Infundir em 15–30 min (bula).
-- Até 1 g (criança: até 20 mg/kg) pode ir em bólus de 3–5 min; há poucos dados para 2 g ou 40 mg/kg em bólus (CIMA).
+- Frascos de 500 mg e 1 g (bula BR).
+- **EV direta:** 10 mL de água (500 mg) ou 20 mL (1 g), em cerca de 5 min (bula BR).
+- **Infusão:** diluir em 100 mL de SF ou SG 5% e correr em 15–30 min (bula BR).
+- Poucos dados para 2 g ou 40 mg/kg em bolus (bula BR).
+- Diluído: 4 h em SF à temperatura ambiente; em glicose, usar na hora (bula BR).
 
 ## Ajustes
 
 ### Renal
 
-Adulto, sobre a dose da indicação (bula e CIMA):
+Adulto, sobre a dose da indicação (bula BR):
 
 | ClCr (mL/min) | Dose |
 |---|---|
@@ -55,47 +60,48 @@ Adulto, sobre a dose da indicação (bula e CIMA):
 | 10–25 | metade de 12/12 h |
 | < 10 | metade de 24/24 h |
 
-- Removido na hemodiálise: dar a dose depois da sessão (CIMA).
-- Sem recomendação para diálise peritoneal; sem experiência em criança com insuficiência renal (CIMA).
+- Removido na hemodiálise: dar a dose depois da sessão (bula BR).
+- Sem experiência em diálise peritoneal nem em criança com insuficiência renal (bula BR).
 
 ### Hepático
 
-- Sem ajuste (CIMA).
+- Sem ajuste (bula BR).
 
 ### Idoso
 
-- Sem ajuste se ClCr > 50 (CIMA).
+- Sem ajuste se ClCr > 50 (bula BR).
 
 ### Gestação
 
-- Dados humanos insuficientes; animais sem malformação (bula).
+- Dados humanos insuficientes; animais sem malformação (bula EUA).
 
 ### Lactação
 
-- Passa para o leite (bula).
+- Passa para o leite (bula EUA).
 
 ## Segurança
 
 ### Contraindicações
 
-- Alergia ao produto ou a outro carbapenêmico, ou reação anafilática prévia a betalactâmico (bula).
+- Alergia ao produto (bula BR).
+- A americana inclui outro carbapenêmico e anafilaxia prévia a betalactâmico (bula EUA).
 
 ### Alertas graves
 
-- **Anafilaxia**, às vezes fatal (bula).
-- **Stevens-Johnson, necrólise epidérmica, DRESS e pustulose:** suspender na hora (bula).
-- **Convulsão**, sobretudo com doença do SNC, meningite ou função renal ruim (bula).
-- Rabdomiólise; plaquetopenia na disfunção renal; diarreia por *C. difficile* (bula).
+- **Anafilaxia**, às vezes fatal (bula EUA).
+- **Stevens-Johnson, necrólise epidérmica, DRESS e pustulose:** suspender na hora (bula EUA).
+- **Convulsão**, sobretudo com doença do SNC, meningite ou função renal ruim (bula EUA).
+- Rabdomiólise; plaquetopenia na disfunção renal; diarreia por *C. difficile* (bula EUA).
 
 ### Interações
 
-- **Ácido valproico/divalproato:** associação em geral não recomendada; preferir antibiótico não carbapenêmico em quem está controlado. Se inevitável, considerar anticonvulsivante adicional (bula).
-- **Probenecida:** aumenta a concentração; não associar (bula).
+- **Ácido valproico/divalproato:** associação em geral não recomendada; preferir antibiótico não carbapenêmico em quem está controlado. Se inevitável, considerar anticonvulsivante adicional (bula EUA).
+- **Probenecida:** aumenta a concentração; não associar (bula EUA).
 
 ## Sobre
 
 ### Farmacocinética
 
-- Meia-vida de cerca de 1 h; cerca de 70% saem inalterados na urina em 12 h (bula).
+- Meia-vida de cerca de 1 h; cerca de 70% saem inalterados na urina em 12 h (bula EUA).
 
-**Fontes:** fda-meropenem-fresenius, cima-meropenem
+**Fontes:** br-meropenem-abl, fda-meropenem-fresenius, cima-meropenem

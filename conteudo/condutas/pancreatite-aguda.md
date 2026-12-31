@@ -2,37 +2,72 @@
 titulo: Pancreatite aguda
 area: gi
 ordem: 7
-tags: pancreatite lipase hidratação biliar
-fontes: Guia de Plantão ClinRef (seção migrada)
-status: migrado
-atualizado: 2026-12-07
+tags: pancreatite lipase amilase hidratação Ringer biliar necrose CPRE triglicerídeos Atlanta
+fontes: acg-pancreatite-2024, waterfall-2022, wses-pancreatite-2019
+status: revisado
+atualizado: 2026-12-30
 ---
 
 Use na avaliação e no cuidado inicial de pancreatite aguda.
 
 ## Conduta
 
-**Diagnóstico: 2 de 3** — dor abdominal típica (epigástrica, em faixa, irradiada ao dorso) · lipase ou amilase **≥3× o limite superior** · imagem compatível. Com os dois primeiros, **a tomografia não é necessária na admissão** — e feita cedo demais subestima a necrose.
+### 1. Diagnosticar e achar a causa
 
-| Eixo | Conduta |
+> [!resumo] 2 de 3 · lipase · ultrassom · triglicerídeos
+
+- **2 de 3:** dor típica · lipase ou amilase **> 3× o limite superior** (preferir lipase) · imagem compatível.
+- **TC não é rotina na admissão:** guardar para dúvida diagnóstica ou falta de melhora em 48–72 h.
+- **Ultrassom de abdome em todos** (cálculo é a causa mais comum); história de álcool; sem cálculo nem álcool, triglicerídeos (causa se > 1.000 mg/dL) e cálcio.
+- Não repetir lipase: não indica gravidade.
+
+### 2. Hidratar
+
+> [!resumo] Ringer lactato moderado · reavaliar · sem agressividade
+
+| Situação | O que fazer |
 |---|---|
-| **Hidratação** — o que muda desfecho | Ringer lactato, **1,5mL/kg/h** após bolus inicial de 10mL/kg se hipovolêmico. Reavaliar em 6, 12, 24 e 48h por diurese, FC, PA, ureia e hematócrito. **A hidratação agressiva de rotina foi abandonada** — excesso causa sobrecarga e piora respiratória |
-| Causa | Ultrassom de abdome **em todos** (biliar é a causa mais comum), triglicerídeos e cálcio, história de álcool e de drogas |
-| Dor | Analgesia plena, inclusive opioide — **não há razão para poupar morfina** por medo do esfíncter de Oddi |
-| Dieta | **Reintroduzir precocemente**, em 24–48h, assim que houver tolerância — jejum prolongado piora o desfecho. Via oral leve; se não tolerar, enteral por sonda, não parenteral |
-| **Antibiótico** | **Não fazer profilaxia**, nem na necrosante. Só se infecção documentada ou fortemente suspeita (necrose com gás, piora após 7–10 dias, sepse) — aí carbapenêmico |
-| CPRE | Urgente (<24h) apenas na **colangite associada**. Sem colangite, não é urgência. Colecistectomia na mesma internação na biliar leve |
+| Todos | **Ringer lactato {peso:1.5:mL/h:0}** |
+| Hipovolemia | Antes, bólus de {peso:10:mL:0} |
+| Reavaliar em 12, 24, 48 e 72 h | Diurese, sinais vitais, ureia e hematócrito; reduzir se houver sobrecarga |
 
-## Gravidade e destino
+- A hidratação agressiva (20 mL/kg + 3 mL/kg/h) deu **mais sobrecarga sem benefício**.
 
-| Gravidade | Como reconhecer |
+### 3. Dor e dieta
+
+> [!resumo] analgesia plena · comer cedo · enteral, não parenteral
+
+- Analgesia plena, opioide se preciso; não há restrição demonstrada a nenhum analgésico. Evitar AINE na lesão renal.
+- **Leve:** dieta sólida com pouca gordura em 24–48 h, se tolerar.
+- Moderada ou grave sem conseguir comer: **enteral** (gástrica ou jejunal); evitar parenteral.
+
+### 4. Antibiótico, CPRE e cirurgia
+
+> [!resumo] sem profilaxia · CPRE na colangite · colecistectomia
+
+| Situação | O que fazer |
 |---|---|
-| Leve | Sem falência orgânica nem complicação local — a maioria; alta em poucos dias |
-| Moderadamente grave | Falência orgânica transitória (<48h) ou complicação local |
-| **Grave** | **Falência orgânica persistente >48h** — respiratória, renal ou cardiovascular. Terapia intensiva |
-| Sinais de alarme precoces | BISAP ≥3, ureia em ascensão, hematócrito subindo (hemoconcentração), PCR >150 em 48h, idade >60, obesidade, derrame pleural |
+| Qualquer gravidade, sem infecção | **Sem antibiótico profilático**, mesmo com necrose |
+| Necrose infectada | Antibiótico que penetra: carbapenêmico, ou quinolona ou cefalosporina + metronidazol; adiar intervenção para cerca de 4 semanas se estável |
+| Biliar **com colangite** | **CPRE em até 24 h** |
+| Biliar sem colangite | Sem CPRE de urgência |
+| Biliar leve | **Colecistectomia na mesma internação** |
+| Coleções peripancreáticas | Adiar a colecistectomia até resolver ou estabilizar |
 
-> [!aviso] O marcador mais útil nas primeiras 48h é a **ureia em ascensão** — sinaliza reposição insuficiente e prediz mortalidade melhor que os escores clássicos. **O valor da lipase não indica gravidade**: não repetir para acompanhar.
+### 5. Gravidade e destino
+
+> [!resumo] falência orgânica persistente · UTI
+
+| Gravidade (Atlanta revisada) | Como reconhecer |
+|---|---|
+| Leve | Sem falência orgânica nem complicação local |
+| Moderadamente grave | Falência orgânica transitória (< 48 h) ou complicação local |
+| **Grave** | **Falência orgânica persistente (> 48 h)**: terapia intensiva |
+
+- **Alerta:** ureia ≥ 43 mg/dL (BUN ≥ 20) ou subindo, hematócrito ≥ 44% ou subindo, PCR ≥ 150, creatinina ≥ 2, SIRS, obesidade, comorbidade.
 
 ## Em outras condutas
-[Abdome agudo cirúrgico](#tema-abdome-agudo-cirurgico) | [Antimicrobianos EV](#tema-antimicrobianos-ev)
+
+[→ Abdome agudo cirúrgico](#tema-abdome-agudo-cirurgico)
+
+[→ Antimicrobianos EV](#tema-antimicrobianos-ev)

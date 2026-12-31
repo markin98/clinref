@@ -13,52 +13,73 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 15 mg 1×/dia · subir a 25 mg se preciso (bula)
+> [!dose] 12,5–25 mg 1×/dia · máx. 50 mg/dia (bula BR)
 
-- De manhã, com alimento (bula).
-- Se ainda faltar controle: 30–50 mg (bula do genérico); a bula do Thalitone diz que acima de 25 mg não se espera mais efeito (bula).
-- O comprimido de 15 mg (Thalitone) não é intercambiável com outras formulações (bula).
+- De manhã, com alimento; efeito total em 3–4 semanas (bula BR).
+- 25 mg já dá a queda máxima na maioria; sem controle, associar (bula BR).
+
+### Insuficiência cardíaca (classe II–III estável)
+
+> [!dose] 25–50 mg/dia · casos graves até 100–200 mg/dia (bula BR)
+
+- Manter a menor dose eficaz, diária ou em dias alternados (bula BR).
 
 ### Edema
 
-> [!dose] 30–100 mg/dia, ou 100 mg em dias alternados · máx. 200 mg/dia (bula)
+> [!dose] Menor dose eficaz · máx. 50 mg/dia (bula BR)
+
+- Por períodos limitados (bula BR). A americana vai a 200 mg/dia (bula EUA).
+
+### Pediatria
+
+> [!dose] Acima de 40 kg: 12,5 mg/dia · máx. 50 mg/dia (bula BR)
 
 ### Apresentações
 
-- As brasileiras não foram conferidas. Não está na RENAME 2024 (RENAME).
+- Comprimido de 50 mg (bula BR, Vitamedic). Não está na RENAME 2024 (RENAME).
 
 ## Ajustes
 
 ### Renal
 
-- Anúria contraindica (bula).
+- **ClCr < 30 ou anúria contraindica**; leve a moderada sem ajuste (bula BR).
+
+### Hepático
+
+- Insuficiência grave contraindica; leve a moderada sem ajuste (bula BR).
 
 ### Gestação
 
-- Cruza a placenta; risco de icterícia e plaquetopenia no feto ou recém-nascido; pesar benefício (bula).
+- Categoria B; atravessa a placenta; hipertensão na gravidez é contraindicação; quem planeja engravidar não deve tomar (bula BR).
+- Risco de icterícia e plaquetopenia no feto ou recém-nascido (bula EUA).
+
+### Lactação
+
+- Passa para o leite e pode suprimi-lo; evitar (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- **Anúria**; alergia à clortalidona ou a derivados de sulfonamida (bula).
+- Anúria, insuficiência renal (ClCr < 30) ou hepática grave; hipersensibilidade a sulfonamidas (bula BR).
+- Hipocalemia refratária, hiponatremia, hipercalcemia, hiperuricemia sintomática, hipertensão na gravidez (bula BR).
 
 ### Efeitos adversos
 
-- Hipocalemia, hiperuricemia, hiperglicemia, hipotensão postural, fotossensibilidade, pancreatite (bula).
+- Hipocalemia, hiperuricemia, hiperglicemia, hipotensão postural, fotossensibilidade, pancreatite (bula EUA).
 
 ### Interações
 
-- Soma-se a outros anti-hipertensivos; diabético pode precisar ajustar a dose (bula).
+- Soma-se a outros anti-hipertensivos; diabético pode precisar ajustar a dose (bula EUA).
 
 ### Superdose e reversão
 
-- Náusea, fraqueza, tontura e distúrbio eletrolítico; sem antídoto, suporte (bula).
+- Náusea, fraqueza, tontura e distúrbio eletrolítico; sem antídoto, suporte (bula EUA).
 
 ## Sobre
 
 ### Farmacocinética
 
-- Diurese em ~2,6 h, dura até 72 h; meia-vida ~40 h; eliminação renal (bula).
+- Diurese em ~2,6 h, dura até 72 h; meia-vida ~40 h; eliminação renal (bula EUA).
 
-**Fontes:** fda-clortalidona, fda-clortalidona-generico, rename-2024
+**Fontes:** br-clortalidona, fda-clortalidona, fda-clortalidona-generico, rename-2024

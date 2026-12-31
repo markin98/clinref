@@ -15,7 +15,8 @@ atualizado: 2026-12-30
 
 > [!dose] 180 mg VO de ataque, depois 90 mg de 12/12 h (bula)
 
-- Com AAS 75–150 mg/dia, por pelo menos 12 meses (bula).
+- Com AAS 75–150 mg/dia, por pelo menos 12 meses (bula BR).
+- **Manter o AAS em até 100 mg/dia:** a diretriz usa 75–100 (SBC) e a bula americana avisa que acima disso o ticagrelor perde efeito (bula EUA).
 - Depois de ICP com alto risco de sangramento: considerar suspender o AAS após 3 meses (bula).
 - Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 
@@ -113,4 +114,4 @@ atualizado: 2026-12-30
 
 - Artag (Libbs, similar) (bula). Brilinta é o medicamento de referência (bula FDA).
 
-**Fontes:** bula-artag, fda-ticagrelor
+**Fontes:** sbc-scassst-2021, bula-artag, fda-ticagrelor

@@ -41,6 +41,7 @@ atualizado: 2026-12-30
 
 > [!dose] Ataque 300–500 mcg EV · depois 50–100 mcg/dia EV (bula FDA)
 
+- A diretriz americana usa ataque menor, **200–400 mcg**, e é o que está na conduta (ATA 2014).
 - Dose menor no idoso e no cardiopata (bula FDA).
 - **Corticoide antes** se houver suspeita de insuficiência adrenal (bula FDA).
 - Não usar via oral no coma: absorção imprevisível (bula FDA).
@@ -114,4 +115,4 @@ atualizado: 2026-12-30
 
 - Absorção oral de 40–80%, melhor em jejum; meia-vida de 6–7 dias; efeito pleno em 4–6 semanas (bula FDA).
 
-**Fontes:** bula-levoid, fda-levotiroxina, fda-levotiroxina-inj
+**Fontes:** ata-hipotireoidismo, bula-levoid, fda-levotiroxina, fda-levotiroxina-inj

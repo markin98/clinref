@@ -15,6 +15,7 @@ atualizado: 2026-12-30
 
 > [!dose] 50 g VO, dose única (bula AEMPS)
 
+- O Ministério da Saúde, na intoxicação por agrotóxico: 0,1–1 g/kg, **máximo 50 g**, até 60 min da ingestão (MS).
 - O quanto antes: melhor na 1ª hora; pode estar indicado até 4–6 h (bula AEMPS).
 - Conduta, janela e quem não se beneficia: [Toxíndromes e antídotos](#tema-toxindromes-antidotos).
 
@@ -76,4 +77,4 @@ atualizado: 2026-12-30
 
 - Não é absorvido nem metabolizado; sai nas fezes (bula AEMPS).
 
-**Fontes:** cima-carvao-ativado, carvao-urgencia-2026, carvao-pediatria-2026
+**Fontes:** ms-agrotoxicos-intox, cima-carvao-ativado, carvao-urgencia-2026, carvao-pediatria-2026

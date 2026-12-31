@@ -21,6 +21,14 @@ atualizado: 2026-12-30
 - NICE: IM por toda a vida quando a causa não se reverte, como anemia perniciosa, gastrectomia total ou ressecção completa do íleo terminal (NICE).
 - Conduta: [Vitaminas e suplementação](#tema-vitaminas-suplementacao).
 
+### Hidroxocobalamina — bula brasileira
+
+> [!dose] 1 mg IM: com sintoma neurológico em dias alternados; sem, 3×/semana por 2 semanas (bula BR)
+
+- Com sintoma neurológico: até parar de melhorar; depois 1 mg a cada 2 meses (bula BR, Bedoze).
+- Sem sintoma neurológico: depois, 1 mg a cada 3 meses (bula BR, Bedoze).
+- Ampola de 5 mg/mL: 1 mg = 0,2 mL (bula BR).
+
 ### Reposição oral
 
 > [!dose] Pelo menos 1 mg/dia VO, se má absorção (NICE)
@@ -96,4 +104,4 @@ atualizado: 2026-12-30
 
 - IM: pico em 1 h; estoque principal no fígado; excreção biliar com ciclo êntero-hepático e urinária (bula AEMPS).
 
-**Fontes:** cima-cianocobalamina, fda-cianocobalamina, nice-b12, bula-dodibe
+**Fontes:** anvisa-bedoze, cima-cianocobalamina, fda-cianocobalamina, nice-b12, bula-dodibe

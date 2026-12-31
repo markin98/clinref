@@ -5,7 +5,7 @@ classe_app: SX
 subclasse: Analgésico e antitérmico não opioide (pirazolona)
 marcas: Novalgina
 uso: Dor e febre; enxaqueca, cólica nefrética e dor da doença falciforme como adjuvante.
-alertas: **Agranulocitose** a qualquer dose e momento: febre, dor de garganta ou ferida em mucosa pedem suspensão e hemograma na hora (EMA 2024). **Hipotensão e choque com EV rápida:** injetar muito devagar (CIMA).
+alertas: **Agranulocitose** a qualquer dose e momento: febre, dor de garganta ou ferida em mucosa pedem suspensão e hemograma na hora (EMA 2024). **Hipotensão e choque com EV rápida:** máx. 1 mL (500 mg)/min (bula BR).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -14,11 +14,10 @@ atualizado: 2026-12-30
 
 ### Dor ou febre — adulto e ≥ 15 anos, EV ou IM
 
-> [!dose] 0,5–1 g a cada 6–8 h · máx. 5 g/dia (EMA 2018)
+> [!dose] 1 g EV lento ou IM, até 4×/dia · máx. 5 g/dia (bula BR)
 
-- Para > 53 kg; usar a menor dose que controle (EMA 2018).
-- Se preciso, dose única de até 2,5 g; acima de 1 g parenteral, cautela redobrada com a pressão (EMA 2018; CIMA).
-- **EV muito lenta.** Efeito em ~30 min (CIMA).
+- Faixa de dose única: 2 a 5 mL (1–2,5 g); **acima de 1 g, pesar o risco de hipotensão** (bula BR). A europeia usa 0,5–1 g a cada 6–8 h nos > 53 kg (EMA 2018).
+- **EV muito lenta: até 1 mL (500 mg)/min**, com o paciente deitado. Efeito em 30–60 min, dura ~4 h (bula BR).
 - Parenteral só na dor intensa sem via enteral adequada; na febre, quando outras medidas e antitérmicos de 1ª escolha falham (CIMA).
 - Enxaqueca: ver [Cefaleia](#tema-cefaleia).
 
@@ -31,7 +30,7 @@ atualizado: 2026-12-30
 
 ### Máximo diário
 
-- **Parenteral:** 4 g/dia; até 5 g/dia se necessário (EMA 2018).
+- **Parenteral:** 10 mL = 5 g/dia (bula BR); a europeia prefere 4 g (EMA 2018).
 - **VO:** 4 g/dia (EMA 2018).
 - Uso de curto prazo (CIMA).
 
@@ -40,25 +39,26 @@ atualizado: 2026-12-30
 > [!dose] {peso:8-16:mg:0:1000} por dose, até 4×/dia (EMA 2018)
 
 - Até 14 anos: 8–16 mg/kg por dose, a cada 6–8 h; na febre, 10 mg/kg costuma bastar (EMA 2018).
-- **Contraindicada < 3 meses ou < 5 kg.** **< 1 ano: nunca EV**, só IM (EMA 2018).
+- Injetável por peso, até 4×/dia (bula BR): 5–8 kg 0,1–0,2 mL (só IM) · 9–15 kg 0,2–0,5 mL · 16–23 kg 0,3–0,8 mL · 24–30 kg 0,4–1 mL · 31–45 kg 0,5–1,5 mL · 46–53 kg 0,8–1,8 mL.
+- **Contraindicada < 3 meses ou < 5 kg.** **De 3 a 11 meses ou < 9 kg: nunca EV**, só IM (bula BR).
 - Gotas de 500 mg/mL: 1 gota = 25 mg (EMA 2018; CIMA).
 
 ### Apresentações e preparo
 
-- Ampola de 2 mL = 1 g (500 mg/mL) · comprimido de 500 mg · gotas 500 mg/mL, 1 mL = 20 gotas (RENAME).
-- Pode diluir em SG 5%, SF 0,9% ou Ringer lactato; usar logo após diluir (CIMA).
-- Não misturar com outro fármaco na mesma seringa (CIMA).
+- Ampola de 2 ou 5 mL a 500 mg/mL (bula BR) · comprimido de 500 mg · gotas 500 mg/mL, 1 mL = 20 gotas (RENAME).
+- Pode diluir em SG 5%, SF 0,9% ou Ringer lactato; usar logo após diluir (bula BR).
+- Não misturar com outro injetável (bula BR).
 - IM profunda. **Nunca intra-arterial** (necrose) (CIMA).
 
 ## Ajustes
 
 ### Renal
 
-- ClCr reduzido: diminuir a dose; evitar doses altas repetidas. No curso curto, a redução não é obrigatória (CIMA).
+- Evitar doses altas; no curso curto, não precisa reduzir (bula BR).
 
 ### Hepático
 
-- Evitar doses altas repetidas; no curso curto, a redução não é obrigatória (CIMA).
+- Evitar doses altas; no curso curto, não precisa reduzir (bula BR).
 
 ### Idoso
 
@@ -66,23 +66,23 @@ atualizado: 2026-12-30
 
 ### Gestação
 
-- **3º trimestre: contraindicada** (rim fetal e fechamento do ducto arterioso) (CIMA).
-- 1º e 2º trimestres: em geral não recomendada; dose única aceitável se não houver alternativa (CIMA).
+- Categoria D. **A bula brasileira contraindica na gravidez**; na prática do texto: não usar no 1º trimestre, no 2º só após avaliar risco, não usar no 3º (bula BR).
+- No 3º trimestre há risco para o rim fetal e de fechamento do ducto arterioso (CIMA).
 
 ### Lactação
 
-- Evitar uso repetido. Após dose única, desprezar o leite por 48 h (CIMA).
+- **Contraindicada:** evitar amamentar durante o uso e por 48 h depois (bula BR).
 
 ## Segurança
 
 ### Contraindicações
 
-- Agranulocitose prévia por dipirona ou outra pirazolona/pirazolidina; doença da medula óssea ou da hematopoese, inclusive por citostático (EMA 2024; CIMA).
+- Alergia ou agranulocitose prévia por dipirona ou outra pirazolona/pirazolidina; doença da medula óssea ou da hematopoese, inclusive por citostático (bula BR).
 - Reação cutânea grave, hematológica ou de hipersensibilidade prévia a pirazolona (CIMA).
-- **Asma ou urticária/angioedema por analgésicos** (AAS, AINE, paracetamol) (CIMA).
-- **Deficiência de G6PD** (hemólise) e porfiria aguda intermitente (CIMA).
-- **Hipotensão ou instabilidade circulatória** (CIMA).
-- 3º trimestre da gestação (CIMA). < 3 meses ou < 5 kg; EV < 1 ano (EMA 2018).
+- **Broncoespasmo ou urticária/angioedema por analgésicos** (AAS, AINE, paracetamol) (bula BR).
+- **Deficiência de G6PD** (hemólise) e porfiria aguda intermitente (bula BR).
+- **Via parenteral: hipotensão ou instabilidade hemodinâmica** (bula BR).
+- Gestação e lactação; < 3 meses ou < 5 kg; EV < 11 meses (bula BR).
 
 ### Alertas graves
 
@@ -124,4 +124,4 @@ atualizado: 2026-12-30
 
 - Novalgina; genéricos.
 
-**Fontes:** ema-dipirona-2018, ema-dipirona-2024, cima-metamizol, rename-2024
+**Fontes:** hypofarma-dipirona, farmace-dipifarma, ema-dipirona-2018, ema-dipirona-2024, cima-metamizol, rename-2024

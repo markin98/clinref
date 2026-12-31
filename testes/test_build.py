@@ -47,8 +47,11 @@ class Build(unittest.TestCase):
                 self.assertIn(msg, saida)
 
     def test_dose_por_peso_em_ficha_antiga_para_o_build(self):
-        ficha = self.tmp / 'farmacos/deslanosideo.md'  # formato antigo, sem abas
-        ficha.write_text(ficha.read_text(encoding='utf-8') + '\nDose: {peso:1:mg}\n', encoding='utf-8')
+        ficha = self.tmp / 'farmacos/deslanosideo.md'
+        texto = ficha.read_text(encoding='utf-8')
+        cabecalho = texto[:texto.index('\n---', 3) + 4]
+        # formato antigo: só cabeçalho e fontes, sem abas
+        ficha.write_text(cabecalho + '\n\n**Fontes:** incor-deslanosideo-2021\n\nDose: {peso:1:mg}\n', encoding='utf-8')
         codigo, saida = self.build()
         self.assertEqual(codigo, 1, saida)
         self.assertIn('só funciona nas abas da ficha completa', saida)

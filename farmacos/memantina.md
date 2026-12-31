@@ -82,7 +82,7 @@ atualizado: 2026-12-30
 
 ### Superdose e reversão
 
-- Confusão, sonolência, agitação, alucinação, alteração da marcha, vômito, diarreia, até coma (bula).
+- Cansaço, fraqueza, confusão, sonolência, agitação, alucinação, alteração da marcha, vômito e diarreia; há relato de coma (bula).
 - Sem antídoto: suporte; a acidificação da urina aumenta a eliminação (bula).
 
 ## Sobre
@@ -99,4 +99,4 @@ atualizado: 2026-12-30
 
 - Vie (Aché).
 
-**Fontes:** bula-vie, cima-memantina, rename-2024, anvisa-rdc-985-2025
+**Fontes:** bula-vie, rename-2024, anvisa-rdc-985-2025
