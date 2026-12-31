@@ -6,7 +6,7 @@ marcas:
 uso: Infecções por anaeróbios, estreptococo e estafilococo sensível; opção na alergia a penicilina.
 alertas: **Colite por *C. difficile***, que pode ser fatal: diarreia durante ou depois do uso pede investigar (bula EUA). **Não trata meningite**: quase não chega ao liquor (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -48,6 +48,11 @@ atualizado: 2026-12-30
 ### Outras indicações
 
 - Esquemas nas condutas [IST](#tema-ist) (DIP), [Faringoamigdalite](#tema-faringoamigdalite) e [HIV](#tema-hiv).
+
+### Acne inflamatória — tópica
+
+- Para acne leve a moderada localizada, **sempre com peróxido de benzoíla** (ou retinoide); sozinha, gera resistência (sbp-acne-2025).
+- Conduta: [Acne](#tema-acne).
 
 ### Apresentações e preparo
 
@@ -111,4 +116,4 @@ atualizado: 2026-12-30
 
 - Bacteriostática; meia-vida de ~3 h no adulto; metabolizada no fígado (CYP3A4) (bula EUA).
 
-**Fontes:** br-clindamicina-blau, fda-clindamicina-ev, fda-clindamicina-vo
+**Fontes:** br-clindamicina-blau, fda-clindamicina-ev, fda-clindamicina-vo, sbp-acne-2025

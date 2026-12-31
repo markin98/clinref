@@ -6,7 +6,7 @@ marcas: Decadron; genéricos (fosfato dissódico de dexametasona), Maxidex (col�
 uso: Meningite bacteriana (adjuvante), edema cerebral por tumor, crise grave de asma, COVID-19 com oxigênio, náusea e vômito.
 alertas: **Não repõe mineralocorticoide:** na crise adrenal, usar hidrocortisona. **Imunossupressão:** infecção grave e mascarada (bula ES/EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -54,6 +54,14 @@ Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de ba
 ### Outras condutas
 
 - [Cefaleia](#tema-cefaleia) · [Faringoamigdalite](#tema-faringoamigdalite) · [Sintomas em paliativos](#tema-sintomas-paliativos).
+
+### Dermatite atópica — creme 0,1%
+
+> [!dose] 1–3×/dia por menos de 30 dias (pcdt-dermatite-atopica-2025)
+
+- Manutenção: 2 vezes por semana; reavaliar em 1–2 semanas (pcdt-dermatite-atopica-2025).
+- Não usar em tuberculose de pele, varicela, fungo ou herpes simples (pcdt-dermatite-atopica-2025).
+- Conduta: [Dermatites e eczema](#tema-dermatite-eczema).
 
 ### Equivalência
 
@@ -159,4 +167,4 @@ Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de ba
 
 - Meia-vida no soro de cerca de 4 h; efeito biológico de cerca de 36 h (bula ES/EUA).
 
-**Fontes:** aemps-dexametasona, fda-dexametasona, nice-meningite, rename-2024, liu-corticoides-2013, ese-es-gc-2024, hypofarma-dexametasona, bula-maxidex
+**Fontes:** aemps-dexametasona, fda-dexametasona, nice-meningite, rename-2024, liu-corticoides-2013, ese-es-gc-2024, hypofarma-dexametasona, bula-maxidex, pcdt-dermatite-atopica-2025

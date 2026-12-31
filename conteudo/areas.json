@@ -84,6 +84,18 @@
   "pendentes": []
  },
  {
+  "id": "derm",
+  "nome": "Dermatologia",
+  "icone": "leaf",
+  "pendentes": []
+ },
+ {
+  "id": "reumato",
+  "nome": "Reumatologia",
+  "icone": "stom",
+  "pendentes": []
+ },
+ {
   "id": "pal",
   "nome": "Dor e paliativos",
   "icone": "leaf",

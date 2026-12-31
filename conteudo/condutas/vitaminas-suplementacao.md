@@ -21,6 +21,10 @@ Use para escolher a reposição de vitaminas e ferro. A dose fica na ficha; só 
 | Etilista, desnutrido ou suspeita de Wernicke | [Tiamina](#farmaco-tiamina), **antes de qualquer glicose**; ver [Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas) |
 | Falta de B12, anemia perniciosa, pós-gastrectomia | [Vitamina B12](#farmaco-vitamina-b12) |
 | Anemia megaloblástica por falta de folato, prevenção de defeito do tubo neural | [Ácido fólico](#farmaco-acido-folico); **excluir ou tratar falta de B12 antes** |
+| Pelagra | [Nicotinamida](#farmaco-nicotinamida) |
+| Falta de vitamina B6, uso de isoniazida | [Piridoxina](#farmaco-piridoxina) |
+| Falta de zinco | [Zinco](#farmaco-zinco) |
+| Suplemento na carência do complexo B | [Complexo B](#farmaco-complexo-b) |
 | Deficiência de vitamina D, adjuvante na osteoporose | [Vitamina D](#farmaco-vitamina-d) |
 
 ### 2. Ferro
@@ -39,4 +43,4 @@ Use para escolher a reposição de vitaminas e ferro. A dose fica na ficha; só 
 
 ## Em outras condutas
 
-[Toxíndromes e antídotos](#tema-toxindromes-antidotos) | [Desnutrição e realimentação](#tema-desnutricao-realimentacao)
+[Toxíndromes e antídotos](#tema-toxindromes-antidotos) | [Desnutrição e realimentação](#tema-desnutricao-realimentacao) | [Carências no uso de álcool](#tema-carencias-alcool)

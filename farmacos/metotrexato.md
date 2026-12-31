@@ -21,6 +21,13 @@ atualizado: 2026-12-30
 - **Com ácido fólico ou folínico**, para reduzir efeito adverso (bula).
 - Escrever o dia da semana na receita e conferir se o paciente entendeu que é semanal.
 
+### Artrite psoriásica e lúpus — adulto
+
+> [!dose] 7,5–25 mg 1×/semana na psoriásica · lúpus: início 10 mg (PCDT)
+
+- Artrite psoriásica periférica: primeira escolha; VO, SC ou IM (PCDT). Ver [espondiloartrites](#tema-espondiloartrites).
+- Lúpus (pele, articulação, poupar corticoide): 10 mg/semana, até 25 mg (PCDT). Ver [lúpus](#tema-lupus).
+
 ### Psoríase grave — adulto
 
 > [!dose] 10–25 mg 1×/semana · não passar de 30 mg/semana (bula)
@@ -122,4 +129,4 @@ atualizado: 2026-12-30
 
 - MTX, Tecnomet, Hytas, Fauldmetro, entre outros (CMED).
 
-**Fontes:** fda-metotrexato, cmed-pmc-2026, rename-2024, ismp-alta-vigilancia
+**Fontes:** fda-metotrexato, pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-lupus-2022, cmed-pmc-2026, rename-2024, ismp-alta-vigilancia

@@ -245,7 +245,7 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .dose-pill{width:fit-content;max-width:100%;padding:8px 14px;margin:4px 0 10px;border:1px solid var(--acc);border-radius:18px;background:var(--acc-s);color:var(--acc);font-size:14px;font-weight:650;line-height:1.35}
 .tema-head{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .tema-head .meta{margin:0}
-.barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin:8px 0}
+.barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 10px;padding:2px 4px}
 .barra .abrir{margin-left:auto}
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .barra .abrir[hidden]{display:none}
@@ -383,7 +383,7 @@ const CR=window.CR||{areas:[],T:{},D:[]};
 const T=CR.T,D=CR.D,R=CR.R||{};
 const AREAS=CR.areas.map(a=>[a.id,a.nome,I[a.icone]||I.list,Object.keys(T).filter(k=>T[k].a===a.id).sort((x,y)=>T[x].o-T[y].o||T[x].t.localeCompare(T[y].t,'pt')),a.pendentes||[]]);
 /* Mapeamento das seções antigas para as categorias novas. IDs futuros usam hash estável. */
-const AREA_TONE={emerg:0,cardio:1,resp:2,neuro:3,psiq:5,dep:9,tox:4,infecto:6,gi:7,renal:10,pal:8,cir:4,hemato:0,div:2,uro:7,gine:1,oftalmo:6};
+const AREA_TONE={emerg:0,cardio:1,resp:2,neuro:3,psiq:5,dep:9,tox:4,infecto:6,gi:7,renal:10,pal:8,cir:4,hemato:0,div:2,uro:7,gine:1,oftalmo:6,derm:3,reumato:9};
 function paletteForArea(id){if(AREA_TONE[id]!==undefined)return AREA_TONE[id];let hash=0;for(const c of String(id))hash=(hash*31+c.charCodeAt(0))>>>0;return hash%11}
 /* Categoria de cada escala, checklist e calculadora (ids das áreas de conteudo/areas.json). */
 const TOOLS_POR_AREA={
@@ -396,7 +396,7 @@ const TOOLS_POR_AREA={
  renal:'sodio potassio calcio-corrigido bicarbonato osmolaridade anion-gap tfg',
  infecto:'dengue'};
 function areaForTool(id){return Object.keys(TOOLS_POR_AREA).find(a=>TOOLS_POR_AREA[a].split(' ').includes(id))}
-const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',SV:'Sono e vigília',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',TX:'Antídotos e reversores',AC:'Anticonvulsivantes',IN:'Diabetes e insulinas',CM:'Pressão, coração e lipídios',RE:'Respiratórios',OF:'Oftalmologia',AH:'Anti-histamínicos',GI:'Gastrointestinais',HO:'Hormônios, tireoide e obstetrícia',RM:'Reumatologia, gota e osso',UR:'Urologia',NE:'Neurologia',EN:'Corticoides',AT:'Coagulação',AB:'Antimicrobianos',ED:'Reposição e eletrólitos',SX:'Sintomáticos: dor, febre e náusea'};
+const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',SV:'Sono e vigília',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',TX:'Antídotos e reversores',AC:'Anticonvulsivantes',IN:'Diabetes e insulinas',CM:'Pressão, coração e lipídios',RE:'Respiratórios',OF:'Oftalmologia',DE:'Dermatologia',AH:'Anti-histamínicos',GI:'Gastrointestinais',HO:'Hormônios, tireoide e obstetrícia',RM:'Reumatologia, gota e osso',UR:'Urologia',NE:'Neurologia',EN:'Corticoides',AT:'Coagulação',AB:'Antimicrobianos',ED:'Reposição e eletrólitos',SX:'Sintomáticos: dor, febre e náusea'};
 const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
 const QUICK_DEFAULTS=['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-opioides','tema-desmame-bzd','tema-fissura'];
 const QUICK_ICON={'tema-agitacao':I.alert,'tema-abstinencia-alcool':I.bottle,'ferramenta-ciwa':I.calc,'tema-opioides':I.list,'tema-desmame-bzd':I.swap,'tema-fissura':I.bolt};
@@ -586,9 +586,9 @@ function condutaBlocks(b){
   if(s.title==='Conduta'&&s.blocks.some(x=>x.t==='h3')){
    const intro=[],passos=[];
    for(const x of s.blocks){if(x.t==='h3')passos.push({title:x.x,blocks:[]});else(passos.length?passos[passos.length-1].blocks:intro).push(x)}
-   return div+`<div class="passos-hd"><p class="divisa">Conduta</p>${passos.length>2?'<button type="button" class="abrir">Abrir tudo</button>':''}</div>`+blocks(intro)+passos.map((p,j)=>card(p.title,p.blocks,i===0&&j===0,true)).join('');
+   return div+`<div class="passos-hd"><p class="divisa">Conduta</p>${passos.length>2?'<button type="button" class="abrir">Abrir tudo</button>':''}</div>`+blocks(intro)+passos.map((p,j)=>card(p.title,p.blocks,false,true)).join('');
   }
-  return div+card(s.title,s.blocks,i===0);
+  return div+card(s.title,s.blocks,false);
  }).join('')
 }
 function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,tone:paletteForArea(t.a),html:`<div class="tema-head"><div class="meta"><span class="tag">${esc(areaName(t.a))}</span></div>${temPeso?pesoCampo():''}</div>${condutaBlocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
@@ -602,14 +602,13 @@ function referencia(k){const r=R[k];if(!r)return null;const d=(l,v)=>v&&v!=='—
 function referencias(){const G={};Object.entries(R).forEach(([k,r])=>(G[r.g]=G[r.g]||[]).push([k,r]));
  return{title:'Referências',html:`<p>Todas as fontes do app: cada uma leva ao link original e às condutas e fichas que a citam.</p>${Object.entries(G).map(([g,l])=>`<h2>${esc(g)}</h2><div class="rows">${l.map(([k,r])=>row('referencia-'+k,{t:r.n,s:(r.c.length?r.c.length+(r.c.length>1?' citações':' citação'):'Sem citação ainda')+(r.u?'':' · sem link'),ic:I.book})).join('')}</div>`).join('')}`}}
 /* Cada subtítulo (###) de uma aba vira um card que abre e fecha; a dose fica visível no cabeçalho. */
-const CARD_ABERTO=['Contraindicações','Alertas graves'];
 function fichaCards(b){
  const intro=[],cards=[];
  for(const x of b){if(x.t==='h3')cards.push({title:x.x,blocks:[]});else(cards.length?cards[cards.length-1].blocks:intro).push(x)}
  if(!cards.length)return blocks(b);
  const html=cards.map(c=>{const i=c.blocks.findIndex(z=>z.t==='dose'),pill=i<0?'':c.blocks[i].x,corpo=c.blocks.filter((_,j)=>j!==i);
   const tit=`<span class="tit"><h3>${md(c.title)}</h3>${pill?`<span class="dose-pill">${md(pill)}</span>`:''}</span>`;
-  return corpo.length?`<details class="conduta-section passo ficha"${CARD_ABERTO.includes(c.title)?' open':''}><summary>${tit}<span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`:`<div class="conduta-section ficha so">${tit}</div>`}).join('');
+  return corpo.length?`<details class="conduta-section passo ficha"><summary>${tit}<span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`:`<div class="conduta-section ficha so">${tit}</div>`}).join('');
  return blocks(intro)+html;
 }
 function alertaFicha(al){const n=[...al.matchAll(/\*\*(.+?)\*\*/g)].map(m=>m[1].replace(/[.:]+$/,''));
@@ -962,7 +961,7 @@ function route(){
   recs=[h,...recs.filter(x=>x!==h)].slice(0,8);LS.set('recs',recs);}
  document.querySelectorAll('.nav a').forEach(a=>{const on=a.dataset.tab===(parent||h);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
  window.scrollTo(0,0);document.title=$('ttl').textContent+' · ClinRef';
- if(!TABS.includes(h)){telaAtual=h;if(volta&&vistas[h])voltarTela(vistas[h]);else if(h.startsWith('farmaco-'))abrirAchado(det,$('ttl').textContent)}
+ if(!TABS.includes(h)){telaAtual=h;if(volta&&vistas[h])voltarTela(vistas[h]);else if(/^(farmaco|tema)-/.test(h))abrirAchado(det,$('ttl').textContent)}
 }
 $('back').addEventListener('click',()=>{history.length>1?history.back():location.hash=last});
 $('fav').addEventListener('click',()=>{const h=location.hash.slice(1);favs=favs.includes(h)?favs.filter(x=>x!==h):[h,...favs];LS.set('favs',favs);route()});
@@ -978,7 +977,7 @@ document.addEventListener('toggle',e=>{if(e.target.classList?.contains('passo'))
 /* ---------- BUSCA ---------- */
 let termoBusca='';
 function abrirAchado(d,titulo){const q=termoBusca;termoBusca='';const t=q.split(/\s+/).filter(w=>w&&!norm(titulo).includes(w));if(!t.length)return;
- const c=[...d.querySelectorAll('.ficha')].find(x=>{const s=norm(x.textContent);return t.every(w=>s.includes(w))});if(!c)return;
+ const c=[...d.querySelectorAll('.ficha,details.conduta-section:not(.fontes)')].find(x=>{const s=norm(x.textContent);return t.every(w=>s.includes(w))});if(!c)return;
  const aba=c.closest('.aba');if(aba)d.querySelector(`[aria-controls="${aba.id}"]`)?.click();c.open=true;c.scrollIntoView({block:'center'})}
 document.addEventListener('click',e=>{if(e.target.closest('#srch a'))termoBusca=norm($('sq').value).trim()},true);
 const IDX=[...Object.entries(T).map(([id,t])=>({h:'tema-'+id,t:t.t,s:areaName(t.a),g:'Condutas',x:norm(t.t+' '+t.tags+' '+JSON.stringify(t.b))})),

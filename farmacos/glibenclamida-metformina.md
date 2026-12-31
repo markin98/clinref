@@ -1,0 +1,33 @@
+---
+farmaco: Glibenclamida + metformina
+classe_app: IN
+subclasse: Sulfonilureia + biguanida
+marcas: Glucovance
+uso: Diabetes tipo 2.
+alertas: **Hipoglicemia grave** (sulfonilureia) e **acidose láctica** (metformina) (bula).
+status: rascunho
+atualizado: 2026-12-31
+---
+
+## Dose
+
+### Diabetes tipo 2
+
+> [!dose] 2,5/500 a 5/500 mg 2×/dia · máx. 20/2.000 mg (bula EUA)
+
+- Sem uso prévio, a bula parte de 1,25/250 mg 1–2×/dia; sempre com refeição (fda-met-glib).
+- Componentes: [glibenclamida](#farmaco-glibenclamida) e [metformina](#farmaco-metformina). Conduta: [Diabetes tipo 2](#tema-diabetes-tipo-2).
+
+## Ajustes
+
+### Renal
+
+- TFG < 30: não usar; 30–45: não iniciar (fda-met-glib).
+
+## Segurança
+
+### Contraindicações
+
+- TFG < 30, acidose metabólica ou cetoacidose, bosentana, hipersensibilidade (fda-met-glib).
+
+**Fontes:** fda-met-glib

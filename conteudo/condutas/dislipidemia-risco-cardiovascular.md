@@ -102,6 +102,8 @@ Sem doença conhecida, 30–79 anos: escore **PREVENT** (10 anos). Idoso, jovem 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Atorvastatina](#farmaco-atorvastatina)** | Alta: 40–80 mg 1×/dia · moderada: 10–20 mg | 1ª linha | Interage com claritromicina, azólicos e antirretrovirais |
+| [Pitavastatina](#farmaco-pitavastatina) · [lovastatina](#farmaco-lovastatina) | Pitavastatina 2–4 mg · lovastatina 10–80 mg | Alternativas quando a meta não pede alta intensidade | Ciclosporina (pitavastatina); CYP3A4 (lovastatina) |
+| [Sinvastatina + ezetimiba](#farmaco-sinvastatina-ezetimiba) · [rosuvastatina + ezetimiba](#farmaco-rosuvastatina-ezetimiba) | Ver a ficha | Combinação em um comprimido | Miopatia |
 | **[Rosuvastatina](#farmaco-rosuvastatina)** | Alta: 20–40 mg 1×/dia · moderada: 5–10 mg | 1ª linha; menos interações | ClCr grave: máx. 10 mg; ciclosporina: máx. 5 mg |
 | [Sinvastatina](#farmaco-sinvastatina) | 20–40 mg à noite | Moderada intensidade | **Máx. 20 mg** com anlodipino, verapamil ou amiodarona; não com claritromicina, eritromicina, azólico, genfibrozila; não iniciar 80 mg |
 | **[Ezetimiba](#farmaco-ezetimiba)** | 10 mg 1×/dia | Somar à estatina; intolerância | Evitar na insuficiência hepática Child B ou C |

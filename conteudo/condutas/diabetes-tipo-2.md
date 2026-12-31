@@ -102,8 +102,12 @@ Use para rastrear, diagnosticar e acompanhar o adulto com diabetes tipo 2. Segue
 | [Gliclazida MR](#farmaco-gliclazida) | 30 mg no café, máx. 120 mg | Somar à metformina, barato | **Hipoglicemia**, ganho de peso; preferida à glibenclamida; não com miconazol |
 | [Glibenclamida](#farmaco-glibenclamida) | 2,5–5 mg no café, máx. 20 mg | Só se não houver gliclazida | Mais hipoglicemia; **não com TFG < 60** (SBD) |
 | [Sitagliptina](#farmaco-sitagliptina) (iDPP4) | 100 mg 1×/dia; TFG 30–44: 50; < 30: 25 | Idoso, frágil; neutra no peso | Pancreatite, artralgia, penfigoide |
+| [Saxagliptina](#farmaco-saxagliptina) · [alogliptina](#farmaco-alogliptina) (iDPP4) | 2,5–5 mg · 25 mg, 1×/dia; ajustar ao rim | Idem | Insuficiência cardíaca |
+| [Dulaglutida](#farmaco-dulaglutida) · [tirzepatida](#farmaco-tirzepatida) | Semanal SC; ver a ficha | Peso e glicemia | Não com carcinoma medular de tireoide ou NEM 2 |
+| [Acarbose](#farmaco-acarbose) | 25–100 mg 3×/dia na primeira garfada | Glicemia pós-prandial | Gases; não na cirrose ou doença intestinal |
+| Combinados: [glibenclamida](#farmaco-glibenclamida-metformina), [glimepirida](#farmaco-glimepirida-metformina), [vildagliptina](#farmaco-vildagliptina-metformina) ou [linagliptina](#farmaco-linagliptina-metformina) + metformina; [empagliflozina + linagliptina](#farmaco-linagliptina-empagliflozina) | Ver a ficha | Menos comprimidos | Os dos componentes |
 
-Sem ficha: glimepirida (sulfonilureia), linagliptina e outros iDPP4, pioglitazona (não na IC; ganho de peso), liraglutida, dulaglutida, tirzepatida, canagliflozina.
+Outros com ficha: [glimepirida](#farmaco-glimepirida), [linagliptina](#farmaco-linagliptina), [vildagliptina](#farmaco-vildagliptina), [pioglitazona](#farmaco-pioglitazona) (não na IC; ganho de peso), [liraglutida](#farmaco-liraglutida). Sem ficha: canagliflozina.
 
 ### 7. Insulina
 
@@ -115,6 +119,7 @@ Sem ficha: glimepirida (sulfonilureia), linagliptina e outros iDPP4, pioglitazon
 | Insulina | Dose | Quando usar | Ajuste e cuidados |
 |---|---|---|---|
 | **[NPH](#farmaco-insulina-nph)** | 10 U ou {peso:0.1-0.2:U:0} ao deitar | Basal inicial | Jejum > 130: +2 U; < 70: −4 U ou −10% (o que for maior); depois 2 doses |
+| [Degludeca](#farmaco-insulina-degludeca) · [glulisina](#farmaco-insulina-glulisina) | Ver a ficha | Basal ultralonga · refeição | Hipoglicemia |
 | [Glargina](#farmaco-insulina-glargina) | Até 10 U ou {peso:0.2:U:0} 1×/dia | Hipoglicemia com NPH, idoso | De NPH 1×: mesma dose; de NPH 2×: 80% do total |
 | [Regular](#farmaco-insulina-regular) ou [rápida](#farmaco-insulina-rapida) | 3–4 U antes da refeição principal | Pós-prandial alto | Regular 30 min antes; análogo 0–15 min |
 

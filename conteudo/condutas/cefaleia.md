@@ -3,9 +3,9 @@ titulo: Cefaleia aguda
 area: neuro
 ordem: 9
 tags: cefaleia enxaqueca tensional salvas sumatriptano SNNOOP10 dipirona status migranoso
-fontes: nice-cefaleia, snnoop10, ichd-3, ahs-enxaqueca-2025, ahs-enxaqueca-2016, friedman-dexametasona-2007, colman-dexametasona-2008, bigal-dipirona-2002, cima-sumatriptano, fda-sumatriptano, cima-paracetamol, cima-amitriptilina, sbce-profilaxia-2022, predch-2021, ema-dipirona-2024, ema-metoclopramida-2013
+fontes: nice-cefaleia, snnoop10, ichd-3, ahs-enxaqueca-2025, ahs-enxaqueca-2016, friedman-dexametasona-2007, colman-dexametasona-2008, bigal-dipirona-2002, cima-sumatriptano, fda-sumatriptano, cima-paracetamol, cima-amitriptilina, sbce-profilaxia-2022, predch-2021, abn-cefaleia-urgencia-2018, ema-dipirona-2024, ema-metoclopramida-2013
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 Use diante de cefaleia no plantão: primeiro excluir causa secundária, depois tratar pelo tipo.
@@ -61,10 +61,17 @@ Investigar antes de rotular como primária (SNNOOP10 e NICE):
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Paracetamol | 0,5–1 g VO a cada 6–8 h, máximo 4 g/dia | Crise | Hepatopatia: máximo 2 g/dia |
-| [AAS](#farmaco-acido-acetilsalicilico) ou outro AINE | Dose analgésica usual | Crise | Úlcera, rim, anticoagulação |
-| [Dipirona](#farmaco-dipirona) | Ver ficha | Crise | Agranulocitose |
+| [Paracetamol](#farmaco-paracetamol) | 750–1.000 mg VO até 6/6 h, máximo 4 g/dia | Crise | Hepatopatia: máximo 2 g/dia |
+| [AAS](#farmaco-acido-acetilsalicilico) | Dose analgésica usual | Crise | Úlcera, rim, anticoagulação |
+| [Dipirona](#farmaco-dipirona) | 500–1.000 mg até 6/6 h | Crise | Agranulocitose |
+| [Ibuprofeno](#farmaco-ibuprofeno) | 400–800 mg VO até 6/6 h | Crise | Úlcera, rim, anticoagulação |
+| [Naproxeno](#farmaco-naproxeno) | 500 mg VO, depois 250 mg até 6/6 h | Crise | Os mesmos |
+| [Cetoprofeno](#farmaco-cetoprofeno) | 50 mg VO até 6/6 h | Crise | Os mesmos |
+| [Diclofenaco](#farmaco-diclofenaco) | 50 mg VO até 8/8 h | Crise | Os mesmos; evitar no cardiopata |
 
+- Sem resposta em 1–2 h, pode trocar por outro. Associação com cafeína aumenta o efeito (e conta como analgésico combinado no uso excessivo).
+- Sono regular, menos álcool, manejo de estresse e atividade física; sem exame nem especialista no quadro típico; seguir na UBS.
+- Pode durar de 30 min a 7 dias; sem náusea nem vômito. **Crônica:** mais de 15 dias por mês.
 - **Não usar opioide.**
 
 #### Em salvas
@@ -78,12 +85,25 @@ Investigar antes de rotular como primária (SNNOOP10 e NICE):
 - Prevenção no surto: verapamil, com ECG e, de preferência, com especialista.
 - Ponte com [prednisona](#farmaco-prednisona) 100 mg/dia por 5 dias e redução de 20 mg a cada 3 dias, junto do verapamil (ensaio PredCH, surto episódico).
 
-### 4. Alta e prevenção
+### 4. Uso excessivo de analgésico
+
+> [!resumo] dor ≥ 15 dias/mês · analgésico demais · suspender
+
+| Remédio usado | Excesso, por 3 meses ou mais |
+|---|---|
+| Analgésico simples ou AINE | 15 ou mais dias por mês |
+| Triptano, ergotamínico, opioide ou analgésico combinado | 10 ou mais dias por mês |
+
+- Suspeitar em quem tem dor em 15 ou mais dias por mês e uma cefaleia prévia que piorou. Perguntar dias de uso por mês, inclusive remédio sem receita.
+- **Conduta:** suspender de uma vez o analgésico em excesso por pelo menos 1 mês; avisar que piora antes de melhorar.
+- Considerar profilaxia da cefaleia de base junto da retirada; acompanhar de perto e rever em 4–8 semanas.
+- Encaminhar (ou retirar internado) se usa opioide forte, há comorbidade relevante ou já falhou antes.
+
+### 5. Alta e prevenção
 
 > [!resumo] Orientar retorno · limitar analgésico · profilaxia se recorrente
 
 - Voltar se: dor súbita e muito forte, febre, déficit, confusão, desmaio ou padrão diferente.
-- **Cefaleia por uso excessivo:** suspender de uma vez o analgésico em excesso por pelo menos 1 mês; avisar que piora antes de melhorar.
 - Profilaxia: iniciar no ambulatório ou encaminhar quando as crises são frequentes ou incapacitantes; reavaliar em 3 a 6 meses.
 
 | Fármaco (enxaqueca) | Dose | Quando usar | Cuidados |
