@@ -69,8 +69,12 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     await page.goto(BASE + '/app/#tema-avaliacao-inicial-xabcde'); await page.waitForTimeout(400);
     const letras = await page.$$eval('.passo .selo', s => s.map(x => x.textContent));
     ok(letras.slice(0, 6).join('') === 'XABCDE', 'XABCDE: um card por letra', letras);
-    ok(await page.$$eval('.conduta-section[open]', d => d.length) === 1, 'só o primeiro passo abre sozinho');
-    ok(await page.locator('.passo:not([open]) .resumo').first().isVisible() && !await page.locator('.passo[open] .resumo').isVisible(), 'resumo aparece só no card fechado');
+    await page.goto(BASE + '/app/#busca'); await page.fill('#sq', 'parada cardiorrespiratória adrenalina'); await page.waitForTimeout(300);
+    await page.click('#srch a[href="#farmaco-adrenalina"]'); await page.waitForTimeout(500);
+    ok(await page.$$eval('.ficha[open] h3', h => h.map(x => x.textContent).join()) === 'Parada cardiorrespiratória', 'busca abre só o card com o termo');
+    await page.goto(BASE + '/app/#tema-avaliacao-inicial-xabcde'); await page.waitForTimeout(400);
+    ok(await page.$$eval('.conduta-section[open]', d => d.length) === 0, 'nenhum card nasce aberto');
+    ok(await page.locator('.passo:not([open]) .resumo').first().isVisible(), 'resumo aparece no card fechado');
     await page.click('.abrir');
     ok(await page.$$eval('.passo:not([open])', d => d.length) === 0, '"Abrir tudo" abre todos os passos');
     ok(await page.textContent('.abrir') === 'Fechar tudo', 'e o botão passa a fechar');
