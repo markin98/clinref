@@ -29,4 +29,4 @@ atualizado: 2026-12-31
 
 - Inibidor da PDE-5: hipotensão somada (fda-prazosina).
 
-**Fontes:** sbc-has-2025, fda-prazosina
+**Fontes:** sbc-has-2025, fda-prazosina, anvisa-cmed

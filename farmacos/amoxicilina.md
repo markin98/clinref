@@ -40,17 +40,17 @@ atualizado: 2026-12-30
 
 ### Criança ≥ 3 meses e < 40 kg — leve a moderada
 
-> [!dose] {peso:25:mg:0}/dia 12/12 h ou {peso:20:mg:0}/dia 8/8 h (bula)
+> [!dose] {peso:25:mg:0:1750}/dia 12/12 h ou {peso:20:mg:0:1500}/dia 8/8 h (bula)
 
 - Ouvido, nariz, garganta, pele e urinário (bula).
 
 ### Criança ≥ 3 meses e < 40 kg — grave ou respiratório inferior
 
-> [!dose] {peso:45:mg:0}/dia 12/12 h ou {peso:40:mg:0}/dia 8/8 h (bula)
+> [!dose] {peso:45:mg:0:1750}/dia 12/12 h ou {peso:40:mg:0:1500}/dia 8/8 h (bula)
 
 ### Menor de 3 meses
 
-> [!dose] Até {peso:30:mg:0}/dia, a cada 12 h (bula)
+> [!dose] Até {peso:30:mg:0:1750}/dia, a cada 12 h (bula)
 
 ### Duração
 

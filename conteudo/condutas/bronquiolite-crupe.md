@@ -3,7 +3,7 @@ titulo: Bronquiolite e crupe
 area: ped
 ordem: 2
 tags: VSR lactente chiado laringite laringotraqueíte estridor tosse ladrante dexametasona adrenalina nebulização budesonida
-fontes: ms-bronquiolite-2026, sbp-crupe-2017
+fontes: ms-bronquiolite-2026, sbp-crupe-2017, msd-crupe
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -61,7 +61,7 @@ Taquipneia: > 60 (< 2 meses), > 50 (2 meses a 1 ano), > 40 (1 a 5 anos). Contar 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Dexametasona](#farmaco-dexametasona)** | Leve {peso:0.15-0.3:mg:1}; moderado {peso:0.3-0.6:mg:1}; grave {peso:0.6:mg:1} IM | Todos; VO ou parenteral | Dose única |
+| **[Dexametasona](#farmaco-dexametasona)** | Leve {peso:0.15-0.3:mg:1:10}; moderado {peso:0.3-0.6:mg:1:10}; grave {peso:0.6:mg:1:10} IM — máx. 10 mg por dose (MSD) | Todos; VO ou parenteral | Dose única |
 | [Adrenalina](#farmaco-adrenalina) 1 mg/mL, **nebulizada pura** | {peso:0.5:mL:1:5} | Moderado ou grave | Efeito de cerca de 2 h: **observar o retorno dos sintomas** |
 | [Budesonida](#farmaco-budesonida) | 2 mg nebulizada | No lugar da dexametasona no leve ou moderado | Dose única |
 

@@ -17,10 +17,10 @@ atualizado: 2026-12-30
 
 > [!dose] 0,1 U/kg/h EV em infusão fixa (ADA 2024)
 
-- Por peso: {peso:0.1:U/h:1}.
+- Por peso: {peso:0.1:U/h:1}; sem máx. definido; titular pela resposta.
 - Bolus de 0,1 U/kg (EV ou IM) só se o acesso para a infusão for demorar (ADA 2024).
 - **K < 3,5: repor potássio e adiar a insulina** até K > 3,5 (ADA 2024).
-- Glicemia < 250 mg/dL: acrescentar SG 5–10% e **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}); manter ~200 até resolver a cetoacidose (ADA 2024).
+- Glicemia < 250 mg/dL: acrescentar SG 5–10% e **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}); manter ~200 até resolver a cetoacidose (ADA 2024); sem máx. definido; titular pela resposta.
 - Passar para SC com 1–2 h de sobreposição (ADA 2024).
 - Conduta (volume, potássio, estado hiperosmolar): [Cetoacidose e hipoglicemia](#tema-cetoacidose-hipoglicemia-diabetes) · com iSGLT2: [Cetoacidose euglicêmica](#tema-cetoacidose-euglicemica-isglt2).
 

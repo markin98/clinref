@@ -16,10 +16,10 @@ atualizado: 2026-12-30
 
 ### Indução da intubação (sequência rápida)
 
-> [!dose] Grave ou idoso: {peso:1-1.5:mg:0} EV, titulando (bula EUA)
+> [!dose] Grave ou idoso: {peso:1-1.5:mg:0} EV, titulando (bula EUA) — sem máx. definido na fonte
 
 - A dose menor vale no **grave, idoso, debilitado ou ASA III–IV**; titular pela resposta (bula EUA).
-- Bula brasileira: adulto < 55 anos costuma precisar de **{peso:1.5-2.5:mg:0}**, ~40 mg a cada 10 s; acima disso e em ASA III–IV, menos e mais devagar (~20 mg a cada 10 s) (bula BR).
+- Bula brasileira: adulto < 55 anos costuma precisar de **{peso:1.5-2.5:mg:0}**, ~40 mg a cada 10 s; acima disso e em ASA III–IV, menos e mais devagar (~20 mg a cada 10 s) (bula BR); sem máx. definido na fonte.
 - Bolus rápido aumenta hipotensão, apneia e queda de saturação; opioide e benzodiazepínico antes reduzem a dose (bula EUA).
 - Na intubação, a hipotensão pede dose cuidadosa; uma dose pode não manter a anestesia se a intubação demorar (DAS 2025).
 - Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).

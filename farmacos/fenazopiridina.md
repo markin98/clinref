@@ -35,4 +35,4 @@ atualizado: 2026-12-31
 
 - Deficiência de G6PD: anemia hemolítica (br-pyridium).
 
-**Fontes:** br-pyridium
+**Fontes:** br-pyridium, cmed-pmc-2026

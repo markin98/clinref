@@ -70,7 +70,7 @@ Candidíase só exige tratar a parceria sintomática.
 |---|---|---|---|
 | [Ceftriaxona](#farmaco-ceftriaxona) + [doxiciclina](#farmaco-doxiciclina) + metronidazol | 500 mg IM dose única + 100 mg 12/12 h por 14 dias + 500 mg 12/12 h por 14 dias | Ambulatorial | Rever em 3 dias |
 | [Ceftriaxona](#farmaco-ceftriaxona) + [doxiciclina](#farmaco-doxiciclina) + metronidazol | 1 g EV/dia + 100 mg VO 12/12 h + 400 mg EV 12/12 h | Internada | EV até 24 h sem sintomas, depois VO até completar 14 dias; [doxiciclina](#farmaco-doxiciclina) não em gestante |
-| Clindamicina + gentamicina | 900 mg EV 8/8 h + {peso:3-5:mg:0} 1×/dia | Internada, 2ª opção | Completar 14 dias |
+| Clindamicina + gentamicina | 900 mg EV 8/8 h + {peso:3-5:mg:0} 1×/dia — sem máx. definido na fonte | Internada, 2ª opção | Completar 14 dias |
 
 - **Parcerias dos últimos 2 meses:** [ceftriaxona](#farmaco-ceftriaxona) 500 mg IM + azitromicina 1 g.
 - **DIU:** não precisa retirar; se for retirar, só após duas doses do antibiótico.
@@ -95,7 +95,7 @@ Sífilis: dose em [Sífilis](#tema-sifilis).
 | [Aciclovir](#farmaco-aciclovir) | 400 mg VO 8/8 h por 7–10 dias | Herpes, primeiro episódio (inclusive gestante) | Começar cedo; estender se não cicatrizar |
 | [Aciclovir](#farmaco-aciclovir) | 400 mg VO 8/8 h ou 800 mg 12/12 h por 5 dias | Recidiva | Iniciar no pródromo |
 | [Aciclovir](#farmaco-aciclovir) | 400 mg VO 12/12 h por até 6 meses (até 2 anos) | Supressão, mais de 6 episódios/ano | Avaliar função renal e hepática; na gestação, 400 mg 8/8 h a partir de 36 semanas |
-| [Aciclovir](#farmaco-aciclovir) EV | {peso:5-10:mg:0} 8/8 h por 5–7 dias | Lesão extensa no imunossuprimido | Até resolução clínica |
+| [Aciclovir](#farmaco-aciclovir) EV | {peso:5-10:mg:0} 8/8 h por 5–7 dias — sem máx. definido na fonte | Lesão extensa no imunossuprimido | Até resolução clínica |
 | Azitromicina | 1 g VO, dose única | Cancroide | Tratar parceria mesmo sem sintomas; alternativa: [ceftriaxona](#farmaco-ceftriaxona) 250 mg IM |
 | [Doxiciclina](#farmaco-doxiciclina) | 100 mg VO 12/12 h por 21 dias | LGV | Gestante: azitromicina 1 g por semana, 21 dias; parceria sem sintomas: azitromicina 1 g única |
 | Azitromicina semanal | 1 g VO 1×/semana, no mínimo 3 semanas | Donovanose, até cicatrizar | Alternativa: [doxiciclina](#farmaco-doxiciclina) 100 mg 12/12 h ≥ 21 dias; não exige tratar parceria |

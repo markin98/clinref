@@ -37,4 +37,4 @@ atualizado: 2026-12-31
 - Hipersensibilidade a candesartana, hidroclorotiazida ou sulfonamidas; anúria (fda-candesartana-hctz).
 - Alisquireno em diabético (fda-candesartana-hctz).
 
-**Fontes:** fda-candesartana-hctz
+**Fontes:** fda-candesartana-hctz, cmed-pmc-2026

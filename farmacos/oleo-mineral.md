@@ -34,4 +34,4 @@ atualizado: 2026-12-31
 
 - Náusea, vômito, dor abdominal a esclarecer, gravidez, disfagia, acamado; via oral abaixo de 6 anos (br-nujol).
 
-**Fontes:** br-nujol
+**Fontes:** br-nujol, anvisa-cmed

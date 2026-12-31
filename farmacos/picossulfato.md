@@ -20,7 +20,7 @@ atualizado: 2026-12-31
 
 ### Pediatria
 
-- 4 a 10 anos: 5–10 gotas (2,5–5 mg); abaixo de 4 anos: {peso:0.25:mg} (br-guttalax).
+- 4 a 10 anos: 5–10 gotas (2,5–5 mg); abaixo de 4 anos: {peso:0.25:mg:1:5} (br-guttalax).
 
 ### Apresentações
 
@@ -32,4 +32,4 @@ atualizado: 2026-12-31
 
 - Íleo paralítico, obstrução, abdome agudo, inflamação intestinal aguda, dor abdominal intensa com náusea, desidratação grave (br-guttalax).
 
-**Fontes:** br-guttalax
+**Fontes:** br-guttalax, cmed-pmc-2026

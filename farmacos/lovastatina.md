@@ -24,4 +24,4 @@ atualizado: 2026-12-31
 
 - Hipersensibilidade; hepatopatia ativa ou transaminase persistentemente alta (fda-lovastatina).
 
-**Fontes:** fda-lovastatina
+**Fontes:** fda-lovastatina, anvisa-cmed

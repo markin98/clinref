@@ -34,4 +34,4 @@ atualizado: 2026-12-31
 
 - Cetoacidose euglicêmica: ver [a conduta](#tema-cetoacidose-euglicemica-isglt2).
 
-**Fontes:** fda-lina-empa
+**Fontes:** fda-lina-empa, cmed-pmc-2026

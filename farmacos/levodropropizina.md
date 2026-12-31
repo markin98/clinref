@@ -22,7 +22,7 @@ atualizado: 2026-12-31
 
 > [!dose] A partir de 2 anos: 1 mg/kg até 3×/dia (bula)
 
-- Por dose: {peso:1:mg:0}; máximo de 3 mg/kg/dia (bula-zyplo).
+- Por dose: {peso:1:mg:0:60}; máximo de 3 mg/kg/dia (bula-zyplo).
 - Xarope: 10–20 kg 3 mL, 21–30 kg 5 mL, até 3×/dia; gotas: 1 gota = 3 mg (bula-zyplo).
 - Menor de 2 anos: não usar (bula-zyplo).
 

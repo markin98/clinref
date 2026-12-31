@@ -31,7 +31,7 @@ atualizado: 2026-12-30
 
 ### Pediatria (< 50 kg)
 
-> [!dose] {peso:0.05-0.1:mg:2} EV em bolus rápido · máx. 0,3 mg/kg/dose (bula EUA)
+> [!dose] {peso:0.05-0.1:mg:2:12} EV em bolus rápido · máx. 0,3 mg/kg/dose (bula EUA)
 
 - Periférico ou central, com flush de SF (bula EUA).
 - Sem reversão em 1–2 min: subir 0,05–0,1 mg/kg a cada bolus até reverter ou até o máximo (bula EUA).

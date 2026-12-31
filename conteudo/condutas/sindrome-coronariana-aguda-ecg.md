@@ -3,7 +3,7 @@ titulo: Síndrome coronariana aguda — ECG
 area: cardio
 ordem: 4
 tags: IAM supra ST território artéria culpada Sgarbossa Smith Wellens de Winter T hiperaguda aVR dorsal posterior pericardite repolarização precoce Brugada Takotsubo aneurisma
-fontes: sbc-dor-toracica-2025, sbc-scassst-2021, aus-sca-2025, ivd-pos-iam-2022, ecg-da-proximal-2025, ecg-culpada-inferior-2023, conducao-iamcsst-2021, sgarbossa-barcelona-2020, sgarbossa-marcapasso-2010, supra-diferenciais-2018, wellens-2009, pericardite-2025, pericardiotomia-2026
+fontes: sbc-dor-toracica-2025, sbc-scassst-2021, aus-sca-2025, ivd-pos-iam-2022, ecg-da-proximal-2025, ecg-culpada-inferior-2023, conducao-iamcsst-2021, sgarbossa-barcelona-2020, sgarbossa-marcapasso-2010, supra-diferenciais-2018, wellens-2009, pericardite-2025, pericardiotomia-2026, sbc-valvopatias-2026
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -93,7 +93,7 @@ BRE novo, sozinho, já não define infarto com supra.
 | **AAS** | 750–1.000 mg 8/8 h por 1–2 semanas, depois reduzir | 1ª linha; **o preferido após IAM** | Proteção gástrica; reduzir conforme sintomas e PCR |
 | **Ibuprofeno** | 600–800 mg 8/8 h por 1–2 semanas, depois reduzir | 1ª linha fora do IAM | Evitar após IAM |
 | **Colchicina** | 0,5 mg 12/12 h; **1×/dia se < 70 kg ou > 70 anos** | Junto com o anti-inflamatório | Pelo menos 3 meses (6 na recorrência). TFG 35–49: 0,5 mg/dia; 10–34: a cada 2–3 dias |
-| **[Prednisona](#farmaco-prednisona)** | {peso:0.25-0.5:mg/dia:0}, desmame lento | Contraindicação ou falha do AINE e da colchicina | Dose alta aumenta recorrência; evitar no infarto recente |
+| **[Prednisona](#farmaco-prednisona)** | {peso:0.25-0.5:mg/dia:0:80}, desmame lento — máx. 80 mg/dia (teto da febre reumática, SBC) | Contraindicação ou falha do AINE e da colchicina | Dose alta aumenta recorrência; evitar no infarto recente |
 
 ## Em outras condutas
 

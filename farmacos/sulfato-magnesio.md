@@ -23,7 +23,7 @@ atualizado: 2026-12-30
 
 > [!dose] 5 g em 1 L de SG 5% ou SF 0,9% EV em 3 h (bula BR)
 
-- Alternativa: até {peso:250:mg:0} IM em 4 h (bula BR).
+- Alternativa: até {peso:250:mg:0:30000} IM em 4 h (bula BR); máx. 30 g (teto diário da bula).
 - Só com hipomagnesemia confirmada e Mg monitorado; não passar da capacidade renal de excretar (bula BR).
 - Esquema usado: [Distúrbios de cálcio e magnésio](#tema-disturbi-calcio-magnesio).
 

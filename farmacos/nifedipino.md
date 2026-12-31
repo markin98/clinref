@@ -68,6 +68,7 @@ atualizado: 2026-12-30
 ### Lactação
 
 - Contraindicado; passa para o leite (bula BR).
+- Na prática: preferir metildopa. Bula: contraindicado; MS 2010: uso criterioso; SBP 2017: compatível.
 
 ## Segurança
 

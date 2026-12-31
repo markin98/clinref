@@ -13,29 +13,29 @@ atualizado: 2026-12-30
 
 ### Dose única diária — adulto e a partir de 12 anos
 
-> [!dose] {peso:3-6:mg:0} EV 1×/dia, por 7–10 dias (CIMA)
+> [!dose] {peso:3-6:mg:0} EV 1×/dia, por 7–10 dias (CIMA) — sem máx. definido na fonte
 
 - É o esquema preferido; a dose diária pode ser dividida em 2 (CIMA). Até 6 mg/kg na infecção grave ou germe menos sensível.
 - **Não usar dose única** em: neutropenia e imunodeprimido, insuficiência renal grave, ascite, endocardite, queimadura > 20% e gestação (CIMA).
-- **Profilaxia cirúrgica:** {peso:5:mg:0} em dose única (Nebraska 2026, ASHP/IDSA).
+- **Profilaxia cirúrgica:** {peso:5:mg:0} em dose única (Nebraska 2026, ASHP/IDSA); sem máx. definido na fonte.
 - Uso em endocardite e em IST: condutas [Endocardite](#tema-endocardite) e [IST](#tema-ist).
 
 ### Infecção grave — adulto
 
-> [!dose] {peso:3:mg:0}/dia EV ou IM: 1×/dia, 12/12 h ou 8/8 h (bula BR)
+> [!dose] {peso:3:mg:0}/dia EV ou IM: 1×/dia, 12/12 h ou 8/8 h (bula BR) — sem máx. definido na fonte
 
 - Risco de vida: até 5 mg/kg/dia em 3–4 doses, voltando a 3 mg/kg/dia assim que der (bula BR).
 - Sistêmica ou urinária moderada com germe muito sensível: 2 mg/kg/dia (bula BR).
 
 ### Dose dividida de 8/8 h — adulto
 
-> [!dose] Grave: {peso:1:mg:0} de 8/8 h (bula BR)
+> [!dose] Grave: {peso:1:mg:0} de 8/8 h (bula BR) — sem máx. definido na fonte
 
 - Prático: acima de 60 kg, 80 mg 8/8 h ou 120 mg 12/12 h; até 60 kg, 60 mg 8/8 h (bula BR).
 
 ### Criança
 
-> [!dose] {peso:2-2.5:mg:0} de 8/8 h (bula BR)
+> [!dose] {peso:2-2.5:mg:0} de 8/8 h (bula BR) — sem máx. definido na fonte
 
 - São 6–7,5 mg/kg/dia (bula BR).
 - **28 dias a 23 meses e recém-nascido com mais de 1 semana:** 2,5 mg/kg de 8/8 h (CIMA).

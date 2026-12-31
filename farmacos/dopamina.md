@@ -17,7 +17,7 @@ atualizado: 2026-12-30
 
 ### Hipotensão e baixo débito (adulto)
 
-> [!dose] Começar com {peso:1-5:mcg/min:0} EV · usual 5–10 mcg/kg/min (bula BR)
+> [!dose] Começar com {peso:1-5:mcg/min:0} EV · usual 5–10 mcg/kg/min (bula BR) — sem máx. definido; titular pela resposta
 
 - **Corrigir hipovolemia, acidose e hipóxia antes**; a acidose reduz o efeito (bula EUA).
 - Aumentar a cada 5–10 min até o efeito; em alguns casos 20–50 mcg/kg/min; acima de 50 só na insuficiência circulatória muito grave (bula BR).
@@ -33,7 +33,7 @@ atualizado: 2026-12-30
 
 - A bula brasileira é de uso adulto: segurança e dose em criança não estabelecidas (bula BR).
 
-> [!dose] Na bula americana, inicial {peso:2-5:mcg/min:0}, desde o nascimento (bula EUA)
+> [!dose] Na bula americana, inicial {peso:2-5:mcg/min:0}, desde o nascimento (bula EUA) — sem máx. definido; titular pela resposta
 
 - Extravasamento na criança: fentolamina 0,1–0,2 mg/kg, máximo 10 mg (bula EUA).
 

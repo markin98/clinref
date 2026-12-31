@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### Indução da intubação (sequência rápida)
 
-> [!dose] {peso:0.2-0.3:mg:0} EV lento (bula BR)
+> [!dose] {peso:0.2-0.3:mg:0:60} EV lento (bula BR)
 
 - Dose hipnótica: 0,2–0,3 mg/kg, com 4–5 min de hipnose; **no máximo 60 mg** (3 ampolas) (bula BR). A americana vai a 0,6 mg/kg (bula EUA).
 - **Idoso: 0,15–0,2 mg/kg** (bula BR). Reduzir também na cirrose e após neuroléptico, opioide ou sedativo (bula BR).
@@ -30,7 +30,7 @@ atualizado: 2026-12-30
 
 ### Apresentações e preparo
 
-- Ampola de **20 mg/10 mL (2 mg/mL)**, pronta para uso (bula BR). {peso:0.15:mL:1} = 0,3 mg/kg.
+- Ampola de **20 mg/10 mL (2 mg/mL)**, pronta para uso (bula BR). {peso:0.15:mL:1:30} = 0,3 mg/kg.
 - Só EV; não misturar com outros produtos (bula BR).
 - Dói mais em veia fina (bula BR). No debilitado, injetar lento (10 mL em 1 min), deitado e com acesso garantido (bula BR).
 

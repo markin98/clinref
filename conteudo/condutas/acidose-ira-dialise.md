@@ -3,7 +3,7 @@ titulo: Acidose metabólica, IRA e diálise
 area: renal
 ordem: 5
 tags: acidose bicarbonato insuficiência lesão renal aguda IRA LRA KDIGO diálise oligúria Cushing cortisol dexametasona
-fontes: kdigo-lra-2012, surviving-sepsis, fresenius-bicarbonato, rmrp-hidroeletrolitico-2003, rmrp-acido-base-2012, rollin-cushing-2003
+fontes: kdigo-lra-2012, surviving-sepsis, fresenius-bicarbonato, rmrp-hidroeletrolitico-2003, rmrp-acido-base-2012, rollin-cushing-2003, halex-bicarbonato
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -54,7 +54,7 @@ Use diante de creatinina em alta ou oligúria, acidose metabólica ou dúvida so
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Bicarbonato de sódio 8,4%](#farmaco-bicarbonato-sodio) | {peso:2-5:mEq:0} EV em 4–8 h, em etapas | Acidose metabólica grave (bula BR: pH < 7,0) | Gasometria entre as etapas; não corrigir tudo no 1º dia. A bula BR contraindica na insuficiência renal, hipocalcemia, hipernatremia, hipervolemia e hipoventilação. |
+| [Bicarbonato de sódio 8,4%](#farmaco-bicarbonato-sodio) | {peso:2-5:mEq:0:190} EV em 4–8 h, em etapas — máx. 190 mEq/dia (16 g), 95 mEq acima de 60 anos (bula BR) | Acidose metabólica grave (bula BR: pH < 7,0) | Gasometria entre as etapas; não corrigir tudo no 1º dia. A bula BR contraindica na insuficiência renal, hipocalcemia, hipernatremia, hipervolemia e hipoventilação. |
 
 - Déficit de HCO₃⁻ (mEq) = 0,3 × peso × (desejado − atual); repor metade ou menos e medir de novo. 8,4%: 1 mL = 1 mEq.
 - Corrigir K e Ca: o bicarbonato derruba os dois.

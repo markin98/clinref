@@ -3,7 +3,7 @@ titulo: Hanseníase
 area: infecto
 ordem: 18
 tags: lepra mancha dormente sensibilidade nervo paucibacilar multibacilar PQT-U rifampicina clofazimina dapsona reação hansênica eritema nodoso talidomida prednisona contatos BCG
-fontes: ms-pcdt-hanseniase-2022
+fontes: ms-pcdt-hanseniase-2022, sbc-valvopatias-2026
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -53,7 +53,7 @@ Manter a PQT-U se ainda em tratamento; após a alta, não reintroduzir só pela 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Prednisona](#farmaco-prednisona) | {peso:1:mg/dia:0} | Reação tipo 1 (reversa) e neurite; tipo 2 com neurite, orquite ou episclerite | Reduzir 10 mg a cada 15 dias até 20; 5 mg a cada 15 dias até 5; 5 mg/dia por 15 dias e em dias alternados por 15. Em média ≥ 6 meses |
+| [Prednisona](#farmaco-prednisona) | {peso:1:mg/dia:0:80} — máx. 80 mg/dia (teto da febre reumática, SBC) | Reação tipo 1 (reversa) e neurite; tipo 2 com neurite, orquite ou episclerite | Reduzir 10 mg a cada 15 dias até 20; 5 mg a cada 15 dias até 5; 5 mg/dia por 15 dias e em dias alternados por 15. Em média ≥ 6 meses |
 | Talidomida | 100–400 mg/dia | Reação tipo 2 (eritema nodoso) | **Teratogênica: proibida na gestante**; controle especial. Com corticoide, somar AAS 100 mg/dia |
 | Pentoxifilina | Ver protocolo | Tipo 2 sem poder usar talidomida e sem indicação de corticoide | — |
 

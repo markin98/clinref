@@ -13,14 +13,14 @@ atualizado: 2026-12-30
 
 ### Estrongiloidíase
 
-> [!dose] {peso:200:mcg:0} VO, dose única (bula)
+> [!dose] {peso:200:mcg:0} VO, dose única (bula) — sem máx. definido na fonte
 
 - Em geral não precisa repetir; conferir a cura com exame de fezes (bula).
 - No imunossuprimido a dose única pode falhar (bula espanhola).
 
 ### Escabiose
 
-> [!dose] {peso:200:mcg:0} VO, dose única (bula espanhola)
+> [!dose] {peso:200:mcg:0} VO, dose única (bula espanhola) — sem máx. definido na fonte
 
 - 2ª dose em até 2 semanas só se houver lesão nova ou exame positivo (bula espanhola).
 - Crostosa ou profusa: pode precisar de 2ª dose em 8–15 dias ou tópico junto (bula espanhola).

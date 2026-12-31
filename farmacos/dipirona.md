@@ -72,6 +72,7 @@ atualizado: 2026-12-30
 ### Lactação
 
 - **Contraindicada:** evitar amamentar durante o uso e por 48 h depois (bula BR).
+- Na prática: usar paracetamol ou ibuprofeno. Bula: não amamentar até 48 h após; MS 2010: compatível; SBP 2017: possivelmente perigosa.
 
 ## Segurança
 

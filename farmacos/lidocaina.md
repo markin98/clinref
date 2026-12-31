@@ -17,14 +17,14 @@ atualizado: 2026-12-30
 
 ### Parada cardiorrespiratória (FV ou TV sem pulso)
 
-> [!dose] {peso:1-1.5:mg:0} EV ou IO · 2ª dose {peso:0.5-0.75:mg:0} (AHA)
+> [!dose] {peso:1-1.5:mg:0:100} EV ou IO · 2ª dose {peso:0.5-0.75:mg:0:50} (AHA) — máx. 100 mg e 50 mg (RCUK)
 
 - RCUK: 100 mg EV como alternativa à amiodarona, e mais 50 mg depois do 5º choque.
 - Conduta: [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria).
 
 ### Arritmia ventricular com pulso
 
-> [!dose] {peso:1-1.5:mg:0} EV em bolus, a 25–50 mg/min (bula EUA)
+> [!dose] {peso:1-1.5:mg:0:100} EV em bolus, a 25–50 mg/min (bula EUA) — máx. 100 mg por bolus (bula EUA)
 
 - Se a arritmia volta e não dá para usar VO: **infusão de 1–4 mg/min** (0,02–0,05 mg/kg/min) (bula EUA).
 - **Depois de 24 h de infusão, reduzir a velocidade à metade** (a depuração cai) (bula EUA).

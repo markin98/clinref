@@ -3,7 +3,7 @@ titulo: Farmacodermia grave — SSJ/NET e DRESS
 area: emerg
 ordem: 11
 tags: guia de plantão farmacodermia grave Stevens-Johnson necrólise epidérmica DRESS rash exantema
-fontes: ramb-ssj-net-2016, abd-dress-2025
+fontes: ramb-ssj-net-2016, abd-dress-2025, sbc-valvopatias-2026
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -47,7 +47,7 @@ Use diante de exantema associado a medicamento com sinais de gravidade ou suspei
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Corticoide tópico | — | Caso leve, com emoliente e anti-histamínico | Vigiar órgãos. |
-| [Prednisona](#farmaco-prednisona) | {peso:1-1.5:mg:0} VO por dia | Moderado ou grave | **Desmame lento, em 1 a 2 meses**: retirada brusca causa recaída. |
+| [Prednisona](#farmaco-prednisona) | {peso:1-1.5:mg:0:80} VO por dia — máx. 80 mg/dia (teto da febre reumática, SBC) | Moderado ou grave | **Desmame lento, em 1 a 2 meses**: retirada brusca causa recaída. |
 
 - Repetir hemograma, função hepática e renal; sorologia ou PCR de HHV-6, HHV-7, EBV e CMV.
 - Sem resposta ou com sinais de alarme: especialista (ciclosporina, imunoglobulina, plasmaférese ou pulso de metilprednisolona).

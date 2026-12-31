@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] 200–400 mg/dia, em 1 ou 2 tomadas (bula)
 
-- **Teto pela retina:** 5 mg/kg/dia de peso real, {peso:5:mg/dia:0} (bula).
+- **Teto pela retina:** 5 mg/kg/dia de peso real, {peso:5:mg/dia:0:400} (bula).
 - Com comida ou leite; não partir nem triturar o comprimido (bula).
 
 ### Artrite reumatoide — adulto

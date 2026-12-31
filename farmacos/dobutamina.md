@@ -17,7 +17,7 @@ atualizado: 2026-12-30
 
 ### Descompensação cardíaca e choque com disfunção cardíaca (adulto)
 
-> [!dose] {peso:2.5-10:mcg/min:0} EV em infusão (bula BR)
+> [!dose] {peso:2.5-10:mcg/min:0} EV em infusão (bula BR) — sem máx. definido; titular pela resposta
 
 - **Começar com 2,5 mcg/kg/min** e titular a cada poucos minutos (bula BR).
 - Faixa usual 2,5–10; com frequência é preciso ir até 20; raramente até 40 mcg/kg/min (bula BR).
@@ -28,7 +28,7 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] Em geral {peso:5-20:mcg/min:0} (bula BR)
+> [!dose] Em geral {peso:5-20:mcg/min:0} (bula BR) — sem máx. definido; titular pela resposta
 
 - Guiar pela resposta clínica (bula BR).
 

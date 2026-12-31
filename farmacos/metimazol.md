@@ -26,7 +26,7 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] Início {peso:0.4:mg}/dia (bula BR)
+> [!dose] Início {peso:0.4:mg:1:60}/dia (bula BR)
 
 - Fracionar a cada 8 h; manutenção de cerca de metade (CIMA). Abaixo de 3 anos, a bula europeia não recomenda (CIMA).
 

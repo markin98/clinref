@@ -38,4 +38,4 @@ atualizado: 2026-12-31
 
 - Hipersensibilidade (fda-felodipino).
 
-**Fontes:** sbc-has-2025, fda-felodipino
+**Fontes:** sbc-has-2025, fda-felodipino, anvisa-cmed

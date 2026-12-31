@@ -25,7 +25,7 @@ atualizado: 2026-12-30
 
 ### Criança (menos de 40 kg)
 
-> [!dose] Grave: {peso:100:mg:0}/dia ou mais, 4/4–6/6 h · leve: {peso:50:mg:0}/dia, 6/6 h (bula BR)
+> [!dose] Grave: {peso:100:mg:0:12000}/dia ou mais, 4/4–6/6 h · leve: {peso:50:mg:0:3000}/dia, 6/6 h (bula BR) — máx. 12 g/dia na grave e 3 g/dia na leve (dose do adulto)
 
 - **Prematuro e recém-nascido:** 25 mg/kg/dia (bula BR).
 - A eliminação renal é imatura: acompanhar nível e toxicidade (bula EUA).

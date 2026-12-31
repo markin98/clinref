@@ -3,7 +3,7 @@ titulo: Ferimentos e sutura
 area: emerg
 ordem: 43
 tags: corte laceração sutura pontos retirada de pontos lidocaína anestesia local fio nylon couro cabeludo lábio pálpebra tétano mordedura mordida
-fontes: ms-cab30-procedimentos, msd-infiltracao-ferida
+fontes: ms-cab30-procedimentos, msd-infiltracao-ferida, fda-lidocaina-anestesica, fda-lidocaina-epinefrina
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -33,8 +33,8 @@ Antes de anestesiar: pulso, sensibilidade e movimento; procurar corpo estranho, 
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **[Lidocaína](#farmaco-lidocaina) sem vasoconstritor** | Máx. {peso:5:mg:0} (1% = 10 mg/mL) | Infiltração e bloqueio de dedo | Alergia a amida |
-| Lidocaína com adrenalina | Máx. {peso:7:mg:0} | Ferida que sangra | **Não no dedo**; cautela em cardiopata e doença arterial |
+| **[Lidocaína](#farmaco-lidocaina) sem vasoconstritor** | Máx. {peso:4.5:mg:0:300} (1% = 10 mg/mL) — máx. 300 mg (bula EUA) | Infiltração e bloqueio de dedo | Alergia a amida |
+| Lidocaína com adrenalina | Máx. {peso:7:mg:0:500} — máx. 500 mg (bula EUA) | Ferida que sangra | **Não no dedo**; cautela em cardiopata e doença arterial |
 
 - Injetar devagar, pela borda da ferida, no subdérmico.
 - Água e sabão na pele em volta; **irrigar a ferida com soro sob leve pressão** (seringa de 20 mL e agulha calibrosa). Sem antisséptico dentro da ferida.

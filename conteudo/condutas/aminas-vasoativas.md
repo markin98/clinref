@@ -64,6 +64,8 @@ Dose inicial, titulação e teto de cada um: na ficha do fármaco. Indicações:
 | Vasopressina 0,1 U/mL | 0,01 U/min = 6 mL/h |
 | Vasopressina 0,2 U/mL | 0,01 U/min = 3 mL/h |
 
+Infusões em mL/h sem máx. definido; titular pela resposta.
+
 [→ Calculadora: dose ⇄ mL/h](#ferramenta-infusao)
 
 ## Em outras condutas

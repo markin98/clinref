@@ -28,4 +28,4 @@ atualizado: 2026-12-31
 
 - Alergia; função renal gravemente reduzida; infarto recente ou insuficiência cardíaca (br-galvusmet).
 
-**Fontes:** br-galvusmet
+**Fontes:** br-galvusmet, cmed-pmc-2026

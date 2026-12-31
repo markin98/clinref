@@ -34,15 +34,15 @@ atualizado: 2026-12-30
 
 ### Criança
 
-> [!dose] {peso:50:mg:0}/dia, a cada 6 h (bula BR)
+> [!dose] {peso:50:mg:0:4000}/dia, a cada 6 h (bula BR)
 
-- Bacteremia ou meningite: até {peso:100:mg:0}/dia, voltando a 50 mg/kg/dia assim que possível (bula EUA).
+- Bacteremia ou meningite: até {peso:100:mg:0:4000}/dia, voltando a 50 mg/kg/dia assim que possível (bula EUA).
 
 ### Recém-nascido
 
-> [!dose] Prematuro e < 2 semanas: {peso:25:mg:0}/dia, a cada 6 h (bula BR)
+> [!dose] Prematuro e < 2 semanas: {peso:25:mg:0:4000}/dia, a cada 6 h (bula BR)
 
-- Termo, depois de 2 semanas de vida: em geral até {peso:50:mg:0}/dia (bula EUA).
+- Termo, depois de 2 semanas de vida: em geral até {peso:50:mg:0:4000}/dia (bula EUA).
 - Dosar nível sérico (bula EUA).
 
 ### Apresentações e preparo

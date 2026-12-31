@@ -37,7 +37,7 @@ atualizado: 2026-12-31
 > [!dose] Asma 6–11 anos: 1–2 mg/kg/dia, máx. 40 mg (GINA)
 
 - Menor de 2 anos: máx. 20 mg/dia; 2–5 anos: máx. 30 mg/dia; 3–5 dias, sem desmame (gina-2024).
-- Asma, por dia: {peso:1-2:mg:0}, respeitando o máximo da idade (gina-2024).
+- Asma, por dia: {peso:1-2:mg:0:40}, respeitando o máximo da idade (gina-2024).
 - Outras indicações: 0,14–2 mg/kg/dia (ou 4–60 mg/m²/dia) em 3–4 tomadas (bula-prednisolona-uniaoquimica).
 - Síndrome nefrótica (bula): 60 mg/m²/dia em 3 tomadas por 4 semanas, depois 40 mg/m² em dias alternados por 4 semanas (bula-prednisolona-uniaoquimica).
 

@@ -29,7 +29,7 @@ atualizado: 2026-12-30
 
 ### Criança
 
-> [!dose] {peso:30:mg:0}/dia VO, a cada 12 h (bula)
+> [!dose] {peso:30:mg:0:2000}/dia VO, a cada 12 h (bula)
 
 - Faringite e impetigo: pode ser em dose única diária (bula).
 - Infecção por estreptococo beta-hemolítico: pelo menos 10 dias (bula).

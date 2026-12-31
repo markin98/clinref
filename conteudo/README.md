@@ -95,7 +95,7 @@ casas decimais do resultado; `MAX` é o teto, na unidade final. Para usar `MAX`,
 | `{peso:0.05-1:mcg/min:0}` | 0,05–1 mcg/kg/min | 4–70 mcg/min (0,05–1 mcg/kg/min) |
 | `{peso:0.75:mg:1:50}` | 0,75 mg/kg, máx 50 mg | 50 mg (0,75 mg/kg, máx 50 mg) |
 
-A conduta que tiver `{peso…}` ganha no topo o campo "Peso do paciente" (30–250 kg). O peso vale
+A conduta que tiver `{peso…}` ganha no topo o campo "Peso do paciente" (2–250 kg). O peso vale
 entre telas, mas expira em 12 h, e aparece no cabeçalho enquanto estiver valendo. Funciona em
 condutas, não nas fichas de fármaco. O build recusa sintaxe errada (vírgula no número, faixa
 invertida, chave sem fechar). O conversor dos guias antigos já gera esta sintaxe.

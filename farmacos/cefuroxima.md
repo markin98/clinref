@@ -38,7 +38,7 @@ atualizado: 2026-12-30
 
 ### Criança (acima de 3 meses), EV ou IM
 
-> [!dose] {peso:30-100:mg:0}/dia, em 3–4 doses (bula BR)
+> [!dose] {peso:30-100:mg:0:6000}/dia, em 3–4 doses (bula BR)
 
 - 60 mg/kg/dia costuma bastar. **Recém-nascido:** 30–100 mg/kg/dia em 2–3 doses (bula BR).
 - **Meningite:** 150–250 mg/kg/dia EV em 3–4 doses; recém-nascido, 100 mg/kg/dia (bula BR).

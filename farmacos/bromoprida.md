@@ -28,7 +28,7 @@ atualizado: 2026-12-31
 
 > [!dose] VO: 0,5–1 mg/kg/dia em 3 tomadas (bula)
 
-- Por dia: {peso:0.5-1:mg:1} (bula-digesan).
+- Por dia: {peso:0.5-1:mg:1:60} (bula-digesan).
 - Gotas 4 mg/mL: 1–2 gotas/kg 3×/dia (bula-digesan).
 - Injetável: 0,5–1 mg/kg/dia IM ou EV (bula-digesan).
 - Atenção à reação extrapiramidal, mesmo após uma única dose (bula-digesan).

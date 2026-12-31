@@ -34,4 +34,4 @@ atualizado: 2026-12-31
 
 - Hipersensibilidade (br-siilif).
 
-**Fontes:** br-siilif
+**Fontes:** br-siilif, cmed-pmc-2026, anvisa-cmed

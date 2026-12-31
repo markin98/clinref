@@ -32,7 +32,7 @@ atualizado: 2026-12-31
 
 - 6 a 12 anos: 5 mL 3×/dia (bula-mucosolvan).
 - Gotas: < 2 anos 1 mL 2×/dia; 2–5 anos 1 mL 3×/dia; 6–12 anos 2 mL 3×/dia (bula-mucosolvan).
-- Referência: 0,5 mg/kg 3×/dia: {peso:0.5:mg:1} por dose (bula-mucosolvan).
+- Referência: 0,5 mg/kg 3×/dia: {peso:0.5:mg:1:30} por dose (bula-mucosolvan).
 - Menor de 2 anos só com prescrição (bula-mucosolvan).
 
 ### Apresentações e preparo

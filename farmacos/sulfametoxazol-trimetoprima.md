@@ -13,11 +13,11 @@ atualizado: 2026-12-30
 
 ### Pneumocistose — tratamento
 
-> [!dose] Trimetoprima {peso:15-20:mg:0:960}/dia, em doses a cada 6–8 h (bula EUA)
+> [!dose] Trimetoprima {peso:15-20:mg:0}/dia, a cada 6–8 h · sem teto nesta indicação
 
 - Sulfametoxazol vai junto, na proporção 5:1 (bula EUA).
 - EV: até 20 mg/kg/dia de trimetoprima (100 de sulfametoxazol), a cada 6 h por 14 dias (bula BR).
-- VO: a cada 6 h por 14–21 dias; máx. EV 960 mg de trimetoprima/dia (bula EUA).
+- VO: a cada 6 h por 14–21 dias; a bula cita máx. EV de 960 mg de trimetoprima/dia, que **subdosa a pneumocistose** acima de uns 60 kg: aqui vale a dose por peso (bula EUA).
 - Na pessoa com HIV, seguir a conduta [HIV](#tema-hiv).
 - **Não associar folinato (leucovorin)** no tratamento: mais falha e mortalidade (bula EUA).
 

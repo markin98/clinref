@@ -57,8 +57,8 @@ Use diante de glicemia capilar alterada: hipoglicemia, cetoacidose (CAD), estado
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Insulina regular](#farmaco-insulina-regular) | **0,1 U/kg/h** ({peso:0.1:U/h:1}) EV | CAD, com K liberado | Glicemia < 250: somar SG 5–10% e **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}); manter ~200 até resolver (ADA 2024) |
-| [Insulina regular](#farmaco-insulina-regular) | **0,05 U/kg/h** ({peso:0.05:U/h:1}) EV, sem bolus | EHH, com K > 3,3 (SBD 2025) | Glicemia 250–300: somar SG 5% e manter 200–300. Não baixar mais que 90–120 mg/dL/h |
+| [Insulina regular](#farmaco-insulina-regular) | **0,1 U/kg/h** ({peso:0.1:U/h:1}) EV | CAD, com K liberado | Glicemia < 250: somar SG 5–10% e **reduzir para 0,05 U/kg/h** ({peso:0.05:U/h:1}); manter ~200 até resolver (ADA 2024) — sem máx. definido; titular pela resposta |
+| [Insulina regular](#farmaco-insulina-regular) | **0,05 U/kg/h** ({peso:0.05:U/h:1}) EV, sem bolus — sem máx. definido; titular pela resposta | EHH, com K > 3,3 (SBD 2025) | Glicemia 250–300: somar SG 5% e manter 200–300. Não baixar mais que 90–120 mg/dL/h |
 
 - Glicemia capilar de hora em hora; eletrólitos a cada 2–4 h.
 - Queda esperada de 50–70 mg/dL/h. Se não cair: conferir acesso e bomba antes de dobrar a taxa (SBD).

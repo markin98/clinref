@@ -38,7 +38,7 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] Menor de 1 ano: {peso:500:mcg:0} (500 mcg/kg) 1×/dia (bula)
+> [!dose] Menor de 1 ano: {peso:500:mcg:0:15000} (500 mcg/kg) 1×/dia (bula)
 
 - Acima de 1 ano, como o adulto (bula).
 

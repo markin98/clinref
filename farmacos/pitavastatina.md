@@ -31,4 +31,4 @@ atualizado: 2026-12-31
 
 - Ciclosporina; insuficiência hepática aguda ou cirrose descompensada (fda-pitavastatina).
 
-**Fontes:** fda-pitavastatina
+**Fontes:** fda-pitavastatina, cmed-pmc-2026

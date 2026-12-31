@@ -26,7 +26,7 @@ atualizado: 2026-12-30
 
 ### Sedação contínua na UTI
 
-> [!dose] Manutenção: {peso:0.02-0.1:mg/h:1} (0,02–0,1 mg/kg/h; máx. 0,2) (SATI 2021)
+> [!dose] Manutenção: {peso:0.02-0.1:mg/h:1} (0,02–0,1 mg/kg/h; máx. 0,2) (SATI 2021) — sem máx. definido; titular pela resposta
 - Ataque, se preciso: 0,01–0,05 mg/kg (SATI 2021).
 - A bula brasileira é mais alta: ataque de 0,03–0,3 mg/kg e manutenção de 0,03–0,2 mg/kg/h (bula BR).
 - Hipovolemia, vasoconstrição ou hipotermia: reduzir ou omitir o ataque e reduzir a manutenção (bula BR).
@@ -35,7 +35,7 @@ atualizado: 2026-12-30
 
 ### Indução da intubação
 
-> [!dose] Idoso ou grave sem pré-medicação: {peso:0.15-0.2:mg:1} EV em 20–30 s (bula BR)
+> [!dose] Idoso ou grave sem pré-medicação: {peso:0.15-0.2:mg:1} EV em 20–30 s (bula BR) — sem máx. definido na fonte
 
 - Adulto < 60 anos: 0,2 mg/kg; sem pré-medicação, 0,3–0,35 mg/kg. Com pré-medicação no idoso ou grave, 0,05–0,15 mg/kg (bula BR).
 - Esperar 2 min para avaliar (bula BR). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).

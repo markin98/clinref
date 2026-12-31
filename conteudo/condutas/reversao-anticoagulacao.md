@@ -43,7 +43,7 @@ Use diante de sangramento grave em quem usa anticoagulante, antiagregante ou rec
 | **[Dabigatrana](#farmaco-dabigatrana)** → idarucizumabe | **5 g EV** (2 frascos de 2,5 g/50 mL), 5–10 min cada ou em bolus | 2ª dose de 5 g se voltar a sangrar, ou nova cirurgia urgente, com coagulação alargada. Contém sorbitol (intolerância à frutose) |
 | Dabigatrana **sem idarucizumabe** | Complexo protrombínico pode ser considerado | **Hemodiálise** remove a dabigatrana |
 | **[Rivaroxabana](#farmaco-rivaroxabana)**, **[apixabana](#farmaco-apixabana)** ou edoxabana → andexanete (se houver) | **400 mg em bolus (30 mg/min) + 4 mg/min por 2 h**; dose alta: **800 mg + 8 mg/min** | Dose alta: apixabana > 5 mg, rivaroxabana > 10 mg ou edoxabana > 30 mg tomada há < 8 h. Pouca disponibilidade |
-| Os mesmos, **sem andexanete** | **Complexo protrombínico {peso:50:UI:0}**; mais {peso:25:UI:0} se preciso | Fora da indicação da bula brasileira; exames não medem a reversão |
+| Os mesmos, **sem andexanete** | **Complexo protrombínico {peso:50:UI:0:5000}**; mais {peso:25:UI:0:2500} se preciso | Fora da indicação da bula brasileira; exames não medem a reversão |
 
 - [Ácido tranexâmico](#farmaco-acido-tranexamico) pode ser adjuvante.
 - Ingestão recente de rivaroxabana ou apixabana: **carvão ativado** (mais útil nas primeiras 2 h).

@@ -24,4 +24,4 @@ atualizado: 2026-12-31
 
 - Asma, insuficiência cardíaca manifesta, choque cardiogênico, BAV de 2º ou 3º grau, bradicardia grave (fda-pindolol).
 
-**Fontes:** sbc-has-2025, fda-pindolol
+**Fontes:** sbc-has-2025, fda-pindolol, anvisa-cmed

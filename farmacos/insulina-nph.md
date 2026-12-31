@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### Diabetes tipo 2: iniciar insulina basal
 
-> [!dose] 10 U ou {peso:0.1-0.2:U:0} ao deitar (PCDT)
+> [!dose] 10 U ou {peso:0.1-0.2:U:0} ao deitar (PCDT) — sem máx. definido; titular pela resposta
 
 - 0,1–0,2 U/kg; subir 2 U a cada 3 dias até a glicemia de jejum de 80–130 mg/dL (idoso comprometido: até 180) (PCDT).
 - Glicemia de jejum < 70 ou hipoglicemia noturna: reduzir 2–4 U (PCDT).

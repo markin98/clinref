@@ -31,9 +31,9 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 |---|---|---|---|
 | **[Albendazol](#farmaco-albendazol)** | 400 mg dose única; < 2 anos 200 mg | Ascaridíase, ancilostomíase (tricuríase: 400 mg/dia por 3–7 dias) | Gestante: só após o 1º trimestre; repetir na enterobíase em 2 semanas |
 | [Mebendazol](#farmaco-mebendazol) | 100 mg 12/12 h por 3 dias (≥ 2 anos); oxiúro 100 mg dose única, repetir em 2 e 4 semanas | Alternativa, tricuríase | **Não associar a metronidazol**; não usar < 1 ano |
-| **[Ivermectina](#farmaco-ivermectina)** | {peso:200:mcg:0} dose única, em jejum | **Estrongiloidíase** | SBP usa 2 dias; evitar < 15 kg e gestante |
+| **[Ivermectina](#farmaco-ivermectina)** | {peso:200:mcg:0} dose única, em jejum — sem máx. definido na fonte | **Estrongiloidíase** | SBP usa 2 dias; evitar < 15 kg e gestante |
 | [Nitazoxanida](#farmaco-nitazoxanida) | 500 mg 12/12 h por 3 dias; criança ≥ 1 ano {peso:7.5:mg:0:500} 12/12 h | Alternativa; várias parasitoses juntas | Com alimento; contraindicada em hepato ou nefropata |
-| Praziquantel | {peso:5-10:mg:0} dose única; himenolepíase {peso:25:mg:0} | Teníase e *Hymenolepis* | Teníase: fezes 1 e 3 meses depois |
+| Praziquantel | {peso:5-10:mg:0} dose única; himenolepíase {peso:25:mg:0} — sem máx. definido na fonte | Teníase e *Hymenolepis* | Teníase: fezes 1 e 3 meses depois |
 
 - **Enterobíase:** tratar quem mora junto (> 6 meses), unhas curtas, lavar roupa de cama em água quente.
 - **Neurocisticercose e hidatidose:** albendazol prolongado com avaliação especializada (ficha); examinar a retina antes.
@@ -61,7 +61,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Albendazol](#farmaco-albendazol)** | 400 mg 1×/dia | Sistêmico | 3–7 dias |
-| [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} 1×/dia | Sistêmico | 1–2 dias |
+| [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} 1×/dia — sem máx. definido na fonte | Sistêmico | 1–2 dias |
 | Tiabendazol 5% pomada | Aplicar nas lesões | Poucas lesões | |
 
 ### 5. Escabiose
@@ -74,7 +74,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Permetrina 5%](#farmaco-permetrina)** | Do pescoço aos pés à noite, lavar após 8–14 h (criança: incluir couro cabeludo e face) | 1ª escolha, ≥ 2 meses | SBP: repetir em 7 e 14 dias; a bula, só se houver ácaro vivo aos 14 dias |
-| [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} | Alternativa, ≥ 15 kg | SBP repete em 7 dias; não na gestação |
+| [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} — sem máx. definido na fonte | Alternativa, ≥ 15 kg | SBP repete em 7 dias; não na gestação |
 | Enxofre 5–10% creme | 3 noites, lavar de manhã | < 2 meses e gestação | Repetir em 7 dias |
 
 - **Crostosa** (imunossuprimido, muito contagiosa): permetrina 3 noites seguidas, pausa de 7 dias e repetir até curar **+** ivermectina nos dias 1, 2 e 8 (graves: mais doses). Especialista.
@@ -90,7 +90,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 |---|---|---|---|
 | **[Permetrina 1%](#farmaco-permetrina)** | Cabelo limpo e úmido, 10 min e enxaguar | 1ª opção, ≥ 2 meses | Repetir após 7–10 dias; pente fino |
 | Dimeticona 4% loção | Conforme o rótulo | Resistência; ação física | Repetir após 7–10 dias |
-| [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} | Falha do tópico, ≥ 15 kg | Repetir em 7–14 dias; graves até 400 mcg/kg |
+| [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} — sem máx. definido na fonte | Falha do tópico, ≥ 15 kg | Repetir em 7–14 dias; graves até 400 mcg/kg |
 
 - Lavar a quente roupas, pentes e acessórios; o que não puder, guardar 2 semanas. Não usar querosene nem inseticida.
 
@@ -116,9 +116,9 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| Griseofulvina | < 50 kg: {peso:15-20:mg:0}/dia; ≥ 50 kg: 1 g/dia | 1ª escolha na criança (*Microsporum*) | 8 semanas, com refeição gordurosa |
+| Griseofulvina | < 50 kg: {peso:15-20:mg:0:1000}/dia; ≥ 50 kg: 1 g/dia | 1ª escolha na criança (*Microsporum*) | 8 semanas, com refeição gordurosa |
 | **[Terbinafina](#farmaco-terbinafina)** | < 20 kg: 62,5 mg; 20–40 kg: 125 mg; > 40 kg: 250 mg/dia | *Trichophyton* | 4 semanas; fígado e hemograma |
-| [Fluconazol](#farmaco-fluconazol) | {peso:6:mg:0}/dia | Alternativa | 3–6 semanas |
+| [Fluconazol](#farmaco-fluconazol) | {peso:6:mg:0:400}/dia — máx. 400 mg/dia | Alternativa | 3–6 semanas |
 
 - Xampu de cetoconazol 2% ou sulfeto de selênio reduz a transmissão. Examinar família e animais.
 - **Kerion** (placa inflamada): tratar por via oral sem demora (risco de alopecia).

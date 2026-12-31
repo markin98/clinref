@@ -2,7 +2,7 @@
 farmaco: Trimebutina
 classe_app: GI
 subclasse: Modulador da motilidade (antiespasmódico)
-marcas: Debridat
+marcas: Digedrat, Irritratil, Trimeb
 uso: Dor e distúrbios funcionais do intestino.
 alertas: Dose e restrições aqui são do registro romeno, não da bula brasileira.
 status: rascunho
@@ -29,4 +29,4 @@ atualizado: 2026-12-31
 
 - Hipersensibilidade (br-debridat-ro).
 
-**Fontes:** br-debridat-ro
+**Fontes:** br-debridat-ro, cmed-pmc-2026

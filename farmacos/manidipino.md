@@ -42,4 +42,4 @@ atualizado: 2026-12-31
 
 - Cimetidina aumenta o efeito; pode elevar a digoxina; fenitoína, carbamazepina e fenobarbital reduzem o nível (br-manivasc).
 
-**Fontes:** sbc-has-2025, br-manivasc
+**Fontes:** sbc-has-2025, br-manivasc, cmed-pmc-2026

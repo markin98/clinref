@@ -38,16 +38,16 @@ atualizado: 2026-12-30
 
 ### Meningite e septicemia — criança (fora do período neonatal)
 
-> [!dose] {peso:150-200:mg:0}/dia na meningite (bula EUA)
+> [!dose] {peso:150-200:mg:0:12000}/dia na meningite (bula EUA)
 
 - A cada 3–4 h (bula EUA). Divergência: a brasileira aceita 100–200 mg/kg/dia (bula BR).
 - Recém-nascido e faixas por idade: ver [Meningite](#tema-meningite).
 
 ### Outras infecções — criança < 40 kg
 
-> [!dose] Respiratória: {peso:25-50:mg:0}/dia, a cada 6–8 h (bula BR)
+> [!dose] Respiratória: {peso:25-50:mg:0:12000}/dia, a cada 6–8 h (bula BR)
 
-- Digestiva, urinária e pneumonia: {peso:50-100:mg:0}/dia, a cada 6–8 h (bula BR). A americana usa 50 mg/kg/dia na digestiva e urinária (bula EUA).
+- Digestiva, urinária e pneumonia: {peso:50-100:mg:0:12000}/dia, a cada 6–8 h (bula BR). A americana usa 50 mg/kg/dia na digestiva e urinária (bula EUA).
 - Não passar da dose do adulto (bula BR).
 
 ### Duração

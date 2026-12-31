@@ -60,4 +60,4 @@ atualizado: 2026-12-31
 
 - Enzimas hepáticas e lípides em jejum: antes, 1 mês depois e a cada 3 meses (br-isotretinoina).
 
-**Fontes:** br-isotretinoina, sbd-isotretinoina-2020
+**Fontes:** br-isotretinoina, sbd-isotretinoina-2020, cmed-pmc-2026

@@ -30,4 +30,4 @@ atualizado: 2026-12-31
 
 - Reação de hipersensibilidade grave prévia (fda-alogliptina).
 
-**Fontes:** fda-alogliptina
+**Fontes:** fda-alogliptina, cmed-pmc-2026

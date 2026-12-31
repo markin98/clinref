@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### Sequência rápida
 
-> [!dose] {peso:1.2:mg:0} EV (DAS 2025)
+> [!dose] {peso:1.2:mg:0} EV (DAS 2025) — sem máx. definido na fonte
 
 - Bula brasileira: **1 mg/kg**, com condições de intubação em 60 s; com 0,6 mg/kg, esperar 90 s (bula BR).
 - Ele ou a succinilcolina, se ela não for contraindicada (SCCM). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).

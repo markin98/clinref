@@ -32,7 +32,7 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] {peso:10:mg:0} (10 mg/kg) 12/12 h; máx. 30 mg/kg 12/12 h (bula)
+> [!dose] {peso:10:mg:0:1500} (10 mg/kg) 12/12 h; máx. 30 mg/kg 12/12 h (bula)
 
 - Terapia adjuvante, de 6 a 17 anos com menos de 50 kg; subir no máximo 10 mg/kg por tomada a cada 2 semanas (bula).
 - A bula brasileira não cobre menores de 6 anos com comprimido nem injetável.

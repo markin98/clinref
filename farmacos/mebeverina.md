@@ -29,4 +29,4 @@ atualizado: 2026-12-31
 
 - Hipersensibilidade (br-duspatalin).
 
-**Fontes:** br-duspatalin
+**Fontes:** br-duspatalin, cmed-pmc-2026

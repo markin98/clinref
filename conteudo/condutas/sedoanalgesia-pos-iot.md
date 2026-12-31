@@ -31,6 +31,8 @@ Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor 
 | [Morfina](#farmaco-morfina) | 0,07–0,5 mg/kg/h | 20 mg em 100 mL de SF 0,9% (0,2 mg/mL): {peso:0.35-2.5:mL/h:1} | Acumula na disfunção renal; evitar na hepática |
 | Remifentanil | 0,5–15 mcg/kg/h | Bomba de infusão, pela apresentação local | Sem ajuste renal ou hepático; hiperalgesia ao parar |
 
+Infusões em mL/h sem máx. definido; titular pela resposta.
+
 ### 3. Sedação, se ainda precisar
 
 > [!resumo] propofol · dexmedetomidina · midazolam · cetamina
@@ -41,6 +43,8 @@ Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor 
 | [Dexmedetomidina](#farmaco-dexmedetomidina) | 0,2–0,7 mcg/kg/h (até 1,4) | 2 mL + 48 mL de SF 0,9% (4 mcg/mL): {peso:0.05-0.175:mL/h:1} | Sedação leve; bradicardia, hipotensão. Sem ataque |
 | [Midazolam](#farmaco-midazolam) | 0,02–0,1 mg/kg/h (máx. 0,2) | 20 mL + 80 mL de SF 0,9% (1 mg/mL): {peso:0.02-0.1:mL/h:1} | Preferir propofol ou dexmedetomidina; acumula em rim e fígado |
 | [Cetamina](#farmaco-cetamina) | 0,1–0,4 mg/kg/h (máx. 2) | 10 mL + 240 mL de SF 0,9% (2 mg/mL): {peso:0.05-0.2:mL/h:1} | Adjuvante, poupa opioide; alucinação |
+
+Infusões em mL/h sem máx. definido; titular pela resposta.
 
 - **Agitado com a sedação correndo:** procurar a causa antes de subir a dose (diagnóstico diferencial, abaixo).
 - A atualização de 2025 da diretriz sugere **dexmedetomidina em vez de propofol**.
@@ -58,6 +62,8 @@ Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor 
 |---|---|---|
 | [Cisatracúrio](#farmaco-cisatracurio) | 3 mcg/kg/min (0,5–10) | 50 mL + 50 mL de SF 0,9% (1 mg/mL): {peso:0.18:mL/h:1} |
 | [Rocurônio](#farmaco-rocuronio) | 5–10 mcg/kg/min (AMIB/SBPT 2024) | 10 mL + 90 mL de SF 0,9% (1 mg/mL): {peso:0.3-0.6:mL/h:1} |
+
+Infusões em mL/h sem máx. definido; titular pela resposta.
 
 - **Proteger os olhos** (lubrificante e pálpebras fechadas). Não titular só pelo TOF. No obeso, peso ideal ou ajustado.
 

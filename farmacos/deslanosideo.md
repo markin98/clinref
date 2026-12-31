@@ -34,7 +34,7 @@ atualizado: 2026-12-30
 
 > [!dose] Rápida: 0,02–0,04 mg/kg/dia em 1–3 doses (bula BR)
 
-- Por peso: {peso:0.02-0.04:mg/dia:2}. EV ou IM.
+- Por peso: {peso:0.02-0.04:mg/dia:2:2}. EV ou IM.
 
 ### Apresentações e preparo
 

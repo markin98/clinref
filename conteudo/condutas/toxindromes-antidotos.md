@@ -78,9 +78,9 @@ Use diante de suspeita de intoxicação ou rebaixamento sem causa clara. **Metad
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Bicarbonato de sódio](#farmaco-bicarbonato-sodio) | {peso:1-2:mEq:0} EV em bolus, repetir até estreitar o QRS | Bloqueio de canal de sódio: **QRS > 100 ms**, arritmia ventricular ou hipotensão no tricíclico | pH máximo 7,55. |
+| [Bicarbonato de sódio](#farmaco-bicarbonato-sodio) | {peso:1-2:mEq:0} EV em bolus, repetir até estreitar o QRS — sem máx. definido; titular pela resposta | Bloqueio de canal de sódio: **QRS > 100 ms**, arritmia ventricular ou hipotensão no tricíclico | pH máximo 7,55. |
 | [Gluconato de cálcio](#farmaco-gluconato-calcio) 10% | 30–60 mL EV, repetir a cada 10 min, até 4 doses | Bloqueador de canal de cálcio (e betabloqueador com hipotensão) | Dosar o cálcio depois. Cloreto de cálcio 10% (10–20 mL) só em acesso central. |
-| [Insulina regular](#farmaco-insulina-regular) em alta dose | {peso:1:U:0} em bolus + {peso:1:U/h:0}; titular até {peso:10:U/h:0} | Choque, sobretudo com disfunção do VE | Glicose junto; vigiar glicemia e potássio; efeito em 30–60 min. |
+| [Insulina regular](#farmaco-insulina-regular) em alta dose | {peso:1:U:0} em bolus + {peso:1:U/h:0}; titular até {peso:10:U/h:0} — sem máx. definido; titular pela resposta | Choque, sobretudo com disfunção do VE | Glicose junto; vigiar glicemia e potássio; efeito em 30–60 min. |
 
 - Primeira linha no choque: volume com cautela, cálcio, **noradrenalina ou adrenalina** e insulina. Atropina se bradicardia.
 - Glucagon no betabloqueador: só depois de discutir com o toxicologista.
@@ -94,7 +94,7 @@ Use diante de suspeita de intoxicação ou rebaixamento sem causa clara. **Metad
 - **[Atropina](#farmaco-atropina) 1–6 mg EV, dobrando a cada 5 min** até atropinizar; não há dose máxima.
 - **Alvos: ausculta limpa, FC > 80 e PAS > 80 mmHg.** A pupila não é alvo.
 - Depois: infusão de 10–20% da dose total de ataque por hora, em via própria. Toxicidade atropínica (delírio, hipertermia, íleo, retenção): parar 30 min e voltar com 20% a menos.
-- Criança: 0,02–0,06 mg/kg ({peso:0.02-0.06:mg:2}), dobrando até a resposta.
+- Criança: 0,02–0,06 mg/kg ({peso:0.02-0.06:mg:2}), dobrando até a resposta; sem dose máxima (bula BR).
 - **O Ministério da Saúde não recomenda oximas (pralidoxima)** nesta intoxicação, nem carvão de rotina.
 - Moderada ou grave: UTI.
 
@@ -106,8 +106,8 @@ Suspeitar de **acidose com ânion-gap e gap osmolar altos** (> 10); no metanol, 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Fomepizol | {peso:15:mg:0} EV em 30 min; depois {peso:10:mg:0} 12/12 h por 4 doses, então {peso:15:mg:0} 12/12 h. Na diálise, a cada 4 h | Intoxicação confirmada ou suspeita | Diluir em 100 mL de SF 0,9% ou SG 5%. Manter até álcool tóxico < 25 mg/dL. |
-| Etanol 10% EV | {peso:8:mL:0} em 30–60 min; depois {peso:0.8-1.3:mL/h:0} (etilista {peso:1.5:mL/h:0}; na diálise {peso:2.5-3.5:mL/h:0}) | Alternativa ao fomepizol | 100 mL de etanol absoluto + 900 mL de SG 5%. Alvo de etanolemia 100–150 mg/dL; glicemia e etanolemia a cada 1–2 h. |
+| Fomepizol | {peso:15:mg:0} EV em 30 min; depois {peso:10:mg:0} 12/12 h por 4 doses, então {peso:15:mg:0} 12/12 h. Na diálise, a cada 4 h — sem máx. definido na fonte | Intoxicação confirmada ou suspeita | Diluir em 100 mL de SF 0,9% ou SG 5%. Manter até álcool tóxico < 25 mg/dL. |
+| Etanol 10% EV | {peso:8:mL:0} em 30–60 min; depois {peso:0.8-1.3:mL/h:0} (etilista {peso:1.5:mL/h:0}; na diálise {peso:2.5-3.5:mL/h:0}) — sem máx. definido; titular pela resposta | Alternativa ao fomepizol | 100 mL de etanol absoluto + 900 mL de SG 5%. Alvo de etanolemia 100–150 mg/dL; glicemia e etanolemia a cada 1–2 h. |
 | Ácido folínico | 30 mg EV 6/6 h por 48 h | Metanol | — |
 
 - Bicarbonato pela gasometria; convulsão: benzodiazepínico.

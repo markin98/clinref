@@ -18,12 +18,12 @@ atualizado: 2026-12-30
 
 > [!dose] 100 mcg EV 1–2 min antes da indução (bula do etomidato)
 
-- Dose baixa da bula: {peso:2:mcg:0} (bula BR).
+- Dose baixa da bula: {peso:2:mcg:0} (bula BR); sem máx. definido na fonte.
 - Permite menos hipnótico e dá mais estabilidade (DAS UTI). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
 
 ### Analgesia de procedimento e dor aguda
 
-> [!dose] 50–100 mcg IM ou EV lento · dose baixa {peso:2:mcg:0} (bula BR)
+> [!dose] 50–100 mcg IM ou EV lento · dose baixa {peso:2:mcg:0} (bula BR) — sem máx. definido na fonte
 
 - Dose baixa para procedimento de dor leve (bula BR).
 - Pré-medicação: 50–100 mcg IM 30–60 min antes (bula BR).

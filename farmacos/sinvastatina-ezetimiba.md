@@ -31,4 +31,4 @@ atualizado: 2026-12-31
 
 - Inibidor forte de CYP3A4 (azólicos, macrolídeos, antivirais), ciclosporina, danazol, insuficiência hepática aguda ou cirrose descompensada (fda-sinva-eze).
 
-**Fontes:** fda-sinva-eze
+**Fontes:** fda-sinva-eze, cmed-pmc-2026

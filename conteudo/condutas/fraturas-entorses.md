@@ -3,7 +3,7 @@ titulo: Entorses, contusões e fraturas
 area: emerg
 ordem: 40
 tags: ortopedia trauma entorse torção tornozelo pé joelho Ottawa contusão fratura exposta tala gesso imobilização PRICE síndrome compartimental fasciotomia escafoide encaminhar ortopedista
-fontes: msd-fraturas, msd-entorse-tornozelo, ramb-entorse-2009, cbr-trauma-joelho, msd-compartimental
+fontes: msd-fraturas, msd-entorse-tornozelo, ramb-entorse-2009, cbr-trauma-joelho, msd-compartimental, bvs-fratura-exposta
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -24,7 +24,9 @@ Avaliar **perfusão, sensibilidade e movimento distais** à lesão, e a articula
 | Fratura exposta | Curativo estéril, antibiótico EV (ideal na 1ª hora), [tétano](#tema-acidente-perfurocortante) e cirurgia |
 | Suspeita de síndrome compartimental | Passo 2 |
 
-> [!nota] Fratura exposta: o MSD cita como exemplo cefalosporina de 2ª geração ([cefuroxima](#farmaco-cefuroxima)) com aminoglicosídeo ([gentamicina](#farmaco-gentamicina)).
+> [!nota] **Fratura exposta:** no adulto, [cefazolina](#farmaco-cefazolina) 2 g EV a cada 8 h (Gustilo I–II); no tipo III, somar [gentamicina](#farmaco-gentamicina) 240 mg/dia. Manter nas primeiras 24 h, sem passar de 72 h.
+
+- Na sala de emergência: tirar só a sujeira grosseira, curativo estéril e imobilizar. Lavagem exaustiva e desbridamento são no centro cirúrgico.
 
 ### 2. Síndrome compartimental
 
@@ -95,7 +97,7 @@ Um destes:
 |---|---|---|---|
 | **[Dipirona](#farmaco-dipirona)** | Adulto: até 1 g, até 4×/dia. Criança: {peso:8-16:mg:0:1000} por dose, até 4×/dia | Dor | Agranulocitose; ver ficha |
 | [Paracetamol](#farmaco-paracetamol) | Adulto: 0,5–1 g a cada 6–8 h; máx. 4 g/dia. Criança: {peso:15:mg:0:480} a cada 6 h | Dor | Cuidado no fígado |
-| [Ibuprofeno](#farmaco-ibuprofeno) | Adulto: 400–600 mg VO 6–8 h; máx. 2,4 g/dia. Criança: {peso:20-30:mg:0}/dia, 6–8 h | Dor com inflamação (entorse, contusão) | Menor tempo; evitar no rim, úlcera, anticoagulante |
+| [Ibuprofeno](#farmaco-ibuprofeno) | Adulto: 400–600 mg VO 6–8 h; máx. 2,4 g/dia. Criança: {peso:20-30:mg:0:2400}/dia, 6–8 h | Dor com inflamação (entorse, contusão) | Menor tempo; evitar no rim, úlcera, anticoagulante |
 
 Dor intensa: [analgésicos e AINE](#tema-analgesicos-aine).
 

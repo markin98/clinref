@@ -17,7 +17,7 @@ atualizado: 2026-12-30
 
 ### TVP e TEP — tratamento
 
-> [!dose] {peso:1:mg:0} SC 12/12 h · ou {peso:1.5:mg:0} 1×/dia (bula BR)
+> [!dose] {peso:1:mg:0} SC 12/12 h · ou {peso:1.5:mg:0} 1×/dia (bula BR) — sem máx. definido na fonte
 
 - Caso complicado: preferir 1 mg/kg a cada 12 h (bula BR). A bula americana reserva a dose única diária ao internado (bula EUA).
 - **Câncer ativo:** 1 mg/kg 12/12 h por 5–10 dias, depois 1,5 mg/kg 1×/dia por até 6 meses (bula BR).
@@ -26,18 +26,18 @@ atualizado: 2026-12-30
 
 ### Angina instável e IAM sem supra
 
-> [!dose] {peso:1:mg:0} SC a cada 12 h, com AAS (bula BR)
+> [!dose] {peso:1:mg:0} SC a cada 12 h, com AAS (bula BR) — sem máx. definido na fonte
 
 - AAS 100–325 mg/dia; manter por no mínimo 2 dias e até estabilizar; em geral, 2 a 8 dias (bula BR). Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 
 ### IAM com supra
 
-> [!dose] < 75 anos: 30 mg EV + {peso:1:mg:0} SC 12/12 h (bula BR)
+> [!dose] < 75 anos: 30 mg EV + {peso:1:mg:0:100} SC; depois {peso:1:mg:0} SC 12/12 h (sem máx. definido) (bula BR)
 
 - **Menor de 75 anos:** bolus EV junto com a 1ª dose SC; no máximo 100 mg em cada uma das 2 primeiras doses SC (bula BR).
-- **75 anos ou mais: sem bolus; {peso:0.75:mg:0} SC a cada 12 h**, no máximo 75 mg em cada uma das 2 primeiras doses (bula BR).
+- **75 anos ou mais: sem bolus; {peso:0.75:mg:0:75} SC nas 2 primeiras doses; depois {peso:0.75:mg:0} SC a cada 12 h**, no máximo 75 mg em cada uma das 2 primeiras doses (bula BR).
 - Com trombolítico: dar entre 15 min antes e 30 min depois do início da trombólise. Duração: 8 dias ou até a alta (bula BR).
-- Angioplastia: última dose SC há menos de 8 h, nada a mais; há mais de 8 h, {peso:0.3:mg:0} EV em bolus antes de insuflar o balão (bula BR).
+- Angioplastia: última dose SC há menos de 8 h, nada a mais; há mais de 8 h, {peso:0.3:mg:0} EV em bolus antes de insuflar o balão (bula BR); sem máx. definido na fonte.
 
 ### Profilaxia de TEV
 
@@ -73,7 +73,7 @@ atualizado: 2026-12-30
 | ClCr | Dose |
 |---|---|
 | ≥ 30 mL/min | Sem ajuste; vigiar sangramento com ClCr 30–80 (bula BR) |
-| **< 30 mL/min** | Profilaxia: **20 mg SC 1 vez ao dia** (bula americana: 30 mg) · TVP ou TEP, angina instável, IAM sem supra: **{peso:1:mg:0} SC 1 vez ao dia** · IAM com supra < 75 anos: 30 mg EV + {peso:1:mg:0} SC, depois {peso:1:mg:0} SC 1 vez ao dia · ≥ 75 anos: {peso:1:mg:0} SC 1 vez ao dia, sem bolus; 1ª dose SC no máx. 100 mg (bula BR) |
+| **< 30 mL/min** | Profilaxia: **20 mg SC 1 vez ao dia** (bula americana: 30 mg) · TVP ou TEP, angina instável, IAM sem supra: **{peso:1:mg:0} SC 1 vez ao dia** · IAM com supra < 75 anos: 30 mg EV + {peso:1:mg:0} SC, depois {peso:1:mg:0} SC 1 vez ao dia · ≥ 75 anos: {peso:1:mg:0} SC 1 vez ao dia, sem bolus; 1ª dose SC no máx. 100 mg (bula BR) — sem máx. definido na fonte |
 
 - Na insuficiência renal, pode causar **hipercalemia** (bula BR).
 - Na TVP ou TEP com ClCr < 15 mL/min, a HBPM (ou a heparina não fracionada) é uma das opções do NICE (NICE).

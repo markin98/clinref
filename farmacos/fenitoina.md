@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 ### Estado de mal epiléptico (adulto)
 
 > [!dose] 20 mg/kg EV, no máximo 50 mg/min (revisão brasileira 2022)
-- Por peso: {peso:20:mg:0}. A bula brasileira dá 10–15 mg/kg (bula BR).
+- Por peso: {peso:20:mg:0:1500}. A bula brasileira dá 10–15 mg/kg (bula BR).
 - AES 2016 usa 20 mg EF/kg na forma de **fosfenitoína** (máx. 1.500 mg EF) (AES).
 - Benzodiazepínico EV junto: a fenitoína é lenta para parar a crise sozinha (bula EUA).
 - Não usar IM no estado de mal: o pico pode levar 24 h (bula EUA).
@@ -44,7 +44,7 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] Ataque {peso:20:mg:0} EV (20 mg/kg) (AES 2016)
+> [!dose] Ataque {peso:20:mg:0:1500} EV (20 mg/kg) (AES 2016)
 - A AES dá a dose em equivalentes de fenitoína, na forma de fosfenitoína (AES 2016).
 - A bula brasileira dá 10–15 mg/kg (bula BR).
 - **No máximo 1–3 mg/kg/min ou 50 mg/min, o que for mais lento** (bula EUA). A bula brasileira imprime "1 a 3 mg/kg/dia" como velocidade, aparente erro.

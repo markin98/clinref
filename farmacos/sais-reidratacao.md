@@ -22,7 +22,7 @@ atualizado: 2026-12-30
 
 ### Plano B — com desidratação, na unidade
 
-> [!dose] {peso:50-100:mL} de SRO VO em 4–6 h (MS)
+> [!dose] {peso:50-100:mL} de SRO VO em 4–6 h (MS) — sem máx. definido; titular pela resposta
 
 - O volume é só a orientação inicial: dar continuamente, conforme a sede, até sumirem os sinais de desidratação (MS).
 - O rótulo do Hidraplex traz 100–150 mL/kg em 4–6 h (bula).

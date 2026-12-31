@@ -118,9 +118,9 @@ Outros com ficha: [glimepirida](#farmaco-glimepirida), [linagliptina](#farmaco-l
 
 | Insulina | Dose | Quando usar | Ajuste e cuidados |
 |---|---|---|---|
-| **[NPH](#farmaco-insulina-nph)** | 10 U ou {peso:0.1-0.2:U:0} ao deitar | Basal inicial | Jejum > 130: +2 U; < 70: −4 U ou −10% (o que for maior); depois 2 doses |
+| **[NPH](#farmaco-insulina-nph)** | 10 U ou {peso:0.1-0.2:U:0} ao deitar — sem máx. definido; titular pela resposta | Basal inicial | Jejum > 130: +2 U; < 70: −4 U ou −10% (o que for maior); depois 2 doses |
 | [Degludeca](#farmaco-insulina-degludeca) · [glulisina](#farmaco-insulina-glulisina) | Ver a ficha | Basal ultralonga · refeição | Hipoglicemia |
-| [Glargina](#farmaco-insulina-glargina) | Até 10 U ou {peso:0.2:U:0} 1×/dia | Hipoglicemia com NPH, idoso | De NPH 1×: mesma dose; de NPH 2×: 80% do total |
+| [Glargina](#farmaco-insulina-glargina) | Até 10 U ou {peso:0.2:U:0} 1×/dia — sem máx. definido; titular pela resposta | Hipoglicemia com NPH, idoso | De NPH 1×: mesma dose; de NPH 2×: 80% do total |
 | [Regular](#farmaco-insulina-regular) ou [rápida](#farmaco-insulina-rapida) | 3–4 U antes da refeição principal | Pós-prandial alto | Regular 30 min antes; análogo 0–15 min |
 
 - Manter metformina e iSGLT2 quando possível; depois de estabilizar, reavaliar se dá para trocar por remédios não insulínicos.

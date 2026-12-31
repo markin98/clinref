@@ -34,7 +34,7 @@ atualizado: 2026-12-31
 
 > [!dose] A partir de 1 ano: 7,5 mg/kg 12/12 h por 3 dias (bula)
 
-- Por dose: {peso:7.5:mg:0}, ou 0,375 mL/kg da suspensão: {peso:0.375:mL:1} (bula-annita).
+- Por dose: {peso:7.5:mg:0:500}, ou 0,375 mL/kg da suspensão: {peso:0.375:mL:1:25} (bula-annita).
 - Comprimido só a partir de 12 anos (bula-annita).
 
 ### Apresentações e preparo

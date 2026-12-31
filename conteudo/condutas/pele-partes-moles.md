@@ -35,9 +35,9 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 |---|---|---|---|
 | **[Cefalexina](#farmaco-cefalexina)** | Adulto: 500 mg VO 8/8 h. Criança: {peso:25:mg:0:625} 12/12 h (≥ 30 kg: dose de adulto) | 1ª escolha | 5 dias; estender se não melhorou |
 | [Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato) | Adulto: 500/125 mg VO 8/8 h | Alternativa da 1ª escolha; espectro mais largo | 5 dias |
-| [Clindamicina](#farmaco-clindamicina) | Adulto: 300–450 mg VO 6/6 h. Criança: {peso:8-20:mg:0}/dia em 3–4 doses (bula) | Alergia a penicilina ou quando precisa cobrir MRSA | 5 dias; diarreia |
-| [Cefazolina](#farmaco-cefazolina) | Adulto: 1 g EV 8/8 ou 6/6 h. Criança: {peso:100:mg:0}/dia em 3–4 doses (bula) | Internado, sem resposta ou sem VO | Passar para VO ao melhorar |
-| [Oxacilina](#farmaco-oxacilina) | Adulto: 1–2 g EV 4/4–6/6 h. Criança: {peso:100:mg:0}/dia (bula) | Alternativa EV | Flebite |
+| [Clindamicina](#farmaco-clindamicina) | Adulto: 300–450 mg VO 6/6 h. Criança: {peso:8-20:mg:0:1800}/dia em 3–4 doses (bula) | Alergia a penicilina ou quando precisa cobrir MRSA | 5 dias; diarreia |
+| [Cefazolina](#farmaco-cefazolina) | Adulto: 1 g EV 8/8 ou 6/6 h. Criança: {peso:100:mg:0:6000}/dia em 3–4 doses (bula) | Internado, sem resposta ou sem VO | Passar para VO ao melhorar |
+| [Oxacilina](#farmaco-oxacilina) | Adulto: 1–2 g EV 4/4–6/6 h. Criança: {peso:100:mg:0:12000}/dia (bula) | Alternativa EV | Flebite |
 
 - **Cobrir MRSA** se: trauma penetrante, droga injetável, secreção purulenta, MRSA conhecido (colonização ou outra infecção) ou SIRS. VO: clindamicina sozinha, ou [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) / [doxiciclina](#farmaco-doxiciclina) **junto** com o betalactâmico. EV: [vancomicina](#farmaco-vancomicina).
 - Elevar o membro; tratar edema e micose interdigital (porta de entrada).
@@ -51,7 +51,7 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 |---|---|---|---|
 | **Mupirocina 2%** | 1 aplicação 12/12 h | Localizado, não bolhoso | 5 dias |
 | **[Cefalexina](#farmaco-cefalexina)** | Adulto: 500 mg VO 8/8 h. Criança: {peso:25:mg:0:625} 12/12 h | Muitas lesões, ectima ou surto | 5 dias (OMS); a IDSA usa 7 |
-| [Clindamicina](#farmaco-clindamicina) | Adulto: 300–450 mg VO 6/6 h. Criança: {peso:8-20:mg:0}/dia em 3–4 doses (bula) | Alergia ou MRSA | 7 dias |
+| [Clindamicina](#farmaco-clindamicina) | Adulto: 300–450 mg VO 6/6 h. Criança: {peso:8-20:mg:0:1800}/dia em 3–4 doses (bula) | Alergia ou MRSA | 7 dias |
 | [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) | Adulto: 800/160 mg VO 12/12 h. Criança: trimetoprima {peso:8:mg:0:320}/dia, 12/12 h | Alergia ou MRSA | 7 dias |
 
 ### 4. Abscesso, furúnculo e carbúnculo
@@ -67,7 +67,7 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 |---|---|---|---|
 | **[Cefalexina](#farmaco-cefalexina)** | Adulto: 500 mg VO 8/8 h. Criança: {peso:25:mg:0:625} 12/12 h | Antibiótico indicado, sem MRSA | 5–10 dias |
 | [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) | Adulto: 800/160 mg VO 12/12 h. Criança: trimetoprima {peso:8:mg:0:320}/dia, 12/12 h | MRSA ou alergia | 5–10 dias |
-| [Clindamicina](#farmaco-clindamicina) | Adulto: 300–450 mg VO 6/6 h. Criança: {peso:8-20:mg:0}/dia em 3–4 doses (bula) | MRSA ou alergia | 5–10 dias |
+| [Clindamicina](#farmaco-clindamicina) | Adulto: 300–450 mg VO 6/6 h. Criança: {peso:8-20:mg:0:1800}/dia em 3–4 doses (bula) | MRSA ou alergia | 5–10 dias |
 | [Vancomicina](#farmaco-vancomicina) | Ver ficha (dose por peso e nível) | Grave, internado | Vigiar rim |
 
 ### 5. Mordedura

@@ -17,7 +17,7 @@ atualizado: 2026-12-30
 
 > [!dose] 15 mg/kg EV em dose única (AES 2016)
 
-- Por peso: {peso:15:mg:0}.
+- Por peso: {peso:15:mg:0}; sem máx. definido na fonte.
 - **No máximo 60 mg/min** (bula BR).
 - A bula brasileira dá 200–320 mg EV no adulto, repetidos a cada 6 h se preciso (bula BR).
 - O pico no cérebro leva ≥ 15 min: **esperar o efeito antes de repetir** — injetar até a crise parar leva a depressão grave (bula EUA).
@@ -45,7 +45,7 @@ atualizado: 2026-12-30
 
 > [!dose] Estado de mal: 15–20 mg/kg EV em 10–15 min (bula BR)
 
-- Por peso: {peso:15-20:mg:0}.
+- Por peso: {peso:15-20:mg:0}; sem máx. definido na fonte.
 - **Recém-nascido:** a formulação com álcool benzílico (caso da americana) não é recomendada, pelo risco de "gasping" fatal (bula EUA).
 - Outras crises agudas: 3–5 mg/kg/dia IM ou EV (bula BR).
 

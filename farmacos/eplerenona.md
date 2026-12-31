@@ -26,4 +26,4 @@ atualizado: 2026-12-31
 - K > 5,5 no início, ClCr ≤ 30, inibidor forte de CYP3A4 (fda-eplerenona).
 - Na hipertensão também: diabetes tipo 2 com microalbuminúria, creatinina > 2,0 (homem) ou > 1,8 (mulher), ClCr < 50, suplemento de potássio ou poupador (fda-eplerenona).
 
-**Fontes:** sbc-has-2025, fda-eplerenona
+**Fontes:** sbc-has-2025, fda-eplerenona, cmed-pmc-2026

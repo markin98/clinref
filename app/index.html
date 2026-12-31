@@ -465,7 +465,7 @@ let quickSelection=quickManual||QUICK_DEFAULTS;
 /* ---------- DOSE POR PESO ---------- */
 /* {peso:K1[-K2]:UNIDADE[:CASAS][:MAX]} — ver conteudo/README.md. O peso vale entre telas, mas
    expira em 12 h: o peso do paciente de ontem não pode virar a conta de hoje sem ninguém ver. */
-const PESO_MIN=30,PESO_MAX=250,PESO_VALIDADE=12*3600e3;
+const PESO_MIN=2,PESO_MAX=250,PESO_VALIDADE=12*3600e3;
 let peso=(()=>{const p=LS.get('peso',null);return p&&p.kg>=PESO_MIN&&p.kg<=PESO_MAX&&Date.now()-p.t<PESO_VALIDADE?p.kg:null})();
 const nf=(v,d)=>v.toLocaleString('pt-BR',{maximumFractionDigits:d});
 const porKg=u=>u.replace(/^[^/]+/,'$&/kg');

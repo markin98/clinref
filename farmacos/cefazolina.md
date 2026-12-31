@@ -37,7 +37,7 @@ atualizado: 2026-12-30
 
 ### Criança
 
-> [!dose] Leve: {peso:25-50:mg:0}/dia · grave: {peso:100:mg:0}/dia, em 3–4 doses (bula BR)
+> [!dose] Leve: {peso:25-50:mg:0:6000}/dia · grave: {peso:100:mg:0:6000}/dia, em 3–4 doses (bula BR)
 
 - A partir de 1 mês: 6,25–12,5 mg/kg de 6/6 h (leve) ou 25 mg/kg de 6/6 h (grave) (bula BR).
 - **Menor de 1 mês:** 20 mg/kg a cada 8 ou 12 h (bula BR).

@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### Intubação
 
-> [!dose] Adulto: {peso:0.15-0.2:mg:1} EV em 5–10 s (bula EUA)
+> [!dose] Adulto: {peso:0.15-0.2:mg:1} EV em 5–10 s (bula EUA) — sem máx. definido na fonte
 
 - Intubação em ~2 min (bula BR).
 - Manutenção em bolus: **0,03 mg/kg** dá ~20 min a mais de bloqueio (bula BR).

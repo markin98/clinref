@@ -17,7 +17,7 @@ atualizado: 2026-12-30
 
 > [!dose] 1–2 g EV; repetir a cada 6 h se preciso (bula EUA)
 
-- Infusão contínua: {peso:5.4-21.5:mg/h:0}, ajustando pelo cálcio (bula EUA).
+- Infusão contínua: {peso:5.4-21.5:mg/h:0}, ajustando pelo cálcio (bula EUA); sem máx. definido; titular pela resposta.
 - Esquema usado: [Distúrbios de cálcio e magnésio](#tema-disturbi-calcio-magnesio).
 - Bula brasileira: 970 mg (4,72 mEq) em infusão EV lenta; na hipercalemia e hipermagnesemia, 1–2 g (bula BR).
 

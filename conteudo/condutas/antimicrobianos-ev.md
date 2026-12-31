@@ -29,8 +29,8 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 
 | Fármaco | Dose | Quando usar mais | Ajuste renal |
 |---|---|---|---|
-| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0} EV 8/8 ou 12/12 h | Grave: **ataque** {peso:20-35:mg:0:3000} | **Sim**, guiado por nível |
-| Polimixina B | Ataque {peso:20000-25000:U:0}; depois {peso:12500-15000:U:0} 12/12 h | Gram-negativo multirresistente | **Não ajustar** |
+| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 ou 12/12 h — máx. 4,5 g/dia | Grave: **ataque** {peso:20-35:mg:0:3000} | **Sim**, guiado por nível |
+| Polimixina B | Ataque {peso:20000-25000:U:0}; depois {peso:12500-15000:U:0} 12/12 h — sem máx. definido na fonte | Gram-negativo multirresistente | **Não ajustar** |
 | [Ciprofloxacino](#farmaco-ciprofloxacino) | 400 mg EV 12/12 h | Pneumonia hospitalar: 8/8 h | ClCr < 30 |
 | Levofloxacino | 750 mg EV 1×/dia | — | ClCr < 50 |
 

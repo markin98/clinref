@@ -14,7 +14,7 @@ atualizado: 2026-12-31
 
 ### Encefalite herpética — adulto e ≥ 12 anos
 
-> [!dose] {peso:10:mg:0} EV a cada 8 h por 10 dias (bula BR)
+> [!dose] {peso:10:mg:0} EV a cada 8 h por 10 dias (bula BR) — sem máx. definido na fonte
 
 - No diagnóstico diferencial de meningite: ver [Meningite](#tema-meningite) (bula EUA).
 
@@ -22,35 +22,35 @@ atualizado: 2026-12-31
 
 > [!dose] 500 mg/m² EV a cada 8 h por 10 dias (bula BR)
 
-- **Divergência:** a bula brasileira calcula por superfície corporal; a americana usa {peso:20:mg:0} a cada 8 h (bula EUA).
+- **Divergência:** a bula brasileira calcula por superfície corporal; a americana usa {peso:20:mg:0} a cada 8 h (bula EUA); sem máx. definido na fonte.
 
 ### Herpes neonatal — até 3 meses
 
-> [!dose] {peso:10:mg:0} EV a cada 8 h por 10 dias (bula BR)
+> [!dose] {peso:10:mg:0} EV a cada 8 h por 10 dias (bula BR) — sem máx. definido na fonte
 
 - 15 e 20 mg/kg já foram usados, sem segurança nem eficácia estabelecidas (bula EUA).
 
 ### Herpes simples mucocutâneo no imunossuprimido (EV)
 
-> [!dose] ≥ 12 anos: {peso:5:mg:0} a cada 8 h (bula BR)
+> [!dose] ≥ 12 anos: {peso:5:mg:0} a cada 8 h (bula BR) — sem máx. definido na fonte
 
 - Duração usual de 5 dias na bula brasileira; a americana usa 7 (bula EUA).
-- Criança de 3 meses a 12 anos: 250 mg/m² a cada 8 h (bula BR). A americana usa {peso:10:mg:0} a cada 8 h (bula EUA).
+- Criança de 3 meses a 12 anos: 250 mg/m² a cada 8 h (bula BR). A americana usa {peso:10:mg:0} a cada 8 h (bula EUA); sem máx. definido na fonte.
 
 ### Herpes genital
 
 - Oral (primeiro episódio, recidiva, supressão, gestante) e EV no imunossuprimido: esquema na conduta [IST](#tema-ist).
-- Primeiro episódio grave no imunocompetente, ≥ 12 anos: {peso:5:mg:0} EV a cada 8 h por 5 dias (bula BR).
+- Primeiro episódio grave no imunocompetente, ≥ 12 anos: {peso:5:mg:0} EV a cada 8 h por 5 dias (bula BR); sem máx. definido na fonte.
 
 ### Herpes-zóster
 
 - Adulto imunocompetente, oral: esquema na conduta [ORL, olho e pele](#tema-orl-oftalmo-pele).
 
-> [!dose] Imunossuprimido ≥ 12 anos: {peso:10:mg:0} EV 8/8 h (bula BR)
+> [!dose] Imunossuprimido ≥ 12 anos: {peso:10:mg:0} EV 8/8 h (bula BR) — sem máx. definido na fonte
 
 - Duração: usual de 5 dias, ajustada pela resposta (bula BR); a americana usa 7 (bula EUA).
-- Imunocompetente que precise de EV: {peso:5:mg:0} a cada 8 h (bula BR).
-- Criança de 3 meses a 12 anos: 500 mg/m² se imunossuprimida, 250 mg/m² se não, a cada 8 h (bula BR). A americana usa {peso:20:mg:0} na imunossuprimida (bula EUA).
+- Imunocompetente que precise de EV: {peso:5:mg:0} a cada 8 h (bula BR); sem máx. definido na fonte.
+- Criança de 3 meses a 12 anos: 500 mg/m² se imunossuprimida, 250 mg/m² se não, a cada 8 h (bula BR). A americana usa {peso:20:mg:0} na imunossuprimida (bula EUA); sem máx. definido na fonte.
 
 ### Varicela — oral
 

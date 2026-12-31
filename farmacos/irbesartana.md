@@ -37,4 +37,4 @@ atualizado: 2026-12-31
 - Hipersensibilidade (fda-irbesartana).
 - Alisquireno em diabético (fda-irbesartana).
 
-**Fontes:** sbc-has-2025, fda-irbesartana
+**Fontes:** sbc-has-2025, fda-irbesartana, cmed-pmc-2026, anvisa-cmed

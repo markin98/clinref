@@ -51,4 +51,4 @@ atualizado: 2026-12-31
 
 - Com betabloqueador: hipotensão, bradicardia e piora da insuficiência cardíaca. Aumenta a digoxina. Cimetidina e suco de toranja aumentam o nível (br-caltren).
 
-**Fontes:** br-caltren, sbc-has-2025
+**Fontes:** br-caltren, sbc-has-2025, cmed-pmc-2026

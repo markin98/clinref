@@ -34,4 +34,4 @@ atualizado: 2026-12-31
 
 - ICC em tratamento, infarto agudo, gravidez, creatinina ≥ 1,5 mg/dL (homem) ou disfunção renal, hepatopatia grave, acidose (br-meritor).
 
-**Fontes:** br-meritor
+**Fontes:** br-meritor, cmed-pmc-2026, anvisa-cmed

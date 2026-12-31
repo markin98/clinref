@@ -27,8 +27,8 @@ Use na avaliação e no cuidado inicial de pancreatite aguda.
 
 | Situação | O que fazer |
 |---|---|
-| Todos | **Ringer lactato {peso:1.5:mL/h:0}** |
-| Hipovolemia | Antes, bólus de {peso:10:mL:0} |
+| Todos | **Ringer lactato {peso:1.5:mL/h:0}** — sem máx. definido; titular pela resposta |
+| Hipovolemia | Antes, bólus de {peso:10:mL:0} — sem máx. definido; titular pela resposta |
 | Reavaliar em 12, 24, 48 e 72 h | Diurese, sinais vitais, ureia e hematócrito; reduzir se houver sobrecarga |
 
 - A hidratação agressiva (20 mL/kg + 3 mL/kg/h) deu **mais sobrecarga sem benefício**.

@@ -31,11 +31,11 @@ atualizado: 2026-12-31
 
 ### Criança de 1 mês a 16 anos
 
-> [!dose] EV ou IM: {peso:20-40:mg:0}/dia, em 3–4 doses (bula BR)
+> [!dose] EV ou IM: {peso:20-40:mg:0:2700}/dia, em 3–4 doses (bula BR)
 
 - Calcular pelo peso total, mesmo na obesidade (bula EUA).
 
-> [!dose] VO: {peso:8-20:mg:0}/dia, em 3–4 doses (bula EUA)
+> [!dose] VO: {peso:8-20:mg:0:1800}/dia, em 3–4 doses (bula EUA)
 
 - 8–16 mg/kg nas graves; 16–20 mg/kg nas mais graves. Só para quem engole a cápsula inteira (bula EUA).
 

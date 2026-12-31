@@ -15,14 +15,14 @@ atualizado: 2026-12-31
 
 > [!dose] 5–10 mg/kg VO em dose única (bula)
 
-- Dose: {peso:5-10:mg:0} (bula-cestox).
+- Dose: {peso:5-10:mg:0} (bula-cestox); sem máx. definido na fonte.
 - De manhã, com refeição, sem mastigar (bula-cestox).
 
 ### Himenolepíase — adulto e criança
 
 > [!dose] 15–25 mg/kg em tomada única, repetir em 10 dias (bula)
 
-- Dose: {peso:15-25:mg:0} (bula-cestox).
+- Dose: {peso:15-25:mg:0} (bula-cestox); sem máx. definido na fonte.
 - Outras cestodíases raras (difilobotríase) também são sensíveis (bula-cestox).
 
 ### Pediatria

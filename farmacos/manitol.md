@@ -13,7 +13,7 @@ atualizado: 2026-12-30
 
 ### Hipertensão intracraniana — adulto
 
-> [!dose] {peso:0.25:g:0} (0,25 g/kg) EV a cada 6–8 h (bula)
+> [!dose] {peso:0.25:g:0} (0,25 g/kg) EV a cada 6–8 h (bula) — sem máx. definido na fonte
 
 - É a dose com que se atinge a queda máxima da PIC no adulto, em geral; no 20%, {peso:1.25:mL:0} (bula).
 - Para efeito imediato e máximo: 1,5–2 g/kg em 30–60 min (bula).
@@ -30,7 +30,7 @@ atualizado: 2026-12-30
 
 ### Oligúria — dose teste
 
-> [!dose] {peso:200:mg:0} (200 mg/kg) EV em 3–5 min (bula)
+> [!dose] {peso:200:mg:0} (200 mg/kg) EV em 3–5 min (bula) — sem máx. definido na fonte
 
 - Espera-se diurese de 30–50 mL/h nas 2–3 h seguintes; pode repetir uma vez. Sem resposta, reavaliar (bula).
 
