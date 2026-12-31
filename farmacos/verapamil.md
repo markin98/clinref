@@ -14,10 +14,11 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] 120–480 mg/dia, em 3 tomadas (bula BR)
+> [!dose] 120–360 mg/dia, em 1–2 tomadas (DBH 2025)
 
-- Dose média 240–360 mg; acima de 480 mg/dia só por curto prazo (bula BR).
+- A bula vai a 480 mg/dia (bula BR).
 - Idoso ou hepatopata: começar com 40 mg (bula BR).
+- Evitar com betabloqueador, FC < 50 ou FE reduzida (DBH 2025).
 
 ### Angina
 
@@ -25,9 +26,10 @@ atualizado: 2026-12-30
 
 ### Arritmias (VO)
 
-> [!dose] 120–480 mg/dia, em 3–4 tomadas (bula BR)
+> [!dose] Controle de FC na FA: 180–480 mg/dia, liberação prolongada (ACC/AHA 2023)
 
-- TPSV, flutter e FA (bula BR). Americana: 240–480 mg na TPSV; 240–320 mg na FA crônica com digital (bula EUA).
+- Comprimido comum: 120–480 mg/dia, em 3–4 tomadas, na TPSV, flutter e FA (bula BR).
+- **Não usar na IC com FE reduzida** (ACC/AHA 2023).
 - Uso EV na emergência: [arritmias e ECG](#tema-arritmias-ecg).
 
 ### Pediatria
@@ -89,4 +91,4 @@ atualizado: 2026-12-30
 
 - Observar pelo menos 48 h (liberação lenta atrasa); cálcio EV, β-agonista, vasopressor, marca-passo. Não dialisa (bula EUA).
 
-**Fontes:** br-dilacoron, br-sinvastatina, fda-verapamil, fda-verapamil-comprimido, fda-sinvastatina, rename-2024
+**Fontes:** br-dilacoron, br-sinvastatina, fda-verapamil, fda-verapamil-comprimido, fda-sinvastatina, rename-2024, sbc-has-2025, acc-aha-fa-2023

@@ -14,19 +14,18 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 10–20 mg 1×/dia · máx. 40 mg/dia (bula BR)
+> [!dose] 5–40 mg/dia, em 1–2 tomadas (DBH 2025)
 
-- Leve: 10 mg; manutenção usual 20 mg/dia (bula BR). A americana começa com 5 mg (bula EUA).
+- Início na bula: 10–20 mg/dia (bula BR).
 - Em diurético: parar 2–3 dias antes; se não der, começar com 5 mg ou menos (bula BR).
 - Renovascular: começar com 5 mg ou menos (bula BR).
 
 ### Insuficiência cardíaca
 
-> [!dose] Início 2,5 mg 12/12 h · máx. 20 mg 12/12 h (bula EUA)
+> [!dose] Início 2,5 mg 12/12 h · alvo 10–20 mg 12/12 h (DBIC 2026)
 
 - Na⁺ < 130 ou creatinina > 1,6 mg/dL: começar com 2,5 mg 1×/dia (bula EUA).
 - Observar 2 h após a 1ª dose; reduzir o diurético se possível (bula EUA).
-- Bula brasileira: início 2,5 mg e manutenção usual de 20 mg/dia, em 1–2 tomadas, titulando em 2–4 semanas (bula BR).
 
 ### Disfunção de VE assintomática
 
@@ -89,4 +88,4 @@ atualizado: 2026-12-30
 
 - Hipotensão; soro fisiológico EV. O enalaprilato sai com hemodiálise (bula EUA).
 
-**Fontes:** br-renitec, fda-enalapril, fda-enalapril-comprimido, rename-2024
+**Fontes:** br-renitec, fda-enalapril, fda-enalapril-comprimido, rename-2024, sbc-has-2025, dbic-2026

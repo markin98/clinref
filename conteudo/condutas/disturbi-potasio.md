@@ -3,7 +3,7 @@ titulo: Distúrbios do potássio
 area: renal
 ordem: 1
 tags: hiperpotassemia hipopotassemia eletrólitos
-fontes: guia-plantao, ukka-hipercalemia, fda-kcl, rename-2024
+fontes: guia-plantao, ukka-hipercalemia, fda-kcl, rename-2024, samtec-kcl
 status: migrado
 atualizado: 2026-12-08
 ---
@@ -27,7 +27,7 @@ Na hiperpotassemia com K >6,5 ou ECG alterado, estabilize a membrana e inicie as
 |---|---|
 | Leve (K 3,0–3,5) | KCl xarope 6%, 10–30 mL VO a cada 6 h, ou drágea de KCl 600 mg (8 mEq), 1 a cada 6 h |
 | K <3,0 | [KCl](#farmaco-cloreto-potassio) 10%, 2 ampolas (≈ 27 mEq) + 1.000 mL de SF 0,9%, em ≥ 3 h por acesso periférico; evitar soro glicosado |
-| Limites (bula) | K > 2,5: até 10 mEq/h e até 40 mEq/L. K < 2,0 com alteração no ECG ou paralisia: até 40 mEq/h com monitor contínuo. Nunca KCl sem diluir |
+| Limites (bula BR) | K > 2,5: 10–15 mEq/h, máx. 200 mEq/24 h. K < 2,0 com alteração no ECG ou paralisia: 20–40 mEq/h, máx. 400 mEq/24 h, com monitor contínuo. Até 40 mEq/L no periférico (bula EUA). Nunca KCl sem diluir |
 
 ## Em outras condutas
 

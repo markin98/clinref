@@ -14,10 +14,10 @@ atualizado: 2026-12-30
 
 ### Insuficiência cardíaca
 
-> [!dose] 3,125 mg 12/12 h por 2 semanas · dobrar até 25 mg 12/12 h (bula BR)
+> [!dose] Início 3,125 mg 12/12 h · alvo 50 mg 12/12 h (DBIC 2026)
 
-- Intervalos de pelo menos 2 semanas; maior dose tolerada (bula BR).
-- IC leve a moderada com mais de 85 kg: até 50 mg 12/12 h (bula BR).
+- A bula para em 25 mg 12/12 h; 50 mg só acima de 85 kg (bula BR).
+- Primeira dose por 2 semanas; dobrar com intervalos de pelo menos 2 semanas, até a maior dose tolerada (bula BR).
 - Retenção de líquido pede mais diurético (bula BR); FC < 55 pede reduzir (bula EUA).
 - Parou por mais de 2 semanas: recomeçar de 3,125 mg (bula BR).
 - Não subir com piora da IC ou vasodilatação sintomática (bula BR).
@@ -30,9 +30,9 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] 12,5 mg 1×/dia por 2 dias, depois 25 mg 1×/dia · máx. 50 mg/dia (bula BR)
+> [!dose] 6,25–50 mg/dia, em 1–2 tomadas (DBH 2025)
 
-- Subir a cada 2 semanas ou mais; a máxima pode ser dividida em 2 (bula BR). A americana começa com 6,25 mg 12/12 h (bula EUA).
+- Início na bula: 12,5 mg 1×/dia por 2 dias, depois 25 mg; subir a cada 2 semanas ou mais (bula BR).
 
 ### Angina
 
@@ -105,4 +105,4 @@ atualizado: 2026-12-30
 
 - Biodisponibilidade 25–35%; meia-vida 7–10 h; metabolismo hepático (bula EUA).
 
-**Fontes:** br-carvedilol, br-cardilol, fda-carvedilol, rename-2024
+**Fontes:** br-carvedilol, br-cardilol, fda-carvedilol, rename-2024, sbc-has-2025, dbic-2026

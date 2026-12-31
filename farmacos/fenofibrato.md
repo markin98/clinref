@@ -11,6 +11,10 @@ atualizado: 2026-12-30
 
 ## Dose
 
+### Quando usar
+
+- TG ≥ 500 mg/dL persistente apesar do estilo de vida: fibrato para evitar pancreatite (SBC 2025). Dose pela bula.
+
 ### Comprimido de 160 mg
 
 > [!dose] 160 mg 1×/dia, com refeição (bula BR)
@@ -107,4 +111,4 @@ atualizado: 2026-12-30
 
 - Pró-fármaco do ácido fenofíbrico; pico em 6–8 h; eliminação principalmente renal (bula EUA).
 
-**Fontes:** br-lipidil-160, br-lipidil-200, fda-fenofibrato, cima-fenofibrato
+**Fontes:** br-lipidil-160, br-lipidil-200, fda-fenofibrato, cima-fenofibrato, sbc-dislipidemia-2025

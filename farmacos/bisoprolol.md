@@ -13,9 +13,9 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 5 mg 1×/dia · máx. 20 mg/dia (bula BR)
+> [!dose] 5–20 mg 1×/dia (DBH 2025)
 
-- Se preciso, 10 mg e depois até 20 mg (bula BR). Broncoespasmo: pode começar com 2,5 mg (bula EUA).
+- Começar com 5 mg (bula BR); broncoespasmo: 2,5 mg (bula EUA).
 
 ### Angina
 
@@ -25,7 +25,7 @@ atualizado: 2026-12-30
 
 ### Insuficiência cardíaca
 
-> [!dose] Início 1,25 mg 1×/dia · alvo e máx. 10 mg/dia (bula BR)
+> [!dose] Início 1,25 mg 1×/dia · alvo 10 mg/dia (DBIC 2026)
 
 - Só no paciente estável (bula BR).
 - 1,25 → 2,5 → 3,75 mg, 1 semana em cada; 5 e 7,5 mg por 4 semanas cada; 10 mg da 12ª semana em diante (bula BR).
@@ -90,4 +90,4 @@ atualizado: 2026-12-30
 
 - Biodisponibilidade ~80%; pico em 2–4 h; meia-vida 9–12 h (bula EUA).
 
-**Fontes:** br-bisoprolol, fda-bisoprolol, cima-bisoprolol, rename-2024
+**Fontes:** br-bisoprolol, fda-bisoprolol, cima-bisoprolol, rename-2024, sbc-has-2025, dbic-2026

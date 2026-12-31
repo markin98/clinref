@@ -12,6 +12,12 @@ atualizado: 2026-12-30
 
 ## Dose
 
+### Hipertensão
+
+> [!dose] 10–60 mg/dia, em 1–3 tomadas, conforme a formulação (DBH 2025)
+
+- Início e máximo de cada formulação abaixo (bulas).
+
 ### Cápsula de ação de 12 h (Loncord)
 
 > [!dose] Início 20 mg 1×/dia · manutenção 20 mg 12/12 h · máx. 60 mg/dia (bula BR)
@@ -95,4 +101,4 @@ atualizado: 2026-12-30
 
 - Bloqueia a entrada de cálcio no músculo liso vascular e cardíaco: vasodilata artérias e coronárias (bula EUA).
 
-**Fontes:** br-loncord, fda-nifedipino, rename-2024
+**Fontes:** br-loncord, fda-nifedipino, rename-2024, sbc-has-2025

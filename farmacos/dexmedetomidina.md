@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### Sedação na UTI (adulto)
 
-> [!dose] 0,2–0,7 mcg/kg/h, até 1,4 · sem ataque (AMIB 2021)
+> [!dose] 0,2–0,7 mcg/kg/h, até 1,4 · sem ataque (SATI 2021)
 - A bula brasileira manda iniciar com 1 mcg/kg em 10 min; a europeia não recomenda ataque na UTI (bula BR; bula europeia). Não dar em bolus (bula BR).
 - Sem resposta com 1,4, trocar de sedativo (bula europeia).
 - Pode seguir durante e depois da extubação (bula BR).
@@ -100,4 +100,4 @@ atualizado: 2026-12-30
 
 - Precedex, Dex; genéricos.
 
-**Fontes:** cristalia-dex, fda-dexmedetomidina, ema-dexmedetomidina, ismp-alta-vigilancia, amib-sedacao-2021
+**Fontes:** cristalia-dex, fda-dexmedetomidina, ema-dexmedetomidina, ismp-alta-vigilancia, sati-sedacao-2021

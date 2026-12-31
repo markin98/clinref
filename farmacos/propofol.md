@@ -26,10 +26,11 @@ atualizado: 2026-12-30
 
 ### Sedação na UTI (intubado em ventilação mecânica)
 
-> [!dose] 0,3–4 mg/kg/h (5–66 mcg/kg/min) · máx. 4 mg/kg/h (bula BR)
+> [!dose] 5–50 mcg/kg/min (0,3–3 mg/kg/h) (SATI 2021)
+
+- Bula brasileira: 0,3–4 mg/kg/h (5–66 mcg/kg/min), máximo 4 mg/kg/h (bula BR).
 
 - Começar em 5 mcg/kg/min (0,3 mg/kg/h), sem bolus, subindo 5–10 a cada ≥ 5 min (bula EUA).
-- Manutenção usual: **5–50 mcg/kg/min (0,3–3 mg/kg/h)** (bula EUA).
 - O teto só se ultrapassa se o benefício superar o risco (bula BR).
 - Reavaliar o nível de sedação todo dia (bula EUA).
 
@@ -104,4 +105,4 @@ atualizado: 2026-12-30
 
 - Diprivan; genéricos.
 
-**Fontes:** cristalia-propovan, fda-propofol, das-2025, ismp-alta-vigilancia
+**Fontes:** cristalia-propovan, fda-propofol, das-2025, ismp-alta-vigilancia, sati-sedacao-2021

@@ -13,11 +13,12 @@ atualizado: 2026-12-30
 
 ### Dislipidemia e prevenção cardiovascular
 
-> [!dose] Início 10 mg 1×/dia · faixa 10–40 mg · máx. 40 mg (bula BR)
+> [!dose] Alta intensidade: 20–40 mg 1×/dia (ACC/AHA 2026) · moderada: 5–10 mg
 
-- Grave ou meta agressiva de LDL: pode começar com 20 mg; 5 mg em populações especiais (bula BR).
-- Ajustar a cada 2–4 semanas (bula BR).
-- Asiáticos: começar com 5 mg (bula EUA).
+- Alto, muito alto ou extremo risco, ou LDL ≥ 190: estatina de alta intensidade + ezetimiba de saída (SBC 2025).
+- Faixa da bula: 10–40 mg; ajustar a cada 2–4 semanas (bula BR).
+- Asiáticos: começar com 5 mg (SBC 2025).
+- Transplantado com ciclosporina: **máx. 5 mg** (SBC 2025).
 
 ### Dose esquecida
 
@@ -25,9 +26,9 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] HF heterozigótica: 6–9 anos 5–10 mg; 10–17 anos 5–20 mg (bula BR)
+> [!dose] A partir de 7 anos: 5–20 mg/dia (SBC 2025)
 
-- HF homozigótica a partir de 7 anos: 20 mg/dia (bula EUA).
+- HF heterozigótica: a bula começa aos 6 anos (6–9 anos 5–10 mg) (bula BR). HF homozigótica a partir de 7 anos: 20 mg/dia (bula EUA).
 
 ### Apresentações
 
@@ -85,4 +86,4 @@ atualizado: 2026-12-30
 
 - Pico em 3–5 h; biodisponibilidade ~20%; pouco metabolizada, sai pelas fezes (bula EUA).
 
-**Fontes:** br-rosuvastatina, fda-rosuvastatina, rename-2024
+**Fontes:** br-rosuvastatina, fda-rosuvastatina, rename-2024, sbc-dislipidemia-2025, acc-aha-dislipidemia-2026

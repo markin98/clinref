@@ -26,8 +26,8 @@ atualizado: 2026-12-30
 
 ### Sedação contínua na UTI
 
-> [!dose] Manutenção: {peso:0.02-0.1:mg/h:1} (0,02–0,1 mg/kg/h; máx. 0,2) (AMIB 2021)
-- Ataque, se preciso: 0,01–0,05 mg/kg (AMIB 2021).
+> [!dose] Manutenção: {peso:0.02-0.1:mg/h:1} (0,02–0,1 mg/kg/h; máx. 0,2) (SATI 2021)
+- Ataque, se preciso: 0,01–0,05 mg/kg (SATI 2021).
 - A bula brasileira é mais alta: ataque de 0,03–0,3 mg/kg e manutenção de 0,03–0,2 mg/kg/h (bula BR).
 - Hipovolemia, vasoconstrição ou hipotermia: reduzir ou omitir o ataque e reduzir a manutenção (bula BR).
 - Ajustar ~25% conforme a avaliação regular da sedação (bula BR).
@@ -116,4 +116,4 @@ atualizado: 2026-12-30
 
 - Dormonid, Dormire; genéricos.
 
-**Fontes:** cristalia-dormire, fda-midazolam, rename-2024, ismp-alta-vigilancia, amib-sedacao-2021
+**Fontes:** cristalia-dormire, fda-midazolam, rename-2024, ismp-alta-vigilancia, sati-sedacao-2021

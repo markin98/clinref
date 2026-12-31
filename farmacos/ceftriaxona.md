@@ -25,10 +25,10 @@ atualizado: 2026-12-30
 
 - Adulto: esquema na conduta [Meningite](#tema-meningite).
 
-> [!dose] Criança: {peso:100:mg:0:4000} 1×/dia (bula BR)
+> [!dose] Criança: {peso:100:mg:0:4000}/dia, em 1×/dia ou 12/12 h (bula BR; bula EUA)
 
 - Reduzir quando houver antibiograma. Meningococo 4 dias, *Haemophilus* 6, pneumococo 7 (bula BR).
-- A americana permite dividir de 12/12 h, por 7–14 dias (bula EUA).
+- A brasileira dá 1×/dia (bula BR); a americana permite 12/12 h, por 7–14 dias (bula EUA).
 
 ### Gonorreia e outras IST
 

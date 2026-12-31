@@ -13,10 +13,10 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] 5 mg 1×/dia (bula BR)
+> [!dose] 2,5–10 mg 1×/dia (DBH 2025)
 
+- A bula brasileira dá 5 mg/dia (bula BR).
 - Efeito em 1–2 semanas, às vezes só em 4 (bula BR).
-- A bula americana sobe até 40 mg/dia (bula EUA).
 
 ### Insuficiência cardíaca
 
@@ -107,4 +107,4 @@ atualizado: 2026-12-30
 
 - Meia-vida ~12 h (19 h em metabolizador lento do CYP2D6); pico em 1,5–4 h (bula EUA).
 
-**Fontes:** br-nebivolol, fda-nebivolol
+**Fontes:** br-nebivolol, fda-nebivolol, sbc-has-2025

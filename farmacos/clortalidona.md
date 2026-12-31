@@ -13,7 +13,7 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] 12,5–25 mg 1×/dia · máx. 50 mg/dia (bula BR)
+> [!dose] 12,5–25 mg 1×/dia (DBH 2025)
 
 - De manhã, com alimento; efeito total em 3–4 semanas (bula BR).
 - 25 mg já dá a queda máxima na maioria; sem controle, associar (bula BR).
@@ -82,4 +82,4 @@ atualizado: 2026-12-30
 
 - Diurese em ~2,6 h, dura até 72 h; meia-vida ~40 h; eliminação renal (bula EUA).
 
-**Fontes:** br-clortalidona, fda-clortalidona, fda-clortalidona-generico, rename-2024
+**Fontes:** br-clortalidona, fda-clortalidona, fda-clortalidona-generico, rename-2024, sbc-has-2025

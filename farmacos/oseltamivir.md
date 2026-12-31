@@ -51,13 +51,15 @@ atualizado: 2026-12-30
 
 ### Renal
 
-| ClCr (mL/min), adulto | Tratamento (bula BR) | Profilaxia (bula BR) |
+| ClCr (mL/min), adulto | Tratamento, 5 dias (MS) | Profilaxia, 10 dias (MS) |
 |---|---|---|
+| > 60 a 90 | 75 mg 12/12 h | 75 mg 1×/dia |
 | > 30 a 60 | 30 mg 12/12 h | 30 mg 1×/dia |
 | > 10 a 30 | 30 mg 1×/dia | 30 mg em dias alternados |
-| Hemodiálise | 30 mg antes (sintomas há menos de 48 h) e após cada sessão | 30 mg antes e após sessões alternadas |
-| Diálise peritoneal | 30 mg antes e a cada 5 dias | 30 mg antes e a cada 7 dias |
+| Hemodiálise | 30 mg após cada sessão (3 doses em 5 dias) | 30 mg após sessões alternadas |
+| Diálise peritoneal | 30 mg em dose única, após a troca | 30 mg 1×/semana, após a troca |
 
+- Bula brasileira na diálise: hemodiálise, 30 mg também antes (sintomas há menos de 48 h); peritoneal, 30 mg antes e a cada 5 dias (profilaxia, 7) (bula BR).
 - ClCr < 10 sem diálise: não há dose recomendada (bula BR).
 - A bula americana é diferente na diálise peritoneal: dose única no tratamento e semanal na profilaxia (bula EUA).
 

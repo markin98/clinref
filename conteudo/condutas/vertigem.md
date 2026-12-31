@@ -3,7 +3,7 @@ titulo: Vertigem aguda
 area: neuro
 ordem: 10
 tags: vertigem tontura VPPB HINTS Dix-Hallpike Epley neurite vestibular dimenidrinato meclizina Menière
-fontes: edlow-titrate-2018, grace-3, nice-neuro, aao-vppb-2017, cochrane-epley-2014, vppb-manejo-2019, cochrane-neurite-2011, neurite-manejo-2023, aao-meniere-2020, bemed-2016, cima-dimenidrinato, fda-dimenidrinato, fda-meclizina, cima-betaistina, cima-domperidona
+fontes: edlow-titrate-2018, grace-3, nice-neuro, aao-vppb-2017, cochrane-epley-2014, vppb-manejo-2019, cochrane-neurite-2011, neurite-manejo-2023, aao-meniere-2020, bemed-2016, cima-dimenidrinato, fda-dimenidrinato, fda-meclizina, cima-betaistina, cima-domperidona, cosmed-dramin-dl
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -72,7 +72,7 @@ Para sintomas intensos (neurite, Menière em crise), pelo menor tempo possível:
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Dimenidrinato VO | 50–100 mg a cada 4–6 h, máximo 400 mg/dia | Crise, tolera via oral | Sedação, retenção urinária, glaucoma; cautela no idoso |
-| Dimenidrinato EV | 50 mg diluídos em 10 mL de SF 0,9%, em 2 min, a cada 4 h se preciso | Não tolera via oral | Mesmos; conferir se a ampola do serviço é de uso EV |
+| Dimenidrinato EV | 30 mg em 10 mL de SF 0,9%, em ≥ 2 min, a cada 4–6 h (bula BR; a ampola americana de 50 mg/mL usa 50 mg) | Não tolera via oral | Mesmos; conferir se a ampola do serviço é de uso EV |
 | Meclizina VO | 25–100 mg/dia, divididos | Alternativa oral | Sonolência, quedas, glaucoma, próstata |
 | [Ondansetrona](#farmaco-ondansetrona) | Ver ficha | Vômitos (uso fora da bula) | QT |
 | Domperidona VO | 10 mg até 3×/dia, máximo 30 mg/dia, até 1 semana | Vômitos | **Contraindicada com QT longo, cardiopatia, distúrbio eletrolítico** ou fármacos que alongam o QT |

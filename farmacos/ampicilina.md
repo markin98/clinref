@@ -14,9 +14,9 @@ atualizado: 2026-12-30
 
 ### Infecções em geral — adulto e > 12 anos
 
-> [!dose] 500 mg EV ou IM a cada 6 h (bula BR)
+> [!dose] 2–6 g/dia EV ou IM, em 2 a 4 doses (CIMA)
 
-- **Divergência:** a europeia dá 2–6 g/dia, em 2 a 4 doses (CIMA). A brasileira aceita 200–500 mg no quadro respiratório e doses maiores na infecção grave (bula BR).
+- Bula BR (antiga): 500 mg de 6/6 h; 200–500 mg no quadro respiratório, doses maiores na infecção grave (bula BR).
 
 - Ajustar ao foco e ao germe; doses por foco em [Antimicrobianos EV](#tema-antimicrobianos-ev).
 - Germe muito sensível ou foco onde o fármaco concentra: dose baixa da faixa, nunca menos de 1 g/dia no adulto (CIMA).
@@ -36,7 +36,7 @@ atualizado: 2026-12-30
 - Indicação na conduta [Endocardite](#tema-endocardite).
 - Criança: {peso:50:mg:0:2000} EV, dose única, 30–60 min antes (CIMA).
 
-### Meningite e septicemia — criança
+### Meningite e septicemia — criança (fora do período neonatal)
 
 > [!dose] {peso:150-200:mg:0}/dia na meningite (bula EUA)
 

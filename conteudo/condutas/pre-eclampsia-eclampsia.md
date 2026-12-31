@@ -3,7 +3,7 @@ titulo: Pré-eclâmpsia grave e eclâmpsia
 area: neuro
 ordem: 7
 tags: gestação puerpério convulsão sulfato de magnésio hipertensão hidralazina nifedipino HELLP
-fontes: ms-gestacao-alto-risco · nice-ng133 · phipps-pre-eclampsia · fda-magnesio · anvisa-hypomagne
+fontes: ms-gestacao-alto-risco · nice-ng133 · phipps-pre-eclampsia · fda-magnesio · anvisa-hypomagne · sbc-has-2025 · cristalia-nitroprus
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -84,8 +84,8 @@ Dosar magnésio só na disfunção renal ou com reflexos diminuídos. Faixa tera
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Hidralazina](#farmaco-hidralazina) | 1 ampola (20 mg/1 mL) + 19 mL de água destilada = 1 mg/mL. **5 mg EV**, repetir a cada 20 min; **máx. 30 mg** | Paciente inconsciente ou sem nifedipino | Taquicardia; queda máxima pode demorar. Antes do parto, o NICE aceita até 500 mL de cristaloide com a 1ª dose |
-| Nifedipino (comprimido de 10 mg) | **10 mg VO**, repetir a cada 20–30 min; **máx. 30 mg** | PA ≥ 160×110 com a paciente consciente | Vigiar hipotensão com o magnésio |
-| [Nitroprussiato](#farmaco-nitroprussiato) | 0,5–10 mcg/kg/min; preparo em [aminas vasoativas](#tema-aminas-vasoativas) | **Edema agudo de pulmão ou insuficiência cardíaca** | Não é primeira linha na gestação; limite de tempo na ficha |
+| Nifedipino (comprimido de 10 mg) | **10 mg VO**, repetir a cada 20–30 min; **máx. 30 mg** | PA ≥ 160×110 com a paciente consciente | Vigiar hipotensão com o magnésio. A bula do Loncord (ação prolongada) contraindica antes da 20ª semana |
+| [Nitroprussiato](#farmaco-nitroprussiato) | 0,25–10 mcg/kg/min (SBC 2025; bula BR: máx. 8 no adulto); preparo em [aminas vasoativas](#tema-aminas-vasoativas) | **Edema agudo de pulmão ou insuficiência cardíaca** | Não é primeira linha na gestação; limite de tempo na ficha |
 
 - Labetalol EV é primeira linha em diretrizes, mas não está disponível no Brasil.
 - **IECA e BRA são contraindicados na gestação.**

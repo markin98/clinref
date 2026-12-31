@@ -14,7 +14,7 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 50 mg 1×/dia · máx. 100 mg/dia (bula BR)
+> [!dose] 50–100 mg/dia, em 1–2 tomadas (DBH 2025)
 
 - Depleção de volume (diurético em dose alta): começar com 25 mg (bula BR).
 - Efeito máximo em 3–6 semanas (bula BR).
@@ -22,9 +22,9 @@ atualizado: 2026-12-30
 
 ### Insuficiência cardíaca
 
-> [!dose] Início 12,5 mg 1×/dia · usual 50 mg/dia (bula BR)
+> [!dose] Início 25–50 mg 1×/dia · alvo 100–150 mg 1×/dia (DBIC 2026)
 
-- Dobrar a cada semana: 12,5 → 25 → 50 mg, conforme tolerância (bula BR).
+- A bula começa com 12,5 mg e tem 50 mg como usual (bula BR).
 
 ### Nefropatia do diabetes tipo 2
 
@@ -103,4 +103,4 @@ atualizado: 2026-12-30
 
 - Pico em 1 h (metabólito ativo em 3–4 h); biodisponibilidade ~33% (bula EUA).
 
-**Fontes:** br-cozaar, fda-losartana, rename-2024
+**Fontes:** br-cozaar, fda-losartana, rename-2024, sbc-has-2025, dbic-2026

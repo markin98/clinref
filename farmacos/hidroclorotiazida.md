@@ -14,11 +14,10 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 25 mg 1×/dia · máx. 50 mg/dia (bula EUA)
+> [!dose] 25–50 mg 1×/dia (DBH 2025)
 
 - Acima de 50 mg a hipocalemia cresce muito (bula EUA).
-- Há cápsula de 12,5 mg, 1×/dia (bula EUA).
-- A bula brasileira manda começar com 50–100 mg/dia, muito acima (bula BR).
+- Há cápsula de 12,5 mg (bula EUA).
 
 ### Edema
 
@@ -26,6 +25,7 @@ atualizado: 2026-12-30
 
 - Dias alternados dão menos distúrbio eletrolítico (bula BR).
 - Congestão refratária na IC: [IC descompensada](#tema-insuficiencia-cardiaca-descompensada).
+- Somada à furosemida na IC aguda sem resposta: 50–100 mg 1×/dia (DBIC 2026).
 
 ### Pediatria
 
@@ -91,4 +91,4 @@ atualizado: 2026-12-30
 
 - Diurese começa em 2 h, pico em 4 h, dura 6–12 h; eliminação renal sem metabolismo (bula EUA).
 
-**Fontes:** br-hidroclorotiazida, fda-hidroclorotiazida, fda-hidroclorotiazida-cp, fda-hidroclorotiazida-capsula, rename-2024
+**Fontes:** br-hidroclorotiazida, fda-hidroclorotiazida, fda-hidroclorotiazida-cp, fda-hidroclorotiazida-capsula, rename-2024, sbc-has-2025, dbic-2026

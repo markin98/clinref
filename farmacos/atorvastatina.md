@@ -14,12 +14,12 @@ atualizado: 2026-12-30
 
 ### Dislipidemia e prevenção cardiovascular
 
-> [!dose] 10–80 mg 1×/dia (bula BR)
+> [!dose] Alta intensidade: 40–80 mg 1×/dia (ACC/AHA 2026) · moderada: 10–20 mg
 
-- Precisa baixar o LDL mais de 45%: pode começar com 40 mg (bula EUA).
-- Qualquer horário, com ou sem comida; reavaliar o LDL a partir de 4 semanas (bula EUA).
+- Alto, muito alto ou extremo risco, ou LDL ≥ 190: estatina de alta intensidade + ezetimiba de saída (SBC 2025).
+- Faixa da bula: 10–80 mg; ajustar após 2–4 semanas (bula BR).
+- Qualquer horário, com ou sem comida (bula EUA).
 - No infarto: [síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
-- A maioria é controlada com 10 mg; ajustar após 2–4 semanas (bula BR). A americana começa com 10–20 mg (bula EUA).
 
 ### Dose esquecida
 
@@ -27,9 +27,9 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-> [!dose] HF heterozigótica, 10–17 anos: 10 mg/dia · máx. 20 mg (bula BR)
+> [!dose] A partir de 10 anos: 10–20 mg/dia (SBC 2025)
 
-- Ajustar a cada 4 semanas ou mais (bula BR). HF homozigótica: 10–20 mg no início, até 80 mg (bula EUA).
+- HF heterozigótica: começar com 10 mg, ajustar a cada 4 semanas ou mais (bula BR). HF homozigótica: até 80 mg (bula EUA).
 
 ### Apresentações
 
@@ -91,4 +91,4 @@ atualizado: 2026-12-30
 
 - Pico em 1–2 h; biodisponibilidade ~14%; metabolismo por CYP3A4 (bula EUA).
 
-**Fontes:** br-atorvastatina, fda-atorvastatina, rename-2024
+**Fontes:** br-atorvastatina, fda-atorvastatina, rename-2024, sbc-dislipidemia-2025, acc-aha-dislipidemia-2026

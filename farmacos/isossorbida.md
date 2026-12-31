@@ -25,6 +25,12 @@ atualizado: 2026-12-30
 
 - Deixar pelo menos **14 h** por dia sem dose (bula EUA).
 
+### Insuficiência cardíaca (dinitrato + hidralazina)
+
+> [!dose] Início hidralazina 25 mg + dinitrato 20 mg 8/8 h · alvo 100 + 40 mg 8/8 h (DBIC 2026)
+
+- Na IC com FE reduzida, quando não tolera IECA, BRA ou INRA, inclusive por creatinina > 2,5 mg/dL ou K > 5,5 (DBIC 2026).
+
 ### Dor anginosa aguda (dinitrato SL)
 
 - Dose e limites em [síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
@@ -83,4 +89,4 @@ atualizado: 2026-12-30
 
 - Relaxa o músculo liso, mais nas veias: reduz a pré-carga; dilata coronárias (bula EUA).
 
-**Fontes:** br-isossorbida, fda-isossorbida-mononitrato, fda-isossorbida-dinitrato, rename-2024
+**Fontes:** br-isossorbida, fda-isossorbida-mononitrato, fda-isossorbida-dinitrato, rename-2024, dbic-2026

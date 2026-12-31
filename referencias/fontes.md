@@ -177,7 +177,6 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | padis | Society of Critical Care Medicine — PADIS Guidelines; escalas RASS e CAM-ICU | vigente | vigente | — |
 | padis-2018 | Devlin et al. — PADIS guideline, Crit Care Med (resumo aberto; recomendações resumidas em revisão aberta, Intensive Care Med 2022) | 2018 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9334735/ |
 | padis-2025 | SCCM — Focused update to the PADIS guideline, Crit Care Med (resumo aberto) | 2025 | vigente | https://pubmed.ncbi.nlm.nih.gov/39982143/ |
-| amib-sedacao-2021 | Consenso brasileiro (AMIB) de analgesia, sedação e delirium na SDRA por COVID-19, Rev Bras Ter Intensiva | 2021 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8075332/ |
 | rass-tabela | Richmond Agitation-Sedation Scale (tabela 1 de artigo aberto) | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13308569/ |
 | sccm-bnm-2016 | Murray et al. — Guideline for sustained neuromuscular blockade in the adult critically ill, Crit Care Med (resumo aberto) | 2016 | vigente | https://pubmed.ncbi.nlm.nih.gov/27755068/ |
 | esicm-sdra-2023 | Grasselli et al. — ESICM guidelines on acute respiratory distress syndrome, Intensive Care Med | 2023 | vigente | https://doi.org/10.1007/s00134-023-07050-7 |
@@ -338,7 +337,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | liu-endocardite | Liu et al. Infective Endocarditis: Epidemiology, Risk Factors, Pathogenesis, and Therapy (MedComm) | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13897506/ |
 | sbc-valvopatias-2026 | Tarasoutchi F et al. Diretriz Brasileira de Valvopatias – 2026 (Arq Bras Cardiol) — febre reumática e profilaxia de endocardite | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13862469/ |
 | fda-penicilina-benzatina | FDA — bula Bicillin L-A (penicilina G benzatina), DailyMed | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16 |
-| sbc-has-2025 | SBC, SBH e SBN — Diretriz Brasileira de Hipertensão Arterial (Arq Bras Cardiol): capítulo 11, crise hipertensiva | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/ |
+| sbc-has-2025 | SBC, SBH e SBN — Diretriz Brasileira de Hipertensão Arterial (Arq Bras Cardiol): tratamento e crise hipertensiva | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13671149/ |
 | sbc-emergencias-has-2020 | Vilela-Martin JF et al. — Posicionamento Luso-Brasileiro de Emergências Hipertensivas (Arq Bras Cardiol) | 2020 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9744343/ |
 | fda-esmolol | Esmolol hydrochloride injection — prescribing information (DailyMed) | consultada em 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=017023a9-00f0-4284-861f-a3634d4fdb17 |
 | houston-clonidina-1986 | Houston MC — Treatment of hypertensive emergencies and urgencies with oral clonidine loading and titration (Arch Intern Med; só o resumo) | 1986 | antiga | https://pubmed.ncbi.nlm.nih.gov/3513726/ |
@@ -1393,3 +1392,10 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | samtec-glicose | Samtec — Glicose 25% e 50%: bula do profissional (Brasil) | consultada em 2026-12 | vigente | https://www.samtec.com.br/media/upload/bulas/bula-3-glicose-bl3-r5.pdf |
 | samtec-kcl | Samtec — Cloreto de potássio 10%, 15% e 19,1%: bula do profissional (Brasil) | consultada em 2026-12 | vigente | https://www.samtec.com.br/media/upload/bulas/bula-4-cloreto-de-potassio-bl4-r4.pdf |
 | samtec-nacl | Samtec — Cloreto de sódio 0,9%, 10% e 20%: bula do profissional (Brasil; bula padrão de 2016) | consultada em 2026-12 | vigente | https://www.samtec.com.br/media/upload/bulas/bula-2-cloreto-de-sodio-bl2-r5.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| acc-aha-dislipidemia-2026 | ACC/AHA e sociedades — 2026 Guideline on the Management of Dyslipidemia (Circulation), Tabela 6; substitui a de colesterol de 2018 | 2026 | vigente | https://www.ahajournals.org/doi/10.1161/CIR.0000000000001423 |
+| sati-sedacao-2021 | Donato et al. — Consensus for the management of analgesia, sedation and delirium in adults with COVID-19-associated ARDS (Sociedad Argentina de Terapia Intensiva), Rev Bras Ter Intensiva 2021;33(1):48-67. Substitui a chave amib-sedacao-2021, que aponta para este mesmo artigo e o atribuía à AMIB | 2021 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8075332/ |

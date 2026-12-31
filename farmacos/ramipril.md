@@ -13,10 +13,10 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 2,5 mg 1×/dia · usual 2,5–5 mg · máx. 10 mg/dia (bula BR)
+> [!dose] 2,5–20 mg/dia, em 1–2 tomadas (DBH 2025)
 
-- Subir a cada 2–3 semanas; acima de 5 mg, considerar somar diurético ou bloqueador de cálcio (bula BR).
-- A americana vai a 20 mg/dia (bula EUA).
+- A bula brasileira para em 10 mg/dia (bula BR).
+- Início 2,5 mg; subir a cada 2–3 semanas (bula BR).
 - Depletado de volume ou estenose de artéria renal: começar com 1,25 mg (bula EUA).
 
 ### Alto risco cardiovascular
@@ -27,9 +27,9 @@ atualizado: 2026-12-30
 
 ### Insuficiência cardíaca
 
-> [!dose] Início 1,25 mg 1×/dia · máx. 10 mg/dia (bula BR)
+> [!dose] Início 1,25–2,5 mg 1×/dia · alvo 10 mg 1×/dia (DBIC 2026)
 
-- Dobrar a cada 1–2 semanas; de 2,5 mg em diante, 1 ou 2 tomadas (bula BR).
+- Dobrar a cada 1–2 semanas (bula BR).
 
 ### Insuficiência cardíaca pós-infarto
 
@@ -134,4 +134,4 @@ atualizado: 2026-12-30
 
 - Pró-fármaco do ramiprilate; pico do ativo em 2–4 h; equilíbrio na 4ª dose (bula EUA).
 
-**Fontes:** br-ramipril, fda-ramipril
+**Fontes:** br-ramipril, fda-ramipril, sbc-has-2025, dbic-2026

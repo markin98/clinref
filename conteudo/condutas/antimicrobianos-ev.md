@@ -18,10 +18,10 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 
 | Fármaco | Dose | Quando usar mais | Ajuste renal |
 |---|---|---|---|
-| [Ampicilina](#farmaco-ampicilina) | 1–1,5 g EV 6/6 h | Grave ou *Listeria*: 8–16 g/dia (ex.: 2 g 4/4 h) | ClCr ≤ 30 |
+| [Ampicilina](#farmaco-ampicilina) | 2–6 g/dia EV, em 2 a 4 doses (bula BR: 500 mg 6/6 h) | Meningite, *Listeria* e endocardite: 2 g 4/4 h | ClCr ≤ 30 |
 | [Amoxicilina](#farmaco-amoxicilina) + clavulanato | 1.000/200 mg EV 8/8 h | — | ClCr ≤ 30 |
 | [Ceftriaxona](#farmaco-ceftriaxona) | 1–2 g EV 1×/dia (ou dividido de 12/12 h); máx. 4 g/dia | Meningite: ver [Meningite](#tema-meningite) | Sem ajuste até 2 g/dia |
-| Cefepima | 1–2 g EV 8/8 ou 12/12 h | *Pseudomonas*: 2 g 8/8 h. [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral) | ClCr ≤ 60 |
+| Cefepima | 1–2 g EV 8/8 ou 12/12 h | *Pseudomonas*: 2 g 8/8 h. [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral) | ClCr ≤ 50 |
 | Piperacilina + tazobactam | 4,5 g EV 8/8 h | Pneumonia hospitalar ou grave: 4,5 g 6/6 h | ClCr ≤ 40 |
 | Meropenem | 1 g EV 8/8 h | Meningite ou germe menos sensível: 2 g 8/8 h | ClCr ≤ 50 |
 

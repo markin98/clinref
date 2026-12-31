@@ -14,17 +14,15 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] Início 50 mg 1×/dia ou 25 mg 12/12 h · máx. 450 mg/dia (bula BR)
+> [!dose] 25–150 mg/dia, em 2–3 tomadas (DBH 2025)
 
-- Após 2–4 semanas sem resposta: 100 mg/dia; em geral não passa de 150 mg/dia (bula BR). A americana começa com 25 mg 2–3×/dia (bula EUA).
+- A bula admite até 450 mg/dia (bula BR).
 - Tomar 1 h antes da refeição (bula BR).
 - PA muito alta no pronto-socorro: [crise hipertensiva](#tema-crise-hipertensiva).
 
 ### Insuficiência cardíaca
 
-> [!dose] 25 mg 2–3×/dia (6,25–12,5 mg se hipovolêmico) · máx. 450 mg/dia (bula BR)
-
-- Chegando a 50 mg 2–3×/dia, esperar 2 semanas antes de subir; a maioria melhora com até 150 mg/dia (bula BR).
+> [!dose] Início 6,25 mg 8/8 h · alvo 50 mg 8/8 h (DBIC 2026)
 
 ### Pós-infarto
 
@@ -80,4 +78,4 @@ atualizado: 2026-12-30
 
 - Pico em ~1 h; meia-vida provavelmente < 2 h; comida reduz a absorção em 30–40% (bula EUA).
 
-**Fontes:** br-captopril, fda-captopril, rename-2024
+**Fontes:** br-captopril, fda-captopril, rename-2024, sbc-has-2025, dbic-2026

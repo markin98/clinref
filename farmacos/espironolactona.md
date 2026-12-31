@@ -14,19 +14,19 @@ atualizado: 2026-12-30
 
 ### Insuficiência cardíaca
 
-> [!dose] 25 mg 1×/dia · pode subir a 50 mg (bula EUA)
+> [!dose] Início 25 mg 1×/dia · alvo 25–50 mg 1×/dia (DBIC 2026)
 
 - Só começar em 25 mg/dia com K ≤ 5,0 e TFG > 50 (bula EUA).
 - TFG 30–50: considerar 25 mg em dias alternados (bula EUA).
 - Hipercalemia com 25 mg/dia: passar a 25 mg em dias alternados (bula EUA).
 - Suspender o suplemento de potássio ao iniciar (bula EUA).
-- A bula brasileira manda começar com 100 mg/dia (25–200 mg), muito acima (bula BR).
 
 ### Hipertensão
 
-> [!dose] 50–100 mg/dia, em 1–2 tomadas · até 200 mg/dia (bula BR)
+> [!dose] Resistente (4º fármaco): 25–50 mg/dia (DBH 2025)
 
-- Subir a cada 2 semanas (bula BR). A americana parte de 25 mg (bula EUA).
+- Faixa habitual 25–100 mg/dia, em 1–2 tomadas (DBH 2025).
+- Cautela com TFG < 30 e K > 5,5 (DBH 2025).
 
 ### Edema na cirrose
 
@@ -104,4 +104,4 @@ atualizado: 2026-12-30
 
 - Meia-vida de 1,4 h; metabólitos ativos de 14–17 h; comida quase dobra a absorção, então tomar sempre igual (bula EUA).
 
-**Fontes:** br-aldactone, fda-espironolactona, rename-2024
+**Fontes:** br-aldactone, fda-espironolactona, rename-2024, sbc-has-2025, dbic-2026

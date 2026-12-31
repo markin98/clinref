@@ -3,7 +3,7 @@ titulo: Sedoanalgesia pós-intubação
 area: emerg
 ordem: 5
 tags: IOT ventilação mecânica analgesia sedação RASS BPS CPOT fentanil midazolam propofol bloqueio neuromuscular curare SDRA delirium
-fontes: padis-2018, padis-2025, amib-sedacao-2021, rass-tabela, sccm-bnm-2016, esicm-sdra-2023, fda-propofol, fda-midazolam, fda-dexmedetomidina, ema-dexmedetomidina, fda-cisatracurio, fda-rocuronio, chevrolet-agitacao-2007, choi-delirium-uti-2013, chanques-dor-2014, krajcova-pris-2015
+fontes: padis-2018, padis-2025, sati-sedacao-2021, rass-tabela, sccm-bnm-2016, esicm-sdra-2023, fda-propofol, fda-midazolam, fda-dexmedetomidina, ema-dexmedetomidina, fda-cisatracurio, fda-rocuronio, chevrolet-agitacao-2007, choi-delirium-uti-2013, chanques-dor-2014, krajcova-pris-2015
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -57,7 +57,7 @@ Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor 
 | Fármaco | Infusão | Diluição e bomba |
 |---|---|---|
 | [Cisatracúrio](#farmaco-cisatracurio) | 3 mcg/kg/min (0,5–10) | 50 mL + 50 mL de SF 0,9% (1 mg/mL): {peso:0.18:mL/h:1} |
-| [Rocurônio](#farmaco-rocuronio) | 10–12 mcg/kg/min | 10 mL + 90 mL de SF 0,9% (1 mg/mL): {peso:0.6-0.72:mL/h:1} |
+| [Rocurônio](#farmaco-rocuronio) | 8–12 mcg/kg/min (SATI 2021) | 10 mL + 90 mL de SF 0,9% (1 mg/mL): {peso:0.48-0.72:mL/h:1} |
 
 - **Proteger os olhos** (lubrificante e pálpebras fechadas). Não titular só pelo TOF. No obeso, peso ideal ou ajustado.
 

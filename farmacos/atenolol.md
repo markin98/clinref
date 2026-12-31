@@ -14,7 +14,7 @@ atualizado: 2026-12-30
 
 ### Hipertensão
 
-> [!dose] 50–100 mg 1×/dia (bula BR)
+> [!dose] 50–100 mg/dia, em 1–2 tomadas (DBH 2025)
 
 - Efeito pleno em 1–2 semanas (bula BR).
 
@@ -95,4 +95,4 @@ atualizado: 2026-12-30
 
 - Absorção ~50%; pico em 2–4 h; meia-vida 6–7 h; eliminação renal (bula EUA).
 
-**Fontes:** br-atenolol, fda-atenolol, rename-2024
+**Fontes:** br-atenolol, fda-atenolol, rename-2024, sbc-has-2025
