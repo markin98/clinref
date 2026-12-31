@@ -9,21 +9,24 @@ alta_vigilancia: sim
 uso: Indução da intubação; anestesia e sedação para procedimento sem necessidade de relaxamento muscular.
 alertas: **Contraindicada quando subir a PA seria perigoso** (bula). Injetar em 60 s: rápido demais deprime a respiração e aumenta a resposta pressora (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Indução da intubação (sequência rápida)
 
-- **{peso:1-2:mg:0} EV** em 60 s (DAS UTI).
+> [!dose] {peso:1-2:mg:0} EV em 60 s (DAS UTI)
+
 - Contra o etomidato: mortalidade igual, mais colapso cardiovascular (22,1% contra 17,0%) (RSI).
 - Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
 
 ### Anestesia — indução e manutenção
 
-- **EV: 1–4,5 mg/kg**; 2 mg/kg dá 5–10 min de anestesia em 30 s. Injetar em 60 s, ou em infusão a 0,5 mg/kg/min (bula).
-- **IM: 6,5–13 mg/kg**; 9–13 mg/kg dá anestesia em 3–4 min, por 12–25 min (bula).
+> [!dose] EV 1–4,5 mg/kg · IM 6,5–13 mg/kg (bula)
+
+- **EV:** 2 mg/kg dá 5–10 min de anestesia em 30 s. Injetar em 60 s, ou em infusão a 0,5 mg/kg/min (bula).
+- **IM:** 9–13 mg/kg dá anestesia em 3–4 min, por 12–25 min (bula).
 - Manutenção: metade a uma dose inteira de indução, conforme a resposta; dose total maior atrasa a recuperação (bula).
 
 ### Pediatria
@@ -79,7 +82,7 @@ atualizado: 2026-12-11
 - Simpatomiméticos e vasopressina: somam o efeito pressor (bula).
 - Benzodiazepínico, opioide e outros depressores do SNC: sedação profunda e depressão respiratória (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Alteração de PA e FC, depressão respiratória e apneia; ventilar. Superdose acidental de até 10 vezes teve recuperação lenta, mas completa (bula).
 

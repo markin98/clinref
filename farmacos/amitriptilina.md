@@ -8,14 +8,16 @@ receituario: controle especial (C1)
 uso: Depressão maior; dor neuropática; profilaxia de cefaleia tensional crônica e de enxaqueca; enurese noturna a partir dos 6 anos.
 alertas: **Superdose cardiotóxica e letal:** QRS largo, arritmia, hipotensão, convulsão e coma; prescrever a menor quantidade possível a quem tem risco de suicídio (bula). **Contraindicada no IAM recente, em qualquer bloqueio ou arritmia e com IMAO** (14 dias de intervalo nos dois sentidos) (CIMA).
 status: revisado
-atualizado: 2026-12-12
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **25 mg 2×/dia** para começar; subir 25 mg em dias alternados até **150 mg/dia**, em 2 tomadas (CIMA).
+> [!dose] Início 25 mg 2×/dia · até 150 mg/dia em 2 tomadas (CIMA)
+
+- Adulto: subir 25 mg em dias alternados (CIMA).
 - Internado: começar com 100 mg/dia, até 200 mg/dia; poucos precisam de 300 mg/dia (bula).
 - A sedação vem antes; o efeito antidepressivo leva 2–4 semanas (CIMA).
 - Manter até 6 meses depois da recuperação; na manutenção, a menor dose eficaz, de preferência à noite (CIMA).
@@ -23,24 +25,23 @@ atualizado: 2026-12-12
 
 ### Dor neuropática e profilaxia de cefaleia tensional crônica e de enxaqueca
 
-- Adulto: **10–25 mg à noite** para começar; subir 10–25 mg a cada 3–7 dias, conforme a tolerância (CIMA).
-- Dose habitual: **25–75 mg/dia, à noite**; acima de 100 mg/dia, com cautela; dose única de no máximo 75 mg (CIMA).
+> [!dose] Início 10–25 mg à noite · usual 25–75 mg/dia (CIMA)
+
+- Adulto: subir 10–25 mg a cada 3–7 dias, conforme a tolerância (CIMA).
+- Acima de 100 mg/dia, com cautela; dose única de no máximo 75 mg (CIMA).
 - O efeito analgésico leva 2–4 semanas e não depende do efeito antidepressivo (CIMA).
 - Reavaliar periodicamente; na dor neuropática, o uso pode durar anos (CIMA).
 
 ### Enurese noturna (criança de 6 anos ou mais)
 
+> [!dose] 6–10 anos: 10–20 mg/dia · 11 ou mais: 25–50 mg/dia (CIMA)
+
 - Só depois de excluir causa orgânica e de falhar o tratamento sem fármaco e com outros fármacos, como os antiespasmódicos e os análogos da vasopressina; prescrição por quem tem experiência em enurese (CIMA).
-- 6–10 anos: 10–20 mg/dia; 11 anos ou mais: 25–50 mg/dia; 1 h a 1 h 30 antes de deitar, subindo aos poucos (CIMA).
+- Dose 1 h a 1 h 30 antes de deitar, subindo aos poucos (CIMA).
 - **ECG antes**, para excluir QT longo; não associar anticolinérgico (CIMA).
 - Ciclo de no máximo 3 meses; para repetir, reavaliar a cada 3 meses; retirar aos poucos (CIMA).
 
-### Ajuste por interação e genótipo
-
-- Inibidor forte do CYP2D6 (bupropiona, fluoxetina, paroxetina, quinidina): considerar dose menor (CIMA).
-- Metabolizador lento conhecido do CYP2D6 ou do CYP2C19: considerar **metade da dose inicial** (CIMA).
-
-### Troca com IMAO
+### Troca
 
 - De um IMAO irreversível: **14 dias**; da moclobemida: pelo menos 1 dia (CIMA).
 - Da amitriptilina para um IMAO: 14 dias (CIMA).
@@ -58,21 +59,21 @@ atualizado: 2026-12-12
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- Acima de 65 anos ou com doença cardiovascular: **10–25 mg/dia** para começar (CIMA).
-- Na depressão, até 100–150 mg/dia, com cautela acima de 100 mg; na dor, com cautela acima de 75 mg (CIMA).
-- Mais sensível aos efeitos anticolinérgicos (confusão, delirium, retenção urinária, constipação), à hipotensão ortostática e a quedas (bula; CIMA).
-- Meia-vida mais longa e níveis plasmáticos maiores para a mesma dose (bula; CIMA).
+- Dose habitual; a insuficiência renal não muda a cinética (CIMA).
 
 ### Hepático
 
 - **Contraindicada na hepatopatia grave** (CIMA).
 - Nas outras: dose cuidadosa e, se possível, dosar o nível sérico (CIMA).
 
-### Renal
+### Idoso
 
-- Dose habitual; a insuficiência renal não muda a cinética (CIMA).
+- Acima de 65 anos ou com doença cardiovascular: **10–25 mg/dia** para começar (CIMA).
+- Na depressão, até 100–150 mg/dia, com cautela acima de 100 mg; na dor, com cautela acima de 75 mg (CIMA).
+- Mais sensível aos efeitos anticolinérgicos (confusão, delirium, retenção urinária, constipação), à hipotensão ortostática e a quedas (bula; CIMA).
+- Meia-vida mais longa e níveis plasmáticos maiores para a mesma dose (bula; CIMA).
 
 ### Gestação
 
@@ -118,6 +119,8 @@ atualizado: 2026-12-12
 
 ### Interações
 
+- Inibidor forte do CYP2D6 (bupropiona, fluoxetina, paroxetina, quinidina): considerar dose menor (CIMA).
+- Metabolizador lento conhecido do CYP2D6 ou do CYP2C19: considerar **metade da dose inicial** (CIMA).
 - Inibidores do CYP2D6 (bupropiona, fluoxetina, paroxetina, quinidina, terbinafina): aumentam muito o tricíclico; o metabolizador lento pode ter AUC até 8× maior (bula; CIMA).
 - Fluvoxamina (CYP1A2): evitar a combinação (CIMA).
 - Fluconazol, cimetidina, metilfenidato, diltiazem, verapamil, valproato e topiramato aumentam a amitriptilina (bula; CIMA).
@@ -136,7 +139,7 @@ atualizado: 2026-12-12
 - Na depressão, nível terapêutico de cerca de 80–200 ng/mL (amitriptilina + nortriptilina); acima de 300–400 ng/mL, mais alteração da condução (QRS largo, bloqueio AV) (CIMA).
 - Com inibidor do CYP2D6, considerar dosar o nível (CIMA).
 
-### Superdose
+### Superdose e reversão
 
 - Sintomas: anticolinérgicos (midríase, taquicardia, retenção urinária, mucosas secas), convulsão, febre, depressão do SNC até coma e depressão respiratória (CIMA).
 - ECG: PR longo, **QRS largo**, QT longo e bloqueios até assistolia; o alargamento do QRS acompanha a gravidade; pode desmascarar Brugada (CIMA).

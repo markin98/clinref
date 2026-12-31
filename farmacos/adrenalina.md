@@ -10,15 +10,17 @@ alta_vigilancia: sim
 uso: Anafilaxia (IM, primeira droga); parada cardiorrespiratória; choque séptico com hipotensão; bradicardia instável que não respondeu à atropina.
 alertas: **Arritmia e isquemia miocárdica**, sobretudo no coronariopata ou na cardiomiopatia (bula). **Extravasamento causa necrose:** infiltrar fentolamina 5–10 mg em 10–15 mL de SF 0,9%, em até 12 h (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Anafilaxia
 
-- **Adulto e criança ≥ 30 kg: 0,3–0,5 mg IM (0,3–0,5 mL da ampola, sem diluir)** na face lateral da coxa; máximo 0,5 mg por injeção (bula).
-- **Repetir a cada 5–10 min** se preciso, vigiando a gravidade da reação e o efeito cardíaco (bula).
+> [!dose] 0,3–0,5 mg IM na coxa · repetir a cada 5–10 min (bula)
+
+- **Adulto e criança ≥ 30 kg:** 0,3–0,5 mL da ampola, sem diluir, na face lateral da coxa; máximo 0,5 mg por injeção (bula).
+- Ao repetir, vigiar a gravidade da reação e o efeito cardíaco (bula).
 - Coxa (vasto lateral), com agulha de pelo menos 1/2 polegada para chegar ao músculo; pode ser através da roupa (bula).
 - **Não aplicar no deltoide, na nádega, nos dedos, nas mãos nem nos pés**; não repetir no mesmo ponto (necrose) (bula).
 - Também pode ser SC, no mesmo ponto e na mesma dose (bula).
@@ -26,7 +28,8 @@ atualizado: 2026-12-11
 
 ### Parada cardiorrespiratória
 
-- **1 mg EV ou IO a cada 3–5 min** (AHA; RCUK).
+> [!dose] 1 mg EV ou IO a cada 3–5 min (AHA; RCUK)
+
 - **Ritmo não chocável: o quanto antes** (AHA; RCUK).
 - **Ritmo chocável: depois que os primeiros choques falharam** (AHA); a RCUK dá depois do 3º choque.
 - Dose alta não é recomendada (AHA).
@@ -34,7 +37,8 @@ atualizado: 2026-12-11
 
 ### Choque séptico com hipotensão (adulto)
 
-- **{peso:0.05-2:mcg/min:1} EV em infusão (0,05–2 mcg/kg/min)**, titulando pela PAM desejada (bula).
+> [!dose] {peso:0.05-2:mcg/min:1} EV em infusão, pela PAM (bula)
+
 - Ajustar a cada 10–15 min, em passos de 0,05–0,2 mcg/kg/min (bula).
 - Desmame: reduzir aos poucos, por exemplo a cada 10 min, vendo se o paciente tolera (bula).
 - Infundir em veia calibrosa; evitar veias da perna no idoso e na doença vascular oclusiva; não usar técnica de cateter amarrado (bula).
@@ -42,12 +46,16 @@ atualizado: 2026-12-11
 
 ### Bradicardia instável
 
-- **2–10 mcg/min EV** quando a atropina não funcionou, como droga de 2ª linha; refratária às drogas, marca-passo (RCUK).
+> [!dose] 2–10 mcg/min EV se a atropina falhar (RCUK)
+
+- Droga de 2ª linha; refratária às drogas, marca-passo (RCUK).
 - Conduta: [Arritmias e ECG](#tema-arritmias-ecg).
 
 ### Pediatria
 
-- **Anafilaxia, criança < 30 kg: {peso:0.01:mg:2:0.3} IM (0,01 mL/kg da ampola, sem diluir)**, máximo 0,3 mg (0,3 mL) por injeção, a cada 5–10 min (bula).
+> [!dose] Anafilaxia: {peso:0.01:mg:2:0.3} IM a cada 5–10 min (bula)
+
+- **Criança < 30 kg:** 0,01 mL/kg da ampola, sem diluir; máximo 0,3 mg (0,3 mL) por injeção (bula).
 - Segurar firme a perna antes e durante a injeção, para não lesar (bula).
 - No choque séptico pediátrico, segurança e eficácia não estabelecidas (bula).
 

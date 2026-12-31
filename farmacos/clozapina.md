@@ -9,20 +9,22 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Esquizofrenia resistente ao tratamento; redução do risco de comportamento suicida recorrente na esquizofrenia e no transtorno esquizoafetivo; no Brasil, também psicose na doença de Parkinson.
 alertas: **Neutropenia grave e infecção fatal: hemograma com contagem de neutrófilos antes de começar e em série; febre ou dor de garganta exigem hemograma na hora** (bula). **Miocardite e cardiomiopatia fatais; hipotensão, bradicardia e parada cardíaca desde a primeira dose: titular devagar** (bula).
 status: revisado
-atualizado: 2026-12-21
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Esquizofrenia resistente ao tratamento
 
+> [!dose] 12,5 mg 1–2×/dia; usual 300–450 · máx. 900 mg/dia (bula)
+
 - **Definição (BR):** ausência de melhora com pelo menos dois antipsicóticos, em doses e tempo adequados, ou intolerância aos clássicos por reações neurológicas graves e intratáveis (extrapiramidais ou discinesia tardia) (bula BR).
 - **Definição (EUA):** pacientes gravemente doentes que não respondem de forma adequada ao tratamento antipsicótico padrão; usar só nesses casos, pelo risco de neutropenia grave e de convulsão (bula EUA).
 - **Antes de iniciar:** hemograma com contagem de neutrófilos. No Brasil, em até 10 dias antes, com leucócitos ≥ 3.500/mm³ e neutrófilos ≥ 2.000/mm³; nos EUA, neutrófilos (ANC) ≥ 1.500/µL (bula BR; bula EUA). Detalhes em Segurança, Monitorização.
 - **Início (BR):** 12,5 mg uma ou duas vezes no primeiro dia e 25 a 50 mg no segundo; se tolerado, subir 25 a 50 mg por dia até 300 mg/dia em 2 a 3 semanas. Depois, se preciso, 50 a 100 mg a cada 3 a 4 dias ou, de preferência, por semana (bula BR).
 - **Início (EUA):** 12,5 mg uma ou duas vezes ao dia; se tolerado, subir 25 a 50 mg por dia até **150 a 225 mg duas vezes ao dia** (300 a 450 mg/dia) ao fim de duas semanas. Depois, até 100 mg uma ou duas vezes por semana (bula EUA).
-- **Faixa usual (BR):** 300 a 450 mg/dia em doses fracionadas; alguns respondem com menos, outros precisam de até 600 mg/dia. A parte maior pode ir à noite (bula BR).
-- **Máximo:** 900 mg/dia (450 mg duas vezes ao dia). No Brasil, acima de 450 mg/dia aumenta a chance de reações adversas, sobretudo convulsões (bula BR; bula EUA).
+- **Faixa usual (BR):** em doses fracionadas; alguns respondem com menos, outros precisam de até 600 mg/dia. A parte maior pode ir à noite (bula BR).
+- **Teto:** 450 mg duas vezes ao dia. No Brasil, acima de 450 mg/dia aumenta a chance de reações adversas, sobretudo convulsões (bula BR; bula EUA).
 - **Titulação cautelosa e dose dividida** reduzem hipotensão, convulsão e sedação; a dose deve ser a menor eficaz (bula BR; bula EUA).
 - **Manutenção (BR):** depois do efeito máximo, muitos pacientes se mantêm com doses menores; reduzir com cuidado e manter por, no mínimo, 6 meses. Com dose total até 200 mg/dia, pode-se dar uma vez à noite (bula BR).
 - **Com ou sem alimento** (bula EUA; bula BR).
@@ -37,14 +39,18 @@ atualizado: 2026-12-21
 
 ### Psicose na doença de Parkinson (só no Brasil)
 
+> [!dose] 12,5 mg à noite; usual 25–37,5 · máx. 100 mg/dia (bula BR)
+
 - **Indicação (BR):** transtornos psicóticos na doença de Parkinson sem resultado com o tratamento padrão, isto é, sem controle dos sintomas ou com piora motora inaceitável depois de retirar anticolinérgicos, inclusive tricíclicos, e de tentar reduzir o antiparkinsoniano dopaminérgico (bula BR).
-- **Início:** não passar de 12,5 mg/dia, à noite; aumentar de 12,5 mg por vez, no máximo duas vezes por semana, sem chegar a 50 mg antes do fim da segunda semana (bula BR).
-- **Dose efetiva:** em geral 25 a 37,5 mg/dia, de preferência em dose única à noite. Se uma semana a 50 mg não bastar, subir cerca de 12,5 mg por semana (bula BR).
-- **Máximo:** passar de 50 mg/dia só em casos excepcionais; **nunca mais de 100 mg/dia** (bula BR).
+- **Início:** aumentar de 12,5 mg por vez, no máximo duas vezes por semana, sem chegar a 50 mg antes do fim da segunda semana (bula BR).
+- **Dose efetiva:** de preferência em dose única à noite. Se uma semana a 50 mg não bastar, subir cerca de 12,5 mg por semana (bula BR).
+- **Acima de 50 mg/dia:** só em casos excepcionais (bula BR).
 - Adiar ou limitar aumentos se houver hipotensão ortostática, sedação excessiva ou confusão, e medir a pressão nas primeiras semanas (bula BR).
 - A bula americana não traz essa indicação (bula EUA).
 
 ### Reinício após interrupção
+
+> [!dose] Mais de 2 dias sem tomar: 12,5 mg 1–2×/dia (bula)
 
 - **EUA, por dias perdidos:** 1 dia sem dose, retomar com 40% a 50% da dose anterior; 2 dias, com cerca de 25%; interrupção mais longa, 12,5 mg uma ou duas vezes ao dia. Se tolerado, a dose pode voltar à anterior mais depressa que na titulação inicial (bula EUA).
 - **Brasil:** mais de 2 dias sem tomar, recomeçar com 12,5 mg uma ou duas vezes no primeiro dia; se tolerado, subir mais rápido que na titulação inicial. Quem teve parada respiratória ou cardíaca na titulação e chegou à dose terapêutica deve reiniciar com extremo cuidado (bula BR).
@@ -56,6 +62,10 @@ atualizado: 2026-12-21
 - **Sem neutropenia:** reduzir a dose de forma gradual em 1 a 2 semanas e, nos EUA, seguir o hemograma até o ANC ≥ 1.500/µL (bula BR; bula EUA).
 - **Na doença de Parkinson (BR):** reduzir 12,5 mg por vez, em pelo menos uma semana, de preferência duas (bula BR).
 - **Interrupção abrupta** (por exemplo, por neutropenia): vigiar recaída psicótica e **rebote colinérgico** (sudorese profusa, cefaleia, náusea, vômito, diarreia) (bula BR; bula EUA).
+
+### Pediatria
+
+- Segurança e eficácia em crianças e adolescentes não foram estabelecidas (bula BR; bula EUA).
 
 ### Apresentações e preparo
 
@@ -82,16 +92,6 @@ atualizado: 2026-12-21
 - **EUA:** não há dados suficientes acima de 65 anos para comparar; escolher a dose com cuidado, e idosos são mais suscetíveis a hipotensão ortostática, taquicardia e efeitos anticolinérgicos como retenção urinária e constipação (bula EUA).
 - **Demência:** não aprovada para psicose da demência (bula EUA); ver Segurança, Alertas graves.
 
-### CYP1A2, fumo e outros fármacos
-
-- **Inibidores fortes da CYP1A2** (fluvoxamina, ciprofloxacino, enoxacino): usar **um terço da dose**, e voltar à dose original quando o inibidor sair (bula EUA).
-- **Inibidores fracos ou moderados da CYP1A2** (anticoncepcionais orais, cafeína): considerar reduzir a dose (bula EUA).
-- **Inibidores da CYP2D6 ou da CYP3A4** (por exemplo paroxetina, fluoxetina, bupropiona, eritromicina): cautela, monitorar e considerar reduzir a dose (bula EUA).
-- **Indutores fortes da CYP3A4** (carbamazepina, fenitoína, erva-de-são-joão, rifampicina): uso não recomendado; se necessário, pode ser preciso aumentar a dose. Ao retirar um indutor, considerar reduzir a dose (bula EUA).
-- **Fumo:** o tabaco é indutor moderado da CYP1A2; parar de fumar de repente pode elevar a clozapina no sangue e os efeitos adversos (bula EUA; bula BR). A bula brasileira dá a cafeína como inibidora e diz que o nível cai cerca de 50% em 5 dias sem cafeína (bula BR).
-- **Metabolizador lento de CYP2D6** (3% a 10% da população): pode ser preciso reduzir a dose (bula EUA).
-- **Pneumonia e outras doenças inflamatórias** podem aumentar a concentração, provavelmente por menor atividade da CYP1A2 (relatos de caso na bula EUA).
-
 ### Gestação
 
 - **BR:** categoria de risco B; segurança na gravidez não estabelecida; usar só se o benefício esperado superar claramente o risco. Estudos em animais não mostraram dano fetal (bula BR).
@@ -104,10 +104,6 @@ atualizado: 2026-12-21
 
 - **BR:** a clozapina é excretada no leite em animais; **mulheres em tratamento não devem amamentar** (bula BR).
 - **EUA:** a clozapina está no leite humano; há um relato de sedação e um de agranulocitose em lactentes. Pesar o benefício da amamentação contra a necessidade materna e monitorar o lactente quanto a sedação excessiva e neutropenia (bula EUA).
-
-### Pediatria
-
-- Segurança e eficácia em crianças e adolescentes não foram estabelecidas (bula BR; bula EUA).
 
 ## Segurança
 
@@ -152,6 +148,13 @@ atualizado: 2026-12-21
 
 ### Interações
 
+- **Inibidores fortes da CYP1A2** (fluvoxamina, ciprofloxacino, enoxacino): usar **um terço da dose**, e voltar à dose original quando o inibidor sair (bula EUA).
+- **Inibidores fracos ou moderados da CYP1A2** (anticoncepcionais orais, cafeína): considerar reduzir a dose (bula EUA).
+- **Inibidores da CYP2D6 ou da CYP3A4** (por exemplo paroxetina, fluoxetina, bupropiona, eritromicina): cautela, monitorar e considerar reduzir a dose (bula EUA).
+- **Indutores fortes da CYP3A4** (carbamazepina, fenitoína, erva-de-são-joão, rifampicina): uso não recomendado; se necessário, pode ser preciso aumentar a dose. Ao retirar um indutor, considerar reduzir a dose (bula EUA).
+- **Fumo:** o tabaco é indutor moderado da CYP1A2; parar de fumar de repente pode elevar a clozapina no sangue e os efeitos adversos (bula EUA; bula BR). A bula brasileira dá a cafeína como inibidora e diz que o nível cai cerca de 50% em 5 dias sem cafeína (bula BR).
+- **Metabolizador lento de CYP2D6** (3% a 10% da população): pode ser preciso reduzir a dose (bula EUA).
+- **Pneumonia e outras doenças inflamatórias** podem aumentar a concentração, provavelmente por menor atividade da CYP1A2 (relatos de caso na bula EUA).
 - **Mielossupressores:** não usar junto com fármacos de potencial reconhecido de depressão da medula óssea; evitar antipsicótico de depósito, que não se remove rápido se surgir granulocitopenia (bula BR).
 - **Anticolinérgicos** (benzatropina, ciclobenzaprina, difenidramina): somam toxicidade anticolinérgica e risco de hipomotilidade grave; evitar quando possível (bula EUA).
 - **Benzodiazepínicos e outros psicotrópicos:** cuidado ao começar, pelo maior risco de colapso circulatório, em raros casos com parada cardíaca ou respiratória (bula BR).
@@ -161,7 +164,7 @@ atualizado: 2026-12-21
 - **Outros que alargam o QT** (ziprasidona, clorpromazina, tioridazina, pimozida, eritromicina, moxifloxacino, quinidina, amiodarona, sotalol, metadona, entre outros): cautela (bula EUA).
 - **Epinefrina:** por seu efeito alfa-bloqueador, a clozapina pode reverter o efeito pressor da epinefrina (bula BR).
 - **Substrato da CYP2D6:** a clozapina pode elevar os níveis desses fármacos (bula EUA).
-- **Farmacocinética:** ver Ajustes, CYP1A2, fumo e outros fármacos.
+- **Farmacocinética:** ver Segurança, Interações.
 
 ### Monitorização
 
@@ -184,7 +187,7 @@ atualizado: 2026-12-21
 - **Intestino:** reavaliar o hábito intestinal com frequência (bula EUA).
 - **Eosinófilos, plaquetas e provas hepáticas:** conforme os alertas acima (bula EUA; bula BR).
 - **Pressão em pé e deitado:** nas primeiras semanas, sobretudo na doença de Parkinson (bula BR).
-- **Fumo e cafeína:** mudança de hábito altera o nível sérico; ver Ajustes.
+- **Fumo e cafeína:** mudança de hábito altera o nível sérico (detalhes acima, nesta seção).
 
 ### Superdose e reversão
 

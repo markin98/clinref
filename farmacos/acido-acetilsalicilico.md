@@ -9,24 +9,30 @@ sus: RENAME
 uso: Antiagregante irreversível — SCA, AVC isquêmico agudo (excluída hemorragia) e prevenção secundária cardiovascular. Em dose alta, anti-inflamatório (febre reumática).
 alertas: **No infarto, mastigar ou triturar** o comprimido gastrorresistente (ficha técnica). **Síndrome de Reye:** não dar a menor de 16 anos com febre, gripe ou varicela (ficha técnica).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### SCA (com ou sem supra)
 
-- **300 mg VO de ataque, o quanto antes** (NICE); o gastrorresistente, **mastigado ou triturado** (ficha técnica).
-- Depois, 100 mg/dia. Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
+> [!dose] 300 mg VO de ataque · depois 100 mg/dia (NICE)
+
+- **Ataque o quanto antes** (NICE); o gastrorresistente, **mastigado ou triturado** (ficha técnica).
+- Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 
 ### AVC isquêmico agudo
 
-- Excluída hemorragia na imagem: **300 mg VO** (ou por sonda, se disfagia) **em até 24 h e 300 mg/dia por 2 semanas**; depois, antitrombótico de longo prazo (NICE).
+> [!dose] 300 mg VO em até 24 h · 300 mg/dia por 2 semanas (NICE)
+
+- Excluída hemorragia na imagem: VO, ou por sonda se disfagia; depois das 2 semanas, antitrombótico de longo prazo (NICE).
 - Trombolisado: só depois da TC de controle em 24 h — ver [AVC — primeiras 48 h](#tema-ave-primeiras-48h).
 
 ### Prevenção secundária
 
-- **100–300 mg/dia** depois de IAM, angina, angioplastia, AVC ou AIT não hemorrágico e revascularização. Doses maiores não acrescentam eficácia e sangram mais (ficha técnica).
+> [!dose] 100–300 mg/dia (ficha técnica)
+
+- Depois de IAM, angina, angioplastia, AVC ou AIT não hemorrágico e revascularização. Doses acima da faixa não acrescentam eficácia e sangram mais (ficha técnica).
 
 ### Dose anti-inflamatória
 

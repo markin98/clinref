@@ -9,14 +9,16 @@ alta_vigilancia: sim
 uso: Indução da anestesia e da intubação; sedação contínua do paciente intubado em ventilação mecânica.
 alertas: **Hipotensão e depressão cardiovascular, que podem ser intensas** — respondem a parar a infusão, volume ou vasopressor (bula). **Contraindicado em quem teve anafilaxia a ovo ou soja** (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Indução da intubação (sequência rápida)
 
-- **Grave, idoso, debilitado ou ASA III–IV: {peso:1-1.5:mg:0} EV**, titulando pela resposta (bula).
+> [!dose] Grave ou idoso: {peso:1-1.5:mg:0} EV, titulando (bula)
+
+- A dose menor vale no **grave, idoso, debilitado ou ASA III–IV**; titular pela resposta (bula).
 - Adulto < 65 anos, ASA I–II: {peso:2-2.5:mg:0} EV (bula).
 - Bolus rápido aumenta hipotensão, apneia e queda de saturação; opioide e benzodiazepínico antes reduzem a dose (bula).
 - Na intubação, a hipotensão pede dose cuidadosa; uma dose pode não manter a anestesia se a intubação demorar (DAS 2025).
@@ -24,14 +26,18 @@ atualizado: 2026-12-11
 
 ### Sedação na UTI (intubado em ventilação mecânica)
 
-- **Começar a 5 mcg/kg/min (0,3 mg/kg/h)**, devagar, sem bolus; subir 5–10 mcg/kg/min com **pelo menos 5 min entre os ajustes** (bula).
+> [!dose] 5 mcg/kg/min, subir 5–10 a cada ≥ 5 min · máx. 4 mg/kg/h (bula)
+
+- Começar devagar (5 mcg/kg/min = 0,3 mg/kg/h), sem bolus (bula).
 - Manutenção usual: **5–50 mcg/kg/min (0,3–3 mg/kg/h)** (bula).
-- **Não passar de 4 mg/kg/h** sem que o benefício supere o risco (bula).
+- O teto só se ultrapassa se o benefício superar o risco (bula).
 - Reavaliar o nível de sedação todo dia (bula).
 
 ### Sedação para procedimento (adulto)
 
-- Início: 100–150 mcg/kg/min por 3–5 min, ou injeção lenta; manutenção usual 25–75 mcg/kg/min, preferindo infusão a bolus (bula).
+> [!dose] 100–150 mcg/kg/min por 3–5 min · depois 25–75 (bula)
+
+- O início pode ser por injeção lenta; na manutenção, preferir infusão a bolus (bula).
 - No idoso, debilitado ou ASA III–IV: **sem bolus rápido** (bula).
 
 ### Pediatria

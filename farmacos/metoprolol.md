@@ -10,15 +10,17 @@ alta_vigilancia: sim
 uso: IAM confirmado ou suspeito em paciente hemodinamicamente estável, seguido de metoprolol VO; controle da frequência na FA, no flutter e na taquicardia de QRS estreito (ver Arritmias).
 alertas: **Contraindicado com FC < 45, BAV de 2º ou 3º grau sem marca-passo, PR ≥ 0,24 s, PAS < 100 mmHg ou IC descompensada** (bula). **Bradicardia, pausa, BAV e parada:** reduzir ou parar (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### IAM (paciente estável)
 
+> [!dose] 3 bolus de 5 mg EV, com cerca de 2 min entre eles (bula)
+
 - Começar na unidade coronariana assim que o quadro hemodinâmico estabilizar (bula).
-- **3 bolus de 5 mg EV, com cerca de 2 min entre eles**, monitorando PA, FC e ECG (bula).
+- Monitorar PA, FC e ECG durante os bolus (bula).
 - Depois, passar para metoprolol VO (bula).
 - Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 

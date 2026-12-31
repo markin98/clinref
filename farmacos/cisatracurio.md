@@ -9,29 +9,36 @@ alta_vigilancia: sim
 uso: Bloqueio neuromuscular para intubação e para ventilação mecânica na UTI; eliminação que não depende de fígado nem de rim (via de Hofmann).
 alertas: **Não seda nem analgesia: só com sedação adequada** (bula). **Paralisa a respiração:** rotular a seringa e separar o frasco (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Intubação
 
-- **Adulto: {peso:0.15-0.2:mg:1} EV** em 5–10 s (bula).
+> [!dose] Adulto: {peso:0.15-0.2:mg:1} EV em 5–10 s (bula)
+
 - Manutenção em bolus: **0,03 mg/kg** quando o bloqueio ceder (bula).
 - Idoso e doente renal terminal: esperar 1 min a mais para intubar (bula).
 
 ### UTI — infusão contínua
 
-- Começar **depois de sinal de recuperação** do bloqueio: **3 mcg/kg/min** (faixa de 0,5–10,2), ajustando pelo estimulador de nervo (bula).
+> [!dose] 3 mcg/kg/min após sinal de recuperação do bloqueio (bula)
+
+- Faixa de 0,5–10,2 mcg/kg/min, ajustando pelo estimulador de nervo (bula).
 
 ### Situações especiais
 
-- Doença neuromuscular (miastenia, carcinomatose): bolus inicial de **no máximo 0,02 mg/kg** (bula).
+> [!dose] Doença neuromuscular: bolus inicial máx. 0,02 mg/kg (bula)
+
+- A dose limite vale na miastenia e na carcinomatose (bula).
 - Queimado: pode precisar de dose maior (bula).
 
 ### Pediatria
 
-- Estudado de 1 mês a 12 anos (0,15 mg/kg na intubação); sem dado abaixo de 1 mês (bula).
+> [!dose] 1 mês a 12 anos: 0,15 mg/kg na intubação (bula)
+
+- Sem dado abaixo de 1 mês (bula).
 
 ### Apresentações e preparo
 
@@ -42,9 +49,13 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
-### Renal e hepático
+### Renal
 
-- Eliminação independe de fígado e rim; na infusão longa com disfunção renal ou hepática, monitorar o bloqueio para limitar a laudanosina (bula).
+- Eliminação independe do rim; na infusão longa com disfunção renal, monitorar o bloqueio para limitar a laudanosina (bula).
+
+### Hepático
+
+- Eliminação independe do fígado; na infusão longa com disfunção hepática, monitorar o bloqueio para limitar a laudanosina (bula).
 
 ### Gestação
 

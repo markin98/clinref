@@ -7,14 +7,16 @@ receituario: controle especial (C1)
 uso: Depressão maior em adultos.
 alertas: **Lesão hepática:** TGO e TGP antes e com 3, 6, 12 e 24 semanas; não começar, ou parar, se passarem de 3× o limite superior; contraindicada na insuficiência hepática (CIMA). **Contraindicada com inibidor forte do CYP1A2** (fluvoxamina, ciprofloxacino): com fluvoxamina, a exposição sobe 60× (CIMA).
 status: revisado
-atualizado: 2026-12-12
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **25 mg 1×/dia, ao deitar**, com ou sem comida (CIMA).
+> [!dose] Adulto: 25 mg 1×/dia ao deitar · máx. 50 mg (CIMA)
+
+- Com ou sem comida (CIMA).
 - Sem melhora em 2 semanas: **50 mg ao deitar** (2 comprimidos juntos), pesando o risco hepático, que é maior (CIMA).
 - Ao subir para 50 mg, refazer as provas hepáticas no mesmo calendário do início (CIMA).
 - Tratar por pelo menos 6 meses para garantir a remissão (CIMA).
@@ -36,14 +38,14 @@ atualizado: 2026-12-12
 
 ## Ajustes
 
+### Renal
+
+- A insuficiência renal grave não mudou a farmacocinética, mas há poucos dados clínicos na moderada e na grave: cautela (CIMA).
+
 ### Hepático
 
 - **Contraindicada na insuficiência hepática** (cirrose ou doença hepática ativa) (CIMA).
 - Na cirrose Child-Pugh A, a exposição subiu 70×; na Child-Pugh B, 140× (CIMA).
-
-### Renal
-
-- A insuficiência renal grave não mudou a farmacocinética, mas há poucos dados clínicos na moderada e na grave: cautela (CIMA).
 
 ### Idoso
 
@@ -98,7 +100,7 @@ atualizado: 2026-12-12
 - Transaminase elevada: repetir em 48 h (CIMA).
 - Depois de parar por alteração hepática, repetir as provas até normalizar (CIMA).
 
-### Superdose
+### Superdose e reversão
 
 - Pouca experiência: epigastralgia, sonolência, cansaço, agitação, ansiedade, tontura, cianose e mal-estar (CIMA).
 - Uma pessoa que tomou 2.450 mg se recuperou sozinha, sem alteração cardiovascular nem laboratorial (CIMA).

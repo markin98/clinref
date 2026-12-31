@@ -4,51 +4,135 @@ guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Fluoroquinolona
 marcas:
-uso: Infecções bacterianas suscetíveis quando a indicação e a resistência local justificam fluoroquinolona.
-alertas: Tendinite/ruptura de tendão, neuropatia periférica e efeitos no sistema nervoso central podem ser graves e incapacitantes (bula).
+uso: Infecções urinárias complicadas, abdominais (com metronidazol), ósseas, de pele e respiratórias quando não há opção melhor.
+alertas: **Tendão, neuropatia e sistema nervoso**: lesão incapacitante e às vezes irreversível; **evitar na miastenia** (bula). **Contraindicado com tizanidina** (bula).
 status: revisado
 atualizado: 2026-12-30
 ---
 
 ## Dose
 
-### Adulto — formulação intravenosa
+### Adulto — EV
 
-> [!dose] 200–400 mg EV a cada 8–12 h, conforme foco
+> [!dose] 200–400 mg EV a cada 8–12 h, conforme o foco (bula)
 
-- A bula consultada traz esquemas de 200–400 mg a cada 8–12 h; infecções mais graves e determinados focos podem exigir 400 mg a cada 8 h. Ajustar à indicação (bula).
-- Há conversão entre formulações EV e oral descrita na bula; não tratar miligramas das duas vias como intercambiáveis sem consultar a tabela de conversão (bula).
+| Foco | Dose EV | Duração |
+|---|---|---|
+| Urinário | 200–400 mg 8–12 h | 7–14 dias |
+| Intra-abdominal complicada (+ metronidazol) | 400 mg 12/12 h | 7–14 dias |
+| Respiratório inferior, pele | 400 mg 8–12 h | 7–14 dias |
+| Osso e articulação | 400 mg 8–12 h | 4–8 semanas |
+| Pneumonia hospitalar | 400 mg 8/8 h | 10–14 dias |
+| Prostatite bacteriana crônica | 400 mg 12/12 h | 28 dias |
 
-### Adulto — formulação oral
+- Tabela: (bula). Outras doses EV em [Antimicrobianos EV](#tema-antimicrobianos-ev).
 
-- Ver esquema específico da infecção e função renal.
+### Adulto — oral
 
-- A dose oral não é intercambiável miligrama por miligrama com a formulação EV; selecionar pela indicação, gravidade e bula do produto oral.
+> [!dose] 500–750 mg VO 12/12 h; urinário 250–500 mg 12/12 h (bula)
 
-### Pediatria
+- 500–750 mg: pele, osso, respiratório inferior. 500 mg: abdominal (+ metronidazol), diarreia infecciosa, prostatite crônica (bula).
+- Esquemas do plantão: [ITU](#tema-itu), [Abdome agudo](#tema-abdome-agudo-cirurgico), [Diarreia](#tema-constipacao-diarreia-colera-rabdomiolise), [Febre tifoide](#tema-sindromes-febris), [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral).
 
-- Uso restrito a indicações pediátricas específicas.
+### Quimioprofilaxia de meningococo
 
-- A segurança e eficácia não estão estabelecidas para uso pediátrico geral; reservar a situações em que o benefício clínico justifique os riscos e consultar bula/protocolo pediátrico (bula).
+- Dose na conduta [Meningite](#tema-meningite).
+
+### Troca EV ↔ oral
+
+| Oral | Equivale a EV |
+|---|---|
+| 250 mg 12/12 h | 200 mg 12/12 h |
+| 500 mg 12/12 h | 400 mg 12/12 h |
+| 750 mg 12/12 h | 400 mg 8/8 h |
+
+- Tabela: (bula).
+
+### ITU complicada e pielonefrite — criança de 1 a 17 anos
+
+> [!dose] {peso:6-10:mg:0:400} EV 8/8 h, 10–21 dias (bula)
+
+- Oral: {peso:10-20:mg:0:750} a cada 12 h (bula).
+- **Não é primeira escolha na criança**: mais efeitos articulares (bula).
+
+### Apresentações e preparo
+
+- Bolsa pronta: 200 mg/100 mL e 400 mg/200 mL; comprimido de 250, 500 e 750 mg (bula americana).
+- **Infundir em 60 min**, em veia calibrosa; nunca em bolus. Manter hidratado (bula).
 
 ## Ajustes
 
 ### Renal
 
-- Reduzir dose ou ampliar intervalo na insuficiência renal; usar a tabela da bula da formulação prescrita (bula).
+| ClCr (mL/min) | EV | Oral |
+|---|---|---|
+| > 50 | Usual | Usual |
+| 30–50 | Usual | 250–500 mg 12/12 h |
+| 5–29 | 200–400 mg a cada 18–24 h | 250–500 mg a cada 18 h |
+| Diálise | — | 250–500 mg a cada 24 h, após a sessão |
+
+- Tabela: (bula de cada formulação).
+
+### Idoso
+
+- Mais ruptura de tendão (pior com corticoide), aneurisma de aorta e QT longo (bula).
+
+### Gestação
+
+- Estudos observacionais sem aumento de malformação ou aborto, com limitações (bula).
 
 ## Segurança
 
+### Contraindicações
+
+- Alergia a quinolona (bula).
+- Uso de tizanidina (bula).
+
 ### Alertas graves
 
-- Interromper diante de dor/inflamação tendínea, neuropatia, confusão ou outra reação incapacitante e reavaliar tratamento (bula).
-- Pode prolongar QT; revisar fatores de risco e medicamentos concomitantes (bula).
-- Separar de antiácidos e produtos com cátions multivalentes conforme intervalo da bula (bula).
+- **Tendinite e ruptura de tendão**, até meses depois; risco maior acima de 60 anos, com corticoide e em transplantados (bula).
+- **Neuropatia periférica**, às vezes irreversível (bula).
+- **Convulsão, delirium, psicose e ideação suicida**, já na 1ª dose (bula).
+- **Aneurisma e dissecção de aorta** (bula).
+- **Miastenia:** piora a fraqueza, com mortes (bula).
+- **QT longo e torsades** (bula).
+- Anafilaxia, hepatotoxicidade grave e colite por *C. difficile* (bula).
+- Suspender no primeiro sinal de qualquer um deles (bula).
+
+### Efeitos adversos
+
+- Náusea, diarreia, vômito, exantema, alteração de enzimas hepáticas; fotossensibilidade (bula).
+- Hipo e hiperglicemia (bula).
+
+### Interações
+
+- **Tizanidina:** contraindicada. **Teofilina:** evitar (parada cardíaca e convulsão) (bula).
+- Fármacos que prolongam o QT: evitar (bula).
+- Inibe CYP1A2: clozapina (ver [Interações](#tema-monitorizacao-interacoes)), cafeína, zolpidem, ropinirol (bula).
+- Varfarina (subir INR), sulfonilureia (hipoglicemia grave), fenitoína, ciclosporina, metotrexato (bula).
+- Antiácido, sucralfato, ferro, cálcio, zinco e laticínios: tomar o cipro 2 h antes ou 6 h depois (bula).
+
+### Monitorização
+
+- INR, glicemia e creatinina conforme os fármacos associados (bula).
+
+### Superdose e reversão
+
+- Lesão renal reversível: hidratar e acompanhar; a diálise remove menos de 10% (bula).
 
 ## Sobre
 
-### Administração EV
+### Espectro
 
-- Infundir; não administrar como injeção EV rápida. A concentração e o tempo dependem da apresentação (bula).
+- Enterobactérias, *Pseudomonas*, *H. influenzae*; estafilococo só o sensível à meticilina (bula).
+- Não é primeira escolha para pneumococo (bula).
 
-**Fontes:** fda-ciprofloxacino
+### Mecanismo
+
+- Inibe a DNA girase e a topoisomerase IV; bactericida (bula).
+
+### Farmacocinética
+
+- Biodisponibilidade oral de 70–80%; meia-vida de 5–6 h; 50–70% sai inalterado na urina (bula).
+
+**Fontes:** fda-ciprofloxacino, fda-ciprofloxacino-oral

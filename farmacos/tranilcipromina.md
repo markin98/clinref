@@ -7,33 +7,26 @@ receituario: controle especial (C1)
 uso: Depressão maior em adultos que não responderam a outros antidepressivos; não serve para começar o tratamento.
 alertas: **Crise hipertensiva** com alimento rico em tiramina e com simpaticomimético, também nas 2 semanas depois de parar (bula). **Síndrome serotoninérgica:** contraindicada com ISRS, IRSN, tricíclico, bupropiona, triptano e meperidina; antes de começar, esperar 4–5 meias-vidas do anterior (fluoxetina: 5 semanas) (bula).
 status: revisado
-atualizado: 2026-12-12
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior resistente
 
-- Adulto: **30 mg/dia, em doses divididas** (bula).
-- Sem resposta: subir 10 mg/dia a cada 1–3 semanas, até **60 mg/dia (30 mg 2×/dia)** (bula).
+> [!dose] Início 30 mg/dia divididos · máx. 60 mg/dia (bula)
+
+- Sem resposta: subir 10 mg/dia a cada 1–3 semanas; no máximo, 30 mg 2×/dia (bula).
 - Subir mais devagar em quem tem risco de hipotensão, como o idoso (bula).
 - Só depois de falha de outros antidepressivos, por causa das reações graves, das interações e da dieta (bula).
 - Antes de começar, rastrear mania ou hipomania pessoal e familiar e medir a PA (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
-### Troca com outros antidepressivos
+### Troca
 
 - De um antidepressivo contraindicado para a tranilcipromina: esperar 4–5 meias-vidas dele e dos metabólitos ativos; da fluoxetina, **pelo menos 5 semanas** (bula).
 - De outro IMAO: pelo menos 1 semana ou 4–5 meias-vidas dele, o que for mais longo (bula).
 - Da tranilcipromina para outro IMAO ou outro antidepressivo contraindicado: **pelo menos 1 semana**, e seguir também o intervalo da bula do fármaco seguinte (bula).
-
-### Dieta pobre em tiramina
-
-- Evitar alimento rico em tiramina durante o uso e **até 2 semanas depois de parar** (bula).
-- Evitar: carnes e embutidos curados, secos ou fermentados (salame, mortadela); arenque em conserva; carne, peixe ou fígado estragados ou mal conservados; vagem de fava; queijos curados (bula).
-- Evitar também: chope e cerveja não pasteurizada; extrato de levedura concentrado; chucrute; a maioria dos derivados de soja (shoyu, tofu); suplementos com tiramina; chocolate; cafeína em excesso (bula).
-- Podem: carne, frango e peixe frescos, inclusive frios processados frescos; os outros vegetais; queijo processado, muçarela, ricota, cottage e iogurte; cerveja e vinho em garrafa ou lata, que têm pouca tiramina (bula).
-- Álcool: não recomendado (bula).
 
 ### Suspensão
 
@@ -49,14 +42,14 @@ atualizado: 2026-12-12
 
 ## Ajustes
 
-### Idoso
-
-- Mais risco de hipotensão postural e de reações graves; começar pelo menor degrau e subir devagar (bula).
-
 ### Hepático
 
 - Houve hepatite e aminotransferases altas; parar se surgir sinal de hepatotoxicidade (bula).
 - Houve sedação na cirrose; vigiar sonolência excessiva (bula).
+
+### Idoso
+
+- Mais risco de hipotensão postural e de reações graves; começar pelo menor degrau e subir devagar (bula).
 
 ### Gestação
 
@@ -106,8 +99,13 @@ atualizado: 2026-12-12
 - Com cautela, ou evitar: fentanil, metadona, lítio e tramadol (síndrome serotoninérgica; o tramadol também facilita convulsão); metoclopramida; entacapona e tolcapona; oxcarbazepina; clorpromazina; droperidol (bula).
 - Remédio sem receita e suplemento só depois de consultar quem prescreve (bula).
 - Se uma emergência exigir fármaco contraindicado (linezolida, azul de metileno EV, adrenalina), parar a tranilcipromina o quanto antes e vigiar de perto (bula).
+- **Dieta (tiramina):** evitar alimento rico em tiramina durante o uso e **até 2 semanas depois de parar** (bula).
+- Evitar: carnes e embutidos curados, secos ou fermentados (salame, mortadela); arenque em conserva; carne, peixe ou fígado estragados ou mal conservados; vagem de fava; queijos curados (bula).
+- Evitar também: chope e cerveja não pasteurizada; extrato de levedura concentrado; chucrute; a maioria dos derivados de soja (shoyu, tofu); suplementos com tiramina; chocolate; cafeína em excesso (bula).
+- Podem: carne, frango e peixe frescos, inclusive frios processados frescos; os outros vegetais; queijo processado, muçarela, ricota, cottage e iogurte; cerveja e vinho em garrafa ou lata, que têm pouca tiramina (bula).
+- Álcool: não recomendado (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Insônia e agitação até confusão, delirium e convulsão; hipotensão até choque, ou hipertensão com cefaleia intensa; mioclonia com hipertermia, rigidez e coma (bula).
 - Sem antídoto: suporte e sinais vitais (bula).

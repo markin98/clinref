@@ -1,23 +1,125 @@
 ---
 farmaco: Naloxona
-classe: Antagonista opioide
-guias_relacionados: [paciente_critico, plantao]
-via_principal: EV (IM ou SC se não houver acesso)
-inicio_acao: até 2 min EV
-duracao_efeito: curta (meia-vida 30–81 min) — menor que a de muitos opioides
-antidoto_ou_reversor: é o antídoto dos opioides
 classe_app: TX
 subclasse: Antagonista puro dos receptores opioides
 marcas: Narcan; genéricos
 uso: Depressão respiratória por opioide (overdose ou efeito de tratamento).
-dose: Overdose: **0,4–2 mg EV**, repetir a cada 2–3 min até a respiração melhorar; sem resposta após 10 mg, rever o diagnóstico. Sem acesso venoso, IM ou SC. Reversão parcial (pós-operatório, paciente com dor ou dependente): 0,1–0,2 mg EV a cada 2–3 min, titulando até ventilação adequada. Infusão: 2 mg em 500 mL de SF 0,9% ou SG 5% (0,004 mg/mL), vazão pela resposta; usar em 24 h. Criança: 0,01 mg/kg EV; sem resposta, 0,1 mg/kg.
-apresentacoes: Ampola de 1 mL = 0,4 mg (0,4 mg/mL).
-farmacocinetica: Metabolismo hepático. O efeito pode acabar antes do efeito do opioide: vigiar e repetir.
-alertas: **Re-sedação:** manter vigilância e repetir dose ou iniciar infusão. No dependente, reversão brusca precipita abstinência aguda (no recém-nascido, convulsão). Reversão rápida: náusea, vômito, hipertensão, taquicardia, convulsão, TV/FV, edema pulmonar e parada. Na dor, dose plena tira a analgesia (ver Opioides na dor paliativa). Não age em depressão por outras drogas; buprenorfina pode exigir dose maior e reverter só em parte.
-interacoes: —
-gestacao: Sem estudo controlado; na gestante dependente, reversão abrupta pode causar abstinência fetal. Não negar na depressão respiratória grave.
+alertas: **Re-sedação:** o opioide pode durar mais que a naloxona; vigiar, repetir ou infundir. **Reversão brusca:** abstinência aguda, convulsão, TV/FV, edema pulmonar e parada.
 status: revisado
-atualizado: 2026-12-08
+atualizado: 2026-12-30
 ---
 
-**Fontes:** fda-naloxona, rename-2024
+## Dose
+
+### Overdose de opioide — adulto
+
+> [!dose] 0,4–2 mg EV; repetir a cada 2–3 min (bula)
+
+- Alvo: melhora da respiração. Sem resposta após 10 mg, rever o diagnóstico (bula).
+- Sem acesso venoso: IM ou SC (bula).
+- Começo mais baixo, titulado até reverter a depressão respiratória: 0,1–0,4 mg; no dependente, 0,04–0,05 mg (CIUSSS).
+- Opioide sintético pode exigir dose maior (CIUSSS).
+- Conduta: [Toxíndromes e antídotos](#tema-toxindromes-antidotos).
+
+### Reversão parcial — pós-operatório
+
+> [!dose] 0,1–0,2 mg EV a cada 2–3 min (bula)
+
+- Titular até ventilação e alerta adequados, sem dor importante; dose a mais tira a analgesia (bula).
+- Conforme o opioide, pode ser preciso repetir a cada 1–2 h; a dose IM dura mais (bula).
+- Dor em cuidado paliativo: diluir e titular, em [Opioides na dor paliativa](#tema-opioides-dor-paliativa).
+
+### Repetição e infusão
+
+> [!dose] Infusão: 2/3 da dose que reverteu, por hora (CIUSSS)
+
+- Indicada se a toxicidade voltar ou com opioide de ação longa, depois de uma dose de ataque (CIUSSS).
+- Sinais voltaram durante a infusão: ataque de 50% da dose eficaz e velocidade 50% maior (CIUSSS).
+- Sinais de abstinência no dependente: parar a infusão e vigiar a volta da toxicidade (CIUSSS).
+- Parar quando não houver mais sinais e a fase tóxica tiver provavelmente acabado (CIUSSS).
+
+### Observação após reverter
+
+- Mínimo de 6 h após a última dose EV ou IM, ou após o fim da infusão (CIUSSS).
+- Opioide oral de liberação prolongada: pelo menos 12 h no total e 6 h após a última dose (CIUSSS).
+- Buprenorfina, fentanil transdérmico, "mula" ou pacotes ingeridos: falar com o centro de intoxicações (CIUSSS).
+
+### Pediatria
+
+> [!dose] {peso:0.01:mg:2} EV; sem resposta, {peso:0.1:mg:1} (bula)
+
+- Sem acesso venoso: IM ou SC em doses divididas; na intoxicação, a absorção pode ser errática (bula).
+- Reversão no pós-operatório: 0,005–0,01 mg/kg EV a cada 2–3 min (bula).
+- Recém-nascido com depressão por opioide: 0,01 mg/kg EV, IM ou SC (bula).
+- Vigiar por **pelo menos 24 h** (bula).
+
+### Apresentações e preparo
+
+- Solução de 0,4 mg/mL: ampola de 1 mL ou frasco de 10 mL (CIUSSS; bula).
+- Dose pequena: 0,4 mg (1 mL) + 9 mL de SF = 0,04 mg/mL (CIUSSS).
+- Infusão: 2 mg em 500 mL de SF 0,9% ou SG 5% (0,004 mg/mL), vazão pela resposta; usar em 24 h (bula).
+- Não misturar com bissulfito, metabissulfito ou solução alcalina (bula).
+
+## Ajustes
+
+### Renal
+
+- Sem ajuste para uso de curta duração (CIUSSS); usar com cautela (bula).
+
+### Hepático
+
+- Sem ajuste para uso de curta duração (CIUSSS); usar com cautela (bula).
+
+### Idoso
+
+- Começar pela parte baixa da faixa (bula).
+
+### Gestação
+
+- Atravessa a placenta. Na dependente, pode causar abstinência na mãe e no feto (bula).
+- **Não deixar de usar** se a intoxicação puser a gestante em risco (CIUSSS).
+
+### Lactação
+
+- Excreção no leite desconhecida; cautela (bula).
+
+## Segurança
+
+### Contraindicações
+
+- Hipersensibilidade à naloxona ou a componente da fórmula (bula).
+
+### Alertas graves
+
+- Reversão brusca: convulsão, TV/FV, edema pulmonar, parada e morte; cautela no cardiopata (bula).
+- Dependente: abstinência aguda em minutos; no recém-nascido, com convulsão (bula).
+- Não age em depressão respiratória por droga não opioide (bula).
+- **Buprenorfina:** pode exigir dose alta e reverter só em parte; ventilar (bula).
+
+### Efeitos adversos
+
+- Náusea, vômito, sudorese, taquicardia, hipertensão, tremor e agitação (bula).
+- Abstinência: dor no corpo, diarreia, coriza, piloereção, bocejos, inquietação (bula).
+- Volta da dor em quem usa opioide para analgesia (CIUSSS).
+
+### Monitorização
+
+- Consciência, sinais vitais (sobretudo frequência respiratória) e oximetria; capnografia se houver O2 (CIUSSS).
+- Sinais de abstinência e de dor (CIUSSS).
+
+## Sobre
+
+### Mecanismo
+
+- Compete pelos receptores opioides, com maior afinidade pelo µ (bula).
+
+### Farmacocinética
+
+- Início em até 2 min EV; um pouco mais lento IM ou SC (bula).
+- A duração depende da dose e da via (IM dura mais que EV) e pode ser menor que a do opioide (bula).
+
+### Nomes comerciais
+
+- Narcan; genéricos.
+
+**Fontes:** fda-naloxona, ciusss-naloxona, rename-2024

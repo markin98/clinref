@@ -15,7 +15,7 @@ Use para consultar os esquemas sintomáticos de lombalgia registrados no guia de
 | Droga | Dose |
 |---|---|
 | Dexametasona + Complexo B (Dexa-Citoneurin) | 1amp IM a cada 3 dias (×3) |
-| Cetoprofeno 100mg/2mL | 1amp+100mL SF0,9%, 20min |
+| Cetoprofeno 100mg EV (frasco-ampola em pó) | 1FA+100mL SF0,9%, 20min |
 | Cafeína+Carisoprodol+Diclofenaco+Paracetamol (Sedilax) | 1cp VO 8/8h |
 ## Em outras condutas
 

@@ -9,14 +9,16 @@ sus: RENAME
 uso: Bradicardia com sinais de gravidade; intoxicação por organofosforado ou cogumelo muscarínico; efeito antivagal e antissialagogo.
 alertas: **No BAV de alto grau com QRS largo e no transplantado cardíaco, não funciona e pode piorar** — marca-passo (RCUK). **Coronariopata: total de 2–3 mg** (taquicardia aumenta o consumo de O₂) (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Bradicardia com sinais de gravidade (adulto)
 
-- **1 mg EV em bolus, repetir a cada 3–5 min, máximo 3 mg** (AHA). A RCUK dá 0,5 mg a cada 3–5 min, até 3 mg.
+> [!dose] 1 mg EV em bolus a cada 3–5 min · máx. 3 mg (AHA)
+
+- A RCUK dá 0,5 mg a cada 3–5 min, até 3 mg.
 - Sem resposta: adrenalina em infusão e marca-passo (RCUK) — ver [Adrenalina](#farmaco-adrenalina).
 - **Não dar no BAV de alto grau com QRS largo** (não funciona e pode piorar o bloqueio) nem no **transplantado cardíaco** (BAV de alto grau ou parada sinusal; usar aminofilina) (RCUK).
 - Titular por frequência, PR, PA e sintomas (bula).
@@ -24,20 +26,23 @@ atualizado: 2026-12-11
 
 ### Intoxicação por organofosforado ou cogumelo muscarínico
 
-- **2–3 mg EV, repetir a cada 20–30 min** (bula).
+> [!dose] 2–3 mg EV a cada 20–30 min (bula)
+
 - Esquema de doses dobradas até atropinizar: [Toxíndromes e antídotos](#tema-toxindromes-antidotos).
 
 ### Antivagal e antissialagogo
 
-- 0,5–1 mg EV, repetir a cada 1–2 h (bula).
+> [!dose] 0,5–1 mg EV a cada 1–2 h (bula)
 
 ### Coronariopata
 
-- **Limitar o total a 2–3 mg (0,03–0,04 mg/kg)** (bula).
+> [!dose] Total máximo: 2–3 mg (0,03–0,04 mg/kg) (bula)
 
 ### Pediatria
 
-- Pouco estudada; dose inicial usual {peso:0.01-0.03:mg:2} (0,01–0,03 mg/kg) (bula).
+> [!dose] Dose inicial: {peso:0.01-0.03:mg:2} (bula)
+
+- Pouco estudada (bula).
 
 ### Apresentações e preparo
 

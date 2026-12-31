@@ -10,32 +10,40 @@ alta_vigilancia: sim
 uso: Heparina de baixo peso molecular SC — profilaxia de TEV (clínico internado, cirurgia), tratamento de TVP e TEP, angina instável, IAM sem e com supra.
 alertas: **Hematoma espinhal ou epidural** com raqui, peridural ou punção lombar — paralisia permanente; respeitar o intervalo do cateter (bula). **ClCr < 30 mL/min: reduzir a dose** — acumula e sangra (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### TVP e TEP — tratamento
 
-- **{peso:1:mg:0} SC a cada 12 h**, em casa ou internado; internado, também {peso:1.5:mg:0} SC 1 vez ao dia, sempre no mesmo horário (bula).
+> [!dose] {peso:1:mg:0} SC 12/12 h · internado: ou {peso:1.5:mg:0} 1×/dia (bula)
+
+- A cada 12 h serve em casa ou internado; a dose única diária, só internado, sempre no mesmo horário (bula).
 - Com varfarina: começar a varfarina em até 72 h e manter a enoxaparina por **no mínimo 5 dias e até o INR 2–3**; em média, 7 dias (bula).
 - A idade não muda a dose na TVP e no TEP (bula). Conduta completa: [TVP e TEP](#tema-tromboembolismo-venoso).
 
 ### Angina instável e IAM sem supra
 
-- **{peso:1:mg:0} SC a cada 12 h**, com AAS 100–325 mg/dia, por no mínimo 2 dias e até estabilizar; em geral, 2 a 8 dias (bula). Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
+> [!dose] {peso:1:mg:0} SC a cada 12 h, com AAS (bula)
+
+- AAS 100–325 mg/dia; manter por no mínimo 2 dias e até estabilizar; em geral, 2 a 8 dias (bula). Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 
 ### IAM com supra
 
-- **Menor de 75 anos: 30 mg EV em bolus + {peso:1:mg:0} SC; depois {peso:1:mg:0} SC a cada 12 h**, no máximo 100 mg em cada uma das 2 primeiras doses SC (bula).
+> [!dose] < 75 anos: 30 mg EV + {peso:1:mg:0} SC 12/12 h (bula)
+
+- **Menor de 75 anos:** bolus EV junto com a 1ª dose SC; no máximo 100 mg em cada uma das 2 primeiras doses SC (bula).
 - **75 anos ou mais: sem bolus; {peso:0.75:mg:0} SC a cada 12 h**, no máximo 75 mg em cada uma das 2 primeiras doses (bula).
 - Com trombolítico: dar entre 15 min antes e 30 min depois do início da trombólise. Duração: 8 dias ou até a alta (bula).
 - Angioplastia: última dose SC há menos de 8 h, nada a mais; há mais de 8 h, {peso:0.3:mg:0} EV em bolus antes de insuflar o balão (bula).
 
 ### Profilaxia de TEV
 
-- **Clínico internado** com mobilidade muito reduzida: **40 mg SC 1 vez ao dia**, por 6 a 11 dias (bula).
-- **Cirurgia abdominal:** 40 mg SC 1 vez ao dia, a primeira 2 h antes da cirurgia, por 7 a 10 dias (bula).
+> [!dose] 40 mg SC 1×/dia no clínico e na cirurgia abdominal (bula)
+
+- **Clínico internado** com mobilidade muito reduzida: por 6 a 11 dias (bula).
+- **Cirurgia abdominal:** a primeira 2 h antes da cirurgia, por 7 a 10 dias (bula).
 - **Artroplastia de quadril ou joelho:** 30 mg SC a cada 12 h, a primeira 12–24 h depois da cirurgia, com hemostasia, por 7 a 10 dias. No quadril, alternativa de 40 mg SC 1 vez ao dia por até 3 semanas, a primeira 12 h (± 3 h) antes (bula).
 
 ### Pediatria
@@ -63,16 +71,16 @@ atualizado: 2026-12-10
 - Na insuficiência renal, pode causar **hipercalemia** (bula).
 - Na TVP ou TEP com ClCr < 15 mL/min, a HBPM (ou a heparina não fracionada) é uma das opções do NICE (NICE).
 
-### Idoso
-
-- Na dose de tratamento, sangra mais que o jovem; na de profilaxia, não. Vigiar intervalo das doses e antiagregantes associados; com peso < 45 kg ou rim limítrofe, monitorar (bula).
-- IAM com supra a partir de 75 anos: dose própria (acima).
-
 ### Peso extremo
 
 - **Baixo peso** (mulher < 45 kg, homem < 57 kg): a dose fixa de profilaxia expõe mais; vigiar sangramento (bula).
 - **Obeso** (IMC > 30): dose de profilaxia sem consenso; vigiar trombose (bula).
 - Tratamento com peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
+
+### Idoso
+
+- Na dose de tratamento, sangra mais que o jovem; na de profilaxia, não. Vigiar intervalo das doses e antiagregantes associados; com peso < 45 kg ou rim limítrofe, monitorar (bula).
+- IAM com supra a partir de 75 anos: dose própria (acima).
 
 ### Gestação
 

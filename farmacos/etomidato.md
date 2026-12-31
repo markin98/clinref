@@ -9,14 +9,16 @@ alta_vigilancia: sim
 uso: Indução da intubação e da anestesia, sobretudo quando se quer preservar a PA; não tem efeito analgésico.
 alertas: **Suprime cortisol e aldosterona por 6–8 h, sem resposta ao ACTH: só dose única, nunca em infusão** (bula). Mioclonias são frequentes (~32%) (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Indução da intubação (sequência rápida)
 
-- **{peso:0.3:mg:0} EV** em 30–60 s (dose usual); faixa da bula: 0,2–0,6 mg/kg, individualizada (bula).
+> [!dose] {peso:0.3:mg:0} EV em 30–60 s, dose usual (bula)
+
+- Faixa da bula: 0,2–0,6 mg/kg, individualizada (bula).
 - Idoso pode precisar de menos (bula).
 - Opioide antes reduz a dose necessária; fentanil 100 mcg logo antes da indução reduz as mioclonias incômodas (bula).
 - Contra os outros indutores, mortalidade e hipotensão foram iguais (SCCM). Não dar corticoide para compensar a supressão adrenal (SCCM).

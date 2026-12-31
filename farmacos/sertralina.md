@@ -38,7 +38,7 @@ atualizado: 2026-12-11
 - Todo dia, sem resposta: subir 50 mg por ciclo, até 150 mg/dia (bula).
 - Fase lútea, sem resposta: até 100 mg/dia no ciclo seguinte, com 50 mg nos 3 primeiros dias e 100 mg depois (bula).
 
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a sertralina, e entre parar a sertralina e começar um IMAO (bula).
 
@@ -120,11 +120,11 @@ atualizado: 2026-12-11
 - Outros fármacos que alongam o QT: evitar a associação (bula).
 - Sem ajuste com lítio, diazepam, digoxina, atenolol, cimetidina e substratos do CYP3A4 (bula).
 
-### Exames
+### Monitorização
 
 - Falso-positivo para benzodiazepínico no teste rápido de urina, até alguns dias depois de parar; a cromatografia separa (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Convulsão e alteração de consciência, que podem atrasar; QRS e QTc largos, também tardios; hipertensão é o mais comum (bula).
 - Síndrome serotoninérgica, mais provável com outros serotoninérgicos (bula).

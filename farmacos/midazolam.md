@@ -8,40 +8,48 @@ alta_vigilancia: sim
 uso: Sedação para procedimento, sedação contínua na UTI, indução da anestesia; agitação grave (IM).
 alertas: **Depressão respiratória, obstrução da via aérea e parada** com dose alta ou injeção rápida — só com oximetria e material de reanimação à mão (bula). **Com opioide: sedação profunda, coma e morte** (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Sedação para procedimento (EV)
 
-- **Adulto < 60 anos:** titular devagar; **no máximo 2,5 mg em pelo menos 2 min**, esperar mais 2 min para avaliar; total acima de 5 mg raramente é preciso (bula).
-- **≥ 60 anos, debilitado ou doente crônico:** **no máximo 1,5 mg em 2 min**; depois até 1 mg a cada 2 min; total acima de 3,5 mg raramente é preciso (bula).
+> [!dose] Até 2,5 mg em 2 min; ≥ 60 anos ou debilitado, até 1,5 mg (bula)
+
+- **Adulto < 60 anos:** titular devagar; esperar mais 2 min para avaliar; total acima de 5 mg raramente é preciso (bula).
+- **≥ 60 anos, debilitado ou doente crônico** (o teto inicial menor vale para os três): depois até 1 mg a cada 2 min; total acima de 3,5 mg raramente é preciso (bula).
 - Com opioide ou outro depressor: ~30% menos no jovem e pelo menos 50% menos no idoso (bula).
 - Manutenção: incrementos de 25% da dose que sedou (bula).
 - Preferir a ampola de 1 mg/mL, que facilita injetar devagar (bula).
 
 ### Sedação contínua na UTI
 
+> [!dose] Manutenção: {peso:0.02-0.1:mg/h:1} (1–7 mg/h) (bula)
+
 - Ataque, se preciso: 0,01–0,05 mg/kg (0,5–4 mg) devagar; repetir a cada 10–15 min até sedar (bula).
-- **Manutenção: {peso:0.02-0.1:mg/h:1}** (1–7 mg/h), ajustando 25–50% conforme a avaliação regular da sedação (bula).
+- Manutenção: ajustar 25–50% conforme a avaliação regular da sedação (bula).
 - Diluir a 0,5 mg/mL em SF 0,9% ou SG 5% (bula).
 
 ### Indução da intubação
 
-- **Doença grave ou debilitado: {peso:0.15-0.25:mg:1} EV** em 20–30 s (bula); adulto < 55 anos sem pré-medicação: 0,3–0,35 mg/kg (bula).
+> [!dose] Grave ou debilitado: {peso:0.15-0.25:mg:1} EV em 20–30 s (bula)
+
+- Adulto < 55 anos sem pré-medicação: 0,3–0,35 mg/kg (bula).
 - Induz em 1,5–2,5 min (bula). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
 
 ### Pré-medicação (IM)
 
-- Adulto < 60 anos, ASA I–II: **0,07–0,08 mg/kg IM** (~5 mg) até 1 h antes; ≥ 60 anos: 2–3 mg (0,02–0,05 mg/kg); injetar fundo em músculo grande (bula).
+> [!dose] < 60 anos: 0,07–0,08 mg/kg IM · ≥ 60 anos: 2–3 mg (bula)
+
+- Adulto < 60 anos, ASA I–II (~5 mg), até 1 h antes; ≥ 60 anos, o equivalente a 0,02–0,05 mg/kg; injetar fundo em músculo grande (bula).
 - Início em até 15 min, pico em 30–60 min (bula).
 
 ### Agitação grave
 
 - Dose IM e associação com haloperidol: [Agitação psicomotora](#tema-agitacao).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampolas de **1 mg/mL** e **5 mg/mL** (bula); conferir o rótulo antes de aspirar. No SUS: solução oral de 2 mg/mL (RENAME).
 - Diluível em SF 0,9% ou SG 5%; a 0,5 mg/mL, estável por 24 h em SF ou SG e 4 h em Ringer lactato (bula).
@@ -50,7 +58,7 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
-### Idoso e debilitado
+### Idoso
 
 - Doses menores e mais lentas; o pico pode demorar mais (bula).
 

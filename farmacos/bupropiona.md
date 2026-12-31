@@ -8,39 +8,37 @@ receituario: controle especial (C1)
 uso: Depressão e prevenção da depressão sazonal (XL); cessação do tabagismo (comprimido de 150 mg de liberação prolongada).
 alertas: **Convulsão, conforme a dose:** contraindicada com epilepsia, bulimia ou anorexia e na retirada brusca de álcool, benzodiazepínico, barbitúrico ou anticonvulsivante (bula). **IMAO:** crise hipertensiva; 14 dias de intervalo nos dois sentidos (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto (XL): **150 mg 1×/dia de manhã**; depois de 4 dias, pode subir para **300 mg 1×/dia**, a dose-alvo (bula).
-- **Não passar de 300 mg/dia** e subir aos poucos, pelo risco de convulsão (bula).
+> [!dose] XL 150 mg de manhã; após 4 dias, até 300 mg/dia (bula)
+
+- Adulto: 300 mg 1×/dia é a dose-alvo (bula).
+- Subir aos poucos, pelo risco de convulsão (bula).
 - Antes de começar, rastrear bipolaridade (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
 ### Depressão sazonal (prevenção)
 
-- 150 mg 1×/dia; depois de 7 dias, 300 mg 1×/dia de manhã (bula).
+> [!dose] 150 mg 1×/dia; após 7 dias, 300 mg 1×/dia de manhã (bula)
+
 - Começar no outono, antes dos sintomas, e manter pelo inverno; no começo da primavera, baixar para 150 mg e parar (bula).
 
 ### Tabagismo
 
+> [!dose] 150 mg/dia por 6 dias, depois 150 mg 2×/dia (CIMA)
+
 - Começar ainda fumando e marcar o dia de parar dentro das 2 primeiras semanas, de preferência na 2ª (CIMA).
-- **150 mg 1×/dia por 6 dias, depois 150 mg 2×/dia**, com pelo menos 8 h entre as doses; máximo 300 mg/dia (CIMA).
+- Pelo menos 8 h entre as doses; máximo 300 mg/dia (CIMA).
 - Tratar por 7–9 semanas; parar se não houver efeito em 7 semanas (CIMA).
 - A insônia diminui evitando a dose perto de deitar (CIMA).
 - Com adesivo de nicotina junto: mais hipertensão; medir a PA toda semana (CIMA). Conduta: [tabaco](#tema-tabaco).
 
-### Como tomar
-
-- Engolir o comprimido inteiro; não partir, mastigar nem triturar (bula).
-- O XL vai de manhã, com ou sem comida (bula).
-- Do comprimido comum ou SR para o XL: mesma dose diária, quando possível (bula).
-- Não associar com outros produtos de bupropiona (bula).
-
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a bupropiona, e entre parar a bupropiona e começar um IMAO (bula).
 
@@ -53,19 +51,23 @@ atualizado: 2026-12-11
 - Comprimidos XL de 150 e 300 mg (bula americana); comprimido de 150 mg de liberação prolongada para o tabagismo (CIMA).
 - SUS: comprimido de 150 mg de liberação prolongada, no componente estratégico (RENAME).
 - As outras apresentações brasileiras não foram conferidas.
+- Engolir o comprimido inteiro; não partir, mastigar nem triturar (bula).
+- O XL vai de manhã, com ou sem comida (bula).
+- Do comprimido comum ou SR para o XL: mesma dose diária, quando possível (bula).
+- Não associar com outros produtos de bupropiona (bula).
 
 ## Ajustes
+
+### Renal
+
+- TFG abaixo de 90 mL/min: considerar reduzir a dose ou a frequência; a droga e os metabólitos acumulam (bula).
+- No tabagismo: 150 mg 1×/dia (CIMA).
 
 ### Hepático
 
 - **Moderado ou grave (Child-Pugh 7–15): máximo 150 mg em dias alternados** (bula).
 - Leve: considerar reduzir a dose ou a frequência (bula).
 - No tabagismo: 150 mg 1×/dia na insuficiência leve ou moderada; contraindicada na cirrose grave (CIMA).
-
-### Renal
-
-- TFG abaixo de 90 mL/min: considerar reduzir a dose ou a frequência; a droga e os metabólitos acumulam (bula).
-- No tabagismo: 150 mg 1×/dia (CIMA).
 
 ### Idoso
 
@@ -120,7 +122,7 @@ atualizado: 2026-12-11
 - Álcool: evitar ou reduzir; houve menos tolerância ao álcool e eventos neuropsiquiátricos (bula).
 - **Falso-positivo para anfetamina** no rastreio de urina, até depois de parar; confirmar por cromatografia (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Convulsão em ~1/3 dos casos; também alucinação, perda de consciência, taquicardia sinusal, distúrbio de condução, arritmia, clônus e mioclonia (bula).
 - Mortes com doses grandes isoladas, com convulsões repetidas, bradicardia, insuficiência cardíaca e parada (bula).

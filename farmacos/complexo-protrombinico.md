@@ -9,12 +9,14 @@ sus: RENAME
 uso: Reversão urgente da varfarina (antagonista da vitamina K) — sangramento maior ou cirurgia ou procedimento urgente.
 alertas: **Trombose arterial e venosa, inclusive fatal** — a reversão expõe ao risco da doença de base (bula). **Dar vitamina K junto**: o efeito do complexo passa antes do da varfarina (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Reversão da varfarina — sangramento maior ou cirurgia urgente
+
+> [!dose] 25, 35 ou 50 UI/kg conforme o INR · máx. 5.000 UI (bula)
 
 | INR antes | Dose (UI de fator IX) | Máximo |
 |---|---|---|
@@ -84,10 +86,7 @@ atualizado: 2026-12-10
 ### Mecanismo
 
 - Repõe os fatores dependentes de vitamina K (II, VII, IX e X) e as proteínas C e S que a varfarina deixou baixos (bula).
-
-### Eficácia
-
-- Sangramento maior: hemostasia eficaz em 72,4% contra 65,4% com plasma (não inferior). Cirurgia urgente: 89,7% contra 75,3% (superior) (bula).
+- **Eficácia:** Sangramento maior: hemostasia eficaz em 72,4% contra 65,4% com plasma (não inferior). Cirurgia urgente: 89,7% contra 75,3% (superior) (bula).
 
 ### Farmacocinética
 

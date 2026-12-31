@@ -7,14 +7,16 @@ receituario: controle especial (C1)
 uso: Depressão; pânico; dor crônica; enurese noturna da criança, como tratamento auxiliar temporário.
 alertas: **Superdose cardiotóxica e letal:** QRS largo, arritmia, hipotensão, convulsão e coma; a criança é mais sensível, e qualquer quantidade é grave nela (bula). **Na enurese, no máximo 2,5 mg/kg/dia** (bula). **Contraindicada no pós-IAM recente e com IMAO** (14 dias de intervalo nos dois sentidos) (bula).
 status: revisado
-atualizado: 2026-12-13
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão
 
-- Ambulatório: **75 mg/dia** para começar, até **150 mg/dia**; acima de 200 mg/dia, não recomendado (bula).
+> [!dose] Ambulatório: início 75 mg/dia, até 150 mg/dia (bula)
+
+- Ambulatório: acima de 200 mg/dia, não recomendado (bula).
 - Internado: 100 mg/dia em tomadas divididas, até 200 mg/dia; sem resposta em 2 semanas, 250–300 mg/dia (bula). **Máximo de 300 mg/dia** (CIMA).
 - Manutenção: **50–150 mg/dia**, a menor dose que mantém a remissão (bula).
 - O efeito pleno leva 1–3 semanas (bula); o humor costuma melhorar depois da lentidão, da insônia e da ansiedade, o que conta antes de julgar falha (CIMA).
@@ -23,31 +25,32 @@ atualizado: 2026-12-13
 
 ### Pânico
 
-- **10 mg/dia** para começar; subir conforme a tolerância; a dose varia muito, em geral **75–150 mg/dia**, até **no máximo 200 mg/dia** (CIMA).
+> [!dose] Início 10 mg/dia · usual 75–150 · máx. 200 mg/dia (CIMA)
+
+- Subir conforme a tolerância; a dose varia muito (CIMA).
 - A ansiedade costuma piorar nos primeiros dias e melhora em até 2 semanas (CIMA).
 - Não parar antes de 6 meses; nesse período, baixar devagar a dose de manutenção (CIMA).
 
 ### Dor crônica
 
-- Dose individual, de 25 a 300 mg/dia; em geral, **25–75 mg/dia** bastam (CIMA).
+> [!dose] 25–75 mg/dia em geral bastam (CIMA)
+
+- Dose individual, de 25 a 300 mg/dia (CIMA).
 
 ### Enurese noturna (criança de 6 anos ou mais)
 
+> [!dose] 25 mg 1 h antes de deitar · máx. 2,5 mg/kg/dia (bula)
+
 - Tratamento auxiliar temporário, depois de excluir causa orgânica com exames; com urgência e frequência de dia, investigar com uretrocistografia miccional e cistoscopia, se preciso (bula).
 - A ficha espanhola permite a partir dos 5 anos, quando outras opções não servem (CIMA).
-- **25 mg 1 h antes de deitar**; sem resposta em 1 semana, 50 mg (até 12 anos) ou até 75 mg (acima de 12 anos) (bula).
+- Sem resposta em 1 semana: 50 mg (até 12 anos) ou até 75 mg (acima de 12 anos) (bula).
 - Acima de 75 mg/dia não melhora e aumenta os efeitos adversos (bula).
-- **Máximo de 2,5 mg/kg/dia:** com o dobro, houve alteração de ECG de significado incerto (bula).
+- Com o dobro da dose máxima por peso, houve alteração de ECG de significado incerto (bula).
 - Quem molha a cama cedo na noite responde melhor com 25 mg no meio da tarde e 25 mg ao deitar (bula).
 - Com boa resposta, fazer um período sem o fármaco; retirar aos poucos, o que reduz a recaída (bula).
 - O efeito pode diminuir com o uso continuado; quem recai nem sempre responde a um novo ciclo (bula).
 
-### Ajuste por interação
-
-- Inibidor do CYP2D6 (fluoxetina, paroxetina, sertralina, quinidina, terbinafina): pode precisar de dose menor; vale dosar o nível; ao retirar o inibidor, pode precisar de dose maior (bula; CIMA).
-- Metilfenidato: pode precisar de dose menor (bula).
-
-### Troca com IMAO
+### Troca
 
 - IMAO: **14 dias** nos dois sentidos, começando com dose baixa e subindo devagar (bula; CIMA).
 - Da moclobemida para a imipramina: 24 h bastam; da imipramina para a moclobemida, 14 dias (CIMA).
@@ -65,22 +68,22 @@ atualizado: 2026-12-13
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- **10 mg/dia** para começar; chegar em cerca de 10 dias a **30–50 mg/dia** e manter (CIMA). Pela bula americana, 30–40 mg/dia para começar, em geral até 100 mg/dia (bula).
-- Nível plasmático maior para a mesma dose (CIMA).
-- Mais sensível aos efeitos anticolinérgicos, neurológicos, psiquiátricos e cardiovasculares, à hipotensão ortostática e à sedação; delírio, sobretudo à noite (CIMA).
-- Risco cardíaco maior: ECG (bula; CIMA).
+- Cautela na disfunção importante (bula); na doença avançada, dose menor (CIMA).
+- Na insuficiência renal grave, sobem os metabólitos conjugados, tidos como inativos; importância clínica desconhecida (CIMA).
 
 ### Hepático
 
 - A ficha espanhola contraindica na doença hepática (CIMA); a bula americana pede cautela na disfunção importante (bula).
 - Na doença avançada, dose menor (CIMA).
 
-### Renal
+### Idoso
 
-- Cautela na disfunção importante (bula); na doença avançada, dose menor (CIMA).
-- Na insuficiência renal grave, sobem os metabólitos conjugados, tidos como inativos; importância clínica desconhecida (CIMA).
+- **10 mg/dia** para começar; chegar em cerca de 10 dias a **30–50 mg/dia** e manter (CIMA). Pela bula americana, 30–40 mg/dia para começar, em geral até 100 mg/dia (bula).
+- Nível plasmático maior para a mesma dose (CIMA).
+- Mais sensível aos efeitos anticolinérgicos, neurológicos, psiquiátricos e cardiovasculares, à hipotensão ortostática e à sedação; delírio, sobretudo à noite (CIMA).
+- Risco cardíaco maior: ECG (bula; CIMA).
 
 ### Gestação
 
@@ -129,6 +132,8 @@ atualizado: 2026-12-13
 
 ### Interações
 
+- Inibidor do CYP2D6 (fluoxetina, paroxetina, sertralina, quinidina, terbinafina): pode precisar de dose menor; vale dosar o nível; ao retirar o inibidor, pode precisar de dose maior (bula; CIMA).
+- Metilfenidato: pode precisar de dose menor (bula).
 - Inibidores do CYP2D6 (fluoxetina, paroxetina, sertralina, citalopram, quinidina, propafenona, flecainida, terbinafina, cimetidina) aumentam a imipramina e a desipramina; o metabolizador lento pode ter AUC até 8 vezes maior (bula; CIMA).
 - Fluvoxamina (CYP1A2 e CYP2D6): aumenta o nível (CIMA).
 - Quinidina: não associar (CIMA).
@@ -152,7 +157,7 @@ atualizado: 2026-12-13
 - Nível sérico ao associar inibidor do CYP2D6; não guia o manejo da superdose (bula).
 - Revisão dentária no uso longo: mais cárie (CIMA).
 
-### Superdose
+### Superdose e reversão
 
 - A criança é mais sensível; no lactente ou na criança pequena, qualquer quantidade é grave e pode matar (bula).
 - Sintomas em cerca de 4 h e pico em 24 h; o risco dura 4–6 dias, pela absorção lenta, meia-vida longa e ciclo êntero-hepático (CIMA).

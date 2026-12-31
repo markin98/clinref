@@ -10,15 +10,16 @@ alta_vigilancia: sim
 uso: Suporte inotrópico de curto prazo na descompensação cardíaca por contratilidade reduzida; no choque, quando a hipoperfusão persiste com volume e PA já corrigidos, em geral associada à noradrenalina.
 alertas: **Corrigir a hipovolemia antes** (bula). **Pode subir muito a frequência e a PA sistólica** e acelerar a resposta ventricular na FA (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Descompensação cardíaca e choque com disfunção cardíaca (adulto)
 
-- **{peso:2.5-15:mcg/min:0} EV em infusão (2,5–15 mcg/kg/min)**, faixa usual para aumentar o débito (bula).
-- Raramente até 40 mcg/kg/min (bula).
+> [!dose] {peso:2.5-15:mcg/min:0} EV em infusão (bula)
+
+- Faixa usual para aumentar o débito; raramente até 40 mcg/kg/min (bula).
 - Titular por frequência, ectopia, PA, diurese e, se possível, pressões de enchimento e débito (bula).
 - **FA com resposta rápida: digitalizar antes de começar** (bula).
 - Conduta: [Choque](#tema-choque) e [Choque cardiogênico](#tema-choque-cardiogenico); preparo em [Aminas vasoativas](#tema-aminas-vasoativas).

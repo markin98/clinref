@@ -10,16 +10,17 @@ alta_vigilancia: sim
 uso: Vasopressor e inotrópico em infusão; no choque, a noradrenalina vem antes (ver Choque).
 alertas: **Ampola brasileira de 5 mg/mL; a americana é de 40 mg/mL** — conferir o rótulo (Cristália; bula). **Extravasamento causa necrose:** fentolamina 5–10 mg em 10–15 mL de SF 0,9%, em até 12 h (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Hipotensão e baixo débito (adulto)
 
+> [!dose] Começar com {peso:2-5:mcg/min:0} EV · máx. 50 mcg/kg/min (bula)
+
 - **Corrigir hipovolemia, acidose e hipóxia antes**; a acidose reduz o efeito (bula).
-- **Começar com {peso:2-5:mcg/min:0} (2–5 mcg/kg/min)** EV em infusão (bula).
-- **Subir 5–10 mcg/kg/min** conforme a resposta e a tolerância; **máximo 50 mcg/kg/min** (bula).
+- **Subir 5–10 mcg/kg/min** conforme a resposta e a tolerância (bula).
 - mL/h = dose (mcg/kg/min) × peso (kg) × 60 ÷ concentração (mcg/mL) (bula).
 - No choque, a noradrenalina é a 1ª linha: [Choque](#tema-choque) e [Choque cardiogênico](#tema-choque-cardiogenico); preparo em [Aminas vasoativas](#tema-aminas-vasoativas).
 
@@ -29,7 +30,9 @@ atualizado: 2026-12-11
 
 ### Pediatria
 
-- Mesma dose inicial por peso (2–5 mcg/kg/min), usada desde o nascimento (bula).
+> [!dose] Inicial: {peso:2-5:mcg/min:0} EV, desde o nascimento (bula)
+
+- Mesma dose inicial por peso do adulto (bula).
 - Extravasamento na criança: fentolamina 0,1–0,2 mg/kg, máximo 10 mg (bula).
 
 ### Apresentações e preparo

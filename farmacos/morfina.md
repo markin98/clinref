@@ -10,16 +10,24 @@ alta_vigilancia: sim
 uso: Dor intensa que exige opioide quando as alternativas não bastam; dor oncológica e cuidados paliativos.
 alertas: **Depressão respiratória** — naloxona e material de reanimação à mão ao começar (bula). **Erro de dose:** há várias concentrações; não confundir mg com mL (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Dor aguda intensa (EV)
 
-- **Adulto: {peso:0.1-0.2:mg:1} EV a cada 4 h se necessário**, **injetada devagar**, na menor dose que controle a dor (bula).
+> [!dose] {peso:0.1-0.2:mg:1} EV lento a cada 4 h se preciso (bula)
+
+- Adulto: **injetar devagar**, na menor dose que controle a dor (bula).
 - Titular pela resposta e reavaliar sempre dor, efeitos adversos e sinais de abuso (bula).
 - Titulação, resgate, infusão e equivalência entre vias: [Opioides na dor paliativa](#tema-opioides-dor-paliativa).
+
+### Desmame
+
+> [!dose] Reduzir 25–50% a cada 2–4 dias (bula)
+
+- Em quem pode ter dependência física, vigiar abstinência; se surgir, voltar à dose anterior e reduzir mais devagar; nunca suspender de vez (bula).
 
 ### Apresentações e preparo
 
@@ -29,13 +37,17 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
-### Idoso, caquético ou debilitado
+### Idoso
 
-- Mais sensível; começar pela dose baixa; a depressão respiratória é o principal risco (bula).
+- Idoso, caquético ou debilitado é mais sensível; começar pela dose baixa; a depressão respiratória é o principal risco (bula).
 
-### Renal e hepático
+### Renal
 
-- Na insuficiência renal e na cirrose a farmacocinética muda: **começar com dose menor e titular devagar** (bula).
+- Na insuficiência renal a farmacocinética muda: **começar com dose menor e titular devagar** (bula).
+
+### Hepático
+
+- Na cirrose a farmacocinética muda: **começar com dose menor e titular devagar** (bula).
 
 ### Gestação
 
@@ -67,13 +79,9 @@ atualizado: 2026-12-11
 - IMAO: contraindicada (bula).
 - Fenotiazinas e anestésicos gerais: hipotensão (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Depressão respiratória, coma, miose, flacidez, pele fria; às vezes edema pulmonar, bradicardia, hipotensão e hipoglicemia (bula). Antídoto: [naloxona](#farmaco-naloxona).
-
-### Desmame
-
-- Em quem pode ter dependência física: **reduzir 25–50% a cada 2–4 dias**, vigiando abstinência; se surgir, voltar à dose anterior e reduzir mais devagar; nunca suspender de vez (bula).
 
 ## Sobre
 

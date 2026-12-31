@@ -9,21 +9,25 @@ alta_vigilancia: sim
 uso: Sedação leve a moderada (RASS 0 a −3) do adulto em ventilação mecânica na UTI, inclusive durante e depois da extubação; sedação para procedimento sem intubação.
 alertas: **Hipotensão e bradicardia** (as reações mais comuns), parada sinusal e parada cardíaca, sobretudo com bolus ou infusão rápida (bula). **Mais mortalidade em ≤ 65 anos** quando foi o sedativo principal (SPICE III) (bula europeia).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Sedação na UTI (adulto)
 
-- **Infusão EV: 0,2–0,7 mcg/kg/h** (bula americana); a bula europeia permite começar em 0,7 e ajustar entre **0,2 e 1,4 mcg/kg/h**, sem passar de 1,4 — sem resposta no máximo, trocar de sedativo (bula europeia).
+> [!dose] 0,2–0,7 mcg/kg/h EV em infusão (bula)
+
+- A faixa de 0,2–0,7 é da bula americana; a europeia permite começar em 0,7 e ajustar entre **0,2 e 1,4 mcg/kg/h**, sem passar de 1,4 — sem resposta no máximo, trocar de sedativo (bula europeia).
 - Ataque de 1 mcg/kg em 10 min só pela bula americana; a europeia **não recomenda ataque na UTI** (mais efeitos adversos) (bula europeia).
 - Só para sedação até RASS −3 (bula europeia).
 - Paciente desperta ao estímulo — isso sozinho não é falha (bula).
 
 ### Sedação para procedimento
 
-- Ataque de **1 mcg/kg em 10 min** (0,5 mcg/kg em procedimento pouco invasivo), depois **0,6–0,7 mcg/kg/h**, ajustada (bula).
+> [!dose] 1 mcg/kg em 10 min · depois 0,6–0,7 mcg/kg/h (bula)
+
+- Procedimento pouco invasivo: ataque de 0,5 mcg/kg. Ajustar a infusão (bula).
 
 ### Duração
 
@@ -36,9 +40,13 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
-### Idoso, frágil e hepatopata
+### Hepático
 
 - Dose menor; a depuração cai com a gravidade da hepatopatia (bula; bula europeia).
+
+### Idoso
+
+- Idoso e frágil: dose menor (bula; bula europeia).
 
 ### Gestação
 

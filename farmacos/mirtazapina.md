@@ -7,28 +7,21 @@ receituario: controle especial (C1)
 uso: Depressão em adultos.
 alertas: **Agranulocitose:** com febre, dor de garganta ou estomatite e leucócitos baixos, parar e acompanhar de perto (bula). **Sonolência em mais da metade** dos pacientes; somada a álcool e benzodiazepínico (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **15 mg 1×/dia, de preferência à noite**, antes de deitar (bula).
-- Sem resposta: subir até **45 mg/dia**, com pelo menos 1–2 semanas entre ajustes (bula).
+> [!dose] Adulto: 15 mg à noite · máx. 45 mg/dia (bula)
+
+- Adulto: 1×/dia, de preferência à noite, antes de deitar (bula).
+- Sem resposta: subir, com pelo menos 1–2 semanas entre ajustes (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
-### Ajuste por interação
-
-- Indutor forte do CYP3A (carbamazepina, fenitoína, rifampicina): pode precisar subir a dose; ao parar o indutor, baixar (bula).
-- Inibidor forte do CYP3A4 (cetoconazol, claritromicina) ou cimetidina: pode precisar baixar a dose; ao parar, subir (bula).
-
-### Como tomar
-
-- O orodispersível só sai do blíster na hora, com as mãos secas; vai inteiro na língua, sem mastigar nem partir, e se desfaz na saliva (bula).
-
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a mirtazapina, e entre parar a mirtazapina e começar um IMAO (bula).
 
@@ -42,6 +35,7 @@ atualizado: 2026-12-11
 - Comprimidos de 15 e 30 mg; orodispersíveis de 15, 30 e 45 mg (bula americana).
 - O orodispersível tem fenilalanina: 2,6 mg no de 15 mg, 5,2 mg no de 30 mg e 7,8 mg no de 45 mg; atenção na fenilcetonúria (bula).
 - As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- O orodispersível só sai do blíster na hora, com as mãos secas; vai inteiro na língua, sem mastigar nem partir, e se desfaz na saliva (bula).
 
 ## Ajustes
 
@@ -95,13 +89,15 @@ atualizado: 2026-12-11
 
 ### Interações
 
+- Indutor forte do CYP3A (carbamazepina, fenitoína, rifampicina): pode precisar subir a dose; ao parar o indutor, baixar (bula).
+- Inibidor forte do CYP3A4 (cetoconazol, claritromicina) ou cimetidina: pode precisar baixar a dose; ao parar, subir (bula).
 - Carbamazepina e fenitoína dobram a depuração: a mirtazapina cai 45–60% (bula).
 - Cetoconazol e cimetidina sobem a mirtazapina em ~50% (bula).
 - Álcool e diazepam: o prejuízo motor e cognitivo se soma (bula).
 - Varfarina: INR subiu 0,2 (bula).
 - Outros que alongam o QT: mais risco de arritmia (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Desorientação, sonolência, alteração de memória e taquicardia (bula).
 - Acima da dose, sobretudo misturada, houve morte, QT longo e torsades (bula).

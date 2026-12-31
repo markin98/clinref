@@ -9,37 +9,43 @@ alta_vigilancia: sim
 uso: Bloqueio neuromuscular para intubação, inclusive em sequência rápida, e para ventilação mecânica.
 alertas: **Não seda nem analgesia: só com sedação adequada** (bula). **Paralisa a respiração:** confirmar o frasco e rotular a seringa para não trocar com outra droga (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Sequência rápida
 
-- **{peso:1.2:mg:0} EV** (DAS 2025); bula: 0,6–1,2 mg/kg, com boas condições de intubação em < 2 min (bula).
+> [!dose] {peso:1.2:mg:0} EV (DAS 2025)
+
+- Bula: 0,6–1,2 mg/kg, com boas condições de intubação em < 2 min (bula).
 - Ele ou a succinilcolina, se ela não for contraindicada (SCCM). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
 
 ### Intubação eletiva
 
-- **0,6 mg/kg EV:** bloqueio em ~1 min e ~31 min de relaxamento (bula).
+> [!dose] 0,6 mg/kg EV (bula)
+
+- Bloqueio em ~1 min e ~31 min de relaxamento (bula).
 
 ### Manutenção
 
-- **0,1–0,2 mg/kg** quando o bloqueio começar a ceder (bula).
-- Infusão: começar com **10–12 mcg/kg/min** só depois de sinal de recuperação do bloqueio, ajustando pelo estimulador de nervo (bula).
+> [!dose] Bolus 0,1–0,2 mg/kg ou infusão 10–12 mcg/kg/min (bula)
+
+- Bolus quando o bloqueio começar a ceder (bula).
+- Infusão: começar só depois de sinal de recuperação do bloqueio, ajustando pelo estimulador de nervo (bula).
 
 ### Reversão
 
-- Sugamadex **16 mg/kg** cerca de 3 min depois de 1,2 mg/kg de rocurônio, quando é preciso reverter na hora (bula do sugamadex).
+> [!dose] Sugamadex 16 mg/kg após rocurônio 1,2 mg/kg (bula do sugamadex)
+
+- Dar cerca de 3 min depois do rocurônio, quando é preciso reverter na hora (bula do sugamadex).
 - Sugamadex reverte o bloqueio, mas não desobstrui a via aérea (DAS 2025).
 
 ### Pediatria
 
-- Intubação: 0,6 mg/kg; 0,45 mg/kg pode bastar conforme a técnica e a idade (bula).
+> [!dose] Intubação: 0,6 mg/kg (bula)
 
-### Obeso
-
-- Calcular a dose pelo **peso real** (bula).
+- 0,45 mg/kg pode bastar conforme a técnica e a idade (bula).
 
 ### Apresentações e preparo
 
@@ -60,6 +66,10 @@ atualizado: 2026-12-11
 ### Renal
 
 - Dose usual; a duração não aumentou, mas variou muito (22–90 min) (bula).
+
+### Peso extremo
+
+- Obesidade: calcular a dose pelo **peso real** (bula).
 
 ### Gestação
 

@@ -8,26 +8,32 @@ marcas: Kanakion; genéricos (fitomenadiona)
 uso: Reverte o excesso de varfarina e trata a falta de vitamina K (má absorção, antibiótico, colestase); profilaxia no recém-nascido.
 alertas: **Anafilaxia fatal com EV e IM**, mesmo diluída e na 1ª dose — preferir SC; EV só se inevitável, **no máximo 1 mg/min** (bula). **Não age na hora:** o INR melhora em 1–8 h; no sangramento grave, associar hemoderivado ou complexo protrombínico (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Excesso de varfarina
 
-- **Injetável: 2,5–10 mg SC, IM ou EV**; até 25–50 mg em dose única (bula).
-- **Oral: 2,5–10 mg**, até 25 mg no início (às vezes 50 mg); se o TP não encurtar em 12–48 h, repetir (bula).
+> [!dose] 2,5–10 mg VO ou injetável (bula)
+
+- **Injetável:** SC, IM ou EV; até 25–50 mg em dose única (bula).
+- **Oral:** até 25 mg no início (às vezes 50 mg); se o TP não encurtar em 12–48 h, repetir (bula).
 - **Usar a menor dose eficaz** e acompanhar o INR: dose alta demais restaura o risco de trombose que levou à anticoagulação e pode causar resistência temporária à varfarina (bula).
 - Sangramento maior: dar junto com o [Complexo protrombínico](#farmaco-complexo-protrombinico), que age na hora; a vitamina K mantém os fatores depois que ele passa (bula do complexo). Conduta: [Reversão de anticoagulação](#tema-reversao-anticoagulacao).
 
 ### Falta de vitamina K por outras causas
 
-- Antibiótico, salicilato, má absorção ou falta de síntese (icterícia obstrutiva, fístula biliar, doença celíaca, colite, ressecção intestinal): **2,5–25 mg EV, IM ou SC**, até 50 mg; reavaliar o INR em 6–8 h e repetir se continuar alargado (bula).
+> [!dose] 2,5–25 mg EV, IM ou SC (bula)
+
+- Antibiótico, salicilato, má absorção ou falta de síntese (icterícia obstrutiva, fístula biliar, doença celíaca, colite, ressecção intestinal): pode chegar a 50 mg; reavaliar o INR em 6–8 h e repetir se continuar alargado (bula).
 - Doença do fígado: sem resposta à 1ª dose, doses altas repetidas não ajudam (bula).
 
 ### Pediatria
 
-- **Profilaxia no recém-nascido: 0,5–1 mg** em dose única, na 1ª hora de vida (bula).
+> [!dose] RN, profilaxia: 0,5–1 mg na 1ª hora de vida (bula)
+
+- A profilaxia no recém-nascido é em dose única (bula).
 - **Sangramento por falta de vitamina K no recém-nascido: 1 mg SC ou IM**; mais se a mãe usava anticoagulante oral. Sem resposta em 2–4 h, pensar em outra causa (bula).
 - Preferir apresentação **sem álcool benzílico** no neonato e no lactente: "síndrome de gasping", fatal (bula).
 

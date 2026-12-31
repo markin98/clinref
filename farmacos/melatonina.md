@@ -7,25 +7,22 @@ guias_relacionados: [psiquiatria]
 uso: Insônia primária de curto prazo em maiores de 55 anos (indicação da liberação prolongada de 2 mg na Espanha).
 alertas: **Evitar a associação com fluvoxamina: a AUC da melatonina sobe 17 vezes** (CIMA). Pode causar sonolência: cautela ao dirigir (CIMA).
 status: revisado
-atualizado: 2026-12-20
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Insônia primária (maiores de 55 anos)
 
-- **2 mg uma vez ao dia, 1 a 2 horas antes de deitar, depois de ter comido algo** (CIMA, Circadin).
-- Pode ser mantida por no máximo **13 semanas** (CIMA).
+> [!dose] 2 mg 1×/dia, 1–2 h antes de deitar · até 13 semanas (CIMA)
+
 - Indicação: monoterapia no tratamento de curta duração da insônia primária, caracterizada por sono de má qualidade, em maiores de 55 anos (CIMA).
 - Nos estudos de 3 semanas, houve ganho na latência do sono (objetiva e subjetiva), na qualidade subjetiva do sono e no funcionamento diurno, sem prejuízo da vigília de dia. Na polissonografia, a latência encurtou 9 minutos em relação ao placebo (CIMA).
 - Não há dose nem indicação para uso em crianças: segurança e eficácia não foram estabelecidas de 0 a 18 anos (CIMA).
-
-### Administração
-
 - Via oral, comprimido engolido inteiro para manter a liberação prolongada; não triturar nem mastigar (CIMA).
 - Tomar depois de comer: com alimento, o Tmax foi de 3,0 h contra 0,75 h em jejum (CIMA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Espanha:** Circadin, comprimido de liberação prolongada de 2 mg, em blisters de 7, 20 ou 21 comprimidos, ou de 30 em duas tiras de 15 (CIMA). Contém lactose (CIMA).
 - Conservar abaixo de 25 °C, no envase original, protegido da luz (CIMA).

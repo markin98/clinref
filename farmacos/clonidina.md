@@ -3,14 +3,104 @@ farmaco: Clonidina
 classe_app: DQ
 subclasse: Agonista α2
 marcas: Atensina
-uso: Abstinência de opioide (hiperatividade autonômica); TDAH (off-label).
-dose: 0,1 mg a cada 6–8 h · não dar se PAS < 90 ou FC < 55
-apresentacoes: Comp 0,1, 0,15, 0,2 mg
-farmacocinetica: t½ 12–16 h · renal/hepática
-alertas: Hipotensão, bradicardia, sedação. Suspensão abrupta → rebote hipertensivo.
-interacoes: Betabloqueadores · depressores do SNC · tricíclicos (↓ efeito)
-gestacao: Dados limitados.
-desmame: 3–5 dias
+uso: Sintomas autonômicos da abstinência de opioides (fora de bula); a bula brasileira é só para hipertensão.
+alertas: **Parar de repente dá rebote hipertensivo.** **Bradicardia e bloqueio AV**, sobretudo com betabloqueador ou digoxina.
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-30
 ---
+
+## Dose
+
+### Abstinência de opioides
+
+> [!dose] 0,1–0,3 mg a cada 6–8 h; máx. 1,2 mg/dia (ASAM 2020)
+
+- Fora de bula. A hipotensão costuma limitar a dose: medir PA e FC (ASAM).
+- Buprenorfina e metadona aliviam mais; a clonidina pode ser somada a elas ou preparar para a naltrexona (ASAM).
+- Conduta: [opioides](#tema-opioides).
+
+### Hipertensão
+
+> [!dose] Início 0,075–0,15 mg 2×/dia (bula Atensina)
+
+- Reavaliar em 2–4 semanas; acima de 0,6 mg/dia há pouco ganho (bula Atensina).
+- Grave: até 0,3 mg 3×/dia (0,9 mg/dia) (bula Atensina).
+
+### Suspensão
+
+- Reduzir em 2–4 dias (bula Atensina).
+- Com betabloqueador junto, retirar primeiro o betabloqueador, aos poucos (bula Atensina).
+
+### Pediatria
+
+- Não recomendada em crianças e adolescentes (bula Atensina).
+- TDAH é fora de bula no Brasil; **com metilfenidato houve reações graves, inclusive morte**: associação não recomendada (bula Atensina). Nos EUA há forma de liberação prolongada para TDAH, que não se troca mg por mg pelo comprimido comum (bula EUA LP).
+
+### Apresentações
+
+- Comprimidos de 0,100 e 0,150 mg (bula Atensina). O de 0,200 mg e a ampola de 150 mcg/mL (outro uso) constam na lista de preços (CMED).
+
+## Ajustes
+
+### Renal
+
+- Ajuste cuidadoso pela resposta; não repor após hemodiálise (bula Atensina).
+
+### Gestação
+
+- Categoria C: só em necessidade evidente; atravessa a placenta e pode baixar a FC fetal (bula Atensina).
+
+### Lactação
+
+- Passa para o leite: não recomendada (bula Atensina).
+
+## Segurança
+
+### Contraindicações
+
+- Bradiarritmia grave por doença do nó sinusal ou BAV de 2º ou 3º grau (bula Atensina).
+- Hipersensibilidade; intolerância hereditária à galactose (bula Atensina).
+
+### Alertas graves
+
+- Rebote ao suspender dose alta ou longa: agitação, palpitação, tremor, cefaleia e PA muito alta; fentolamina EV reverte (bula Atensina).
+- Cautela com bradiarritmia leve, insuficiência cardíaca ou coronariana grave, doença cerebrovascular ou periférica, depressão, polineuropatia e constipação (bula Atensina).
+
+### Efeitos adversos
+
+- Muito comuns: tontura, sedação, hipotensão ortostática e boca seca (bula Atensina).
+- Comuns: depressão, sono alterado, cefaleia, constipação, náusea, disfunção erétil, fadiga (bula Atensina).
+
+### Interações
+
+- Betabloqueador e digoxina: bradicardia (bula Atensina); com diltiazem ou verapamil houve bradicardia com marca-passo (bula EUA).
+- Tricíclicos e neurolépticos como clorpromazina: reduzem o efeito e pioram a hipotensão ortostática (bula Atensina).
+- AINE reduz o efeito anti-hipertensivo; álcool e sedativos somam (bula Atensina).
+
+### Monitorização
+
+- PA e FC antes, a cada aumento e durante o uso (bula EUA LP).
+
+### Superdose e reversão
+
+- Miose, letargia, bradicardia, hipotensão, hipotermia, coma e apneia; pode haver hipertensão paradoxal. Suporte (bula Atensina).
+
+### Perioperatório
+
+- Manter até 4 h antes da cirurgia e retomar logo (bula EUA).
+
+## Sobre
+
+### Mecanismo
+
+- Agonista α2 central: reduz a descarga simpática (bula Atensina).
+
+### Farmacocinética
+
+- Início em 30–60 min; pico em 1–3 h; meia-vida de 5 a 25 h, até 41 h na insuficiência renal grave (bula Atensina).
+
+### Nomes comerciais
+
+- Atensina (CMED).
+
+**Fontes:** anvisa-atensina, asam-oud, fda-clonidina, fda-clonidina-lp, anvisa-cmed

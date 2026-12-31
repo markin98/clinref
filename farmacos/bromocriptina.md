@@ -1,11 +1,10 @@
 ---
 farmaco: Bromocriptina
-guias_relacionados: [psiquiatria]
 classe_app: TX
 subclasse: Agonista dopaminérgico D2
 marcas:
 uso: Síndrome neuroléptica maligna como tratamento adjuvante em casos selecionados.
-alertas: Pode causar hipotensão e piora cardiovascular; não substitui suporte, resfriamento e tratamento da causa (monografia CIUSSS).
+alertas: **Contraindicada** com hipertensão não controlada, pré-eclâmpsia ou antecedente de angina, infarto ou AVC. Hipotensão; não substitui suporte, resfriamento e suspensão da causa.
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -14,34 +13,85 @@ atualizado: 2026-12-30
 
 ### Síndrome neuroléptica maligna — adulto
 
-> [!dose] 2,5–10 mg VO/SNG a cada 6–8 h
+> [!dose] 2,5–10 mg VO/SNG a cada 6–8 h (CIUSSS)
 
-- A monografia de antídoto orienta titular conforme resposta e tolerância; após resolução dos sintomas, reduzir gradualmente por pelo menos 3 dias (CIUSSS).
-- Usar como adjuvante em quadro moderado/grave; suporte intensivo e resfriamento permanecem essenciais (CIUSSS).
+- Indicada na síndrome por antipsicótico ou pela retirada de agonista dopaminérgico (CIUSSS).
+- Titular por resposta e tolerância; a resposta pode levar vários dias (CIUSSS).
+- Outro esquema: 2,5 mg 3 vezes ao dia, subindo 2,5–7,5 mg por dia, até 45 mg/dia (Tse, revisão; séries de casos).
+- Conduta: [Emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas).
+
+### Repetição e infusão
+
+- Sumidos os sinais, **retirar aos poucos em pelo menos 3 dias** para não haver recaída (CIUSSS).
+
+### Observação após reverter
+
+- Vigiar a volta da síndrome durante e após a retirada (CIUSSS).
 
 ### Pediatria
 
-- Sem esquema pediátrico definido na fonte consultada.
+> [!dose] {peso:0.08:mg:1:10} VO/SNG a cada 6–8 h (CIUSSS)
 
-- A monografia consultada oferece esquema adulto. Não extrapolar para criança; discutir com toxicologia e especialista.
+- Fora de bula; discutir com toxicologia (CIUSSS; bula).
+
+### Apresentações e preparo
+
+- Comprimido de 2,5 mg e cápsula de 5 mg (bula; CIUSSS).
+- Sonda: triturar o comprimido ou abrir a cápsula, diluir em 10–30 mL de água e lavar a sonda com 15–30 mL antes e depois (CIUSSS).
 
 ## Ajustes
 
-### Contraindicações e cautelas
+### Renal
 
-- Evitar em hipertensão não controlada, pré-eclâmpsia, angina, infarto ou AVC; avaliar risco cardiovascular e estado hemodinâmico (CIUSSS).
+- Sem ajuste para uso curto (CIUSSS).
+
+### Hepático
+
+- Sem ajuste para uso curto (CIUSSS); cinética não estudada (bula).
+
+### Gestação
+
+- Possivelmente segura; não deixar de usar se a toxicidade representar risco importante (CIUSSS).
+
+### Lactação
+
+- Evitar no puerpério (bula); inibe a lactação (bula).
 
 ## Segurança
 
+### Contraindicações
+
+- Hipertensão não controlada, pré-eclâmpsia, antecedente de angina, infarto ou AVC (CIUSSS).
+- Valvopatia, fibrose pericárdica, pleuropulmonar ou retroperitoneal; alergia a derivados do ergot (bula).
+
+### Alertas graves
+
+- Raros: hipertensão, trombose, infarto, AVC e convulsão, sobretudo no puerpério imediato (CIUSSS).
+- Pode reativar a psicose tratada com o neuroléptico (CIUSSS).
+
+### Efeitos adversos
+
+- Náusea (o mais comum), hipotensão e hipotensão postural, sobretudo no início e ao subir a dose (CIUSSS).
+- Alucinação e agitação (CIUSSS).
+
+### Interações
+
+- **Inibidor forte do CYP3A4:** evitar; o moderado pede redução de dose (bula).
+- Antagonistas dopaminérgicos reduzem o efeito (bula).
+- Outros alcaloides do ergot: não recomendado. Álcool: mais efeitos adversos (bula).
+
 ### Monitorização
 
-- Monitorar pressão, frequência cardíaca, estado mental, náuseas/vômitos e evolução da síndrome (CIUSSS).
-- Pode causar náusea, hipotensão e sintomas psiquiátricos; titular com cautela (bula).
+- Sinais vitais, sintomas digestivos, estado mental e evolução da síndrome (CIUSSS).
 
 ## Sobre
 
-### Administração
+### Mecanismo
 
-- Via oral ou por sonda nasogástrica conforme monografia; confirmar apresentação e preparo na bula (CIUSSS; bula).
+- Derivado do ergot que ativa receptores dopaminérgicos pós-sinápticos (bula).
 
-**Fontes:** ciusss-bromocriptina-nms, fda-bromocriptina
+### Farmacocinética
+
+- Pico em cerca de 2,5 h, meia-vida de cerca de 5 h; primeira passagem extensa (CYP3A), eliminação fecal (bula).
+
+**Fontes:** ciusss-bromocriptina-nms, fda-bromocriptina, tse-snm-2015

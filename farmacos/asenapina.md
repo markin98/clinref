@@ -15,19 +15,20 @@ atualizado: 2026-12-30
 
 ### Esquizofrenia — adulto
 
-> [!dose] 5 mg sublingual 12/12 h; se necessário, até 10 mg 12/12 h
+> [!dose] 5 mg sublingual 12/12 h; se preciso, até 10 mg 12/12 h (bula)
 
-- Iniciar em 5 mg 2 vezes ao dia. Avaliar resposta e tolerância antes de considerar 10 mg 2 vezes ao dia; em estudos a dose maior não acrescentou benefício consistente (bula).
+- Avaliar resposta e tolerância antes de considerar 10 mg 2 vezes ao dia; em estudos a dose maior não acrescentou benefício consistente (bula).
 
 ### Mania bipolar I — adulto
 
-> [!dose] Monoterapia: 10 mg sublingual 12/12 h; adjuvante: 5 mg 12/12 h
+> [!dose] Monoterapia 10 mg SL 12/12 h; adjuvante 5 mg 12/12 h (bula)
 
-- Em monoterapia, se efeitos adversos limitarem o uso, pode reduzir a 5 mg 2 vezes ao dia. Com lítio ou valproato, iniciar em 5 mg 2 vezes ao dia (bula).
+- Em monoterapia, se efeitos adversos limitarem o uso, pode reduzir a 5 mg 2 vezes ao dia. (bula).
 
-### Apresentações e administração
+### Apresentações e preparo
 
 - Comprimidos sublinguais de 2,5, 5 e 10 mg. Colocar sob a língua até dissolver; não mastigar, esmagar nem engolir. Não comer nem beber por 10 minutos (bula).
+- A ingestão oral reduz acentuadamente a biodisponibilidade; a via sublingual e o intervalo sem alimento ou bebida são necessários (bula).
 
 ## Ajustes
 
@@ -41,7 +42,7 @@ atualizado: 2026-12-30
 
 ## Segurança
 
-### Contraindicações e alertas graves
+### Alertas graves
 
 - Pode causar hipotensão ortostática e síncope; cautela em doença cardiovascular, desidratação e uso de anti-hipertensivos (bula).
 - Antipsicóticos aumentam mortalidade em idosos com psicose relacionada à demência; não aprovada para esse uso (bula).
@@ -55,10 +56,6 @@ atualizado: 2026-12-30
 - Fluvoxamina aumenta a exposição; evitar a combinação ou monitorar e considerar redução (bula).
 
 ## Sobre
-
-### Administração
-
-- A ingestão oral reduz acentuadamente a biodisponibilidade; a via sublingual e o intervalo sem alimento ou bebida são necessários (bula).
 
 ## Aprofundar
 

@@ -15,23 +15,23 @@ atualizado: 2026-12-30
 
 ### Esquizofrenia — adulto
 
-> [!dose] 1,5 mg VO 1×/dia; subir para 3 mg no dia 2; máximo 6 mg/dia
+> [!dose] 1,5 mg VO 1×/dia; 3 mg no dia 2 · máx. 6 mg/dia (bula)
 
 - A faixa recomendada é 1,5–6 mg/dia. Ajustes posteriores são de 1,5 ou 3 mg conforme resposta e tolerância (bula).
 
 ### Depressão bipolar I — adulto
 
-> [!dose] 1,5 mg VO 1×/dia; pode subir para 3 mg no dia 15
+> [!dose] 1,5 mg VO 1×/dia; pode subir para 3 mg no dia 15 (bula)
 
 - Reavaliar resposta e tolerância antes do aumento; máximo recomendado de 3 mg/dia (bula).
 
 ### Mania bipolar I — adulto
 
-> [!dose] 1,5 mg VO 1×/dia; subir para 3 mg no dia 2; usual 3–6 mg/dia
+> [!dose] 1,5 mg VO 1×/dia; 3 mg no dia 2; usual 3–6 mg/dia (bula)
 
 - Ajustar depois em incrementos de 1,5 ou 3 mg conforme resposta e tolerância; máximo 6 mg/dia (bula).
 
-### Administração
+### Apresentações e preparo
 
 - Uma vez ao dia, com ou sem alimento. Mudanças de dose não se refletem plenamente no plasma por várias semanas (bula).
 
@@ -45,10 +45,6 @@ atualizado: 2026-12-30
 
 - Não recomendada em insuficiência hepática grave (Child-Pugh 10–15) (bula).
 
-### Interações
-
-- Inibidores fortes de CYP3A4 aumentam a exposição; indutores fortes de CYP3A4 não são recomendados (bula).
-
 ## Segurança
 
 ### Alertas graves
@@ -60,6 +56,10 @@ atualizado: 2026-12-30
 ### Efeitos adversos
 
 - Acatisia, sintomas extrapiramidais, náusea, vômitos e sonolência (bula).
+
+### Interações
+
+- Inibidores fortes de CYP3A4 aumentam a exposição; indutores fortes de CYP3A4 não são recomendados (bula).
 
 ## Sobre
 

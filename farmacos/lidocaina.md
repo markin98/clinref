@@ -10,20 +10,22 @@ alta_vigilancia: sim
 uso: FV ou TV sem pulso que não reverte com o choque, como alternativa à amiodarona; arritmia ventricular com risco de vida.
 alertas: **Monitor contínuo: parar se o PR ou o QRS alargarem ou a arritmia piorar** (bula). **Acumula na infusão longa:** reduzir à metade depois de 24 h; menos na insuficiência hepática e na renal grave (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Parada cardiorrespiratória (FV ou TV sem pulso)
 
-- **{peso:1-1.5:mg:0} EV ou IO (1–1,5 mg/kg); 2ª dose {peso:0.5-0.75:mg:0} (0,5–0,75 mg/kg)** (AHA).
+> [!dose] {peso:1-1.5:mg:0} EV ou IO · 2ª dose {peso:0.5-0.75:mg:0} (AHA)
+
 - RCUK: 100 mg EV como alternativa à amiodarona, e mais 50 mg depois do 5º choque.
 - Conduta: [Parada cardiorrespiratória](#tema-parada-cardiorrespiratoria).
 
 ### Arritmia ventricular com pulso
 
-- **Bolus de {peso:1-1.5:mg:0} EV (1–1,5 mg/kg)**, a 25–50 mg/min (bula).
+> [!dose] {peso:1-1.5:mg:0} EV em bolus, a 25–50 mg/min (bula)
+
 - Se a arritmia volta e não dá para usar VO: **infusão de 1–4 mg/min** (0,02–0,05 mg/kg/min) (bula).
 - **Depois de 24 h de infusão, reduzir a velocidade à metade** (a depuração cai) (bula).
 - Parar assim que o ritmo estabilizar ou ao primeiro sinal de toxicidade; raramente precisa passar de 24 h (bula).
@@ -32,7 +34,9 @@ atualizado: 2026-12-11
 
 ### Pediatria
 
-- Sem estudos; usual: bolus de 1 mg/kg e infusão de 20–50 mcg/kg/min; repetir o bolus se a infusão não começar em 15 min (bula).
+> [!dose] Bolus 1 mg/kg · infusão 20–50 mcg/kg/min (bula)
+
+- Sem estudos; repetir o bolus se a infusão não começar em 15 min (bula).
 
 ### Apresentações e preparo
 

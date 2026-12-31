@@ -3,14 +3,133 @@ farmaco: Buspirona
 classe_app: AN
 subclasse: Azapirona
 marcas: Buspar, Ansitec
-uso: TAG (latência de 2–4 sem; não serve para crise); potencializar ISRS; disfunção sexual por ISRS.
-dose: 7,5 mg 2×/dia → ↑ 5 mg a cada 2–3 dias → 15–30 mg 2×/dia · máx 60 mg
-apresentacoes: Comp 5, 10 mg
-farmacocinetica: t½ 2–3 h · CYP3A4
-alertas: Tontura, cefaleia, náusea. Sem dependência, mas não protege da abstinência de BZD.
-interacoes: Toranja, cetoconazol, claritromicina ↑ · IMAO
-gestacao: Dados limitados; possível.
-desmame: Pode suspender
+uso: Ansiedade generalizada (não serve para crise); potencialização de ISRS na depressão; disfunção sexual por ISRS (evidência conflitante).
+alertas: **Contraindicada com IMAO** (também 14 dias antes e depois), linezolida e azul de metileno EV: síndrome serotoninérgica e hipertensão (bula). **Não evita a abstinência de benzodiazepínico**, que pode incluir convulsão: retirar o BZD aos poucos (bula).
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-30
 ---
+
+## Dose
+
+### Ansiedade generalizada
+
+> [!dose] Início 7,5 mg 2×/dia · máx. 60 mg/dia (bula)
+
+- Subir 5 mg/dia a cada 2–3 dias, conforme a necessidade; nos estudos com titulação, o usual foi 20–30 mg/dia, divididos (bula).
+- O efeito ansiolítico demora 1–2 semanas (Goa 1986).
+- Tomar sempre do mesmo jeito, com ou sempre sem comida: o alimento aumenta a biodisponibilidade (bula).
+- Eficácia além de 3–4 semanas não foi demonstrada em estudo controlado; no uso longo, reavaliar periodicamente (bula).
+
+### Potencialização de ISRS na depressão
+
+> [!dose] Até 60 mg/dia, somada ao citalopram (STAR*D)
+
+- Depressão sem remissão com citalopram: remissão de 30% com buspirona, semelhante à da bupropiona (29,7%), sem grupo placebo (STAR*D).
+- A bupropiona reduziu mais os sintomas e teve menos abandono por intolerância (12,5% contra 20,6%) (STAR*D).
+- Escolha entre estratégias: [antidepressivos](#tema-antidepressivos).
+
+### Disfunção sexual por ISRS
+
+> [!dose] 20–60 mg/dia, evidência conflitante (Lipman 2024)
+
+- Somada a citalopram ou paroxetina por 4 semanas, houve melhora em 58% contra 30% com placebo, mais nas mulheres (Lipman 2024).
+- Em mulheres em uso de fluoxetina, não foi melhor que placebo (Lipman 2024).
+- Uso fora da bula (Lipman 2024).
+
+### Troca com IMAO
+
+- Pelo menos 14 dias entre parar um IMAO e começar a buspirona, e entre parar a buspirona e começar um IMAO (bula).
+
+### Vindo de um benzodiazepínico
+
+- A buspirona não tem tolerância cruzada: retirar antes, aos poucos, o BZD ou outro sedativo de uso crônico (bula). Ver [desmame de BZD](#tema-desmame-bzd).
+
+### Suspensão
+
+- Não há evidência de tolerância nem de dependência física ou psicológica; em ratos, a parada brusca não deu sinal de dependência (bula).
+
+### Pediatria
+
+- Dos 6 aos 17 anos, 15–60 mg/dia não foram melhores que placebo na ansiedade generalizada, em dois ensaios de 6 semanas (bula).
+
+### Apresentações
+
+- Comprimidos de 5, 10, 15 e 30 mg, sulcados (bula americana; as apresentações brasileiras não foram conferidas).
+
+## Ajustes
+
+### Renal
+
+- ClCr 10–70 mL/min: a exposição sobe 4 vezes (bula).
+- **Insuficiência renal grave: não recomendada** (bula).
+
+### Hepático
+
+- Na hepatopatia, a exposição sobe 13 vezes (bula).
+- **Insuficiência hepática grave: não recomendada** (bula).
+
+### Idoso
+
+- Sem diferença de cinética, eficácia ou segurança; não se exclui maior sensibilidade em alguns (bula).
+
+### Gestação
+
+- Sem estudos adequados em humanos; em ratos e coelhos não houve dano fetal. Usar só se claramente necessária (bula).
+
+### Lactação
+
+- Não se sabe se passa para o leite humano (passa em ratas); evitar na amamentação se possível (bula).
+
+## Segurança
+
+### Contraindicações
+
+- Hipersensibilidade à buspirona (bula).
+- IMAO para depressão junto ou nos 14 dias antes ou depois; não começar em quem recebe linezolida ou azul de metileno EV (bula).
+
+### Alertas graves
+
+- **Síndrome serotoninérgica**, mesmo sozinha, mais com ISRS, IRSN, triptanos, IMAO, antipsicóticos e outros antagonistas dopaminérgicos; suspender na hora (bula).
+- Precisando de linezolida ou azul de metileno EV: parar a buspirona, vigiar por 2 semanas ou até 24 h depois da última dose (o que vier primeiro) e só retomar 24 h depois dela (bula).
+- Não tem ação antipsicótica: não usar no lugar de antipsicótico (bula).
+- Dirigir e operar máquinas só depois de saber o efeito (bula).
+
+### Efeitos adversos
+
+- Contra placebo: tontura (12% contra 3%), náusea (8% contra 5%), cefaleia (6% contra 3%), nervosismo (5% contra 1%); sonolência quase igual (10% contra 9%) (bula).
+- Inquietação logo no início, possivelmente acatisia; raros relatos pós-comercialização de distonia, parkinsonismo e discinesia (bula).
+
+### Interações
+
+- **Inibidores do CYP3A4** sobem muito o nível: itraconazol (AUC 19 vezes), nefazodona (até 50 vezes), eritromicina (6 vezes), diltiazem (5,5 vezes) e verapamil (3,4 vezes) (bula).
+- Com inibidor potente do CYP3A4 (cetoconazol, ritonavir), usar dose baixa: 2,5 mg 1×/dia com itraconazol ou nefazodona; 2,5 mg 2×/dia com eritromicina (bula).
+- **Toranja** em grande volume: AUC 9 vezes; evitar (bula).
+- Indutores reduzem o efeito: rifampicina (AUC −90%), dexametasona, fenitoína, fenobarbital e carbamazepina; pode ser preciso ajustar a dose (bula).
+- Álcool: não somou prejuízo nos estudos, mas é prudente evitar (bula).
+- Haloperidol: o nível do haloperidol sobe (bula).
+
+### Monitorização
+
+- Sinais de síndrome serotoninérgica (bula).
+- Interfere no exame de metanefrinas urinárias: suspender pelo menos 48 h antes da coleta (bula).
+
+### Superdose e reversão
+
+- Até 375 mg/dia em voluntários: náusea, vômito, tontura, sonolência, miose e desconforto gástrico; sem mortes com buspirona isolada (bula).
+- Sem antídoto específico: suporte, com respiração, pulso e pressão monitorados; a bula cita lavagem gástrica imediata (bula).
+- Manejo geral: [toxíndromes e antídotos](#tema-toxindromes-antidotos).
+
+## Sobre
+
+### Mecanismo
+
+- Desconhecido; alta afinidade pelo receptor 5-HT1A e moderada pelo D2, sem afinidade relevante por receptor benzodiazepínico (bula).
+- Não é anticonvulsivante nem miorrelaxante e seda pouco (bula).
+
+### Farmacocinética
+
+- Pico em 40–90 min; primeira passagem extensa (bula).
+- Meia-vida de cerca de 2–3 h; ligação a proteínas de 86% (bula).
+- Metabolizada pelo **CYP3A4**, com um metabólito ativo, a 1-pirimidinilpiperazina (bula).
+
+**Fontes:** fda-buspirona, goa-1986, trivedi-2006, lipman-2024

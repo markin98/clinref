@@ -8,20 +8,24 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Transtorno de ansiedade generalizada (indicação no Brasil, não nos EUA), dor neuropática, fibromialgia e epilepsia parcial como terapia adjunta.
 alertas: **Com opioide ou outro depressor do SNC: depressão respiratória grave, às vezes fatal** (bula). **Não suspender de repente: convulsões e outros sintomas de retirada** (bula). **Angioedema: parar na hora** (bula).
 status: revisado
-atualizado: 2026-12-20
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Transtorno de ansiedade generalizada (TAG)
 
+> [!dose] 150–600 mg/dia, em 2–3 doses (bula BR)
+
 - **Indicação da bula brasileira, em adultos**; a bula americana não traz o TAG (bula BR; bula EUA).
-- Faixa de **150 a 600 mg/dia**, divididos em duas ou três doses; reavaliar a necessidade do tratamento com regularidade (bula BR).
+- Reavaliar a necessidade do tratamento com regularidade (bula BR).
 - Início de **75 mg 2 vezes ao dia (150 mg/dia)**, com ou sem alimento; aumentar para 300 mg/dia após 1 semana e para 450 mg/dia após mais uma semana; o máximo de 600 mg/dia pode ser atingido após mais 1 semana, conforme resposta e tolerância (bula BR).
 
 ### Dor neuropática
 
-- **Brasil:** início de 75 mg 2 vezes ao dia (150 mg/dia); a dose pode subir para 150 mg 2 vezes ao dia após 3 a 7 dias e, se preciso, até 300 mg 2 vezes ao dia após mais uma semana. Para a maioria, 150 mg 2 vezes ao dia é a dose ideal (bula BR).
+> [!dose] BR: início 75 mg 2×/dia · ideal 150 mg 2×/dia (bula BR)
+
+- **Brasil:** a dose pode subir para 150 mg 2 vezes ao dia após 3 a 7 dias e, se preciso, até 300 mg 2 vezes ao dia após mais uma semana (bula BR).
 - **EUA, neuropatia diabética periférica:** início de 50 mg 3 vezes ao dia (150 mg/dia), com aumento a 300 mg/dia em 1 semana; **máximo de 300 mg/dia**, pois 600 mg não trouxe benefício adicional e foi pior tolerado (bula EUA).
 - **EUA, neuralgia pós-herpética:** 150 a 300 mg/dia (75–150 mg 2 vezes ao dia ou 50–100 mg 3 vezes ao dia), com início de 150 mg/dia e aumento a 300 mg/dia em 1 semana. Se a dor persistir após 2 a 4 semanas de 300 mg/dia e houver boa tolerância, chega-se a 600 mg/dia (bula EUA).
 - **EUA, dor neuropática da lesão medular:** 150 a 600 mg/dia; início de 75 mg 2 vezes ao dia, subindo a 150 mg 2 vezes ao dia em 1 semana e, se não houver alívio após 2 a 3 semanas, até 300 mg 2 vezes ao dia (bula EUA).
@@ -29,12 +33,16 @@ atualizado: 2026-12-20
 
 ### Fibromialgia
 
-- **Brasil:** 300 a 450 mg/dia na maioria dos pacientes, divididos em duas doses; início de 75 mg 2 vezes ao dia, subindo a 150 mg 2 vezes ao dia em 1 semana e, se preciso, a 225 mg 2 vezes ao dia. Alguns pacientes podem ter benefício adicional com 600 mg/dia (bula BR).
+> [!dose] Maioria: 300–450 mg/dia (bula BR)
+
+- **Brasil:** em duas doses; início de 75 mg 2 vezes ao dia, subindo a 150 mg 2 vezes ao dia em 1 semana e, se preciso, a 225 mg 2 vezes ao dia. Alguns pacientes podem ter benefício adicional com 600 mg/dia (bula BR).
 - **EUA:** 300 a 450 mg/dia; **acima de 450 mg/dia não é recomendado**, porque 600 mg não trouxe benefício adicional e foi pior tolerado (bula EUA).
 
 ### Epilepsia parcial (terapia adjunta)
 
-- **Brasil, adultos:** início de 75 mg 2 vezes ao dia (150 mg/dia); 150 mg 2 vezes ao dia após 1 semana e 300 mg 2 vezes ao dia após mais uma semana (bula BR).
+> [!dose] Adulto: início 75 mg 2×/dia, subir a cada semana (bula BR)
+
+- **Brasil, adultos:** 150 mg 2 vezes ao dia após 1 semana e 300 mg 2 vezes ao dia após mais uma semana (bula BR).
 - **EUA:** adultos com início de 150 mg/dia e máximo de 600 mg/dia, em 2 ou 3 doses; há dose por peso para crianças a partir de 1 mês de idade (bula EUA).
 - Não é preciso monitorar o nível plasmático (bula BR).
 - A bula brasileira não estabelece segurança e eficácia em adolescentes de 12 a 17 anos nem recomenda o uso em crianças (bula BR).
@@ -54,7 +62,7 @@ atualizado: 2026-12-20
 - O Lyrica CR é indicado só para neuropatia diabética e neuralgia pós-herpética (máximos de 330 e 660 mg/dia, respectivamente) (bula EUA, Lyrica CR).
 - A eficácia com gabapentina junto não foi avaliada em estudo controlado; não há recomendação de dose para a combinação (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** cápsula dura de 25 mg (14 cápsulas), 75 mg (14 ou 28) e 150 mg (28) (bula BR).
 - **EUA:** cápsulas de 25, 50, 75, 100, 150, 200, 225 e 300 mg; solução oral de 20 mg/mL; Lyrica CR em comprimidos de 82,5, 165 e 330 mg (bula EUA).

@@ -8,15 +8,17 @@ receituario: controle especial (C1)
 uso: TOC (adulto e a partir dos 10 anos); depressão; fobias e pânico; cataplexia da narcolepsia; enurese noturna a partir dos 5 anos.
 alertas: **Convulsão dependente de dose:** no máximo 250 mg/dia no adulto e 3 mg/kg ou 200 mg/dia (o menor) na criança (bula). **Superdose cardiotóxica e letal**, com morte já a partir de 750 mg; prescrever a menor quantidade possível (bula). **Contraindicada no IAM recente, no QT longo congênito e com IMAO** (14 dias de intervalo nos dois sentidos) (bula; CIMA).
 status: revisado
-atualizado: 2026-12-13
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### TOC
 
-- Adulto: **25 mg/dia** para começar; subir conforme a tolerância até cerca de **100 mg/dia nas 2 primeiras semanas**, em tomadas divididas, com as refeições, para menos efeito gastrointestinal (bula).
-- Depois, subir aos poucos nas semanas seguintes, até **no máximo 250 mg/dia** (bula).
+> [!dose] Adulto: início 25 mg/dia · máx. 250 mg/dia (bula)
+
+- Adulto: subir conforme a tolerância até cerca de **100 mg/dia nas 2 primeiras semanas**, em tomadas divididas, com as refeições, para menos efeito gastrointestinal (bula).
+- Depois, subir aos poucos nas semanas seguintes (bula).
 - Depois da titulação, a dose inteira pode ir ao deitar, para menos sedação de dia (bula).
 - Cada mudança leva 2–3 semanas para chegar ao equilíbrio: esperar esse tempo entre ajustes (bula).
 - Criança e adolescente (10–17 anos): 25 mg/dia; nas 2 primeiras semanas, até 3 mg/kg ou 100 mg/dia (o menor); depois, até **3 mg/kg ou 200 mg/dia** (o menor) (bula).
@@ -26,40 +28,37 @@ atualizado: 2026-12-13
 
 ### Depressão e fobias
 
-- Adulto: **25 mg 2×/dia**, de preferência à noite; subir na 1ª semana até **100–150 mg/dia**; nos casos graves, até 250 mg/dia (CIMA).
+> [!dose] 25 mg 2×/dia; 100–150 mg/dia na 1ª semana · máx. 250 (CIMA)
+
+- Adulto: de preferência à noite; o teto é para os casos graves (CIMA).
 - Com melhora clara, baixar aos poucos até a manutenção de **50–100 mg/dia**; no uso crônico, reavaliar a cada 6–12 meses (CIMA).
 - A resposta leva de 10 dias a 4 semanas; subir a dose não encurta a espera e aumenta os efeitos adversos (CIMA).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
 ### Pânico
 
-- **10 mg/dia** para começar; subir conforme a tolerância; a dose varia muito, em geral **25–100 mg/dia**, até 150 mg/dia se preciso (CIMA).
+> [!dose] Início 10 mg/dia · usual 25–100 · até 150 mg/dia (CIMA)
+
+- Subir conforme a tolerância; a dose varia muito (CIMA).
 - A ansiedade costuma piorar nos primeiros dias e melhora em até 2 semanas (CIMA).
 - Não parar antes de 6 meses; nesse período, baixar devagar a dose de manutenção (CIMA).
 
 ### Cataplexia da narcolepsia
 
-- 25–75 mg/dia (CIMA).
+> [!dose] 25–75 mg/dia (CIMA)
+
 - Parada brusca pode piorar a cataplexia, até o estado catapléctico (CIMA).
 
 ### Enurese noturna (criança de 5 anos ou mais)
 
+> [!dose] Início 10 mg/dia, em dose única depois do jantar (CIMA)
+
 - Só depois de excluir causa orgânica, pesando risco e benefício e considerando outras opções (CIMA).
-- 10 mg/dia para começar; em 10 dias, chegar a 20 mg/dia (5–7 anos), 20–50 mg/dia (8–14 anos) ou 50 mg/dia (acima de 14 anos), em dose única depois do jantar (CIMA).
+- Em 10 dias, chegar a 20 mg/dia (5–7 anos), 20–50 mg/dia (8–14 anos) ou 50 mg/dia (acima de 14 anos) (CIMA).
 - Quem molha a cama cedo na noite toma parte da dose às 16 h (CIMA).
 - Com a resposta, manter por 1–3 meses, baixando a dose aos poucos (CIMA).
 
-### Antes de começar
-
-- Corrigir a hipopotassemia, que aumenta o risco de QT longo e de torsades (CIMA).
-- Medir a pressão: quem tem hipotensão postural pode ter queda maior (CIMA).
-
-### Ajuste por interação
-
-- Inibidor do CYP2D6 (fluoxetina, paroxetina, sertralina, quinidina, terbinafina): pode precisar de dose menor; vale dosar o nível (bula; CIMA).
-- Fluvoxamina: o nível da clomipramina sobe 4 vezes (CIMA).
-
-### Troca com IMAO
+### Troca
 
 - IMAO de uso psiquiátrico: **14 dias** nos dois sentidos, começando com dose baixa (bula; CIMA).
 - Da moclobemida para a clomipramina: 24 h bastam; da clomipramina para a moclobemida, 14 dias (CIMA).
@@ -79,20 +78,20 @@ atualizado: 2026-12-13
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- Responde mais à mesma dose: **10 mg/dia** para começar; chegar em cerca de 10 dias a **30–50 mg/dia** e manter (CIMA).
-- Nível plasmático maior para a mesma dose (CIMA); ECG recomendado (CIMA).
-- Mais risco de hiponatremia (bula).
+- Cautela na disfunção importante (bula); na moderada ou grave, vigiar, porque metabólitos podem acumular (CIMA).
 
 ### Hepático
 
 - Cautela; na hepatopatia, dosar as enzimas hepáticas periodicamente (bula; CIMA).
 - Nos estudos, ALT acima de 3× o limite em cerca de 3%, quase sempre sem lesão; fora dos EUA, raros casos de lesão grave, alguns fatais (bula).
 
-### Renal
+### Idoso
 
-- Cautela na disfunção importante (bula); na moderada ou grave, vigiar, porque metabólitos podem acumular (CIMA).
+- Responde mais à mesma dose: **10 mg/dia** para começar; chegar em cerca de 10 dias a **30–50 mg/dia** e manter (CIMA).
+- Nível plasmático maior para a mesma dose (CIMA); ECG recomendado (CIMA).
+- Mais risco de hiponatremia (bula).
 
 ### Gestação
 
@@ -140,6 +139,7 @@ atualizado: 2026-12-13
 
 ### Interações
 
+- Inibidor do CYP2D6 (fluoxetina, paroxetina, sertralina, quinidina, terbinafina): pode precisar de dose menor; vale dosar o nível (bula; CIMA).
 - Inibidores do CYP2D6 (fluoxetina, paroxetina, sertralina, quinidina, propafenona, terbinafina, cimetidina) aumentam a clomipramina e o metabólito ativo; quinidina e propafenona: não associar (bula; CIMA).
 - Fluvoxamina (CYP1A2): nível 4 vezes maior (CIMA).
 - Haloperidol e fenotiazinas aumentam o nível e baixam o limiar convulsivo; tioridazina: arritmia grave (bula; CIMA).
@@ -156,13 +156,15 @@ atualizado: 2026-12-13
 
 ### Monitorização
 
-- ECG no cardiopata e no idoso; pressão antes de começar (CIMA).
+- Corrigir a hipopotassemia, que aumenta o risco de QT longo e de torsades (CIMA).
+- Medir a pressão: quem tem hipotensão postural pode ter queda maior (CIMA).
+- ECG no cardiopata e no idoso (CIMA).
 - Enzimas hepáticas na hepatopatia; função renal na doença renal (bula; CIMA).
 - Nível sérico ao associar inibidor do CYP2D6 ou do CYP1A2 (bula).
 - Hemograma com febre e dor de garganta (bula).
 - Revisão dentária no uso longo: mais cárie (CIMA).
 
-### Superdose
+### Superdose e reversão
 
 - Morte relatada a partir de 750 mg (bula); na criança, qualquer quantidade é grave e pode matar (CIMA).
 - Sintomas em cerca de 4 h e pico em 24 h; o risco dura 4–6 dias, pela absorção lenta, meia-vida longa e ciclo êntero-hepático (CIMA).

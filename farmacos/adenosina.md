@@ -9,16 +9,18 @@ alta_vigilancia: sim
 uso: Reversão da taquicardia supraventricular paroxística (TSVP), inclusive com via acessória (Wolff-Parkinson-White), depois da manobra vagal. Não reverte flutter, FA nem TV.
 alertas: **Bloqueio AV e assistolia**, às vezes prolongada e fatal — material de reanimação à mão (bula). **Evitar na asma ou broncoespasmo** (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### TSVP (adulto e criança ≥ 50 kg)
 
+> [!dose] 6 mg EV em bolus rápido · sem reverter, 12 mg até 2 vezes (bula)
+
 - Tentar antes a manobra vagal (Valsalva), quando cabível (bula).
-- **6 mg EV em bolus rápido (1–2 s)**, seguido de flush rápido de SF (bula).
-- **Sem reversão em 1–2 min: 12 mg**; pode repetir 12 mg uma segunda vez (bula).
+- Bolus em 1–2 s, seguido de flush rápido de SF (bula).
+- Só passar a 12 mg depois de 1–2 min sem reversão (bula).
 - **Acima de 12 mg por dose não é recomendado** (bula).
 - Direto na veia periférica, ou na via de soro o mais perto possível do paciente (bula).
 - Com 6 mg, 60% reverteram em 1 min; com 12 mg, 92% no total (bula).
@@ -27,8 +29,10 @@ atualizado: 2026-12-11
 
 ### Pediatria (< 50 kg)
 
-- **{peso:0.05-0.1:mg:2} EV em bolus rápido (0,05–0,1 mg/kg)**, periférico ou central, com flush de SF (bula).
-- Sem reversão em 1–2 min: subir 0,05–0,1 mg/kg a cada bolus até reverter ou até **0,3 mg/kg por dose** (bula).
+> [!dose] {peso:0.05-0.1:mg:2} EV em bolus rápido · máx. 0,3 mg/kg/dose (bula)
+
+- Periférico ou central, com flush de SF (bula).
+- Sem reversão em 1–2 min: subir 0,05–0,1 mg/kg a cada bolus até reverter ou até o máximo (bula).
 
 ### Apresentações e preparo
 
@@ -38,9 +42,13 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
-### Renal e hepático
+### Renal
 
-- Não depende de fígado nem de rim; falência de um ou de outro não deve mudar o efeito (bula).
+- Não depende do rim; a falência renal não deve mudar o efeito (bula).
+
+### Hepático
+
+- Não depende do fígado; a falência hepática não deve mudar o efeito (bula).
 
 ### Idoso
 

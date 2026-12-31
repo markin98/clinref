@@ -10,14 +10,16 @@ alta_vigilancia: sim
 uso: Anticoagulante de ação curta e reversível — TVP e TEP (sobretudo TEP instável e insuficiência renal grave), SCA, FA com cardioversão e profilaxia de TEV.
 alertas: **Erro de concentração mata** — há frascos de 1.000, 5.000 e 10.000 UI/mL; conferir antes de aspirar (bula). **Plaquetopenia induzida por heparina (HIT):** contar plaquetas antes e durante (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### TVP e TEP — tratamento
 
-- **Por peso (nomograma): 80 UI/kg EV em bolus, depois 18 UI/kg/h**, ajustando pelo TTPa (tabela abaixo) (CHEST 2012).
+> [!dose] 80 UI/kg EV em bolus · depois 18 UI/kg/h (CHEST 2012)
+
+- **Por peso (nomograma):** ajustar pelo TTPa (tabela abaixo) (CHEST 2012).
 - Dose fixa da bula, adulto ~68 kg: 5.000 UI EV em bolus, depois 20.000–40.000 UI em 24 h (bula).
 - SC, sem monitorar o TTPa: 333 UI/kg SC na primeira dose, depois 250 UI/kg SC a cada 12 h (CHEST 2012).
 - Quando a heparina não fracionada é a escolha: **TEP com instabilidade hemodinâmica** (infusão contínua, com ou sem trombólise) e **ClCr < 15 mL/min** (NICE). Conduta completa: [TVP e TEP](#tema-tromboembolismo-venoso).
@@ -36,15 +38,19 @@ A faixa de 46–70 s é a do estudo; cada laboratório tem a sua, conforme o rea
 
 ### SCA sem supra (angina instável, IAM sem supra)
 
-- **60–70 UI/kg EV em bolus (máximo 5.000 UI), depois 12–15 UI/kg/h (máximo 1.000 UI/h)** (CHEST 2012, citando o ACC). Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
+> [!dose] 60–70 UI/kg em bolus · depois 12–15 UI/kg/h (CHEST 2012)
+
+- **Máximo:** bolus de 5.000 UI e infusão de 1.000 UI/h (CHEST 2012, citando o ACC). Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 
 ### Profilaxia de TEV
 
-- **5.000 UI SC a cada 8 ou 12 h** (bula).
+> [!dose] 5.000 UI SC a cada 8 ou 12 h (bula)
 
 ### Pediatria
 
-- 75–100 UI/kg EV em 10 min, depois 25–30 UI/kg/h no lactente ou 18–20 UI/kg/h acima de 1 ano, ajustando pelo TTPa (bula).
+> [!dose] 75–100 UI/kg em 10 min · depois 18–30 UI/kg/h (bula)
+
+- Infusão: 25–30 UI/kg/h no lactente e 18–20 UI/kg/h acima de 1 ano, ajustando pelo TTPa (bula).
 - Neonato e lactente: preferir apresentação **sem álcool benzílico** (bula).
 
 ### Apresentações e preparo
@@ -59,6 +65,10 @@ A faixa de 46–70 s é a do estudo; cada laboratório tem a sua, conforme o rea
 
 - A bula não traz ajuste renal. Na TVP ou TEP com **ClCr < 15 mL/min**, heparina não fracionada (ou HBPM) é uma das opções; com ClCr 15–50, pode ir junto com varfarina até o INR ≥ 2 em 2 medidas (NICE).
 
+### Peso extremo
+
+- Peso < 50 kg ou > 120 kg: anticoagular com monitoração regular do nível terapêutico (NICE).
+
 ### Hepático
 
 - A bula não traz ajuste hepático.
@@ -66,10 +76,6 @@ A faixa de 46–70 s é a do estudo; cada laboratório tem a sua, conforme o rea
 ### Idoso
 
 - Acima de 60 anos, o TTPa sobe mais com a mesma dose e há mais sangramento, sobretudo em mulheres: doses menores podem bastar (bula).
-
-### Peso < 50 kg ou > 120 kg
-
-- Anticoagular com monitoração regular do nível terapêutico (NICE).
 
 ### Gestação
 

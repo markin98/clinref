@@ -9,20 +9,24 @@ alta_vigilancia: sim
 uso: Analgesia antes e durante a intubação e procedimentos; analgesia de curta duração; sedoanalgesia do paciente intubado.
 alertas: **Depressão respiratória**, maior com benzodiazepínico ou outro depressor; a depressão respiratória pode durar mais que a analgesia (bula). **Rigidez da parede torácica** ligada à dose e à velocidade: injetar devagar (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Intubação (coindução)
 
-- **100 mcg EV 1–2 min antes da indução** (bula do etomidato); dose baixa da bula: {peso:2:mcg:0} (bula).
+> [!dose] 100 mcg EV 1–2 min antes da indução (bula do etomidato)
+
+- Dose baixa da bula: {peso:2:mcg:0} (bula).
 - Permite menos hipnótico e dá mais estabilidade (DAS UTI). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
 
 ### Analgesia de procedimento e dor aguda
 
-- **Dose baixa: {peso:2:mcg:0} EV** para procedimento doloroso menor (bula).
-- **50–100 mcg EV lento (1–2 min) ou IM** quando falta analgesia; IM pode repetir em 1–2 h (bula).
+> [!dose] 50–100 mcg EV lento ou IM · dose baixa {peso:2:mcg:0} (bula)
+
+- Dose baixa para procedimento doloroso menor (bula).
+- 50–100 mcg quando falta analgesia; EV em 1–2 min; IM pode repetir em 1–2 h (bula).
 - 2–20 mcg/kg: espere depressão respiratória com necessidade de ventilação (bula).
 
 ### Sedoanalgesia do intubado
@@ -31,7 +35,9 @@ atualizado: 2026-12-11
 
 ### Pediatria
 
-- 2 a 12 anos: dose reduzida, de 2–3 mcg/kg, na indução e manutenção (bula).
+> [!dose] 2 a 12 anos: 2–3 mcg/kg (bula)
+
+- Dose reduzida na indução e na manutenção (bula).
 - Segurança não estabelecida abaixo de 2 anos (bula).
 
 ### Apresentações e preparo
@@ -45,9 +51,13 @@ atualizado: 2026-12-11
 
 - Mais sensível: começar pela dose baixa; a depressão respiratória é o principal risco (bula).
 
-### Renal e hepático
+### Renal
 
-- Reduzir a dose conforme a resposta e vigiar respiração, sedação e PA (bula).
+- Insuficiência renal: reduzir a dose conforme a resposta e vigiar respiração, sedação e PA (bula).
+
+### Hepático
+
+- Insuficiência hepática: reduzir a dose conforme a resposta e vigiar respiração, sedação e PA (bula).
 
 ### Gestação
 
@@ -73,7 +83,7 @@ atualizado: 2026-12-11
 
 - Inibidores do CYP3A4 (macrolídeo, azólico, ritonavir) sobem o nível e prolongam o efeito; suspender um indutor (rifampicina, carbamazepina, fenitoína) faz o mesmo (bula).
 
-### Antídoto
+### Superdose e reversão
 
 - [Naloxona](#farmaco-naloxona) (bula).
 

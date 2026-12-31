@@ -8,28 +8,33 @@ receituario: controle especial (B1)
 uso: Ansiedade; abstinência alcoólica aguda (agitação, tremor, delirium tremens iminente ou instalado, alucinose); espasmo muscular e espasticidade, como adjuvante; convulsão (por via oral, só como adjuvante; injetável no estado de mal); injetável também no tétano, antes de endoscopia e cardioversão e como pré-medicação.
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula). **Abuso, dependência e abstinência que pode matar (convulsão)**; retirar aos poucos (bula). **Contraindicado na miastenia grave, na insuficiência respiratória ou hepática grave, na apneia do sono e no glaucoma agudo de ângulo fechado** (bula). **EV lento**: no mínimo 1 min a cada 5 mg; rápido pode dar apneia (bula; CIMA).
 status: revisado
-atualizado: 2026-12-13
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Ansiedade
 
-- Via oral: **2–10 mg 2–4×/dia**, conforme a gravidade (bula; CIMA).
+> [!dose] VO 2–10 mg 2–4×/dia, conforme a gravidade (bula; CIMA)
+
 - IM ou EV: 2–5 mg na moderada e 5–10 mg na grave; repetir em 3–4 h se preciso (bula).
 - A eficácia por mais de 4 meses não foi estudada: reavaliar periodicamente (bula).
 - Depois de 6 semanas não se espera mais melhora; o tratamento deve ser o mais curto possível (CIMA).
 
 ### Abstinência alcoólica
 
-- Via oral: **10 mg 3–4×/dia nas primeiras 24 h**; depois, 5 mg 3–4×/dia conforme a necessidade (bula; CIMA).
+> [!dose] VO 10 mg 3–4×/dia por 24 h → 5 mg 3–4×/dia (bula; CIMA)
+
+- Via oral, depois das primeiras 24 h: conforme a necessidade (bula; CIMA).
 - IM ou EV: 10 mg; depois, 5–10 mg em 3–4 h se preciso (bula).
 - Outro esquema: 0,1–0,2 mg/kg EV a cada 8 h até os sintomas cederem; depois, via oral (CIMA).
 - Conduta: [abstinência alcoólica](#tema-abstinencia-alcool).
 
 ### Estado de mal epiléptico
 
-- Adulto: **5–10 mg EV**; repetir a cada 10–15 min se preciso, até **30 mg**. Pode-se repetir o esquema em 2–4 h, lembrando que os metabólitos ativos persistem (bula).
+> [!dose] Adulto: 5–10 mg EV a cada 10–15 min · máx. 30 mg (bula)
+
+- Adulto: pode-se repetir o esquema em 2–4 h, lembrando que os metabólitos ativos persistem (bula).
 - Pela ficha espanhola: 0,15–0,25 mg/kg EV a cada 10–15 min, ou infusão contínua; máximo de 3 mg/kg em 24 h (CIMA).
 - Criança de 3 meses a 17 anos: **0,2 mg/kg (máximo 8 mg) EV em 1 min**; se preciso, 5 min depois, 0,1 mg/kg (máximo 4 mg) (bula).
 - A EV é de longe a via preferida; IM só se não houver acesso (bula).
@@ -39,29 +44,24 @@ atualizado: 2026-12-13
 
 ### Espasmo muscular e tétano
 
-- Via oral: 2–10 mg 3–4×/dia (bula; CIMA).
-- IM ou EV: 5–10 mg; repetir em 3–4 h se preciso (bula).
+> [!dose] VO 2–10 mg 3–4×/dia · IM ou EV 5–10 mg (bula)
+
+- IM ou EV: repetir em 3–4 h se preciso (bula).
 - Tétano: pode exigir doses maiores (bula). Lactente com mais de 30 dias: 1–2 mg IM ou EV lento a cada 3–4 h; a partir de 5 anos, 5–10 mg a cada 3–4 h (bula).
 
 ### Sedação para procedimento
 
-- Endoscopia: EV lento, titulado até a fala arrastada; em geral 10 mg ou menos, até 20 mg. Reduzir o opioide em pelo menos um terço (bula).
+> [!dose] EV titulado: em geral ≤ 10 mg, até 20 mg (bula)
+
+- Endoscopia: EV lento, titulado até a fala arrastada. Reduzir o opioide em pelo menos um terço (bula).
 - Sem acesso venoso: 5–10 mg IM cerca de 30 min antes (bula).
 - Na endoscopia oral, pode haver tosse e laringoespasmo: usar anestésico tópico e ter como reverter (bula).
 
-### Como aplicar (EV)
+### Pediatria
 
-- **Lento: no mínimo 1 min a cada 5 mg (1 mL)**; na criança em estado de mal, a dose em 1 min (bula).
-- Em veia calibrosa, cerca de 0,5–1 mL/min; injeção rápida pode dar apneia (CIMA).
-- Não usar veias pequenas, como as do dorso da mão e do punho; evitar injeção intra-arterial e extravasamento (bula).
-- Não misturar nem diluir com outras soluções ou fármacos na seringa ou no frasco; se não der direto na veia, injetar lento no equipo, o mais perto possível da punção (bula).
-- A ficha espanhola aceita infusão em SF 0,9% ou SG 5–10%, mas o PVC da bolsa e do equipo adsorve o diazepam e a concentração pode cair 50% ou mais: evitar material com PVC (CIMA).
-- IM: injeção profunda (bula).
-- Ter suporte ventilatório à mão (bula).
+> [!dose] VO, > 6 meses: início 1–2,5 mg 3–4×/dia (bula)
 
-### Criança (via oral)
-
-- Acima de 6 meses: 1–2,5 mg 3–4×/dia para começar, subindo conforme a tolerância (bula); em geral, 0,1–0,3 mg/kg/dia (CIMA).
+- Acima de 6 meses: subir conforme a tolerância (bula); em geral, 0,1–0,3 mg/kg/dia (CIMA).
 
 ### Suspensão
 
@@ -75,6 +75,13 @@ atualizado: 2026-12-13
 - Injetável de 5 mg/mL, em frasco de 10 mL (bula); na Espanha, ampola de 10 mg/2 mL (CIMA).
 - O injetável tem propilenoglicol (40%), álcool (10%), benzoato e álcool benzílico (bula).
 - As apresentações brasileiras não foram conferidas.
+- **Como aplicar (EV): no mínimo 1 min a cada 5 mg (1 mL)**; na criança em estado de mal, a dose em 1 min (bula).
+- Em veia calibrosa, cerca de 0,5–1 mL/min; injeção rápida pode dar apneia (CIMA).
+- Não usar veias pequenas, como as do dorso da mão e do punho; evitar injeção intra-arterial e extravasamento (bula).
+- Não misturar nem diluir com outras soluções ou fármacos na seringa ou no frasco; se não der direto na veia, injetar lento no equipo, o mais perto possível da punção (bula).
+- A ficha espanhola aceita infusão em SF 0,9% ou SG 5–10%, mas o PVC da bolsa e do equipo adsorve o diazepam e a concentração pode cair 50% ou mais: evitar material com PVC (CIMA).
+- IM: injeção profunda (bula).
+- Ter suporte ventilatório à mão (bula).
 
 ## Ajustes
 
@@ -147,7 +154,7 @@ atualizado: 2026-12-13
 - Antiácido baixa o pico em 30%, sem mudar o total absorvido (bula).
 - Teofilina e cafeína se opõem à sedação; com levodopa, houve perda reversível do controle do Parkinson (CIMA).
 
-### Superdose
+### Superdose e reversão
 
 - Sonolência, confusão e letargia; nos casos graves, ataxia, hiporreflexia, hipotonia, hipotensão, depressão respiratória e, raramente, coma; grave sobretudo com outro depressor, como o álcool (bula).
 - O coma, em geral de poucas horas, pode se prolongar e ser cíclico no idoso (CIMA).

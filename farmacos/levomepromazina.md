@@ -7,14 +7,16 @@ receituario: controle especial (C1)
 uso: Sedação e controle de psicose, agitação e delírio (fenotiazina sedativa); terapia adjuvante de delírio, agitação e dor em paciente terminal.
 alertas: **Idoso com psicose da demência: risco de morte 1,6 a 1,7 vez maior com antipsicótico** (bula). **Prolonga o QT: torsades de pointes e morte súbita** (bula).
 status: revisado
-atualizado: 2026-12-21
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Psicose e esquizofrenia (adulto, via oral)
 
-- **Brasil:** iniciar com 25 a 50 mg por dia, divididos em 2 a 4 tomadas; nos dias seguintes, subir de forma lenta e progressiva até a dose diária útil de 150 a 250 mg (bula BR).
+> [!dose] Início 25–50 mg/dia · dose útil 150–250 mg/dia (bula BR)
+
+- **Brasil:** dividir em 2 a 4 tomadas; nos dias seguintes, subir de forma lenta e progressiva (bula BR).
 - **Espanha:** iniciar com 25 a 50 mg em 2 a 4 tomadas ao dia e subir devagar até a dose ótima, em geral 100 a 200 mg (CIMA).
 - **Manutenção:** dose média de cerca de 75 mg por dia (CIMA).
 - No início, o paciente deve ficar deitado por uma hora após cada dose (bula BR; CIMA).
@@ -22,13 +24,17 @@ atualizado: 2026-12-21
 
 ### Delírio, agitação, confusão e dor em paciente terminal (adjuvante)
 
-- **Brasil:** 50 mg, 2 a 5 vezes ao dia; aumentar aos poucos, se preciso, até 300 ou 500 mg; depois reduzir de forma progressiva até a média de 50 a 75 mg por dia (bula BR).
+> [!dose] 50 mg 2–5×/dia; se preciso, até 300–500 mg (bula BR)
+
+- **Brasil:** aumentar aos poucos, se preciso; depois reduzir de forma progressiva até a média de 50 a 75 mg por dia (bula BR).
 - **Espanha:** 50 mg, 2 a 5 vezes ao dia; se preciso, subir a 300 mg ou mais e reduzir depois até a manutenção média de 50 a 75 mg por dia; com dose alta, vigiar a hipotensão ortostática (CIMA).
 - A bula não dá dose para náusea nem para sedação paliativa.
 
 ### Via intramuscular
 
-- **Espanha:** em geral 75 a 100 mg por dia, em 3 a 4 injeções intramusculares de 25 mg, até a dose ótima; **dose máxima recomendada de 200 mg** (CIMA, injetável).
+> [!dose] 75–100 mg/dia IM em 3–4 doses · máx. 200 mg/dia (CIMA)
+
+- **Espanha:** injeções de 25 mg até a dose ótima (CIMA, injetável).
 - Manter o paciente no leito nos primeiros dias, para evitar hipotensão, tontura e desmaio (CIMA, injetável).
 - A bula brasileira dos comprimidos diz que a via é só a oral (bula BR).
 - A **via subcutânea não consta** na bula BR nem na CIMA consultadas.
@@ -40,12 +46,6 @@ atualizado: 2026-12-21
 - **Espanha:** não usar abaixo de 3 anos; 0,5 a 2 mg/kg por dia em 2 a 3 tomadas com as refeições; no máximo 40 mg por dia abaixo de 12 anos; abaixo de 6 anos só em situação excepcional e em ambiente especializado (CIMA).
 - **Divergência:** a faixa espanhola por kg é cerca de cinco a dez vezes a brasileira (bula BR, gotas; CIMA).
 - Contraindicada abaixo de 1 ano, pela possível associação das fenotiazinas com a síndrome da morte súbita infantil (bula BR).
-
-### Administração
-
-- Tomar o comprimido com líquido; não partir nem mastigar (bula BR).
-- Na Espanha, o comprimido tem ranhura e pode ser dividido (CIMA).
-- Gotas: diluir em água açucarada e nunca pingar direto na língua (bula BR, gotas).
 
 ### Troca
 
@@ -61,18 +61,21 @@ atualizado: 2026-12-21
 - Não misturar na mesma seringa com outro fármaco, salvo sulfato de atropina e brometo de escopolamina (CIMA, injetável).
 - **EUA:** sem bula; a busca no DailyMed por levomepromazine e methotrimeprazine não trouxe resultado em 21/12/2026.
 - Não está na RENAME (RENAME). As bulas brasileiras foram lidas em cópia de terceiros; não foi conferida a versão vigente no bulário da Anvisa.
+- Tomar o comprimido com líquido; não partir nem mastigar (bula BR).
+- Na Espanha, o comprimido tem ranhura e pode ser dividido (CIMA).
+- Gotas: diluir em água açucarada e nunca pingar direto na língua (bula BR, gotas).
 
 ## Ajustes
-
-### Hepático
-
-- **Evitar na disfunção hepática** (bula BR); na insuficiência grave, vigiar de perto pelo risco de acúmulo e de superdose (CIMA).
-- Fazer provas de função hepática no início e, no uso crônico, a cada 6 a 12 meses (bula BR; CIMA).
 
 ### Renal
 
 - **Evitar na disfunção renal** (bula BR); na insuficiência grave, vigiar de perto pelo risco de acúmulo (CIMA).
 - Não há faixas de depuração de creatinina nas bulas.
+
+### Hepático
+
+- **Evitar na disfunção hepática** (bula BR); na insuficiência grave, vigiar de perto pelo risco de acúmulo e de superdose (CIMA).
+- Fazer provas de função hepática no início e, no uso crônico, a cada 6 a 12 meses (bula BR; CIMA).
 
 ### Idoso
 

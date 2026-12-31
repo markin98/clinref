@@ -8,22 +8,25 @@ receituario: controle especial (B1)
 uso: Transtorno de pânico; epilepsia (Lennox-Gastaut, crises acinéticas e mioclônicas, ausência que não respondeu às succinimidas; na Europa, também crises focais e generalizadas).
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula). **Abuso, dependência e abstinência que pode matar (convulsão)**; no epiléptico, a parada brusca pode dar estado de mal; retirar aos poucos (bula; CIMA). **Contraindicado na hepatopatia importante e no glaucoma agudo de ângulo fechado** (bula).
 status: revisado
-atualizado: 2026-12-13
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Transtorno de pânico
 
-- **0,25 mg 2×/dia** para começar; depois de 3 dias, **1 mg/dia**, a dose-alvo da maioria (bula).
-- No estudo de dose fixa, 1 mg/dia foi o melhor; 2–4 mg/dia não funcionaram mais e deram mais efeitos adversos (bula).
-- Se preciso, subir 0,125–0,25 mg 2×/dia a cada 3 dias, até **no máximo 4 mg/dia** (bula).
+> [!dose] 0,25 mg 2×/dia; 3 dias depois, 1 mg/dia · máx. 4 mg/dia (bula)
+
+- 1 mg/dia é a dose-alvo da maioria: no estudo de dose fixa foi o melhor; 2–4 mg/dia não funcionaram mais e deram mais efeitos adversos (bula).
+- Se preciso, subir 0,125–0,25 mg 2×/dia a cada 3 dias (bula).
 - Uma das doses ao deitar reduz o incômodo da sonolência (bula).
 - Uso por mais de 9 semanas não foi estudado: reavaliar periodicamente (bula).
 
 ### Epilepsia
 
-- Adulto: **no máximo 1,5 mg/dia** para começar, em 3 tomadas; subir 0,5–1 mg a cada 3 dias; manutenção em geral de 3–6 mg/dia; **máximo de 20 mg/dia** (bula; CIMA).
+> [!dose] Adulto: início ≤ 1,5 mg/dia · máx. 20 mg/dia (bula; CIMA)
+
+- Adulto: em 3 tomadas; subir 0,5–1 mg a cada 3 dias; manutenção em geral de 3–6 mg/dia (bula; CIMA).
 - Criança até 10 anos ou 30 kg: **0,01–0,03 mg/kg/dia**, sem passar de 0,05 mg/kg/dia, em 2–3 tomadas; subir no máximo 0,25–0,5 mg a cada 3 dias até **0,1–0,2 mg/kg/dia** (bula); máximo de 0,2 mg/kg/dia (CIMA).
 - Se as doses não forem iguais, a maior vai ao deitar (bula).
 - 10–16 anos: 1–1,5 mg/dia para começar, em 2–3 tomadas; manutenção em geral de 3–6 mg/dia (CIMA).
@@ -32,7 +35,9 @@ atualizado: 2026-12-13
 
 ### Suspensão
 
-- Pânico: reduzir **0,125 mg 2×/dia a cada 3 dias** até parar (bula); nos estudos, a retirada em 7 semanas foi bem tolerada, sem rebote importante (bula).
+> [!dose] Pânico: tirar 0,125 mg 2×/dia a cada 3 dias até parar (bula)
+
+- Pânico: nos estudos, a retirada em 7 semanas foi bem tolerada, sem rebote importante (bula).
 - Epilepsia: nunca parar de uma vez, pelo risco de estado de mal (CIMA).
 - Esquemas e equivalências: [desmame de BZD](#tema-desmame-bzd).
 
@@ -112,7 +117,7 @@ atualizado: 2026-12-13
 
 - Nível anticonvulsivante de 20–70 ng/mL; acima de 100 ng/mL, efeitos tóxicos graves, inclusive mais crises (CIMA).
 
-### Superdose
+### Superdose e reversão
 
 - Sonolência, ataxia, disartria e nistagmo; raramente ameaça a vida sozinho, mas pode dar arreflexia, apneia, hipotensão e coma, às vezes prolongado e cíclico no idoso (CIMA).
 - Suporte; carvão ativado nas primeiras 1–2 h, com via aérea protegida (CIMA).

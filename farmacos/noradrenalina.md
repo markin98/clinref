@@ -10,15 +10,17 @@ alta_vigilancia: sim
 uso: Vasopressor de 1ª linha no choque (séptico, cardiogênico, obstrutivo) para manter a PAM.
 alertas: **Prescrever e calcular pela base:** o rótulo "2 mg/mL" é do sal e equivale a 1 mg/mL de base (InCor). **Extravasamento causa necrose:** fentolamina 5–10 mg em 10–15 mL de SF 0,9% o quanto antes, em até 12 h (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Choque (adulto)
 
+> [!dose] Começar com 8–12 mcg/min · manutenção usual 2–4 mcg/min (bula)
+
 - **Corrigir a hipovolemia antes**; se não responder, suspeitar de hipovolemia oculta (bula).
-- **Bula: começar com 8–12 mcg/min** e ajustar pelo efeito; manutenção típica 2–4 mcg/min, sem teto fixo (bula).
+- Ajustar pelo efeito; sem teto fixo (bula).
 - PA a cada 2 min até chegar ao alvo, depois a cada 5 min enquanto durar a infusão (bula).
 - Iniciar em veia periférica para restaurar a PAM, em vez de esperar o acesso central (SSC).
 - Dose por peso, alvo de PAM e associação com vasopressina: [Choque](#tema-choque).

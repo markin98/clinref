@@ -8,15 +8,17 @@ marcas: Tridil
 uso: Angina que não cedeu ao nitrato sublingual e ao betabloqueador; IC no IAM; hipertensão perioperatória; também na SCA, no edema agudo de pulmão e na emergência hipertensiva com congestão (ver condutas).
 alertas: **Contraindicada com sildenafila, tadalafila, vardenafila ou riociguate** (hipotensão grave, síncope, isquemia) (bula). **Hipotensão grave e choque podem vir mesmo com dose baixa** (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Infusão (adulto)
 
-- **Começar com 5 mcg/min** (com equipo não absorvente) (bula).
-- **Subir 5 mcg/min a cada 3–5 min**; sem resposta em 20 mcg/min, subir de 10 e depois de 20 mcg/min (bula).
+> [!dose] Começar com 5 mcg/min · subir 5 a cada 3–5 min (bula)
+
+- A dose inicial vale para equipo não absorvente (bula).
+- Sem resposta em 20 mcg/min, subir de 10 e depois de 20 mcg/min (bula).
 - Com alguma resposta, passos menores e mais espaçados (bula).
 - **Sem dose máxima fixa:** há quem responda a 5 mcg/min e quem precise de 10 a 100 vezes mais (bula).
 - **Bomba de infusão** com PA e FC contínuas (bula).
@@ -25,7 +27,9 @@ atualizado: 2026-12-11
 
 ### Pediatria
 
-- Sem estudos de segurança; na literatura, 0,5–5 mcg/kg/min (bula).
+> [!dose] Na literatura: 0,5–5 mcg/kg/min (bula)
+
+- Sem estudos de segurança (bula).
 
 ### Apresentações e preparo
 

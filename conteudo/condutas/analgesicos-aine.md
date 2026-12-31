@@ -17,7 +17,7 @@ Use estas apresentações do guia para escolher analgésicos e anti-inflamatóri
 | [Dipirona](#farmaco-dipirona) 1g/2mL | 1amp+8mL AD EV (ou 2amp+16mL para dor mais intensa) |
 | Tramadol 100mg/2mL | 1amp+100mL SF0,9% EV 30min |
 | Morfina 10mg/mL | 1amp+9mL AD, 3–5mL/dose EV lento (equivalência EV:oral = 1:3) |
-| Cetoprofeno 100mg/2mL | 1amp+100mL SF0,9%, correr 20min |
+| Cetoprofeno 100mg EV (frasco-ampola em pó) | 1FA+100mL SF0,9%, correr 20min |
 | Butilbrometo de Escopolamina + Dipirona (Buscopan Composto) | 1amp+15–20mL AD, EV lento (5min) |
 | Paracetamol+Codeína (Tylex) 500+30mg | 1cp VO 6/6h |
 | Nimesulida | 100mg VO 12/12h |

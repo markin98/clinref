@@ -9,14 +9,16 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Psicose e esquizofrenia, agitação psicomotora, mania, delirium, tiques e Tourette, náusea e vômito refratários; decanoato para manutenção.
 alertas: **Idosos com demência: aumento do risco de morte** (bula EUA; bula BR). **QT longo, torsades e morte súbita, mais com dose alta e via parenteral, sobretudo EV (via não aprovada nos EUA): ECG e eletrólitos** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-21
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Psicose e esquizofrenia (VO)
 
-- **Brasil:** dose inicial de 0,5–2 mg, 2–3 vezes ao dia, aumentada conforme resposta e tolerabilidade; manutenção de 1–15 mg/dia, reduzida ao mínimo eficaz (bula BR).
+> [!dose] 0,5–2 mg VO 2–3×/dia; manutenção 1–15 mg/dia (bula BR)
+
+- **Brasil:** aumentar conforme resposta e tolerabilidade; na manutenção, reduzir ao mínimo eficaz (bula BR).
 - **Brasil:** idosos em geral precisam de doses menores; há relato de resposta com mais de 100 mg/dia, mas a segurança dessas doses por tempo prolongado não está demonstrada (bula BR).
 - **EUA:** sintomas moderados, 0,5–2 mg 2–3 vezes ao dia; graves, crônicos ou resistentes, 3–5 mg 2–3 vezes ao dia (bula EUA).
 - **EUA:** pode ser preciso até 100 mg/dia em casos resistentes; depois do controle, reduzir gradualmente ao menor nível eficaz (bula EUA).
@@ -26,8 +28,10 @@ atualizado: 2026-12-21
 
 ### Agitação aguda (IM e VO)
 
+> [!dose] 5 mg IM, repetir de 1/1 h se preciso · máx. 20 mg/dia (CIMA)
+
 - **IM, EUA:** 2–5 mg para controle rápido da agitação; repetir até de hora em hora, embora intervalos de 4–8 h possam bastar; máximo de 20 mg/dia (bula EUA, injetável).
-- **IM, Espanha:** 5 mg, repetidos a cada hora até o controle; 15 mg/dia bastam na maioria e o máximo é 20 mg/dia (CIMA).
+- **IM, Espanha:** repetir até o controle; 15 mg/dia bastam na maioria (CIMA).
 - **VO, Espanha:** 5–10 mg, repetidos a cada 12 h se preciso, máximo de 20 mg/dia (CIMA).
 - Passar para a via oral assim que possível: na Espanha, na proporção 1:1 (CIMA); nos EUA, a dose parenteral das 24 h anteriores serve de estimativa inicial, com a primeira dose oral 12–24 h após a última injeção (bula EUA).
 - A bula brasileira indica o uso na agitação psicomotora, mas não traz dose IM nem de agitação aguda; a bula do injetável brasileiro não foi conferida (bula BR).
@@ -36,43 +40,57 @@ atualizado: 2026-12-21
 
 ### Delirium
 
-- **IM, Espanha:** 1–10 mg, começando pela menor dose possível e repetindo a intervalos de 2–4 h se a agitação persistir; máximo de 10 mg/dia (CIMA).
-- **VO, Espanha:** 1–10 mg/dia em 1–3 tomadas, com o mesmo cuidado de começar baixo (CIMA).
+> [!dose] 1–10 mg/dia VO ou IM; IM máx. 10 mg/dia (CIMA)
+
+- **IM, Espanha:** começar pela menor dose possível e repetir a intervalos de 2–4 h se a agitação persistir (CIMA).
+- **VO, Espanha:** em 1–3 tomadas, com o mesmo cuidado de começar baixo (CIMA).
 - Indicado apenas quando as medidas não farmacológicas falharam (CIMA).
 - A bula brasileira indica a confusão mental aguda, sem dose própria (bula BR). A bula norte-americana não traz essa indicação (bula EUA).
 - Conduta: [emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas).
 
 ### Mania
 
-- **Espanha:** 2–10 mg/dia por VO, em uma ou duas tomadas; ajustar a cada 1–3 dias; máximo de 15 mg/dia (CIMA).
+> [!dose] 2–10 mg/dia VO · máx. 15 mg/dia (CIMA)
+
+- **Espanha:** em uma ou duas tomadas; ajustar a cada 1–3 dias (CIMA).
 - A bula brasileira cita a mania entre as indicações antiagitação, sem dose própria (bula BR). A bula norte-americana não a indica (bula EUA).
 
 ### Demência: agressividade e sintomas psicóticos
 
-- **Espanha:** 0,5–5 mg/dia por VO, em uma ou duas tomadas, só quando medidas não farmacológicas falharam e há risco de dano; reavaliar a necessidade em até 6 semanas (CIMA).
+> [!dose] 0,5–5 mg/dia VO (CIMA)
+
+- **Espanha:** em uma ou duas tomadas, só quando medidas não farmacológicas falharam e há risco de dano; reavaliar a necessidade em até 6 semanas (CIMA).
 - **A bula norte-americana não aprova o uso na psicose relacionada à demência e traz aumento de mortalidade** (bula EUA).
 - Riscos: ver Segurança, Alertas graves.
 
 ### Tiques e síndrome de Tourette
 
+> [!dose] Adulto < 65 anos: 0,5–5 mg/dia VO (CIMA)
+
 - **EUA:** indicado para tiques e vocalizações do Tourette em crianças e adultos (bula EUA, comprimido).
-- **Espanha:** adultos menores de 65 anos gravemente afetados que não responderam a outros tratamentos, 0,5–5 mg/dia por VO; ajustar a cada 1–7 dias e reavaliar a necessidade a cada 6–12 meses (CIMA).
+- **Espanha:** adultos menores de 65 anos gravemente afetados que não responderam a outros tratamentos; ajustar a cada 1–7 dias e reavaliar a necessidade a cada 6–12 meses (CIMA).
 - A bula brasileira indica os tiques e a síndrome de Tourette, sem dose própria (bula BR).
 - Crianças: ver Pediatria.
 
 ### Corea
 
-- **VO, Espanha:** corea de Huntington leve ou moderada, 2–10 mg/dia, em uma ou duas tomadas; ajustar a cada 1–3 dias (CIMA).
+> [!dose] 2–10 mg/dia VO (CIMA)
+
+- **VO, Espanha:** corea de Huntington leve ou moderada, em uma ou duas tomadas; ajustar a cada 1–3 dias (CIMA).
 - **IM, Espanha:** 2–5 mg, repetidos a cada hora até o controle, no máximo 10 mg/dia, quando a via oral não é adequada (CIMA).
 - A bula brasileira cita os movimentos coreiformes, sem dose própria (bula BR).
 
 ### Náusea e vômito
 
-- **Espanha, pós-operatório (IM):** 1–2 mg na indução ou 30 min antes do fim da anestesia, para profilaxia em risco moderado a alto ou para tratamento, quando outros fármacos falharam (CIMA).
+> [!dose] Pós-operatório: 1–2 mg IM (CIMA)
+
+- **Espanha, pós-operatório (IM):** na indução ou 30 min antes do fim da anestesia, para profilaxia em risco moderado a alto ou para tratamento, quando outros fármacos falharam (CIMA).
 - A bula brasileira indica o uso antiemético em náuseas e vômitos incoercíveis quando outros tratamentos não bastam, sem dose própria (bula BR). A bula norte-americana não traz essa indicação (bula EUA).
 - Nenhuma das três fontes traz dose para náusea por via subcutânea ou EV; o esquema de cuidados paliativos nas condutas não tem apoio nelas.
 
 ### Decanoato (manutenção, IM)
+
+> [!dose] IM 4/4 semanas: 20× a dose oral diária; EUA 10–15× (bulas)
 
 - **Brasil:** injeção IM profunda no glúteo, **uma vez a cada 4 semanas**, só em adultos já estabilizados com antipsicótico oral; uso intravenoso não é permitido (bula BR, decanoato).
 - **Brasil:** dose a cada 4 semanas de cerca de **20 vezes a dose oral diária** de haloperidol, em mg; na prática, 50–150 mg (1–3 mL) bastam em quadros leves a moderados e os mais graves podem chegar a 300 mg (6 mL) (bula BR, decanoato).

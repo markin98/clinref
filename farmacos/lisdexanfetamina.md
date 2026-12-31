@@ -7,40 +7,46 @@ receituario: Notificação de Receita A (lista A3)
 uso: TDAH em adultos e crianças a partir de 6 anos; transtorno de compulsão alimentar moderado a grave em adultos.
 alertas: **Alto potencial de abuso e desvio; uso por via nasal ou injetável e doses altas podem causar overdose e morte** (bula). **Evitar na doença cardíaca estrutural ou grave**: houve morte súbita (bula). **Contraindicado com IMAO ou até 14 dias depois**: crise hipertensiva (bula).
 status: revisado
-atualizado: 2026-12-19
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### TDAH
 
+> [!dose] 30 mg 1×/dia, de manhã · máx. 70 mg/dia (bula)
+
 - Antes de começar: história cardíaca, história familiar de morte súbita ou arritmia ventricular, exame físico e história familiar e clínica de tiques ou Tourette (bula).
-- Adulto e criança a partir de 6 anos: **30 mg 1×/dia, de manhã**; subir 10 ou 20 mg a cada cerca de 1 semana, até no **máximo 70 mg/dia** (bula).
+- Adulto e criança a partir de 6 anos: subir 10 ou 20 mg a cada cerca de 1 semana (bula).
 - Evitar dose à tarde, pela insônia (bula).
 - Trocas e equivalências com o metilfenidato: [psicoestimulantes](#tema-psicoestimulantes).
 
 ### Transtorno de compulsão alimentar (adulto)
 
-- **30 mg 1×/dia**; subir 20 mg a cada cerca de 1 semana, até a dose-alvo de **50–70 mg/dia**; máximo de 70 mg/dia (bula).
+> [!dose] 30 mg 1×/dia; alvo 50–70 mg/dia (bula)
+
+- Subir 20 mg a cada cerca de 1 semana, até a dose-alvo (bula).
 - Suspender se a compulsão não melhorar (bula).
-
-### Como tomar
-
-- Cápsula: engolir inteira, ou abrir e misturar todo o conteúdo em iogurte, água ou suco de laranja, até dispersar; tomar a mistura toda na hora, sem guardar (bula).
-- Comprimido mastigável: mastigar bem antes de engolir; troca de cápsula por comprimido na mesma dose em mg (bula).
-- Não tomar menos que uma cápsula ou um comprimido por dia, e não dividir a dose (bula).
-- Alcalinizantes da urina (bicarbonato) aumentam o nível de anfetamina e acidificantes (vitamina C) reduzem: ajustar a dose (bula).
 
 ### Suspensão
 
 - Parada brusca ou redução grande depois de uso prolongado pode dar humor disfórico, depressão, fadiga, sonhos vívidos e desagradáveis, insônia ou hipersonia, aumento do apetite e agitação (bula).
 - Em dose terapêutica, a [conduta de psicoestimulantes](#tema-psicoestimulantes) trata a retirada e a retitulação.
 
-### Apresentações
+### Pediatria
+
+- Indicada a partir de 6 anos; não é recomendada abaixo disso (bula).
+- Acompanhar peso e altura: houve perda de peso dose-dependente e possível lentidão do crescimento; se não crescer ou ganhar peso como esperado, pode ser preciso interromper (bula).
+
+### Apresentações e preparo
 
 - **No Brasil (Venvanse):** cápsulas duras de 30, 50 e 70 mg, em caixa de 28; a bula brasileira não traz comprimido mastigável (bula BR do paciente).
 - Nos EUA: cápsulas de 10, 20, 30, 40, 50, 60 e 70 mg e comprimidos mastigáveis de 10, 20, 30, 40, 50 e 60 mg (bula EUA).
 - Não está na RENAME (RENAME). Só consegui a bula do paciente da Takeda; a do profissional não baixou, então a dose segue a bula americana.
+- Cápsula: engolir inteira, ou abrir e misturar todo o conteúdo em iogurte, água ou suco de laranja, até dispersar; tomar a mistura toda na hora, sem guardar (bula).
+- Comprimido mastigável: mastigar bem antes de engolir; troca de cápsula por comprimido na mesma dose em mg (bula).
+- Não tomar menos que uma cápsula ou um comprimido por dia, e não dividir a dose (bula).
+- Alcalinizantes da urina (bicarbonato) aumentam o nível de anfetamina e acidificantes (vitamina C) reduzem: ajustar a dose (bula).
 
 ## Ajustes
 
@@ -53,11 +59,6 @@ atualizado: 2026-12-19
 
 - A bula brasileira diz que não foi estudado em adulto acima de 55 anos (bula BR do paciente).
 - Faltam dados em número suficiente; começar na faixa baixa de dose, pela maior frequência de doença renal, hepática e cardíaca (bula).
-
-### Criança
-
-- Indicada a partir de 6 anos; não é recomendada abaixo disso (bula).
-- Acompanhar peso e altura: houve perda de peso dose-dependente e possível lentidão do crescimento; se não crescer ou ganhar peso como esperado, pode ser preciso interromper (bula).
 
 ### Gestação
 
@@ -102,7 +103,7 @@ atualizado: 2026-12-19
 - Outros serotoninérgicos (ISRS, IRSN, tricíclicos, triptanos, fentanil, lítio, tramadol, triptofano, buspirona, erva-de-são-joão) e inibidores do CYP2D6: começar com dose menor e vigiar a síndrome serotoninérgica (bula).
 - Alcalinizantes e acidificantes da urina: mudam o nível de anfetamina (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Taquiarritmia, hipertensão ou hipotensão; vasoespasmo, infarto ou dissecção de aorta podem levar à morte súbita; cardiomiopatia de Takotsubo (bula).
 - Agitação, confusão, alucinações, síndrome serotoninérgica, convulsão, AVC e coma; hipertermia acima de 40 °C e rabdomiólise (bula).

@@ -7,39 +7,44 @@ receituario: controle especial (C1)
 uso: Depressão, TOC, pânico, ansiedade social, TAG e TEPT, só em adulto.
 alertas: **Contraindicada com fármacos que alongam o QT e são substratos do CYP2D6:** a paroxetina inibe forte o CYP2D6 e sobe o nível deles (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV: 14 dias de intervalo nos dois sentidos (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **20 mg 1×/dia pela manhã**; máximo 50 mg (bula).
+> [!dose] Adulto: 20 mg pela manhã · máx. 50 mg (bula)
+
 - Sem resposta: subir 10 mg por semana (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
 ### TOC
 
-- 20 mg/dia, subindo 10 mg por semana; máximo 60 mg (bula).
+> [!dose] 20 mg/dia, +10 mg por semana · máx. 60 mg (bula)
 
 ### Pânico
 
-- **Começar com 10 mg/dia**, subindo 10 mg por semana; máximo 60 mg (bula).
+> [!dose] Início 10 mg/dia, +10 mg por semana · máx. 60 mg (bula)
 
 ### Ansiedade social
 
-- 20 mg/dia; depois de 1–2 semanas, pode subir 10 mg por semana até 60 mg (bula).
+> [!dose] 20 mg/dia · máx. 60 mg (bula)
+
+- Depois de 1–2 semanas, pode subir 10 mg por semana (bula).
 
 ### TAG
 
-- 10 mg/dia na 1ª semana, depois 20 mg; pode subir 10 mg por semana até 50 mg (bula).
+> [!dose] 10 mg/dia na 1ª semana, depois 20 mg · máx. 50 mg (bula)
+
+- Pode subir 10 mg por semana (bula).
 
 ### TEPT
 
-- 20 mg/dia, subindo 10 mg por semana; máximo 50 mg (bula).
+> [!dose] 20 mg/dia, +10 mg por semana · máx. 50 mg (bula)
 
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a paroxetina, e entre parar a paroxetina e começar um IMAO (bula).
 
@@ -60,10 +65,19 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
-### Idoso, renal grave e hepático grave
+### Renal
+
+- Grave: **começar com 10 mg/dia; máximo 40 mg/dia** (bula).
+- Leve ou moderado: mesma dose de quem tem órgão normal (bula).
+
+### Hepático
+
+- Grave: **começar com 10 mg/dia; máximo 40 mg/dia** (bula).
+- Leve ou moderado: mesma dose de quem tem órgão normal (bula).
+
+### Idoso
 
 - **Começar com 10 mg/dia; máximo 40 mg/dia** (bula).
-- Renal ou hepático leve ou moderado: mesma dose de quem tem órgão normal (bula).
 - Hiponatremia é mais provável no idoso (bula).
 
 ### Gestação
@@ -108,7 +122,7 @@ atualizado: 2026-12-11
 - Varfarina, AAS e AINE: mais sangramento (bula).
 - Ligação alta a proteínas: pode subir a fração livre de outros fármacos muito ligados (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Convulsão e alteração de consciência, que podem atrasar (bula).
 - QRS e QTc largos, também tardios; hipertensão é o mais comum (bula).

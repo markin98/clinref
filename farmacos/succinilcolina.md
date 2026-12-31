@@ -9,25 +9,29 @@ alta_vigilancia: sim
 uso: Bloqueio neuromuscular de início e fim rápidos para intubação, inclusive de emergência. Em criança, só na intubação de emergência ou quando a via aérea precisa ser garantida já.
 alertas: **Hipercalemia grave e parada cardíaca** em queimado, politrauma, desnervação ou lesão de neurônio motor superior depois da fase aguda, e em miopatia (bula). **Hipertermia maligna:** contraindicada em quem tem suscetibilidade (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Sequência rápida
 
-- **{peso:1.5:mg:0} EV**, acima da faixa da bula, para garantir o bloqueio (DAS 2025).
+> [!dose] {peso:1.5:mg:0} EV (DAS 2025)
+
+- A dose fica acima da faixa da bula, para garantir o bloqueio (DAS 2025).
 - Ela ou o rocurônio, se não houver contraindicação (SCCM). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
 
 ### Intubação (bula)
 
-- **Adulto EV: média 0,6 mg/kg** (0,3–1,1 mg/kg); bloqueio em ~1 min (bula).
-- **Sem veia — IM:** até 3–4 mg/kg, **máximo 150 mg** (bula).
+> [!dose] 0,6 mg/kg EV · sem veia: IM até 3–4 mg/kg, máx. 150 mg (bula)
+
+- Adulto EV: faixa de 0,3–1,1 mg/kg; bloqueio em ~1 min (bula).
 - Infusão em cirurgia longa: 2,5–4,3 mg/min, só com estimulador de nervo (bula).
 
 ### Pediatria (só emergência)
 
-- **Lactente e criança pequena: 2 mg/kg EV**; criança maior e adolescente: 1 mg/kg EV (bula).
+> [!dose] Lactente e pequeno: 2 mg/kg EV · maior: 1 mg/kg EV (bula)
+
 - Criança aparentemente saudável pode ter miopatia não diagnosticada (Duchenne): rabdomiólise, hipercalemia e parada — tratar como hipercalemia na hora (bula).
 
 ### Apresentações e preparo
@@ -36,10 +40,6 @@ atualizado: 2026-12-11
 - Bula americana: solução de 20 mg/mL (10 mL = 200 mg), **na geladeira (2–8 °C)**; fora dela, até 14 dias (bula).
 
 ## Ajustes
-
-### Colinesterase plasmática baixa
-
-- Efeito prolongado: variante genética, gestação e puerpério, hepatopatia ou nefropatia grave, câncer, queimadura, desnutrição (bula).
 
 ### Gestação
 
@@ -64,6 +64,7 @@ atualizado: 2026-12-11
 - Sobe a pressão intraocular, a intracraniana (transitória) e a intragástrica (bula).
 - Doses repetidas: bloqueio de fase II e taquifilaxia (bula).
 - Anafilaxia (bula).
+- **Colinesterase plasmática baixa prolonga o efeito:** variante genética, gestação e puerpério, hepatopatia ou nefropatia grave, câncer, queimadura, desnutrição (bula).
 
 ### Interações
 

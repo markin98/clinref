@@ -15,10 +15,12 @@ atualizado: 2026-12-30
 
 ### Hemorragia subaracnoidea aneurismática
 
-- 60 mg VO ou por sonda a cada 4 horas por 21 dias; iniciar assim que possível, em até 96 horas do início da HSA (bula). Conduta: [Hemorragia subaracnoidea](#tema-hemorragia-subaracnoidea).
+> [!dose] 60 mg VO ou por sonda a cada 4 h por 21 dias (bula)
+
+- Iniciar assim que possível, em até 96 horas do início da HSA (bula). Conduta: [Hemorragia subaracnoidea](#tema-hemorragia-subaracnoidea).
 - Cirrose: 30 mg a cada 4 horas, com monitorização de pressão e frequência cardíaca; considerar suspender se necessário (bula).
 
-### Apresentação e administração
+### Apresentações e preparo
 
 - A bula consultada descreve cápsula gelatinosa de 30 mg. Se não puder engolir, extrair o conteúdo e administrar por sonda enteral; usar seringa oral sem conexão para agulha, identificada "não usar EV". Lavar a sonda com 30 mL de SF 0,9% (bula).
 - **Nunca injetar a cápsula ou seu conteúdo por via EV ou outra via parenteral** (bula).
@@ -44,7 +46,7 @@ atualizado: 2026-12-30
 
 ## Sobre
 
-### Apresentação
+### Nomes comerciais
 
 - A fonte consultada é uma bula dos EUA. Não foi possível confirmar apresentação comercial brasileira nesta revisão.
 

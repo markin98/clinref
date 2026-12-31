@@ -9,14 +9,16 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Psicose e esquizofrenia, agitação psicomotora e mania; náusea e vômito, soluço incoercível; pré-anestésico.
 alertas: **Idoso com demência: aumento de mortalidade; não é aprovada para psicose da demência** (bula EUA). **Síndrome neuroléptica maligna e prolongamento do QT com torsades de pointes, com morte súbita descrita** (bula BR; bula EUA).
 status: revisado
-atualizado: 2026-12-21
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Psicose e esquizofrenia (VO)
 
-- **Brasil:** a dose varia de 25 a 1.600 mg/dia; começar com 25–100 mg, 3 a 4 vezes ao dia, até a dose útil em alguns dias; máximo de 2 g/dia; a maioria responde a 0,5–1 g/dia (bula BR).
+> [!dose] 25–100 mg VO 3–4×/dia · máx. 2 g/dia (bula BR)
+
+- **Brasil:** a dose varia de 25 a 1.600 mg/dia; subir até a dose útil em alguns dias; a maioria responde a 0,5–1 g/dia (bula BR).
 - **EUA, ambulatorial:** 10 mg 3 a 4 vezes ao dia ou 25 mg 2 a 3 vezes ao dia; nos casos mais graves, 25 mg 3 vezes ao dia, com aumento de 20–50 mg duas vezes por semana até o paciente ficar calmo e cooperativo (bula EUA).
 - **EUA, internado, menos agudo:** 25 mg 3 vezes ao dia, subindo até uma dose eficaz, em geral 400 mg/dia (bula EUA).
 - **EUA, internado, esquizofrenia ou mania aguda:** o tratamento é iniciado pelo injetável até controlar; depois passa à via oral e sobe até acalmar; 500 mg/dia costuma bastar, podem ser necessários 2.000 mg/dia ou mais, mas há pouco ganho acima de 1.000 mg/dia por períodos longos (bula EUA).
@@ -26,51 +28,54 @@ atualizado: 2026-12-21
 
 ### Agitação e estados agudos (IM)
 
-- **EUA, esquizofrenia ou mania aguda:** 25 mg IM; se necessário, 25–50 mg após 1 h; aumentar aos poucos ao longo de dias, até 400 mg a cada 4–6 h em casos excepcionalmente graves; o paciente costuma ficar calmo e cooperativo em 24–48 h, quando se passa à via oral (bula EUA).
+> [!dose] 25 mg IM; se preciso, 25–50 mg após 1 h (bula EUA)
+
+- **EUA, esquizofrenia ou mania aguda:** depois da repetição, aumentar aos poucos ao longo de dias, até 400 mg a cada 4–6 h em casos excepcionalmente graves; o paciente costuma ficar calmo e cooperativo em 24–48 h, quando se passa à via oral (bula EUA).
 - **EUA, controle rápido de sintomas graves:** 25 mg IM, repetir em 1 h se necessário; as doses seguintes são orais, 25–50 mg 3 vezes ao dia (bula EUA).
 - **Brasil:** em paciente internado, dose inicial de 25–100 mg IM, repetida em 1 a 4 h se necessário; no idoso ou debilitado, 1/2 a 1/3 da dose do adulto; passar à via oral assim que controlar (bula BR, injetável, versão antiga).
 - Aumentar a dose parenteral só se não houve hipotensão (bula EUA).
 - Conduta: [agitação aguda](#tema-agitacao).
 
-### Administração do injetável
-
-- Injetar lentamente, fundo, no quadrante superior externo do glúteo; não usar a via subcutânea (bula EUA).
-- Pela hipotensão possível, reservar a via parenteral a pacientes acamados ou a casos agudos ambulatoriais, e manter o paciente deitado por pelo menos 30 min após a injeção (bula EUA).
-- Se houver irritação, diluir com soro fisiológico ou procaína 2%; não é recomendado misturar com outros fármacos na seringa (bula EUA).
-- **Não injetar sem diluir na veia:** a via EV é só para soluço grave, anestesia e tétano (bula EUA).
-- O contato com a solução pode causar dermatite de contato; evitar derramar nas mãos ou na roupa (bula EUA).
-- O injetável americano contém metabissulfito e sulfito de sódio, que podem causar reação alérgica, inclusive anafilaxia (bula EUA).
-
 ### Náusea e vômito
 
-- **EUA, VO:** 10–25 mg a cada 4–6 h, conforme necessário, aumentando se preciso (bula EUA).
-- **EUA, IM:** 25 mg; se não houver hipotensão, 25–50 mg a cada 3–4 h, se necessário, até cessar o vômito; depois passar à via oral (bula EUA).
+> [!dose] 10–25 mg VO 4/4–6/6 h ou 25 mg IM (bula EUA)
+
+- **EUA, VO:** conforme necessário, aumentando se preciso (bula EUA).
+- **EUA, IM:** depois da primeira dose, se não houver hipotensão, 25–50 mg a cada 3–4 h, se necessário, até cessar o vômito; depois passar à via oral (bula EUA).
 - A bula brasileira indica o uso em náuseas e vômitos, sem dose específica para essa indicação (bula BR).
 
 ### Soluço incoercível
 
-- **EUA, VO:** 25–50 mg 3 a 4 vezes ao dia (bula EUA).
+> [!dose] 25–50 mg VO 3–4×/dia (bula EUA)
+
 - Se persistir por 2–3 dias, via parenteral: 25–50 mg IM; se ainda persistir, infusão EV lenta de 25–50 mg em 500–1.000 mL de soro fisiológico, com o paciente deitado e a pressão arterial acompanhada de perto (bula EUA).
 
 ### Porfiria aguda intermitente
 
-- **EUA:** 25–50 mg VO, 3 a 4 vezes ao dia, em geral suspensa depois de algumas semanas, embora alguns precisem de manutenção (bula EUA).
+> [!dose] 25–50 mg VO 3–4×/dia (bula EUA)
+
+- **EUA:** em geral suspensa depois de algumas semanas, embora alguns precisem de manutenção (bula EUA).
 - IM: 25 mg 3 a 4 vezes ao dia até o paciente poder usar a via oral (bula EUA).
 
 ### Tétano (adjuvante)
 
-- **EUA, IM:** 25–50 mg 3 a 4 vezes ao dia, em geral junto com barbitúricos; começar com dose baixa e subir conforme a resposta (bula EUA).
+> [!dose] 25–50 mg IM 3–4×/dia (bula EUA)
+
+- **EUA, IM:** em geral junto com barbitúricos; começar com dose baixa e subir conforme a resposta (bula EUA).
 - **EUA, EV:** 25–50 mg diluídos a pelo menos 1 mg/mL, a 1 mg/min (bula EUA).
 - A bula brasileira cita a associação aos barbitúricos no tétano, sem dose (bula BR).
 
 ### Pré-anestésico e intraoperatório
 
-- **EUA, pré-operatório:** 25–50 mg VO 2–3 h antes, ou 12,5–25 mg IM 1–2 h antes da cirurgia (bula EUA).
+> [!dose] Pré-op: 25–50 mg VO 2–3 h antes ou 12,5–25 mg IM 1–2 h (bula EUA)
+
 - **EUA, durante a cirurgia:** 12,5 mg IM, repetindo em 30 min se necessário e sem hipotensão; ou EV em frações de 2 mg a cada 2 min, sem passar de 25 mg, diluído a 1 mg/mL (1 mL de 25 mg/mL em 24 mL de soro fisiológico) (bula EUA).
 
 ### Pediatria
 
-- **Brasil, a partir de 2 anos:** dose inicial de 1 mg/kg/dia, dividida em 2–3 tomadas, com aumento gradual; no total, não mais que 40 mg/dia abaixo de 5 anos e 75 mg/dia em crianças maiores (bula BR).
+> [!dose] ≥ 2 anos: 1 mg/kg/dia VO em 2–3 tomadas (bula BR)
+
+- **Brasil, a partir de 2 anos:** com aumento gradual; no total, não mais que 40 mg/dia abaixo de 5 anos e 75 mg/dia em crianças maiores (bula BR).
 - **Brasil:** contraindicada abaixo de 1 ano; não recomendada abaixo de 2 anos; entre 2 e 6 anos, só em situações excepcionais e em ambiente especializado (bula BR).
 - **EUA, 6 meses a 12 anos:** não usar abaixo de 6 meses, salvo se potencialmente salvadora; VO ¼ mg por libra de peso a cada 4–6 h (por exemplo, 10 mg a cada 4–6 h em criança de 40 libras) (bula EUA).
 - **EUA, IM:** ¼ mg por libra a cada 6–8 h, com máximo diário de 40 mg até 5 anos (50 libras) e de 75 mg de 5 a 12 anos (50–100 libras), salvo casos graves (bula EUA).
@@ -93,6 +98,12 @@ atualizado: 2026-12-21
 - Os comprimidos brasileiros contêm sacarose e o corante amarelo crepúsculo (bula BR).
 - **Está na RENAME 2024** (cloridrato de clorpromazina, ATC N05AA01, componente básico); as concentrações e formas não foram lidas com segurança, porque a tabela extraída do PDF vem desalinhada (RENAME). Farmácia Popular: não conferida.
 - Receituário de controle especial (C1), pela lista da Anvisa (RDC 985/2025). A bula brasileira dos comprimidos e das gotas foi lida em cópia de terceiros; não foi conferida a versão vigente no bulário da Anvisa.
+- Injetar lentamente, fundo, no quadrante superior externo do glúteo; não usar a via subcutânea (bula EUA).
+- Pela hipotensão possível, reservar a via parenteral a pacientes acamados ou a casos agudos ambulatoriais, e manter o paciente deitado por pelo menos 30 min após a injeção (bula EUA).
+- Se houver irritação, diluir com soro fisiológico ou procaína 2%; não é recomendado misturar com outros fármacos na seringa (bula EUA).
+- **Não injetar sem diluir na veia:** a via EV é só para soluço grave, anestesia e tétano (bula EUA).
+- O contato com a solução pode causar dermatite de contato; evitar derramar nas mãos ou na roupa (bula EUA).
+- O injetável americano contém metabissulfito e sulfito de sódio, que podem causar reação alérgica, inclusive anafilaxia (bula EUA).
 
 ## Ajustes
 
@@ -118,12 +129,6 @@ atualizado: 2026-12-21
 - Risco maior de parkinsonismo induzido por medicamento após uso prolongado (bula BR).
 - Pelo risco de hiper e hipotermia, cuidado em clima muito quente ou muito frio (bula BR).
 - Fazer avaliação do risco de queda ao iniciar e de forma periódica no uso prolongado (bula EUA).
-
-### CYP2D6 e outros inibidores
-
-- A clorpromazina inibe a CYP2D6: a bula brasileira a descreve como inibidora moderada e a espanhola, como potente (bula BR; CIMA).
-- Com um substrato da CYP2D6, como a amitriptilina, o nível do substrato pode subir; monitorar as reações dose-dependentes (bula BR; CIMA).
-- Inibidores da CYP1A2 (fortes: ciprofloxacino, fluvoxamina; moderados: contraceptivos orais) elevam o nível de clorpromazina (bula BR; CIMA).
 
 ### Gestação
 
@@ -197,6 +202,9 @@ atualizado: 2026-12-21
 
 ### Interações
 
+- A clorpromazina inibe a CYP2D6: a bula brasileira a descreve como inibidora moderada e a espanhola, como potente (bula BR; CIMA).
+- Com um substrato da CYP2D6, como a amitriptilina, o nível do substrato pode subir; monitorar as reações dose-dependentes (bula BR; CIMA).
+- Inibidores da CYP1A2 (fortes: ciprofloxacino, fluvoxamina; moderados: contraceptivos orais) elevam o nível de clorpromazina (bula BR; CIMA).
 - **Levodopa e outros dopaminérgicos:** antagonismo recíproco; contraindicada com levodopa no Brasil. Para sintomas extrapiramidais, usar anticolinérgico, não levodopa (bula BR; CIMA).
 - **Inibidores da MAO:** evitar se usados nos 14 dias anteriores, e durante o tratamento (bula BR).
 - **Depressores do SNC** (álcool, opioides, barbitúricos, sedativos, anestésicos, anti-histamínicos sedativos, hipnóticos, clonidina, metadona): somam sedação e pode ocorrer depressão respiratória (bula BR; CIMA; bula EUA).

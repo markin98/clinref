@@ -8,44 +8,52 @@ receituario: controle especial (C1)
 uso: Depressão (a partir dos 8 anos), TOC (a partir dos 7), bulimia e pânico; com olanzapina, depressão bipolar I e depressão resistente.
 alertas: **IMAO só 5 semanas depois de parar a fluoxetina** (e fluoxetina só 14 dias depois de parar o IMAO): síndrome serotoninérgica (bula). **Pensamento e comportamento suicida em criança, adolescente e adulto de 18–24 anos:** vigiar no início e a cada mudança de dose (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **20 mg pela manhã**; 20 mg basta para a maioria (bula).
-- Sem melhora depois de várias semanas: subir; acima de 20 mg, 1×/dia de manhã ou 2×/dia (manhã e meio-dia); **máximo 80 mg/dia** (bula).
+> [!dose] Adulto: 20 mg pela manhã · máx. 80 mg/dia (bula)
+
+- Adulto: 20 mg basta para a maioria (bula).
+- Sem melhora depois de várias semanas: subir; acima de 20 mg, 1×/dia de manhã ou 2×/dia (manhã e meio-dia) (bula).
 - Criança e adolescente: 10 ou 20 mg/dia; com 10 mg, passar a 20 mg depois de 1 semana; na criança de baixo peso, 10 mg pode ser a dose-alvo (bula).
 - Antes de começar, rastrear bipolaridade, com história familiar de suicídio, bipolaridade e depressão (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
 ### TOC
 
-- Adulto: 20 mg pela manhã; faixa 20–60 mg; **máximo 80 mg/dia** (bula).
+> [!dose] Adulto: 20 mg de manhã · faixa 20–60 · máx. 80 mg/dia (bula)
+
 - O efeito pleno pode levar 5 semanas ou mais (bula).
 - Adolescente e criança de peso maior: 10 mg/dia, 20 mg depois de 2 semanas; faixa 20–60 mg (bula).
 - Criança de baixo peso: 10 mg/dia; faixa 20–30 mg (bula).
 
 ### Bulimia
 
-- **60 mg/dia pela manhã**; pode chegar a essa dose em alguns dias (bula).
+> [!dose] 60 mg/dia pela manhã (bula)
+
+- Pode chegar a essa dose em alguns dias (bula).
 - Nos ensaios, só 60 mg superou o placebo; acima disso não foi estudado (bula).
 
 ### Pânico
 
-- **10 mg/dia na 1ª semana**, depois 20 mg (bula).
+> [!dose] 10 mg/dia na 1ª semana, depois 20 mg (bula)
+
 - Acima de 60 mg/dia não foi estudado (bula).
 
 ### Com olanzapina
 
-- Depressão bipolar I: à noite, começar com [olanzapina](#farmaco-olanzapina) 5 mg + fluoxetina 20 mg; fluoxetina 20–50 mg e olanzapina 5–12,5 mg (bula).
+> [!dose] À noite: olanzapina 5 mg + fluoxetina 20 mg (bula)
+
+- Depressão bipolar I: começar com [olanzapina](#farmaco-olanzapina) e fluoxetina nessa dose; fluoxetina 20–50 mg e olanzapina 5–12,5 mg (bula).
 - Depressão resistente (falha de 2 antidepressivos): mesmo início; fluoxetina 20–50 mg e olanzapina 5–20 mg (bula).
 - Hipotensão fácil, hepatopatia ou metabolismo lento: olanzapina 2,5–5 mg com fluoxetina 20 mg (bula).
 - Fluoxetina sozinha **não** trata depressão bipolar nem resistente (bula).
 
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar a fluoxetina (bula).
 - Pelo menos **5 semanas** entre parar a fluoxetina e começar um IMAO (bula).
@@ -63,23 +71,19 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
+### Renal
+
+- Sem ajuste de rotina; na diálise, 20 mg/dia dá níveis iguais aos de quem tem rim normal (bula).
+
 ### Hepático
 
 - Cirrose: dose menor ou menos frequente (bula).
 - Na cirrose, a meia-vida da fluoxetina vai a 7,6 dias (normal 2–3) e a da norfluoxetina, a 12 dias (normal 7–9) (bula).
 
-### Renal
-
-- Sem ajuste de rotina; na diálise, 20 mg/dia dá níveis iguais aos de quem tem rim normal (bula).
-
 ### Idoso
 
 - Considerar dose menor ou menos frequente (bula).
 - Hiponatremia é mais provável no idoso (bula).
-
-### Diabetes
-
-- Pode dar hipoglicemia durante o uso e hiperglicemia ao parar; ajustar insulina ou hipoglicemiante oral se preciso (bula).
 
 ### Gestação
 
@@ -130,8 +134,9 @@ atualizado: 2026-12-11
 - Diazepam: meia-vida pode aumentar; alprazolam: nível sobe (bula).
 - Varfarina: acompanhar ao começar ou parar a fluoxetina (bula).
 - ECT: raros relatos de convulsão prolongada (bula).
+- **Diabetes:** pode dar hipoglicemia durante o uso e hiperglicemia ao parar; ajustar insulina ou hipoglicemiante oral se preciso (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Convulsão e alteração de consciência, que podem atrasar (bula).
 - QRS e QTc largos, taquiarritmia de QRS largo, torsades e parada, também tardios; hipertensão é o mais comum (bula).

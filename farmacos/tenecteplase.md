@@ -10,12 +10,14 @@ alta_vigilancia: sim
 uso: Trombolítico EV em bolus único — AVC isquêmico em até 3 h e IAM com supra.
 alertas: **Sangramento grave, inclusive intracraniano e fatal** (bula). **A dose do AVC é metade da do IAM:** AVC no máximo 25 mg; IAM no máximo 50 mg — conferir a tabela da indicação (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### AVC isquêmico
+
+> [!dose] 15–25 mg EV em bolus, pelo peso · máx. 25 mg (bula)
 
 | Peso | Dose (5 mg/mL) |
 |---|---|
@@ -30,6 +32,8 @@ atualizado: 2026-12-10
 - Controlar a PA com frequência durante e depois (bula). Conduta: [AVC isquêmico](#tema-ave-isquemico).
 
 ### IAM com supra
+
+> [!dose] 30–50 mg EV em bolus, pelo peso · máx. 50 mg (bula)
 
 | Peso | Dose (5 mg/mL) |
 |---|---|

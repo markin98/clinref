@@ -10,14 +10,16 @@ alta_vigilancia: sim
 uso: Anticoagulante oral ajustado pelo INR — TEV, FA (sobretudo com estenose mitral ou valva), prótese valvar mecânica, pós-IAM de alto risco. Única opção oral com valva mecânica.
 alertas: **Sangramento grave ou fatal**, mais no primeiro mês — INR regular e a cada remédio novo ou suspenso (bula). **Contraindicada na gestação** (embriopatia), salvo valva mecânica de alto risco (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Início e manutenção
 
-- **2 a 5 mg VO 1 vez ao dia** para começar, sem genótipo conhecido; manutenção habitual de 2 a 10 mg/dia, pelo INR (bula).
+> [!dose] 2–5 mg VO 1×/dia · manutenção 2–10 mg/dia (bula)
+
+- A faixa de início vale sem genótipo conhecido; a manutenção é ajustada pelo INR (bula).
 - **Menor no idoso, frágil e asiático** (bula).
 - **Sem dose de ataque:** aumenta o sangramento e não protege mais rápido (bula).
 
@@ -40,7 +42,7 @@ atualizado: 2026-12-10
 - A heparina é a escolha para anticoagular rápido. Começar a varfarina junto ou 3–6 dias depois e **sobrepor por 4–5 dias e até o INR no alvo**; então tirar a heparina (bula).
 - Com heparina, colher o INR ≥ 5 h depois do bolus EV, ≥ 4 h depois de desligar a infusão ou ≥ 24 h depois da dose SC (bula).
 
-### Dose esquecida
+### Dose esquecida e troca
 
 - Tomar no mesmo dia, assim que lembrar; não dobrar no dia seguinte (bula).
 
@@ -59,6 +61,10 @@ atualizado: 2026-12-10
 - **Sem ajuste de dose**; INR mais frequente (bula).
 - Com doença renal ou glomerular, pode haver **lesão renal aguda**, ligada a excesso de anticoagulação e hematúria (bula).
 
+### Peso extremo
+
+- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
+
 ### Hepático
 
 - A hepatopatia potencializa o efeito (menos fatores de coagulação e menos metabolismo): vigiar sangramento mais de perto (bula).
@@ -67,10 +73,6 @@ atualizado: 2026-12-10
 
 - A partir de 60 anos, o INR sobe mais que o esperado: **doses menores** de início e manutenção (bula).
 - **Contraindicada** no idoso com demência sem supervisão (bula).
-
-### Peso extremo
-
-- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
 
 ### Gestação
 

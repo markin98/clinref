@@ -8,29 +8,24 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Insônia por curto prazo (início do sono; a forma de liberação prolongada também a manutenção).
 alertas: **Comportamentos complexos do sono (dormir andando, dirigir dormindo), por vezes fatais: parar na hora e não usar mais** (bula). **Com opioide ou álcool: sedação profunda e depressão respiratória** (bula).
 status: revisado
-atualizado: 2026-12-20
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Insônia (adulto)
 
-- **Brasil, Stilnox 10 mg:** adulto com menos de 65 anos, 1 comprimido (10 mg) por dia, imediatamente antes de deitar (bula BR).
+> [!dose] Stilnox < 65 anos: 10 mg (bula BR) · mulher: inicie 5 mg (bula EUA)
+
 - **Brasil, Stilnox CR:** adulto com menos de 65 anos, 2 comprimidos de 6,25 mg (12,5 mg) por dia (bula BR).
 - **Brasil, Patz SL:** adulto com menos de 65 anos, 1 comprimido sublingual de 5 mg, uma vez ao dia, imediatamente antes de deitar (bula BR).
 - **Dose única por noite; não repetir na mesma noite**, e a dose diária não passa de 10 mg (bula BR; bula EUA).
-- **EUA (Ambien):** início de **5 mg para mulheres** e 5 ou 10 mg para homens, com pelo menos 7–8 h de sono restantes; se 5 mg não bastar, subir a 10 mg. A depuração é menor nas mulheres e a Cmax e a AUC são cerca de 45% maiores na mesma dose (bula EUA).
+- **EUA (Ambien):** homens podem começar com 5 ou 10 mg; só com pelo menos 7–8 h de sono restantes; se 5 mg não bastar, subir a 10 mg. A depuração é menor nas mulheres e a Cmax e a AUC são cerca de 45% maiores na mesma dose (bula EUA).
 - **EUA (Ambien CR):** 6,25 mg para mulheres e 6,25 ou 12,5 mg para homens; máximo de 12,5 mg por noite (bula EUA).
 - A bula brasileira não diferencia a dose inicial pelo sexo (bula BR).
-
-### Duração
-
 - **Brasil:** o uso prolongado não é recomendado e o tratamento não deve passar de **quatro semanas**: insônia ocasional, 2 a 5 dias; transitória, 2 a 3 semanas. Estender só depois de reavaliar o paciente (bula BR).
 - **EUA:** o Ambien reduziu a latência do sono por até 35 dias nos estudos controlados; o uso longo não é recomendado e o tratamento deve ser o mais curto possível (bula EUA).
 - Se a insônia não melhora em 7 a 14 dias (bula BR) ou 7 a 10 dias (bula EUA), procurar doença psiquiátrica ou clínica de base.
-
-### Administração
-
 - Tomar imediatamente antes de deitar ou já na cama; o alimento atrasa o efeito (a refeição reduz a Cmax e prolonga o Tmax) (bula BR; bula EUA).
 - Stilnox CR: engolir inteiro, sem partir, esmagar ou mastigar (bula EUA).
 - Patz SL: colocar sob a língua até dissolver; não engolir nem tomar com água (bula BR; bula EUA, Edluar).
@@ -39,7 +34,7 @@ atualizado: 2026-12-20
 
 - Equivalência com o diazepam e esquema de retirada: ver [desmame de BZD](#tema-desmame-bzd).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** Stilnox, comprimido revestido de 10 mg, caixa com 28; Stilnox CR, comprimido de liberação prolongada de 6,25 mg (caixa com 28) e de 12,5 mg (caixa com 20); Patz SL, comprimido sublingual de 5 mg, caixas de 10 a 90 unidades (bula BR).
 - **EUA:** Ambien 5 e 10 mg; Ambien CR 6,25 e 12,5 mg; Edluar, sublingual 5 e 10 mg (bula EUA).

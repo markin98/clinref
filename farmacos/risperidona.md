@@ -9,15 +9,17 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Esquizofrenia; mania do bipolar I; irritabilidade no autismo (criança e adolescente); no Brasil, também agitação, agressividade e sintomas psicóticos na demência de Alzheimer por até 12 semanas; injetável de ação prolongada para manutenção.
 alertas: **Idoso com demência: mais mortes e mais AVC; não aprovado para psicose da demência nos EUA** (bula EUA). **Síndrome neuroléptica maligna: febre, rigidez, alteração da consciência e instabilidade autonômica; suspender na hora** (bula EUA).
 status: revisado
-atualizado: 2026-12-21
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Esquizofrenia (adulto)
 
+> [!dose] Início 2 mg/dia · usual 4–6 mg/dia (bula)
+
 - **EUA:** começar com **2 mg por dia**, em 1 ou 2 tomadas; subir 1 a 2 mg por dia a cada 24 h ou mais, até **4 a 8 mg por dia**. Eficaz de 4 a 16 mg, mas acima de 6 mg por dia (2 tomadas) não houve ganho de eficácia, e houve mais sintomas extrapiramidais (bula EUA).
-- **Brasil:** começar com **2 mg por dia**, subir para 4 mg no segundo dia e manter; a maioria se beneficia de **4 a 6 mg por dia**. Acima de 10 mg por dia não foi superior e causa mais sintomas extrapiramidais; mais de 16 mg por dia não foi avaliado e não deve ser usado (bula BR).
+- **Brasil:** subir para 4 mg no segundo dia e manter. Acima de 10 mg por dia não foi superior e causa mais sintomas extrapiramidais; mais de 16 mg por dia não foi avaliado e não deve ser usado (bula BR).
 - Titulação mais lenta e dose inicial e de manutenção menores podem servir a alguns pacientes (bula EUA; bula BR).
 - A bula brasileira admite um benzodiazepínico junto se for preciso sedar mais (bula BR).
 - **Manutenção:** 2 a 8 mg por dia retardaram a recaída por 1 a 2 anos em adultos estáveis; quem responde deve manter a dose eficaz depois da fase aguda e ser reavaliado de tempos em tempos (bula EUA).
@@ -26,12 +28,16 @@ atualizado: 2026-12-21
 
 ### Esquizofrenia (adolescente de 13 a 17 anos)
 
-- Começar com **0,5 mg por dia**, em dose única de manhã ou à noite; subir 0,5 ou 1 mg por dia a cada 24 h ou mais, até **3 mg por dia** (bula EUA; bula BR).
+> [!dose] Início 0,5 mg/dia · até 3 mg/dia (bula)
+
+- Dose única de manhã ou à noite; subir 0,5 ou 1 mg por dia a cada 24 h ou mais (bula EUA; bula BR).
 - Eficaz entre 1 e 6 mg por dia, sem ganho acima de 3 mg e com mais efeitos adversos; mais de 6 mg por dia não foi estudado (bula EUA; bula BR).
 - Com sonolência persistente, dividir a dose diária em duas tomadas (bula EUA; bula BR).
 - Menor de 13 anos: segurança e eficácia não estabelecidas (bula EUA; bula BR).
 
 ### Mania do bipolar I (adulto)
+
+> [!dose] Início 2–3 mg/dia · faixa 1–6 mg/dia (bula)
 
 - **EUA:** começar com **2 a 3 mg por dia**; subir 1 mg por dia a cada 24 h ou mais; faixa estudada **1 a 6 mg por dia**; doses acima de 6 mg não foram estudadas. Vale como monoterapia ou junto com lítio ou valproato (bula EUA).
 - **Brasil, em monoterapia:** 2 ou 3 mg por dia em dose única, ajuste de 1 mg por dia a cada 24 h ou mais, faixa de **2 a 6 mg por dia** (bula BR).
@@ -58,14 +64,18 @@ atualizado: 2026-12-21
 
 ### Agitação, agressividade e sintomas psicóticos na demência de Alzheimer
 
-- **Brasil:** indicado por **até 12 semanas** na demência de Alzheimer moderada a grave; começar com **0,25 mg duas vezes ao dia**, subir 0,25 mg duas vezes ao dia a cada 2 dias ou mais; a dose ótima é 0,5 mg duas vezes ao dia para a maioria, e alguns usam até 1 mg duas vezes ao dia. Atingida a dose ótima, pode-se passar a 1 tomada por dia; reavaliar a necessidade de tempos em tempos (bula BR).
+> [!dose] 0,25 mg 2×/dia; alvo 0,5 mg 2×/dia, até 12 semanas (bula BR)
+
+- **Brasil:** indicado por **até 12 semanas** na demência de Alzheimer moderada a grave; subir 0,25 mg duas vezes ao dia a cada 2 dias ou mais; alguns usam até 1 mg duas vezes ao dia. Atingida a dose ótima, pode-se passar a 1 tomada por dia; reavaliar a necessidade de tempos em tempos (bula BR).
 - **EUA:** **não aprovado** para psicose relacionada à demência, por causa do aumento de mortalidade (bula EUA).
 - Transtorno de conduta e agressividade fora do autismo e da demência: não há indicação nem dose nas bulas lidas (bula EUA; bula BR).
 
 ### Injetável de ação prolongada (Risperdal Consta)
 
+> [!dose] 25 mg IM a cada 2 semanas · máx. 50 mg (bula)
+
 - **Indicação:** esquizofrenia (EUA e Brasil) e manutenção do bipolar I, em monoterapia ou adjuvante a lítio ou valproato (bula EUA); na bula BR do Consta, adjuvante em quem tem recaídas frequentes, sem citar lítio ou valproato.
-- **Dose:** **25 mg IM a cada 2 semanas**, no glúteo ou no deltoide (as duas vias são bioequivalentes); alguns pacientes se beneficiam de 37,5 ou 50 mg, e acima de 50 mg não houve ganho nem estudo no bipolar (bula EUA; bula BR).
+- **Dose:** no glúteo ou no deltoide (as duas vias são bioequivalentes); alguns pacientes se beneficiam de 37,5 ou 50 mg, e acima de 50 mg não houve ganho nem estudo no bipolar (bula EUA; bula BR).
 - **Início:** a liberação principal só começa **3 semanas** depois da primeira injeção, é mantida da 4ª à 6ª semana e some por volta da 7ª (bula EUA; bula BR).
 - **Cobertura oral:** dar risperidona oral (ou outro antipsicótico) com a primeira injeção e **por 3 semanas**, e então suspendê-la (bula EUA; bula BR). Quem reinicia depois de uma pausa também precisa da cobertura oral (bula EUA).
 - **Troca de outro antipsicótico:** manter o antipsicótico anterior por 3 semanas depois da primeira injeção (bula EUA).
@@ -112,15 +122,6 @@ atualizado: 2026-12-21
 - A depuração é menor (cerca de 30% a menos), e o idoso tem mais hipotensão ortostática e mais chance de função renal, hepática ou cardíaca reduzida (bula EUA; bula BR).
 - **Consta:** 25 mg IM a cada 2 semanas, com cobertura oral por 3 semanas (bula EUA; bula BR).
 - **Demência:** risco de morte e de AVC, ver Segurança. **Parkinson e demência com corpos de Lewy:** sensibilidade maior, com confusão, rebaixamento, instabilidade postural com quedas e sintomas extrapiramidais, e risco de síndrome neuroléptica maligna (bula EUA; bula BR).
-
-### Inibidores e indutores (CYP2D6, CYP3A4 e glicoproteína-P)
-
-- **Fluoxetina ou paroxetina:** reduzir a dose de risperidona; **no máximo 8 mg por dia em adultos** com elas, titulando devagar ao começar; pode ser preciso subir ao suspendê-las (bula EUA). A fluoxetina de 20 mg por dia elevou a fração ativa em 1,4 vez na AUC, e a paroxetina de 10, 20 e 40 mg por dia, em 1,3, 1,6 e 1,8 vez (bula EUA).
-- A bula brasileira pede só reavaliar a dose ao iniciar ou suspender um inibidor potente da CYP2D6, sem teto; a paroxetina de até 20 mg por dia eleva mais a risperidona que a fração ativa, e doses maiores podem elevar a fração ativa (bula BR).
-- **Carbamazepina e outros indutores** (fenitoína, rifampicina, fenobarbital): subir a dose, **até o dobro** da habitual; reduzir ao suspendê-los. A carbamazepina reduziu a fração ativa a cerca de metade (bula EUA).
-- **Inibidores potentes da CYP3A4 ou da glicoproteína-P** (itraconazol, ritonavir): aumentam a fração ativa (o itraconazol de 200 mg por dia, em cerca de 70%); reavaliar a dose ao iniciar ou suspender (bula BR).
-- **Metabolizador lento da CYP2D6** (cerca de 6 a 8% dos brancos): a fração ativa somada fica parecida com a dos metabolizadores rápidos (bula EUA).
-- **Consta:** com fluoxetina ou paroxetina, a risperidona sobe 2,5 a 2,8 vezes e 3 a 9 vezes; reavaliar a dose, e em quem já as usa, considerar 12,5 mg de início (bula EUA).
 
 ### Gestação
 
@@ -185,6 +186,12 @@ atualizado: 2026-12-21
 
 ### Interações
 
+- **Fluoxetina ou paroxetina:** reduzir a dose de risperidona; **no máximo 8 mg por dia em adultos** com elas, titulando devagar ao começar; pode ser preciso subir ao suspendê-las (bula EUA). A fluoxetina de 20 mg por dia elevou a fração ativa em 1,4 vez na AUC, e a paroxetina de 10, 20 e 40 mg por dia, em 1,3, 1,6 e 1,8 vez (bula EUA).
+- A bula brasileira pede só reavaliar a dose ao iniciar ou suspender um inibidor potente da CYP2D6, sem teto; a paroxetina de até 20 mg por dia eleva mais a risperidona que a fração ativa, e doses maiores podem elevar a fração ativa (bula BR).
+- **Carbamazepina e outros indutores** (fenitoína, rifampicina, fenobarbital): subir a dose, **até o dobro** da habitual; reduzir ao suspendê-los. A carbamazepina reduziu a fração ativa a cerca de metade (bula EUA).
+- **Inibidores potentes da CYP3A4 ou da glicoproteína-P** (itraconazol, ritonavir): aumentam a fração ativa (o itraconazol de 200 mg por dia, em cerca de 70%); reavaliar a dose ao iniciar ou suspender (bula BR).
+- **Metabolizador lento da CYP2D6** (cerca de 6 a 8% dos brancos): a fração ativa somada fica parecida com a dos metabolizadores rápidos (bula EUA).
+- **Consta:** com fluoxetina ou paroxetina, a risperidona sobe 2,5 a 2,8 vezes e 3 a 9 vezes; reavaliar a dose, e em quem já as usa, considerar 12,5 mg de início (bula EUA).
 - **Álcool e outros depressores do SNC:** somam o efeito central; cautela (bula EUA; bula BR).
 - **Anti-hipertensivos e fármacos hipotensores:** hipotensão relevante já relatada (bula EUA; bula BR).
 - **Levodopa e agonistas dopaminérgicos:** a risperidona pode antagonizá-los (bula EUA; bula BR).
@@ -192,7 +199,7 @@ atualizado: 2026-12-21
 - **Clozapina** de uso crônico pode reduzir a depuração da risperidona (bula EUA).
 - **Fármacos que prolongam o QT:** cuidado (bula BR).
 - **Furosemida em idoso com demência:** mais mortes; ver Alertas graves (bula EUA; bula BR).
-- **Interações farmacocinéticas** (CYP2D6, CYP3A4, glicoproteína-P): ver Ajustes.
+- **Interações farmacocinéticas** (CYP2D6, CYP3A4, glicoproteína-P): detalhes acima, nesta seção.
 - **Sem ajuste:** ranitidina, cimetidina, eritromicina e amitriptilina não exigem ajuste; a risperidona não alterou o lítio, o valproato (a Cmax subiu 20%), a digoxina, a donepezila nem a galantamina (bula EUA).
 - **Sertralina e fluvoxamina:** até 100 mg por dia, sem mudança clínica relevante na fração ativa; acima de 100 mg por dia podem elevá-la (bula BR).
 - **Alimento:** não afeta a absorção (bula EUA; bula BR).

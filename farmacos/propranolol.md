@@ -7,7 +7,7 @@ marcas: Genérico (cloridrato de propranolol); Inderal LA (EUA)
 uso: Hipertensão, angina, arritmias, profilaxia da enxaqueca, tremor essencial, cardiomiopatia hipertrófica, tireotoxicose e feocromocitoma (adjuvante); a bula brasileira inclui ansiedade e taquicardia por ansiedade.
 alertas: **Não suspender de repente: piora da angina e infarto após a retirada brusca; reduzir ao longo de semanas** (bula). **Contraindicado na asma, no bloqueio AV de 2º ou 3º grau, na bradicardia e no choque cardiogênico** (bula).
 status: revisado
-atualizado: 2026-12-20
+atualizado: 2026-12-30
 ---
 
 ## Dose
@@ -16,63 +16,79 @@ atualizado: 2026-12-20
 
 ### Hipertensão
 
-- **Brasil:** início de 80 mg, 2 vezes ao dia, com aumento semanal conforme a resposta; faixa usual de 160–320 mg/dia e máximo de **640 mg/dia** (bula BR).
+> [!dose] 80 mg 2x/dia · usual 160–320, máx. 640 mg/dia (bula BR)
+
+- **Brasil:** aumento semanal conforme a resposta (bula BR).
 - **EUA:** início de 40 mg, 2 vezes ao dia, subindo aos poucos; manutenção usual de 120–240 mg/dia, podendo chegar a 640 mg/dia (bula EUA).
 - Alguns pacientes sentem a pressão subir ao fim do intervalo de 12 h; se for o caso, aumentar a dose ou dividir em 3 tomadas (bula EUA).
 - Pode ser usado sozinho ou com diurético (bula EUA). Não serve para emergência hipertensiva (bula EUA).
 
 ### Angina
 
-- **Brasil:** início de 40 mg, 2 ou 3 vezes ao dia, com aumento semanal de igual valor; resposta usual com 120–240 mg/dia e **máximo de 480 mg/dia** (bula BR).
+> [!dose] 40 mg 2–3x/dia · usual 120–240, máx. 480 mg/dia (bula BR)
+
+- **Brasil:** aumento semanal de igual valor (bula BR).
 - **EUA:** 80–320 mg/dia em 2 a 4 tomadas (bula EUA).
 - Para suspender, reduzir a dose ao longo de várias semanas (bula EUA).
 
 ### Arritmias e fibrilação atrial
 
-- **Brasil:** 10–40 mg, 3 ou 4 vezes ao dia; máximo de **240 mg/dia** na arritmia (bula BR).
+> [!dose] 10–40 mg 3–4x/dia · máx. 240 mg/dia (bula BR)
+
 - **EUA, fibrilação atrial com resposta ventricular rápida:** 10–30 mg, 3 ou 4 vezes ao dia, antes das refeições e ao deitar (bula EUA).
 
 ### Pós-infarto
 
-- **EUA:** reduz a mortalidade cardiovascular em quem sobreviveu à fase aguda e está estável; 180–240 mg/dia em doses divididas. No estudo BHAT, 40 mg 3 vezes ao dia, com ajuste após 1 mês para 60–80 mg 3 vezes ao dia. Não há dado de eficácia acima de 240 mg/dia para essa finalidade (bula EUA).
+> [!dose] 180–240 mg/dia em doses divididas (bula EUA)
+
+- **EUA:** reduz a mortalidade cardiovascular em quem sobreviveu à fase aguda e está estável. No estudo BHAT, 40 mg 3 vezes ao dia, com ajuste após 1 mês para 60–80 mg 3 vezes ao dia. Não há dado de eficácia acima de 240 mg/dia para essa finalidade (bula EUA).
 - A bula brasileira que li não traz essa indicação.
 
 ### Enxaqueca (profilaxia)
 
-- **Brasil:** início de 40 mg, 2 ou 3 vezes ao dia, com aumento semanal; resposta usual com 80–160 mg/dia e **máximo de 240 mg/dia** (bula BR).
+> [!dose] 40 mg 2–3x/dia · usual 80–160, máx. 240 mg/dia (bula BR)
+
+- **Brasil:** aumento semanal (bula BR).
 - **EUA:** início de 80 mg/dia em doses divididas; faixa usual de 160–240 mg/dia. Sem resposta satisfatória 4–6 semanas após a dose máxima, suspender, de preferência retirando em semanas (bula EUA).
 - Não trata a crise já iniciada (bula EUA).
 - Conduta: [cefaleia](#tema-cefaleia).
 
 ### Tremor essencial
 
-- **Brasil:** início de 40 mg, 2 ou 3 vezes ao dia; resposta usual com 80–160 mg/dia; a dose mínima eficaz pode ser 40 mg/dia; **máximo de 160 mg/dia** (bula BR).
+> [!dose] 40 mg 2–3x/dia · usual 80–160, máx. 160 mg/dia (bula BR)
+
+- **Brasil:** a dose mínima eficaz pode ser 40 mg/dia (bula BR).
 - **EUA:** início de 40 mg, 2 vezes ao dia; o ótimo costuma ser 120 mg/dia, e às vezes são precisos 240–320 mg/dia (bula EUA).
 - Reduz a amplitude do tremor, mas não a frequência; não é indicado no tremor do parkinsonismo (bula EUA).
 
 ### Ansiedade e taquicardia por ansiedade
 
-- **Brasil, ansiedade:** início de 40 mg, 2 ou 3 vezes ao dia, com aumento semanal; resposta usual com 80–160 mg/dia e **máximo de 160 mg/dia** (bula BR).
+> [!dose] Ansiedade: 40 mg 2–3x/dia · máx. 160 mg/dia (bula BR)
+
+- **Brasil, ansiedade:** aumento semanal; resposta usual com 80–160 mg/dia (bula BR).
 - **Brasil, taquicardia por ansiedade:** 10–40 mg, 3 ou 4 vezes ao dia; **máximo de 160 mg/dia** (bula BR).
 - A bula americana não traz indicação de ansiedade.
 - Uso em tremor por lítio e em acatisia: não há dose nas bulas lidas; não consta nesta ficha.
 
 ### Cardiomiopatia hipertrófica, tireotoxicose e feocromocitoma
 
-- **Brasil, cardiomiopatia hipertrófica obstrutiva e tireotoxicose:** 10–40 mg, 3 ou 4 vezes ao dia; máximo de 160 mg/dia em cada uma (bula BR).
+> [!dose] CMH e tireotoxicose: 10–40 mg 3–4x/dia, máx. 160 mg/dia (bula BR)
+
 - **EUA, estenose subaórtica hipertrófica:** 20–40 mg, 3 ou 4 vezes ao dia, antes das refeições e ao deitar (bula EUA).
 - **Feocromocitoma, só com bloqueio alfa efetivo:** 60 mg/dia por 3 dias antes da cirurgia; 30 mg/dia nos casos malignos inoperáveis, em doses divididas (bula BR; bula EUA).
 
 ### Pediatria
 
-- **Brasil:** dose individualizada. Arritmias, feocromocitoma e tireotoxicose: 0,25–0,50 mg/kg, 3 ou 4 vezes ao dia. Enxaqueca: abaixo de 12 anos, 20 mg 2 ou 3 vezes ao dia; a partir de 12 anos, a dose do adulto (bula BR).
+> [!dose] Arritmias: 0,25–0,50 mg/kg 3–4x/dia (bula BR)
+
+- **Brasil:** dose individualizada. A dose por peso vale também para feocromocitoma e tireotoxicose. Enxaqueca: abaixo de 12 anos, 20 mg 2 ou 3 vezes ao dia; a partir de 12 anos, a dose do adulto (bula BR).
 - **EUA:** segurança e eficácia em pediatria não foram estabelecidas; houve broncoespasmo e insuficiência cardíaca em crianças (bula EUA).
 
 ### Dose esquecida
 
 - Tomar assim que possível; não tomar duas doses juntas (bula BR).
 
-### Troca (comprimido e cápsula de liberação prolongada)
+### Troca
 
 - **EUA, Inderal LA:** uma vez ao dia. **Não é troca mg a mg** pelo comprimido: tem outra cinética e dá níveis menores; pode ser preciso retitrar, sobretudo para manter o efeito ao fim das 24 h (bula EUA).
 - Inderal LA, hipertensão: início de 80 mg/dia, subindo a 120 mg ou mais; manutenção usual de 120–160 mg/dia (bula EUA).

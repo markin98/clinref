@@ -239,7 +239,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | tse-snm-2015 | Tse L, Barr AM, Scarapicchia V, Vila-Rodriguez F — Neuroleptic malignant syndrome: a review from a clinically oriented perspective, Curr Neuropharmacol 2015 (doses de dantrolene e bromocriptina) | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4812801/ |
 | scotton-serotonina-2019 | Scotton WJ, Hill LJ, Williams AC, Barnes NM — Serotonin syndrome: pathophysiology, clinical features, management, and potential future directions, Int J Tryptophan Res 2019 | 2019 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608/ |
 | zhao-serotonina-2026 | Zhao H, Liu K, Zheng Y et al. — Serotonin syndrome associated with concomitant tramadol and linezolid therapy: case report and literature review, Front Pharmacol 2026 (tabela dos critérios de Hunter) | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13260176/ |
-| utah-cypro-serotonina | Utah Poison Control Center — Cyproheptadine: doubts about its role in serotonin syndrome (doses e limites da evidência) | 2024 | vigente | https://poisoncontrol.utah.edu/news/2024/08/cyprohepta-doubts-determining-role-cyproheptadine-serotonin-syndrome |
+| utah-cypro-serotonina | Utah Poison Control Center — Cyproheptadine: doubts about its role in serotonin syndrome (doses e limites da evidência) | 2024 | vigente | https://poisoncontrol.utah.edu/news/2024/08/cyprohepta-doubts-determining-role-of-cyproheptadine-serotonin-syndrome |
 | ciusss-bromocriptina-nms | CIUSSS de la Capitale-Nationale — Bromocriptine antidote monograph (síndrome neuroléptica maligna: doses, cautelas e administração por sonda) | consultada em 2026-12 | vigente | https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/bromocriptine |
 | fda-bromocriptina | DailyMed — Bromocriptine mesylate tablets and capsules: prescribing information | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17f3a343-1782-4799-95ba-31dfe93be2cf |
 | fda-ciproeptadina | DailyMed — Cyproheptadine hydrochloride tablets: prescribing information | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2851bd5c-fcc8-4a7a-9be3-950ea799dee1 |
@@ -863,3 +863,220 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | pdsp-ki | PDSP Ki Database | valores variam por ensaio — usar como ordem de grandeza, nunca número exato |
 | uptodate | UpToDate | consulta pontual, não versionada — citar data de acesso na ficha quando crítico |
 | bula-fda | FDA Label | por fármaco — link específico na ficha quando necessário |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| aemps-mebendazol | AEMPS — Ficha técnica Lomper 100 mg | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/51200/FT_51200.html |
+| aemps-miconazol-creme | AEMPS — Ficha técnica Daktarin 20 mg/g crema | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/50271/FT_50271.html |
+| aemps-miconazol-gel | AEMPS — Ficha técnica Daktarin 20 mg/g gel oral | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/55962/FT_55962.html |
+| aemps-nistatina | AEMPS — Ficha técnica Mycostatin 100.000 UI/ml suspensión oral | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/28262/FT_28262.html |
+| ansm-profenid-iv | ANSM (França) — Profenid 100 mg pó para solução injetável IV: RCP (autorização arquivada em 31/03/2026) | 2025 | vigente | https://base-donnees-publique.medicaments.gouv.fr/medicament/62960085/extrait |
+| anvisa-atensina | Mawdsleys — Atensina (cloridrato de clonidina) 0,100 e 0,150 mg: bula do profissional (Brasil; aprovada pela Anvisa em 21/11/2022) | 2022 | vigente | https://www.mawdsleys.com.br/atensina-profissional-de-saude |
+| anvisa-cmed | Anvisa/CMED — lista de preços de medicamentos (dados abertos): nomes comerciais e apresentações | consultada em 2026-12 | vigente | https://dados.anvisa.gov.br/dados/TA_PRECOS_MEDICAMENTOS.csv |
+| anvisa-mytedom | Cristália — Mytedom (cloridrato de metadona) 5 e 10 mg: bula do profissional (Brasil; aprovada pela Anvisa em 06/10/2026) | 2026 | vigente | https://www.cristalia.com.br/produto/126/bula-profissional |
+| anvisa-neurontin | Upjohn — Neurontin (gabapentina) cápsulas e comprimidos: bula do profissional (Brasil; aprovada pela Anvisa em 20/09/2021; versão vigente não conferida) | 2021 | vigente | https://www.viatris.com/-/media/project/common/viatris/pdf/brazil/leaflets_legacy_myl_brazil/neurontin_bula_profissional.pdf |
+| anvisa-restiva | Mundipharma Brasil — Restiva (buprenorfina transdérmica): bula do profissional (aprovada pela Anvisa em 10/06/2025) | 2025 | vigente | https://br.mundipharma.com/sites/mundi-pharma-brazil/files/2025-07/02_Restiva_Bula_Profissional%20(1).pdf |
+| anvisa-revia | Cristália — Revia (cloridrato de naltrexona) 50 mg: bula do profissional (Brasil; aprovada pela Anvisa em 09/02/2026) | 2026 | vigente | https://www.cristalia.com.br/produto/150/bula-profissional |
+| asam-alcool-abstinencia-2020 | ASAM — Clinical Practice Guideline on Alcohol Withdrawal Management | 2020 | vigente | https://sitefinitystorage.blob.core.windows.net/sitefinity-production-blobs/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf |
+| br-cerazette | Bula do profissional (Brasil) — Cerazette (desogestrel), Organon | 2026 | vigente | https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/cerazette_bula_profissional.pdf |
+| br-depo-provera | Bula do profissional (Brasil) — Depo-Provera 150 mg, Pfizer | 2026 | vigente | https://www.pfizer.com.br/files/Depo_Provera_150mg_Profissional_de_Saude.pdf |
+| br-junno | Bula do paciente (Brasil) — Junno (progesterona), Farmoquímica | 2025 | vigente | https://www.fqmgrupo.com.br/fqmfarma/userfiles/products/17894926826aa97dca29bf2.pdf |
+| br-microvlar | Bula do profissional (Brasil) — Microvlar (levonorgestrel + etinilestradiol), União Química | 2022 | vigente | https://www.uniaoquimica.com.br/wp-content/uploads/2022/04/02_Microvlar_Bula_Profissional-1.pdf |
+| br-nactali | Bula do profissional (Brasil) — Nactali (desogestrel), Libbs | — | vigente | https://www.libbs.com.br/wp-content/uploads/2015/12/Bula-Profissional_Nactali.pdf |
+| br-norestin | Bula do paciente (Brasil) — Norestin (noretisterona 0,35 mg), Biolab | 2016 | vigente | https://cdn.biolabfarma.com.br/imagens/7896241274903-Bula.Pdf |
+| br-oxiton | Bula do profissional (Brasil) — Oxiton (ocitocina 5 UI/mL), União Química | — | vigente | https://www.uniaoquimica.com.br/wp-content/uploads/2020/01/bula_prof.pdf |
+| br-pozato | Bula do profissional (Brasil) — Pozato Uni (levonorgestrel 1,5 mg), Libbs | 2024 | vigente | https://www.libbs.com.br/wp-content/uploads/2015/12/Pozato-Uni_bula-do-profissional_v.09-24.pdf |
+| br-primolut-nor | Bula do profissional (Brasil) — Primolut-Nor (acetato de noretisterona 10 mg), União Química | — | vigente | https://www.uniaoquimica.com.br/wp-content/uploads/2022/04/PRIMOLUT-Bula-Profissional.pdf |
+| br-propilracil | Bula do paciente (Brasil) — Propilracil (propiltiouracila), Biolab | 2025 | vigente | https://cdn.biolabfarma.com.br/imagens/7896241279908-Bula.Pdf |
+| br-prostokos | Bula do profissional (Brasil) — Prostokos (misoprostol vaginal), Infan/Hebron | 2015 | vigente | https://www.hebron.com.br/uploads/produto/bulas/prostokos.pdf |
+| br-tapazol | Bula do paciente (Brasil) — Tapazol (tiamazol), Biolab | — | vigente | https://cdn.biolabfarma.com.br/imagens/7896112407102-Bula.Pdf |
+| cima-albendazol | AEMPS CIMA — Eskazole 400 mg, ficha técnica (reg. 60407) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/60407/FT_60407.html |
+| cima-amicacina | AEMPS CIMA — Amikacina Normon 500 mg/2 ml, ficha técnica (reg. 57012) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/57012/FT_57012.html |
+| cima-angusta | AEMPS/CIMA — Ficha técnica Angusta 25 mcg oral | — | vigente | https://cima.aemps.es/cima/dochtml/ft/85394/FT_85394.html |
+| cima-baclofeno | AEMPS CIMA — Lioresal 10 e 25 mg comprimidos, ficha técnica (52180) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/52180/FT_52180.html |
+| cima-bisoprolol | Bisoprolol Cinfa 10 mg — ficha técnica (CIMA/AEMPS) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/78905/FT_78905.html |
+| cima-cerazet | AEMPS/CIMA — Ficha técnica Cerazet 75 mcg (desogestrel) | — | vigente | https://cima.aemps.es/cima/dochtml/ft/62285/FT_62285.html |
+| cima-cetoprofeno | AEMPS (Espanha) — Fastum 50 mg cápsulas (cetoprofeno): ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/54445/FT_54445.html |
+| cima-cetorolaco | AEMPS (Espanha) — Toradol 30 mg/mL solução injetável: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/58976/FT_58976.html |
+| cima-cetorolaco-vo | AEMPS (Espanha) — Cetorolaco trometamol 10 mg comprimidos: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/70105/FT_70105.html |
+| cima-claritromicina | AEMPS CIMA — ficha técnica Claritromicina Altan 500 mg para perfusão | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/71852/FT_71852.html |
+| cima-codeina | AEMPS (Espanha) — Codeisan 28,7 mg comprimidos (codeína): ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/1778/FT_1778.html |
+| cima-depo-progevera | AEMPS/CIMA — Ficha técnica Depo-Progevera 150 mg/mL | — | vigente | https://cima.aemps.es/cima/dochtml/ft/46983/FT_46983.html |
+| cima-diclofenaco | AEMPS (Espanha) — Voltaren 50 mg comprimidos gastrorresistentes: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/55005/FT_55005.html |
+| cima-diclofenaco-injetavel | AEMPS (Espanha) — Voltaren 75 mg solução injetável: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/55010/FT_55010.html |
+| cima-escopolamina | AEMPS (Espanha) — Buscapina 10 mg comprimidos: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/18221/FT_18221.html |
+| cima-escopolamina-injetavel | AEMPS (Espanha) — Buscopresc 20 mg solução injetável (butilbrometo de escopolamina): ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/18220/FT_18220.html |
+| cima-famotidina | AEMPS/CIMA — Famotidina Cinfa 20 mg comprimidos: ficha técnica (63319) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/63319/FT_63319.html |
+| cima-fenofibrato | AEMPS/CIMA — ficha técnica Secalip 200 mg (fenofibrato) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/60176/FT_60176.html |
+| cima-fosfomicina | AEMPS CIMA — Monurol 3 g, ficha técnica (reg. 76799) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/76799/FT_76799.html |
+| cima-gentamicina | AEMPS CIMA — ficha técnica Gentamicina Braun 3 mg/mL perfusão | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/63854/FT_63854.html |
+| cima-gliclazida | Diamicron 30 mg liberação modificada — ficha técnica (AEMPS/CIMA) | 2020 | vigente | https://cima.aemps.es/cima/dochtml/ft/63644/FT_63644.html |
+| cima-ibuprofeno | AEMPS (Espanha) — Ibuprofeno Normon 600 mg comprimidos: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/65251/FT_65251.html |
+| cima-ibuprofeno-ped | AEMPS (Espanha) — Ibuprofeno Cinfa 40 mg/mL suspensão oral: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/77857/FT_77857.html |
+| cima-indapamida | AEMPS/CIMA — ficha técnica Tertensif retard 1,5 mg (indapamida) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/61252/FT_61252.html |
+| cima-ivermectina | AEMPS CIMA — Ivergalen 3 mg comprimidos, ficha técnica (reg. 85728) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/85728/FT_85728.html |
+| cima-loette | AEMPS/CIMA — Ficha técnica Loette (etinilestradiol 0,02 mg + levonorgestrel 0,1 mg) | — | vigente | https://cima.aemps.es/cima/dochtml/ft/65067/FT_65067.html |
+| cima-memantina | AEMPS/CIMA — Ebixa (memantina) 10 mg comprimidos: ficha técnica | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/02219009/FT_02219009.html |
+| cima-mesalazina | AEMPS/CIMA — Claversal 500 mg comprimidos gastrorresistentes: ficha técnica (58101) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/58101/FT_58101.html |
+| cima-mesalazina-granulado | AEMPS/CIMA — Salofalk granulado de liberação prolongada: ficha técnica (65771) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/65771/FT_65771.html |
+| cima-metamizol | CIMA/AEMPS — Fichas técnicas de metamizol Normon injetável 0,4 g/mL (nº 63430, metamizol magnésico) e gotas 500 mg/mL (nº 83494) | 2024 | vigente | https://cima.aemps.es/cima/dochtml/ft/63430/FT_63430.html |
+| cima-metoclopramida | CIMA/AEMPS — Ficha técnica Primperan 10 mg/2 mL injetável (nº 40256) | 2025 | vigente | https://cima.aemps.es/cima/dochtml/ft/40256/FT_40256.html |
+| cima-misofar200 | AEMPS/CIMA — Ficha técnica Misofar 200 mcg vaginal | — | vigente | https://cima.aemps.es/cima/dochtml/ft/69683/FT_69683.html |
+| cima-misofar25 | AEMPS/CIMA — Ficha técnica Misofar 25 mcg vaginal | — | vigente | https://cima.aemps.es/cima/dochtml/ft/69682/FT_69682.html |
+| cima-naproxeno | AEMPS (Espanha) — Naproxeno sódico Cinfa 550 mg comprimidos: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/65730/FT_65730.html |
+| cima-naproxeno-500 | AEMPS (Espanha) — Naprosyn 500 mg comprimidos: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/56267/FT_56267.html |
+| cima-nitrofurantoina | AEMPS CIMA — Furantoína 50 mg comprimidos, ficha técnica (reg. 22974) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html |
+| cima-ondansetrona | CIMA/AEMPS — Ficha técnica Zofran injetável (nº 59071) | 2024 | vigente | https://cima.aemps.es/cima/dochtml/ft/59071/FT_59071.html |
+| cima-paracetamol-iv | AEMPS (Espanha) — Paracetamol B. Braun 10 mg/mL solução para perfusão: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/75594/FT_75594.html |
+| cima-paracetamol-ped | AEMPS (Espanha) — Paracetamol Normon 100 mg/mL solução oral: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/89145/FT_89145.html |
+| cima-postinor | AEMPS/CIMA — Ficha técnica Postinor 1,5 mg | — | vigente | https://cima.aemps.es/cima/dochtml/ft/67515/FT_67515.html |
+| cima-primolut-nor | AEMPS/CIMA — Ficha técnica Primolut-Nor 5 mg (acetato de noretisterona) | — | vigente | https://cima.aemps.es/cima/dochtml/ft/39927/FT_39927.html |
+| cima-progeffik | AEMPS/CIMA — Ficha técnica Progeffik 100 mg | — | vigente | https://cima.aemps.es/cima/dochtml/ft/60879/FT_60879.html |
+| cima-progevera | AEMPS/CIMA — Ficha técnica Progevera 10 mg | — | vigente | https://cima.aemps.es/cima/dochtml/ft/59139/FT_59139.html |
+| cima-semaglutida-oral | Rybelsus — ficha técnica de 3/7/14 mg e de 1,5/4/9 mg (AEMPS/CIMA) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/1201430002/FT_1201430002.html |
+| cima-syntocinon | AEMPS/CIMA — Ficha técnica Syntocinon 10 UI/mL | — | vigente | https://cima.aemps.es/cima/dochtml/ft/39393/FT_39393.html |
+| cima-tirodril | AEMPS/CIMA — Ficha técnica Tirodril (tiamazol) | — | vigente | https://cima.aemps.es/cima/dochtml/ft/84928/FT_84928.html |
+| cima-tramadol | AEMPS (Espanha) — Adolonta 50 mg cápsulas (tramadol): ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/59088/FT_59088.html |
+| cima-tramadol-injetavel | AEMPS (Espanha) — Adolonta 100 mg/2 mL solução injetável (tramadol): ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/59086/FT_59086.html |
+| cima-utrogestan | AEMPS/CIMA — Ficha técnica Utrogestan 200 mg vaginal | — | vigente | https://cima.aemps.es/cima/dochtml/ft/88298/FT_88298.html |
+| ciusss-ciproeptadina | CIUSSS de la Capitale-Nationale — Cyproheptadine: monografia de antídoto | consultada em 2026-12 | vigente | https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/cyproheptadine |
+| ciusss-flumazenil | CIUSSS de la Capitale-Nationale — Flumazenil: monografia de antídoto | consultada em 2026-12 | vigente | https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/flumazenil |
+| ciusss-naloxona | CIUSSS de la Capitale-Nationale — Naloxone, uso hospitalar: monografia de antídoto (dose, infusão, observação) | consultada em 2026-12 | vigente | https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/naloxone-hospital-administration |
+| cmed-pmc-2026 | Anvisa/CMED — Lista de preços máximos ao consumidor (nomes comerciais e apresentações no Brasil), publicada em 24/12/2026 | 2026 | vigente | https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos |
+| cristalia-cetoprofeno-po | Cristália — cetoprofeno 100 mg pó para solução injetável (EV): bula profissional | Anvisa 29/06/2026 | vigente | https://cristalia.com.br/produto/62/bula-profissional |
+| cristalia-cetoprofeno-sol | Cristália — cetoprofeno 50 mg/mL solução injetável (IM): bula profissional | Anvisa 23/10/2025 | vigente | https://www.cristalia.com.br/produto/61/bula-profissional |
+| ema-nimesulida-2012 | EMA — Nimesulide, procedimento do artigo 107: Anexo III (alterações de bula das formulações sistêmicas) | 2012 | vigente | https://www.ema.europa.eu/en/documents/referral/nimesulide-article-107-procedures-annex-iii_en.pdf |
+| ese-es-gc-2024 | Beuschlein F et al. — European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency, J Clin Endocrinol Metab 2024 | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/ |
+| fda-aciclovir-oral-renal | FDA — bula Acyclovir oral (American Health Packaging; tabela de ajuste renal) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05f42300-2a06-45f1-a9b9-6e5c84ae58ec |
+| fda-albendazol | DailyMed/openFDA — Albendazole tablets, bula (set 06b5eefc-0b95-4862-b9b6-770063f2adf0) | 2019 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06b5eefc-0b95-4862-b9b6-770063f2adf0 |
+| fda-alendronato | Fosamax (alendronate) — prescribing information (Organon, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56 |
+| fda-amicacina | DailyMed/openFDA — Amikacin Sulfate Injection, bula (set 0b56f6df-a05d-4520-8bf0-d7cefe20f6ad) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b56f6df-a05d-4520-8bf0-d7cefe20f6ad |
+| fda-ampicilina | FDA — bula Ampicillin for injection (Henry Schein; doses por peso na criança) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06ca924c-5f3a-4924-90f4-5ba623daaa0e |
+| fda-ampicilina-sulbactam | Bula FDA — Ampicillin and Sulbactam for Injection (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=006f9a3f-b4e3-4aa5-ac65-6cc3d3e2582d |
+| fda-anlodipino | Amlodipine — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b4cc6d7e-923b-e81c-e053-2995a90a0731 |
+| fda-atenolol | Atenolol — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95761173-1c95-46b2-a08f-fbc3e70daba8 |
+| fda-atorvastatina | Atorvastatin — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=632834e7-fe29-7a26-e063-6294a90a0484 |
+| fda-augmentin-es | FDA — bula Augmentin ES-600 (suspensão pediátrica) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=59979859-8c9b-4173-a5e3-2e6312fd9d79 |
+| fda-azitromicina | FDA — bula Zithromax (azitromicina), oral e EV, Pfizer (openFDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db52b91e-79f7-4cc1-9564-f2eee8e31c45 |
+| fda-baclofeno | Baclofen tablets (Advagen) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04dac0f6-cc6c-4959-9bca-a6e4a99690f3 |
+| fda-bisoprolol | Bisoprolol — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=200ab93b-6ad3-46cb-8f57-db056a14de16 |
+| fda-buprenorfina | Buprenorphine sublingual tablets (Actavis) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03819118-86f6-4329-adaf-4599e7b71f46 |
+| fda-buspirona | Buspirone hydrochloride tablets — prescribing information (Preferred Pharmaceuticals/Unichem, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=068ee1a0-a77a-4803-bad9-18117d7fb358 |
+| fda-carvedilol | Carvedilol — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81bc612d-5674-45b9-a1f5-2cb4fa625747 |
+| fda-cefadroxila | Bula FDA — Cefadroxil capsules (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02566385-46f3-255a-e063-6294a90a1d1c |
+| fda-cefalexina | FDA — bula de cefalexina cápsulas (openFDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0384c418-b4d4-4c06-9ed9-13e864b1980b |
+| fda-cefazolina | FDA — bula Cefazolin for Injection and Dextrose, B. Braun (openFDA/DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f8f038-c204-4dab-80d7-6f7ac41ddbec |
+| fda-cefepima-fresenius | FDA — bula Cefepime for Injection, Fresenius Kabi (openFDA/DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e1695e0-1310-4cd8-a5da-ad1a7dcd1792 |
+| fda-cefuroxima | FDA — bula Cefuroxime for Injection (openFDA/DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a145288-733a-4966-b7ae-dc96eb103d8c |
+| fda-cefuroxima-axetil | FDA — bula de cefuroxima axetil comprimidos (openFDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=15cabe73-f39d-4798-a840-115fe94f8f96 |
+| fda-celecoxibe | Celecoxib capsules (Actavis) — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05224473-27dc-4f6d-a52a-c40a7af2f2f4 |
+| fda-ciclobenzaprina | Cyclobenzaprine hydrochloride tablets (Rising) — prescribing information (DailyMed) | 2021 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0280b504-4a42-44f3-8a1a-34a20eac054a |
+| fda-ciprofloxacino-oral | FDA — bula Ciprofloxacin tablets (openFDA) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c355077-7361-41d0-9e82-eb31beaf5daa |
+| fda-claritromicina | FDA — bula de claritromicina comprimidos (openFDA/DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c4db97f-f4c9-4cac-9f12-9db1d967ebeb |
+| fda-clindamicina-ev | DailyMed/openFDA — Cleocin Phosphate (clindamycin), bula (set 05a75685-0af5-407c-ac57-e380c882b49d) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05a75685-0af5-407c-ac57-e380c882b49d |
+| fda-clindamicina-vo | DailyMed/openFDA — Clindamycin Hydrochloride capsules, bula (set 0a0fbeae-2bc2-2402-e063-6394a90a97a0) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a0fbeae-2bc2-2402-e063-6394a90a97a0 |
+| fda-clonidina | Clonidine hydrochloride tablets, liberação imediata — prescribing information (DailyMed) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00d1562d-b4eb-4d89-95de-0aacee7a82a5 |
+| fda-clonidina-lp | Clonidine hydrochloride extended-release tablets (TDAH) — prescribing information (DailyMed) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0100c70d-7fde-46a1-8374-940550a27e43 |
+| fda-cloranfenicol | FDA — bula Chloramphenicol sodium succinate for injection (Fresenius Kabi) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aed29594-211d-49ef-813f-131975a8d0e3 |
+| fda-clortalidona | Chlorthalidone (Thalitone) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bc5a0299-115b-4e60-bb3f-c75a95c51c15 |
+| fda-clortalidona-generico | Chlorthalidone genérico — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bf09d68f-af7a-4057-92f1-13f1ef85d532 |
+| fda-cytotec | FDA — Cytotec (misoprostol), prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ab12da7-5731-4e06-bf1c-bc3f2e711f12 |
+| fda-dapagliflozina | Farxiga (dapagliflozin) — prescribing information (FDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef9e9c8c-5460-4193-952a-0c249dd071bd |
+| fda-depo-provera | FDA — Depo-Provera CI, prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=199cf13e-0859-4a73-9b45-e700d0cd1049 |
+| fda-diltiazem | Diltiazem extended-release — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7137458-0db3-7ecd-e053-6394a90a5f95 |
+| fda-diltiazem-comprimido | Diltiazem tablets (liberação imediata) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14869f9e-6a66-4f75-b0fc-4d808b1ee85e |
+| fda-dissulfiram | Disulfiram tablets (Alvogen) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b90f8ff4-4fb3-46ab-8149-cb55f24a4044 |
+| fda-donepezila | Aricept (donepezil) — prescribing information (Eisai, DailyMed) | 2021 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975 |
+| fda-doxazosina | FDA — bula Cardura (doxazosina), DailyMed | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e1f5e49-2da1-43ab-9795-228a8bcc5a82 |
+| fda-empagliflozina | Jardiance (empagliflozin) — prescribing information (FDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=942a82a4-cbbd-4e44-9965-8d03f767912b |
+| fda-enalapril | Enalapril oral solution — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9391b8d8-2217-4838-8976-1a5ad90ef4ca |
+| fda-enalapril-comprimido | Vasotec (enalapril) comprimidos — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39631f1f-5d19-43c1-b504-bf56d991ed97 |
+| fda-ertapenem | Bula FDA — Invanz (ertapenem) (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33f3b99b-fa82-42e0-26bf-f49891ae3d22 |
+| fda-espironolactona | Spironolactone — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b68235bb-0940-4810-bbf4-2a7a0881de68 |
+| fda-ezetimiba | FDA — bula Zetia (ezetimiba), DailyMed | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=174e45e0-45bb-48b7-9e60-8f6cfc1d22bb |
+| fda-famotidina | Famotidine tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=002875d2-8c30-2d2e-e063-6294a90ae01e |
+| fda-fenofibrato | FDA — bula Tricor (fenofibrato), DailyMed | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84b2af1b-365e-4723-ac5f-bc826ec47772 |
+| fda-finasterida | FDA — bula Proscar (finasterida), DailyMed | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b |
+| fda-fluconazol | DailyMed/openFDA — Diflucan (fluconazole), bula (set f694c617-3383-416c-91b6-b94fda371204) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f694c617-3383-416c-91b6-b94fda371204 |
+| fda-fosfomicina | DailyMed/openFDA — Fosfomycin Tromethamine granules, bula (set 4f206750-8126-99a3-e063-6294a90ade4c) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f206750-8126-99a3-e063-6294a90ade4c |
+| fda-gentamicina-fk | FDA — bula Gentamicin Injection, Fresenius Kabi (openFDA/DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0cce2238-28d3-4280-b520-ffc3067a2ffa |
+| fda-glibenclamida | Glyburide tablets — prescribing information (FDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e661288-2d24-4403-86a1-754afa1d04ff |
+| fda-hidroclorotiazida-capsula | Hydrochlorothiazide capsules 12,5 mg — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82ad0fdf-5d47-4c2d-883b-f28b2d3fb6b0 |
+| fda-hidroclorotiazida-cp | Hydrochlorothiazide tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93f6a018-8b3d-4f40-be25-902daec19aea |
+| fda-hidroxicloroquina | Hydroxychloroquine sulfate tablets (Creekwood) — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04139607-f7c0-4fe1-a210-ffa5af347d56 |
+| fda-indapamida | FDA — bula Indapamide tablets (Rising), DailyMed | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0687ed93-4761-4f9c-887d-95309c03f60e |
+| fda-insulina-asparte | NovoLog (insulin aspart) — prescribing information (FDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13891e5a-e57a-46e8-911c-2f680352b52b |
+| fda-insulina-glargina | Lantus (insulin glargine) — prescribing information (FDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07a0c-7e14-4756-9152-9fea485d654a |
+| fda-insulina-lispro | Humalog (insulin lispro) — prescribing information (FDA/DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6b8ff07-d3e2-457f-8a38-b60de60adf75 |
+| fda-insulina-nph | Humulin N U-100 (insulin isophane human) — prescribing information (FDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6edd793-440b-40c2-96b5-c16133b7a921 |
+| fda-isossorbida-dinitrato | Isosorbide dinitrate — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73a1e6c0-71d0-4ba1-bbca-c067479e487d |
+| fda-isossorbida-mononitrato | Isosorbide mononitrate — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=55f240e1-3056-38cc-e063-6294a90a814e |
+| fda-ivermectina | DailyMed/openFDA — Stromectol (ivermectin), bula (set 681888c9-af79-4b7d-ae80-c3f4f6f1effd) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=681888c9-af79-4b7d-ae80-c3f4f6f1effd |
+| fda-levodopa-carbidopa | Sinemet (carbidopa e levodopa) — prescribing information (Organon, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b17b028-964a-473c-823d-81423535bd66 |
+| fda-levofloxacino-vo | DailyMed/openFDA — Levofloxacin tablets, bula (set 067e260c-dc47-4957-a9ff-5a79f17b4ca0) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=067e260c-dc47-4957-a9ff-5a79f17b4ca0 |
+| fda-linezolida | Bula FDA — Zyvox (linezolid) (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e5e9975-6f36-42e4-ab46-0e75dda83592 |
+| fda-losartana | Losartan — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7f6b25b-ec4c-4c3a-a541-617d2d9ab393 |
+| fda-mebendazol | Bula FDA — Vermox chewable 500 mg (DailyMed) | 2021 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a720c424-517a-461b-8e13-6c37caf8aa3f |
+| fda-meloxicam | Meloxicam tablets (Lupin) — prescribing information (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06a401f0-4380-4081-86ed-a309a25abf6b |
+| fda-memantina | Memantine hydrochloride extended-release capsules — prescribing information (DailyMed; farmacocinética) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007d4cb9-3fa9-40f3-b5ca-4083eccd6038 |
+| fda-meropenem-fresenius | FDA — bula Meropenem for injection, Fresenius Kabi (openFDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12714f80-d6e5-4453-b66c-62f57c16ddfc |
+| fda-mesalazina | Lialda (mesalamina) comprimidos 1,2 g — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3098a080-be86-4265-9818-7fc4beab77b7 |
+| fda-mesalazina-capsula | Pentasa (mesalamina) cápsulas — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e39d9a3d-5d3a-4bb6-aab1-fdbb2a598606 |
+| fda-mesalazina-supositorio | Mesalamine suppositories — prescribing information (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06792d20-d7e9-4b66-a4cb-cd0cf1a2db25 |
+| fda-metadona | Methadone hydrochloride tablets (Hikma) — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50f14803-78c0-4d19-8b5d-9a9c17582ac1 |
+| fda-metformina | Metformin hydrochloride tablets — prescribing information (FDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103080cb-6381-44f6-8a31-1fc81e7c890f |
+| fda-metildopa | Methyldopa — prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e22e1d8-04ec-4b67-92ea-b09c706f2703 |
+| fda-metimazol | FDA — Methimazole tablets, prescribing information (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05a8fed7-f805-4c59-8840-630174b6d130 |
+| fda-metotrexato | Methotrexate tablets (Alembic) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04a95db9-a124-4b97-bd71-1c37a6b3b0c8 |
+| fda-metronidazol-ev | DailyMed/openFDA — Metronidazole Injection, bula (set 902ab25b-d493-495a-884e-96b080e9f72d) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=902ab25b-d493-495a-884e-96b080e9f72d |
+| fda-metronidazol-vo | DailyMed/openFDA — Flagyl 375 (metronidazole), bula (set a2883ca1-5a9a-4259-9d80-46ab67274384) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384 |
+| fda-naltrexona | Naltrexone hydrochloride tablets (Sun Pharma) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f30f885-d0cd-4fa6-a8e0-142f08a56792 |
+| fda-nebivolol | FDA — bula Bystolic (nebivolol), DailyMed | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8b8ad213-1dc8-454e-a524-075685c0e1a8 |
+| fda-neurontin | Neurontin (gabapentin) — prescribing information (Viatris, DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97935fd9-1d4a-43b6-a5d9-de994591187b |
+| fda-nifedipino | Nifedipine extended-release — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86c1bdae-c749-4ec3-90f6-7ebe8e76c461 |
+| fda-nistatina-suspensao | Bula FDA — Nystatin oral suspension (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b4dfd5e-641e-40e9-e063-6294a90a3fda |
+| fda-nitrofurantoina | DailyMed/openFDA — Macrobid (nitrofurantoin), bula (set 28bc9ec9-b8db-4ece-a14a-8bcf618cbf7e) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28bc9ec9-b8db-4ece-a14a-8bcf618cbf7e |
+| fda-olmesartana | FDA — bula Benicar (olmesartana medoxomila), DailyMed | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df |
+| fda-oseltamivir | DailyMed/openFDA — Tamiflu (oseltamivir), bula (set ee3c9555-60f2-4f82-a760-11983c86e97b) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee3c9555-60f2-4f82-a760-11983c86e97b |
+| fda-oxacilina | FDA — bula Oxacillin for Injection, Fresenius Kabi (openFDA/DailyMed) | 2020 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af2dccac-98c8-488f-a133-6374b3ca8dba |
+| fda-oxibutinina | FDA — bula Oxybutynin chloride tablets 5 mg (PD-Rx), DailyMed | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c021aad-97a3-4404-a11e-cdd2ec731c6b |
+| fda-oxibutinina-xl | FDA — bula Oxybutynin chloride extended-release tablets (American Health Packaging), DailyMed | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c71bdfb-01db-49ac-a8e9-0037df0d24af |
+| fda-penicilina-g-potassica | Bula FDA — Pfizerpen (penicillin G potassium) (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f7ea103-56cc-492f-b862-af45f9aed980 |
+| fda-permetrina-creme | Bula FDA — Permethrin cream 5% (DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c92aca1-0daa-4b24-9348-f9d42fec478a |
+| fda-permetrina-locao | Bula FDA — Permethrin 1% lotion, piolho (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ddc2aef-daef-13a9-e063-6394a90af3e3 |
+| fda-piptazo-fresenius | FDA — bula Piperacillin and Tazobactam, Fresenius Kabi (openFDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a894b94-171f-4217-81a2-0e84796b0b41 |
+| fda-prometazina-oral | Promethazine hydrochloride tablets (Amneal) — prescribing information (DailyMed) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05907a49-537f-4bf2-8a5f-5e905f19fece |
+| fda-propiltiouracil | FDA — Propylthiouracil tablets, prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53c5f586-3e72-479d-89ba-379683c8f6ba |
+| fda-ramipril | FDA — bula Ramipril capsules (Zydus), DailyMed | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=055bb582-67cd-425a-8823-d543c14305ce |
+| fda-rosuvastatina | Rosuvastatin — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67da041b-7ad5-4309-86b3-8c30a5f9465e |
+| fda-sacubitril-valsartana | Sacubitril and valsartan — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103c39e2-f3c8-40fc-a57e-3af018fb4af4 |
+| fda-semaglutida-oral | Ozempic/Rybelsus comprimidos (oral semaglutide) — prescribing information (FDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98 |
+| fda-semaglutida-sc | Ozempic injetável (semaglutide) — prescribing information (FDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79 |
+| fda-sildenafila | FDA — bula Viagra (sildenafila), DailyMed | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e |
+| fda-sinvastatina | Simvastatin — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472f9334-6ee9-4dc1-b48d-9d74bad7e712 |
+| fda-sitagliptina | Januvia (sitagliptin) — prescribing information (FDA/DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39253ddd-0245-43b1-ad28-d5923983afb4 |
+| fda-smx-tmp-ev | DailyMed/openFDA — Sulfamethoxazole and Trimethoprim Injection, bula (set bf7a0845-de4f-46be-841a-0faf47f8b530) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bf7a0845-de4f-46be-841a-0faf47f8b530 |
+| fda-smx-tmp-vo | DailyMed/openFDA — Bactrim / Bactrim DS, bula (set f59d0c04-9c66-4d53-a0e1-cb55570deb62) | 2024 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f59d0c04-9c66-4d53-a0e1-cb55570deb62 |
+| fda-sumatriptano-oral | Sumatriptan succinate tablets — prescribing information (genérico, DailyMed) | 2022 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1042b91c-715c-4e90-b9cc-d91a17f9f7cb |
+| fda-sumatriptano-sc | Imitrex (sumatriptan) injection — prescribing information (GSK, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee7d073-0b99-48f2-7985-0d8cf970894b |
+| fda-tansulosina | FDA — bula Tamsulosin capsules (Synthon), DailyMed | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a5032d-0be1-4001-916e-459f0b1a051d |
+| fda-telmisartana | FDA — bula Telmisartan tablets (Amneal), DailyMed | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20a60231-64f0-4751-aa81-6c0e64334179 |
+| fda-valsartana | Valsartan — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2ea1058-9947-4bd6-95aa-fab098d3c4f0 |
+| fda-valtrex | Bula FDA — Valtrex (valacyclovir) (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56a62c21-bead-4f3b-a24e-c3fd0b4a732f |
+| fda-verapamil | Verapamil — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=18f6d349-8c5c-4443-ac65-16bf6619ecdc |
+| fda-verapamil-comprimido | Verapamil tablets (liberação imediata) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebc9a09a-7b5f-4df6-ace7-31185d469b28 |
+| figo-hpp-2022 | FIGO — recommendations on the management of postpartum hemorrhage 2022, Int J Gynaecol Obstet | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9313855/ |
+| goa-1986 | Goa KL, Ward A — Buspirone: a preliminary review of its pharmacological properties and therapeutic efficacy as an anxiolytic, Drugs 1986;32:114–129 (resumo no PubMed) | 1986 | vigente | https://pubmed.ncbi.nlm.nih.gov/2874976/ |
+| lipman-2024 | Lipman K, Betterly H, Botros M — Improvement in SSRI-associated sexual dysfunction with buspirone: examining the evidence, Cureus 2024;16:e57981 | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11087012/ |
+| liu-corticoides-2013 | Liu D et al. — A practical guide to the monitoring and management of the complications of systemic corticosteroid therapy, Allergy Asthma Clin Immunol 2013;9:30 (tabela 3: dose equivalente, potências, duração) | 2013 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3765115/ |
+| mason-gabapentina-2014 | Mason BJ et al. — Gabapentin treatment for alcohol dependence: a randomized clinical trial, JAMA Intern Med 2014;174:70-77 | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC3920987/ |
+| ms-abortamento-2011 | Ministério da Saúde — Atenção humanizada ao abortamento: norma técnica, 2ª edição | 2011 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/atencao_humanizada_abortamento_norma_tecnica_2ed.pdf |
+| ms-farmacia-popular-2026 | Brasil, MS — Programa Farmácia Popular: elenco de medicamentos e insumos (atualizado em 31/08/2026) | 2026 | vigente | https://www.gov.br/saude/pt-br/composicao/sectics/farmacia-popular/arquivos/lista-de-medicamentos-e-insumos-pfpb.pdf |
+| ms-geohelmintiases-2018 | Ministério da Saúde — Guia prático para o controle das geo-helmintíases | 2018 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/guia_pratico_controle_geohelmintiases.pdf |
+| ms-pcdt-dm2-2025 | Brasil, MS/Conitec — PCDT do Diabete Melito Tipo 2, relatório de recomendação (dezembro de 2025) | 2025 | vigente | https://www.gov.br/conitec/pt-br/midias/relatorios/2026/relatorio-de-recomendacao-1074-pcdt-diabete-melito-tipo-2/@@download/file |
+| ms-tuberculose-2019 | Ministério da Saúde — Manual de Recomendações para o Controle da Tuberculose no Brasil, 2ª ed. atualizada | 2019 | vigente | https://bvsms.saude.gov.br/bvs/publicacoes/manual_recomendacoes_controle_tuberculose_brasil_2_ed.pdf |
+| ses-df-dissulfiram | SES-DF — Protocolo de uso do dissulfiram e naltrexona no tratamento da dependência de álcool (Portaria SES-DF nº 135/2020) | 2020 | vigente | https://www.saude.df.gov.br/documents/37101/183291/Protocolo-Uso-do-Dissulfiram-e-Naltrexona-no-Tratamento-da-Depend%C3%AAncia-de-%C3%81lcool.pdf/68957f10-da61-c6e3-5ba1-3d8ed9d3cc4a?t=1648938710912 |
+| trivedi-2006 | Trivedi MH et al. — Medication augmentation after the failure of SSRIs for depression (STAR*D), N Engl J Med 2006;354:1243–1252 (resumo no PubMed) | 2006 | vigente | https://pubmed.ncbi.nlm.nih.gov/16554526/ |
+| uniao-artrinid | União Química — Artrinid (cetoprofeno): bula profissional das apresentações | Anvisa 30/05/2023 | vigente | https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Artrinid-Profissional-Consulta-Remedios.pdf |

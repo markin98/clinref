@@ -8,15 +8,17 @@ guias_relacionados: [psiquiatria]
 uso: Esquizofrenia e outras manifestações psicóticas (antipsicótico típico, fenotiazina de alta potência); nos EUA, também ansiedade não psicótica por curto prazo.
 alertas: **Idosos com psicose relacionada à demência: maior risco de morte** (bula EUA). **Síndrome neuroléptica maligna: suspender o antipsicótico na hora** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-21
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Esquizofrenia e manifestações psicóticas
 
-- Via oral, adulto: dose inicial de **2–5 mg, 2 vezes ao dia**; começar pela dose menor em paciente pequeno ou emagrecido (bula EUA).
-- A maioria responde com **15–20 mg/dia**; alguns precisam de 40 mg/dia ou mais. A dose ótima deve ser atingida em 2–3 semanas (bula EUA; bula BR).
+> [!dose] 2–5 mg VO 2×/dia; a maioria responde a 15–20 mg/dia (bula)
+
+- Via oral, adulto: começar pela dose menor em paciente pequeno ou emagrecido (bula EUA).
+- Alguns precisam de 40 mg/dia ou mais. A dose ótima deve ser atingida em 2–3 semanas (bula EUA; bula BR).
 - A bula brasileira descreve esse esquema para pacientes hospitalizados e sob supervisão cuidadosa (bula BR).
 - Usar a menor dose eficaz; ao atingir a resposta máxima, reduzir aos poucos até a manutenção. Por causa da ação longa, 2 tomadas por dia bastam, e alguns pacientes ficam com 1 por dia (bula EUA).
 - A bula brasileira traz também, para adultos hospitalizados ou ambulatoriais, **1–2 mg, 2 vezes ao dia**, e diz que raramente é preciso passar de 4 mg/dia, exceto nos quadros mais graves (bula BR).
@@ -24,18 +26,18 @@ atualizado: 2026-12-21
 
 ### Ansiedade não psicótica (só nos EUA)
 
-- Dose usual de **1–2 mg, 2 vezes ao dia**; **não passar de 6 mg/dia nem de 12 semanas**, pelo risco de discinesia tardia persistente e talvez irreversível (bula EUA).
+> [!dose] 1–2 mg 2×/dia · máx. 6 mg/dia, até 12 semanas (bula EUA)
+
+- O limite de dose e de tempo é pelo risco de discinesia tardia persistente e talvez irreversível (bula EUA).
 - Não é a primeira escolha, porque alguns riscos não existem nas alternativas, como os benzodiazepínicos (bula EUA).
 - A eficácia foi mostrada em ensaio de 4 semanas em ambulatório, no transtorno de ansiedade generalizada (bula EUA).
 - A bula brasileira indica só manifestações psicóticas (bula BR).
 
-### Idoso
-
-- Doses na faixa inferior bastam para a maioria; aumentar de forma mais gradual e observar de perto, pela maior suscetibilidade a hipotensão e reações neuromusculares (bula EUA; bula BR).
-
 ### Pediatria
 
-- EUA, esquizofrenia em crianças de 6 a 12 anos, internadas ou sob supervisão cuidadosa: **1 mg 1 vez ao dia ou 2 vezes ao dia**, aumentando aos poucos até controlar os sintomas ou surgirem efeitos adversos incômodos; em geral não passa de 15 mg/dia, mas crianças maiores e graves podem precisar de mais (bula EUA).
+> [!dose] 6–12 anos: 1 mg 1–2×/dia; em geral até 15 mg/dia (bula EUA)
+
+- EUA, esquizofrenia em crianças de 6 a 12 anos, internadas ou sob supervisão cuidadosa: aumentar aos poucos até controlar os sintomas ou surgirem efeitos adversos incômodos; crianças maiores e graves podem precisar de mais que o usual (bula EUA).
 - Ajustar a dose ao peso da criança e à gravidade (bula EUA).
 - A bula brasileira é de uso adulto e não traz dose pediátrica (bula BR).
 
@@ -58,18 +60,18 @@ atualizado: 2026-12-21
 
 ## Ajustes
 
+### Renal
+
+- As bulas consultadas não trazem ajuste para insuficiência renal. Menos de 1% da dose sai inalterada na urina (bula BR).
+
 ### Hepático
 
 - Dano hepático preexistente é contraindicação (bula EUA).
 - Icterícia colestática e dano hepático foram relatados; com febre e sintomas gripais, pedir provas de função hepática e suspender se alteradas (bula EUA).
 
-### Renal
-
-- As bulas consultadas não trazem ajuste para insuficiência renal. Menos de 1% da dose sai inalterada na urina (bula BR).
-
 ### Idoso
 
-- Doses menores e aumento mais gradual; ver Dose (bula EUA; bula BR).
+- Doses na faixa inferior bastam para a maioria; aumentar de forma mais gradual e observar de perto, pela maior suscetibilidade a hipotensão e reações neuromusculares (bula EUA; bula BR).
 - Em idoso debilitado, o risco de hipotensão e de reações neurológicas é maior (bula BR).
 
 ### Gestação
@@ -103,6 +105,12 @@ atualizado: 2026-12-21
 - Lítio com antipsicótico: síndrome encefalopática com lesão cerebral irreversível em alguns casos; monitorar sinais precoces de neurotoxicidade (bula EUA).
 - Morte súbita foi relatada com fenotiazinas, por parada cardíaca ou asfixia por falha do reflexo da tosse (bula EUA).
 - Não dirigir nem operar máquinas durante o tratamento; evitar álcool (bula BR).
+- Angina: pode haver aumento da dor por maior atividade; observar e retirar se piorar (bula EUA; bula BR).
+- Doença cardiovascular: evitar doses altas; hipotensão tratada com posição de cabeça baixa e norepinefrina ou fenilefrina, **sem epinefrina**, que pode baixar mais a pressão (bula EUA).
+- Retinopatia: suspender se o exame oftalmológico mostrar alteração na retina (bula EUA; bula BR).
+- Glaucoma e calor extremo: cautela, por efeito anticolinérgico e por interferir na termorregulação (bula EUA; bula BR).
+- Efeito antiemético pode mascarar sinais de toxicidade de outros fármacos, obstrução intestinal, tumor cerebral e síndrome de Reye (bula EUA).
+- Quem tem contato com o fármaco e sensibilidade a fenotiazinas deve evitar contato direto com o comprimido (bula EUA).
 
 ### Efeitos adversos
 
@@ -115,17 +123,7 @@ atualizado: 2026-12-21
 - Endócrinos: aumento de prolactina, galactorreia, ginecomastia, irregularidade menstrual, hiper ou hipoglicemia e teste de gravidez falso-positivo (bula EUA).
 - Pele e olhos: fotossensibilidade e dermatite; retinopatia pigmentar, ceratopatia epitelial e depósitos no cristalino e na córnea em doses altas por tempo prolongado (bula EUA).
 - Convulsões, sobretudo com EEG alterado ou história de crise; síndrome tipo lúpus; ganho de peso e aumento do apetite (bula EUA).
-
-### Precauções
-
-- Angina: pode haver aumento da dor por maior atividade; observar e retirar se piorar (bula EUA; bula BR).
-- Doença cardiovascular: evitar doses altas; hipotensão tratada com posição de cabeça baixa e norepinefrina ou fenilefrina, **sem epinefrina**, que pode baixar mais a pressão (bula EUA).
-- Retinopatia: suspender se o exame oftalmológico mostrar alteração na retina (bula EUA; bula BR).
-- Glaucoma e calor extremo: cautela, por efeito anticolinérgico e por interferir na termorregulação (bula EUA; bula BR).
-- Efeito antiemético pode mascarar sinais de toxicidade de outros fármacos, obstrução intestinal, tumor cerebral e síndrome de Reye (bula EUA).
-- Em tratamento longo, reavaliar periodicamente se a dose pode ser reduzida ou o fármaco suspenso (bula EUA).
 - Fenotiazinas elevam a prolactina de forma persistente; a relevância clínica é desconhecida para a maioria dos pacientes (bula EUA).
-- Quem tem contato com o fármaco e sensibilidade a fenotiazinas deve evitar contato direto com o comprimido (bula EUA).
 
 ### Interações
 
@@ -139,6 +137,10 @@ atualizado: 2026-12-21
 - Inseticidas organofosforados: podem interagir (bula EUA; bula BR).
 - Teste de fenilcetonúria: resultado falso-positivo (bula EUA; bula BR).
 - Lítio: ver Alertas graves (bula EUA).
+
+### Monitorização
+
+- Em tratamento longo, reavaliar periodicamente se a dose pode ser reduzida ou o fármaco suspenso (bula EUA).
 
 ### Superdose e reversão
 

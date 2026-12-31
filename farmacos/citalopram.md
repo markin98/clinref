@@ -7,19 +7,21 @@ receituario: controle especial (C1)
 uso: Depressão maior no adulto.
 alertas: **QT longo dose-dependente, com torsades e morte súbita: nunca acima de 40 mg/dia; 20 mg acima de 60 anos, no hepatopata, no metabolizador lento do CYP2C19 e com inibidor do CYP2C19** (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV: 14 dias de intervalo nos dois sentidos (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- **20 mg 1×/dia**, com ou sem comida (bula).
-- Se preciso, **máximo 40 mg/dia**, com pelo menos 1 semana entre ajustes; acima disso o risco de QT longo não compensa (bula).
+> [!dose] 20 mg 1×/dia · máx. 40 mg/dia (bula)
+
+- Com ou sem comida (bula).
+- Subir só se preciso, com pelo menos 1 semana entre ajustes; acima do máximo, o risco de QT longo não compensa (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
 
-### Troca com IMAO
+### Troca
 
 - Pelo menos 14 dias entre parar um IMAO e começar o citalopram, e entre parar o citalopram e começar um IMAO (bula).
 
@@ -38,22 +40,18 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- **Acima de 60 anos: máximo 20 mg/dia**; a exposição sobe 23–30% e a meia-vida, 30–50% (bula).
-- Hiponatremia é mais provável no idoso (bula).
+- Leve ou moderado: sem ajuste (depuração 17% menor); grave: sem dados (bula).
 
 ### Hepático
 
 - **Máximo 20 mg/dia**: a depuração cai 37% e a meia-vida dobra (bula).
 
-### Renal
+### Idoso
 
-- Leve ou moderado: sem ajuste (depuração 17% menor); grave: sem dados (bula).
-
-### Metabolizador lento do CYP2C19 ou inibidor do CYP2C19
-
-- **Máximo 20 mg/dia** (bula).
+- **Acima de 60 anos: máximo 20 mg/dia**; a exposição sobe 23–30% e a meia-vida, 30–50% (bula).
+- Hiponatremia é mais provável no idoso (bula).
 
 ### Gestação
 
@@ -90,12 +88,13 @@ atualizado: 2026-12-11
 
 ### Interações
 
+- Metabolizador lento do CYP2C19: **máximo 20 mg/dia** (bula).
 - **Inibidor do CYP2C19** (como cimetidina): máximo 20 mg/dia de citalopram (bula).
 - Imipramina: a desipramina, metabólito dela, subiu ~50% (bula).
 - Outros serotoninérgicos: vigiar síndrome serotoninérgica (bula).
 - Varfarina, AAS e AINE: mais sangramento (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Convulsão e alteração de consciência, que podem atrasar (bula).
 - QRS e QTc largos, taquiarritmia de QRS largo e torsades, também tardios: **monitorização cardíaca prolongada** (bula).

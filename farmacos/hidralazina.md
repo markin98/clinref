@@ -9,14 +9,15 @@ sus: RENAME
 uso: Hipertensão grave quando a via oral não serve ou é preciso baixar a PA com urgência; pré-eclâmpsia grave (ver Pré-eclâmpsia).
 alertas: **Taquicardia reflexa, angina e isquemia:** contraindicada na doença coronariana e na valvopatia mitral reumática (bula). **A queda máxima vem em 10–80 min:** medir a PA com frequência antes de repetir (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Hipertensão grave (adulto)
 
-- **20–40 mg EV em bolus rápido ou IM**, repetidos conforme a PA (bula).
+> [!dose] 20–40 mg EV em bolus ou IM · repetir conforme a PA (bula)
+
 - **Dose menor na lesão renal importante** (bula).
 - A PA começa a cair em minutos; **queda máxima em média entre 10 e 80 min** (bula).
 - Na hipertensão intracraniana, baixar a PA pode aumentar a isquemia cerebral (bula).
@@ -28,7 +29,7 @@ atualizado: 2026-12-11
 
 ### Pediatria
 
-- Usual: 1,7–3,5 mg/kg/dia EV ou IM, em 4–6 doses (bula).
+> [!dose] 1,7–3,5 mg/kg/dia EV ou IM, em 4–6 doses (bula)
 
 ### Apresentações e preparo
 

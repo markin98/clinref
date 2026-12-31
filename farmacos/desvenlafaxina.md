@@ -7,31 +7,23 @@ receituario: controle especial (C1)
 uso: Depressão em adultos.
 alertas: **PA sobe:** medir antes e durante; controlar a hipertensão antes de começar (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Depressão maior
 
-- Adulto: **50 mg 1×/dia**, que já é a dose inicial e a terapêutica (bula).
+> [!dose] Adulto: 50 mg 1×/dia, inicial e terapêutica (bula)
+
 - **Acima de 50 mg não houve benefício** nos estudos, e os efeitos adversos e abandonos aumentaram (bula).
 - Antes de começar, rastrear bipolaridade (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
-
-### Como tomar
-
-- 1×/dia, no mesmo horário, com ou sem comida (bula).
-- Engolir o comprimido inteiro; não partir, mastigar nem dissolver (bula).
-- A matriz vazia do comprimido pode sair nas fezes: o remédio já foi absorvido (bula).
 
 ### Troca
 
 - Vindo de outro antidepressivo, inclusive a venlafaxina, pode haver sintoma de descontinuação: às vezes é preciso reduzir o anterior aos poucos (bula).
 - Não associar com outros produtos de venlafaxina ou desvenlafaxina (bula).
-
-### Troca com IMAO
-
 - Pelo menos 14 dias entre parar um IMAO e começar a desvenlafaxina (bula).
 - Pelo menos 7 dias entre parar a desvenlafaxina e começar um IMAO (bula).
 
@@ -44,6 +36,9 @@ atualizado: 2026-12-11
 
 - Comprimidos de liberação prolongada de 25, 50 e 100 mg (bula americana).
 - As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- 1×/dia, no mesmo horário, com ou sem comida (bula).
+- Engolir o comprimido inteiro; não partir, mastigar nem dissolver (bula).
+- A matriz vazia do comprimido pode sair nas fezes: o remédio já foi absorvido (bula).
 
 ## Ajustes
 
@@ -105,7 +100,7 @@ atualizado: 2026-12-11
 - Varfarina, AAS e AINE: mais sangramento; controlar a coagulação com varfarina (bula).
 - Evitar álcool (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Pouca experiência própria; vale a da venlafaxina: taquicardia, rebaixamento, midríase, convulsão, vômito, QT e QRS largos, bloqueio de ramo, arritmia, hipotensão e síndrome serotoninérgica (bula).
 - Sem antídoto (bula). Manejo geral: [toxíndromes e antídotos](#tema-toxindromes-antidotos).

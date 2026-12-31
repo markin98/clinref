@@ -9,35 +9,39 @@ alta_vigilancia: sim
 uso: Anticoagulante oral direto (anti-Xa) — FA não valvar, tratamento de TVP e TEP e prevenção de recorrência, profilaxia pós-artroplastia.
 alertas: **Parar antes da hora aumenta trombose** — se parar sem ser por sangramento ou fim do tratamento, cobrir com outro anticoagulante (bula). **Hematoma espinhal ou epidural** com anestesia neuraxial — paralisia (bula).
 status: revisado
-atualizado: 2026-12-10
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### TVP e TEP — tratamento
 
-- **10 mg VO 2 vezes ao dia por 7 dias, depois 5 mg 2 vezes ao dia**, com ou sem comida (bula).
+> [!dose] 10 mg 2×/dia por 7 dias · depois 5 mg 2×/dia (bula)
+
+- VO, com ou sem comida (bula).
 - **TEP instável**, ou candidato a trombólise ou embolectomia: **não começar** pela apixabana — heparina não fracionada (bula). Conduta completa: [TVP e TEP](#tema-tromboembolismo-venoso).
 
 ### Prevenção de recorrência de TVP e TEP
 
-- **2,5 mg VO 2 vezes ao dia**, depois de ≥ 6 meses de tratamento (bula).
+> [!dose] 2,5 mg VO 2×/dia (bula)
+
+- Só depois de ≥ 6 meses de tratamento (bula).
 
 ### FA não valvar
 
-- **5 mg VO 2 vezes ao dia.**
-- **2,5 mg 2 vezes ao dia se ≥ 2 de: idade ≥ 80 anos, peso ≤ 60 kg, creatinina ≥ 1,5 mg/dL** (bula).
+> [!dose] 5 mg VO 2×/dia · 2,5 mg se 2 de 3 critérios (bula)
+
+- **Critérios da dose reduzida (2,5 mg 2×/dia), ≥ 2 de: idade ≥ 80 anos, peso ≤ 60 kg, creatinina ≥ 1,5 mg/dL** (bula).
 
 ### Profilaxia pós-artroplastia
 
-- **2,5 mg VO 2 vezes ao dia**, a primeira 12–24 h depois da cirurgia: **quadril por 35 dias, joelho por 12 dias** (bula).
+> [!dose] 2,5 mg VO 2×/dia · quadril 35 dias, joelho 12 (bula)
 
-### Dose esquecida
+- Primeira dose 12–24 h depois da cirurgia (bula).
 
-- Tomar assim que lembrar, no mesmo dia, e voltar às 2 doses diárias; não dobrar (bula).
+### Dose esquecida e troca
 
-### Troca de anticoagulante
-
+- **Esquecida:** Tomar assim que lembrar, no mesmo dia, e voltar às 2 doses diárias; não dobrar (bula).
 - **Da varfarina:** parar a varfarina e começar a apixabana quando o **INR < 2** (bula).
 - **Para a varfarina:** parar a apixabana e começar heparina parenteral e varfarina juntas na hora da próxima dose; tirar a heparina com o INR no alvo (a apixabana mexe no INR) (bula).
 - **De ou para outro anticoagulante** (oral ou parenteral, exceto varfarina): parar um e dar o outro no horário da próxima dose do primeiro (bula).
@@ -59,6 +63,11 @@ atualizado: 2026-12-10
 - **TVP, TEP e profilaxia: sem ajuste**, inclusive em diálise (dose baseada em farmacocinética; ClCr < 15 e diálise não entraram nos estudos) (bula).
 - **FA:** reduzir para 2,5 mg 2 vezes ao dia só pelo critério dos 2 de 3 (acima). Na hemodiálise, a dose habitual dá nível parecido ao dos estudos, sem dado de desfecho (bula).
 
+### Peso extremo
+
+- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
+- Na FA, peso ≤ 60 kg entra no critério de redução (bula).
+
 ### Hepático
 
 - Child-Pugh A: sem ajuste. **Child-Pugh B:** sem recomendação de dose (pouca experiência, coagulopatia própria). **Child-Pugh C: não recomendada** (bula).
@@ -66,11 +75,6 @@ atualizado: 2026-12-10
 ### Idoso
 
 - Sem diferença de segurança ou eficácia por idade nos estudos (bula). Na FA, a idade ≥ 80 anos entra no critério de redução (acima).
-
-### Peso extremo
-
-- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
-- Na FA, peso ≤ 60 kg entra no critério de redução (bula).
 
 ### Gestação
 

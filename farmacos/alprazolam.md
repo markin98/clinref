@@ -7,14 +7,15 @@ receituario: controle especial (B1)
 uso: Transtorno de pânico, com ou sem agorafobia; ansiedade generalizada aguda; na Europa, ansiedade grave e incapacitante, por pouco tempo.
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula). **Abuso, dependência e abstinência que pode matar (convulsão)** na parada brusca ou com flumazenil; retirar aos poucos (bula). **Contraindicado com inibidor forte do CYP3A** (cetoconazol, itraconazol, claritromicina), exceto ritonavir (bula).
 status: revisado
-atualizado: 2026-12-13
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Transtorno de pânico
 
-- **0,5 mg 3×/dia** para começar; subir a cada 3–4 dias, no máximo 1 mg/dia por vez (bula).
+> [!dose] Início 0,5 mg 3×/dia · subir ≤ 1 mg/dia a cada 3–4 dias (bula)
+
 - Nos estudos, 1–10 mg/dia, com média de 5–6 mg/dia; acima de 4 mg/dia, reavaliar periodicamente e tentar reduzir (bula).
 - Quem usou mais de 4 mg/dia por 3 meses conseguiu baixar para metade da dose de manutenção sem perder o efeito (bula).
 - Ansiedade de manhã cedo ou entre as doses: a dose pode não cobrir o intervalo, ou já há tolerância (bula).
@@ -22,13 +23,17 @@ atualizado: 2026-12-13
 
 ### Ansiedade
 
-- Ansiedade generalizada aguda: **0,25–0,5 mg 3×/dia**; ajustar a cada 3–4 dias; **máximo de 4 mg/dia**, em tomadas divididas (bula).
+> [!dose] 0,25–0,5 mg 3×/dia · máx. 4 mg/dia (bula)
+
+- Ansiedade generalizada aguda: ajustar a cada 3–4 dias, em tomadas divididas (bula).
 - Na Europa, só na ansiedade grave e incapacitante, de 0,5 a 4 mg/dia, por **no máximo 2–4 semanas**, incluída a retirada (CIMA).
 - Usar a menor dose eficaz e reavaliar com frequência a necessidade (bula; CIMA).
 
 ### Liberação prolongada (XR)
 
-- Pânico: **0,5–1 mg 1×/dia**, de preferência de manhã; subir a cada 3–4 dias, no máximo 1 mg/dia por vez; faixa habitual de **3–6 mg/dia**, até 10 mg/dia (bula).
+> [!dose] 0,5–1 mg 1×/dia · usual 3–6 · máx. 10 mg/dia (bula)
+
+- Pânico: de preferência de manhã; subir a cada 3–4 dias, no máximo 1 mg/dia por vez (bula).
 - Engolir inteiro, sem partir, mastigar ou triturar (bula).
 - Do comprimido comum para o XR: a mesma dose total, 1×/dia (bula).
 - Uso acima de 8 semanas: reavaliar periodicamente (bula).
@@ -41,7 +46,9 @@ atualizado: 2026-12-13
 
 ### Suspensão
 
-- Reduzir **no máximo 0,5 mg a cada 3 dias**; alguns precisam ir mais devagar e alguns não conseguem parar com nenhum esquema (bula).
+> [!dose] Reduzir no máximo 0,5 mg a cada 3 dias (bula)
+
+- Alguns precisam ir mais devagar e alguns não conseguem parar com nenhum esquema (bula).
 - Abstinência: parar a redução ou voltar à dose anterior e depois descer mais devagar (bula).
 - Esquemas e equivalências: [desmame de BZD](#tema-desmame-bzd).
 
@@ -117,7 +124,7 @@ atualizado: 2026-12-13
 - Digoxina: o nível sobe, mais no idoso; dosar antes e durante (bula; CIMA).
 - Aumenta a imipramina (31%) e a desipramina (20%) (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Sonolência até coma; disartria, ataxia, hipotonia, hipotensão e depressão respiratória; grave quase só com outro depressor, como álcool ou opioide (bula; CIMA).
 - Pressão, pulso ou respiração muito alterados sugerem outra droga junto (bula).

@@ -9,16 +9,18 @@ alta_vigilancia: sim
 uso: Redução imediata da PA na crise hipertensiva, com PA monitorizada continuamente; IC congestiva aguda; hipotensão controlada na cirurgia.
 alertas: **Queda da PA pode ser ilimitada:** só em bomba, com PA contínua (de preferência invasiva) (bula). **Cianeto:** acima de 2 mcg/kg/min gera cianeto mais rápido do que o corpo elimina; **acidose metabólica e sangue venoso vermelho-vivo** são sinais (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2026-12-30
 ---
 
 ## Dose
 
 ### Crise hipertensiva (adulto e criança)
 
-- **Começar com {peso:0.3:mcg/min:0} (0,3 mcg/kg/min)** e subir a cada poucos minutos até o efeito (bula).
+> [!dose] Começar {peso:0.3:mcg/min:0} · máx. {peso:10:mcg/min:0} por até 10 min (bula)
+
+- Subir a cada poucos minutos até o efeito (bula).
 - **Média eficaz ~3 mcg/kg/min**; alguns ficam perigosamente hipotensos já nessa dose (bula).
-- Faixa usual 0,5–10 mcg/kg/min; **máximo {peso:10:mcg/min:0} (10 mcg/kg/min), e nessa dose por no máximo 10 min** — sem controle da PA, parar já (bula).
+- Faixa usual 0,5–10 mcg/kg/min; **sem controle da PA na dose máxima, parar já** (bula).
 - Esperar ~5 min depois de confirmar o efeito antes de subir de novo (bula).
 - **Infusão prolongada: até 3 mcg/kg/min (1 mcg/kg/min no anúrico)**, para o tiocianato não acumular; acima disso, dosar tiocianato todo dia (bula).
 - Associar logo um anti-hipertensivo de ação longa, para encurtar o uso (bula).

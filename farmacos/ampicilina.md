@@ -4,47 +4,124 @@ guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Aminopenicilina
 marcas:
-uso: Infecções suscetíveis, incluindo cobertura de Listeria em esquemas selecionados.
-alertas: Anafilaxia e reações cutâneas graves são possíveis; confirmar alergia a betalactâmicos.
+uso: Infecções por germes sensíveis, com destaque para *Listeria* e enterococo (meningite e endocardite).
+alertas: **Anafilaxia**, às vezes fatal: perguntar por alergia a penicilina e cefalosporina antes da 1ª dose (ficha técnica CIMA).
 status: revisado
 atualizado: 2026-12-30
 ---
 
 ## Dose
 
-### Adulto
+### Infecções em geral — adulto e > 12 anos
 
-> [!dose] 1–2 g EV a cada 4–6 h em infecção grave, conforme foco
+> [!dose] 2–6 g/dia EV ou IM, em 2 a 4 doses (CIMA)
 
-- As doses variam amplamente com sítio, gravidade e microrganismo; seguir a conduta correspondente. A ficha técnica consultada descreve administração IV lenta ou por infusão (ficha técnica CIMA).
+- Ajustar ao foco e ao germe; doses por foco em [Antimicrobianos EV](#tema-antimicrobianos-ev).
+- Germe muito sensível ou foco onde o fármaco concentra: dose baixa da faixa, nunca menos de 1 g/dia no adulto (CIMA).
 
-### Pediatria
+### Infecção grave e *Listeria* — adulto
 
-- Dose por peso, dividida conforme foco e idade.
+> [!dose] 8–16 g/dia EV, em 3 ou 4 doses (CIMA)
 
-- A ficha técnica inclui esquemas pediátricos distintos; consultar dose específica por indicação e faixa etária. Não converter automaticamente a dose adulta (ficha técnica CIMA).
+- Meningite (2 g 4/4 h): ver [Meningite](#tema-meningite). Não reduzir a dose quando melhorar (CIMA).
+- Endocardite: ver [Endocardite](#tema-endocardite).
 
-### Administração
+### Profilaxia de endocardite
 
-- Administrar IV lentamente (5–10 min) ou por infusão (20–30 min), conforme ficha técnica e apresentação (ficha técnica CIMA).
+> [!dose] 2 g EV, 30–60 min antes (CIMA)
+
+- Indicação na conduta [Endocardite](#tema-endocardite).
+- Criança: {peso:50:mg:0:2000} EV, dose única, 30–60 min antes (CIMA).
+
+### Meningite e septicemia — criança
+
+> [!dose] {peso:150-200:mg:0}/dia, a cada 3–4 h (bula)
+
+- Recém-nascido e faixas por idade: ver [Meningite](#tema-meningite).
+
+### Outras infecções — criança < 40 kg
+
+> [!dose] {peso:25-50:mg:0}/dia, a cada 6–8 h (bula)
+
+- Respiratórias e partes moles; gastrointestinais e urinárias: {peso:50:mg:0}/dia (bula).
+- ≥ 40 kg: dose de adulto (bula).
+
+### Duração
+
+- Estreptococo beta-hemolítico: no mínimo 10 dias. Pneumonia: 10–14 dias. Endocardite: 4–6 semanas (CIMA).
+- Nas demais, manter 48 h além da cura, ou até 7 dias sem febre (CIMA).
+
+### Apresentações e preparo
+
+- Frasco de 2 g na ficha espanhola; frascos de 250 mg a 2 g na bula americana.
+- Reconstituir o frasco de 2 g em 10 mL de água para injeção (CIMA).
+- **EV direta:** em pelo menos 5–10 min. **Infusão:** 20–30 min, diluída em SF até no máximo 30 mg/mL (CIMA).
+- Usar logo após o preparo (CIMA).
 
 ## Ajustes
 
 ### Renal
 
-- ClCr >30 mL/min: sem ajuste indicado na ficha técnica; 20–30: cerca de 2/3 da dose; <20: cerca de 1/3. Em ClCr <10 mL/min, espaçar para 12–15 h conforme ficha técnica (CIMA).
+| ClCr (mL/min) | Dose |
+|---|---|
+| > 30 | Normal |
+| 20–30 | 2/3 da dose usual |
+| < 20 | 1/3 da dose usual |
+
+- Insuficiência renal grave: não passar de 1 g a cada 8 h; com ClCr < 10, espaçar para 12–15 h (CIMA).
+- Hemodiálise remove; diálise peritoneal não (CIMA).
+
+### Gestação
+
+- Dados limitados sem efeito adverso; usar quando estritamente indicada (CIMA).
+
+### Lactação
+
+- Passa para o leite: diarreia, candidíase e sensibilização no lactente; pode usar pesando risco e benefício (CIMA).
 
 ## Segurança
 
-### Alertas
+### Contraindicações
 
-- Hipersensibilidade a penicilinas é contraindicação; interromper e tratar reação alérgica grave (ficha técnica CIMA).
-- Diarreia e reações cutâneas podem ocorrer; avaliar suspeita de colite associada a antibiótico (ficha técnica CIMA).
+- Alergia a betalactâmico, confirmada ou presumida (CIMA).
+- Icterícia ou insuficiência hepática por ampicilina no passado (CIMA).
+
+### Alertas graves
+
+- **Anafilaxia**: suspender e tratar (CIMA).
+- **Reações cutâneas graves** (Stevens-Johnson, necrólise, DRESS, pustulose) (CIMA).
+- **Colite pseudomembranosa**: não dar antiperistáltico (CIMA).
+- Convulsão e mioclonia com nível alto, sobretudo no renal (CIMA).
+
+### Efeitos adversos
+
+- Exantema, prurido e urticária; muito mais exantema na mononucleose, CMV e leucemia linfática: evitar (CIMA).
+- Náusea, vômito, diarreia; citopenias (CIMA).
+
+### Interações
+
+- Probenecida aumenta o nível; alopurinol aumenta o exantema (CIMA).
+- Aumenta o efeito do anticoagulante cumarínico e o nível de metotrexato (CIMA).
+- Evitar junto com bacteriostático (CIMA).
+
+### Monitorização
+
+- Em dose alta e prolongada: hemograma, função renal e hepática (CIMA).
+
+### Superdose e reversão
+
+- Cristalúria, lesão renal, hipercalemia e convulsão; sem antídoto, a hemodiálise remove (CIMA).
 
 ## Sobre
 
-### Apresentação e preparo
+### Espectro
 
-- A ficha técnica consultada descreve frasco de 2 g; confirmar concentração e estabilidade após reconstituição (CIMA).
+- Gram-positivos e gram-negativos sem betalactamase (não resiste à enzima) (CIMA).
+- Resistência alta da *E. coli* no Brasil: não usar empírica na urina ([ITU](#tema-itu)).
 
-**Fontes:** cima-ampicilina
+### Farmacocinética
+
+- Meia-vida de 1–2 h (8–20 h na oligúria); eliminação renal (CIMA).
+- Líquor: cerca de 5% do plasma com meninge íntegra e até 50% com inflamação (CIMA).
+
+**Fontes:** cima-ampicilina, fda-ampicilina
