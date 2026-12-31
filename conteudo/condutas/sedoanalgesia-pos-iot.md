@@ -41,7 +41,7 @@ Infusões em mL/h sem máx. definido; titular pela resposta.
 |---|---|---|---|
 | [Propofol](#farmaco-propofol) 1% | 5–50 mcg/kg/min | Puro (10 mg/mL): {peso:0.03-0.3:mL/h:1} | **Preferir a benzodiazepínico**; hipotensão, triglicérides, síndrome da infusão |
 | [Dexmedetomidina](#farmaco-dexmedetomidina) | 0,2–0,7 mcg/kg/h (até 1,4) | 2 mL + 48 mL de SF 0,9% (4 mcg/mL): {peso:0.05-0.175:mL/h:1} | Sedação leve; bradicardia, hipotensão. Sem ataque |
-| [Midazolam](#farmaco-midazolam) | 0,02–0,1 mg/kg/h (máx. 0,2) | 20 mL + 80 mL de SF 0,9% (1 mg/mL): {peso:0.02-0.1:mL/h:1} | Preferir propofol ou dexmedetomidina; acumula em rim e fígado |
+| [Midazolam](#farmaco-midazolam) | 0,02–0,1 mg/kg/h (máx. 0,2) | 20 mL + 80 mL de SF 0,9% (1 mg/mL): {peso:0.02-0.1:mL/h:1} | Preferir [propofol](#farmaco-propofol) ou [dexmedetomidina](#farmaco-dexmedetomidina); acumula em rim e fígado |
 | [Cetamina](#farmaco-cetamina) | 0,1–0,4 mg/kg/h (máx. 2) | 10 mL + 240 mL de SF 0,9% (2 mg/mL): {peso:0.05-0.2:mL/h:1} | Adjuvante, poupa opioide; alucinação |
 
 Infusões em mL/h sem máx. definido; titular pela resposta.
@@ -92,8 +92,8 @@ Infusões em mL/h sem máx. definido; titular pela resposta.
 
 - Dor e ansiedade vêm da doença, da ventilação mecânica, da mobilização e dos procedimentos; dor não tratada se manifesta como agitação.
 - Agitação e delirium têm várias causas somadas: distúrbio metabólico, hipoxemia, hipotensão, sepse, drogas (benzodiazepínicos, anticolinérgicos), ruído, luz, sono interrompido e contenção.
-- Hipótese para o delirium: excesso de dopamina com depleção colinérgica; mecanismo não esclarecido.
-- **Acúmulo:** idoso e disfunção de órgão eliminam mais devagar; no obeso, o propofol em infusão se acumula.
+- Hipótese para o delirium: excesso de [dopamina](#farmaco-dopamina) com depleção colinérgica; mecanismo não esclarecido.
+- **Acúmulo:** idoso e disfunção de órgão eliminam mais devagar; no obeso, o [propofol](#farmaco-propofol) em infusão se acumula.
 
 ## Quadro clínico
 
@@ -139,7 +139,7 @@ Paciente agitado ou brigando com o ventilador: **procurar a causa antes de aumen
 
 - Rara e potencialmente fatal: **acidose metabólica**, hipercalemia, lipemia, rabdomiólise, hepatomegalia, lesão renal, ECG tipo Brugada, insuficiência cardíaca.
 - Risco: infusão > 5 mg/kg/h (cerca de 83 mcg/kg/min) por > 48 h, baixa oferta de oxigênio aos tecidos, lesão neurológica grave, sepse, vasoconstritor, corticoide ou inotrópico em dose alta. **Também ocorre com dose habitual.**
-- **Apareceram os sinais: suspender o propofol.** Dose cada vez maior para o mesmo nível ou necessidade prolongada: considerar outro sedativo.
+- **Apareceram os sinais: suspender o [propofol](#farmaco-propofol).** Dose cada vez maior para o mesmo nível ou necessidade prolongada: considerar outro sedativo.
 
 ## Em outras condutas
 

@@ -20,7 +20,7 @@ Use diante de glicemia capilar alterada: hipoglicemia, cetoacidose (CAD), estado
 |---|---|---|---|
 | Glicose oral | **15–30 g** | Acordado e com via oral ou enteral | Glicemia a cada 15 min; repetir até > 100 mg/dL (SBD) |
 | [Glicose 50%](#farmaco-glicose-50) | **20–50 mL (10–25 g) EV lento** | Alteração de consciência ou sem via oral | Reavaliar em 15 min. A SBD aceita até 30 g. Etilista ou desnutrido: [tiamina](#farmaco-tiamina) antes |
-| Glucagon | **1 mg IM ou SC** | Rebaixado e sem acesso venoso | Puncionar acesso em seguida (SBD) |
+| [Glucagon](#farmaco-glucagon) | **1 mg IM ou SC** | Rebaixado e sem acesso venoso | Puncionar acesso em seguida (SBD) |
 
 - Depois da correção, procurar a causa (insulina, sulfonilureia, jejum, rim) e rever a prescrição.
 - Após excesso de insulina a hipoglicemia **pode voltar**: manter carboidrato e observar ([ficha](#farmaco-insulina-regular)).
@@ -91,7 +91,7 @@ Use diante de glicemia capilar alterada: hipoglicemia, cetoacidose (CAD), estado
 | Dose inicial | Total de 0,2–0,6 U/kg/dia; metade basal (0,1–0,3 U/kg/dia), metade dividida nas refeições |
 | Ajuste | 10–20% da dose total ao dia; aceitando pouca comida, suspender o bolus fixo |
 | Oral | Não usar sulfonilureia nem glinida internado |
-| Crítico (UTI) | Glicemia ≥ 180 em duas medidas: insulina regular EV por protocolo, alvo **140–180**, glicemia a cada 1 h |
+| Crítico (UTI) | Glicemia ≥ 180 em duas medidas: [insulina regular](#farmaco-insulina-regular) EV por protocolo, alvo **140–180**, glicemia a cada 1 h |
 
 - Solução da bomba: 1 U/mL em SF 0,9% (ex.: 100 U em 100 mL); via exclusiva (SBD).
 
@@ -118,13 +118,13 @@ Use diante de glicemia capilar alterada: hipoglicemia, cetoacidose (CAD), estado
 
 ## Diagnóstico diferencial
 
-- Cetoacidose alcoólica, cetose de jejum, acidose lática (metformina), intoxicação por salicilato, metanol ou etilenoglicol (SBD).
+- Cetoacidose alcoólica, cetose de jejum, acidose lática ([metformina](#farmaco-metformina)), intoxicação por salicilato, metanol ou etilenoglicol (SBD).
 - Rebaixamento com osmolalidade efetiva < 320: procurar outra causa.
 
 ## Complicações e prognóstico
 
 - Hipoglicemia e hipocalemia são as complicações mais comuns do tratamento.
-- **Edema cerebral:** cefaleia nova ou piora neurológica nas primeiras 12–24 h; a SBD sugere manitol 0,25–0,5 g/kg.
+- **Edema cerebral:** cefaleia nova ou piora neurológica nas primeiras 12–24 h; a SBD sugere [manitol](#farmaco-manitol) 0,25–0,5 g/kg.
 
 ## Em outras condutas
 

@@ -3,7 +3,7 @@ titulo: Refluxo (DRGE)
 area: gi
 ordem: 11
 tags: DRGE refluxo pirose azia regurgitação esofagite omeprazol pantoprazol IBP vonoprazana alginato
-fontes: fbg-drge-2024, fbg-hpylori-2026
+fontes: fbg-drge-2024, fbg-hpylori-2026, cima-nexium-mups, bula-pepsamar
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -28,10 +28,12 @@ Use diante de azia (pirose) ou regurgitação recorrentes.
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Pantoprazol](#farmaco-pantoprazol)** | 20 mg 1×/dia; esofagite: 40 mg 1×/dia (ficha) | 1ª escolha | 4 a 8 semanas, 30–60 min antes da refeição |
-| [Omeprazol](#farmaco-omeprazol) | Ver ficha | Alternativa | Interage com clopidogrel: ver ficha |
+| [Omeprazol](#farmaco-omeprazol) | Ver ficha | Alternativa | Interage com [clopidogrel](#farmaco-clopidogrel): ver ficha |
+| [Esomeprazol](#farmaco-esomeprazol) | Ver ficha | Alternativa; na troca de IBP | Contraindicado com nelfinavir |
 
-- Alginato ajuda na azia e na regurgitação.
-- Procinéticos (domperidona, bromoprida, metoclopramida) **não** são recomendados para DRGE.
+- [Alginato](#farmaco-alginato) ajuda na azia e na regurgitação.
+- [Antiácido](#farmaco-antiacido-aluminio-magnesio): só alívio rápido do sintoma.
+- Procinéticos ([domperidona](#farmaco-domperidona), [bromoprida](#farmaco-bromoprida), [metoclopramida](#farmaco-metoclopramida)) **não** são recomendados para DRGE.
 
 ### 3. Sem resposta e manutenção
 

@@ -3,7 +3,7 @@ titulo: AVE isquêmico — reconhecimento e reperfusão
 area: neuro
 ordem: 1
 tags: AVC acidente vascular encefálico cerebral déficit focal trombólise trombolítico alteplase rt-PA tenecteplase TNK trombectomia oclusão de grande vaso janela porta-agulha hipertensão permissiva pressão arterial
-fontes: nice-avc, eso-trombolise-2021, eso-tenecteplase-2023, aemps-actilyse, eso-pa-2021, eso-pa-2025, eso-trombectomia-2019, eso-esmint-ponte-2022, eso-basilar-2024, aha-ave-2026-resumo, coverdell-porta-agulha-2018, murphy-avc-2020
+fontes: nice-avc, eso-trombolise-2021, eso-tenecteplase-2023, aemps-actilyse, eso-pa-2021, eso-pa-2025, eso-trombectomia-2019, eso-esmint-ponte-2022, eso-basilar-2024, aha-ave-2026-resumo, coverdell-porta-agulha-2018, murphy-avc-2020, ictus-citicolina-2012
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -35,7 +35,7 @@ Use diante de déficit neurológico focal de início súbito: face, força, fala
 
 - TC normal nas primeiras horas não afasta isquemia nem impede a trombólise.
 - **Meta porta–agulha ≤ 60 min** (≤ 45 min se der).
-- Sem anticoagulante nem heparina recente, não esperar o coagulograma para começar.
+- Sem anticoagulante nem [heparina](#farmaco-heparina) recente, não esperar o coagulograma para começar.
 
 ### 3. Pressão arterial
 
@@ -61,7 +61,7 @@ Use diante de déficit neurológico focal de início súbito: face, força, fala
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Tenecteplase](#farmaco-tenecteplase) | {peso:0.25:mg:1:25} EV em bolus único | Até 4,5 h; **preferir se oclusão de grande vaso** | **Não usar a dose do IAM** |
-| [Alteplase](#farmaco-alteplase) | Total {peso:0.9:mg:1:90}: **10% em bolus** em 1 min ({peso:0.09:mg:1:9}) + restante em **60 min** ({peso:0.81:mg:1:81}) | Até 4,5 h; alternativa à tenecteplase | Não passar de 90 mg |
+| [Alteplase](#farmaco-alteplase) | Total {peso:0.9:mg:1:90}: **10% em bolus** em 1 min ({peso:0.09:mg:1:9}) + restante em **60 min** ({peso:0.81:mg:1:81}) | Até 4,5 h; alternativa à [tenecteplase](#farmaco-tenecteplase) | Não passar de 90 mg |
 
 - Déficit leve e **não incapacitante**: não trombolisar; [dupla antiagregação](#tema-ave-primeiras-48h).
 - Idade > 80 anos não exclui: decidir pelo risco e benefício.
@@ -77,7 +77,7 @@ Da bula europeia da alteplase. Ficha: [alteplase](#farmaco-alteplase) · [tenect
 | Grupo | Não trombolisar se |
 |---|---|
 | Imagem e história | Hemorragia na TC · suspeita de HSA, mesmo com TC normal · hemorragia intracraniana prévia · neoplasia, aneurisma ou cirurgia do sistema nervoso central |
-| Coagulação | INR > 1,7 · heparina nas últimas 48 h com TTPa alto · anticoagulante oral ainda com efeito · plaquetas < 100.000 · diátese hemorrágica |
+| Coagulação | INR > 1,7 · [heparina](#farmaco-heparina) nas últimas 48 h com TTPa alto · anticoagulante oral ainda com efeito · plaquetas < 100.000 · diátese hemorrágica |
 | Sangramento | Sangramento grave atual ou recente · doença ulcerativa ativa ou varizes de esôfago · doença hepática grave |
 | Procedimentos | Cirurgia maior ou trauma importante < 3 meses · punção de vaso não compressível recente · parto < 10 dias |
 | Clínica | PA que não baixa de 185×110 · glicemia < 50 ou > 400 mg/dL · endocardite, pericardite, pancreatite aguda |
@@ -102,6 +102,7 @@ Da bula europeia da alteplase. Ficha: [alteplase](#farmaco-alteplase) · [tenect
 
 - Infarto extenso ou NIHSS baixo com oclusão: discutir com o centro; há casos com benefício.
 - Passou de 4,5 h: encerra a trombólise habitual, **não** a reperfusão.
+- **Neuroprotetor não é rotina:** a [citicolina](#farmaco-citicolina) não mostrou benefício no AVE isquêmico moderado a grave (ICTUS, 2012).
 
 ## Definição
 

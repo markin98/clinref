@@ -26,8 +26,8 @@ Use diante de sangramento nasal ativo ou recorrente.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Oximetazolina | Spray ou algodão embebido | Não parou com a compressão | Recomprimir |
-| [Adrenalina](#farmaco-adrenalina) + lidocaína | Algodão embebido, tópico | Alternativa; anestesia antes de cauterizar | Uso só tópico |
+| [Oximetazolina](#farmaco-oximetazolina) | Spray ou algodão embebido | Não parou com a compressão | Recomprimir |
+| [Adrenalina](#farmaco-adrenalina) + [lidocaína](#farmaco-lidocaina-topica) | Algodão embebido, tópico | Alternativa; anestesia antes de cauterizar | Uso só tópico |
 | [Ácido tranexâmico](#farmaco-acido-tranexamico) | Algodão embebido, tópico | Sangramento anterior, inclusive em antiagregado | Pode evitar o tampão |
 | Nitrato de prata | Toque no ponto visível | Ponto sangrante anterior identificado | **Um lado só do septo** (risco de perfuração) |
 

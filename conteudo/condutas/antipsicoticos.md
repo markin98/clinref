@@ -3,14 +3,14 @@ titulo: Antipsicóticos
 area: psiq
 ordem: 2
 tags: metabólico · EPS · prolactina · QT · troca · desmame · depot · clozapina
-fontes: nice-cg178, huhn-2019, pillinger-2020, keks-2019, horowitz-2021, fda-clozaril, fda-haloperidol-inj, fda-zyprexa, fda-risperdal, fda-abilify, fda-seroquel, fda-lurasidona, anvisa-neozine, fda-clorpromazina, fda-trifluoperazina, anvisa-clopixol-cp, fda-geodon, fda-saphris, fda-vraylar
+fontes: nice-cg178, huhn-2019, pillinger-2020, keks-2019, horowitz-2021, fda-clozaril, fda-haloperidol-inj, fda-zyprexa, fda-risperdal, fda-abilify, fda-seroquel, fda-lurasidona, anvisa-neozine, fda-clorpromazina, fda-trifluoperazina, anvisa-clopixol-cp, fda-geodon, fda-saphris, fda-vraylar, br-neuleptil
 status: revisado
 atualizado: 2026-12-30
 ---
 
 Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e interações estão na ficha de cada fármaco.**
 
-> [!nota] **Escolher principalmente pelo efeito adverso.** Os antipsicóticos diferem mais em efeitos adversos que em eficácia. A clozapina é a exceção clara; amissulprida, olanzapina e risperidona também superaram vários outros em sintomas totais.
+> [!nota] **Escolher principalmente pelo efeito adverso.** Os antipsicóticos diferem mais em efeitos adversos que em eficácia. A [clozapina](#farmaco-clozapina) é a exceção clara; amissulprida, [olanzapina](#farmaco-olanzapina) e [risperidona](#farmaco-risperidona) também superaram vários outros em sintomas totais.
 
 ## Escolha pelo contexto
 
@@ -18,13 +18,13 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 |---|---|
 | Agitação aguda | [Agitação](#tema-agitacao) |
 | Antes de iniciar e no seguimento | [Monitorização](#tema-monitorizacao-interacoes) |
-| Peso, diabetes, dislipidemia | Preferir aripiprazol, lurasidona, [ziprasidona](#farmaco-ziprasidona) ou [cariprazina](#farmaco-cariprazina); **olanzapina e clozapina são as piores** |
-| Sintomas extrapiramidais | Clozapina, quetiapina, olanzapina em dose baixa ou aripiprazol |
-| Hiperprolactinemia | Aripiprazol, [asenapina](#farmaco-asenapina) ou quetiapina |
-| Risco de QT longo | Lurasidona ou aripiprazol; evitar [ziprasidona](#farmaco-ziprasidona) |
+| Peso, diabetes, dislipidemia | Preferir [aripiprazol](#farmaco-aripiprazol), [lurasidona](#farmaco-lurasidona), [ziprasidona](#farmaco-ziprasidona) ou [cariprazina](#farmaco-cariprazina); **[olanzapina](#farmaco-olanzapina) e [clozapina](#farmaco-clozapina) são as piores** |
+| Sintomas extrapiramidais | [Clozapina](#farmaco-clozapina), [quetiapina](#farmaco-quetiapina), [olanzapina](#farmaco-olanzapina) em dose baixa ou [aripiprazol](#farmaco-aripiprazol) |
+| Hiperprolactinemia | [Aripiprazol](#farmaco-aripiprazol), [asenapina](#farmaco-asenapina) ou [quetiapina](#farmaco-quetiapina) |
+| Risco de QT longo | [Lurasidona](#farmaco-lurasidona) ou [aripiprazol](#farmaco-aripiprazol); evitar [ziprasidona](#farmaco-ziprasidona) |
 | Depressão bipolar | [Quetiapina](#farmaco-quetiapina), [lurasidona](#farmaco-lurasidona) ou [cariprazina](#farmaco-cariprazina) |
 | Má adesão ou preferência do paciente | Injetável de ação prolongada |
-| Falha de 2 antipsicóticos em dose e tempo adequados | **Oferecer clozapina** (ao menos um dos dois sendo de 2ª geração) |
+| Falha de 2 antipsicóticos em dose e tempo adequados | **Oferecer [clozapina](#farmaco-clozapina)** (ao menos um dos dois sendo de 2ª geração) |
 | Idoso com demência | **Aumenta a mortalidade**; ver o alerta de cada ficha |
 
 ## 1ª geração (típicos)
@@ -36,13 +36,14 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 | [Zuclopentixol](#farmaco-zuclopentixol) | Oral, Acuphase (2–3 dias) e depot | Extrapiramidal e sedação |
 | [Clorpromazina](#farmaco-clorpromazina) | Baixa potência, sedativa | Hipotensão postural, anticolinérgico, fotossensibilidade |
 | [Levomepromazina](#farmaco-levomepromazina) | Fenotiazina sedativa | Hipotensão: deitado 1 h após as primeiras doses |
+| [Periciazina](#farmaco-periciazina) | Fenotiazina; usada em distúrbios de comportamento, há em gotas | Glaucoma de ângulo fechado, retenção urinária, agranulocitose prévia |
 
 ## 2ª geração (atípicos)
 
 | Fármaco | Pesa a favor | Preço a pagar |
 |---|---|---|
 | [Risperidona](#farmaco-risperidona) | Esquizofrenia, mania, irritabilidade no autismo | Prolactina alta; **acima de 6 mg/dia** mais extrapiramidal sem ganho |
-| [Paliperidona](#farmaco-paliperidona) | Depot mensal, trimestral ou semestral | Prolactina alta; soma com risperidona |
+| [Paliperidona](#farmaco-paliperidona) | Depot mensal, trimestral ou semestral | Prolactina alta; soma com [risperidona](#farmaco-risperidona) |
 | [Olanzapina](#farmaco-olanzapina) | Esquizofrenia e mania; tem IM | **Metabólico alto**; IM não associar a benzodiazepínico parenteral |
 | [Quetiapina](#farmaco-quetiapina) | Depressão e mania bipolar; pouco extrapiramidal | Sedação, hipotensão, peso, QT. Insônia não é indicação de bula |
 | [Lurasidona](#farmaco-lurasidona) | Metabólico baixo; depressão bipolar | Acatisia; **tomar com ≥ 350 kcal** |
@@ -73,13 +74,13 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 |---|---|
 | Cruzada (reduz um enquanto sobe o outro) | A mais usada |
 | Manter o atual, subir o novo e só depois retirar | Alto risco de recaída; mais efeitos somados e risco de nunca completar |
-| Direta (para um e começa o outro no dia seguinte) | Possível saindo de aripiprazol; **evitar saindo de clozapina** |
-| Depot para oral | Começar o oral na data da próxima injeção (clozapina: titular devagar) |
+| Direta (para um e começa o outro no dia seguinte) | Possível saindo de [aripiprazol](#farmaco-aripiprazol); **evitar saindo de [clozapina](#farmaco-clozapina)** |
+| Depot para oral | Começar o oral na data da próxima injeção ([clozapina](#farmaco-clozapina): titular devagar) |
 | Oral para depot | Seguir a [ficha](#farmaco-paliperidona) do depot: alguns exigem manter o oral |
 
 - Não deixar intervalo sem antipsicótico entre um e outro.
-- Entrando em aripiprazol ou quetiapina, a bula manda **encurtar a sobreposição**; saindo para risperidona, retirar o anterior aos poucos.
-- Saindo de clorpromazina, clozapina, olanzapina ou quetiapina: **rebote colinérgico** (náusea, vômito, sudorese, cefaleia, insônia, inquietação). Não confundir com recaída.
+- Entrando em [aripiprazol](#farmaco-aripiprazol) ou [quetiapina](#farmaco-quetiapina), a bula manda **encurtar a sobreposição**; saindo para [risperidona](#farmaco-risperidona), retirar o anterior aos poucos.
+- Saindo de [clorpromazina](#farmaco-clorpromazina), [clozapina](#farmaco-clozapina), [olanzapina](#farmaco-olanzapina) ou quetiapina: **rebote colinérgico** (náusea, vômito, sudorese, cefaleia, insônia, inquietação). Não confundir com recaída.
 
 ## Retirada
 

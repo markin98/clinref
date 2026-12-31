@@ -40,7 +40,7 @@ Use diante de hipotermia, exaustão pelo calor ou suspeita de intermação. Medi
 
 > [!resumo] poucos choques e drogas abaixo de 30 °C · reanimar aquecendo
 
-- **Abaixo de 30 °C:** até 3 choques; se a FV persistir, esperar passar de 30 °C. **Sem adrenalina.** Amiodarona 300 mg na FV/TV, sem repetir.
+- **Abaixo de 30 °C:** até 3 choques; se a FV persistir, esperar passar de 30 °C. **Sem adrenalina.** [Amiodarona](#farmaco-amiodarona) 300 mg na FV/TV, sem repetir.
 - **30–35 °C:** [adrenalina](#farmaco-adrenalina) 1 mg a cada **6–10 min**.
 - Abaixo de 28 °C, se não der para manter a RCP, fazer RCP intermitente ou adiar.
 

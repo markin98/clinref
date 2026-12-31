@@ -17,7 +17,7 @@ Use diante de suspeita de meningite bacteriana: febre, cefaleia, rigidez de nuca
 > [!resumo] hemocultura · punção se segura · antibiótico na 1ª hora
 
 - **Antibiótico EV em até 1 h da chegada**, depois de hemocultura e punção lombar.
-- Se a punção for atrasar (TC, instabilidade): hemocultura, dexametasona e antibiótico já.
+- Se a punção for atrasar (TC, instabilidade): hemocultura, [dexametasona](#farmaco-dexametasona) e antibiótico já.
 - Precaução para gotículas na suspeita de meningococo, até 24 h de antibiótico eficaz.
 
 | Situação | O que fazer |
@@ -39,7 +39,7 @@ Use diante de suspeita de meningite bacteriana: febre, cefaleia, rigidez de nuca
 | [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 a 12/12 h; no grave, ataque de 20–35 mg/kg (máx. 3 g) — máx. 4,5 g/dia | Risco de pneumococo resistente a cefalosporina | Nunca sozinha; dosar nível sérico. |
 | [Aciclovir](#farmaco-aciclovir) | {peso:10:mg:0} EV 8/8 h, em 1 h — sem máx. definido na fonte | Encefalite herpética no diferencial | Ajustar à função renal. |
 
-- **Anafilaxia a betalactâmico:** [cloranfenicol](#farmaco-cloranfenicol); com risco de Listeria, somar sulfametoxazol-trimetoprima (NICE). Chamar a infectologia.
+- **Anafilaxia a betalactâmico:** [cloranfenicol](#farmaco-cloranfenicol); com risco de Listeria, somar [sulfametoxazol-trimetoprima](#farmaco-sulfametoxazol-trimetoprima) (NICE). Chamar a infectologia.
 - Alergia não grave: pode usar a ceftriaxona.
 - Dexametasona: se atrasou menos de 12 h do antibiótico, dar assim que possível.
 
@@ -48,7 +48,7 @@ Use diante de suspeita de meningite bacteriana: febre, cefaleia, rigidez de nuca
 | Situação | O que fazer |
 |---|---|
 | 0–7 dias | [Ampicilina](#farmaco-ampicilina) 150 mg/kg/dia (8/8 h) + cefotaxima 100–150 mg/kg/dia (8/8 a 12/12 h). |
-| 8 dias a 2 meses | [Ampicilina](#farmaco-ampicilina) 200 mg/kg/dia (6/6 a 8/8 h) + cefotaxima 150–200 mg/kg/dia (6/6 a 8/8 h). Acima de 28 dias, decidir a dexametasona com a infectologia. |
+| 8 dias a 2 meses | [Ampicilina](#farmaco-ampicilina) 200 mg/kg/dia (6/6 a 8/8 h) + cefotaxima 150–200 mg/kg/dia (6/6 a 8/8 h). Acima de 28 dias, decidir a [dexametasona](#farmaco-dexametasona) com a infectologia. |
 | Acima de 2 meses | [Ceftriaxona](#farmaco-ceftriaxona) 100 mg/kg/dia (máx. 4 g), 1×/dia ou 12/12 h (ou cefotaxima). |
 | Pneumococo resistente possível (1 mês ou mais) | Somar [vancomicina](#farmaco-vancomicina) 60–80 mg/kg/dia, 6/6 a 8/8 h (máx. 3,6 g/dia; ASHP/IDSA 2020). |
 
@@ -67,7 +67,7 @@ Use diante de suspeita de meningite bacteriana: febre, cefaleia, rigidez de nuca
 | Enterobactérias; *Listeria* ([ampicilina](#farmaco-ampicilina)) | 21 dias. |
 | Líquor bacteriano sem agente identificado | 10 dias, se houver recuperação. |
 
-- **Dexametasona:** manter se pneumococo ou *Haemophilus*; **suspender nos outros agentes**. Sem agente, decidir com a infectologia.
+- **[Dexametasona](#farmaco-dexametasona):** manter se pneumococo ou *Haemophilus*; **suspender nos outros agentes**. Sem agente, decidir com a infectologia.
 
 ### 4. Notificar e proteger os contatos
 
@@ -80,10 +80,10 @@ Use diante de suspeita de meningite bacteriana: febre, cefaleia, rigidez de nuca
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Rifampicina | ≥ 1 mês: 10 mg/kg (máx. 600 mg) 12/12 h por 2 dias; < 1 mês: 5 mg/kg | **Meningococo**, escolha | Avaliar risco-benefício na gestante. |
+| [Rifampicina](#farmaco-rifampicina) | ≥ 1 mês: 10 mg/kg (máx. 600 mg) 12/12 h por 2 dias; < 1 mês: 5 mg/kg | **Meningococo**, escolha | Avaliar risco-benefício na gestante. |
 | [Ceftriaxona](#farmaco-ceftriaxona) | IM, dose única: 250 mg; < 12 anos, 125 mg | Meningococo, alternativa | Preferida na gestante pela diretriz alemã. |
 | [Ciprofloxacino](#farmaco-ciprofloxacino) | 500 mg VO, dose única | Meningococo, adulto | Não usar na gestação nem na lactação. |
-| Rifampicina | ≥ 1 mês: 20 mg/kg (máx. 600 mg) 1×/dia por 4 dias; < 1 mês: 10 mg/kg | ***Haemophilus influenzae* b** | Indicada quando há criança vulnerável no convívio (abaixo). |
+| [Rifampicina](#farmaco-rifampicina) | ≥ 1 mês: 20 mg/kg (máx. 600 mg) 1×/dia por 4 dias; < 1 mês: 10 mg/kg | ***Haemophilus influenzae* b** | Indicada quando há criança vulnerável no convívio (abaixo). |
 
 - *Haemophilus* b: no domicílio, se houver menor de 4 anos sem vacinação completa ou criança imunocomprometida.
 - O paciente também recebe a profilaxia antes da alta, salvo se tratado com ceftriaxona (ou cefotaxima, no *Haemophilus*).

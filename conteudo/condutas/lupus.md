@@ -3,7 +3,7 @@ titulo: Lúpus e nefrite lúpica
 area: reumato
 ordem: 2
 tags: LES lupus eritematoso sistêmico FAN anti-DNA complemento nefrite proteinúria hidroxicloroquina ciclofosfamida micofenolato belimumabe asa de borboleta
-fontes: pcdt-lupus-2022, sbr-nefrite-lupica-2024
+fontes: pcdt-lupus-2022, sbr-nefrite-lupica-2024, br-omcilon-orabase
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -57,7 +57,7 @@ Use diante de suspeita de lúpus (pele, articulação, serosa, sangue, rim ou si
 | **[Hidroxicloroquina](#farmaco-hidroxicloroquina)** | {peso:5:mg/dia:0:400} (obeso: peso ideal) | Todos, salvo contraindicação | Contínua; fundo de olho e OCT |
 | [Prednisona](#farmaco-prednisona) | Baixa < 7,5; moderada 7,5–30; alta 30–100 mg/dia | Atividade, pela gravidade | Menor dose; manutenção < 7,5 mg/dia |
 
-- Protetor solar e barreira física; parar de fumar; vitamina D; PA < 130 × 80 e LDL < 100.
+- Protetor solar e barreira física; parar de fumar; [vitamina D](#farmaco-vitamina-d); PA < 130 × 80 e LDL < 100.
 - Vacinas em dia; **sem vírus vivo** no imunossuprimido.
 - Antes de imunossupressor ou prednisona > 20 mg/dia: TB ativa e latente, sífilis, hepatites, HIV; tratar estrongiloides empiricamente.
 - Contracepção: pouco ou nenhum estrogênio; nenhum estrogênio com risco trombótico. Engravidar só com doença inativa.
@@ -68,14 +68,15 @@ Use diante de suspeita de lúpus (pele, articulação, serosa, sangue, rim ou si
 
 | Situação | O que fazer |
 |---|---|
-| Pele localizada | Fotoproteção, corticoide tópico, hidroxicloroquina |
-| Pele refratária | [Metotrexato](#farmaco-metotrexato) 10–25 mg/semana ou [azatioprina](#farmaco-azatioprina); talidomida só sem chance de gravidez |
-| Artrite | AINE (sem nefrite), antimalárico ou corticoide; refratária: metotrexato |
-| Pleurite e pericardite | AINE; se não responde, corticoide em dose moderada e azatioprina |
-| Miocardite | Corticoide em dose alta ou pulso; azatioprina ou [ciclofosfamida](#farmaco-ciclofosfamida) |
-| Hemólise ou plaquetopenia | Corticoide; refratária: azatioprina, ciclosporina ou danazol |
-| Neurológico grave | Corticoide imunossupressor; sem resposta: ciclofosfamida |
-| Não consegue baixar a prednisona a 7,5 mg | Somar azatioprina ou metotrexato |
+| Pele localizada | Fotoproteção, corticoide tópico, [hidroxicloroquina](#farmaco-hidroxicloroquina) |
+| Úlcera na boca | [Triancinolona em orabase](#farmaco-triancinolona-orabase); afastar infecção (contraindica); sem reparo em 7 dias, investigar |
+| Pele refratária | [Metotrexato](#farmaco-metotrexato) 10–25 mg/semana ou [azatioprina](#farmaco-azatioprina); [talidomida](#farmaco-talidomida) só sem chance de gravidez |
+| Artrite | AINE (sem nefrite), antimalárico ou corticoide; refratária: [metotrexato](#farmaco-metotrexato) |
+| Pleurite e pericardite | AINE; se não responde, corticoide em dose moderada e [azatioprina](#farmaco-azatioprina) |
+| Miocardite | Corticoide em dose alta ou pulso; [azatioprina](#farmaco-azatioprina) ou [ciclofosfamida](#farmaco-ciclofosfamida) |
+| Hemólise ou plaquetopenia | Corticoide; refratária: [azatioprina](#farmaco-azatioprina), [ciclosporina](#farmaco-ciclosporina) ou danazol |
+| Neurológico grave | Corticoide imunossupressor; sem resposta: [ciclofosfamida](#farmaco-ciclofosfamida) |
+| Não consegue baixar a [prednisona](#farmaco-prednisona) a 7,5 mg | Somar [azatioprina](#farmaco-azatioprina) ou [metotrexato](#farmaco-metotrexato) |
 
 - [Belimumabe](#farmaco-belimumabe): doença ativa apesar do tratamento padrão; não está no SUS para lúpus (PCDT).
 
@@ -93,11 +94,11 @@ Use diante de suspeita de lúpus (pele, articulação, serosa, sangue, rim ou si
 | **[Ciclofosfamida](#farmaco-ciclofosfamida)** | 500 mg EV a cada 15 dias, 6 doses (Euro-Lupus) | Alternativa; má adesão oral | Depois, manutenção |
 | [Metilprednisolona](#farmaco-metilprednisolona) | 500 mg/dia (250–750), 1–3 dias | Indução | Classe V: até 500 mg |
 | [Prednisona](#farmaco-prednisona) | 0,5 mg/kg/dia (0,25–0,7) | Após o pulso | Chegar a ≤ 5 mg/dia em 3–6 meses |
-| [Belimumabe](#farmaco-belimumabe) | 10 mg/kg EV, com micofenolato ou ciclofosfamida | Casos selecionados | Ver ficha |
+| [Belimumabe](#farmaco-belimumabe) | 10 mg/kg EV, com [micofenolato](#farmaco-micofenolato) ou [ciclofosfamida](#farmaco-ciclofosfamida) | Casos selecionados | Ver ficha |
 
-- Falta de resposta: micofenolato + tacrolimo; refratária: [rituximabe](#farmaco-rituximabe).
+- Falta de resposta: micofenolato + [tacrolimo](#farmaco-tacrolimo); refratária: [rituximabe](#farmaco-rituximabe).
 - Não repetir pulso mensal de corticoide na indução.
-- Classe V pura: corticoide com micofenolato, ciclofosfamida, azatioprina ou inibidor de calcineurina.
+- Classe V pura: corticoide com micofenolato, ciclofosfamida, [azatioprina](#farmaco-azatioprina) ou inibidor de calcineurina.
 
 ### 6. Nefrite — manutenção e metas
 
@@ -108,7 +109,7 @@ Use diante de suspeita de lúpus (pele, articulação, serosa, sangue, rim ou si
 | **[Micofenolato](#farmaco-micofenolato)** | 1–2 g/dia | Quem induziu com ele | 3–5 anos; teratogênico |
 | [Azatioprina](#farmaco-azatioprina) | 2 mg/kg/dia | Alternativa; planeja gravidez | 3–5 anos |
 
-- Ciclofosfamida **não** é manutenção. Sem micofenolato nem azatioprina: tacrolimo, ciclosporina ou leflunomida.
+- [Ciclofosfamida](#farmaco-ciclofosfamida) **não** é manutenção. Sem micofenolato nem azatioprina: [tacrolimo](#farmaco-tacrolimo), [ciclosporina](#farmaco-ciclosporina) ou [leflunomida](#farmaco-leflunomida).
 
 | Prazo | Meta (com função renal estável) |
 |---|---|
@@ -130,7 +131,7 @@ Use diante de suspeita de lúpus (pele, articulação, serosa, sangue, rim ou si
 
 ## Complicações e prognóstico
 
-- Dano acumulado piora com atividade e com prednisona contínua acima de 7,5 mg/dia.
+- Dano acumulado piora com atividade e com [prednisona](#farmaco-prednisona) contínua acima de 7,5 mg/dia.
 - Aterosclerose precoce, trombose (antifosfolípide), osteonecrose, osteoporose, infecção.
 
 ## Em outras condutas

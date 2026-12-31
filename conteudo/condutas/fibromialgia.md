@@ -40,7 +40,7 @@ Use diante de dor difusa há meses, com fadiga e sono não reparador, sem inflam
 | [Pregabalina](#farmaco-pregabalina) | Ver ficha | Dor, sono | Tontura, sedação; rim |
 | [Ciclobenzaprina](#farmaco-ciclobenzaprina) | 5–10 mg ao deitar | Sono ruim | Sedação |
 
-- **Não usar opioide.** Sem evidência para AINE ou analgésico simples, ISRS, gabapentina, canabinoide.
+- **Não usar opioide.** Sem evidência para AINE ou analgésico simples, ISRS, [gabapentina](#farmaco-gabapentina), canabinoide.
 - Duloxetina e pregabalina não foram incorporadas ao SUS para fibromialgia.
 
 ### 4. Encaminhar

@@ -19,8 +19,8 @@ Use para controlar dispneia, náusea, delirium e secreção em cuidados paliativ
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Morfina](#farmaco-morfina) | 5 mg VO ou 2 mg EV/SC a cada 4–6 h; ajustar a cada 24 h | Virgem de opioide, dispneia moderada a intensa | Constipação e sonolência. |
-| Codeína | 30 mg VO a cada 4–6 h | Dispneia leve | Constipação. |
-| Opioide em uso | Aumentar 25%; nas crises, resgate de morfina de 10–15% da dose diária | Já usa opioide | Reavaliar. |
+| [Codeína](#farmaco-codeina) | 30 mg VO a cada 4–6 h | Dispneia leve | Constipação. |
+| Opioide em uso | Aumentar 25%; nas crises, resgate de [morfina](#farmaco-morfina) de 10–15% da dose diária | Já usa opioide | Reavaliar. |
 | [Lorazepam](#farmaco-lorazepam) | 0,5–1 mg VO até 6/6 h | Ansiedade associada | Não usar sem o opioide. |
 
 - **O₂ só no hipoxêmico.** Ventilador, janela aberta, posição e técnicas de respiração ajudam.
@@ -33,12 +33,12 @@ Use para controlar dispneia, náusea, delirium e secreção em cuidados paliativ
 | Situação | O que fazer |
 |---|---|
 | Por opioide | [Haloperidol](#farmaco-haloperidol) em dose baixa; [metoclopramida](#farmaco-metoclopramida) se gastroparesia; se persistir, rotacionar o opioide. |
-| Química (fármaco, metabólica) | Haloperidol 1–2 mg EV/SC 2–3×/dia; metoclopramida 10 mg EV/VO 8/8 h; ou [ondansetrona](#farmaco-ondansetrona) 4–8 mg EV 8/8 h. |
-| Estase gástrica | Metoclopramida 10 mg 8/8 h ou bromoprida 10 mg 3×/dia. |
-| Obstrução intestinal maligna | Haloperidol 2–6 mg/dia; somar ondansetrona (até 24 mg/dia) ou dimenidrinato (até 400 mg/dia); [octreotida](#farmaco-octreotida) 50–100 mcg SC a cada 8–12 h ou escopolamina; corticoide; pouca hidratação, considerar sonda. |
+| Química (fármaco, metabólica) | [Haloperidol](#farmaco-haloperidol) 1–2 mg EV/SC 2–3×/dia; [metoclopramida](#farmaco-metoclopramida) 10 mg EV/VO 8/8 h; ou [ondansetrona](#farmaco-ondansetrona) 4–8 mg EV 8/8 h. |
+| Estase gástrica | [Metoclopramida](#farmaco-metoclopramida) 10 mg 8/8 h ou [bromoprida](#farmaco-bromoprida) 10 mg 3×/dia. |
+| Obstrução intestinal maligna | [Haloperidol](#farmaco-haloperidol) 2–6 mg/dia; somar [ondansetrona](#farmaco-ondansetrona) (até 24 mg/dia) ou [dimenidrinato](#farmaco-dimenidrinato) (até 400 mg/dia); [octreotida](#farmaco-octreotida) 50–100 mcg SC a cada 8–12 h ou [escopolamina](#farmaco-escopolamina); corticoide; pouca hidratação, considerar sonda. |
 | Hipertensão intracraniana | Corticoide ([dexametasona](#farmaco-dexametasona)). |
 
-- Não somar mecanismos opostos (metoclopramida com escopolamina ou com ondansetrona).
+- Não somar mecanismos opostos (metoclopramida com [escopolamina](#farmaco-escopolamina) ou com ondansetrona).
 
 ### 3. Delirium e agitação
 
@@ -64,9 +64,9 @@ Use para controlar dispneia, náusea, delirium e secreção em cuidados paliativ
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Escopolamina](#farmaco-escopolamina) | 20 mg EV ou SC até 6/6 h; infusão SC 40–120 mg/dia | Sororoca; broncorreia | **A bula limita a 100 mg/dia** (uso em cólica). |
-| Atropina colírio 1% | 2 gotas sublinguais até 2/2 h | Sororoca, alternativa | Uso fora da bula. |
+| [Atropina](#farmaco-atropina) colírio 1% | 2 gotas sublinguais até 2/2 h | Sororoca, alternativa | Uso fora da bula. |
 | [Ipratrópio](#farmaco-ipratropio) inalatório | Até 40 gotas 4/4 h | Broncorreia | — |
-| Codeína | 10–20 mg VO até 4/4 h | Tosse | Já em morfina: aumentar até 25% da dose diária. |
+| [Codeína](#farmaco-codeina) | 10–20 mg VO até 4/4 h | Tosse | Já em [morfina](#farmaco-morfina): aumentar até 25% da dose diária. |
 
 - Na sororoca, rever hidratação e dieta enteral que aumentam a secreção, e explicar à família.
 

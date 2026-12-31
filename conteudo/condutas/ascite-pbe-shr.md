@@ -62,8 +62,8 @@ Use na avaliação de ascite em pessoa com cirrose, suspeita de peritonite bacte
 
 | Situação | O que fazer |
 |---|---|
-| Já teve PBE | Norfloxacino 400 mg/dia; avaliar transplante |
-| Proteína na ascite < 1,5 g/dL com Child ≥ 9 e bilirrubina ≥ 3, mais disfunção renal ou hiponatremia | Norfloxacino 400 mg/dia |
+| Já teve PBE | [Norfloxacino](#farmaco-norfloxacino) 400 mg/dia; avaliar transplante |
+| Proteína na ascite < 1,5 g/dL com Child ≥ 9 e bilirrubina ≥ 3, mais disfunção renal ou hiponatremia | [Norfloxacino](#farmaco-norfloxacino) 400 mg/dia |
 | Sangramento digestivo | Ver [hemorragia digestiva](#tema-hemorragia-digestiva) |
 
 ### 5. Lesão renal e SHR
@@ -76,7 +76,7 @@ Use na avaliação de ascite em pessoa com cirrose, suspeita de peritonite bacte
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Terlipressina](#farmaco-terlipressina)** | 1 mg EV 6/6 h; dobrar se a creatinina cair < 30% | SHR | **Não iniciar com SpO₂ < 90%**; isquemia; máximo na ficha |
-| **Albumina** | 20–40 g/dia | Junto da terlipressina | Reduzir se houver sobrecarga |
+| **Albumina** | 20–40 g/dia | Junto da [terlipressina](#farmaco-terlipressina) | Reduzir se houver sobrecarga |
 
 - Critérios de resposta, quando subir a dose e quando parar: [ficha da terlipressina](#farmaco-terlipressina).
 - Avaliar para transplante.

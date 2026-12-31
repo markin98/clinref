@@ -31,6 +31,7 @@ Use diante de lombalgia inflamatória em jovem, artrite assimétrica, dactilite,
 
 - Exercício e fisioterapia contínuos são essenciais.
 - Psoriásica com artrite periférica: [metotrexato](#farmaco-metotrexato) é a 1ª escolha ([leflunomida](#farmaco-leflunomida) ou [sulfassalazina](#farmaco-sulfassalazina) como alternativas).
+- Artrite psoriásica: [ciclosporina](#farmaco-ciclosporina) é outra opção do PCDT, iniciada e ajustada pelo especialista.
 - Espondilite com artrite periférica: infiltração, AINE e depois sulfassalazina.
 - **Na coluna, metotrexato e sulfassalazina não resolvem**; corticoide em dose alta não ajuda.
 

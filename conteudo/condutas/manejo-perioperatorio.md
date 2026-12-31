@@ -23,7 +23,7 @@ Use na avaliação pré-operatória de **cirurgia não cardíaca**: o que pedir 
 | ECG | Suspeita de doença cardiovascular; cirurgia de risco intermediário ou alto; risco calculado intermediário ou alto; diabetes; obesidade; acima de 40 anos |
 | Raio X de tórax | Suspeita de doença cardiorrespiratória; acima de 40 anos; cirurgia de médio ou grande porte, sobretudo intratorácica ou intra-abdominal |
 | Hemograma | Suspeita de anemia ou doença crônica associada; doença hematológica ou hepática; porte médio ou grande com chance de transfusão; acima de 40 anos |
-| Coagulação | Varfarina; insuficiência hepática; história de sangramento; porte médio ou grande |
+| Coagulação | [Varfarina](#farmaco-varfarina); insuficiência hepática; história de sangramento; porte médio ou grande |
 | Creatinina | Nefropatia, diabetes, hipertensão, insuficiência hepática ou cardíaca (sem resultado em 12 meses); porte médio ou grande; acima de 40 anos |
 | Glicemia e HbA1c | Todo diabético |
 | Ecocardiograma | Só com suspeita de cardiopatia; não é rotina |
@@ -38,10 +38,10 @@ Use na avaliação pré-operatória de **cirurgia não cardíaca**: o que pedir 
 | Fármaco e situação | Antes da cirurgia |
 |---|---|
 | [AAS](#farmaco-acido-acetilsalicilico), prevenção **primária** | Suspender 7 dias |
-| AAS, prevenção **secundária** | **Manter** 100 mg/dia; suspender 7 dias só em neurocirurgia, ressecção transuretral de próstata ou sangramento proibitivo |
+| [AAS](#farmaco-acido-acetilsalicilico), prevenção **secundária** | **Manter** 100 mg/dia; suspender 7 dias só em neurocirurgia, ressecção transuretral de próstata ou sangramento proibitivo |
 | [Clopidogrel](#farmaco-clopidogrel) | 5 dias (em monoterapia, pode manter se o sangramento for de baixo risco) |
-| Ticagrelor | 5 dias |
-| Prasugrel | 7 dias |
+| [Ticagrelor](#farmaco-ticagrelor) | 5 dias |
+| [Prasugrel](#farmaco-prasugrel) | 7 dias |
 
 - Em dupla antiagregação: manter o AAS e suspender o inibidor de P2Y12 nos prazos acima; **não fazer ponte com heparina de baixo peso**.
 
@@ -77,7 +77,7 @@ Use na avaliação pré-operatória de **cirurgia não cardíaca**: o que pedir 
 | Fármaco | Sangramento baixo | Sangramento alto |
 |---|---|---|
 | [Dabigatrana](#farmaco-dabigatrana), ClCr ≥ 50 | 24 h | 48 h |
-| Dabigatrana, ClCr < 50 | 48 h | 96 h |
+| [Dabigatrana](#farmaco-dabigatrana), ClCr < 50 | 48 h | 96 h |
 | [Rivaroxabana](#farmaco-rivaroxabana) | 24 h (48 h se ClCr 15–30) | 48 h |
 | [Apixabana](#farmaco-apixabana) | 24 h (48 h se ClCr 15–50) | 48 h |
 | Edoxabana | 24 h | 48–72 h |
@@ -96,7 +96,7 @@ Use na avaliação pré-operatória de **cirurgia não cardíaca**: o que pedir 
 | Betabloqueador em uso | **Manter**; não iniciar nos 7 dias antes da cirurgia |
 | Estatina em uso | Manter |
 | Anti-hipertensivos (IECA/BRA, bloqueador de cálcio, diurético) | Podem ser mantidos; suspensão em casos selecionados |
-| Clonidina em uso | Manter |
+| [Clonidina](#farmaco-clonidina) em uso | Manter |
 | [Metformina](#farmaco-metformina) | Suspender enquanto houver jejum ou restrição de líquido |
 | [Dapagliflozina](#farmaco-dapagliflozina) e [empagliflozina](#farmaco-empagliflozina) | Suspender ao menos 3 dias antes |
 | [Semaglutida](#farmaco-semaglutida) | Avisar o anestesista: risco de aspiração mesmo em jejum |

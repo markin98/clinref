@@ -3,7 +3,7 @@ titulo: Hepatites virais
 area: infecto
 ordem: 19
 tags: hepatite A B C D HBsAg anti-HBs anti-HBc HBV-DNA anti-HCV HCV-RNA APRI sofosbuvir daclatasvir velpatasvir icterícia vacina
-fontes: ms-guia-hepatites-2025, conitec-pcdt-hepc-2026
+fontes: ms-guia-hepatites-2025, conitec-pcdt-hepc-2026, bula-maviret, fda-vosevi
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -16,7 +16,7 @@ Use diante de icterícia, transaminases altas, teste rápido reagente ou rastrei
 
 > [!resumo] INR > 1,5 ou encefalopatia vai ao hospital · notificar
 
-- **Ao hospital:** INR > 1,5 (TP > 4 s acima do controle) sem resposta à vitamina K, sonolência, agitação, asterixe ou coma, vômitos recorrentes, febre prolongada, hemorragia.
+- **Ao hospital:** INR > 1,5 (TP > 4 s acima do controle) sem resposta à [vitamina K](#farmaco-vitamina-k), sonolência, agitação, asterixe ou coma, vômitos recorrentes, febre prolongada, hemorragia.
 - Pedir ALT, AST, bilirrubinas, albumina e INR.
 - Toda hepatite viral é de notificação.
 
@@ -64,11 +64,12 @@ APRI = (AST ÷ limite superior da AST) × 100 ÷ plaquetas (mil/mm³). Também: 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Sofosbuvir 400 mg + daclatasvir 60 mg | 1×/dia por 12 semanas | APRI < 1, sem cirrose (≥ 12 anos ou ≥ 30 kg) | Manejo na atenção primária |
-| Sofosbuvir/velpatasvir 400/100 mg | 1×/dia por 12 semanas | APRI ≥ 1 ou cirrose compensada | Encaminhar |
-| Sofosbuvir/velpatasvir 400/100 mg | 1×/dia por 24 semanas | Cirrose descompensada | Especialista |
+| [Sofosbuvir](#farmaco-sofosbuvir) 400 mg + [daclatasvir](#farmaco-daclatasvir) 60 mg | 1×/dia por 12 semanas | APRI < 1, sem cirrose (≥ 12 anos ou ≥ 30 kg) | Manejo na atenção primária |
+| [Sofosbuvir/velpatasvir](#farmaco-sofosbuvir-velpatasvir) 400/100 mg | 1×/dia por 12 semanas | APRI ≥ 1 ou cirrose compensada | Encaminhar |
+| [Sofosbuvir/velpatasvir](#farmaco-sofosbuvir-velpatasvir) 400/100 mg | 1×/dia por 24 semanas | Cirrose descompensada | Especialista |
 
 - Gestante, retratamento ou plaquetas < 150 mil: especialista.
+- Retratamento (especialista, sem cirrose descompensada): [sofosbuvir/velpatasvir/voxilaprevir](#farmaco-sofosbuvir-velpatasvir-voxilaprevir) após falha de antiviral de ação direta; [glecaprevir/pibrentasvir](#farmaco-glecaprevir-pibrentasvir) com sofosbuvir nas falhas múltiplas.
 - **Cura:** HCV-RNA indetectável 12–24 semanas após o fim.
 - **F3 ou cirrose:** ultrassom a cada 6 meses mesmo curado; na cirrose, endoscopia a cada 1–2 anos.
 

@@ -17,7 +17,7 @@ Use na prevenção da lesão renal aguda por rabdomiólise.
 > [!resumo] cristaloide cedo e em volume · sem bicarbonato de rotina
 
 - **Hidratação precoce e vigorosa com cristaloide** (EAST 2022; DASAIM/DSIT 2019).
-- **Bicarbonato (alcalinizar a urina) e manitol não são rotina:** não reduziram lesão renal nem diálise (EAST 2022; DASAIM/DSIT 2019).
+- **Bicarbonato (alcalinizar a urina) e [manitol](#farmaco-manitol) não são rotina:** não reduziram lesão renal nem diálise (EAST 2022; DASAIM/DSIT 2019).
 - Diurético de alça e diálise preventiva também não são rotina (DASAIM/DSIT 2019).
 - Vigiar K e tratar a [hipercalemia](#tema-disturbi-potasio); critérios de diálise em [IRA](#tema-acidose-ira-dialise).
 

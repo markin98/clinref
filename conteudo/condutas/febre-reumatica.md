@@ -39,7 +39,7 @@ Tratar a faringe **sempre que houver suspeita**, com qualquer resultado de cultu
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Penicilina G benzatina** | **≤ 27 kg: 600.000 UI; > 27 kg: 1.200.000 UI**, IM, dose única | Primeira escolha | **Só IM profunda: EV causa parada cardiorrespiratória e morte.** Contraindicada com alergia a penicilina |
+| **[Penicilina G benzatina](#farmaco-penicilina-benzatina)** | **≤ 27 kg: 600.000 UI; > 27 kg: 1.200.000 UI**, IM, dose única | Primeira escolha | **Só IM profunda: EV causa parada cardiorrespiratória e morte.** Contraindicada com alergia a penicilina |
 
 Via oral e alergia: ver [IVAS e faringoamigdalite](#tema-faringoamigdalite). Na faringite, iniciar em até 9 dias dos sintomas previne o primeiro surto.
 
@@ -50,9 +50,9 @@ Via oral e alergia: ver [IVAS e faringoamigdalite](#tema-faringoamigdalite). Na 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[AAS](#farmaco-acido-acetilsalicilico)** | Adulto: **4–8 g/dia** VO | Artrite (primeira escolha) | Melhora em 24–48 h. Em criança, lembrar do risco de Reye (ficha). Dispensável se já usa corticoide |
-| Naproxeno ou ibuprofeno | VO (a diretriz não fixa dose) | Artrite, alternativa | Melhor tolerados. Dispensáveis se já usa corticoide |
-| **[Dipirona](#farmaco-dipirona)** ou paracetamol | Ver ficha | Febre | — |
-| **[Prednisona](#farmaco-prednisona)** ou prednisolona | **{peso:1-2:mg:0:80}/dia** VO por cerca de 4 semanas; depois reduzir 20–25% por semana | **Cardite moderada ou grave, ou pericardite** | Antes, considerar ivermectina empírica (estrongiloidíase disseminada). Cardite leve sem IC: sem corticoide nem salicilato |
+| [Naproxeno](#farmaco-naproxeno) ou [ibuprofeno](#farmaco-ibuprofeno) | VO (a diretriz não fixa dose) | Artrite, alternativa | Melhor tolerados. Dispensáveis se já usa corticoide |
+| **[Dipirona](#farmaco-dipirona)** ou [paracetamol](#farmaco-paracetamol) | Ver ficha | Febre | — |
+| **[Prednisona](#farmaco-prednisona)** ou [prednisolona](#farmaco-prednisolona) | **{peso:1-2:mg:0:80}/dia** VO por cerca de 4 semanas; depois reduzir 20–25% por semana | **Cardite moderada ou grave, ou pericardite** | Antes, considerar [ivermectina](#farmaco-ivermectina) empírica (estrongiloidíase disseminada). Cardite leve sem IC: sem corticoide nem salicilato |
 | [Metilprednisolona](#farmaco-metilprednisolona) | EV, ver ficha | Cardite muito grave ou sem via oral | — |
 | [Valproato](#farmaco-valproato-divalproato), [carbamazepina](#farmaco-carbamazepina) ou benzodiazepínico | Ver ficha | Coreia leve ou moderada, se precisar | Antes de tudo, repouso em ambiente calmo |
 | [Haloperidol](#farmaco-haloperidol) ou [risperidona](#farmaco-risperidona) | Ver ficha | Coreia que não respondeu aos anteriores | Corticoide só na coreia grave e refratária |
@@ -69,7 +69,7 @@ Via oral e alergia: ver [IVAS e faringoamigdalite](#tema-faringoamigdalite). Na 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Penicilina G benzatina** | **≤ 27 kg: 600.000 UI; > 27 kg: 1.200.000 UI**, IM, **a cada 21 dias** | Escolha, inclusive na gestante com valvopatia reumática | Lidocaína 2% sem vasoconstritor, 0,25 mL, reduz a dor |
+| **[Penicilina G benzatina](#farmaco-penicilina-benzatina)** | **≤ 27 kg: 600.000 UI; > 27 kg: 1.200.000 UI**, IM, **a cada 21 dias** | Escolha, inclusive na gestante com valvopatia reumática | [Lidocaína](#farmaco-lidocaina) 2% sem vasoconstritor, 0,25 mL, reduz a dor |
 | Penicilina V | 250 mg VO 12/12 h | Só excepcionalmente | Cerca de 10 vezes menos eficaz que a benzatina |
 | Eritromicina | 250 mg VO 12/12 h | Alergia a penicilina | Pode ser usada até a dessensibilização |
 | Sulfadiazina | 1 g/dia VO | Alergia a penicilina | Idem |

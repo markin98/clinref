@@ -58,7 +58,7 @@ Use na primeira consulta e no seguimento da gestante de risco habitual.
 | **Alto** (basta 1) | Pré-eclâmpsia prévia, gestação múltipla, IMC > 30, hipertensão crônica, diabetes 1 ou 2, doença renal, autoimune (lúpus, SAF) |
 | **Moderado** (2) | Nuliparidade, mãe ou irmã com pré-eclâmpsia, afrodescendente, baixa renda, ≥ 35 anos, baixo peso ao nascer pessoal, desfecho adverso prévio, > 10 anos desde a última gestação |
 
-- **Rh negativo com Coombs indireto negativo:** imunoglobulina anti-D 300 mcg na 28ª semana, até 72 h após o parto de bebê Rh positivo (ou desconhecido) e após evento de risco (sangramento, aborto, ectópica, mola, trauma, procedimento invasivo).
+- **Rh negativo com Coombs indireto negativo:** [imunoglobulina anti-D](#farmaco-imunoglobulina-anti-d) 300 mcg na 28ª semana, até 72 h após o parto de bebê Rh positivo (ou desconhecido) e após evento de risco (sangramento, aborto, ectópica, mola, trauma, procedimento invasivo).
 
 ### 4. Vacinas
 

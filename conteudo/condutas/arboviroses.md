@@ -62,7 +62,7 @@ Use diante de febre aguda com mialgia, artralgia ou exantema em área com *Aedes
 - **Grupo C:** albumina e transaminases; leito por pelo menos 48 h; diurese desejável de 1 mL/kg/h.
 - **Grupo D:** reavaliar a cada 15–30 min e hematócrito a cada 2 h.
 - **Idoso e cardiopata:** risco de sobrecarga; auscultar o pulmão.
-- Dor e febre: [paracetamol](#farmaco-paracetamol) ou [dipirona](#farmaco-dipirona). **Sem AAS, anti-inflamatório ou corticoide.**
+- Dor e febre: [paracetamol](#farmaco-paracetamol) ou [dipirona](#farmaco-dipirona). **Sem [AAS](#farmaco-acido-acetilsalicilico), anti-inflamatório ou corticoide.**
 
 [→ Calculadora de hidratação na dengue](#ferramenta-dengue)
 
@@ -75,7 +75,7 @@ Use diante de febre aguda com mialgia, artralgia ou exantema em área com *Aedes
 | **[Paracetamol](#farmaco-paracetamol)** ou **[dipirona](#farmaco-dipirona)** | Ver ficha | Dor e febre | **Horário fixo**, não "se necessário" |
 | [Tramadol](#farmaco-tramadol) ou [codeína](#farmaco-codeina) | Ver ficha | Dor intensa | Sonolência no idoso, náusea, constipação |
 
-- **Sem anti-inflamatório nem AAS** nesta fase (sangramento, lesão renal e possível dengue).
+- **Sem anti-inflamatório nem [AAS](#farmaco-acido-acetilsalicilico)** nesta fase (sangramento, lesão renal e possível dengue).
 - Medir a dor pela escala analógica. Repouso e hidratação.
 - **Grave:** falência de órgão (coração, pulmão, rim, sistema nervoso, coagulação), risco de morte ou necessidade de internar. Mais comum em recém-nascido, > 65 anos e com comorbidade.
 - Acompanhar de perto a gestante. Perto do termo, se possível evitar o parto entre 2 e 4 dias do início dos sintomas; a infecção não indica cesárea.
@@ -93,7 +93,7 @@ Antes de anti-inflamatório ou corticoide: afastar dengue; hemograma, glicemia, 
 | [Prednisona](#farmaco-prednisona) | {peso:0.5:mg/dia:0:40} | Artrite ou tenossinovite **após 14 dias** | 4 semanas; depois tirar 1/4 a cada 7 dias (total 8 semanas) |
 | [Amitriptilina](#farmaco-amitriptilina) ou [gabapentina](#farmaco-gabapentina) | Ver ficha | Dor neuropática (DN4 ≥ 4) | Não usar na gestação |
 | [Hidroxicloroquina](#farmaco-hidroxicloroquina) | {peso:5:mg/dia:0:400} | **Crônica (> 3 meses)**: 1ª escolha | Rever em 8 semanas; se respondeu, mais 3 meses. O manual cita 6 mg/kg; aqui vale o teto da ficha |
-| [Metotrexato](#farmaco-metotrexato) | 7,5–25 mg 1×/**semana** | Falha da hidroxicloroquina | Contraindicado na gestação, hepatite e ClCr < 30. Antes: HBV, HCV, HIV |
+| [Metotrexato](#farmaco-metotrexato) | 7,5–25 mg 1×/**semana** | Falha da [hidroxicloroquina](#farmaco-hidroxicloroquina) | Contraindicado na gestação, hepatite e ClCr < 30. Antes: HBV, HCV, HIV |
 
 - Falha do metotrexato: reumatologista. Fisioterapia em todas as fases.
 
@@ -101,7 +101,7 @@ Antes de anti-inflamatório ou corticoide: afastar dengue; hemograma, glicemia, 
 
 > [!resumo] sintomático · vigiar neurológico · gestante e transmissão sexual
 
-- Repouso e líquidos; [paracetamol](#farmaco-paracetamol) ou [dipirona](#farmaco-dipirona); anti-histamínico. **Sem AAS.**
+- Repouso e líquidos; [paracetamol](#farmaco-paracetamol) ou [dipirona](#farmaco-dipirona); anti-histamínico. **Sem [AAS](#farmaco-acido-acetilsalicilico).**
 - **Voltar já** se formigamento nos membros ou alteração da consciência (Guillain-Barré).
 - Queixa visual: oftalmologista.
 - **Transmite por via sexual**, mesmo sem sintomas e por meses: orientar preservativo, sobretudo com parceria gestante.

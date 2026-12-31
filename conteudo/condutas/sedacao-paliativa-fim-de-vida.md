@@ -20,9 +20,9 @@ Use no paciente em fim de vida: para ajustar a prescrição e, diante de sintoma
 |---|---|
 | Dieta | De conforto, se o paciente quiser e estiver acordado. Com sonda, reduzir ou suspender. |
 | Hidratação | Evitar acima de 500–1000 mL/24 h. |
-| Profiláticos (heparina, AAS, estatina) | Suspender. |
+| Profiláticos ([heparina](#farmaco-heparina), [AAS](#farmaco-acido-acetilsalicilico), estatina) | Suspender. |
 | Exames de rotina e glicemia de horário | Suspender, alinhando com a família. |
-| Anticonvulsivante | Manter; sem via oral, fenitoína EV ou fenobarbital EV/SC. |
+| Anticonvulsivante | Manter; sem via oral, [fenitoína](#farmaco-fenitoina) EV ou [fenobarbital](#farmaco-fenobarbital) EV/SC. |
 | Sintomáticos | Manter analgésico, antiemético e antitérmico; ver [sintomas](#tema-sintomas-paliativos). |
 | O₂ | Só no hipoxêmico; guiar-se pelo conforto, não pelo oxímetro. |
 
@@ -37,7 +37,7 @@ Use no paciente em fim de vida: para ajustar a prescrição e, diante de sintoma
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Midazolam](#farmaco-midazolam) | Bolus 2–5 mg; infusão 1 mg/h (solução 1 mg/mL). Desconforto: repetir o bolus e subir 1 mg/h, de hora em hora; máx. 20 mg/h | 1ª escolha | Menos no idoso, renal e caquético; mais em usuário de benzodiazepínico ou álcool. |
-| [Clorpromazina](#farmaco-clorpromazina) | 12,5 mg, reavaliar em 4 h; manter 12,5 mg 8/8 h e escalonar 25 → 50 mg 8/8 h se preciso | Sem midazolam ou bomba; ou somada no máximo do midazolam | Preferir EV. **SC só sem EV** (a ficha registra bula que proíbe SC): diluir em 100 mL, correr em 1 h, vigiar o local. |
+| [Clorpromazina](#farmaco-clorpromazina) | 12,5 mg, reavaliar em 4 h; manter 12,5 mg 8/8 h e escalonar 25 → 50 mg 8/8 h se preciso | Sem [midazolam](#farmaco-midazolam) ou bomba; ou somada no máximo do midazolam | Preferir EV. **SC só sem EV** (a ficha registra bula que proíbe SC): diluir em 100 mL, correr em 1 h, vigiar o local. |
 | [Fenobarbital](#farmaco-fenobarbital) | 12,5–25 mg 6/6 h, titular até 3 mg/kg/dia; EV lento ou hipodermóclise | 3ª escolha; suspender os anteriores | Acesso exclusivo. A bula dos EUA alerta para necrose na via SC. |
 
 > [!aviso] **Opioide não é sedativo**: manter para dor e dispneia; rebaixamento por opioide é intoxicação.

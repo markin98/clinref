@@ -8,7 +8,7 @@ status: revisado
 atualizado: 2026-12-31
 ---
 
-Use na criança com dor de ouvido, dor de garganta ou coriza prolongada. Doses de amoxicilina com função renal normal; criança de 3 meses ou mais e < 40 kg.
+Use na criança com dor de ouvido, dor de garganta ou coriza prolongada. Doses de [amoxicilina](#farmaco-amoxicilina) com função renal normal; criança de 3 meses ou mais e < 40 kg.
 
 ## Conduta
 
@@ -33,7 +33,7 @@ Use na criança com dor de ouvido, dor de garganta ou coriza prolongada. Doses d
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Amoxicilina](#farmaco-amoxicilina)** | {peso:45:mg:0:1750}/dia, 12/12 h | 1ª escolha | 7 dias no leve, 10 nos demais |
-| [Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato) | {peso:90:mg:0:2000}/dia de amoxicilina (suspensão 600 mg/5 mL) | Recorrente ou persistente; antibiótico nos últimos 3 meses até 2 anos ou em creche | Doses e limites na ficha |
+| [Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato) | {peso:90:mg:0:2000}/dia de [amoxicilina](#farmaco-amoxicilina) (suspensão 600 mg/5 mL) | Recorrente ou persistente; antibiótico nos últimos 3 meses até 2 anos ou em creche | Doses e limites na ficha |
 
 - Membrana ainda alterada no fim, com a criança bem: não trocar antibiótico. Sem profilaxia na recorrente; vacina pneumocócica ajuda.
 

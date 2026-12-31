@@ -3,7 +3,7 @@ titulo: Pele e partes moles
 area: infecto
 ordem: 13
 tags: celulite erisipela impetigo ectima abscesso furúnculo carbúnculo mordedura cão gato humana raiva tétano pé diabético infectado fasciite necrosante MRSA cefalexina amoxicilina clavulanato clindamicina sulfametoxazol trimetoprima doxiciclina cefazolina oxacilina vancomicina
-fontes: idsa-pele-2014, oms-aware-2022, nice-mordedura, iwgdf-idsa-pe-2023, ms-raiva
+fontes: idsa-pele-2014, oms-aware-2022, nice-mordedura, iwgdf-idsa-pe-2023, ms-raiva, fda-cefadroxila, bula-bactroban, br-verutex
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -40,6 +40,7 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 | [Oxacilina](#farmaco-oxacilina) | Adulto: 1–2 g EV 4/4–6/6 h. Criança: {peso:100:mg:0:12000}/dia (bula) | Alternativa EV | Flebite |
 
 - **Cobrir MRSA** se: trauma penetrante, droga injetável, secreção purulenta, MRSA conhecido (colonização ou outra infecção) ou SIRS. VO: clindamicina sozinha, ou [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) / [doxiciclina](#farmaco-doxiciclina) **junto** com o betalactâmico. EV: [vancomicina](#farmaco-vancomicina).
+- [Cefadroxila](#farmaco-cefadroxila): cefalosporina oral de 1–2 tomadas para pele e partes moles (bula), quando a adesão à cefalexina é problema.
 - Elevar o membro; tratar edema e micose interdigital (porta de entrada).
 - Recorrência (3–4 por ano apesar de tratar os fatores): considerar profilaxia com penicilina.
 
@@ -49,7 +50,8 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **Mupirocina 2%** | 1 aplicação 12/12 h | Localizado, não bolhoso | 5 dias |
+| **[Mupirocina 2%](#farmaco-mupirocina)** | 1 aplicação 12/12 h | Localizado, não bolhoso | 5 dias |
+| [Ácido fusídico](#farmaco-acido-fusidico) creme | Ver ficha | Alternativa tópica no quadro localizado (bula) | Uso longo ou repetido gera resistência |
 | **[Cefalexina](#farmaco-cefalexina)** | Adulto: 500 mg VO 8/8 h. Criança: {peso:25:mg:0:625} 12/12 h | Muitas lesões, ectima ou surto | 5 dias (OMS); a IDSA usa 7 |
 | [Clindamicina](#farmaco-clindamicina) | Adulto: 300–450 mg VO 6/6 h. Criança: {peso:8-20:mg:0:1800}/dia em 3–4 doses (bula) | Alergia ou MRSA | 7 dias |
 | [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) | Adulto: 800/160 mg VO 12/12 h. Criança: trimetoprima {peso:8:mg:0:320}/dia, 12/12 h | Alergia ou MRSA | 7 dias |
@@ -92,7 +94,7 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **[Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato)** | Adulto: 500/125 mg VO 8/8 h. Criança: amoxicilina {peso:40-45:mg:0:1000} 12/12 h | 1ª escolha | 3 dias (profilaxia) ou 5 (tratamento); na criança, suspensão concentrada |
+| **[Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato)** | Adulto: 500/125 mg VO 8/8 h. Criança: [amoxicilina](#farmaco-amoxicilina) {peso:40-45:mg:0:1000} 12/12 h | 1ª escolha | 3 dias (profilaxia) ou 5 (tratamento); na criança, suspensão concentrada |
 | [Doxiciclina](#farmaco-doxiciclina) + [metronidazol](#farmaco-metronidazol) | 200 mg no 1º dia, depois 100 mg 1–2×/dia + 400 mg 8/8 h | Alergia, adulto e ≥ 12 anos | Não na gestação |
 | [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) + [metronidazol](#farmaco-metronidazol) | SMX-TMP 24 mg/kg (soma dos dois) 12/12 h, máx. 480 mg (NICE) + metronidazol {peso:7.5:mg:0:500} 8/8 h | Alergia, < 12 anos | Uso fora de bula; o metronidazol cobre anaeróbios (IDSA) |
 
@@ -121,7 +123,7 @@ Infecção = 2 ou mais: edema ou induração, eritema, dor, calor, secreção pu
 | [Ceftriaxona](#farmaco-ceftriaxona) + [metronidazol](#farmaco-metronidazol) | 2 g EV 1×/dia + 500 mg 8/8 h | Moderada ou grave | 2–4 semanas; passar a VO ao melhorar |
 | [Piperacilina-tazobactam](#farmaco-piperacilina-tazobactam) | 4,5 g EV 6/6 h | Grave | 2–4 semanas |
 
-- **MRSA** (infecção ou colonização prévia, internação ou antibiótico recente, hemodiálise, instituição de longa permanência): somar vancomicina; na leve, SMX-TMP ou doxiciclina.
+- **MRSA** (infecção ou colonização prévia, internação ou antibiótico recente, hemodiálise, instituição de longa permanência): somar [vancomicina](#farmaco-vancomicina); na leve, [SMX-TMP](#farmaco-sulfametoxazol-trimetoprima) ou [doxiciclina](#farmaco-doxiciclina).
 - **Pseudomonas:** não cobrir de rotina; em clima tropical, cobrir se isolada nas últimas semanas em infecção moderada ou grave.
 - Até 3–4 semanas se melhora lenta ou doença arterial grave. Sem resolver em 4 semanas: reavaliar.
 - Aliviar a carga, avaliar perfusão e controlar a glicemia.
@@ -139,6 +141,7 @@ Infecção = 2 ou mais: edema ou induração, eritema, dor, calor, secreção pu
 | [Vancomicina](#farmaco-vancomicina) | 15–20 mg/kg EV 8/8–12/12 h, após ataque (ficha) | Somar se suspeita de MRSA | Nível e rim |
 
 - Estreptococo do grupo A confirmado: [penicilina cristalina](#farmaco-penicilina-cristalina) + clindamicina.
+- No períneo ou genital: ver [Gangrena de Fournier](#tema-gangrena-fournier).
 
 ## Em outras condutas
 

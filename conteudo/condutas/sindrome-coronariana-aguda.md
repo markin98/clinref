@@ -37,7 +37,7 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 |---|---|---|---|
 | **[AAS](#farmaco-acido-acetilsalicilico)** | **300 mg mastigado**, depois 100 mg/dia | Todos, o quanto antes | Só não dar com alergia verdadeira ou sangramento ativo |
 | **Oxigênio** | 2–4 L/min | **SpO₂ < 90%** ou desconforto respiratório | Não passar de 96% |
-| **Dinitrato de isossorbida SL** | 5 mg a cada 5 min, até 3 doses | Dor anginosa | **Não dar** com PAS < 100, IAM de VD, sildenafila nas últimas 24 h ou tadalafila nas últimas 48 h |
+| **[Dinitrato de isossorbida SL](#farmaco-isossorbida)** | 5 mg a cada 5 min, até 3 doses | Dor anginosa | **Não dar** com PAS < 100, IAM de VD, [sildenafila](#farmaco-sildenafila) nas últimas 24 h ou [tadalafila](#farmaco-tadalafila) nas últimas 48 h |
 | **[Nitroglicerina EV](#farmaco-nitroglicerina)** | Titulação na ficha | Dor persistente, hipertensão ou congestão | Mesmas contraindicações; não derrubar a PAS mais de 30% |
 | **[Morfina](#farmaco-morfina)** | 2–4 mg EV diluída a cada 5 min (máx. 25 mg) | Só dor refratária ao anti-isquêmico | Atrasa o efeito dos inibidores de P2Y12; evitar no IAM de VD |
 
@@ -61,7 +61,7 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 
 > [!resumo] checar antes de abrir a ampola
 
-> [!aviso] **Absolutas:** qualquer hemorragia intracraniana prévia · lesão vascular cerebral estrutural (ex.: MAV) · neoplasia intracraniana maligna · AVC isquêmico há menos de 3 meses · suspeita de dissecção de aorta · sangramento ativo ou diátese hemorrágica (menstruação não conta) · TCE fechado ou trauma de face importante há menos de 3 meses. A **bula americana atual da tenecteplase** contraindica **qualquer AVC prévio** e cirurgia ou trauma intracraniano ou raquimedular há menos de 2 meses.
+> [!aviso] **Absolutas:** qualquer hemorragia intracraniana prévia · lesão vascular cerebral estrutural (ex.: MAV) · neoplasia intracraniana maligna · AVC isquêmico há menos de 3 meses · suspeita de dissecção de aorta · sangramento ativo ou diátese hemorrágica (menstruação não conta) · TCE fechado ou trauma de face importante há menos de 3 meses. A **bula americana atual da [tenecteplase](#farmaco-tenecteplase)** contraindica **qualquer AVC prévio** e cirurgia ou trauma intracraniano ou raquimedular há menos de 2 meses.
 
 **Relativas (pesar risco e benefício):**
 
@@ -78,14 +78,14 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Tenecteplase](#farmaco-tenecteplase)** — preferir | Bolus único em 5 s: < 60 kg 30 mg · 60–69 kg 35 mg · 70–79 kg 40 mg · 80–89 kg 45 mg · ≥ 90 kg 50 mg. **≥ 75 anos: metade** | Bolus único, mais simples | Metade da dose não está na bula (vem do estudo STREAM); a diretriz australiana já reduz a partir de 70 anos |
-| **[Alteplase](#farmaco-alteplase)**, acelerada | 15 mg em bolus + {peso:0.75:mg:1:50} em 30 min + {peso:0.5:mg:1:35} em 60 min | Sem tenecteplase | Máximo 100 mg; com heparina e AAS |
+| **[Alteplase](#farmaco-alteplase)**, acelerada | 15 mg em bolus + {peso:0.75:mg:1:50} em 30 min + {peso:0.5:mg:1:35} em 60 min | Sem [tenecteplase](#farmaco-tenecteplase) | Máximo 100 mg; com [heparina](#farmaco-heparina) e [AAS](#farmaco-acido-acetilsalicilico) |
 | **[Enoxaparina](#farmaco-enoxaparina)** — < 75 anos | **30 mg EV** + {peso:1:mg:0:100} SC; depois {peso:1:mg:0} SC 12/12 h | Anticoagulante junto com o trombolítico | 2 primeiras doses SC: máx. 100 mg. ClCr < 30: SC 1×/dia |
-| **Enoxaparina** — ≥ 75 anos | **Sem bolus;** {peso:0.75:mg:0:75} SC nas 2 primeiras doses; depois {peso:0.75:mg:0} SC 12/12 h (sem máx. definido) | Idem | 2 primeiras doses: máx. 75 mg. ClCr < 30: {peso:1:mg:0} SC 1×/dia |
-| **[Heparina não fracionada](#farmaco-heparina)** | {peso:60:UI:0:4000} EV, depois {peso:12:UI/h:0:1000} | Alternativa à enoxaparina | TTPa 1,5–2 vezes o controle |
-| **[Clopidogrel](#farmaco-clopidogrel)** | **< 75 anos: 300 mg**, depois 75 mg/dia. **≥ 75 anos: 75 mg, sem ataque** | Segundo antiagregante do trombolisado | Não usar ticagrelor nem prasugrel no lugar |
+| **[Enoxaparina](#farmaco-enoxaparina)** — ≥ 75 anos | **Sem bolus;** {peso:0.75:mg:0:75} SC nas 2 primeiras doses; depois {peso:0.75:mg:0} SC 12/12 h (sem máx. definido) | Idem | 2 primeiras doses: máx. 75 mg. ClCr < 30: {peso:1:mg:0} SC 1×/dia |
+| **[Heparina não fracionada](#farmaco-heparina)** | {peso:60:UI:0:4000} EV, depois {peso:12:UI/h:0:1000} | Alternativa à [enoxaparina](#farmaco-enoxaparina) | TTPa 1,5–2 vezes o controle |
+| **[Clopidogrel](#farmaco-clopidogrel)** | **< 75 anos: 300 mg**, depois 75 mg/dia. **≥ 75 anos: 75 mg, sem ataque** | Segundo antiagregante do trombolisado | Não usar [ticagrelor](#farmaco-ticagrelor) nem [prasugrel](#farmaco-prasugrel) no lugar |
 
 - Enoxaparina: começar de 15 min antes a 30 min depois do trombolítico; manter até a revascularização, por até 8 dias ou até a alta.
-- AAS como no passo 2.
+- [AAS](#farmaco-acido-acetilsalicilico) como no passo 2.
 
 ### 6. Angioplastia primária — antitrombóticos
 
@@ -93,8 +93,8 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Prasugrel** | 60 mg, depois 10 mg/dia (**5 mg se ≥ 75 anos ou < 60 kg**) | Preferido do NICE na ICP primária, sem anticoagulante oral | **Contraindicado com AVC ou AIT prévio.** ≥ 75 anos: em geral evitar |
-| **Ticagrelor** | 180 mg, depois 90 mg 12/12 h | Alternativa, inclusive no idoso | Contraindicado com hemorragia intracraniana prévia; AAS de manutenção até 100 mg (a bula brasileira aceita 75–150); dispneia é efeito comum |
+| **[Prasugrel](#farmaco-prasugrel)** | 60 mg, depois 10 mg/dia (**5 mg se ≥ 75 anos ou < 60 kg**) | Preferido do NICE na ICP primária, sem anticoagulante oral | **Contraindicado com AVC ou AIT prévio.** ≥ 75 anos: em geral evitar |
+| **[Ticagrelor](#farmaco-ticagrelor)** | 180 mg, depois 90 mg 12/12 h | Alternativa, inclusive no idoso | Contraindicado com hemorragia intracraniana prévia; [AAS](#farmaco-acido-acetilsalicilico) de manutenção até 100 mg (a bula brasileira aceita 75–150); dispneia é efeito comum |
 | **[Clopidogrel](#farmaco-clopidogrel)** | 300 mg (600 mg se baixo risco de sangramento), depois 75 mg/dia | Anticoagulante oral, ou sem os outros dois | Menos potente |
 | **[Heparina não fracionada](#farmaco-heparina)** | {peso:70-100:UI:0} EV na sala — sem máx. definido na fonte | Todos na ICP | Menos se usar inibidor de GP IIb/IIIa (não é rotina) |
 
@@ -130,15 +130,15 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Enoxaparina](#farmaco-enoxaparina)** | {peso:1:mg:0} SC 12/12 h. **> 75 anos: {peso:0.75:mg:0}** (diretriz SBC; a bula não reduz) — sem máx. definido na fonte | 1ª escolha sem cateterismo imediato | ClCr 15–30: 1×/dia; < 15: não usar. Não trocar para heparina não fracionada no meio |
-| **Fondaparinux** | 2,5 mg SC 1×/dia | Alternativa, sobretudo com sangramento alto | Não usar com ClCr < 20. **Na ICP, somar heparina não fracionada** (trombose de cateter) |
+| **[Enoxaparina](#farmaco-enoxaparina)** | {peso:1:mg:0} SC 12/12 h. **> 75 anos: {peso:0.75:mg:0}** (diretriz SBC; a bula não reduz) — sem máx. definido na fonte | 1ª escolha sem cateterismo imediato | ClCr 15–30: 1×/dia; < 15: não usar. Não trocar para [heparina não fracionada](#farmaco-heparina) no meio |
+| **Fondaparinux** | 2,5 mg SC 1×/dia | Alternativa, sobretudo com sangramento alto | Não usar com ClCr < 20. **Na ICP, somar [heparina não fracionada](#farmaco-heparina)** (trombose de cateter) |
 | **[Heparina não fracionada](#farmaco-heparina)** | {peso:60-70:UI:0:5000} EV, depois {peso:12-15:UI/h:0:1000} | Cateterismo imediato, ClCr < 15, peso > 150 kg | TTPa 1,5–2,5 vezes o controle |
-| **Ticagrelor** | 180 mg, depois 90 mg 12/12 h | Com estratégia invasiva ou conservadora | Contraindicado com hemorragia intracraniana prévia |
-| **Prasugrel** | 60 mg, depois 10 mg/dia (5 mg se ≥ 75 anos ou < 60 kg) | **Só depois de ver a anatomia**, na ICP | Contraindicado com AVC ou AIT prévio |
+| **[Ticagrelor](#farmaco-ticagrelor)** | 180 mg, depois 90 mg 12/12 h | Com estratégia invasiva ou conservadora | Contraindicado com hemorragia intracraniana prévia |
+| **[Prasugrel](#farmaco-prasugrel)** | 60 mg, depois 10 mg/dia (5 mg se ≥ 75 anos ou < 60 kg) | **Só depois de ver a anatomia**, na ICP | Contraindicado com AVC ou AIT prévio |
 | **[Clopidogrel](#farmaco-clopidogrel)** | 300 mg (600 mg na ICP se baixo risco de sangramento), depois 75 mg/dia | Anticoagulante oral, sangramento muito alto ou sem os outros | Menos potente |
 
 - **Pré-tratamento:** não dar o segundo antiagregante quando o cateterismo é imediato ou em menos de 24 h; decidir na sala.
-- Alergia a AAS: começar com o inibidor de P2Y12 (preferir ticagrelor ou prasugrel).
+- Alergia a AAS: começar com o inibidor de P2Y12 (preferir [ticagrelor](#farmaco-ticagrelor) ou [prasugrel](#farmaco-prasugrel)).
 
 ### 10. Anti-isquêmico e proteção
 
@@ -146,11 +146,11 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Metoprolol VO** | 50–100 mg 12/12 h | Nas primeiras 24 h, se estável | **Não** com IC, baixo débito, BAV, broncoespasmo ativo, cocaína, ou risco de choque (> 70 anos, FC > 110, PAS < 120) |
-| **Atenolol VO** | 25–50 mg 12/12 h | Alternativa | Mesmas |
+| **[Metoprolol](#farmaco-metoprolol) VO** | 50–100 mg 12/12 h | Nas primeiras 24 h, se estável | **Não** com IC, baixo débito, BAV, broncoespasmo ativo, cocaína, ou risco de choque (> 70 anos, FC > 110, PAS < 120) |
+| **[Atenolol](#farmaco-atenolol) VO** | 25–50 mg 12/12 h | Alternativa | Mesmas |
 | **[Metoprolol EV](#farmaco-metoprolol)** | 5 mg a cada 5 min, até 15 mg | **Não é rotina:** isquemia persistente com taquicardia ou hipertensão | **Nunca** com IC ou risco de choque |
-| **Atorvastatina** | 40–80 mg VO/dia (ou rosuvastatina 20–40 mg) | Todos, já na admissão | Meta de LDL < 50 mg/dL |
-| **Captopril** | 6,25 mg de teste, depois 12,5 mg 8/8 h, subindo até 50 mg 8/8 h | Disfunção de VE, IC, hipertensão ou diabetes | Só com PA estável; vigiar função renal e potássio |
+| **[Atorvastatina](#farmaco-atorvastatina)** | 40–80 mg VO/dia (ou [rosuvastatina](#farmaco-rosuvastatina) 20–40 mg) | Todos, já na admissão | Meta de LDL < 50 mg/dL |
+| **[Captopril](#farmaco-captopril)** | 6,25 mg de teste, depois 12,5 mg 8/8 h, subindo até 50 mg 8/8 h | Disfunção de VE, IC, hipertensão ou diabetes | Só com PA estável; vigiar função renal e potássio |
 
 - FEVE ≤ 40% com IC ou diabetes: acrescentar antagonista mineralocorticoide.
 
@@ -165,8 +165,8 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 |---|---|
 | Hipotensão sem congestão | SF 0,9% 250 mL e reavaliar |
 | Nitrato, opioide | **Evitar** (tiram pré-carga) |
-| Hipoperfusão apesar do volume | Noradrenalina; depois dobutamina ([choque cardiogênico](#tema-choque-cardiogenico)) |
-| Bradicardia sinusal ou Mobitz I | Atropina ([arritmias](#tema-arritmias-ecg)) |
+| Hipoperfusão apesar do volume | [Noradrenalina](#farmaco-noradrenalina); depois [dobutamina](#farmaco-dobutamina) ([choque cardiogênico](#tema-choque-cardiogenico)) |
+| Bradicardia sinusal ou Mobitz I | [Atropina](#farmaco-atropina) ([arritmias](#tema-arritmias-ecg)) |
 | BAV avançado | Marca-passo provisório, de preferência atrioventricular |
 
 ### 12. Complicações
@@ -179,15 +179,15 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 | Choque cardiogênico | Revascularização da culpada ([choque cardiogênico](#tema-choque-cardiogenico)) |
 | Sopro novo, edema agudo ou choque (ruptura de papilar ou do septo) | **Eco urgente e cirurgia** |
 | Colapso com derrame pericárdico (ruptura de parede livre) | Eco e cirurgia de emergência |
-| BAV total no IAM inferior | Em geral transitório, QRS estreito; atropina ou marca-passo |
+| BAV total no IAM inferior | Em geral transitório, QRS estreito; [atropina](#farmaco-atropina) ou marca-passo |
 | BAV avançado no IAM anterior | QRS largo, infra-hissiano, pior: **marca-passo** |
-| Pericardite pós-IAM | AAS em dose anti-inflamatória + colchicina ([doses](#tema-sindrome-coronariana-aguda-ecg)); evitar outros AINE e corticoide |
+| Pericardite pós-IAM | [AAS](#farmaco-acido-acetilsalicilico) em dose anti-inflamatória + [colchicina](#farmaco-colchicina) ([doses](#tema-sindrome-coronariana-aguda-ecg)); evitar outros AINE e corticoide |
 
 ### 13. Alta
 
 > [!resumo] dupla antiagregação · estatina · reabilitação
 
-- AAS 75–100 mg/dia indefinidamente.
+- [AAS](#farmaco-acido-acetilsalicilico) 75–100 mg/dia indefinidamente.
 - Inibidor de P2Y12 por 12 meses, em regra; encurtar se o sangramento for alto. Com anticoagulante oral, o esquema muda: decidir com a cardiologia.
 - Estatina de alta potência; IECA e betabloqueador conforme o passo 10.
 - Avaliar a função do VE antes da alta; parar de fumar; reabilitação cardíaca.
@@ -230,6 +230,7 @@ Use diante de dor torácica ou equivalente (dispneia, síncope, dor epigástrica
 
 ## Em outras condutas
 
+- [Angina estável (coronariopatia crônica)](#tema-angina-estavel)
 - [ECG na SCA](#tema-sindrome-coronariana-aguda-ecg)
 - [Choque cardiogênico](#tema-choque-cardiogenico)
 - [Arritmias e ECG](#tema-arritmias-ecg)

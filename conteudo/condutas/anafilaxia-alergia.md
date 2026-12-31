@@ -25,7 +25,7 @@ Início súbito e piora rápida com **qualquer** problema abaixo (pele ou mucosa
 | **Circulação** | Palidez, sudorese, taquicardia, hipotensão, síncope, confusão |
 
 - Só pele, sem problema de via aérea, respiração ou circulação: **não é anafilaxia** (passo 5).
-- **Na dúvida, faça a adrenalina IM.**
+- **Na dúvida, faça a [adrenalina](#farmaco-adrenalina) IM.**
 - Vômito e dor abdominal pesam a favor depois de picada ou de medicamento injetável.
 
 ### 2. Adrenalina IM e medidas imediatas
@@ -54,12 +54,12 @@ Início súbito e piora rápida com **qualquer** problema abaixo (pele ou mucosa
 | Fármaco | Dose | Quando |
 |---|---|---|
 | [Adrenalina](#farmaco-adrenalina) EV em infusão | **1 mg em 100 mL de SF 0,9%** (10 mcg/mL), bomba e via própria: {peso:0.5-1:mL/h:0} (0,5–1 mL/kg/h) e titular — sem máx. definido; titular pela resposta | Sem resposta a 2 doses IM; com monitor |
-| Adrenalina nebulizada | 5 mL de 1 mg/mL | Estridor por edema de laringe, **somando** à IM ou EV, nunca no lugar |
-| Glucagon EV | 1 mg, repetir ou infundir 1–2 mg/h (adulto) | Usuário de betabloqueador sem resposta à adrenalina e ao volume; vigiar glicemia, potássio e vômito |
+| [Adrenalina](#farmaco-adrenalina) nebulizada | 5 mL de 1 mg/mL | Estridor por edema de laringe, **somando** à IM ou EV, nunca no lugar |
+| [Glucagon](#farmaco-glucagon) EV | 1 mg, repetir ou infundir 1–2 mg/h (adulto) | Usuário de betabloqueador sem resposta à [adrenalina](#farmaco-adrenalina) e ao volume; vigiar glicemia, potássio e vômito |
 
 - **Sem bolus EV de adrenalina fora da PCR** ([dose na parada](#tema-parada-cardiorrespiratoria)).
 - Via aérea ameaçada: chamar quem intuba **cedo** ([sequência rápida](#tema-intubacao-sequencia-rapida)).
-- Broncoespasmo: associar [salbutamol](#farmaco-salbutamol) e ipratrópio inalados, sem adiar a adrenalina.
+- Broncoespasmo: associar [salbutamol](#farmaco-salbutamol) e [ipratrópio](#farmaco-ipratropio) inalados, sem adiar a adrenalina.
 
 ### 4. Depois de estabilizar — adjuvantes
 
@@ -83,7 +83,7 @@ Início súbito e piora rápida com **qualquer** problema abaixo (pele ou mucosa
 | [Prednisona](#farmaco-prednisona) VO | 20–50 mg/dia por até 7 dias (máx. 10) | Exacerbação importante de urticária crônica sem resposta ao anti-histamínico |
 
 - **Reavaliar via aérea** e sinais de anafilaxia.
-- **Angioedema sem urticária:** pensar em [IECA](#farmaco-enalapril) (suspender) ou angioedema hereditário. O do IECA **em geral não responde à adrenalina** e pode fechar a via aérea: avaliar intubação cedo.
+- **Angioedema sem urticária:** pensar em [IECA](#farmaco-enalapril) (suspender) ou angioedema hereditário. O do IECA **em geral não responde à [adrenalina](#farmaco-adrenalina)** e pode fechar a via aérea: avaliar intubação cedo.
 - Angioedema depois de trombolítico no AVC: [primeiras 48 h](#tema-ave-primeiras-48h).
 
 ### 6. Observação e alta
@@ -99,7 +99,7 @@ Contar **a partir da resolução dos sintomas**:
 | 12 h no mínimo | Mais de 2 doses, asma grave ou comprometimento respiratório importante, alérgeno ainda sendo absorvido, alta à noite, acesso difícil a socorro |
 
 - **Triptase**, se o diagnóstico for duvidoso: assim que possível (sem atrasar o tratamento), 1–2 h depois (até 4 h) e de controle após 24 h.
-- **Na alta:** avisar da reação bifásica e quando voltar; evitar o gatilho; plano por escrito; adrenalina autoinjetável, se houver acesso, com treino (dispensável na reação a medicamento que dá para evitar); **encaminhar ao alergista**.
+- **Na alta:** avisar da reação bifásica e quando voltar; evitar o gatilho; plano por escrito; [adrenalina](#farmaco-adrenalina) autoinjetável, se houver acesso, com treino (dispensável na reação a medicamento que dá para evitar); **encaminhar ao alergista**.
 
 ## Em outras condutas
 

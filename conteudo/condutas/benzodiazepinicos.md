@@ -20,7 +20,7 @@ Use antes de prescrever, renovar ou escolher um benzodiazepínico (BZD) ou droga
 |---|---|
 | Miastenia grave, insuficiência respiratória ou hepática grave, apneia do sono | **Não usar** (fichas espanholas; a lista muda de um fármaco para outro: conferir a ficha) |
 | Glaucoma agudo de ângulo fechado | **Não usar** |
-| Opioide em uso | **Risco de depressão respiratória, coma e morte.** Só sem alternativa, menor dose e menor tempo; oferecer naloxona |
+| Opioide em uso | **Risco de depressão respiratória, coma e morte.** Só sem alternativa, menor dose e menor tempo; oferecer [naloxona](#farmaco-naloxona) |
 | Álcool ou outro depressor do SNC | Evitar a combinação |
 | Idoso (≥ 65 anos) | Evitar; em quem já usa, planejar a retirada |
 | Transtorno por uso de substâncias ou transtorno bipolar | Reavaliar risco e benefício com mais frequência |
@@ -35,8 +35,9 @@ Use antes de prescrever, renovar ou escolher um benzodiazepínico (BZD) ou droga
 | [Diazepam](#farmaco-diazepam) | Abstinência alcoólica; ansiedade; base para desmame | Meia-vida longa e metabólitos ativos: **acumula no idoso e no hepatopata** |
 | [Lorazepam](#farmaco-lorazepam) | **Idoso e hepatopatia**; catatonia; estado de mal | Sem metabólito ativo; cautela na insuficiência renal e na encefalopatia |
 | [Clonazepam](#farmaco-clonazepam) | Pânico; epilepsia | Meia-vida longa; contraindicado na hepatopatia importante |
+| [Clobazam](#farmaco-clobazam) | Associado na epilepsia; ansiedade por curto prazo | A bula brasileira contraindica na gestação e lactação |
 | [Alprazolam](#farmaco-alprazolam) | Pânico; ansiedade, por pouco tempo | Curto: dependência física mais rápida e desmame difícil |
-| [Bromazepam](#farmaco-bromazepam) | Ansiedade, por pouco tempo | Fluvoxamina e cimetidina aumentam a exposição |
+| [Bromazepam](#farmaco-bromazepam) | Ansiedade, por pouco tempo | [Fluvoxamina](#farmaco-fluvoxamina) e cimetidina aumentam a exposição |
 | [Midazolam](#farmaco-midazolam) | Sedação para procedimento, intubação, agitação grave | **Depressão respiratória e apneia**: oximetria e material de via aérea |
 
 - Oxazepam: sem metabólito ativo; alternativa na hepatopatia.
@@ -80,7 +81,7 @@ Use antes de prescrever, renovar ou escolher um benzodiazepínico (BZD) ou droga
 - O BZD se liga entre as subunidades α e γ do receptor GABA-A e aumenta a frequência de abertura do canal de cloreto na presença de GABA.
 - α1: sedação e parte do efeito anticonvulsivante. α2: efeito ansiolítico.
 - A tolerância vem logo para a sedação, depois para o efeito anticonvulsivante; é pequena para o ansiolítico e quase nula para a amnésia.
-- As drogas Z agem no mesmo sítio; o zolpidem tem preferência por α1.
+- As drogas Z agem no mesmo sítio; o [zolpidem](#farmaco-zolpidem) tem preferência por α1.
 
 ## Meia-vida e metabolismo
 
@@ -89,20 +90,20 @@ Meia-vida do manual de Ashton (as bulas podem trazer outros valores; entre colch
 | Fármaco | Meia-vida (h) |
 |---|---|
 | Triazolam | 2 |
-| Alprazolam | 6–12 |
+| [Alprazolam](#farmaco-alprazolam) | 6–12 |
 | Oxazepam | 4–15 |
 | Temazepam | 8–22 |
-| Lorazepam | 10–20 |
-| Bromazepam | 10–20 |
+| [Lorazepam](#farmaco-lorazepam) | 10–20 |
+| [Bromazepam](#farmaco-bromazepam) | 10–20 |
 | Nitrazepam | 15–38 |
-| Clonazepam | 18–50 |
+| [Clonazepam](#farmaco-clonazepam) | 18–50 |
 | Flunitrazepam | 18–26 [36–200] |
 | Clordiazepóxido | 5–30 [36–200] |
-| Diazepam | 20–100 [36–200] |
+| [Diazepam](#farmaco-diazepam) | 20–100 [36–200] |
 
 - [Midazolam](#farmaco-midazolam): 1,8–6,4 h pela bula.
-- **Lorazepam** é conjugado direto a metabólito inativo, sem depender do CYP; o glicuronídeo pode se acumular na insuficiência renal.
-- Diazepam, alprazolam, clonazepam e midazolam passam pelo CYP3A4: conferir interações na ficha.
+- **[Lorazepam](#farmaco-lorazepam)** é conjugado direto a metabólito inativo, sem depender do CYP; o glicuronídeo pode se acumular na insuficiência renal.
+- [Diazepam](#farmaco-diazepam), [alprazolam](#farmaco-alprazolam), [clonazepam](#farmaco-clonazepam) e midazolam passam pelo CYP3A4: conferir interações na ficha.
 
 ## Complicações e prognóstico
 

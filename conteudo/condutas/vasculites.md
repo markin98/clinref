@@ -25,7 +25,7 @@ Use diante de cefaleia nova ou perda visual depois dos 50 anos, ou de doença si
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Prednisona](#farmaco-prednisona)** | 40–60 mg/dia | Indução, já na suspeita | Desmame pelo especialista |
-| [Tocilizumabe](#farmaco-tocilizumabe) ou [upadacitinibe](#farmaco-upadacitinibe) | Especialista | Adjuvante em casos selecionados | Metotrexato é alternativa |
+| [Tocilizumabe](#farmaco-tocilizumabe) ou [upadacitinibe](#farmaco-upadacitinibe) | Especialista | Adjuvante em casos selecionados | [Metotrexato](#farmaco-metotrexato) é alternativa |
 
 - Com sintoma visual, discutir pulso de [metilprednisolona](#farmaco-metilprednisolona) e oftalmologia imediatamente.
 
@@ -34,7 +34,7 @@ Use diante de cefaleia nova ou perda visual depois dos 50 anos, ou de doença si
 > [!resumo] Dor de cinturas no idoso · prednisona 15–25 mg
 
 - Encaminhar; na maioria, o corticoide pode esperar a confirmação.
-- Indução: prednisona 15–25 mg/dia. Perguntar sempre por sintomas de arterite.
+- Indução: [prednisona](#farmaco-prednisona) 15–25 mg/dia. Perguntar sempre por sintomas de arterite.
 
 ### 3. Vasculite ANCA — suspeitar
 

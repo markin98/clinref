@@ -3,7 +3,7 @@ titulo: Antimicrobianos EV — doses gerais
 area: infecto
 ordem: 1
 tags: antibiótico ATB antimicrobiano endovenoso meropenem vancomicina piperacilina tazobactam polimixina cefepime cefepima ampicilina ceftriaxona ciprofloxacino levofloxacino amoxicilina clavulanato ajuste renal ataque sepse
-fontes: cima-meropenem, fda-meropenem, fda-piptazo, fda-cefepima-2025, fda-ceftriaxona, cima-ampicilina, cima-amoxiclav-ev, fda-vancomicina, vancomicina-2020, polimixinas-2019, fda-ciprofloxacino, fda-levofloxacino, idsa-itu-complicada-2025
+fontes: cima-meropenem, fda-meropenem, fda-piptazo, fda-cefepima-2025, fda-ceftriaxona, cima-ampicilina, cima-amoxiclav-ev, fda-vancomicina, vancomicina-2020, polimixinas-2019, fda-ciprofloxacino, fda-levofloxacino, idsa-itu-complicada-2025, br-amicacina-blau, br-cefuroxima-abl
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -19,11 +19,12 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 | Fármaco | Dose | Quando usar mais | Ajuste renal |
 |---|---|---|---|
 | [Ampicilina](#farmaco-ampicilina) | 2–6 g/dia EV, em 2 a 4 doses (bula BR: 500 mg 6/6 h) | Meningite, *Listeria* e endocardite: 2 g 4/4 h | ClCr ≤ 30 |
-| [Amoxicilina](#farmaco-amoxicilina) + clavulanato | 1.000/200 mg EV 8/8 h | — | ClCr ≤ 30 |
+| [Amoxicilina + clavulanato](#farmaco-amoxicilina-clavulanato) | 1.000/200 mg EV 8/8 h | — | ClCr ≤ 30 |
 | [Ceftriaxona](#farmaco-ceftriaxona) | 1–2 g EV 1×/dia (ou dividido de 12/12 h); máx. 4 g/dia | Meningite: ver [Meningite](#tema-meningite) | Sem ajuste até 2 g/dia |
-| Cefepima | 1–2 g EV 8/8 ou 12/12 h | *Pseudomonas*: 2 g 8/8 h. [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral) | ClCr ≤ 50 |
-| Piperacilina + tazobactam | 4,5 g EV 8/8 h | Pneumonia hospitalar ou grave: 4,5 g 6/6 h | ClCr ≤ 40 |
-| Meropenem | 1 g EV 8/8 h | Meningite ou germe menos sensível: 2 g 8/8 h | ClCr ≤ 50 |
+| [Cefepima](#farmaco-cefepima) | 1–2 g EV 8/8 ou 12/12 h | *Pseudomonas*: 2 g 8/8 h. [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral) | ClCr ≤ 50 |
+| [Piperacilina + tazobactam](#farmaco-piperacilina-tazobactam) | 4,5 g EV 8/8 h | Pneumonia hospitalar ou grave: 4,5 g 6/6 h | ClCr ≤ 40 |
+| [Meropenem](#farmaco-meropenem) | 1 g EV 8/8 h | Meningite ou germe menos sensível: 2 g 8/8 h | ClCr ≤ 50 |
+| [Cefuroxima](#farmaco-cefuroxima) | Ver ficha | Respiratória, urinária, pele e osso por germe suscetível; profilaxia cirúrgica | Sim (ficha) |
 
 ### Outros
 
@@ -32,7 +33,8 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 | [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 ou 12/12 h — máx. 4,5 g/dia | Grave: **ataque** {peso:20-35:mg:0:3000} | **Sim**, guiado por nível |
 | Polimixina B | Ataque {peso:20000-25000:U:0}; depois {peso:12500-15000:U:0} 12/12 h — sem máx. definido na fonte | Gram-negativo multirresistente | **Não ajustar** |
 | [Ciprofloxacino](#farmaco-ciprofloxacino) | 400 mg EV 12/12 h | Pneumonia hospitalar: 8/8 h | ClCr < 30 |
-| Levofloxacino | 750 mg EV 1×/dia | — | ClCr < 50 |
+| [Levofloxacino](#farmaco-levofloxacino) | 750 mg EV 1×/dia | — | ClCr < 50 |
+| [Amicacina](#farmaco-amicacina) | Ver ficha (por peso) | Gram-negativo grave, inclusive *Pseudomonas*, em curso curto; ouvido e rim em risco | **Sim** |
 
 ## [Vancomicina](#farmaco-vancomicina) — nível sérico
 
@@ -49,7 +51,7 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 
 - **[Ceftriaxona](#farmaco-ceftriaxona) não vai junto com solução de cálcio** (Ringer) na mesma linha ou frasco.
 - Quinolonas: efeitos adversos graves; reservar.
-- Infundir: levofloxacino 750 mg em 90 min; [vancomicina](#farmaco-vancomicina) em pelo menos 60 min, até 10 mg/min.
+- Infundir: [levofloxacino](#farmaco-levofloxacino) 750 mg em 90 min; [vancomicina](#farmaco-vancomicina) em pelo menos 60 min, até 10 mg/min.
 
 ## Em outras condutas
 

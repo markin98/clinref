@@ -10,7 +10,7 @@ atualizado: 2026-12-30
 
 Use para trocar de apresentação, suspender ou acompanhar quem usa estimulante.
 
-> [!nota] Entre apresentações do metilfenidato há tabela na bula; **entre metilfenidato e lisdexanfetamina, não há**. Trocar de um para o outro é **retitular do início**.
+> [!nota] Entre apresentações do [metilfenidato](#farmaco-metilfenidato) há tabela na bula; **entre metilfenidato e [lisdexanfetamina](#farmaco-lisdexanfetamina), não há**. Trocar de um para o outro é **retitular do início**.
 
 ## Apresentações
 
@@ -19,8 +19,8 @@ Doses, máximos e ajustes estão nas fichas.
 | Fármaco | Apresentação no Brasil | Perfil de efeito na bula |
 |---|---|---|
 | [Metilfenidato](#farmaco-metilfenidato) de liberação imediata (Ritalina) | Comprimido de 10 mg | Pico em 1–2 h; meia-vida de cerca de 2 h |
-| Metilfenidato LA em cápsula (Ritalina LA) | 10, 20, 30 e 40 mg | 2 picos com cerca de 4 h de intervalo |
-| Metilfenidato de liberação prolongada em comprimido (Concerta) | 18, 36 e 54 mg | 22% sai na 1ª hora e 100% em 10 h; efeito até 12 h |
+| [Metilfenidato](#farmaco-metilfenidato) LA em cápsula (Ritalina LA) | 10, 20, 30 e 40 mg | 2 picos com cerca de 4 h de intervalo |
+| [Metilfenidato](#farmaco-metilfenidato) de liberação prolongada em comprimido (Concerta) | 18, 36 e 54 mg | 22% sai na 1ª hora e 100% em 10 h; efeito até 12 h |
 | [Lisdexanfetamina](#farmaco-lisdexanfetamina) (Venvanse) | Cápsulas de 30, 50 e 70 mg | Pró-fármaco; em sala de aula (criança), efeito de 2 a 12 h, sem efeito na 1ª hora |
 
 ## Trocar liberação imediata por Ritalina LA
@@ -60,7 +60,7 @@ Pela dose de cada tomada (2 ou 3 por dia):
 
 - **Há síndrome de retirada:** parada brusca ou redução grande após uso prolongado pode dar humor disfórico, depressão, fadiga, sonhos vívidos e desagradáveis, insônia ou hipersonia, aumento do apetite e retardo ou agitação psicomotora (bulas EUA).
 - A retirada pode **desmascarar depressão** ou o próprio TDAH: acompanhar; no uso abusivo, a depressão pode ser grave.
-- Priapismo também ocorreu na retirada e em pausas do metilfenidato.
+- Priapismo também ocorreu na retirada e em pausas do [metilfenidato](#farmaco-metilfenidato).
 - Metilfenidato sem melhora em 1 mês de dose ajustada: suspender.
 - **Pausas planejadas:** reavaliar periodicamente sem o remédio; a ficha espanhola pede ao menos 1 pausa por ano, na criança de preferência nas férias.
 - As bulas não trazem esquema de desmame em dose terapêutica: reduzir aos poucos é decisão clínica.
@@ -79,7 +79,7 @@ Pela dose de cada tomada (2 ou 3 por dia):
 | Crescimento e peso | Peso e altura em criança e adolescente |
 | Sono | Insônia: evitar dose à tarde |
 | Psiquiátrico | Rastrear bipolaridade antes (**pode induzir mania**); vigiar psicose, ansiedade, irritabilidade e tiques |
-| Olho | Metilfenidato pode subir a pressão intraocular |
+| Olho | [Metilfenidato](#farmaco-metilfenidato) pode subir a pressão intraocular |
 | Receita | Notificação de Receita A (lista A3): combinar quantidade e retorno |
 
 ## Contraindicações

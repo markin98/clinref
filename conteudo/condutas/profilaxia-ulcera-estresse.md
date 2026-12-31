@@ -33,7 +33,7 @@ Use para decidir se há indicação de profilaxia farmacológica de úlcera de e
 | Fármaco | Dose máxima na profilaxia | Quando usar | Cuidados |
 |---|---|---|---|
 | [Omeprazol](#farmaco-omeprazol) | 40 mg/dia | 1ª linha; VO/sonda ou EV | |
-| [Pantoprazol](#farmaco-pantoprazol) | 40 mg/dia | 1ª linha; menos interação com clopidogrel | |
+| [Pantoprazol](#farmaco-pantoprazol) | 40 mg/dia | 1ª linha; menos interação com [clopidogrel](#farmaco-clopidogrel) | |
 | [Famotidina](#farmaco-famotidina) | 40 mg/dia | 1ª linha, no lugar do IBP | Ajustar na disfunção renal |
 
 - **Usar dose baixa**, não dose alta.

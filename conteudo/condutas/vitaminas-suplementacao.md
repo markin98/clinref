@@ -22,7 +22,7 @@ Use para escolher a reposição de vitaminas e ferro. A dose fica na ficha; só 
 | Falta de B12, anemia perniciosa, pós-gastrectomia | [Vitamina B12](#farmaco-vitamina-b12) |
 | Anemia megaloblástica por falta de folato, prevenção de defeito do tubo neural | [Ácido fólico](#farmaco-acido-folico); **excluir ou tratar falta de B12 antes** |
 | Pelagra | [Nicotinamida](#farmaco-nicotinamida) |
-| Falta de vitamina B6, uso de isoniazida | [Piridoxina](#farmaco-piridoxina) |
+| Falta de vitamina B6, uso de [isoniazida](#farmaco-isoniazida) | [Piridoxina](#farmaco-piridoxina) |
 | Falta de zinco | [Zinco](#farmaco-zinco) |
 | Suplemento na carência do complexo B | [Complexo B](#farmaco-complexo-b) |
 | Deficiência de vitamina D, adjuvante na osteoporose | [Vitamina D](#farmaco-vitamina-d) |
@@ -36,7 +36,7 @@ Use para escolher a reposição de vitaminas e ferro. A dose fica na ficha; só 
 
 | Fármaco | Dose | Quando | Preparo e cuidados |
 |---|---|---|---|
-| Sacarato de hidróxido férrico EV (Noripurum, ampola 100 mg/5 mL) | 100–200 mg de ferro por vez, 1–3×/semana, com 48 h entre elas; **máx. 300 mg por infusão**. Total: (Hb alvo − Hb atual) × peso × 2,4 + 500 mg | Indicações acima; gestante só a partir do 2º trimestre | Diluir 1 mL em 20 mL de SF 0,9%; 100 mg em ≥ 15 min, 200 mg em ≥ 30 min; em serviço com suporte para reação anafilactoide |
+| [Sacarato de hidróxido férrico](#farmaco-ferro-sacarato) EV (Noripurum, ampola 100 mg/5 mL) | 100–200 mg de ferro por vez, 1–3×/semana, com 48 h entre elas; **máx. 300 mg por infusão**. Total: (Hb alvo − Hb atual) × peso × 2,4 + 500 mg | Indicações acima; gestante só a partir do 2º trimestre | Diluir 1 mL em 20 mL de SF 0,9%; 100 mg em ≥ 15 min, 200 mg em ≥ 30 min; em serviço com suporte para reação anafilactoide |
 
 - Vigiar durante a infusão e nos primeiros 30 minutos: hipotensão, febre, náusea, reação no local; extravasamento mancha a pele.
 - Dose-teste: o PCDT diz que não é necessária; há protocolo hospitalar que a faz (1 mL do diluído em 15 min). Seguir o do serviço.

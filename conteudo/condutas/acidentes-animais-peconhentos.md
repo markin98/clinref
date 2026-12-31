@@ -43,8 +43,8 @@ Use diante de picada ou contato com animal peçonhento. **O soro é específico,
 
 - **A dose toda de uma vez, sem fracionar**, EV, diluída em SF 0,9% ou SG 5% (coral: 1:2 a 1:5), 8 a 12 mL/min.
 - Sem teste de sensibilidade e **sem pré-medicação de rotina**.
-- Analgesia com dipirona ou paracetamol. **Evitar AINE e via IM; não bloquear o local da picada.**
-- Coral com paralisia: ventilar; neostigmina precedida de atropina pode reverter.
+- Analgesia com [dipirona](#farmaco-dipirona) ou [paracetamol](#farmaco-paracetamol). **Evitar AINE e via IM; não bloquear o local da picada.**
+- Coral com paralisia: ventilar; neostigmina precedida de [atropina](#farmaco-atropina) pode reverter.
 
 ### 3. Escorpião
 
@@ -59,7 +59,7 @@ Use diante de picada ou contato com animal peçonhento. **O soro é específico,
 - **Criança até 10 anos tem mais risco de agravar.**
 - Soro antiescorpiônico; na falta ou se não der para separar da armadeira, antiaracnídico. Diluir 1:2 a 1:5; antiescorpiônico em 10–15 min, antiaracnídico em 20–60 min.
 - Dor: [dipirona](#farmaco-dipirona) e compressa morna; dor intensa: **bloqueio com [lidocaína](#farmaco-lidocaina) 2% sem vasoconstritor**, até 3 vezes, a cada 40–60 min.
-- Edema pulmonar: oxigênio e furosemida; choque: dobutamina, e noradrenalina se houver componente distributivo.
+- Edema pulmonar: oxigênio e [furosemida](#farmaco-furosemida); choque: [dobutamina](#farmaco-dobutamina), e [noradrenalina](#farmaco-noradrenalina) se houver componente distributivo.
 - Após o soro, monitorar por 24 h.
 
 ### 4. Aranhas
@@ -73,7 +73,7 @@ Use diante de picada ou contato com animal peçonhento. **O soro é específico,
 | **Viúva-negra** (latrodectismo) | Dor com queimação; contraturas, tremores, abdome rígido, contratura da face | Sem soro na conduta do Ministério |
 
 - **Loxoscélico moderado ou grave:** soro antiloxoscélico (na falta, antiaracnídico) **e [prednisona](#farmaco-prednisona) 40 mg/dia por 5 dias** (criança 1 mg/kg/dia).
-- **Armadeira:** compressa morna, analgésico e bloqueio com lidocaína 2% sem vasoconstritor, repetível a cada 60 min; sem resposta, opioide. Soro antiaracnídico.
+- **Armadeira:** compressa morna, analgésico e bloqueio com [lidocaína](#farmaco-lidocaina) 2% sem vasoconstritor, repetível a cada 60 min; sem resposta, opioide. Soro antiaracnídico.
 
 | Fármaco (viúva-negra) | Dose | Quando usar | Cuidados |
 |---|---|---|---|
@@ -89,7 +89,7 @@ Use diante de picada ou contato com animal peçonhento. **O soro é específico,
 
 | Situação | O que fazer |
 |---|---|
-| Lagarta, só dor local | Compressa fria, analgésico, anti-histamínico ou lidocaína 2% local; colher coagulação (se normal, o quadro pode ainda surgir nas primeiras 24 h) |
+| Lagarta, só dor local | Compressa fria, analgésico, anti-histamínico ou [lidocaína](#farmaco-lidocaina) 2% local; colher coagulação (se normal, o quadro pode ainda surgir nas primeiras 24 h) |
 | **Lonomia** com coagulação alterada, sem sangramento ou só em pele e mucosa | **Soro antilonômico 5 frascos-ampolas** |
 | **Lonomia** com sangramento visceral | **10 frascos-ampolas**; sem IM, punções ou cirurgia até corrigir a coagulação |
 | Abelhas, **mais de 100 picadas** no adulto (dezenas na criança) | Quadro tóxico: vigiar rabdomiólise, hemólise, rim e fígado. Não há soro |

@@ -18,7 +18,7 @@ Use diante de potássio sérico fora de 3,5–5,0 mEq/L, ou de ECG ou fraqueza q
 
 - **ECG em todo paciente.** K > 6,5 ou ECG alterado: tratar já, na ordem dos passos 2 a 4.
 - Descartar pseudo-hipercalemia: hemólise da amostra, leucócitos ou plaquetas muito altos.
-- Suspender a fonte: KCl, poupador de potássio, IECA ou BRA, AINE, heparina.
+- Suspender a fonte: KCl, poupador de potássio, IECA ou BRA, AINE, [heparina](#farmaco-heparina).
 
 ### 2. Hipercalemia — proteger o coração
 
@@ -88,7 +88,7 @@ Use diante de potássio sérico fora de 3,5–5,0 mEq/L, ou de ECG ou fraqueza q
 ## Fisiopatologia
 
 - Insulina e agonista β2 levam K para dentro da célula; acidose leva para fora (cada 0,1 de pH muda o K em cerca de 0,6 mEq/L).
-- **Hipercalemia:** insuficiência renal, hipoaldosteronismo, poupadores de potássio, acidose, falta de insulina, betabloqueador, digitálico, succinilcolina, esmagamento, hemólise.
+- **Hipercalemia:** insuficiência renal, hipoaldosteronismo, poupadores de potássio, acidose, falta de insulina, betabloqueador, digitálico, [succinilcolina](#farmaco-succinilcolina), esmagamento, hemólise.
 - **Hipocalemia:** perda digestiva (diarreia, vômito, fístula, laxante) ou renal (diurético, mineralocorticoide); desvio para a célula (alcalose, insulina, β2); hipomagnesemia.
 - Cair de 4,0 para 3,0 mEq/L já corresponde a um déficit de 200 a 400 mEq.
 

@@ -20,7 +20,7 @@ Use na consulta de quem traz tristeza, perda de prazer, preocupação excessiva 
 
 - Rastrear **mania ou hipomania**, pessoal e familiar: no bipolar, não usar antidepressivo sozinho.
 - Ver álcool e outras drogas ([diagnóstico dual](#tema-diagnostico-dual)) e causa clínica, como [tireoide](#tema-tireoide-ambulatorio) e [anemia](#tema-anemias).
-- Medir a gravidade com o [PHQ-9](#ferramenta-phq9) e repetir no seguimento.
+- Medir a gravidade com o [PHQ-9](#ferramenta-phq9) (depressão) e o [GAD-7](#ferramenta-gad7) (ansiedade) e repetir no seguimento.
 
 ### 2. Escolher o tratamento
 
@@ -30,7 +30,7 @@ Use na consulta de quem traz tristeza, perda de prazer, preocupação excessiva 
 |---|---|
 | Depressão leve | Psicoterapia (TCC, interpessoal, ativação comportamental) e acompanhamento; remédio se a pessoa preferir |
 | Depressão moderada ou grave | Antidepressivo, de preferência com psicoterapia |
-| Ansiedade (TAG, pânico, fobia social) | TCC e/ou ISRS ou venlafaxina |
+| Ansiedade (TAG, pânico, fobia social) | TCC e/ou ISRS ou [venlafaxina](#farmaco-venlafaxina) |
 | Sintomas psicóticos, bipolaridade ou risco alto | Encaminhar ao psiquiatra ou à urgência |
 
 ### 3. Antidepressivo

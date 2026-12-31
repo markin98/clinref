@@ -44,7 +44,7 @@ Use diante de uma articulação quente, inchada e dolorosa de início agudo. **�
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Vancomicina](#farmaco-vancomicina)** | 15 mg/kg EV 12/12 h, {peso:15:mg:0:2250} por dose — máx. 4,5 g/dia | Cocos gram-positivos, ou Gram negativo | Nível e rim |
-| **[Ceftriaxona](#farmaco-ceftriaxona)** | 2 g EV 1×/dia | Gram-negativo; junto da vancomicina se Gram negativo | Sem risco de Pseudomonas |
+| **[Ceftriaxona](#farmaco-ceftriaxona)** | 2 g EV 1×/dia | Gram-negativo; junto da [vancomicina](#farmaco-vancomicina) se Gram negativo | Sem risco de Pseudomonas |
 | [Cefepima](#farmaco-cefepima) | 2 g EV 8/8–12/12 h | Risco de Pseudomonas: droga injetável, imunossupressão, sepse, internação ou antibiótico EV em 90 dias, queimadura, trauma | Ajuste renal |
 | [Oxacilina](#farmaco-oxacilina) | 1,5–2 g EV 4/4–6/6 h | Estafilococo sensível confirmado | Flebite |
 | [Cefazolina](#farmaco-cefazolina) | 2 g EV 8/8 h | Estafilococo sensível ou estreptococo | Alternativa |

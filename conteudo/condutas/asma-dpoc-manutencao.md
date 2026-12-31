@@ -3,7 +3,7 @@ titulo: Asma e DPOC — manutenção
 area: resp
 ordem: 5
 tags: asma DPOC bombinha inalador GINA GOLD PCDT AIR MART formoterol budesonida beclometasona salmeterol fluticasona tiotrópio olodaterol umeclidínio vilanterol LAMA LABA montelucaste roflumilaste azitromicina espirometria plano de ação vacina oxigênio reabilitação
-fontes: pcdt-asma-2026, pcdt-dpoc-2025, gina-2026, gold-2027, sbpt-asma-2020, bula-busonid-caps, bula-alenia, bula-clenil-hfa, bula-seretide-diskus, bula-singulair, bula-aerolin-spray, cima-spiriva-respimat, cima-spiolto, cima-anoro, cima-trelegy, cima-daxas
+fontes: pcdt-asma-2026, pcdt-dpoc-2025, gina-2026, gold-2027, sbpt-asma-2020, bula-busonid-caps, bula-alenia, bula-clenil-hfa, bula-seretide-diskus, bula-singulair, bula-aerolin-spray, cima-spiriva-respimat, cima-spiolto, cima-anoro, cima-trelegy, cima-daxas, bula-fostair, bula-relvar, bula-fenoterol-teuto, bula-duovent-n
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -17,7 +17,7 @@ Use no ambulatório, no paciente com asma ou DPOC estável. Crise ou exacerbaç�
 > [!resumo] Sintoma variável · fluxo variável · espirometria
 
 - **História** de sibilo, dispneia, aperto no peito ou tosse que variam **e** prova de variação do fluxo, atual ou anterior.
-- Espirometria antes e 10–15 min depois de salbutamol 200–400 mcg. Sem espirômetro, pico de fluxo (PFE).
+- Espirometria antes e 10–15 min depois de [salbutamol](#farmaco-salbutamol) 200–400 mcg. Sem espirômetro, pico de fluxo (PFE).
 
 | Achado | Confirma variabilidade |
 |---|---|
@@ -60,6 +60,7 @@ Nas últimas 4 semanas: sintoma de dia mais de 2×/semana · despertar noturno �
 
 - Passou do máximo diário: procurar atendimento.
 - ICS-formoterol de resgate **não** se usa com manutenção de outro LABA (como salmeterol).
+- Alternativa de ICS-formoterol no adulto (≥ 18 anos), também em manutenção e alívio: [formoterol + beclometasona](#farmaco-formoterol-beclometasona).
 - Degrau 5: asma sem controle com dose média → especialista em asma grave.
 
 ### 4. Asma ≥ 12 anos — alternativa e adicionais
@@ -81,7 +82,9 @@ Use se a trilha preferida não for viável, ou se estável, aderente e sem exace
 | **[Beclometasona](#farmaco-beclometasona)** | 200 mcg 12/12 h (spray) | Degrau 2 | Lavar a boca |
 | **[Budesonida](#farmaco-budesonida)** | 200–400 mcg 12/12 h (cápsula) | Degrau 2; dose maior se preciso | Lavar a boca |
 | [Salmeterol + fluticasona](#farmaco-salmeterol-fluticasona) | Pó 50/100, 50/250 ou 50/500: 1 inalação 12/12 h | Degraus 3–4 | Não é resgate |
+| [Vilanterol + fluticasona](#farmaco-vilanterol-fluticasona) | Ver ficha (1×/dia) | Degraus 3–4, quando a tomada única ajuda a adesão | Não é resgate |
 | [Salbutamol](#farmaco-salbutamol) | Spray 100–200 mcg se precisar, até 4×/dia | Resgate desta trilha | Uso crescente = descontrole |
+| [Fenoterol](#farmaco-fenoterol) | Ver ficha | Alternativa ao [salbutamol](#farmaco-salbutamol) no resgate | Taquicardia e hipocalemia em dose alta |
 | [Montelucaste](#farmaco-montelucaste) | 10 mg à noite | Opção menor ou adicional; rinite junto | Menos eficaz que corticoide; **efeitos neuropsiquiátricos** |
 | [Tiotrópio](#farmaco-tiotropio) | Respimat 2 jatos de 2,5 mcg 1×/dia | Adicional na asma grave | Nunca sem corticoide; **não incorporado ao SUS para asma** |
 
@@ -89,9 +92,9 @@ Dose diária de corticoide inalatório a partir de 12 anos (mcg, PCDT):
 
 | Corticoide | Baixa · média | Alta |
 |---|---|---|
-| Beclometasona (spray comum) | 200–500 · > 500–1.000 | > 1.000 |
-| Beclometasona extrafina | 100–200 · > 200–400 | > 400 |
-| Budesonida | 200–400 · > 400–800 | > 800 |
+| [Beclometasona](#farmaco-beclometasona) (spray comum) | 200–500 · > 500–1.000 | > 1.000 |
+| [Beclometasona](#farmaco-beclometasona) extrafina | 100–200 · > 200–400 | > 400 |
+| [Budesonida](#farmaco-budesonida) | 200–400 · > 400–800 | > 800 |
 
 - Dose alta: só por período limitado (3–6 meses no adulto).
 - Corticoide oral de manutenção só em último caso.
@@ -134,7 +137,7 @@ Alívio sempre com [salbutamol](#farmaco-salbutamol) se necessário.
 - **Antes de subir:** conferir diagnóstico, técnica, adesão, exposições (tabaco, AINE, betabloqueador, alérgeno) e comorbidades.
 - **Descer:** após estabilidade (GINA: 2–3 meses), reduzir o corticoide em 25–50%, fora de infecção, viagem ou gestação. **Não suspender o corticoide.**
 - **Plano de ação por escrito** e educação.
-- Sem fumar (inclusive quem convive), atividade física, vacinas em dia, controlar umidade e mofo, peso; cuidado com AINE e AAS.
+- Sem fumar (inclusive quem convive), atividade física, vacinas em dia, controlar umidade e mofo, peso; cuidado com AINE e [AAS](#farmaco-acido-acetilsalicilico).
 - Ácaro e asma mal controlada: imunoterapia sublingual, **não com VEF₁ < 70%**.
 - **Gestante:** não suspender nem reduzir o corticoide inalatório.
 - **Encaminhar:** dúvida diagnóstica, asma ocupacional, sem controle no degrau 4, asma grave, criança no degrau 4.
@@ -171,11 +174,14 @@ Alívio sempre com [salbutamol](#farmaco-salbutamol) se necessário.
 
 **LABA + corticoide sem LAMA não é recomendado.** Corticoide inalatório sozinho também não.
 
+- Alívio também com [fenoterol](#farmaco-fenoterol) ou [ipratrópio + fenoterol](#farmaco-ipratropio-fenoterol).
+- [Vilanterol + fluticasona](#farmaco-vilanterol-fluticasona) e [formoterol + beclometasona](#farmaco-formoterol-beclometasona) têm DPOC em bula, mas são LABA + corticoide: só com asma junto ou em quem já usa e está bem (passo 10).
+
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **Umeclidínio + vilanterol** (pó) | 1 inalação 1×/dia | B e E (no SUS, qualquer VEF₁) | Dose máxima |
-| **Tiotrópio + olodaterol** (névoa) | 2 jatos de 2,5/2,5 mcg 1×/dia | SUS: grupo E com VEF₁ < 50%; quem não usa pó | Mesmo horário |
-| Fluticasona + umeclidínio + vilanterol (pó) | 1 inalação 1×/dia | Tripla; SUS: VEF₁ < 50% e exacerbador | Risco de pneumonia |
+| **[Tiotrópio](#farmaco-tiotropio) + olodaterol** (névoa) | 2 jatos de 2,5/2,5 mcg 1×/dia | SUS: grupo E com VEF₁ < 50%; quem não usa pó | Mesmo horário |
+| [Fluticasona](#farmaco-fluticasona) + umeclidínio + vilanterol (pó) | 1 inalação 1×/dia | Tripla; SUS: VEF₁ < 50% e exacerbador | Risco de pneumonia |
 | [Tiotrópio](#farmaco-tiotropio) | Respimat 2 jatos de 2,5 mcg 1×/dia | Monoterapia em caso selecionado | Sem outro anticolinérgico de horário |
 | [Salbutamol](#farmaco-salbutamol) | 200–400 mcg (2–4 jatos) a cada 4–6 h se precisar (PCDT) | Alívio | Não é manutenção |
 
@@ -187,8 +193,8 @@ Alívio sempre com [salbutamol](#farmaco-salbutamol) se necessário.
 |---|---|
 | Dispneia ou exacerbação com um broncodilatador | LABA + LAMA |
 | Exacerbação com LABA + LAMA, eosinófilos ≥ 100 | LABA + LAMA + corticoide |
-| Exacerbação com LABA + LAMA, eosinófilos < 100 | Roflumilaste ou azitromicina |
-| Exacerbação com a tripla | Roflumilaste ou azitromicina; eosinófilos ≥ 300: biológico (especialista) |
+| Exacerbação com LABA + LAMA, eosinófilos < 100 | Roflumilaste ou [azitromicina](#farmaco-azitromicina) |
+| Exacerbação com a tripla | Roflumilaste ou [azitromicina](#farmaco-azitromicina); eosinófilos ≥ 300: biológico (especialista) |
 | Já usa LABA + corticoide, sem asma e bem | Pode manter |
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |

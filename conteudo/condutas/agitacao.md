@@ -46,12 +46,12 @@ Use diante de adulto agitado ou agressivo, depois de garantir a segurança de qu
 | Psicose ou mania | Antipsicótico, VO se aceitar; se faltar efeito, somar benzodiazepínico em vez de acumular antipsicótico |
 | Causa indefinida ou intoxicação por estimulante | Benzodiazepínico |
 | Abstinência alcoólica | [Benzodiazepínico](#tema-abstinencia-alcool); não usar antipsicótico isolado |
-| Intoxicação por álcool | Evitar medicar; se preciso, haloperidol. **Evitar benzodiazepínico** |
+| Intoxicação por álcool | Evitar medicar; se preciso, [haloperidol](#farmaco-haloperidol). **Evitar benzodiazepínico** |
 | Intoxicação por cocaína | Ver [toxíndromes e antídotos](#tema-toxindromes-antidotos) |
 | Delirium (fora de abstinência) | Tratar a causa; antipsicótico em dose baixa só se preciso; evitar benzodiazepínico |
 | Idoso | Presumir delirium; não farmacológico primeiro; dose baixa e subir devagar; risco de queda e sedação |
-| Gestante | Verbal sempre que possível; menor dose eficaz; haloperidol é a 1ª escolha (2ª linha: benzodiazepínico ou risperidona). Ver [gestação e lactação](#tema-gestacao-lactacao) |
-| Sem ECG, cardiopatia ou QT longo | Evitar haloperidol (e via parenteral de antipsicótico); preferir benzodiazepínico |
+| Gestante | Verbal sempre que possível; menor dose eficaz; [haloperidol](#farmaco-haloperidol) é a 1ª escolha (2ª linha: benzodiazepínico ou [risperidona](#farmaco-risperidona)). Ver [gestação e lactação](#tema-gestacao-lactacao) |
+| Sem ECG, cardiopatia ou QT longo | Evitar [haloperidol](#farmaco-haloperidol) (e via parenteral de antipsicótico); preferir benzodiazepínico |
 
 ### 4. Medicar
 
@@ -63,7 +63,7 @@ Use diante de adulto agitado ou agressivo, depois de garantir a segurança de qu
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Risperidona](#farmaco-risperidona) | 2–3 mg; máx. 8 mg/dia | Psicose ou mania; melhor evidência oral | Pode somar lorazepam 2 mg ou clonazepam 2 mg VO |
+| [Risperidona](#farmaco-risperidona) | 2–3 mg; máx. 8 mg/dia | Psicose ou mania; melhor evidência oral | Pode somar [lorazepam](#farmaco-lorazepam) 2 mg ou [clonazepam](#farmaco-clonazepam) 2 mg VO |
 | [Olanzapina](#farmaco-olanzapina) | 10 mg (comum ou orodispersível); máx. 30 mg/dia | Psicose ou mania | Hipotensão, sedação |
 | [Haloperidol](#farmaco-haloperidol) | 5 mg (50 gotas); máx. 15 mg/dia | Psicose ou mania | Sintomas extrapiramidais, QT |
 | [Diazepam](#farmaco-diazepam) | 10 mg; máx. 60 mg/dia | Abstinência alcoólica, cocaína | Acumula, sobretudo no idoso |
@@ -76,7 +76,7 @@ Use diante de adulto agitado ou agressivo, depois de garantir a segurança de qu
 |---|---|---|---|
 | **HF:** [haloperidol](#farmaco-haloperidol) + [prometazina](#farmaco-prometazina) | Haloperidol 5 mg + prometazina 25–50 mg IM; prometazina máx. 100 mg/dia | Agitação psicótica ou maníaca grave | Tranquiliza mais rápido que o haloperidol sozinho e protege contra distonia |
 | [Haloperidol](#farmaco-haloperidol) | 5 mg IM; repetir em 30–60 min; **máx. 20 mg/dia** | Psicose; intoxicação por álcool | Distonia; não fazer EV |
-| [Midazolam](#farmaco-midazolam) | 7,5–15 mg IM; repetir em 30 min se preciso | Agitação intensa, sozinho ou com haloperidol | **Depressão respiratória:** oximetria e via aérea à mão |
+| [Midazolam](#farmaco-midazolam) | 7,5–15 mg IM; repetir em 30 min se preciso | Agitação intensa, sozinho ou com [haloperidol](#farmaco-haloperidol) | **Depressão respiratória:** oximetria e via aérea à mão |
 | [Olanzapina](#farmaco-olanzapina) | 10 mg IM (5 mg ou 7,5 mg se o quadro pedir) | Psicose ou mania | **Não associar a benzodiazepínico parenteral** |
 
 > [!aviso] **[Clorpromazina](#farmaco-clorpromazina) injetável: evitar** na tranquilização rápida (hipotensão súbita e convulsão).

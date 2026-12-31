@@ -39,7 +39,7 @@ Use diante de hipoperfusão por falha da bomba: pele fria, congestão, lactato �
 
 > [!resumo] noradrenalina · dobutamina · lactato · transferir cedo
 
-- **[Noradrenalina](#farmaco-noradrenalina) primeiro**; com dopamina houve mais arritmia e, no cardiogênico, mais morte.
+- **[Noradrenalina](#farmaco-noradrenalina) primeiro**; com [dopamina](#farmaco-dopamina) houve mais arritmia e, no cardiogênico, mais morte.
 - **[Dobutamina](#farmaco-dobutamina)** se a hipoperfusão persiste com volume e PA corrigidos.
 - Doses: [Choque, vasopressor e inotrópico](#tema-choque).
 - Congestão: diurético de alça ([IC descompensada](#tema-insuficiencia-cardiaca-descompensada)), olhando PA e perfusão.

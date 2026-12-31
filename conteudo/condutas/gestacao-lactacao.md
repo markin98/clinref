@@ -19,7 +19,7 @@ Use diante de gestante, puérpera ou lactante que usa ou precisa começar um psi
 - Pesar o risco do fármaco contra o da **doença não tratada**: recaída, internação, suicídio; na depressão, parto prematuro e baixo peso.
 - Parar ou trocar depois de confirmada a gestação **pode não remover o risco de malformação** (NICE).
 - Se for manter ou começar: o fármaco de menor risco, considerando a resposta prévia, em **monoterapia e na menor dose eficaz**; dose subterapêutica também expõe o feto e não trata (NICE).
-- **Exceções que não esperam: valproato e carbamazepina** (passo 2).
+- **Exceções que não esperam: [valproato](#farmaco-valproato-divalproato) e [carbamazepina](#farmaco-carbamazepina)** (passo 2).
 
 ### 2. Valproato e carbamazepina
 
@@ -27,15 +27,15 @@ Use diante de gestante, puérpera ou lactante que usa ou precisa começar um psi
 
 | Situação | O que fazer |
 |---|---|
-| Valproato para transtorno mental, já grávida | **Suspender** (NICE), com especialista, já |
-| Valproato para transtorno mental, planejando engravidar | Retirar gradualmente (NICE) |
-| Valproato para epilepsia | **Não parar por conta própria**: especialista com urgência (MHRA) |
-| Mulher que pode engravidar | Não começar valproato; só sem alternativa e com programa de prevenção de gravidez |
-| Carbamazepina para transtorno mental | Discutir a suspensão: malformação (inclusive espinha bífida) e interações |
-| Carbamazepina + anticoncepcional hormonal | **A contracepção pode falhar**: usar outro método ou reforço |
+| [Valproato](#farmaco-valproato-divalproato) para transtorno mental, já grávida | **Suspender** (NICE), com especialista, já |
+| [Valproato](#farmaco-valproato-divalproato) para transtorno mental, planejando engravidar | Retirar gradualmente (NICE) |
+| [Valproato](#farmaco-valproato-divalproato) para epilepsia | **Não parar por conta própria**: especialista com urgência (MHRA) |
+| Mulher que pode engravidar | Não começar [valproato](#farmaco-valproato-divalproato); só sem alternativa e com programa de prevenção de gravidez |
+| [Carbamazepina](#farmaco-carbamazepina) para transtorno mental | Discutir a suspensão: malformação (inclusive espinha bífida) e interações |
+| [Carbamazepina](#farmaco-carbamazepina) + anticoncepcional hormonal | **A contracepção pode falhar**: usar outro método ou reforço |
 
-- Valproato: malformações em cerca de 11% dos expostos (MHRA), sobretudo de tubo neural, com risco dependente da dose; QI menor, autismo e TDAH (bula).
-- Ácido fólico antes da concepção e no 1º trimestre em quem pode engravidar e usa valproato (bula); não se sabe se reduz o risco causado por ele.
+- [Valproato](#farmaco-valproato-divalproato): malformações em cerca de 11% dos expostos (MHRA), sobretudo de tubo neural, com risco dependente da dose; QI menor, autismo e TDAH (bula).
+- [Ácido fólico](#farmaco-acido-folico) antes da concepção e no 1º trimestre em quem pode engravidar e usa valproato (bula); não se sabe se reduz o risco causado por ele.
 
 ### 3. Acompanhar e ajustar
 
@@ -43,9 +43,9 @@ Use diante de gestante, puérpera ou lactante que usa ou precisa começar um psi
 
 | Em uso de | O que fazer |
 |---|---|
-| Lítio | Litemia a cada 4 semanas e **semanal a partir da 36ª**; ecocardiograma fetal entre 16 e 20 semanas se houve exposição no 1º trimestre |
-| Lamotrigina | Nível antes, durante e depois da gestação: **cai na gravidez e volta a subir depois do parto** |
-| Lamotrigina + anticoncepcional com estrogênio | O estrogênio baixa o nível: a dose de manutenção precisa de ajuste ao começar ou parar |
+| [Lítio](#farmaco-litio) | Litemia a cada 4 semanas e **semanal a partir da 36ª**; ecocardiograma fetal entre 16 e 20 semanas se houve exposição no 1º trimestre |
+| [Lamotrigina](#farmaco-lamotrigina) | Nível antes, durante e depois da gestação: **cai na gravidez e volta a subir depois do parto** |
+| [Lamotrigina](#farmaco-lamotrigina) + anticoncepcional com estrogênio | O estrogênio baixa o nível: a dose de manutenção precisa de ajuste ao começar ou parar |
 | Antipsicótico | Vigiar ganho de peso e fazer teste de tolerância à glicose (diabetes gestacional) |
 
 ### 4. Agitação e convulsão
@@ -53,7 +53,7 @@ Use diante de gestante, puérpera ou lactante que usa ou precisa começar um psi
 > [!resumo] antipsicótico ou BZD curto · convulsão: pensar em eclâmpsia
 
 - Tranquilização rápida: antipsicótico na menor dose eficaz (sintomas extrapiramidais no recém-nascido) ou benzodiazepínico de meia-vida curta (hipotonia neonatal); não isolar depois (NICE). Esquema: [agitação aguda](#tema-agitacao).
-- **Valproato está fora.**
+- **[Valproato](#farmaco-valproato-divalproato) está fora.**
 - Convulsão na gestação ou no puerpério: [pré-eclâmpsia e eclâmpsia](#tema-pre-eclampsia-eclampsia).
 
 ### 5. Parto e puerpério
@@ -62,10 +62,10 @@ Use diante de gestante, puérpera ou lactante que usa ou precisa começar um psi
 
 | Situação | O que fazer |
 |---|---|
-| Lítio no parto | **Suspender no trabalho de parto e dosar 12 h após a última dose** (NICE); a bula dos EUA manda reduzir ou suspender 2–3 dias antes. Vigiar hidratação |
-| Lítio depois do parto | Religar na dose de antes da gestação, com litemia próxima (bula) |
-| Lamotrigina depois do parto | Se a dose subiu na gestação, **reduzir**, senão há toxicidade na mãe e no lactente |
-| Antidepressivo perto do parto | Avisar a maternidade: o bebê pode ter síndrome de adaptação neonatal (mais citadas: paroxetina e venlafaxina) |
+| [Lítio](#farmaco-litio) no parto | **Suspender no trabalho de parto e dosar 12 h após a última dose** (NICE); a bula dos EUA manda reduzir ou suspender 2–3 dias antes. Vigiar hidratação |
+| [Lítio](#farmaco-litio) depois do parto | Religar na dose de antes da gestação, com litemia próxima (bula) |
+| [Lamotrigina](#farmaco-lamotrigina) depois do parto | Se a dose subiu na gestação, **reduzir**, senão há toxicidade na mãe e no lactente |
+| Antidepressivo perto do parto | Avisar a maternidade: o bebê pode ter síndrome de adaptação neonatal (mais citadas: [paroxetina](#farmaco-paroxetina) e [venlafaxina](#farmaco-venlafaxina)) |
 | Início súbito de sintomas psicóticos no puerpério | **Avaliação psiquiátrica em até 4 h** (NICE); atenção nas 2 primeiras semanas em quem tem doença mental grave ou história familiar de doença perinatal grave |
 
 ## Antidepressivos

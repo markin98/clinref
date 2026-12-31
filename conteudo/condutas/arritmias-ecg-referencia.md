@@ -25,7 +25,7 @@ Consulta: medidas do traçado, ritmos e risco de AVC. O que fazer está em [Arri
 | QT longo: procurar | Exemplos |
 |---|---|
 | Eletrólitos | Hipocalemia, hipomagnesemia, hipocalcemia |
-| Fármacos | Antiarrítmicos, haloperidol, tricíclicos, cloroquina |
+| Fármacos | Antiarrítmicos, [haloperidol](#farmaco-haloperidol), tricíclicos, cloroquina |
 | Coração | Cardiopatia, bradicardia, síndrome do QT longo congênito |
 
 ## Taquicardia irregular de QRS estreito
@@ -66,7 +66,7 @@ Quatro "não": TSV com aberrância.
 | BAV 2:1 | Não dá para classificar como I ou II |
 | BAV total (3º grau) | Nenhuma P conduz; dissociação entre P e QRS |
 
-- **Causas reversíveis:** betabloqueador, diltiazem, verapamil, digoxina, antiarrítmicos, hipotireoidismo, hipotermia, isquemia (sobretudo IAM inferior) e tônus vagal.
+- **Causas reversíveis:** betabloqueador, [diltiazem](#farmaco-diltiazem), [verapamil](#farmaco-verapamil), digoxina, antiarrítmicos, hipotireoidismo, hipotermia, isquemia (sobretudo IAM inferior) e tônus vagal.
 
 ## CHA₂DS₂-VA — risco de AVC na fibrilação atrial
 

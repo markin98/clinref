@@ -29,20 +29,20 @@ Use diante de suspeita de intoxicação ou rebaixamento sem causa clara. **Metad
 
 | Toxíndrome | Achados e exemplos |
 |---|---|
-| **Opioide** | Miose puntiforme, **bradipneia** e rebaixamento. Morfina, tramadol, codeína, fentanil, metadona |
-| **Sedativo-hipnótica** | Pupila pouco alterada, sinais vitais relativamente preservados, fala arrastada. Benzodiazepínicos, barbitúricos, zolpidem, álcool |
-| **Anticolinérgica** | Midríase, **pele seca e quente**, delírio, retenção urinária, ruídos abolidos. Amitriptilina, difenidramina, prometazina, escopolamina |
+| **Opioide** | Miose puntiforme, **bradipneia** e rebaixamento. [Morfina](#farmaco-morfina), [tramadol](#farmaco-tramadol), [codeína](#farmaco-codeina), [fentanil](#farmaco-fentanil), [metadona](#farmaco-metadona) |
+| **Sedativo-hipnótica** | Pupila pouco alterada, sinais vitais relativamente preservados, fala arrastada. Benzodiazepínicos, barbitúricos, [zolpidem](#farmaco-zolpidem), álcool |
+| **Anticolinérgica** | Midríase, **pele seca e quente**, delírio, retenção urinária, ruídos abolidos. [Amitriptilina](#farmaco-amitriptilina), [difenidramina](#farmaco-difenidramina), [prometazina](#farmaco-prometazina), [escopolamina](#farmaco-escopolamina) |
 | **Simpaticomimética** | Midríase, **pele suada**, agitação, HAS, taquicardia, hipertermia, ruídos presentes. Cocaína, anfetaminas, MDMA |
 | **Colinérgica** | Miose, sudorese, broncorreia, sialorreia, êmese, diarreia, fasciculação, bradicardia. Organofosforados e carbamatos ("chumbinho") |
 
-> [!aviso] **Anticolinérgico é seco; simpatomimético é molhado.** E miose não é sinônimo de opioide: aparece no colinérgico, na clonidina, nos antipsicóticos e na lesão de ponte.
+> [!aviso] **Anticolinérgico é seco; simpatomimético é molhado.** E miose não é sinônimo de opioide: aparece no colinérgico, na [clonidina](#farmaco-clonidina), nos antipsicóticos e na lesão de ponte.
 
 ### 3. Descontaminar
 
 > [!resumo] carvão só cedo, via aérea protegida · lavagem é exceção
 
 - **[Carvão ativado](#farmaco-carvao-ativado) 50 g** VO ou sonda, dose única (criança 1 g/kg, máx. 50 g): o quanto antes, melhor na 1ª hora; via aérea protegida e substância adsorvível.
-- **Não adsorve:** lítio, ferro, álcoois, ácidos e álcalis, hidrocarbonetos, potássio.
+- **Não adsorve:** [lítio](#farmaco-litio), ferro, álcoois, ácidos e álcalis, hidrocarbonetos, potássio.
 - Lavagem gástrica é exceção. Não induzir vômito.
 
 ### 4. Opioides, benzodiazepínicos e álcool
@@ -67,7 +67,7 @@ Use diante de suspeita de intoxicação ou rebaixamento sem causa clara. **Metad
 | Dose alta (> 200 mg/kg ou > 10 g) e o nível não sai antes de 8 h da ingestão | Tratar sem esperar |
 | Ingestão repetida acima da dose | Tratar se nível > 20 mcg/mL ou AST/ALT alterada |
 | Ingestão ≥ 30 g ou nível muito acima da linha | CIATox: dose maior de antídoto; carvão mesmo após 4 h |
-| Nível ≥ 900 mcg/mL com acidose ou rebaixamento | Hemodiálise, mantendo a N-acetilcisteína |
+| Nível ≥ 900 mcg/mL com acidose ou rebaixamento | Hemodiálise, mantendo a [N-acetilcisteína](#farmaco-n-acetilcisteina) |
 
 - **[N-acetilcisteína](#farmaco-n-acetilcisteina) EV**, de preferência até 8 h; esquema de 21 h: {peso:150:mg:0:15000} em 1 h → {peso:50:mg:0:5000} em 4 h → {peso:100:mg:0:10000} em 16 h. Peso máximo de cálculo: 100 kg. Esquema de 12 h na ficha.
 - Reavaliar antes de encerrar: o fim é por critério clínico e laboratorial, não pelo relógio.
@@ -82,10 +82,10 @@ Use diante de suspeita de intoxicação ou rebaixamento sem causa clara. **Metad
 | [Gluconato de cálcio](#farmaco-gluconato-calcio) 10% | 30–60 mL EV, repetir a cada 10 min, até 4 doses | Bloqueador de canal de cálcio (e betabloqueador com hipotensão) | Dosar o cálcio depois. Cloreto de cálcio 10% (10–20 mL) só em acesso central. |
 | [Insulina regular](#farmaco-insulina-regular) em alta dose | {peso:1:U:0} em bolus + {peso:1:U/h:0}; titular até {peso:10:U/h:0} — sem máx. definido; titular pela resposta | Choque, sobretudo com disfunção do VE | Glicose junto; vigiar glicemia e potássio; efeito em 30–60 min. |
 
-- Primeira linha no choque: volume com cautela, cálcio, **noradrenalina ou adrenalina** e insulina. Atropina se bradicardia.
-- Glucagon no betabloqueador: só depois de discutir com o toxicologista.
-- Refratário: emulsão lipídica, marca-passo, ECMO. Atenolol e sotalol saem na diálise.
-- Tricíclico: convulsão → benzodiazepínico; **evitar fenitoína e antiarrítmicos IA e IC**.
+- Primeira linha no choque: volume com cautela, cálcio, **[noradrenalina](#farmaco-noradrenalina) ou [adrenalina](#farmaco-adrenalina)** e insulina. [Atropina](#farmaco-atropina) se bradicardia.
+- [Glucagon](#farmaco-glucagon) no betabloqueador: só depois de discutir com o toxicologista.
+- Refratário: emulsão lipídica, marca-passo, ECMO. [Atenolol](#farmaco-atenolol) e sotalol saem na diálise.
+- Tricíclico: convulsão → benzodiazepínico; **evitar [fenitoína](#farmaco-fenitoina) e antiarrítmicos IA e IC**.
 
 ### 7. Organofosforados e carbamatos
 
@@ -123,7 +123,7 @@ Suspeitar de **acidose com ânion-gap e gap osmolar altos** (> 10); no metanol, 
 | **Simpaticomimético ou cocaína** | [Diazepam](#farmaco-diazepam) ou [midazolam](#farmaco-midazolam) EV titulados; **sem betabloqueador**. Dor torácica: nitrato; QRS largo: bicarbonato |
 | **Anticolinérgico** | Benzodiazepínico e resfriamento. Fisostigmina só em delírio puro e grave com QRS normal; nunca se suspeita de tricíclico |
 | **Lítio** | SF 0,9%; carvão não adsorve. [Faixa terapêutica](#farmaco-litio) |
-| Lítio: **diálise** | Recomendada se > 4,0 mEq/L com disfunção renal, ou rebaixamento, convulsão ou arritmia em qualquer nível; sugerida se > 5,0, confusão ou demora > 36 h para chegar a < 1,0 |
+| [Lítio](#farmaco-litio): **diálise** | Recomendada se > 4,0 mEq/L com disfunção renal, ou rebaixamento, convulsão ou arritmia em qualquer nível; sugerida se > 5,0, confusão ou demora > 36 h para chegar a < 1,0 |
 | **Monóxido de carbono** | O₂ 100% em máscara não reinalante; **oximetria de pulso engana**, pedir carboxi-hemoglobina. Hiperbárica se COHb alta, síncope, déficit, isquemia ou gestação |
 | **Metemoglobinemia** (SpO₂ ~85% que não sobe, sangue achocolatado) | Azul de metileno {peso:1-2:mg:0} EV se > 20% ou sintomático; repetir em 30–60 min (máx. 7 mg/kg/dia). Deficiência de G6PD: não funciona |
 | **Serotoninérgica** (clônus e hiper-reflexia, mais em pernas) | Suspender, benzodiazepínico, resfriar; [ciproeptadina](#farmaco-ciproeptadina) 12 mg VO, depois 2 mg 2/2 h. Grave: bloqueio neuromuscular |
@@ -133,13 +133,13 @@ Suspeitar de **acidose com ânion-gap e gap osmolar altos** (> 10); no metanol, 
 
 | Achado | Suspeitar de |
 |---|---|
-| QRS > 100 ms | Tricíclico, cocaína, difenidramina, antiarrítmico |
+| QRS > 100 ms | Tricíclico, cocaína, [difenidramina](#farmaco-difenidramina), antiarrítmico |
 | R alta em aVR (> 3 mm) | Reforça tricíclico |
-| QT longo | Antipsicótico, metadona, antiarrítmico, macrolídeo |
-| Acidose com ânion-gap alto | Metanol, etilenoglicol, salicilato, metformina, cetoacidose, isoniazida |
+| QT longo | Antipsicótico, [metadona](#farmaco-metadona), antiarrítmico, macrolídeo |
+| Acidose com ânion-gap alto | Metanol, etilenoglicol, salicilato, [metformina](#farmaco-metformina), cetoacidose, [isoniazida](#farmaco-isoniazida) |
 | Gap osmolar alto | Metanol, etilenoglicol, isopropanol |
 | Alcalose respiratória e depois acidose | Salicilato |
-| Bradicardia e hipotensão refratária | Betabloqueador, bloqueador de cálcio, digoxina, clonidina, organofosforado |
+| Bradicardia e hipotensão refratária | Betabloqueador, bloqueador de cálcio, digoxina, [clonidina](#farmaco-clonidina), organofosforado |
 | Hipoglicemia persistente | Insulina, sulfonilureia, álcool, betabloqueador |
 
 ## Em outras condutas

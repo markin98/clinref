@@ -31,7 +31,7 @@ Use para avaliar e reavaliar a perfusão no choque. Nenhum marcador vale sozinho
 |---|---|---|
 | Pressão de pulso < 40 mmHg | Débito baixo: hipovolêmico ou cardiogênico | Testar resposta a volume e fazer eco |
 | Pressão de pulso preservada com PAD baixa | Vasodilatação (distributivo) | Vasopressor |
-| PAD < 50 mmHg | Tônus vascular baixo | Titular noradrenalina |
+| PAD < 50 mmHg | Tônus vascular baixo | Titular [noradrenalina](#farmaco-noradrenalina) |
 
 Os cortes são os do algoritmo do ANDROMEDA-SHOCK-2, no choque séptico.
 
@@ -85,8 +85,8 @@ Lactato alto que não é (só) choque:
 |---|---|
 | Isquemia local | Mesentérica, de membro, síndrome compartimental, infecção necrosante, queimadura |
 | Músculo | Convulsão, exercício intenso, trabalho respiratório excessivo |
-| Metabólico | Cetoacidose diabética, falta de tiamina, falência hepática, neoplasia, doença mitocondrial |
-| Fármacos | Adrenalina, β2-agonistas, metformina, linezolida, propofol, paracetamol, teofilina, antirretrovirais (ITRN) |
+| Metabólico | Cetoacidose diabética, falta de [tiamina](#farmaco-tiamina), falência hepática, neoplasia, doença mitocondrial |
+| Fármacos | [Adrenalina](#farmaco-adrenalina), β2-agonistas, [metformina](#farmaco-metformina), [linezolida](#farmaco-linezolida), [propofol](#farmaco-propofol), [paracetamol](#farmaco-paracetamol), teofilina, antirretrovirais (ITRN) |
 | Intoxicações | Álcoois, cocaína, monóxido de carbono, cianeto |
 
 - Após convulsão deve cair em 1–2 h; se persistir, procurar outra causa.

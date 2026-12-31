@@ -3,7 +3,7 @@ titulo: Dislipidemia e risco cardiovascular
 area: cardio
 ordem: 13
 tags: colesterol LDL não-HDL triglicérides ApoB lipoproteína(a) PREVENT estatina atorvastatina rosuvastatina sinvastatina ezetimiba fenofibrato PCSK9 ácido bempedoico hipercolesterolemia familiar mialgia CK prevenção primária secundária
-fontes: sbc-dislipidemia-2025
+fontes: sbc-dislipidemia-2025, cima-pravastatina
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -38,7 +38,7 @@ Sem doença conhecida, 30–79 anos: escore **PREVENT** (10 anos). Idoso, jovem 
 | Extremo | Vários eventos maiores, ou um evento maior com 2 ou mais condições de alto risco |
 
 - **Evento maior:** síndrome coronariana no último ano, infarto prévio, AVE isquêmico, doença arterial periférica sintomática.
-- **Condições de alto risco:** ≥ 65 anos, hipercolesterolemia familiar, revascularização fora do evento, diabetes, hipertensão, TFG 15–59, tabagismo, LDL ≥ 100 com estatina máxima e ezetimiba, evento há menos de 2 anos.
+- **Condições de alto risco:** ≥ 65 anos, hipercolesterolemia familiar, revascularização fora do evento, diabetes, hipertensão, TFG 15–59, tabagismo, LDL ≥ 100 com estatina máxima e [ezetimiba](#farmaco-ezetimiba), evento há menos de 2 anos.
 
 #### Agravantes (reclassificam o risco)
 
@@ -84,12 +84,12 @@ Sem doença conhecida, 30–79 anos: escore **PREVENT** (10 anos). Idoso, jovem 
 | Situação | O que fazer |
 |---|---|
 | Baixo ou intermediário | Estilo de vida; remédio se seguir ≥ 30 mg/dL acima da meta (no baixo risco, LDL persistentemente > 145) |
-| Alto | **Estatina de alta intensidade + ezetimiba** de saída, com o estilo de vida |
+| Alto | **Estatina de alta intensidade + [ezetimiba](#farmaco-ezetimiba)** de saída, com o estilo de vida |
 | Muito alto | O mesmo; considerar anti-PCSK9 já |
-| Extremo | Estatina forte + ezetimiba + anti-PCSK9 |
-| LDL ≥ 190 ou hipercolesterolemia familiar | Estatina forte + ezetimiba |
-| Síndrome coronariana aguda | Estatina potente nas 24 h + ezetimiba: ver [SCA](#tema-sindrome-coronariana-aguda) |
-| Sem meta com estatina e ezetimiba | Anti-PCSK9 (ou inclisirana), ou ácido bempedoico |
+| Extremo | Estatina forte + [ezetimiba](#farmaco-ezetimiba) + anti-PCSK9 |
+| LDL ≥ 190 ou hipercolesterolemia familiar | Estatina forte + [ezetimiba](#farmaco-ezetimiba) |
+| Síndrome coronariana aguda | Estatina potente nas 24 h + [ezetimiba](#farmaco-ezetimiba): ver [SCA](#tema-sindrome-coronariana-aguda) |
+| Sem meta com estatina e [ezetimiba](#farmaco-ezetimiba) | Anti-PCSK9 (ou inclisirana), ou ácido bempedoico |
 
 - **Antes:** ALT, AST e CK de base (CK sobretudo se risco de miopatia).
 - Perfil lipídico em **cerca de 4 semanas** após iniciar ou ajustar; na meta, 1×/ano.
@@ -101,16 +101,17 @@ Sem doença conhecida, 30–79 anos: escore **PREVENT** (10 anos). Idoso, jovem 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Atorvastatina](#farmaco-atorvastatina)** | Alta: 40–80 mg 1×/dia · moderada: 10–20 mg | 1ª linha | Interage com claritromicina, azólicos e antirretrovirais |
-| [Pitavastatina](#farmaco-pitavastatina) · [lovastatina](#farmaco-lovastatina) | Pitavastatina 2–4 mg · lovastatina 10–80 mg | Alternativas quando a meta não pede alta intensidade | Ciclosporina (pitavastatina); CYP3A4 (lovastatina) |
+| **[Atorvastatina](#farmaco-atorvastatina)** | Alta: 40–80 mg 1×/dia · moderada: 10–20 mg | 1ª linha | Interage com [claritromicina](#farmaco-claritromicina), azólicos e antirretrovirais |
+| [Pitavastatina](#farmaco-pitavastatina) · [lovastatina](#farmaco-lovastatina) | Pitavastatina 2–4 mg · lovastatina 10–80 mg | Alternativas quando a meta não pede alta intensidade | [Ciclosporina](#farmaco-ciclosporina) (pitavastatina); CYP3A4 (lovastatina) |
+| [Pravastatina](#farmaco-pravastatina) | Ver a ficha | Menos interação: HIV ou sintoma muscular com outra estatina | [Ciclosporina](#farmaco-ciclosporina) aumenta a exposição; não com [ácido fusídico](#farmaco-acido-fusidico) sistêmico |
 | [Sinvastatina + ezetimiba](#farmaco-sinvastatina-ezetimiba) · [rosuvastatina + ezetimiba](#farmaco-rosuvastatina-ezetimiba) | Ver a ficha | Combinação em um comprimido | Miopatia |
-| **[Rosuvastatina](#farmaco-rosuvastatina)** | Alta: 20–40 mg 1×/dia · moderada: 5–10 mg | 1ª linha; menos interações | ClCr grave: máx. 10 mg; ciclosporina: máx. 5 mg |
-| [Sinvastatina](#farmaco-sinvastatina) | 20–40 mg à noite | Moderada intensidade | **Máx. 20 mg** com anlodipino, verapamil ou amiodarona; não com claritromicina, eritromicina, azólico, genfibrozila; não iniciar 80 mg |
+| **[Rosuvastatina](#farmaco-rosuvastatina)** | Alta: 20–40 mg 1×/dia · moderada: 5–10 mg | 1ª linha; menos interações | ClCr grave: máx. 10 mg; [ciclosporina](#farmaco-ciclosporina): máx. 5 mg |
+| [Sinvastatina](#farmaco-sinvastatina) | 20–40 mg à noite | Moderada intensidade | **Máx. 20 mg** com [anlodipino](#farmaco-anlodipino), [verapamil](#farmaco-verapamil) ou [amiodarona](#farmaco-amiodarona); não com [claritromicina](#farmaco-claritromicina), eritromicina, azólico, genfibrozila; não iniciar 80 mg |
 | **[Ezetimiba](#farmaco-ezetimiba)** | 10 mg 1×/dia | Somar à estatina; intolerância | Evitar na insuficiência hepática Child B ou C |
 | [Fenofibrato](#farmaco-fenofibrato) | 160 mg (comprimido) ou 200 mg (cápsula) 1×/dia | **TG ≥ 500** persistente; retinopatia diabética leve | Não em doença renal grave, hepatopatia ou doença da vesícula |
 | [Semaglutida](#farmaco-semaglutida) | Ver ficha | Obesidade ou diabetes com dislipidemia | Reduz eventos; não é hipolipemiante |
 
-Sem ficha: pitavastatina e pravastatina (opções com menos interação); evolocumabe e alirocumabe (anti-PCSK9); inclisirana; ácido bempedoico (intolerantes); evinacumabe (forma homozigótica).
+Sem ficha: evolocumabe e alirocumabe (anti-PCSK9); inclisirana; ácido bempedoico (intolerantes); evinacumabe (forma homozigótica).
 
 > [!aviso] **Genfibrozila com estatina: não.** Se precisar de fibrato junto, fenofibrato.
 
@@ -122,7 +123,7 @@ Sem ficha: pitavastatina e pravastatina (opções com menos interação); evoloc
 
 | Situação | O que fazer |
 |---|---|
-| 150–499 | Estilo de vida, controlar glicemia; priorizar metas de LDL e não-HDL com estatina (± ezetimiba) |
+| 150–499 | Estilo de vida, controlar glicemia; priorizar metas de LDL e não-HDL com estatina (± [ezetimiba](#farmaco-ezetimiba)) |
 | ≥ 500 persistente | [Fenofibrato](#farmaco-fenofibrato); meta < 500; ômega-3 2–4 g/dia (EPA+DHA) pode somar |
 | Muito alto, sem causa secundária | Pensar em quilomicronemia familiar |
 
@@ -141,9 +142,9 @@ Sem ficha: pitavastatina e pravastatina (opções com menos interação); evoloc
 | **CK > 10× ou miopatia** | **Suspender já**; creatinina, ureia, mioglobinúria ([rabdomiólise](#tema-rabdomiolise)) |
 
 - Checar TSH, interações, exercício e doença muscular.
-- Retirar por 2 semanas e reintroduzir em dose menor, outra estatina (rosuvastatina, pravastatina, pitavastatina) ou tomada intermitente.
-- **Na pausa, cobrir** com ezetimiba, ácido bempedoico ou anti-PCSK9.
-- Não repor vitamina D nem coenzima Q10 para o sintoma.
+- Retirar por 2 semanas e reintroduzir em dose menor, outra estatina ([rosuvastatina](#farmaco-rosuvastatina), [pravastatina](#farmaco-pravastatina), [pitavastatina](#farmaco-pitavastatina)) ou tomada intermitente.
+- **Na pausa, cobrir** com [ezetimiba](#farmaco-ezetimiba), ácido bempedoico ou anti-PCSK9.
+- Não repor [vitamina D](#farmaco-vitamina-d) nem coenzima Q10 para o sintoma.
 - Há pequeno aumento de diabetes novo; o benefício supera.
 
 ### 9. Situações especiais
@@ -152,24 +153,24 @@ Sem ficha: pitavastatina e pravastatina (opções com menos interação); evoloc
 
 | Situação | O que fazer |
 |---|---|
-| Diabetes | Estatina, depois ezetimiba e anti-PCSK9 |
-| Doença renal estágio 1–3 com risco | Estatina potente ± ezetimiba |
-| Estágio 4–5 sem diálise | Iniciar estatina potente ± ezetimiba |
+| Diabetes | Estatina, depois [ezetimiba](#farmaco-ezetimiba) e anti-PCSK9 |
+| Doença renal estágio 1–3 com risco | Estatina potente ± [ezetimiba](#farmaco-ezetimiba) |
+| Estágio 4–5 sem diálise | Iniciar estatina potente ± [ezetimiba](#farmaco-ezetimiba) |
 | Diálise sem doença cardiovascular | **Não iniciar** estatina |
 | > 75 anos | Individualizar; alto ou muito alto risco: tratar, com as mesmas metas |
 | Hipotireoidismo | [Levotiroxina](#farmaco-levotiroxina) primeiro; estatina se persistir |
 | Esteatose, doença hepática compensada | Estatina pode, com transaminases até 3× |
 | Cirrose descompensada ou insuficiência hepática aguda | Sem estatina |
-| HIV | Estatina pensando em interação (pitavastatina, pravastatina) |
+| HIV | Estatina pensando em interação ([pitavastatina](#farmaco-pitavastatina), [pravastatina](#farmaco-pravastatina)) |
 | Insuficiência cardíaca com aterosclerose | Manter estatina |
 
-> [!aviso] **Gestação e amamentação: sem estatina, ezetimiba, anti-PCSK9 ou ácido bempedoico.** Quem planeja engravidar para a estatina 60 dias antes. TG > 880 apesar da dieta: fenofibrato no 2º trimestre ou ômega-3.
+> [!aviso] **Gestação e amamentação: sem estatina, [ezetimiba](#farmaco-ezetimiba), anti-PCSK9 ou ácido bempedoico.** Quem planeja engravidar para a estatina 60 dias antes. TG > 880 apesar da dieta: [fenofibrato](#farmaco-fenofibrato) no 2º trimestre ou ômega-3.
 
 ### 10. Encaminhamento e urgência
 
 > [!resumo] LDL muito alto, TG extremo, sem meta: especialista
 
-**Encaminhar:** hipercolesterolemia familiar, quilomicronemia, sem meta apesar de estatina e ezetimiba, intolerância a várias estatinas, criança.
+**Encaminhar:** hipercolesterolemia familiar, quilomicronemia, sem meta apesar de estatina e [ezetimiba](#farmaco-ezetimiba), intolerância a várias estatinas, criança.
 
 **Urgência:** dor abdominal com TG muito alto ([pancreatite](#tema-pancreatite-aguda)); dor torácica ou déficit neurológico ([SCA](#tema-sindrome-coronariana-aguda), [AVE](#tema-ave-isquemico)); rabdomiólise.
 
@@ -183,4 +184,4 @@ Doença coronariana, AVE, doença arterial periférica e pancreatite. Cada 39 mg
 
 ## Em outras condutas
 
-[Hipertensão no ambulatório](#tema-hipertensao-ambulatorio) | [Diabetes tipo 2](#tema-diabetes-tipo-2) | [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda) | [Pancreatite](#tema-pancreatite-aguda)
+[Angina estável](#tema-angina-estavel) | [Hipertensão no ambulatório](#tema-hipertensao-ambulatorio) | [Diabetes tipo 2](#tema-diabetes-tipo-2) | [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda) | [Pancreatite](#tema-pancreatite-aguda)

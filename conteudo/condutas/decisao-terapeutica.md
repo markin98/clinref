@@ -41,7 +41,7 @@ Use na consulta de retorno para decidir entre esperar, ajustar, trocar, suspende
 | Antidepressivo na depressão | Rever em 2–4 semanas; **sem nenhuma melhora em 4 semanas** em dose terapêutica → ajustar ou trocar |
 | ISRS no TOC | Sem resposta em 4–6 semanas → subir a dose; avaliar falha com 12 semanas |
 | Antipsicótico | 4–6 semanas em dose otimizada |
-| Lítio | Litemia 1 semana após iniciar e após cada ajuste, até estabilizar |
+| [Lítio](#farmaco-litio) | Litemia 1 semana após iniciar e após cada ajuste, até estabilizar |
 | [Lamotrigina](#farmaco-lamotrigina) | Completar a titulação da ficha antes de julgar |
 
 ### 4. Como trocar
@@ -63,11 +63,11 @@ Use na consulta de retorno para decidir entre esperar, ajustar, trocar, suspende
 
 | Ao retirar | O que pode aparecer |
 |---|---|
-| Antidepressivo | Sintomas de retirada em dias, piores com paroxetina e venlafaxina; recaída não costuma ser imediata |
-| Olanzapina, quetiapina, clozapina | Rebote colinérgico (náusea, sudorese, insônia, inquietação), confundido com recaída |
-| Clozapina, parada brusca | **Psicose de rebote** e rebote colinérgico |
+| Antidepressivo | Sintomas de retirada em dias, piores com [paroxetina](#farmaco-paroxetina) e [venlafaxina](#farmaco-venlafaxina); recaída não costuma ser imediata |
+| [Olanzapina](#farmaco-olanzapina), [quetiapina](#farmaco-quetiapina), [clozapina](#farmaco-clozapina) | Rebote colinérgico (náusea, sudorese, insônia, inquietação), confundido com recaída |
+| [Clozapina](#farmaco-clozapina), parada brusca | **Psicose de rebote** e rebote colinérgico |
 | Antipsicótico de uso longo | Discinesia de retirada |
-| Lítio | Risco de recaída, inclusive mania: **reduzir em pelo menos 4 semanas, de preferência até 3 meses**, e vigiar por 3 meses |
+| [Lítio](#farmaco-litio) | Risco de recaída, inclusive mania: **reduzir em pelo menos 4 semanas, de preferência até 3 meses**, e vigiar por 3 meses |
 | Benzodiazepínico | Abstinência; **não parar de uma vez** quem usa há tempo |
 
 ### 6. Por quanto tempo manter
@@ -80,7 +80,7 @@ Use na consulta de retorno para decidir entre esperar, ajustar, trocar, suspende
 | Depressão com risco de recorrência: sintomas residuais, episódios repetidos, graves ou crônicos, maus-tratos na infância, comorbidade, pouco apoio, estresse persistente | **2 anos ou mais** |
 | Ansiedade generalizada com boa resposta | Pelo menos 1 ano |
 | TOC | Pelo menos 12 meses, depois revisar |
-| Transtorno bipolar | Longo prazo (lítio é a 1ª linha) |
+| Transtorno bipolar | Longo prazo ([lítio](#farmaco-litio) é a 1ª linha) |
 | Esquizofrenia | **Alto risco de recaída se parar em 1–2 anos**; retirar gradualmente e acompanhar por mais 2 anos |
 | Benzodiazepínico na ansiedade generalizada | Só curto prazo, em crise; combinar a saída na primeira receita |
 

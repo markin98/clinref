@@ -60,13 +60,13 @@ Use diante de dormência, formigamento, queimação ou fraqueza de nervo perifé
 
 - Hemograma, glicemia (e HbA1c se preciso), creatinina com TFG e perfil metabólico.
 - TSH (no diabético, também T4 livre).
-- Vitamina B12.
+- [Vitamina B12](#farmaco-vitamina-b12).
 - **Eletroforese de proteínas com imunofixação.**
-- No diabético, a diretriz pede ainda vitamina D e magnésio. **Diabetes não encerra a investigação: excluir outras causas.**
+- No diabético, a diretriz pede ainda [vitamina D](#farmaco-vitamina-d) e magnésio. **Diabetes não encerra a investigação: excluir outras causas.**
 
 | Suspeita | Acrescentar |
 |---|---|
-| Álcool, desnutrição | Tiamina, folato, perfil hepático |
+| Álcool, desnutrição | [Tiamina](#farmaco-tiamina), folato, perfil hepático |
 | Infecção | HIV, VDRL, hepatites |
 | Vasculite ou doença do tecido conjuntivo | FAN, ANCA, urina |
 | Gamopatia | Eletroforese urinária com imunofixação |
@@ -124,9 +124,9 @@ A ENMG **não é rotina** na polineuropatia típica com causa definida. Ela loca
 ### Fármacos e toxinas
 
 - Quimioterápicos (platinas, taxanos, vincristina, bortezomibe).
-- Isoniazida, metronidazol, dapsona, estavudina, talidomida.
-- Amiodarona, fenitoína, colchicina, estatinas.
-- **Excesso de piridoxina.**
+- [Isoniazida](#farmaco-isoniazida), [metronidazol](#farmaco-metronidazol), [dapsona](#farmaco-dapsona), estavudina, [talidomida](#farmaco-talidomida).
+- [Amiodarona](#farmaco-amiodarona), [fenitoína](#farmaco-fenitoina), [colchicina](#farmaco-colchicina), estatinas.
+- **Excesso de [piridoxina](#farmaco-piridoxina).**
 - Chumbo, arsênio, mercúrio, tálio, solventes.
 
 ### Imitadores

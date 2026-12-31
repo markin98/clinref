@@ -30,7 +30,7 @@ NIHSS baixo não quer dizer déficit sem importância: afasia ou hemianopsia pod
 | ≤ 3, não cardioembólico | Se não incapacitante: [dupla antiagregação](#tema-ave-primeiras-48h) |
 | > 5 | Critério de [trombectomia](#tema-ave-isquemico) na circulação anterior |
 | ≥ 10 | Critério de trombectomia na basilar |
-| > 25 | A bula da alteplase exclui |
+| > 25 | A bula da [alteplase](#farmaco-alteplase) exclui |
 
 ## Territórios vasculares
 

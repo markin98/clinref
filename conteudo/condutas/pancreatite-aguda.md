@@ -48,7 +48,7 @@ Use na avaliação e no cuidado inicial de pancreatite aguda.
 | Situação | O que fazer |
 |---|---|
 | Qualquer gravidade, sem infecção | **Sem antibiótico profilático**, mesmo com necrose |
-| Necrose infectada | Antibiótico que penetra: carbapenêmico, ou quinolona ou cefalosporina + metronidazol; adiar intervenção para cerca de 4 semanas se estável |
+| Necrose infectada | Antibiótico que penetra: carbapenêmico, ou quinolona ou cefalosporina + [metronidazol](#farmaco-metronidazol); adiar intervenção para cerca de 4 semanas se estável |
 | Biliar **com colangite** | **CPRE em até 24 h** |
 | Biliar sem colangite | Sem CPRE de urgência |
 | Biliar leve | **Colecistectomia na mesma internação** |

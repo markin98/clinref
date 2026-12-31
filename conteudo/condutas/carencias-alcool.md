@@ -26,8 +26,8 @@ Use diante de quem bebe muito e come mal: confusão, ataxia, lesão de pele, dia
 
 - Lesão simétrica em área exposta ao sol (mãos, pescoço, face), glossite, estomatite, diarreia, depressão, psicose, delirium ou demência.
 - Os sinais podem vir isolados; o diagnóstico é clínico e a resposta ao tratamento confirma.
-- **Separar da falta de tiamina pelo quadro neurológico é difícil: repor as duas.**
-- Tratar com [nicotinamida](#farmaco-nicotinamida), dieta e demais vitaminas do complexo B.
+- **Separar da falta de [tiamina](#farmaco-tiamina) pelo quadro neurológico é difícil: repor as duas.**
+- Tratar com [nicotinamida](#farmaco-nicotinamida), dieta e demais vitaminas do [complexo B](#farmaco-complexo-b).
 
 ### 3. Outras carências
 
@@ -46,7 +46,7 @@ Use diante de quem bebe muito e come mal: confusão, ataxia, lesão de pele, dia
 
 ## Quadro clínico
 
-- **Tiamina:** além de Wernicke e Korsakoff, polineuropatia simétrica que começa nos pés (beribéri seco) e insuficiência cardíaca (beribéri úmido).
+- **[Tiamina](#farmaco-tiamina):** além de Wernicke e Korsakoff, polineuropatia simétrica que começa nos pés (beribéri seco) e insuficiência cardíaca (beribéri úmido).
 - **Folato:** o álcool reduz a ingestão e atrapalha a absorção; o estoque do fígado dura poucos meses.
 - **MCV > 100** pode ser efeito direto do álcool na medula ou falta de folato.
 

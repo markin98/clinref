@@ -36,15 +36,15 @@ Use diante de hemoglobina baixa no ambulatório.
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **[Sulfato ferroso](#farmaco-sulfato-ferroso)** | Adulto: 120 mg/dia de ferro elementar. Idoso: 15 mg/dia. Criança: 3–6 mg/kg/dia, máx. 60 mg | 1ª escolha | Longe de antiácido, leite, café e chá; controlar hemograma e ferritina; repor o estoque |
+| **[Sulfato ferroso](#farmaco-sulfato-ferroso)** | Adulto: 120 mg/dia de ferro elementar. Idoso: 15 mg/dia. Criança: 3–6 mg/kg/dia, máx. 60 mg | 1ª escolha | Longe de [antiácido](#farmaco-antiacido-aluminio-magnesio), leite, café e chá; controlar hemograma e ferritina; repor o estoque |
 
-- Intolerância, falha ou má absorção: ferro parenteral (encaminhar).
+- Intolerância, falha ou má absorção: ferro parenteral (encaminhar): [sacarato](#farmaco-ferro-sacarato) ou [carboximaltose férrica](#farmaco-ferro-carboximaltose).
 
 ### 3. B12 e folato
 
 > [!resumo] Sintoma neurológico não espera · B12 antes do folato
 
-- Testar B12 com anemia, sintoma neurológico ou cognitivo, metformina, cirurgia gástrica, dieta vegana ou doença autoimune. Sem anemia ou macrocitose **não** exclui.
+- Testar B12 com anemia, sintoma neurológico ou cognitivo, [metformina](#farmaco-metformina), cirurgia gástrica, dieta vegana ou doença autoimune. Sem anemia ou macrocitose **não** exclui.
 - Colher antes de repor; com sintoma neurológico, não esperar o resultado.
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |

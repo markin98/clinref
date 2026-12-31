@@ -29,11 +29,11 @@ Use para escolher o antibiótico ambulatorial do adulto. Cada linha resume a con
 
 | Síndrome | Primeira escolha | Dose e duração | Alternativa e conduta |
 |---|---|---|---|
-| Amigdalite estreptocócica | Penicilina G benzatina ou [amoxicilina](#farmaco-amoxicilina) | 1,2 milhão UI IM, dose única; ou 500 mg 12/12 h por 10 dias | [Alergia](#tema-faringoamigdalite) |
+| Amigdalite estreptocócica | [Penicilina G benzatina](#farmaco-penicilina-benzatina) ou [amoxicilina](#farmaco-amoxicilina) | 1,2 milhão UI IM, dose única; ou 500 mg 12/12 h por 10 dias | [Alergia](#tema-faringoamigdalite) |
 | Sinusite bacteriana provável | [Amoxicilina](#farmaco-amoxicilina) | 500 mg 8/8 h ou 875 mg 12/12 h, 5–10 dias | [Clavulanato, doxiciclina](#tema-orl-oftalmo-pele) |
 | Otite média aguda | [Amoxicilina](#farmaco-amoxicilina) | 500 mg 8/8 h, 5–7 dias | [Falha ou alergia](#tema-orl-oftalmo-pele) |
 | Pneumonia, sem comorbidade | [Amoxicilina](#farmaco-amoxicilina) | 1 g 8/8 h; parar se estável, em geral 3–5 dias | [Doxiciclina ou azitromicina](#tema-pneumonia-comunitaria) |
-| Pneumonia com comorbidade ou antibiótico recente | [Amoxicilina-clavulanato](#farmaco-amoxicilina-clavulanato) + azitromicina ou doxiciclina | 875/125 mg 12/12 h; mesma regra de duração | [Pneumonia](#tema-pneumonia-comunitaria) |
+| Pneumonia com comorbidade ou antibiótico recente | [Amoxicilina-clavulanato](#farmaco-amoxicilina-clavulanato) + [azitromicina](#farmaco-azitromicina) ou [doxiciclina](#farmaco-doxiciclina) | 875/125 mg 12/12 h; mesma regra de duração | [Pneumonia](#tema-pneumonia-comunitaria) |
 
 ### 3. Urina e abdome
 
@@ -54,8 +54,8 @@ Use para escolher o antibiótico ambulatorial do adulto. Cada linha resume a con
 | Síndrome | Primeira escolha | Dose e duração | Alternativa e conduta |
 |---|---|---|---|
 | Celulite e erisipela | [Cefalexina](#farmaco-cefalexina) | 500 mg 8/8 h, 5 dias | [MRSA e alergia](#tema-pele-partes-moles) |
-| Impetigo localizado | Mupirocina 2% | 12/12 h, 5 dias | [Muitas lesões: oral](#tema-pele-partes-moles) |
-| Abscesso | **Drenagem**; cefalexina se indicado | 500 mg 8/8 h, 5–10 dias | [Quando somar](#tema-pele-partes-moles) |
+| Impetigo localizado | [Mupirocina](#farmaco-mupirocina) 2% | 12/12 h, 5 dias | [Muitas lesões: oral](#tema-pele-partes-moles) |
+| Abscesso | **Drenagem**; [cefalexina](#farmaco-cefalexina) se indicado | 500 mg 8/8 h, 5–10 dias | [Quando somar](#tema-pele-partes-moles) |
 | Mordedura | [Amoxicilina-clavulanato](#farmaco-amoxicilina-clavulanato) | 500/125 mg 8/8 h; 3 dias (profilaxia) ou 5 (tratamento) | [Quem recebe](#tema-pele-partes-moles); raiva e tétano |
 
 ### 5. Rever em 48–72 horas

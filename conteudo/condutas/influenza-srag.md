@@ -28,12 +28,12 @@ Use diante de síndrome gripal, de falta de ar com febre em época de influenza 
 - < 5 anos (mais ainda < 2) ou ≥ 60 anos;
 - gestante e puérpera até 2 semanas (inclusive após perda fetal);
 - indígena aldeado ou com difícil acesso;
-- menor de 19 anos em uso prolongado de AAS;
+- menor de 19 anos em uso prolongado de [AAS](#farmaco-acido-acetilsalicilico);
 - pneumopatia (inclui asma), tuberculose;
 - cardiopatia (hipertensão isolada não conta), nefropatia, hepatopatia;
 - doença hematológica, diabetes e outros distúrbios metabólicos;
 - doença neurológica ou do neurodesenvolvimento que comprometa a respiração ou aumente a aspiração;
-- imunossupressão (inclui prednisona > 20 mg/dia por mais de 2 semanas);
+- imunossupressão (inclui [prednisona](#farmaco-prednisona) > 20 mg/dia por mais de 2 semanas);
 - obesidade (no adulto, sobretudo IMC ≥ 40).
 
 ### 2. Oseltamivir — quem e quanto
@@ -49,9 +49,9 @@ Use diante de síndrome gripal, de falta de ar com febre em época de influenza 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Oseltamivir** | **75 mg VO 12/12 h por 5 dias** | Adulto e criança > 40 kg | Vomitou em até 1 h: repetir a dose. Liberado na gestação |
-| Oseltamivir | ≤ 15 kg: 30 mg; > 15–23 kg: 45 mg; > 23–40 kg: 60 mg, 12/12 h por 5 dias | Criança ≥ 1 ano | — |
-| Oseltamivir | 0–8 meses: 3 mg/kg; 9–11 meses: 3,5 mg/kg, 12/12 h por 5 dias | Menor de 1 ano | Dose do MS; a bula brasileira não libera < 1 ano e a americana usa 3 mg/kg até 11 meses. Recém-nascido e prematuro têm dose menor |
+| **[Oseltamivir](#farmaco-oseltamivir)** | **75 mg VO 12/12 h por 5 dias** | Adulto e criança > 40 kg | Vomitou em até 1 h: repetir a dose. Liberado na gestação |
+| [Oseltamivir](#farmaco-oseltamivir) | ≤ 15 kg: 30 mg; > 15–23 kg: 45 mg; > 23–40 kg: 60 mg, 12/12 h por 5 dias | Criança ≥ 1 ano | — |
+| [Oseltamivir](#farmaco-oseltamivir) | 0–8 meses: 3 mg/kg; 9–11 meses: 3,5 mg/kg, 12/12 h por 5 dias | Menor de 1 ano | Dose do MS; a bula brasileira não libera < 1 ano e a americana usa 3 mg/kg até 11 meses. Recém-nascido e prematuro têm dose menor |
 
 | Clearance de creatinina | Dose de tratamento no adulto |
 |---|---|
@@ -82,7 +82,7 @@ Use diante de síndrome gripal, de falta de ar com febre em época de influenza 
 - Precaução padrão e de **gotículas**; máscara cirúrgica no paciente em transporte; quarto privativo se possível, por 7 dias do início ou até 24 h sem sintomas e sem antitérmico.
 - Intubação, aspiração, nebulização: **N95/PFF2**, óculos, avental e luvas.
 - Afastar de escola ou trabalho até 24 h sem febre.
-- **Antitérmico:** na gestante, paracetamol. **Não dar AAS a menor de 19 anos** (Reye).
+- **Antitérmico:** na gestante, [paracetamol](#farmaco-paracetamol). **Não dar [AAS](#farmaco-acido-acetilsalicilico) a menor de 19 anos** (Reye).
 
 | Voltar se | Detalhe |
 |---|---|
@@ -101,7 +101,7 @@ O MS **não recomenda**, exceto:
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Oseltamivir** | **75 mg VO 1×/dia por 10 dias** (adulto) | Situações acima | **Não iniciar se a última exposição foi há mais de 48 h.** Ajustar na insuficiência renal: > 30–60: 30 mg/dia; > 10–30: 30 mg em dias alternados |
+| **[Oseltamivir](#farmaco-oseltamivir)** | **75 mg VO 1×/dia por 10 dias** (adulto) | Situações acima | **Não iniciar se a última exposição foi há mais de 48 h.** Ajustar na insuficiência renal: > 30–60: 30 mg/dia; > 10–30: 30 mg em dias alternados |
 
 No surto institucional: manter por no mínimo 2 semanas e até 7 dias depois do último caso.
 
@@ -122,7 +122,7 @@ No surto institucional: manter por no mínimo 2 semanas e até 7 dias depois do 
 ## Complicações e prognóstico
 
 - Pneumonia viral ou bacteriana secundária, piora de doença crônica, broncoespasmo, otite, sinusite.
-- Miocardite e pericardite, miosite e rabdomiólise, encefalite, síndrome do choque tóxico, síndrome de Reye (com AAS).
+- Miocardite e pericardite, miosite e rabdomiólise, encefalite, síndrome do choque tóxico, síndrome de Reye (com [AAS](#farmaco-acido-acetilsalicilico)).
 
 ## Em outras condutas
 

@@ -42,7 +42,7 @@ Use diante de pálpebra inflamada, com nódulo ou crostas nos cílios.
 
 - **Higiene palpebral 2×/dia** com xampu neutro infantil diluído (2–3 gotas em meio copo de água morna) e compressa morna.
 - [Lágrima artificial](#farmaco-lagrima-artificial) se houver olho seco (ES: 3–4×/dia).
-- Sem melhora em semanas: pomada de eritromicina ou bacitracina com polimixina; refratária: doxiciclina ou azitromicina oral com oftalmologista.
+- Sem melhora em semanas: pomada de eritromicina ou bacitracina com polimixina; refratária: [doxiciclina](#farmaco-doxiciclina) ou [azitromicina](#farmaco-azitromicina) oral com oftalmologista.
 - Procurar rosácea e, nos casos resistentes, Demodex.
 - Protocolo ES: pomada de antibiótico com corticoide na raiz dos cílios, 10–15 dias. Só com acompanhamento.
 

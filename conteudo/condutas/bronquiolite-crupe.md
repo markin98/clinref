@@ -33,7 +33,7 @@ Taquipneia: > 60 (< 2 meses), > 50 (2 meses a 1 ano), > 40 (1 a 5 anos). Contar 
 - Antitérmico se febre.
 - **O₂ se SpO₂ ≤ 92% ou esforço persistente** (cânula 1–3 L/min); moderada ou grave: cânula de alto fluxo ou CPAP se disponível.
 
-> [!aviso] **Não usar de rotina:** broncodilatador, corticoide, adrenalina, salina hipertônica, montelucaste, antibiótico (só com infecção bacteriana associada), descongestionante e xarope.
+> [!aviso] **Não usar de rotina:** broncodilatador, corticoide, [adrenalina](#farmaco-adrenalina), salina hipertônica, [montelucaste](#farmaco-montelucaste), antibiótico (só com infecção bacteriana associada), descongestionante e xarope.
 
 ### 3. Bronquiolite — internar e alta
 
@@ -55,15 +55,15 @@ Taquipneia: > 60 (< 2 meses), > 50 (2 meses a 1 ano), > 40 (1 a 5 anos). Contar 
 
 | Gravidade | Como reconhecer e conduzir |
 |---|---|
-| Leve | Sem estridor em repouso: dexametasona e alta |
-| Moderada | Estridor e retração em repouso: adrenalina + corticoide, observar 3–4 h |
-| **Grave** | Estridor intenso, pouca entrada de ar, agitação, letargia ou cianose: adrenalina + dexametasona IM e **UTI** |
+| Leve | Sem estridor em repouso: [dexametasona](#farmaco-dexametasona) e alta |
+| Moderada | Estridor e retração em repouso: [adrenalina](#farmaco-adrenalina) + corticoide, observar 3–4 h |
+| **Grave** | Estridor intenso, pouca entrada de ar, agitação, letargia ou cianose: [adrenalina](#farmaco-adrenalina) + [dexametasona](#farmaco-dexametasona) IM e **UTI** |
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Dexametasona](#farmaco-dexametasona)** | Leve {peso:0.15-0.3:mg:1:10}; moderado {peso:0.3-0.6:mg:1:10}; grave {peso:0.6:mg:1:10} IM — máx. 10 mg por dose (MSD) | Todos; VO ou parenteral | Dose única |
 | [Adrenalina](#farmaco-adrenalina) 1 mg/mL, **nebulizada pura** | {peso:0.5:mL:1:5} | Moderado ou grave | Efeito de cerca de 2 h: **observar o retorno dos sintomas** |
-| [Budesonida](#farmaco-budesonida) | 2 mg nebulizada | No lugar da dexametasona no leve ou moderado | Dose única |
+| [Budesonida](#farmaco-budesonida) | 2 mg nebulizada | No lugar da [dexametasona](#farmaco-dexametasona) no leve ou moderado | Dose única |
 
 - Nebulização só com soro não tem eficácia comprovada. Radiografia não é de rotina.
 - **Internar:** toxemia, não bebe, estridor ou retração em repouso sem resposta, ou piora em 2 h após a adrenalina.

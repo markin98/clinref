@@ -56,11 +56,11 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Noradrenalina](#farmaco-noradrenalina) | Iniciar {peso:0.05-0.15:mcg/min:1} (base); subir em passos de {peso:0.05-0.1:mcg/min:1} — sem máx. definido; titular pela resposta | **1ª linha** | Pode começar em veia periférica |
-| Vasopressina | 0,01 U/min; subir 0,005 U/min a cada 10–15 min; até 0,07 U/min | Séptico com noradrenalina subindo (na prática, perto de {peso:0.25-0.5:mcg/min:0}) | Associada à noradrenalina |
-| [Adrenalina](#farmaco-adrenalina) | {peso:0.05-2:mcg/min:1} — sem máx. definido; titular pela resposta | PAM baixa apesar de noradrenalina + vasopressina | Arritmia e isquemia |
-| [Dobutamina](#farmaco-dobutamina) | {peso:2.5-10:mcg/min:0} (até 20 se preciso; bula BR) — sem máx. definido; titular pela resposta | Disfunção cardíaca e hipoperfusão apesar de volume e PA corrigidos | Somar à noradrenalina (ou usar só adrenalina) |
+| Vasopressina | 0,01 U/min; subir 0,005 U/min a cada 10–15 min; até 0,07 U/min | Séptico com [noradrenalina](#farmaco-noradrenalina) subindo (na prática, perto de {peso:0.25-0.5:mcg/min:0}) | Associada à noradrenalina |
+| [Adrenalina](#farmaco-adrenalina) | {peso:0.05-2:mcg/min:1} — sem máx. definido; titular pela resposta | PAM baixa apesar de [noradrenalina](#farmaco-noradrenalina) + vasopressina | Arritmia e isquemia |
+| [Dobutamina](#farmaco-dobutamina) | {peso:2.5-10:mcg/min:0} (até 20 se preciso; bula BR) — sem máx. definido; titular pela resposta | Disfunção cardíaca e hipoperfusão apesar de volume e PA corrigidos | Somar à [noradrenalina](#farmaco-noradrenalina) (ou usar só [adrenalina](#farmaco-adrenalina)) |
 
-- **Dopamina não:** mais arritmia que noradrenalina, e, no subgrupo cardiogênico, mais morte. Levosimendana não no séptico.
+- **[Dopamina](#farmaco-dopamina) não:** mais arritmia que noradrenalina, e, no subgrupo cardiogênico, mais morte. Levosimendana não no séptico.
 - **Anafilaxia: adrenalina IM primeiro** ([conduta](#tema-anafilaxia-alergia)). Bradicardia como causa: [arritmias](#tema-arritmias-ecg).
 - Linha arterial em quem precisa de vasopressor. Preparo: [aminas vasoativas](#tema-aminas-vasoativas).
 
@@ -90,7 +90,7 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 - **Volume ainda insuficiente** ou sangramento em curso.
 - **Acidose grave ou cálcio ionizado muito baixo:** reduzem a resposta ao vasopressor; dosar e tratar a causa (cálcio EV de rotina não: associou-se a mais mortalidade).
 - **Foco não controlado.**
-- Noradrenalina que não desmama: hidrocortisona, se ainda não estiver.
+- [Noradrenalina](#farmaco-noradrenalina) que não desmama: [hidrocortisona](#farmaco-hidrocortisona), se ainda não estiver.
 
 ## Definição
 

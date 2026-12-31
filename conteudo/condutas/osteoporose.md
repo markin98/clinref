@@ -21,7 +21,7 @@ Use diante de fratura por queda da própria altura, densitometria alterada, uso 
 | Alto risco: T-escore ≤ −2,5, fratura prévia, ou osteopenia com FRAX alto | Tratar |
 | Muito alto: fratura há menos de 12 meses, múltiplas ou em tratamento, T < −3,0, risco de queda | Tratar e encaminhar |
 
-- Excluir causa secundária: hemograma, VHS, cálcio, fósforo, albumina, creatinina, fosfatase alcalina, PTH, TSH, T4 livre, 25-OH vitamina D, calciúria de 24 h.
+- Excluir causa secundária: hemograma, VHS, cálcio, fósforo, albumina, creatinina, fosfatase alcalina, PTH, TSH, T4 livre, 25-OH [vitamina D](#farmaco-vitamina-d), calciúria de 24 h.
 - Radiografia de coluna dorsal e lombar: fratura vertebral costuma ser silenciosa.
 
 ### 2. Para todos

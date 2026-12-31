@@ -42,7 +42,7 @@ Use diante de cálcio ou magnésio alterados, de tetania, ou de PTH alterado no 
 | [Furosemida](#farmaco-furosemida) | 10–20 mg EV | Só **depois** de hidratado | Não passar de 80–100 mg/dia; vigiar K. **Tiazídico não.** |
 | Pamidronato | 60–90 mg EV em 4 h (em 500 mL na hipercalcemia de tumor) | Base do tratamento | Máx. 90 mg por tratamento; no rim, até 20 mg/h. Cai em 24–48 h. Não misturar com soro com cálcio. |
 | Calcitonina | 4–8 UI/kg SC ou IM a cada 6–8 h | Para baixar mais rápido, junto do bisfosfonato | Efeito perde força em 24 h. |
-| [Hidrocortisona](#farmaco-hidrocortisona) | 200–300 mg EV, por 3–5 dias | Linfoma, doença granulomatosa, excesso de vitamina D | — |
+| [Hidrocortisona](#farmaco-hidrocortisona) | 200–300 mg EV, por 3–5 dias | Linfoma, doença granulomatosa, excesso de [vitamina D](#farmaco-vitamina-d) | — |
 
 - Refratária ou insuficiência renal: diálise.
 
@@ -52,9 +52,9 @@ Use diante de cálcio ou magnésio alterados, de tetania, ou de PTH alterado no 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Gluconato de cálcio](#farmaco-gluconato-calcio) 10% | 1–2 g (10–20 mL) EV, diluídos em SG 5% ou SF 0,9%; repetir a cada 6 h ou seguir em infusão | Sintoma (parestesia, cãibra, tetania, convulsão, laringoespasmo) ou Ca < 7 mg/dL | **Máx. 200 mg/min.** ECG. Não correr com ceftriaxona, bicarbonato ou fosfato. Infusão contínua: dose na ficha. |
+| [Gluconato de cálcio](#farmaco-gluconato-calcio) 10% | 1–2 g (10–20 mL) EV, diluídos em SG 5% ou SF 0,9%; repetir a cada 6 h ou seguir em infusão | Sintoma (parestesia, cãibra, tetania, convulsão, laringoespasmo) ou Ca < 7 mg/dL | **Máx. 200 mg/min.** ECG. Não correr com [ceftriaxona](#farmaco-ceftriaxona), bicarbonato ou fosfato. Infusão contínua: dose na ficha. |
 
-- Crônica, leve e pouco sintomática: cálcio por via oral (2–4 g de cálcio elementar) e ajuste da vitamina D.
+- Crônica, leve e pouco sintomática: cálcio por via oral (2–4 g de cálcio elementar) e ajuste da [vitamina D](#farmaco-vitamina-d).
 - **Não responde:** dosar e repor magnésio.
 
 ### 5. Hipomagnesemia
@@ -75,7 +75,7 @@ Use diante de cálcio ou magnésio alterados, de tetania, ou de PTH alterado no 
 
 | Situação | O que fazer |
 |---|---|
-| Hiperfosfatemia (> 4,5; em diálise > 5,5 mg/dL) | Dieta com 800–1.000 mg de fósforo, diálise adequada e quelante: carbonato de cálcio ou sevelâmer. |
+| Hiperfosfatemia (> 4,5; em diálise > 5,5 mg/dL) | Dieta com 800–1.000 mg de fósforo, diálise adequada e quelante: [carbonato de cálcio](#farmaco-carbonato-calcio) ou sevelâmer. |
 | Cálcio alto ou PTH < 150 pg/mL (baixa remodelação) | **Evitar quelante com cálcio**; preferir sevelâmer. |
 | PTH alto | Calcitriol, paricalcitol ou cinacalcete, conforme Ca, P e estágio. Cinacalcete **não** com cálcio baixo. |
 | PTH persistentemente > 800 pg/mL sem resposta ao tratamento | Paratireoidectomia, se houver hipercalcemia ou hiperfosfatemia refratária, calcifilaxia, doença óssea progressiva ou glândulas volumosas. |
@@ -92,7 +92,7 @@ Use diante de cálcio ou magnésio alterados, de tetania, ou de PTH alterado no 
 
 - PTH e 1,25-vitamina D regulam o cálcio no rim, no osso e no intestino.
 - **Hipercalcemia:** hiperparatireoidismo primário e câncer são 90% dos casos.
-- **Hipocalcemia:** falta de PTH (inclusive pós-operatória), falta de vitamina D, insuficiência renal, pancreatite, lise tumoral, transfusão maciça, fome óssea.
+- **Hipocalcemia:** falta de PTH (inclusive pós-operatória), falta de [vitamina D](#farmaco-vitamina-d), insuficiência renal, pancreatite, lise tumoral, transfusão maciça, fome óssea.
 - **Secundário (DRC):** hiperplasia das paratireoides; o nódulo pode ficar resistente ao remédio.
 
 ## Quadro clínico

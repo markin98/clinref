@@ -55,7 +55,7 @@ Use para decidir o que transfundir, em que limiar e em que dose. Reação durant
 
 > [!resumo] déficit de vários fatores com sangramento
 
-- Indicação: sangramento ou risco por **deficiência de vários fatores** (hepatopatia, CIVD com sangramento, transfusão maciça) e reversão urgente de varfarina quando não há complexo protrombínico ([Reversão de anticoagulação](#tema-reversao-anticoagulacao)).
+- Indicação: sangramento ou risco por **deficiência de vários fatores** (hepatopatia, CIVD com sangramento, transfusão maciça) e reversão urgente de [varfarina](#farmaco-varfarina) quando não há [complexo protrombínico](#farmaco-complexo-protrombinico) ([Reversão de anticoagulação](#tema-reversao-anticoagulacao)).
 - Referência para repor: TP > 1,5× o normal ou TTPa > 1,5×, conforme a clínica.
 - **Dose: 10–20 mL/kg** (sobe os fatores em 20–30%); cada bolsa em até 1 h.
 - TP alargado sem sangramento, sobretudo na hepatopatia: sem benefício; não há evidência de que o plasma antes de procedimento evite sangramento.
@@ -74,9 +74,9 @@ Use para decidir o que transfundir, em que limiar e em que dose. Reação durant
 > [!resumo] proporção balanceada · antifibrinolítico · reversão
 
 - Protocolo com hemácias, plasma e plaquetas **1:1:1** (1 unidade de cada).
-- Alvos: plaquetas > 50.000; fibrinogênio reposto com crioprecipitado se < 100 mg/dL.
+- Alvos: plaquetas > 50.000; [fibrinogênio](#farmaco-fibrinogenio) reposto com crioprecipitado se < 100 mg/dL.
 - [Ácido tranexâmico](#farmaco-acido-tranexamico): esquema na ficha; trauma em [XABCDE](#tema-avaliacao-inicial-xabcde).
-- Varfarina ou colestase: [Vitamina K](#farmaco-vitamina-k) e [Coagulograma alterado](#tema-coagulograma-vitamina-k).
+- [Varfarina](#farmaco-varfarina) ou colestase: [Vitamina K](#farmaco-vitamina-k) e [Coagulograma alterado](#tema-coagulograma-vitamina-k).
 
 ### 6. Processamento especial
 

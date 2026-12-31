@@ -3,7 +3,7 @@ titulo: Crise de asma e DPOC
 area: resp
 ordem: 1
 tags: asma asma-crise DPOC broncoespasmo exacerbação sibilância salbutamol ipratrópio prednisona magnésio VNI oxigênio
-fontes: sign-158, gold-2027, nice-dpoc, nice-dpoc-atb, bts-oxigenio-2017, cima-salbutamol-neb, cima-ipratropio-neb, fda-terbutalina, sbpt-asma-2020
+fontes: sign-158, gold-2027, nice-dpoc, nice-dpoc-atb, bts-oxigenio-2017, cima-salbutamol-neb, cima-ipratropio-neb, fda-terbutalina, sbpt-asma-2020, bula-fenoterol-teuto, bula-duovent-n
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -34,9 +34,10 @@ Use no adulto em crise de asma ou exacerbação de DPOC.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Salbutamol nebulizado | 5 mg; repetir a cada 15–30 min se resposta insuficiente; ou contínuo 5–10 mg/h | **Grave ou risco de vida**; contínuo se má resposta à 1ª dose | Nebulizar com O₂ (cerca de 6 L/min); vigiar potássio |
-| Salbutamol spray com espaçador | 1 jato por vez, a cada 60 s, até 10 jatos conforme a resposta | Crise moderada | Inalar cada jato separadamente |
-| Ipratrópio nebulizado | 0,5 mg a cada 4–6 h, junto do beta-2 | Grave, risco de vida ou má resposta ao beta-2 | Dispensável na crise leve ou já estabilizada |
+| [Salbutamol](#farmaco-salbutamol) nebulizado | 5 mg; repetir a cada 15–30 min se resposta insuficiente; ou contínuo 5–10 mg/h | **Grave ou risco de vida**; contínuo se má resposta à 1ª dose | Nebulizar com O₂ (cerca de 6 L/min); vigiar potássio |
+| [Salbutamol](#farmaco-salbutamol) spray com espaçador | 1 jato por vez, a cada 60 s, até 10 jatos conforme a resposta | Crise moderada | Inalar cada jato separadamente |
+| [Ipratrópio](#farmaco-ipratropio) nebulizado | 0,5 mg a cada 4–6 h, junto do beta-2 | Grave, risco de vida ou má resposta ao beta-2 | Dispensável na crise leve ou já estabilizada |
+| [Fenoterol](#farmaco-fenoterol) ou [ipratrópio + fenoterol](#farmaco-ipratropio-fenoterol) | Ver ficha | Sem [salbutamol](#farmaco-salbutamol) (e [ipratrópio](#farmaco-ipratropio)) isolados | Taquicardia, arritmia e hipocalemia em dose alta |
 | [Prednisona](#farmaco-prednisona) | 40–50 mg VO 1×/dia por pelo menos 5 dias | **Toda crise**, o mais cedo possível | VO é tão eficaz quanto EV; não suspender o corticoide inalatório |
 | [Hidrocortisona](#farmaco-hidrocortisona) | 100 mg EV 6/6 h | Não consegue engolir ou reter a VO | Trocar para VO quando puder |
 
@@ -49,7 +50,7 @@ Reavaliar PFE, SpO₂ e sinais de gravidade em 15–20 min e em 1 h.
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Sulfato de magnésio](#farmaco-sulfato-magnesio) | 1,2–2 g EV em 20 min, **dose única** (2 g = 20 mL a 10% + 80 mL de SF 0,9%) | Grave (PFE < 50%) sem boa resposta aos inalatórios | Não nebulizar; repetir pode causar fraqueza e fadiga respiratória |
-| Terbutalina SC | 0,25 mg; 1 repetição após 15–30 min (**máx. 0,5 mg em 4 h**) | Só em extremo, quando a via inalatória não é confiável | Evidência limitada; vigiar ritmo, potássio e lactato |
+| [Terbutalina](#farmaco-terbutalina) SC | 0,25 mg; 1 repetição após 15–30 min (**máx. 0,5 mg em 4 h**) | Só em extremo, quando a via inalatória não é confiável | Evidência limitada; vigiar ritmo, potássio e lactato |
 
 | Situação | O que fazer |
 |---|---|
@@ -59,7 +60,7 @@ Reavaliar PFE, SpO₂ e sinais de gravidade em 15–20 min e em 1 h.
 | VNI | Só em UTI; não deve atrasar a intubação |
 
 - **Não sedar** fora do contexto de anestesia ou UTI.
-- **Não usar de rotina:** antibiótico, aminofilina (só com especialista), heliox, antileucotrieno.
+- **Não usar de rotina:** antibiótico, [aminofilina](#farmaco-aminofilina) (só com especialista), heliox, antileucotrieno.
 - Anafilaxia junto: [adrenalina IM](#tema-anafilaxia-alergia).
 
 ### 4. DPOC — graduar e oxigenar
@@ -82,17 +83,17 @@ Reavaliar PFE, SpO₂ e sinais de gravidade em 15–20 min e em 1 h.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Salbutamol nebulizado | 2,5–5 mg; de hora em hora por 2–3 doses, depois a cada 2–4 h conforme resposta | Todos | **Hipercapnia ou acidose: nebulizar com ar comprimido**, O₂ por cateter junto |
-| Salbutamol spray | 1–2 jatos de hora em hora por 2–3 doses, depois a cada 2–4 h | Alternativa à nebulização | Espaçador; evitar dose alta |
-| Ipratrópio nebulizado | 0,5 mg junto do salbutamol | Somar na moderada ou grave | Acima de 2 mg/dia só sob supervisão |
+| [Salbutamol](#farmaco-salbutamol) nebulizado | 2,5–5 mg; de hora em hora por 2–3 doses, depois a cada 2–4 h conforme resposta | Todos | **Hipercapnia ou acidose: nebulizar com ar comprimido**, O₂ por cateter junto |
+| [Salbutamol](#farmaco-salbutamol) spray | 1–2 jatos de hora em hora por 2–3 doses, depois a cada 2–4 h | Alternativa à nebulização | Espaçador; evitar dose alta |
+| [Ipratrópio](#farmaco-ipratropio) nebulizado | 0,5 mg junto do [salbutamol](#farmaco-salbutamol) | Somar na moderada ou grave | Acima de 2 mg/dia só sob supervisão |
 | [Prednisona](#farmaco-prednisona) | **40 mg VO 1×/dia por 5 dias** | Moderada ou grave | VO equivale à EV; não prolongar |
 | [Amoxicilina](#farmaco-amoxicilina) | 500 mg VO 8/8 h por 5 dias | Antibiótico indicado, 1ª escolha | Ajustar pela cultura e resistência local |
 | [Doxiciclina](#farmaco-doxiciclina) | 200 mg no 1º dia, depois 100 mg/dia (5 dias no total) | Alternativa de 1ª escolha | |
-| Claritromicina | 500 mg VO 12/12 h por 5 dias | Alternativa de 1ª escolha | Conferir interações |
-| [Amoxicilina](#farmaco-amoxicilina)-clavulanato | 500/125 mg VO 8/8 h por 5 dias; EV 1,2 g 8/8 h | Maior risco de falha; EV se grave ou sem VO | Rever a via EV em 48 h |
+| [Claritromicina](#farmaco-claritromicina) | 500 mg VO 12/12 h por 5 dias | Alternativa de 1ª escolha | Conferir interações |
+| [Amoxicilina-clavulanato](#farmaco-amoxicilina-clavulanato) | 500/125 mg VO 8/8 h por 5 dias; EV 1,2 g 8/8 h | Maior risco de falha; EV se grave ou sem VO | Rever a via EV em 48 h |
 
 - **Antibiótico quando:** escarro purulento somado a outro sintoma (mais dispneia, mais volume ou febre), cultura positiva em crise anterior, ou necessidade de VNI ou ventilação invasiva.
-- **Aminofilina/teofilina:** não de rotina.
+- **[Aminofilina](#farmaco-aminofilina)/teofilina:** não de rotina.
 - Internado: profilaxia de [tromboembolismo venoso](#tema-tromboembolismo-venoso).
 
 ### 6. DPOC — VNI, intubação e internação

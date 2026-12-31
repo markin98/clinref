@@ -51,7 +51,7 @@ Use diante de alteração neurológica ou psiquiátrica em pessoa com cirrose ou
 
 > [!resumo] manter lactulose · rifaximina · transplante
 
-- Após o 1º episódio: manter lactulose para 2–3 evacuações/dia.
+- Após o 1º episódio: manter [lactulose](#farmaco-lactulose) para 2–3 evacuações/dia.
 - **Recorrência:** somar rifaximina (Baveno VII).
 - Cirrótico com sangramento digestivo: lactulose profilática.
 - Encaminhar ao transplante: EH persistente ou recorrente, ou 1º episódio grau III–IV.

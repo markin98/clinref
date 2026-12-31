@@ -44,7 +44,7 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 - **Hipoxemia grave (PaO₂/FiO₂ < 150): VNI** (SCCM). Comparada à máscara, a VNI reduziu a hipoxemia na intubação (9,1% contra 18,5%) (PREOXI). Oxigenação prejudicada: CPAP 5–10 cmH₂O (DAS UTI).
 - Laringoscopia difícil prevista: cateter nasal de alto fluxo (SCCM).
 - **Oxigênio nasal durante toda a intubação:** cateter comum a 5 L/min acordado e 15 L/min depois da perda da consciência, ou alto fluxo (DAS UTI).
-- Agitado que não tolera máscara, VNI ou alto fluxo: sedar para pré-oxigenar (SCCM), por exemplo com pequenas doses de cetamina (DAS UTI).
+- Agitado que não tolera máscara, VNI ou alto fluxo: sedar para pré-oxigenar (SCCM), por exemplo com pequenas doses de [cetamina](#farmaco-cetamina) (DAS UTI).
 - Já em VNI ou alto fluxo que está falhando: intubar logo — adiar leva a hipoxemia grave na intubação (DAS UTI).
 - Alto risco de vômito ou aspiração: sonda nasogástrica para esvaziar, se o benefício superar o risco (SCCM).
 
@@ -67,11 +67,11 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Etomidato](#farmaco-etomidato)** (2 mg/mL) | **{peso:0.2-0.3:mg:0:60} EV** = {peso:0.1-0.15:mL:1:30}, em 30–60 s; idoso: 0,15–0,2 mg/kg (bula BR) | Indutor; mortalidade e hipotensão iguais às dos outros indutores (SCCM) | Suprime o cortisol por 6–8 h: não usar em infusão (bula). Não dar corticoide para compensar (SCCM) |
-| **[Cetamina](#farmaco-cetamina)** (50 mg/mL) | **{peso:1-2:mg:0} EV** = {peso:0.02-0.04:mL:1}, em 60 s (DAS UTI). **Ampola de Ketamin é escetamina, 2× mais potente: essa dose não é equivalente** ([ficha](#farmaco-cetamina)) — sem máx. definido na fonte | Indutor; menos instabilidade que propofol (DAS UTI) | Contra o etomidato: mortalidade igual, mais colapso cardiovascular (22,1% contra 17,0%) (RSI). Contraindicada quando subir a PA for perigoso (bula) |
+| **[Cetamina](#farmaco-cetamina)** (50 mg/mL) | **{peso:1-2:mg:0} EV** = {peso:0.02-0.04:mL:1}, em 60 s (DAS UTI). **Ampola de Ketamin é [escetamina](#farmaco-escetamina), 2× mais potente: essa dose não é equivalente** ([ficha](#farmaco-cetamina)) — sem máx. definido na fonte | Indutor; menos instabilidade que [propofol](#farmaco-propofol) (DAS UTI) | Contra o [etomidato](#farmaco-etomidato): mortalidade igual, mais colapso cardiovascular (22,1% contra 17,0%) (RSI). Contraindicada quando subir a PA for perigoso (bula) |
 | **[Propofol](#farmaco-propofol)** (10 mg/mL) | Grave ou idoso: **{peso:1-1.5:mg:0} EV** = {peso:0.1-0.15:mL:1}; estável e < 65 anos: {peso:2-2.5:mg:0} (bula) — sem máx. definido na fonte | Paciente estável | **Hipotensão**: dose cuidadosa (DAS 2025). Uma dose pode não manter a anestesia se a intubação demorar (DAS 2025) |
 | **[Midazolam](#farmaco-midazolam)** (5 mg/mL) | Idoso ou grave sem pré-medicação: **{peso:0.15-0.2:mg:1} EV** = {peso:0.03-0.04:mL:1}, em 20–30 s (bula BR); com pré-medicação, 0,05–0,15 mg/kg — sem máx. definido na fonte | Sem os outros indutores | Induz em 1,5–2,5 min; reduz PA e débito (bula) |
-| **[Fentanil](#farmaco-fentanil)** (50 mcg/mL) | **100 mcg EV** 1–2 min antes da indução (bula do etomidato); dose baixa da bula: {peso:2:mcg:0} = {peso:0.04:mL:1} — sem máx. definido na fonte | Coindução: permite menos hipnótico e dá mais estabilidade (DAS UTI) | Rigidez torácica com dose alta e injeção rápida; hipotensão no choque (bula) |
-| **[Rocurônio](#farmaco-rocuronio)** (10 mg/mL) | **{peso:1.2:mg:0} EV** = {peso:0.12:mL:1} (DAS 2025; bula: 0,6–1,2 mg/kg) — sem máx. definido na fonte | Bloqueador: ele ou a succinilcolina, se ela não for contraindicada (SCCM); talvez mais racional no crítico (DAS UTI) | Dura muito: 1,2 mg/kg durou em mediana 94 min no idoso (bula). Sugamadex reverte, mas não desobstrui a via aérea (DAS 2025) |
+| **[Fentanil](#farmaco-fentanil)** (50 mcg/mL) | **100 mcg EV** 1–2 min antes da indução (bula do [etomidato](#farmaco-etomidato)); dose baixa da bula: {peso:2:mcg:0} = {peso:0.04:mL:1} — sem máx. definido na fonte | Coindução: permite menos hipnótico e dá mais estabilidade (DAS UTI) | Rigidez torácica com dose alta e injeção rápida; hipotensão no choque (bula) |
+| **[Rocurônio](#farmaco-rocuronio)** (10 mg/mL) | **{peso:1.2:mg:0} EV** = {peso:0.12:mL:1} (DAS 2025; bula: 0,6–1,2 mg/kg) — sem máx. definido na fonte | Bloqueador: ele ou a [succinilcolina](#farmaco-succinilcolina), se ela não for contraindicada (SCCM); talvez mais racional no crítico (DAS UTI) | Dura muito: 1,2 mg/kg durou em mediana 94 min no idoso (bula). Sugamadex reverte, mas não desobstrui a via aérea (DAS 2025) |
 | **[Succinilcolina](#farmaco-succinilcolina)** (frasco de 100 mg + 10 mL de água destilada = 10 mg/mL) | **{peso:1.5:mg:0} EV** = {peso:0.15:mL:1} (DAS 2025; bula: média 0,6 mg/kg) — sem máx. definido na fonte | Bloqueador, se não houver contraindicação (SCCM) | **Hipercalemia grave e parada**; não usar com hipertermia maligna, miopatia ou depois da fase aguda de queimadura, politrauma ou desnervação (bula). Curta: pode acabar antes de uma intubação difícil (DAS UTI) |
 
 ### 5. Intubar — plano A
@@ -103,7 +103,7 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 
 1. **B — supraglótico de 2ª geração**, até 3 tentativas, sem pressão na cricoide (DAS 2025; DAS UTI). Oxigenou: parar e combinar o próximo passo — acordar se o tubo não for essencial; se for, uma tentativa pelo supraglótico com broncoscópio ou via cirúrgica. **Não intubar às cegas pelo supraglótico** (DAS 2025).
 2. **C — última tentativa com máscara:** bloqueio adequado, melhor posição, cânulas, técnica a quatro mãos e anestesia adequada (DAS 2025).
-3. **D — não intubo, não oxigeno: cricotireoidostomia com bisturi.** Declarar em voz alta; dose plena de bloqueador antes (se já deu sugamadex, usar outro que não rocurônio) e extensão máxima do pescoço (DAS 2025).
+3. **D — não intubo, não oxigeno: cricotireoidostomia com bisturi.** Declarar em voz alta; dose plena de bloqueador antes (se já deu sugamadex, usar outro que não [rocurônio](#farmaco-rocuronio)) e extensão máxima do pescoço (DAS 2025).
 
 - **Técnica (DAS 2025):** incisão vertical na linha média, de até 8 cm, de baixo para cima → dissecção romba com os dedos → achar a membrana cricotireóidea com o indicador → incisão transversal com o corte voltado para você → girar 90° (corte para os pés) e tracionar → deslizar o bougie ao lado da lâmina, 10–15 cm → tubo 6,0 com balonete sobre o bougie → insuflar e confirmar com capnografia.
 - Sugamadex não é estratégia confiável na falha: não garante via aérea pérvia e atrasa o plano (DAS 2025).
@@ -117,7 +117,7 @@ Use diante de paciente grave que precisa de tubo: planejar a falha antes, oxigen
 ## Fisiopatologia
 
 - **Hipoxemia:** no shunt (pneumonia, SDRA, edema pulmonar), a reserva é curta e a dessaturação na apneia vem cedo. O oxigênio nasal na apneia prolonga o tempo seguro (Mosier).
-- **Hipotensão:** a pressão positiva eleva a pressão intratorácica e reduz o retorno venoso; hipovolemia e vasoplegia pioram o efeito. Propofol e benzodiazepínico ainda deprimem o miocárdio e o tônus vascular (Mosier).
+- **Hipotensão:** a pressão positiva eleva a pressão intratorácica e reduz o retorno venoso; hipovolemia e vasoplegia pioram o efeito. [Propofol](#farmaco-propofol) e benzodiazepínico ainda deprimem o miocárdio e o tônus vascular (Mosier).
 - **Falência de VD:** a pressão positiva aumenta a pós-carga e reduz a pré-carga do ventrículo direito, com risco de colapso (Mosier).
 - **Acidose metabólica grave:** o paciente compensa com ventilação-minuto muito alta. Uma apneia curta derruba o pH, e o ventilador pode não igualar a compensação (Mosier).
 
@@ -135,7 +135,7 @@ Procurar antes da indução a via aérea fisiologicamente difícil (Mosier); a a
 |---|---|
 | Hipoxemia por shunt | VNI para pré-oxigenar e oxigênio nasal na apneia |
 | PA baixa ou índice de choque (FC ÷ PAS) > 0,8 | Otimizar antes: volume se responsivo, vasopressor |
-| Disfunção ou falência de VD (ecocardiograma à beira-leito) | Volume pode piorar; noradrenalina antes da indução no hipotenso |
+| Disfunção ou falência de VD (ecocardiograma à beira-leito) | Volume pode piorar; [noradrenalina](#farmaco-noradrenalina) antes da indução no hipotenso |
 | Acidose metabólica grave (cetoacidose, salicilato, acidose láctica) | Evitar intubar se der para corrigir antes; se intubar, preservar a ventilação espontânea ou encurtar a apneia e repor a ventilação-minuto |
 
 ## Diagnóstico diferencial

@@ -8,7 +8,7 @@ status: revisado
 atualizado: 2026-12-31
 ---
 
-Use diante de overdose, abstinência ou uso problemático de opioide (inclusive tramadol, codeína e opioide de prescrição).
+Use diante de overdose, abstinência ou uso problemático de opioide (inclusive [tramadol](#farmaco-tramadol), [codeína](#farmaco-codeina) e opioide de prescrição).
 
 ## Conduta
 
@@ -55,10 +55,10 @@ Use diante de overdose, abstinência ou uso problemático de opioide (inclusive 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Buprenorfina](#farmaco-buprenorfina) | Manutenção na ficha | Mais segura em depressão respiratória | Depressores somam. |
-| [Metadona](#farmaco-metadona) | Manutenção na ficha | Tolerância alta ou falha da buprenorfina | ECG; muitas interações. |
+| [Metadona](#farmaco-metadona) | Manutenção na ficha | Tolerância alta ou falha da [buprenorfina](#farmaco-buprenorfina) | ECG; muitas interações. |
 | [Naltrexona](#farmaco-naltrexona) | Opioides, na ficha | Já desintoxicado e muito motivado | **Só 7–10 dias ou mais sem opioide**; abandono = risco de overdose; bloqueia analgesia. |
 
-- Avisar paciente e família do risco de overdose na recaída; orientar naloxona de resgate.
+- Avisar paciente e família do risco de overdose na recaída; orientar [naloxona](#farmaco-naloxona) de resgate.
 - Encaminhar (CAPS AD) com abordagem psicossocial.
 
 ## Diagnóstico diferencial

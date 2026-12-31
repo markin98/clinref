@@ -3,7 +3,7 @@ titulo: Doença arterial periférica e varizes
 area: cardio
 ordem: 20
 tags: DAP DAOP claudicação ITB isquemia cilostazol rivaroxabana insuficiência venosa crônica varizes CEAP meia compressão diosmina safena
-fontes: sbacv-dap-2024, sbacv-dvc-2023, bula-cilostazol, bula-daflon
+fontes: sbacv-dap-2024, sbacv-dvc-2023, bula-cilostazol, bula-daflon, bula-trental, br-hirudoid
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -35,9 +35,10 @@ Use diante de dor na perna ao andar, ferida ou dor em repouso, varizes ou edema 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | Antiagregante: [AAS](#farmaco-acido-acetilsalicilico) ou [clopidogrel](#farmaco-clopidogrel) | ver fichas | sintomático; no assintomático, AAS sem benefício comprovado | longo prazo |
-| [Rivaroxabana](#farmaco-rivaroxabana) + AAS 100 mg | 2,5 mg 2×/dia | doença estável ou após revascularização | mais sangramento grave; evitar com AVC há menos de 1 mês ou hemorrágico, diátese, hepatopatia, TFG < 15 |
-| Estatina de alta intensidade | [Dislipidemia](#tema-dislipidemia-risco-cardiovascular) | todos | LDL < 70; associar ezetimiba se preciso |
+| [Rivaroxabana](#farmaco-rivaroxabana) + [AAS](#farmaco-acido-acetilsalicilico) 100 mg | 2,5 mg 2×/dia | doença estável ou após revascularização | mais sangramento grave; evitar com AVC há menos de 1 mês ou hemorrágico, diátese, hepatopatia, TFG < 15 |
+| Estatina de alta intensidade | [Dislipidemia](#tema-dislipidemia-risco-cardiovascular) | todos | LDL < 70; associar [ezetimiba](#farmaco-ezetimiba) se preciso |
 | [Cilostazol](#farmaco-cilostazol) | 100 mg 2×/dia | claudicação que persiste e limita | **contraindicado na insuficiência cardíaca**; 50 mg com inibidor de CYP3A4 ou 2C19 |
+| [Pentoxifilina](#farmaco-pentoxifilina) | ver ficha | indicação de bula; não aparece na diretriz da SBACV 2024: preferir caminhada e [cilostazol](#farmaco-cilostazol) | **não** em hemorragia maciça ou retiniana extensa nem na gestação |
 
 - Sintoma limitante apesar do tratamento: encaminhar para avaliar revascularização.
 
@@ -53,6 +54,7 @@ Use diante de dor na perna ao andar, ferida ou dor em repouso, varizes ou edema 
 | [Diosmina + hesperidina](#farmaco-diosmina) | 1.000 mg/dia, de manhã | sintomas | ao menos 6 meses |
 
 - Sintomático com refluxo: encaminhar ao vascular (termoablação, espuma ou cirurgia).
+- Flebite pós-infusão, tromboflebite superficial ou hematoma: [heparinoide](#farmaco-heparinoide) gel em pele íntegra; **não substitui anticoagulante** quando indicado ([TEV](#tema-tromboembolismo-venoso)).
 
 ## Em outras condutas
 

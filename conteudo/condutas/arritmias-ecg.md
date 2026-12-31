@@ -65,7 +65,7 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Amiodarona](#farmaco-amiodarona)** | **300 mg EV em 10–20 min**; depois pode 900 mg em 24 h | Antes de novo choque | Hipotensão |
-| Procainamida | {peso:10-15:mg:0:1000} EV em 20 min | Alternativa à amiodarona | Hipotensão, QT longo |
+| Procainamida | {peso:10-15:mg:0:1000} EV em 20 min | Alternativa à [amiodarona](#farmaco-amiodarona) | Hipotensão, QT longo |
 
 - **FA ou flutter:** anticoagular **sem atrasar o choque** (passo 5) e manter **≥ 4 semanas** depois.
 
@@ -90,14 +90,14 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 
 1. **Valsalva modificada:** semissentado, soprar por 15 s (≈ 40 mmHg), deitar em seguida com as pernas elevadas a 45°.
 2. **Adenosina** em bolus rápido com flush, **se não houver pré-excitação**.
-3. Falhou: verapamil ou betabloqueador.
+3. Falhou: [verapamil](#farmaco-verapamil) ou betabloqueador.
 4. Falhou: **cardioversão sincronizada** (passo 2).
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Adenosina](#farmaco-adenosina)** | **6 mg** → sem resposta em 1–2 min: **12 mg**, que pode repetir | 1ª escolha depois da manobra vagal | **Evitar na asma ou broncoespasmo**; dipiridamol potencializa. A RCUK sobe até 18 mg (acima de 12 mg a bula não recomenda) |
-| Verapamil | **5–10 mg EV em ≥ 2 min** | Adenosina falhou | **Não usar na FE reduzida** nem na pré-excitação |
-| **[Metoprolol](#farmaco-metoprolol)** | **2,5–5 mg EV em 2 min**, até 3 doses | Adenosina falhou | Contraindicações na ficha |
+| [Verapamil](#farmaco-verapamil) | **5–10 mg EV em ≥ 2 min** | [Adenosina](#farmaco-adenosina) falhou | **Não usar na FE reduzida** nem na pré-excitação |
+| **[Metoprolol](#farmaco-metoprolol)** | **2,5–5 mg EV em 2 min**, até 3 doses | [Adenosina](#farmaco-adenosina) falhou | Contraindicações na ficha |
 
 - A adenosina pode só lentificar a resposta e **revelar ondas de flutter**: seguir o passo 5.
 
@@ -109,13 +109,13 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 
 #### Controle da frequência
 
-- **FE > 40%:** betabloqueador, diltiazem ou verapamil. **FE ≤ 40%:** betabloqueador ou digoxina (amiodarona ou digoxina se instável).
+- **FE > 40%:** betabloqueador, [diltiazem](#farmaco-diltiazem) ou [verapamil](#farmaco-verapamil). **FE ≤ 40%:** betabloqueador ou digoxina (amiodarona ou digoxina se instável).
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Metoprolol](#farmaco-metoprolol)** | **2,5–5 mg EV em 2 min**, até 3 doses | 1ª linha | Contraindicações na ficha |
-| Diltiazem | {peso:0.25:mg:0} EV em 2 min; repetir com {peso:0.35:mg:0}; depois 5–15 mg/h — sem máx. definido na fonte | FE > 40% | **Não usar na FE reduzida** |
-| Verapamil | **5–10 mg EV em ≥ 2 min** (pode repetir 2 vezes); depois 5 mg/h, até 20 mg/h | FE > 40% | **Não usar na FE reduzida** |
+| [Diltiazem](#farmaco-diltiazem) | {peso:0.25:mg:0} EV em 2 min; repetir com {peso:0.35:mg:0}; depois 5–15 mg/h — sem máx. definido na fonte | FE > 40% | **Não usar na FE reduzida** |
+| [Verapamil](#farmaco-verapamil) | **5–10 mg EV em ≥ 2 min** (pode repetir 2 vezes); depois 5 mg/h, até 20 mg/h | FE > 40% | **Não usar na FE reduzida** |
 | Esmolol | {peso:500:mcg:0} em 1 min; depois {peso:50-300:mcg/min:0} — sem máx. definido; titular pela resposta | Quando se quer meia-vida curta (9 min) | Hipotensão |
 | **[Amiodarona](#farmaco-amiodarona)** | **150–300 mg EV em 1 h**; depois 10–50 mg/h por 24 h | Paciente crítico ou outras falharam | Pode cardioverter: considerar anticoagulação |
 
@@ -140,11 +140,11 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 - Na dúvida entre TV e TSV com aberrância, **tratar como TV**.
 - **Cardiopatia estrutural (ou dúvida): preferir cardioversão** (passo 2).
 - TSV com aberrância **já conhecida**: tratar como o passo 4.
-- Suspeita de aberrância, sem certeza: adenosina EV; sem resposta, tratar como TV.
+- Suspeita de aberrância, sem certeza: [adenosina](#farmaco-adenosina) EV; sem resposta, tratar como TV.
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Procainamida | {peso:10-15:mg:0:1000} EV em 20 min | 1ª opção da RCUK | Hipotensão, QT longo; evitar somar com amiodarona |
+| Procainamida | {peso:10-15:mg:0:1000} EV em 20 min | 1ª opção da RCUK | Hipotensão, QT longo; evitar somar com [amiodarona](#farmaco-amiodarona) |
 | **[Amiodarona](#farmaco-amiodarona)** | **150 mg EV em 10 min**, repetir se voltar; depois 1 mg/min por 6 h e 0,5 mg/min por 18 h | Procainamida indisponível ou contraindicada | A RCUK usa 300 mg em 10–60 min e 900 mg em 24 h; **não usar com QT longo** |
 | **[Lidocaína](#farmaco-lidocaina)** | {peso:1-1.5:mg:0:100} EV em bolus (25–50 mg/min) — máx. 100 mg (RCUK) | Alternativa (ex.: QT longo) | Parar se PR ou QRS alargarem |
 
@@ -156,7 +156,7 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 
 #### FA com pré-excitação (WPW)
 
-> [!aviso] **Não dar adenosina, betabloqueador, diltiazem, verapamil, digoxina nem amiodarona:** podem levar a FV.
+> [!aviso] **Não dar [adenosina](#farmaco-adenosina), betabloqueador, [diltiazem](#farmaco-diltiazem), [verapamil](#farmaco-verapamil), digoxina nem [amiodarona](#farmaco-amiodarona):** podem levar a FV.
 
 - Instável: cardioversão. Estável: procainamida (dose do passo 6) ou cardioversão.
 
@@ -166,11 +166,11 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 - **[Sulfato de magnésio](#farmaco-sulfato-magnesio) 2 g EV em 10 min** (4 mL da ampola a 50%, diluídos).
 - Corrigir K⁺ (no limite alto do normal), Mg²⁺ e hipóxia; **suspender o que alonga o QT**.
 - Recorrente: aumentar a FC com isoprenalina ou marca-passo.
-- **Evitar amiodarona.**
+- **Evitar [amiodarona](#farmaco-amiodarona).**
 
 #### TV polimórfica com QT normal
 
-- Amiodarona 150 mg em 15 min ou lidocaína {peso:1-1.5:mg:0:100}; instável: desfibrilar; lidocaína: máx. 100 mg (RCUK).
+- [Amiodarona](#farmaco-amiodarona) 150 mg em 15 min ou [lidocaína](#farmaco-lidocaina) {peso:1-1.5:mg:0:100}; instável: desfibrilar; lidocaína: máx. 100 mg (RCUK).
 
 ### 8. Bradicardia com sinal de gravidade
 
@@ -179,11 +179,11 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Atropina](#farmaco-atropina)** | **0,5–1 mg EV a cada 3–5 min, máx. 3 mg** | 1ª linha | **Não usar** no BAV de alto grau com QRS largo nem no transplantado cardíaco |
-| **[Adrenalina](#farmaco-adrenalina)** | **2–10 mcg/min** em infusão | Atropina falhou | Arritmia, isquemia |
-| Isoprenalina | 5 mcg/min em infusão (dose inicial) | Atropina falhou | Arritmia |
+| **[Adrenalina](#farmaco-adrenalina)** | **2–10 mcg/min** em infusão | [Atropina](#farmaco-atropina) falhou | Arritmia, isquemia |
+| Isoprenalina | 5 mcg/min em infusão (dose inicial) | [Atropina](#farmaco-atropina) falhou | Arritmia |
 | **[Dopamina](#farmaco-dopamina)** | {peso:5-20:mcg/min:0} — sem máx. definido; titular pela resposta | Alternativa | Arritmia; extravasamento |
-| Aminofilina | 100–200 mg EV lento | Transplante cardíaco ou lesão medular | — |
-| Glucagon | Ver [toxíndromes](#tema-toxindromes-antidotos) | Causa por betabloqueador ou bloqueador de canal de cálcio | — |
+| [Aminofilina](#farmaco-aminofilina) | 100–200 mg EV lento | Transplante cardíaco ou lesão medular | — |
+| [Glucagon](#farmaco-glucagon) | Ver [toxíndromes](#tema-toxindromes-antidotos) | Causa por betabloqueador ou bloqueador de canal de cálcio | — |
 
 - **Marca-passo** se refratário: transcutâneo como ponte, transvenoso assim que possível.
 - **Mobitz II ou BAV total com QRS largo:** não esperar pela atropina para preparar o marca-passo.

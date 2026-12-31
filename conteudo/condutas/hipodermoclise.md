@@ -51,7 +51,7 @@ No máximo **3 medicamentos compatíveis por sítio** no mesmo horário; incompa
 | [Haloperidol](#farmaco-haloperidol) | 0,5–30 mg/dia | 5 mL | Concentração ≥ 1 mg/mL: usar água destilada (precipita). |
 | [Metoclopramida](#farmaco-metoclopramida) | Conforme [sintomas](#tema-sintomas-paliativos) (máx. 30 mg/dia na ficha) | 10 mL | Irrita. |
 | [Ondansetrona](#farmaco-ondansetrona) | 8–24 mg/dia | 50 mL, em 30 min | — |
-| [Escopolamina](#farmaco-escopolamina) | 40–120 mg/dia | Infusão: 50–250 mL | Bula: máx. 100 mg/dia. Não confundir com a ampola com dipirona. |
+| [Escopolamina](#farmaco-escopolamina) | 40–120 mg/dia | Infusão: 50–250 mL | Bula: máx. 100 mg/dia. Não confundir com a ampola com [dipirona](#farmaco-dipirona). |
 | [Dexametasona](#farmaco-dexametasona) | 4–24 mg/dia | 50 mL, em 30 min | Sítio exclusivo. |
 | [Dipirona](#farmaco-dipirona) | 1–2 g até 6/6 h (máx. 5 g/dia na ficha) | 20 mL, lento | Sítio exclusivo. |
 | [Tramadol](#farmaco-tramadol) | 100–400 mg/dia | Bolus 20 mL; infusão 100 mL | — |
@@ -59,7 +59,7 @@ No máximo **3 medicamentos compatíveis por sítio** no mesmo horário; incompa
 | [Fenobarbital](#farmaco-fenobarbital) | 100–600 mg/dia (sedação: [conduta](#tema-sedacao-paliativa-fim-de-vida)) | 100 mL, em 60 min | Sítio exclusivo; a bula dos EUA alerta para necrose. |
 
 - A tabela é prática paliativa; a via SC de vários desses fármacos não está na bula.
-- **Não dar por via SC:** diazepam, eletrólitos sem diluição, amiodarona, dopamina, verapamil, flumazenil e clorpromazina (SBGG 2016; o manual do MS admite a clorpromazina).
+- **Não dar por via SC:** [diazepam](#farmaco-diazepam), eletrólitos sem diluição, [amiodarona](#farmaco-amiodarona), [dopamina](#farmaco-dopamina), [verapamil](#farmaco-verapamil), [flumazenil](#farmaco-flumazenil) e [clorpromazina](#farmaco-clorpromazina) (SBGG 2016; o manual do MS admite a clorpromazina).
 
 ## Em outras condutas
 

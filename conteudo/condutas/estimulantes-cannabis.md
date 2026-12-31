@@ -23,7 +23,7 @@ Use diante de intoxicação, abstinência ou uso problemático de cocaína, crac
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Diazepam](#farmaco-diazepam) | 10 mg VO; 5–10 mg EV no quadro grave | Ansiedade, agitação, convulsão | Fracionar até leve sedação. |
-| [Haloperidol](#farmaco-haloperidol) | 5 mg IM | Psicose ou agitação que o benzodiazepínico não controla | Evitar clorpromazina e levomepromazina (baixam o limiar). |
+| [Haloperidol](#farmaco-haloperidol) | 5 mg IM | Psicose ou agitação que o benzodiazepínico não controla | Evitar [clorpromazina](#farmaco-clorpromazina) e [levomepromazina](#farmaco-levomepromazina) (baixam o limiar). |
 
 - Sem via oral nem acesso: [agitação](#tema-agitacao).
 - **Betabloqueador contraindicado** na dor torácica por cocaína.

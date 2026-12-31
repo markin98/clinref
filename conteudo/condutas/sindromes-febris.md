@@ -38,7 +38,7 @@ Use diante de febre aguda ou prolongada em que dengue, leptospirose, malária, f
 | **D — choque, sangramento grave ou disfunção de órgão** | **Expansão EV imediata**; UTI |
 
 - Volumes por peso e reavaliação: [Hidratação na dengue](#ferramenta-dengue).
-- Sintomáticos: paracetamol ou [dipirona](#farmaco-dipirona). **Não usar AAS nem anti-inflamatório.**
+- Sintomáticos: [paracetamol](#farmaco-paracetamol) ou [dipirona](#farmaco-dipirona). **Não usar [AAS](#farmaco-acido-acetilsalicilico) nem anti-inflamatório.**
 - O perigo começa quando a febre cede (3º ao 7º dia): orientar retorno se houver sinal de alarme.
 - Idoso, cardiopata e renal crônico: ajustar o volume pelo risco de sobrecarga.
 
@@ -51,8 +51,8 @@ Use diante de febre aguda ou prolongada em que dengue, leptospirose, malária, f
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Doxiciclina](#farmaco-doxiciclina) | 100 mg VO 12/12 h por 5–7 dias | Sem sinal de alerta | Não usar em gestante, menor de 9 anos, nefropata ou hepatopata |
-| [Amoxicilina](#farmaco-amoxicilina) | 500 mg VO 8/8 h por 5–7 dias | Sem sinal de alerta | Se alergia a ambos: azitromicina ou claritromicina |
-| Penicilina G cristalina | 1,5 milhão UI EV 6/6 h | **Sinal de alerta** | **Pelo menos 7 dias** |
+| [Amoxicilina](#farmaco-amoxicilina) | 500 mg VO 8/8 h por 5–7 dias | Sem sinal de alerta | Se alergia a ambos: [azitromicina](#farmaco-azitromicina) ou [claritromicina](#farmaco-claritromicina) |
+| [Penicilina G cristalina](#farmaco-penicilina-cristalina) | 1,5 milhão UI EV 6/6 h | **Sinal de alerta** | **Pelo menos 7 dias** |
 | [Ceftriaxona](#farmaco-ceftriaxona) | 1–2 g EV 1×/dia | Sinal de alerta (alternativa) | Pelo menos 7 dias |
 
 - Sem alerta: acompanhar no ambulatório e rever em 24–72 h.
@@ -75,7 +75,7 @@ Tratar só com confirmação laboratorial (gota espessa ou teste rápido). Procu
 |---|---|---|---|
 | Artesunato injetável | {peso:2.4:mg:0} EV (ou IM) às 0, 12 e 24 h; depois 1×/dia — sem máx. definido na fonte | Qualquer sinal de gravidade, inclusive na gestação | Menor de 20 kg: 3 mg/kg. Quando tolerar VO, completar com o esquema da espécie. Parenteral por no máximo 7 dias |
 
-- Sem artesunato à mão: dar o ACT disponível (ou clindamicina EV) até ele chegar, e transferir.
+- Sem artesunato à mão: dar o ACT disponível (ou [clindamicina](#farmaco-clindamicina) EV) até ele chegar, e transferir.
 - Vigiar **hemólise tardia** (10–21 dias após o derivado de artemisinina).
 
 #### Vivax não complicada

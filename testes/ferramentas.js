@@ -39,6 +39,8 @@ const MARCAR = {
   'wells-tep': { pts: [3, 3, 1.5, 1.5, 1.5, 1, 1], casos: [
     [[], '0', '≤ 4 · TEP improvável'], [[0, 5], '4', '≤ 4 · TEP improvável'], [[2, 3, 5], '4', '≤ 4 · TEP improvável'],
     [[0, 2], '4,5', '> 4 · TEP provável'], [[0, 1, 2, 3, 4, 5, 6], '12,5', '> 4 · TEP provável']] },
+  cage: { pts: [1, 1, 1, 1], casos: [
+    [[], '0', '0–1 · rastreio negativo'], [[3], '1', '0–1 · rastreio negativo'], [[0, 1], '2', '≥ 2 · rastreio positivo'], [[0, 1, 2, 3], '4', '≥ 2 · rastreio positivo']] },
   'has-bled': { pts: [1, 1, 1, 1, 1, 1, 1, 1, 1], casos: [
     [[], '0', 'Abaixo de 3'], [[0, 1], '2', 'Abaixo de 3'], [[1, 2, 8], '3', '≥ 3 · alto risco de sangramento'],
     [[0, 1, 2, 3, 4, 5, 6, 7, 8], '9', '≥ 3 · alto risco de sangramento']] },
@@ -64,6 +66,11 @@ const DOMINIOS = {
     [[1, 1, 1, 1, 1, 1, 1, 1, 0, 0], '8', '8–14 · consumo de risco ou nocivo'], [[2, 2, 2, 2, 2, 2, 0, 0, 2, 0], '14', '8–14 · consumo de risco ou nocivo'],
     [[2, 2, 2, 2, 2, 2, 1, 0, 2, 0], '15', '≥ 15 · provável dependência'], [[4, 4, 4, 4, 4, 4, 4, 4, 4, 4], '40', '≥ 15 · provável dependência']],
     falta: 'Faltam 9 de 10 itens' },
+  gad7: { ops: Array(7).fill([0, 1, 2, 3]), casos: [
+    [[0, 0, 0, 0, 0, 0, 0], '0', '0–4 · mínima'], [[1, 1, 1, 1, 0, 0, 0], '4', '0–4 · mínima'], [[1, 1, 1, 1, 1, 0, 0], '5', '5–9 · leve'],
+    [[3, 3, 3, 0, 0, 0, 0], '9', '5–9 · leve'], [[3, 3, 3, 1, 0, 0, 0], '10', '10–14 · moderada'], [[2, 2, 2, 2, 2, 2, 2], '14', '10–14 · moderada'],
+    [[3, 2, 2, 2, 2, 2, 2], '15', '15–21 · grave'], [[3, 3, 3, 3, 3, 3, 3], '21', '15–21 · grave']],
+    falta: 'Faltam 6 de 7 itens' },
   // NEWS2: duas faixas valem o mesmo (≤ 8 e ≥ 25 irpm valem 3); o clique por data-v pega a primeira
   news2: { ops: [[3, 1, 0, 2, 3], [3, 2, 1, 0], [0, 2], [3, 2, 1, 0, 3], [3, 1, 0, 1, 2, 3], [0, 3], [3, 1, 0, 1, 2]], casos: [
     [[0, 0, 0, 0, 0, 0, 0], '0', '0–4 · risco baixo', 'FR 0 + SpO₂ 0 + O₂ 0 + PAS 0 + FC 0 + Consc 0 + T 0 = 0'],
@@ -192,7 +199,7 @@ const DOMINIOS = {
     ok(JSON.stringify(atls) === JSON.stringify([['Classe I', '< 15% (< 750 mL)'], ['Classe II', '15–30% (750–1.500 mL)'], ['Classe III', '31–40% (1.500–2.000 mL)'], ['Classe IV', '> 40% (> 2.000 mL)']]), 'atls: 4 classes e perda de sangue', atls);
 
     // condutas que citam a escala levam até ela
-    for (const [tema, alvo] of [['avaliacao-inicial-xabcde', 'glasgow'], ['choque', 'qsofa'], ['choque', 'atls'], ['sindrome-coronariana-aguda', 'killip'], ['sedoanalgesia-pos-iot', 'bps']]) {
+    for (const [tema, alvo] of [['avaliacao-inicial-xabcde', 'glasgow'], ['choque', 'qsofa'], ['choque', 'atls'], ['sindrome-coronariana-aguda', 'killip'], ['sedoanalgesia-pos-iot', 'bps'], ['ansiedade-depressao', 'gad7'], ['alcool-recaida', 'cage'], ['abstinencia-alcool', 'cage']]) {
       await page.goto(BASE + '/app/#tema-' + tema);
       ok(await page.locator(`#v-det a[href="#ferramenta-${alvo}"]`).count() > 0, `conduta ${tema} linka #ferramenta-${alvo}`);
     }

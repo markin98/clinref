@@ -39,7 +39,7 @@ Use diante de creatinina em alta ou oligúria, acidose metabólica ou dúvida so
 | Glicemia no crítico | Alvo 110–149 mg/dL. |
 | Nutrição | 20–30 kcal/kg/dia, de preferência enteral; não restringir proteína para adiar diálise. |
 
-- **Dopamina em dose "renal" não se usa.**
+- **[Dopamina](#farmaco-dopamina) em dose "renal" não se usa.**
 
 ### 3. Acidose metabólica — tratar a causa
 
@@ -84,7 +84,7 @@ Use diante de creatinina em alta ou oligúria, acidose metabólica ou dúvida so
 
 Exame de ambulatório, fora da urgência:
 
-- Dexametasona 1 mg às 23 h + cortisol às 8 h (< 1,8 mcg/dL afasta).
+- [Dexametasona](#farmaco-dexametasona) 1 mg às 23 h + cortisol às 8 h (< 1,8 mcg/dL afasta).
 - Cortisol livre urinário de 24 h (colher mais de uma vez).
 - Cortisol salivar às 23 h.
 
