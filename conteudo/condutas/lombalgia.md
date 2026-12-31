@@ -3,16 +3,31 @@ titulo: Lombalgia
 area: pal
 ordem: 2
 tags: dor lombar lombociatalgia cetoprofeno diclofenaco sedilax dexa-citoneurin relaxante muscular
-fontes: anvisa-voltaren-inj, anvisa-sedilax, anvisa-citobe-dexa
+fontes: ms-linha-dor-lombar, anvisa-voltaren-inj, anvisa-sedilax, anvisa-citobe-dexa
 status: revisado
 atualizado: 2026-12-30
 ---
 
-Use diante de dor lombar aguda no plantão, depois de afastar causa grave. Traz só o tratamento sintomático.
+Use diante de dor lombar aguda no plantão: primeiro os sinais de alarme, depois o tratamento sintomático.
 
 ## Conduta
 
-### 1. Na unidade
+### 1. Sinais de alarme
+
+> [!resumo] Cauda equina = emergência cirúrgica
+
+| Suspeita | Sinais (MS) | Conduta |
+|---|---|---|
+| **Cauda equina ou compressão medular** | Anestesia em sela, incontinência ou retenção urinária, esfíncter anal hipotônico, déficit motor em vários níveis, força piorando | **Emergência: cirurgia** |
+| Infecção | Febre ou calafrios, droga EV, imunossupressão, infecção ou procedimento recente na coluna, dor em repouso ou à noite | RNM, hemograma, VHS, EAS |
+| Câncer | Neoplasia prévia, emagrecimento, ≥ 50 anos, sem melhora com o tratamento, dor localizada | Raio X AP e perfil, VHS, buscar o primário |
+| Fratura | Osteoporose, corticoide prolongado, idade avançada (mulher 65, homem 75) | Raio X AP e perfil, ortopedia |
+| Hérnia com radiculopatia | Lasègue positivo, reflexo aquileu ou patelar alterado, fraqueza do pé, joelho ou tornozelo, perda sensorial | Raio X, ortopedia ou neurocirurgia |
+
+- Outros alertas: início antes dos 20 ou depois dos 70 anos, dor não mecânica ou predominantemente noturna, dor intensa refratária (MS).
+- Sem alarme, é dor mecânica: tratar.
+
+### 2. Na unidade
 
 > [!resumo] AINE parenteral · checar contraindicações
 
@@ -24,7 +39,7 @@ Use diante de dor lombar aguda no plantão, depois de afastar causa grave. Traz 
 
 - Analgésico simples e opioide: ver [Analgésicos e AINEs](#tema-analgesicos-aine).
 
-### 2. Alta
+### 3. Alta
 
 > [!resumo] AINE por poucos dias · relaxante muscular com cautela
 
