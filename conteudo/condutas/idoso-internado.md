@@ -1,7 +1,7 @@
 ---
 titulo: Idoso internado
-area: pal
-ordem: 16
+area: div
+ordem: 3
 tags: guia de plantão idoso internado
 fontes: Guia de Plantão ClinRef
 status: migrado

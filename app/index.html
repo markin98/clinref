@@ -360,7 +360,7 @@ const CR=window.CR||{areas:[],T:{},D:[]};
 const T=CR.T,D=CR.D,R=CR.R||{};
 const AREAS=CR.areas.map(a=>[a.id,a.nome,I[a.icone]||I.list,Object.keys(T).filter(k=>T[k].a===a.id).sort((x,y)=>T[x].o-T[y].o||T[x].t.localeCompare(T[y].t,'pt')),a.pendentes||[]]);
 /* Mapeamento das seções antigas para as categorias novas. IDs futuros usam hash estável. */
-const AREA_TONE={emerg:0,cardio:1,resp:2,neuro:3,psiq:5,dep:9,tox:4,infecto:6,gi:7,renal:10,pal:8};
+const AREA_TONE={emerg:0,cardio:1,resp:2,neuro:3,psiq:5,dep:9,tox:4,infecto:6,gi:7,renal:10,pal:8,cir:4,hemato:0,div:2};
 function paletteForArea(id){if(AREA_TONE[id]!==undefined)return AREA_TONE[id];let hash=0;for(const c of String(id))hash=(hash*31+c.charCodeAt(0))>>>0;return hash%11}
 /* Categoria de cada escala, checklist e calculadora (ids das áreas de conteudo/areas.json). */
 const TOOLS_POR_AREA={

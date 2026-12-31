@@ -1,7 +1,7 @@
 ---
 titulo: Abdome agudo cirúrgico
-area: gi
-ordem: 4
+area: cir
+ordem: 1
 tags: apendicite diverticulite colecistite colangite peritonite abscesso antibiótico
 fontes: wses-apendicite-2020, wses-diverticulite-2020, wses-colecistite-2020, wses-ia-2017, stop-it-2015
 status: revisado

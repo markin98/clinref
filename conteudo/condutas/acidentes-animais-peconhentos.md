@@ -1,7 +1,7 @@
 ---
 titulo: Acidentes por animais peçonhentos
-area: pal
-ordem: 12
+area: tox
+ordem: 2
 tags: guia de plantão acidentes animais peconhentos cobra serpente jararaca cascavel coral surucucu escorpião aranha-marrom armadeira viúva-negra lagarta lonomia abelha soro antiveneno
 fontes: pcdt-ofidicos-2026, pcdt-escorpionico-2026, ms-gvs6-v3, ciatox
 status: revisado

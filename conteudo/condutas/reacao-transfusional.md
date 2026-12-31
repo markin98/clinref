@@ -1,7 +1,7 @@
 ---
 titulo: Reação transfusional aguda
-area: pal
-ordem: 13
+area: hemato
+ordem: 2
 tags: guia de plantão reacao transfusional
 fontes: Guia de Plantão ClinRef
 status: migrado

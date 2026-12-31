@@ -1,7 +1,7 @@
 ---
 titulo: Constatação e declaração de óbito
-area: pal
-ordem: 14
+area: div
+ordem: 4
 tags: guia de plantão declaracao obito
 fontes: Guia de Plantão ClinRef
 status: migrado

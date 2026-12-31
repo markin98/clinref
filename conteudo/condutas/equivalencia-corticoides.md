@@ -1,7 +1,7 @@
 ---
 titulo: Equivalência de corticoides
-area: pal
-ordem: 5
+area: div
+ordem: 1
 tags: guia de plantão equivalencia corticoides
 fontes: Guia de Plantão ClinRef
 status: migrado

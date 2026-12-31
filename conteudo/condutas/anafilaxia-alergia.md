@@ -1,7 +1,7 @@
 ---
 titulo: Anafilaxia e alergias
-area: pal
-ordem: 4
+area: emerg
+ordem: 9
 tags: guia de plantão anafilaxia alergia
 fontes: Guia de Plantão ClinRef, rcuk-anafilaxia-2021, bula-difenidrin
 status: migrado
