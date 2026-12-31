@@ -18,6 +18,12 @@ atualizado: 2026-12-31
 - Só na pele infectada; criança usa igual ao adulto; na acne pode ser mais longo (bula).
 - Conduta: [Pele e partes moles](#tema-pele-partes-moles).
 
+### Duração
+
+- Creme 2 a 3×/dia, em geral por 7 dias, só sobre a pele infectada; mesma posologia para criança (br-verutex).
+- Uso longo ou repetido gera resistência (br-verutex).
+- Com corticoide: [ácido fusídico + betametasona](#farmaco-acido-fusidico-betametasona).
+
 ### Apresentações
 
 - Creme 20 mg/g, bisnaga de 5, 10 ou 15 g (bula).
@@ -38,4 +44,4 @@ atualizado: 2026-12-31
 
 - Cuidado perto dos olhos e mucosas (bula).
 
-**Fontes:** bula-verutex
+**Fontes:** bula-verutex, br-verutex

@@ -102,6 +102,10 @@ Use diante de tremor, sudorese, ansiedade, alucinação, convulsão ou confusão
 
 [→ Prevenção de recaída](#tema-alcool-recaida)
 
+[→ Carências nutricionais](#tema-carencias-alcool)
+
+[→ Intoxicações e redução de danos](#tema-intoxicacoes-substancias)
+
 [→ Crise convulsiva](#tema-crise-convulsiva)
 
 [→ Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas)

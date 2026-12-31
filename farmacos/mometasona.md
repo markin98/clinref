@@ -1,9 +1,9 @@
 ---
-farmaco: Mometasona (furoato, nasal)
+farmaco: Mometasona (furoato, nasal e pele)
 classe_app: RE
-subclasse: Corticoide intranasal
-marcas: Nasonex
-uso: Rinite alérgica, rinossinusite aguda e pólipo nasal.
+subclasse: Corticoide intranasal e tópico
+marcas: Nasonex (nasal)
+uso: Rinite alérgica, rinossinusite aguda, pólipo nasal e dermatite atópica.
 alertas: **Não usar com úlcera, cirurgia ou trauma nasal ainda não cicatrizados** (bula).
 status: rascunho
 atualizado: 2026-12-31
@@ -38,6 +38,13 @@ atualizado: 2026-12-31
 > [!dose] 2–11 anos: 1 jato (50 mcg) em cada narina 1×/dia (bula)
 
 - Total de 100 mcg/dia, com ajuda de um adulto (bula-nasonex).
+
+### Dermatite atópica — creme ou pomada 0,1%, a partir de 2 anos
+
+> [!dose] Camada fina 1×/dia, sem oclusão (pcdt-dermatite-atopica-2025)
+
+- Criança absorve mais: menor dose eficaz, risco de supressão adrenal e de afetar o crescimento (pcdt-dermatite-atopica-2025).
+- Conduta: [Dermatites e eczema](#tema-dermatite-eczema).
 
 ### Apresentações e preparo
 
@@ -74,4 +81,4 @@ atualizado: 2026-12-31
 
 - Nasonex (Organon) (bula-nasonex).
 
-**Fontes:** bula-nasonex
+**Fontes:** bula-nasonex, pcdt-dermatite-atopica-2025

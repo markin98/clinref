@@ -3,11 +3,11 @@ farmaco: Aciclovir
 guias_relacionados: [clinica]
 classe_app: AB
 subclasse: Análogo de nucleosídeo antiviral
-marcas:
+marcas: Zovirax, Hervirax; genéricos
 uso: Infecções por herpes simples e varicela-zóster; via e dose dependem do foco e da gravidade.
 alertas: **EV sempre em pelo menos 1 hora, com hidratação**: bolus e dose alta causam lesão renal, às vezes fatal (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -58,6 +58,14 @@ atualizado: 2026-12-30
 
 - Criança a partir de 2 anos: {peso:20:mg:0:800} por dose, 4×/dia, por 5 dias (bula EUA).
 - Começar no primeiro sinal; não há dado de eficácia depois de 24 h de doença (bula EUA).
+
+### Herpes labial e genital — creme 5%
+
+> [!dose] Creme 5×/dia, começando o mais cedo possível (br-hervirax-creme)
+
+- Adulto e criança; lavar as mãos antes e depois, sem misturar com outros cremes (br-hervirax-creme).
+- Imunossuprimido ou gestante: avisar o médico (br-hervirax-creme).
+- Creme 50 mg/g, 10 g (br-hervirax-creme).
 
 ### Apresentações e preparo
 
@@ -152,4 +160,4 @@ atualizado: 2026-12-30
 - Meia-vida de 2,5 h com função renal normal e cerca de 20 h na anúria (bula EUA).
 - Eliminação renal, 62–91% inalterado; concentração no líquor cerca de 50% da plasmática (bula EUA).
 
-**Fontes:** br-aciclovir-zovirax, fda-aciclovir, fda-aciclovir-oral, fda-aciclovir-oral-renal
+**Fontes:** br-aciclovir-zovirax, fda-aciclovir, fda-aciclovir-oral, fda-aciclovir-oral-renal, br-hervirax-creme

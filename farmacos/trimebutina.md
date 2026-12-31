@@ -1,0 +1,32 @@
+---
+farmaco: Trimebutina
+classe_app: GI
+subclasse: Modulador da motilidade (antiespasmódico)
+marcas: Debridat
+uso: Dor e distúrbios funcionais do intestino.
+alertas: Dose e restrições aqui são do registro romeno, não da bula brasileira.
+status: rascunho
+atualizado: 2026-12-31
+---
+
+## Dose
+
+### Distúrbio funcional do intestino
+
+> [!dose] 100 mg 3×/dia · exceção 200 mg 3×/dia (bula RO)
+
+- Adultos (br-debridat-ro).
+
+## Ajustes
+
+### Gestação
+
+- Só se o benefício superar o risco (br-debridat-ro).
+
+## Segurança
+
+### Contraindicações
+
+- Hipersensibilidade (br-debridat-ro).
+
+**Fontes:** br-debridat-ro

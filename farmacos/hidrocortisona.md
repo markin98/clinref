@@ -6,7 +6,7 @@ marcas: Solu-Cortef; genéricos
 uso: Crise adrenal e insuficiência adrenal, choque séptico, crise tireotóxica e coma mixedematoso; adjuvante em anafilaxia e asma.
 alertas: **Crise adrenal não espera exame:** dar na hora (Endocrine Society). **Nunca por via intratecal** (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -42,6 +42,14 @@ atualizado: 2026-12-30
 - EV de preferência; 100 mg em 30 s; 500 mg ou mais em 10 min (bula BR).
 - Manutenção, se necessária, não menor que 25 mg/dia (bula BR).
 - Dose alta só até estabilizar, em geral não além de 48–72 h (bula EUA).
+
+### Dermatite atópica — creme 1%
+
+> [!dose] 2–3×/dia; ao melhorar, 1×/dia (pcdt-dermatite-atopica-2025)
+
+- Acetato de hidrocortisona creme 10 mg/g, baixa potência, no SUS (pcdt-dermatite-atopica-2025).
+- Não usar em lesão tuberculosa, sifilítica ou viral, rosácea, dermatite perioral nem em reação vacinal (pcdt-dermatite-atopica-2025).
+- Conduta: [Dermatites e eczema](#tema-dermatite-eczema).
 
 ### Equivalência
 
@@ -135,4 +143,4 @@ atualizado: 2026-12-30
 
 - EV: efeito em até 1 h; excreção quase completa em 12 h (bula EUA).
 
-**Fontes:** fda-hidrocortisona, es-insuficiencia-adrenal, ese-es-gc-2024, rename-2024, liu-corticoides-2013, blau-hidrocortisona, fresenius-gliocort
+**Fontes:** fda-hidrocortisona, es-insuficiencia-adrenal, ese-es-gc-2024, rename-2024, liu-corticoides-2013, blau-hidrocortisona, fresenius-gliocort, pcdt-dermatite-atopica-2025

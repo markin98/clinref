@@ -1,9 +1,9 @@
 ---
-farmaco: Cetoconazol (oral)
+farmaco: Cetoconazol
 classe_app: AB
 subclasse: Antifúngico imidazólico
-marcas: genéricos
-uso: Micoses sistêmicas quando outro antifúngico não serve.
+marcas: genéricos (comprimido e creme)
+uso: Comprimido: micose sistêmica sem outra opção. Creme: micoses de pele, frieira e pitiríase versicolor.
 alertas: **Hepatotoxicidade grave, com morte e transplante**, mesmo em tratamento curto. **Contraindicado na doença hepática.** Muitas interações com risco de arritmia (bula).
 status: rascunho
 atualizado: 2026-12-31
@@ -25,6 +25,14 @@ atualizado: 2026-12-31
 
 - Acima de 30 kg pode chegar a 400 mg (bula-cetoconazol-pharlab).
 - Não recomendado abaixo de 15 kg ou de 2 anos (bula-cetoconazol-pharlab).
+
+### Micose de pele, frieira e pano branco — creme 2%
+
+> [!dose] Creme 1×/dia, mantendo alguns dias após sumir (br-cetoconazol-creme)
+
+- Resultado costuma aparecer em 4 semanas (br-cetoconazol-creme).
+- Os alertas de fígado e de interação desta ficha são do **comprimido**.
+- Creme 20 mg/g, bisnaga de 30 g (br-cetoconazol-creme).
 
 ### Apresentações
 
@@ -70,4 +78,4 @@ atualizado: 2026-12-31
 
 - Função hepática antes e durante (bula-cetoconazol-pharlab).
 
-**Fontes:** bula-cetoconazol-pharlab
+**Fontes:** bula-cetoconazol-pharlab, br-cetoconazol-creme

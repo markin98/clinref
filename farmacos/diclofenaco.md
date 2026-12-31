@@ -2,11 +2,11 @@
 farmaco: Diclofenaco
 classe_app: SX
 subclasse: Anti-inflamatório não esteroidal (derivado do ácido fenilacético)
-marcas: Voltaren, Cataflam; genéricos
+marcas: Voltaren, Voltaren Emulgel, Cataflam; genéricos
 uso: Dor e inflamação aguda.
 alertas: **Contraindicado na doença cardiovascular:** cardiopatia isquêmica, IC NYHA II–IV, doença arterial periférica ou cerebrovascular. **AINE:** sangramento digestivo e injúria renal.
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -37,6 +37,14 @@ atualizado: 2026-12-30
 
 - Ampola: não indicada abaixo de 18 anos (bula BR).
 - Comprimido de 50 mg: não recomendado abaixo de 14 anos (bula ES).
+
+### Dor de partes moles e osteoartrose — gel, a partir de 14 anos
+
+> [!dose] 2–4 g 3–4×/dia no local, até 14 dias (br-diclofenaco-gel)
+
+- Dietilamônio 11,6 mg/g; 2–4 g cobrem 400–800 cm²; lavar as mãos depois (br-diclofenaco-gel).
+- Na osteoartrose o prazo é maior: conferir na bula (br-diclofenaco-gel).
+- **Contraindicado** na alergia a AINE ou AAS e no 3º trimestre (br-diclofenaco-gel).
 
 ### Apresentações e preparo
 
@@ -91,4 +99,4 @@ atualizado: 2026-12-30
 
 - VO: metade sofre primeira passagem; pico em ~2 h no comprimido gastrorresistente (bula ES).
 
-**Fontes:** cima-diclofenaco-injetavel, cima-diclofenaco, anvisa-voltaren-inj
+**Fontes:** cima-diclofenaco-injetavel, cima-diclofenaco, anvisa-voltaren-inj, br-diclofenaco-gel

@@ -113,6 +113,7 @@ Perguntar sempre por medicamentos, hormônios e drogas que sobem a PA.
 
 - Reavaliar e ajustar em geral a cada **4 semanas**. Manhã ou noite têm eficácia parecida.
 - No SUS não há comprimido combinado: usar os componentes separados.
+- Combinados em um comprimido: [losartana + anlodipino](#farmaco-losartana-anlodipino), [candesartana + HCTZ](#farmaco-candesartana-hidroclorotiazida), [atenolol + clortalidona](#farmaco-atenolol-clortalidona).
 
 ### 7. Fármacos de primeira linha
 
@@ -132,6 +133,7 @@ Perguntar sempre por medicamentos, hormônios e drogas que sobem a PA.
 |---|---|---|---|
 | **[Anlodipino](#farmaco-anlodipino)** | 2,5–10 mg 1×/dia | 1ª linha; angina | Edema (melhora com IECA/BRA, não com diurético), cefaleia, rubor; evitar na IC com FE reduzida |
 | [Nifedipino](#farmaco-nifedipino) (liberação prolongada) | 10–60 mg/dia, em 1–3 tomadas | 1ª linha; gestante | Mesmos; a cápsula de ação rápida não é para baixar PA |
+| [Felodipino](#farmaco-felodipino), [lercanidipino](#farmaco-lercanidipino), [manidipino](#farmaco-manidipino), [nitrendipino](#farmaco-nitrendipino), [lacidipino](#farmaco-lacidipino) | ver a ficha | Outras di-hidropiridinas | Mesmos |
 
 Outros da classe, sem ficha: felodipino, nitrendipino, manidipino, lercanidipino, levanlodipino (os três últimos dão opção no edema).
 
@@ -142,6 +144,7 @@ Outros da classe, sem ficha: felodipino, nitrendipino, manidipino, lercanidipino
 | **[Enalapril](#farmaco-enalapril)** | 5–40 mg/dia, em 1–2 tomadas | 1ª linha; diabetes, doença renal, IC, pós-infarto | Tosse, angioedema, potássio, creatinina; **contraindicado na gravidez** e na estenose renal bilateral |
 | [Captopril](#farmaco-captopril) | 25–150 mg/dia, em 2–3 tomadas | 1ª linha | Mesmos; 1 h antes de comer |
 | [Ramipril](#farmaco-ramipril) | 2,5–20 mg/dia, em 1–2 tomadas | 1ª linha; alto risco | Mesmos |
+| [Perindopril](#farmaco-perindopril), [lisinopril](#farmaco-lisinopril), [benazepril](#farmaco-benazepril) | ver a ficha | 1ª linha | Mesmos |
 
 #### BRA
 
@@ -151,6 +154,8 @@ Outros da classe, sem ficha: felodipino, nitrendipino, manidipino, lercanidipino
 | [Valsartana](#farmaco-valsartana) | 80–320 mg 1×/dia | Idem | Mesmos |
 | [Olmesartana](#farmaco-olmesartana) | 20–40 mg 1×/dia | Idem | Mesmos |
 | [Telmisartana](#farmaco-telmisartana) | 20–80 mg 1×/dia | Idem | Mesmos |
+| [Candesartana](#farmaco-candesartana) | 8–32 mg 1×/dia | Idem | Mesmos |
+| [Irbesartana](#farmaco-irbesartana) | 150–300 mg 1×/dia | Idem | Mesmos |
 
 Também da classe, sem ficha: candesartana e irbesartana.
 
@@ -170,6 +175,7 @@ IC, doença coronariana, fibrilação atrial e arritmias, hemodiálise, enxaquec
 | [Carvedilol](#farmaco-carvedilol) | 6,25–50 mg/dia, em 1–2 tomadas | IC com FE reduzida | Não cardiosseletivo |
 | [Atenolol](#farmaco-atenolol) | 50–100 mg/dia, em 1–2 tomadas | Só associado às classes de 1ª linha; hemodiálise | Não na gravidez |
 | [Propranolol](#farmaco-propranolol) | 80–320 mg/dia, em 2–3 tomadas | Enxaqueca, tremor, tireotoxicose | Broncoespasmo |
+| [Pindolol](#farmaco-pindolol) | 10–60 mg/dia | Não cardiosseletivo | Asma; não suspender de repente |
 
 Também da classe, sem ficha: nadolol e pindolol.
 
@@ -179,6 +185,7 @@ Também da classe, sem ficha: nadolol e pindolol.
 |---|---|---|---|
 | **[Espironolactona](#farmaco-espironolactona)** | 25–50 mg/dia | Resistente: 4ª droga | **Potássio e TFG a cada 3–6 meses**; cautela com TFG < 30 e K > 5,5; ginecomastia (reduzir a 12,5 mg) |
 | [Clonidina](#farmaco-clonidina) | 0,2–0,9 mg/dia, em 2–3 tomadas | 5ª droga ou sem espironolactona | **Rebote se parar de repente**; sedação |
+| [Eplerenona](#farmaco-eplerenona), [prazosina](#farmaco-prazosina), [minoxidil oral](#farmaco-minoxidil-oral) | ver a ficha | Alternativas na resistente | Potássio (eplerenona), síncope (prazosina), derrame pericárdico (minoxidil) |
 | [Doxazosina](#farmaco-doxazosina) | 1–16 mg 1×/dia | Adicional; próstata aumentada | Hipotensão postural |
 | [Hidralazina](#farmaco-hidralazina) | 50–200 mg/dia VO, em 2–3 tomadas | Adicional; gestação | Nunca sozinha; taquicardia e retenção |
 | [Metildopa](#farmaco-metildopa) | 500–2000 mg/dia, em 2 tomadas | Praticamente só na gestação | Sonolência |
