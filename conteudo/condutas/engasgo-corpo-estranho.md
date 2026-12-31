@@ -1,18 +1,33 @@
 ---
-titulo: Engasgo e corpo estranho na criança
+titulo: Engasgo e corpo estranho (adulto e criança)
 area: emerg
 ordem: 32
-tags: engasgo OVACE obstrução via aérea corpo estranho Heimlich lactente aspiração broncoscopia sufocação
-fontes: sbp-ovace-2025
-status: revisado
+tags: engasgo OVACE obstrução via aérea corpo estranho Heimlich lactente aspiração broncoscopia sufocação adulto gestante obeso idoso
+fontes: sbp-ovace-2025, rcuk-engasgo-2025, msd-vias-aereas, medlineplus-engasgo
+status: rascunho
 atualizado: 2026-12-31
 ---
 
-Use diante de criança com engasgo ou suspeita de aspiração de corpo estranho. A fonte é pediátrica: **não cobre o adulto**.
+Use diante de engasgo ou suspeita de aspiração de corpo estranho. **Adulto e criança têm manobras próprias**.
 
 ## Conduta
 
-### 1. Sólido ou líquido? Tosse eficaz?
+### Adulto: tosse eficaz?
+
+> [!resumo] sem tosse: 5 golpes nas costas e 5 compressões no abdome
+
+| Situação | O que fazer |
+|---|---|
+| **Tosse eficaz** (obstrução leve) | Estimular a tosse, **sem manobras**, e vigiar até resolver ou a tosse perder força |
+| **Não tosse nem fala** (obstrução grave), consciente | Chamar ajuda (SAMU 192). **5 golpes entre as escápulas** e, se não resolver, **5 compressões abdominais**; alternar até desobstruir ou perder a consciência |
+| **Inconsciente** | [RCP](#tema-parada-cardiorrespiratoria); antes das ventilações, olhar a boca e retirar **só o que estiver visível** |
+
+- **Compressão abdominal (Heimlich):** por trás, punho entre o umbigo e o xifoide, puxão para dentro e para cima.
+- **Gestante ou obesidade importante:** trocar a compressão abdominal por **compressão torácica**, no meio do esterno.
+- **Não** fazer varredura digital às cegas.
+- Quem recebeu compressões abdominais ou torácicas **precisa de avaliação médica** (lesão).
+
+### Criança: sólido ou líquido? Tosse eficaz?
 
 > [!resumo] líquido não se desengasga · tosse eficaz não se manipula
 
@@ -22,7 +37,7 @@ Use diante de criança com engasgo ou suspeita de aspiração de corpo estranho.
 | **Obstrução parcial** (fala ou tosse) | Estimular a tosse; **não** fazer manobras nem varredura às cegas. Tosse ficou ineficaz: pancadas leves no dorso e então desobstruir |
 | **Obstrução grave** (não fala nem tosse, cianose, mãos no pescoço) | Manobras abaixo |
 
-### 2. Desobstruir
+### Criança: desobstruir
 
 > [!resumo] menor de 1 ano: dorso e tórax · maior: Heimlich
 
@@ -33,7 +48,7 @@ Use diante de criança com engasgo ou suspeita de aspiração de corpo estranho.
 
 - **Perdeu a consciência:** chamar ajuda e iniciar [RCP](#tema-pcr-crianca).
 
-### 3. Depois do episódio
+### Criança: depois do episódio
 
 > [!resumo] examinar e imagem sempre · radiografia normal não exclui
 
@@ -44,4 +59,4 @@ Use diante de criança com engasgo ou suspeita de aspiração de corpo estranho.
 
 ## Em outras condutas
 
-[PCR na criança](#tema-pcr-crianca) | [Bronquiolite e crupe](#tema-bronquiolite-crupe)
+[PCR no adulto](#tema-parada-cardiorrespiratoria) | [PCR na criança](#tema-pcr-crianca) | [Bronquiolite e crupe](#tema-bronquiolite-crupe)

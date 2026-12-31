@@ -144,5 +144,6 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 ## Em outras condutas
 
 - [Cuidados pós-RCE](#tema-parada-cardiorrespiratoria-pos-rce)
+- [Engasgo (adulto e criança)](#tema-engasgo-corpo-estranho)
 - [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida)
 - [Arritmias e ECG](#tema-arritmias-ecg)
