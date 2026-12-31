@@ -1080,3 +1080,124 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | ses-df-dissulfiram | SES-DF — Protocolo de uso do dissulfiram e naltrexona no tratamento da dependência de álcool (Portaria SES-DF nº 135/2020) | 2020 | vigente | https://www.saude.df.gov.br/documents/37101/183291/Protocolo-Uso-do-Dissulfiram-e-Naltrexona-no-Tratamento-da-Depend%C3%AAncia-de-%C3%81lcool.pdf/68957f10-da61-c6e3-5ba1-3d8ed9d3cc4a?t=1648938710912 |
 | trivedi-2006 | Trivedi MH et al. — Medication augmentation after the failure of SSRIs for depression (STAR*D), N Engl J Med 2006;354:1243–1252 (resumo no PubMed) | 2006 | vigente | https://pubmed.ncbi.nlm.nih.gov/16554526/ |
 | uniao-artrinid | União Química — Artrinid (cetoprofeno): bula profissional das apresentações | Anvisa 30/05/2023 | vigente | https://uploads.consultaremedios.com.br/drug_leaflet/pro/Bula-Artrinid-Profissional-Consulta-Remedios.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| abbott-depakene-br | Abbott Brasil — Depakene xarope (valproato de sódio), bula do profissional (Anvisa 15/03/2019) | 2019 | vigente | https://dam.abbott.com/pt-br/documents/pdfs/nossas-bulas/D/BU14_Depakene_Bula_Profissional_Xpe_Final.pdf |
+| abbott-depakote-br | Abbott Brasil — Depakote (divalproato de sódio), bula do profissional (Anvisa 09/04/2021) | 2021 | vigente | https://dam.abbott.com/pt-br/documents/pdfs/nossas-bulas/D/BU-21-Depakote-Bula-Profissional-Final.pdf |
+| abbott-divalcon-er-br | Abbott Brasil — Divalcon ER (divalproato de liberação prolongada), bula do profissional (Anvisa 18/03/2022) | 2022 | vigente | https://dam.abbott.com/pt-br/documents/pdfs/nossas-bulas/D/BU-11-Divalcon-ER-Bula-Profissional-FINAL.pdf |
+| acg-hda-2021 | Laine L et al. — ACG Guideline: Upper Gastrointestinal and Ulcer Bleeding, Am J Gastroenterol 2021;116:899–917 (resumo) | 2021 | vigente | https://pubmed.ncbi.nlm.nih.gov/33929377/ |
+| acg-hpylori-2024 | Chey WD et al. — ACG Guideline: Treatment of Helicobacter pylori Infection, Am J Gastroenterol 2024;119:1730–1753 (resumo) | 2024 | vigente | https://pubmed.ncbi.nlm.nih.gov/39626064/ |
+| baveno-vii | de Franchis R et al. — Baveno VII: renewing consensus in portal hypertension, J Hepatol 2022;76:959–974 | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/ |
+| bula-acido-folico-far | Ácido fólico 5 mg, Farmanguinhos — bula profissional | 2018 | vigente | https://www.far.fiocruz.br/wp-content/uploads/2018/02/DMG-Farmanguinhos-%C3%A1cido-f%C3%B3lico_Bula_Profissional.pdf |
+| bula-aerolin-injetavel | Aerolin injetável 0,5 mg/mL — bula profissional, GSK Brasil | consultada em 2026 | vigente | https://br.gsk.com/media/6243/aerolin-iv.pdf |
+| bula-aerolin-nebulizacao | Aerolin solução para nebulização 5 mg/mL — bula profissional, GSK Brasil | consultada em 2026 | vigente | https://br.gsk.com/media/6246/aerolin-solu%C3%A7%C3%A3o-para-nebuliza%C3%A7%C3%A3o.pdf |
+| bula-aerolin-spray | Aerolin spray (salbutamol 100 mcg) — bula profissional, GSK Brasil | 2025 | vigente | https://br.gsk.com/media/5wtj4ekh/aerolin-spray.pdf |
+| bula-alenia | Alenia (formoterol + budesonida 6/200) — bula profissional, Aché | consultada em 2026 | vigente | https://www.ache.com.br/wp-content/uploads/ALENIA-6-200-VPS-4.pdf |
+| bula-altiva | Altiva (fexofenadina comprimidos) — bula profissional, Eurofarma | consultada em 2026 | vigente | https://bulas.eurofarma.com.br/storage/media/2932/PS9XUbqmrZYxupGInpOZTKbRxKtoDr4WGVxKTSaU.pdf |
+| bula-artag | ARTAG (ticagrelor), Libbs — bula profissional V.04-25 | 2025 | vigente | https://www.libbs.com.br/wp-content/uploads/2023/12/doc-2.-Artag_Bula-Profissional.pdf |
+| bula-busonid-caps | Busonid Caps (budesonida pó inalatório) — bula, Aché | 2022 | vigente | https://www.ache.com.br/wp-content/uploads/application/pdf/Bula-Busonid-Capsula.pdf |
+| bula-clenil-a | Clenil A (beclometasona para nebulização) — bula profissional, Chiesi Brasil | consultada em 2026 | vigente | https://www.chiesi.com.br/img/prodotti/documenti/2_leaflet_doc_professionals.pdf |
+| bula-clenil-hfa | Clenil HFA (beclometasona spray) — bula profissional, Chiesi Brasil | consultada em 2026 | vigente | https://www.chiesi.com.br/img/prodotti/documenti/11_leaflet_doc_professionals.pdf |
+| bula-colchicina-geolab | Colchicina 0,5 mg, Geolab — bula profissional V.06_12/2024 | 2024 | vigente | https://www.geolab.com.br/wp-content/uploads/2021/05/bula_1769088768258.pdf |
+| bula-dexclorfeniramina-polarax | Polarax (dexclorfeniramina solução 0,4 mg/mL) — bula, Airela | consultada em 2026 | vigente | https://airela.com.br/wp-content/uploads/2023/03/Polarax-hospitalar-bula-580x175mm.pdf |
+| bula-difenidrin | Difenidrin (difenidramina 50 mg/mL injetável) — bula profissional, Cristália | consultada em 2026 | vigente | https://www.cristalia.com.br/produto/256/bula-profissional |
+| bula-dobra | União Química — Dobra (simeticona 125 mg cápsula): bula | consultada em 2026-12 | vigente | https://www.uniaoquimica.com.br/wp-content/uploads/2020/01/BULA-SIMETICONA-CAP-PACOTE-X-10.pdf |
+| bula-dodibe | Dodibe (mecobalamina 1.000 mcg sublingual), Aché — bula profissional | 2026 | vigente | https://www.ache.com.br/wp-content/uploads/Dobibe_BU01_VPS-4.pdf |
+| bula-domped | Aché — Domped (domperidona) suspensão oral: bula do profissional | consultada em 2026-12 | vigente | https://www.ache.com.br/wp-content/uploads/Domped_BU02_VPS-1.pdf |
+| bula-ducodil | Cimed — Ducodil (bisacodil): bula do paciente | consultada em 2026-12 | vigente | https://cimedremedios.com.br/wp-content/uploads/2020/03/Ducodil.pdf |
+| bula-effient | EFFIENT (cloridrato de prasugrel), Daiichi Sankyo Brasil — bula profissional | 2025 | vigente | https://daiichisankyo.com.br/wp-content/uploads/2022/09/100625-bula-effient-profissional.pdf |
+| bula-etira | Etira (levetiracetam) comprimidos, Aché — bula profissional | 2026 | vigente | https://www.ache.com.br/wp-content/uploads/Etira-comprimidos_BU05_VPS_768-3.pdf |
+| bula-etira-inj | Etira injetável (levetiracetam), Aché — bula ao paciente | 2026 | vigente | https://www.ache.com.br/wp-content/uploads/Etira-injetavel-BU02_VP-PE-1.pdf |
+| bula-fexofenadina-suspensao | Fexofenadina suspensão 6 mg/mL — bula profissional, Eurofarma | consultada em 2026 | vigente | https://bulas.eurofarma.com.br/storage/media/18674/8Cn2QNJqOrqLqfwtgdEnm8sPnvnS7oi0Q0xUjpPu.pdf |
+| bula-fluimucil-inj | Fluimucil injetável (acetilcisteína 100 mg/mL), Zambon — bula profissional | 2026 | vigente | https://databaseprodotti.zambon.com/sites/default/files/product_downloads/FLUIMUCIL%20INJET%C3%81VEL_BULA_PROFISSIONAL.pdf |
+| bula-imosec | Janssen — Imosec (loperamida): bula do profissional | consultada em 2026-12 | vigente | https://innovativemedicine.jnj.com/brasil/download/imosec-pub-vps.pdf |
+| bula-ipratropio-teuto | Brometo de ipratrópio 0,25 mg/mL — bula profissional, Teuto | consultada em 2026 | vigente | https://teutodigital.com.br/wp-content/uploads/2023/11/Brometo-de-Ipratropio-VPS-406326-09.pdf |
+| bula-lactulona | Daiichi Sankyo — Lactulona (lactulose): bula do profissional | consultada em 2026-12 | vigente | https://daiichisankyo.com.br/wp-content/uploads/2022/08/Lactulona_Bula_Profissional-3.pdf |
+| bula-levoid | Levoid (levotiroxina), Aché — bula profissional | 2026 | vigente | https://www.ache.com.br/wp-content/uploads/LEVOID-VPS-SITE-4.pdf |
+| bula-loratadina-cimed | Loratadina xarope 1 mg/mL — bula do paciente, Cimed | consultada em 2026 | vigente | https://bula.cimedremedios.com.br/008/006/001/001/100155/100155-B.pdf |
+| bula-loratadina-geolab | Loratadina 10 mg comprimido — bula profissional, Geolab | 2024 | vigente | https://www.geolab.com.br/wp-content/uploads/2021/05/bula_1769174169341.pdf |
+| bula-manitol-fk | Solução de manitol 20%, Fresenius Kabi Brasil — bula profissional (BU07) | 2025 | vigente | https://www.fresenius-kabi.com/content/dam/fresenius-kabi/br/documents/bulas/medicamentos/Manitol%20-%20Bula%20Profissional%20de%20Sa%C3%BAde.pdf.coredownload.inline.pdf |
+| bula-muvinlax | Libbs — Muvinlax (macrogol 3350 com eletrólitos): bula do profissional | consultada em 2026-12 | vigente | https://www.libbs.com.br/wp-content/uploads/2015/12/Muvinlax_Bula_Profissional.pdf |
+| bula-omeprazol-cristalia | Cristália — Omeprazol 20 mg cápsulas: bula do profissional | consultada em 2026-12 | vigente | https://cristalia.com.br/produto/143/bula-profissional |
+| bula-omeprazol-iv-cristalia | Cristália — Omeprazol sódico 40 mg injetável: bula do profissional | consultada em 2026-12 | vigente | https://www.cristalia.com.br/produto/142/bula-profissional |
+| bula-oprazon | Blau — Oprazon (omeprazol sódico injetável): bula do profissional | consultada em 2026-12 | vigente | https://www.blau.com/media/leaflet/f05a42b6-4c19-45b2-b93b-1fc732125f00-76192098-e64a-4371-b9dd-764feb95bc40/Bula_P_bOhr3te.pdf |
+| bula-pantoprazol-ache | Aché — Pantoprazol sódico comprimidos: bula do profissional | consultada em 2026-12 | vigente | https://www.ache.com.br/wp-content/uploads/pantoprazol-sodico_BU07_VPS-1.pdf |
+| bula-ptzol-cristalia | Cristália — Ptzol (pantoprazol injetável): bula do profissional | consultada em 2026-12 | vigente | https://cristalia.com.br/produto/388/bula-profissional |
+| bula-sanyd-caps | Sany D Caps (colecalciferol), Aché — bula profissional | 2026 | vigente | https://www.ache.com.br/wp-content/uploads/Sany-D-Caps_BU02_VPS_768-11.pdf |
+| bula-sanyd-comp | Sany D comprimidos (colecalciferol), Aché — bula ao paciente | 2026 | vigente | https://www.ache.com.br/wp-content/uploads/application/pdf/Bula-%E2%80%93-SanyD-%E2%80%93-Comprimidos.pdf |
+| bula-seretide-diskus | Seretide Diskus — bula profissional, GSK Brasil | consultada em 2026 | vigente | https://br.gsk.com/media/e1apjdob/seretide-diskus-l1711-master.pdf |
+| bula-seretide-spray | Seretide Spray — bula profissional, GSK Brasil | consultada em 2026 | vigente | https://br.gsk.com/media/tv1pwhgp/seretide-spray.pdf |
+| bula-simeticona-ache | Aché — Simeticona gotas 75 mg/mL: bula do paciente | consultada em 2026-12 | vigente | https://www.ache.com.br/wp-content/uploads/application/pdf/bula-paciente-simeticona-gotas.pdf |
+| bula-singulair | Singulair (montelucaste) — bula profissional, Organon Brasil | 2026 | vigente | https://www.organon.com/brazil/wp-content/uploads/sites/33/2023/06/singulair_bula_profissional.pdf |
+| bula-sulfato-ferroso-far | Sulfato ferroso 40 mg Fe, Farmanguinhos — bula profissional | 2017 | vigente | https://www.far.fiocruz.br/wp-content/uploads/2017/05/Farmanguinhos-sulfato-ferroso_Bula_Profissional.pdf |
+| bula-zyrtec-comprimido | Zyrtec comprimidos (cetirizina) — bula profissional, GSK Brasil | consultada em 2026 | vigente | https://br.gsk.com/media/8272/zyrtec.pdf |
+| bula-zyrtec-solucao | Zyrtec solução oral (cetirizina) — bula profissional, GSK Brasil | consultada em 2026 | vigente | https://br.gsk.com/media/6873/zyrtec-solu%C3%A7%C3%A3o-oral.pdf |
+| carvao-pediatria-2026 | Managing pediatric poisoning in low-resource settings (PMC13793744) — teto de 50 g | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13793744/ |
+| carvao-urgencia-2026 | Activated Charcoal administration in the emergency department: indications and tolerance (PMC13751024) | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13751024/ |
+| cima-acido-folico | AEMPS/CIMA — ficha técnica de Acfol (ácido fólico 5 mg) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/11265/FT_11265.html |
+| cima-becotide | AEMPS CIMA — Becotide 50 mcg (beclometasona), ficha técnica (52810) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/52810/FT_52810.html |
+| cima-bisacodil | AEMPS (Espanha) — Dulcolax bisacodilo 5 mg: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/28410/FT_28410.html |
+| cima-bisacodil-supositorio | AEMPS (Espanha) — Dulcolax bisacodilo 10 mg supositórios: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/28411/FT_28411.html |
+| cima-carvao-ativado | AEMPS/CIMA — ficha técnica de carvão ativado (Lainco) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/61645/FT_61645.html |
+| cima-cianocobalamina | AEMPS/CIMA — ficha técnica de cianocobalamina (Optovite B12) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/48877/FT_48877.html |
+| cima-clarityne | AEMPS CIMA — Clarityne 10 mg (loratadina), ficha técnica (58518) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/58518/FT_58518.html |
+| cima-colchicina | AEMPS/CIMA — ficha técnica de colchicina (Seid) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/78947/FT_78947.html |
+| cima-colecalciferol | AEMPS/CIMA — ficha técnica de colecalciferol gotas | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/89368/FT_89368.html |
+| cima-colecalciferol-25000 | AEMPS/CIMA — ficha técnica de colecalciferol 25.000 UI | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/85500/FT_85500.html |
+| cima-ipratropio-mdi | AEMPS CIMA — Atrovent spray 20 mcg, ficha técnica (54674) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/54674/FT_54674.html |
+| cima-lactulose | AEMPS (Espanha) — Duphalac 667 mg/mL solução oral: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/46197/FT_46197.html |
+| cima-loperamida | AEMPS (Espanha) — Fortasec 2 mg: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/56523/FT_56523.html |
+| cima-macrogol | AEMPS (Espanha) — Movicol pó para solução oral: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/61494/FT_61494.html |
+| cima-macrogol-10g | AEMPS (Espanha) — Femlax 10 g: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/77353/FT_77353.html |
+| cima-macrogol-pediatrico | AEMPS (Espanha) — Movicol Pediátrico 6,9 g: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/66557/FT_66557.html |
+| cima-motilium | AEMPS (Espanha) — Motilium 1 mg/mL suspensão oral: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/55411/FT_55411.html |
+| cima-octreotida | AEMPS (Espanha) — Sandostatin 100 µg/mL: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/59559/FT_59559.html |
+| cima-omeprazol | AEMPS (Espanha) — Omeprazol Cinfa 20 mg: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html |
+| cima-polaramine-comprimido | AEMPS CIMA — Polaramine 2 mg comprimido, ficha técnica (31195) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/31195/FT_31195.html |
+| cima-pulmicort-nebulizador | AEMPS CIMA — Pulmicort suspensão para nebulização 0,50 mg/mL, ficha técnica (59297) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/59297/FT_59297.html |
+| cima-salbutamol-iv | AEMPS CIMA — Ventolin injetável 0,5 mg/mL, ficha técnica (55148) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/55148/FT_55148.html |
+| cima-salbutamol-mdi | AEMPS CIMA — Ventolin spray 100 mcg, ficha técnica (53010) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/53010/FT_53010.html |
+| cima-seretide-accuhaler | AEMPS CIMA — Seretide Accuhaler 50/250, ficha técnica (62668) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/62668/FT_62668.html |
+| cima-seretide-spray | AEMPS CIMA — Seretide spray 25/125, ficha técnica (63797) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/63797/FT_63797.html |
+| cima-simeticona | AEMPS (Espanha) — Aero-Red 120 mg: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/71281/FT_71281.html |
+| cima-simeticona-40 | AEMPS (Espanha) — Aero Red 40 mg: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/36658/FT_36658.html |
+| cima-spiriva-capsula | AEMPS CIMA — Spiriva 18 mcg cápsula, ficha técnica (64796) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/64796/FT_64796.html |
+| cima-spiriva-respimat | AEMPS CIMA — Spiriva Respimat 2,5 mcg, ficha técnica (69589) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/69589/FT_69589.html |
+| cima-sulfato-ferroso | AEMPS/CIMA — ficha técnica de Tardyferon (sulfato ferroso) | 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/52994/FT_52994.html |
+| cima-symbicort-spray | AEMPS CIMA — Symbicort spray 160/4,5, ficha técnica (81115) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/81115/FT_81115.html |
+| cima-symbicort-turbuhaler | AEMPS CIMA — Symbicort Turbuhaler 160/4,5, ficha técnica (63958) | consultada em 2026 | vigente | https://cima.aemps.es/cima/dochtml/ft/63958/FT_63958.html |
+| cima-terlipressina | AEMPS (Espanha) — Glypressin 1 mg: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/72359/FT_72359.html |
+| cima-terlipressina-altan | AEMPS (Espanha) — Terlipresina Altan 1 mg: ficha técnica (CIMA) | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/79485/FT_79485.html |
+| conitec-acido-folico-2018 | CONITEC — relatório sobre ácido fólico e distúrbios do tubo neural (consulta pública 29/2018) | 2018 | vigente | https://www.gov.br/conitec/pt-br/midias/consultas/2018/relatorio_acidofolico_vite-disturbiostuboneural-cp29_2018.pdf/@@download/file |
+| consenso-hda-2019 | Barkun AN et al. — International Consensus Group, nonvariceal upper GI bleeding, Ann Intern Med 2019;171:805–822 | 2019 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7233308/ |
+| cristalia-literata | Cristália — Literata (carbonato de lítio), bula do profissional (Anvisa 08/09/2025) | 2025 | vigente | https://www.cristalia.com.br/produto/396/bula-profissional |
+| cristalia-neural | Cristália — Neural (lamotrigina), bula do profissional (Anvisa 08/05/2026) | 2026 | vigente | https://www.cristalia.com.br/produto/136/bula-profissional |
+| cristalia-tegretard | Cristália — Tegretard (carbamazepina), bula do profissional (Anvisa 29/01/2026) | 2026 | vigente | https://www.cristalia.com.br/produto/163/bula-profissional |
+| fda-acetilcisteina | Acetadote (acetilcisteína EV) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39 |
+| fda-acido-folico | Folic acid tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0baa10dd-6d1d-4946-8236-566451132da3 |
+| fda-cianocobalamina | Cyanocobalamin injection, American Regent — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2fb653d6-e2b2-4969-831b-c0dc37b9c0cc |
+| fda-colchicina | Colcrys (colchicina) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6adc880-5499-4691-93f3-27c87902d5fc |
+| fda-equetro | Equetro (carbamazepine extended-release) — prescribing information (Validus, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be478f3c-40f6-47cc-8ab9-f420a9372b1c |
+| fda-lactulose | FDA — Enulose (lactulose): prescribing information (DailyMed) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c42c5c-d19e-4130-aa08-a8bbd47d3e5b |
+| fda-lamictal-ir | Lamictal (lamotrigine), comprimidos de liberação imediata — prescribing information (GSK, DailyMed) | 2025 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7e3572d-56fe-4727-2bb4-013ccca22678 |
+| fda-levetiracetam | Levetiracetam comprimidos — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a987d59-560f-4650-96ec-31aec81953b5 |
+| fda-levetiracetam-inj | Levetiracetam injection, Hikma — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=097e5606-dd5e-4518-ab97-f71f68786444 |
+| fda-levotiroxina | Levothyroxine sodium tablets — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00a4fc0b-7162-455e-8ed3-56efdbbe182e |
+| fda-levotiroxina-inj | Levothyroxine sodium for injection, Fresenius Kabi USA — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08f4b1f8-6807-47e7-bef8-8d1972aa0557 |
+| fda-loperamida | FDA — Loperamide hydrochloride capsules: prescribing information (DailyMed) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1adb7a28-9dc6-3f8b-e063-6394a90a9335 |
+| fda-pantoprazol | FDA — Pantoprazole sodium delayed-release tablets: prescribing information (DailyMed) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03dea010-4bae-43ab-893e-9bbddb58062d |
+| fda-terlipressina | FDA — Terlivaz (terlipressin): prescribing information (DailyMed) | consultada em 2026-12 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a35b86c-f451-4fac-8499-43019e4da354 |
+| gsk-lamictal-disp-br | GSK Brasil — Lamictal comprimidos dispersíveis, bula do profissional (Anvisa 08/05/2026) | 2026 | vigente | https://br.gsk.com/media/3vzebm45/lamictal-comprimidos-dispers%C3%ADveis.pdf |
+| hepcomm-varizes-2025 | Screening and management of portal hypertension and varices in cirrhosis: expert perspectives, Hepatol Commun 2025 | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11970884/ |
+| janssen-topamax-br | Janssen Brasil — Topamax (topiramato), bula do profissional (Anvisa 15/10/2025) | 2025 | vigente | https://innovativemedicine.jnj.com/brasil/download/topamax-pub-vps.pdf |
+| kranzler-2021 | Kranzler HR et al. — topiramato no transtorno por uso de álcool, Neuropsychopharmacology 2021 | 2021 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8209023/ |
+| leombruni-2009 | Leombruni P et al. — topiramato na compulsão alimentar, Neuropsychiatr Dis Treat 2009 | 2009 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC2714287/ |
+| mirijello-2015 | Mirijello A et al. — Identification and management of alcohol withdrawal syndrome, Drugs 2015 | 2015 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4978420/ |
+| mizuno-2014 | Mizuno Y et al. — manejo farmacológico do ganho de peso por antipsicóticos, Schizophr Bull 2014 | 2014 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC4193713/ |
+| ms-cab25-drc | Brasil, MS — Cadernos de Atenção Básica: Doenças Respiratórias Crônicas (versão de 2009, cópia da OPAS) | 2009 | vigente | https://www.paho.org/sites/default/files/2020-03/_2009_01_15_CAB_DRC.pdf |
+| ms-pcdt-ferro-2014 | Ministério da Saúde — PCDT Anemia por deficiência de ferro (Portaria SAS/MS 1.247/2014) | 2014 | vigente | https://www.gov.br/saude/pt-br/assuntos/pcdt/a/anemia-deficiencia-de-ferro/@@download/file |
+| nice-b12 | NICE NG239 — Vitamin B12 deficiency in over 16s | 2024 | vigente | https://www.nice.org.uk/guidance/ng239/chapter/Recommendations |
+| octreotida-sulfonilureia-2025 | Variations in Octreotide Dosing in Published Reports of Sulfonylurea Toxicity: A Systematic Review, J Med Toxicol 2025 | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11933575/ |

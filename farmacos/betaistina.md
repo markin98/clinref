@@ -2,8 +2,8 @@
 farmaco: Betaistina
 classe_app: NE
 subclasse: Análogo da histamina (agonista H1 e antagonista H3)
-marcas: Serc
-uso: Doença de Ménière (vertigem, perda auditiva e zumbido).
+marcas: Labirin
+uso: Doença de Ménière (vertigem, perda auditiva e zumbido) e vertigem vestibular.
 alertas: **Contraindicada no feocromocitoma** (bula).
 status: rascunho
 atualizado: 2026-12-30
@@ -11,13 +11,13 @@ atualizado: 2026-12-30
 
 ## Dose
 
-### Doença de Ménière
+### Ménière e vertigem vestibular
 
-> [!dose] 8 mg 3×/dia · manutenção 24–48 mg/dia em 3 doses (bula)
+> [!dose] 24–48 mg/dia, em 2 ou 3 tomadas (bula)
 
-- Máximo: 16 mg 3×/dia (48 mg/dia) (bula).
-- Ajustar pela resposta; a melhora pode levar 2 semanas, e o melhor resultado, alguns meses (bula).
-- Tomar com as refeições ou logo depois (bula).
+- Comprimido de 16 mg: ½ a 1 comprimido 3×/dia (bula).
+- Ajustar pela resposta; a melhora pode levar semanas, e o melhor resultado, meses (bula).
+- Queixa gástrica: tomar durante as refeições ou reduzir a dose (bula).
 - Evidência e manejo da crise: [vertigem](#tema-vertigem).
 
 ### Pediatria
@@ -26,17 +26,17 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimidos de 8, 16 e 24 mg na Espanha (CIMA).
+- Labirin: comprimidos de 8, 16 e 24 mg (site da Apsen); o de 16 mg pode ser partido (bula).
 
 ## Ajustes
 
 ### Renal
 
-- Sem estudo; eliminação renal, usar com cautela (bula).
+- Sem estudo; pela experiência pós-comercialização, o ajuste parece desnecessário (bula).
 
 ### Hepático
 
-- Sem estudo; usar com cautela (bula).
+- Sem estudo; o ajuste parece desnecessário (bula).
 
 ### Idoso
 
@@ -44,11 +44,11 @@ atualizado: 2026-12-30
 
 ### Gestação
 
-- Dados insuficientes; de preferência evitar (bula).
+- Categoria B; sem dados adequados: não usar, salvo se claramente necessário (bula).
 
 ### Lactação
 
-- Não se sabe se passa para o leite; pesar benefício e risco (bula).
+- Decidir caso a caso, com critério (bula).
 
 ## Segurança
 
@@ -82,6 +82,6 @@ atualizado: 2026-12-30
 
 ### Nomes comerciais
 
-- Serc é o nome da bula espanhola; os nomes no Brasil não foram conferidos.
+- Labirin (Apsen).
 
-**Fontes:** cima-betaistina
+**Fontes:** bula-labirin, cima-betaistina

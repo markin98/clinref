@@ -12,29 +12,30 @@ atualizado: 2026-12-30
 
 ## Dose
 
-Doses em pó inalatório (Turbuhaler) **6/200 mcg** por inalação (formoterol/budesonida), que a bula europeia chama de 160/4,5 (SBPT).
+Força **6/200 mcg** (formoterol/budesonida medidos; liberados 4,5/160) (bula Alenia). Cápsula (Alenia) e Turbuhaler (Symbicort) têm limites diferentes.
 
-### Asma — manutenção com resgate separado
+### Asma — manutenção (cápsula)
 
-> [!dose] Adulto: 1–2 inalações 12/12 h · máx. 4 de 12/12 h (bula)
+> [!dose] 12 anos ou mais: 1–2 cápsulas 12/12 h · máx. 4/dia (bula)
 
-- 12–17 anos: 1–2 inalações 12/12 h (bula).
-- Manter um broncodilatador de ação rápida à parte; controlado, reduzir até a menor dose eficaz (1×/dia) (bula).
+- Na exacerbação, doses extras temporárias até **8 cápsulas/dia**, com orientação médica (bula).
+- Manter um broncodilatador de ação rápida à parte; controlado, reduzir até a menor dose eficaz (bula).
+- Turbuhaler, adulto: até 4 inalações 12/12 h (CIMA).
 
-### Asma — manutenção e resgate no mesmo inalador
+### Asma — manutenção e resgate no mesmo inalador (Turbuhaler)
 
-> [!dose] 2 inalações/dia + 1 extra se sintoma (bula)
+> [!dose] 2 inalações/dia + 1 extra se sintoma (CIMA)
 
-- A partir de 12 anos. Manutenção: 1 de manhã e 1 à noite, ou 2 de uma vez; alguns precisam de 2 de 12/12 h (bula).
-- Sintoma que persiste após alguns minutos: mais 1. **Máximo 6 de uma vez** (bula).
-- Em geral até 8 por dia; até **12 por dia** só por tempo limitado (bula).
+- A partir de 12 anos. Manutenção: 1 de manhã e 1 à noite, ou 2 de uma vez; alguns precisam de 2 de 12/12 h (CIMA).
+- Sintoma que persiste após alguns minutos: mais 1. **Máximo 6 de uma vez** (CIMA).
+- Em geral até 8 por dia; até **12 por dia** só por tempo limitado (CIMA).
 - Resgate só quando precisa (asma leve): a GINA recomenda corticoide baixa dose + formoterol (SBPT).
 
 ### DPOC
 
-> [!dose] 2 inalações 12/12 h (bula)
+> [!dose] 2 inalações 12/12 h · máx. 4/dia (bula)
 
-- Adulto com VEF₁ < 70% e exacerbações apesar de broncodilatador (bula). Sem LAMA, ver ressalva em [DPOC](#tema-asma-dpoc-crise).
+- Adulto; na bula europeia, VEF₁ < 70% e exacerbações apesar de broncodilatador (CIMA). Sem LAMA, ver ressalva em [DPOC](#tema-asma-dpoc-crise).
 
 ### Crise
 
@@ -43,8 +44,9 @@ Doses em pó inalatório (Turbuhaler) **6/200 mcg** por inalação (formoterol/b
 ### Dispositivo e técnica
 
 - **Enxaguar a boca** com água depois da manutenção, para evitar candidíase (bula).
-- Turbuhaler: pó seco, a dose sai com a própria inspiração (bula).
-- Spray: agitar 5 s; 2 jatos no ar se novo ou parado há 1 semana; disparar durante a inspiração lenta e prender a respiração cerca de 10 s; espaçador se não coordenar (bula).
+- Cápsula (Aerocaps): furar, soltar o ar, inspirar rápido e fundo (a cápsula vibra), prender 10 s; sobrando pó, repetir. Não engolir a cápsula (bula).
+- Turbuhaler: pó seco, a dose sai com a própria inspiração (CIMA).
+- Spray: agitar 5 s; 2 jatos no ar se novo ou parado há 1 semana; disparar durante a inspiração lenta e prender a respiração cerca de 10 s; espaçador se não coordenar (CIMA).
 
 ### Suspensão
 
@@ -52,8 +54,10 @@ Doses em pó inalatório (Turbuhaler) **6/200 mcg** por inalação (formoterol/b
 
 ### Pediatria
 
-- Abaixo de 6 anos não é recomendado; dos 6 aos 11 há apresentação menor (80/4,5 da bula) (bula).
-- Idade aprovada no Brasil varia por produto e força; conferir na embalagem (SBPT).
+> [!dose] 4–11 anos: 1 cápsula 1–2×/dia · máx. 4/dia (bula)
+
+- Cápsula 6/200; contraindicada abaixo de 4 anos (bula).
+- A idade aprovada varia por produto e força (SBPT).
 
 ### Apresentações
 
@@ -70,11 +74,15 @@ Doses em pó inalatório (Turbuhaler) **6/200 mcg** por inalação (formoterol/b
 
 - Sem ajuste (bula).
 
+### Gestação
+
+- Categoria C; só com orientação médica (bula).
+
 ## Segurança
 
 ### Contraindicações
 
-- Hipersensibilidade aos componentes; o pó tem lactose com traços de proteína do leite (bula).
+- Hipersensibilidade (inclusive à lactose), tuberculose pulmonar ativa, menor de 4 anos (bula).
 
 ### Efeitos adversos
 
@@ -100,4 +108,4 @@ Doses em pó inalatório (Turbuhaler) **6/200 mcg** por inalação (formoterol/b
 
 - Symbicort, Vannair, Alenia, Foraseq (SBPT).
 
-**Fontes:** cima-symbicort-turbuhaler, cima-symbicort-spray, sbpt-asma-2020, rename-2024
+**Fontes:** bula-alenia, cima-symbicort-turbuhaler, cima-symbicort-spray, sbpt-asma-2020, rename-2024

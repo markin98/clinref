@@ -2,11 +2,11 @@
 farmaco: Donepezila
 classe_app: NE
 subclasse: Inibidor da acetilcolinesterase
-marcas: Aricept
+marcas: Eranz
 sus: RENAME
 receituario: controle especial (C1)
 uso: Demência da doença de Alzheimer (leve a grave).
-alertas: **Bradicardia, bloqueio AV e síncope**, mesmo sem doença de condução prévia (bula). **Prolonga o bloqueio da succinilcolina** na anestesia (bula).
+alertas: **Bradicardia, bloqueio sinoatrial ou AV e síncope** (bula). **Exagera o bloqueio da succinilcolina** na anestesia (bula).
 status: rascunho
 atualizado: 2026-12-30
 ---
@@ -15,85 +15,95 @@ atualizado: 2026-12-30
 
 ### Alzheimer leve a moderado
 
-> [!dose] Início 5 mg à noite · máx. 10 mg/dia (bula)
+> [!dose] Início 5 mg 1×/dia · 5–10 mg/dia (bula)
 
-- Subir para 10 mg só depois de 4–6 semanas com 5 mg (bula).
-- Tomar ao deitar, com ou sem comida (bula).
-- Não altera o curso da demência (bula).
+- Pode subir para 10 mg depois de 4–6 semanas (bula).
+- Manter enquanto houver benefício; não muda o curso da demência (bula).
 
 ### Alzheimer moderado a grave
 
-> [!dose] Início 5 mg à noite · máx. 23 mg/dia (bula)
+> [!dose] Início 5 mg 1×/dia · alvo 10 mg/dia (bula)
 
-- 10 mg depois de 4–6 semanas; 23 mg só depois de pelo menos 3 meses com 10 mg (bula).
+- A bula americana vai até 23 mg/dia nessa fase; a brasileira não (bula americana).
+
+### Como tomar
+
+- 1×/dia por via oral, com ou sem alimento; não partir nem mastigar (bula).
+- A bula americana orienta tomar à noite, ao deitar (bula americana).
+- Dose esquecida: tomar ao lembrar, sem dobrar (bula).
 
 ### Pediatria
 
-- Segurança e eficácia não estabelecidas (bula).
+- Sem estudos adequados (bula).
 
 ### Apresentações
 
+- Eranz: comprimidos revestidos de 5 e 10 mg (bula).
 - SUS: comprimidos de 5 e 10 mg (RENAME).
-- Bula americana: 5, 10 e 23 mg; orodispersível de 5 e 10 mg (bula).
-- O de 23 mg não pode ser partido, triturado ou mastigado (bula).
 
 ## Ajustes
 
-### Peso extremo
+### Renal
 
-- Abaixo de 55 kg, com 23 mg: mais náusea, vômito, perda de peso e abandono (bula).
+- Sem ajuste (bula).
+
+### Hepático
+
+- Leve a moderado: sem ajuste (bula).
 
 ### Gestação
 
-- Sem dados em humanos; em ratas, mais natimortos no fim da gestação (bula).
+- Categoria C: só se o benefício justificar (bula).
 
 ### Lactação
 
-- Sem dados sobre a passagem para o leite; pesar benefício e risco (bula).
+- Não se sabe se passa para o leite; decidir caso a caso (bula).
 
 ## Segurança
 
 ### Contraindicações
 
-- Hipersensibilidade à donepezila ou a derivados da piperidina (bula).
+- Hipersensibilidade à donepezila, a derivados da piperidina ou a um excipiente (bula).
 
 ### Alertas graves
 
-- **Bradicardia e bloqueio cardíaco**, com relato de síncope (bula).
+- **Bradicardia e bloqueio cardíaco**, sobretudo com doença de condução (bula).
 - Relaxamento exagerado com succinilcolina na anestesia (bula).
-- Úlcera e sangramento digestivo: vigiar, sobretudo quem tem risco (bula).
-- Obstrução urinária e convulsão (bula).
-- Cautela em asma e DPOC (bula).
+- **Síndrome neuroléptica maligna**, com ou sem antipsicótico: suspender (bula).
+- **Rabdomiólise**, sobretudo no início e no aumento de dose: dor ou fraqueza muscular e urina escura pedem CPK (bula).
+- Sangramento digestivo: vigiar quem tem úlcera ou usa AINE (bula).
+- Convulsão; cautela em asma e DPOC (bula).
 
 ### Efeitos adversos
 
-- Náusea, diarreia, insônia, vômito, cãibra, fadiga e anorexia (bula).
-- Mais vômito e diarreia quanto maior a dose; observar no início e a cada aumento (bula).
-- Perda de peso com 23 mg (bula).
+- Náusea, diarreia, vômito, insônia, cãibra, fadiga e tontura (bula).
+- Mais náusea e vômito com 10 mg; observar no início e no aumento (bula).
 
 ### Interações
 
-- Anticolinérgicos: interferência mútua (bula).
-- Succinilcolina, outros bloqueadores semelhantes e colinérgicos (betanecol): efeito somado (bula).
+- Não associar a outro inibidor da colinesterase (bula).
+- Cetoconazol, itraconazol, eritromicina, quinidina e fluoxetina podem subir o nível (bula).
+- Rifampicina, fenitoína, carbamazepina e álcool podem reduzir (bula).
+- Anticolinérgicos: interferência; colinérgicos, betabloqueadores e bloqueadores neuromusculares: efeito somado (bula).
 
 ### Superdose e reversão
 
 - **Crise colinérgica:** vômito intenso, salivação, sudorese, bradicardia, hipotensão, depressão respiratória, fraqueza e convulsão (bula).
-- **Atropina 1–2 mg EV**, repetindo conforme a resposta; suporte (bula).
+- Atropina e suporte (bula); 1–2 mg EV, repetindo conforme a resposta (bula americana).
 
 ## Sobre
 
 ### Mecanismo
 
-- Inibe de forma reversível a acetilcolinesterase e aumenta a acetilcolina (bula).
+- Inibe de forma reversível a acetilcolinesterase e aumenta a acetilcolina no cérebro (bula).
 
 ### Farmacocinética
 
-- Pico em 3 h (10 mg); meia-vida ~70 h; equilíbrio em 15 dias (bula).
-- Metabolismo por CYP2D6, CYP3A4 e glicuronidação; 96% ligada a proteínas (bula).
+- Pico em 3–4 h; meia-vida ~70 h; equilíbrio em 2–3 semanas (bula).
+- Metabolismo por CYP3A4 e, menos, CYP2D6; 95% ligada a proteínas (bula).
 
 ### Nomes comerciais
 
-- Aricept é o nome da bula americana; os nomes no Brasil não foram conferidos.
+- Eranz (Pfizer).
 
-**Fontes:** fda-donepezila, rename-2024, anvisa-rdc-985-2025
+**Fontes:** bula-eranz, fda-donepezila, rename-2024, anvisa-rdc-985-2025

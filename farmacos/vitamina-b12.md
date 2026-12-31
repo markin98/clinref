@@ -2,9 +2,9 @@
 farmaco: Vitamina B12 (cianocobalamina)
 classe_app: ED
 subclasse: Vitamina (cobalamina)
-marcas: 
+marcas: Dodibe (mecobalamina SL)
 uso: Deficiência de vitamina B12, anemia perniciosa e profilaxia após gastrectomia ou na má absorção.
-alertas: **Ácido fólico sozinho corrige a anemia e deixa a lesão neurológica avançar**, que pode ficar irreversível: tratar a B12 (bula). **Anemia megaloblástica grave: hipocalemia e morte súbita** no tratamento intenso; vigiar o potássio (bula).
+alertas: **Ácido fólico sozinho corrige a anemia e deixa a lesão neurológica avançar**, que pode ficar irreversível: tratar a B12 (bula estrangeira). **Anemia megaloblástica grave: hipocalemia e morte súbita** no tratamento intenso; vigiar o potássio (bula estrangeira).
 status: rascunho
 atualizado: 2026-12-30
 ---
@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 > [!dose] 1.000 mcg IM/dia 1 sem → semanal 4–8 sem → mensal (bula AEMPS)
 
 - Via IM; SC profunda no gastrectomizado (bula AEMPS).
-- Anemia perniciosa: tratamento para o resto da vida (bula).
+- Anemia perniciosa: tratamento para o resto da vida (bula estrangeira).
 - Esquema alternativo da bula dos EUA: 100 mcg IM ou SC/dia por 6–7 dias, em dias alternados por 7 doses, a cada 3–4 dias por 2–3 semanas e depois 100 mcg/mês (bula FDA).
 - NICE: IM por toda a vida quando a causa não se reverte, como anemia perniciosa, gastrectomia total ou ressecção completa do íleo terminal (NICE).
 - Conduta: [Vitaminas e suplementação](#tema-vitaminas-suplementacao).
@@ -28,14 +28,21 @@ atualizado: 2026-12-30
 - Na má absorção, o oral é opção em casos escolhidos; na dúvida, IM (NICE).
 - Gestação e lactação: considerar pelo menos 1 mg/dia (NICE).
 
+### Sublingual — mecobalamina
+
+> [!dose] 1.000 mcg SL 1×/dia (bula)
+
+- Indicação da bula brasileira: deficiência em quem usa metformina (até 3 meses) e hiper-homocisteinemia (até 1 mês). Não serve de base para anemia perniciosa (bula).
+
 ### Profilaxia após gastrectomia ou na má absorção
 
 > [!dose] 1.000 mcg IM 1×/mês (bula AEMPS)
 
 ### Apresentações e preparo
 
+- Comprimido sublingual de mecobalamina 1.000 mcg (Dodibe) (bula).
 - Ampola de 1.000 mcg para injeção IM (bula AEMPS). Nos EUA, 1.000 mcg/mL (bula FDA).
-- **Evitar EV:** risco de anafilaxia e perda urinária de quase toda a dose (bula).
+- **Evitar EV:** risco de anafilaxia e perda urinária de quase toda a dose (bula estrangeira).
 
 ## Ajustes
 
@@ -55,19 +62,19 @@ atualizado: 2026-12-30
 
 ### Contraindicações
 
-- Alergia à cobalamina ou ao cobalto (bula).
+- Alergia à cobalamina ou ao cobalto (bula estrangeira).
 
 ### Alertas graves
 
-- **Anafilaxia e morte** após uso parenteral; se suspeita de alergia, dose-teste intradérmica (bula).
-- **Hipocalemia na resposta hematológica:** dosar K nas primeiras 48 h na anemia perniciosa e repor (bula).
-- **Doença de Leber:** atrofia óptica rápida (bula).
+- **Anafilaxia e morte** após uso parenteral; se suspeita de alergia, dose-teste intradérmica (bula estrangeira).
+- **Hipocalemia na resposta hematológica:** dosar K nas primeiras 48 h na anemia perniciosa e repor (bula estrangeira).
+- **Doença de Leber:** atrofia óptica rápida (bula estrangeira).
 - Apresentação com álcool benzílico: "gasping" fatal no prematuro (bula FDA).
 
 ### Efeitos adversos
 
-- Prurido, exantema, urticária, diarreia leve, dor no local (bula).
-- No início: edema pulmonar, insuficiência cardíaca, trombose vascular periférica; policitemia vera descrita (bula).
+- Prurido, exantema, urticária, diarreia leve, dor no local (bula estrangeira).
+- No início: edema pulmonar, insuficiência cardíaca, trombose vascular periférica; policitemia vera descrita (bula estrangeira).
 
 ### Interações
 
@@ -76,8 +83,8 @@ atualizado: 2026-12-30
 
 ### Monitorização
 
-- Antes: hemograma, reticulócitos, B12, folato e ferro (bula).
-- Reticulócitos e hematócrito do 5º ao 7º dia; sem resposta, rever o diagnóstico (bula).
+- Antes: hemograma, reticulócitos, B12, folato e ferro (bula estrangeira).
+- Reticulócitos e hematócrito do 5º ao 7º dia; sem resposta, rever o diagnóstico (bula estrangeira).
 
 ## Sobre
 
@@ -89,4 +96,4 @@ atualizado: 2026-12-30
 
 - IM: pico em 1 h; estoque principal no fígado; excreção biliar com ciclo êntero-hepático e urinária (bula AEMPS).
 
-**Fontes:** cima-cianocobalamina, fda-cianocobalamina, nice-b12
+**Fontes:** cima-cianocobalamina, fda-cianocobalamina, nice-b12, bula-dodibe

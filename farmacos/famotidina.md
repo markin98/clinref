@@ -2,9 +2,9 @@
 farmaco: Famotidina
 classe_app: GI
 subclasse: Antagonista H2
-marcas: 
+marcas: Famox
 uso: Úlcera duodenal e gástrica, refluxo, esofagite erosiva e estados hipersecretores (Zollinger-Ellison).
-alertas: **No idoso e na insuficiência renal, o acúmulo causa confusão, delirium, alucinação e convulsão:** reduzir a dose (bula).
+alertas: **Na insuficiência renal o acúmulo prolonga o QT (risco de torsades) e causa confusão e convulsão:** reduzir a dose (bula).
 status: rascunho
 atualizado: 2026-12-30
 ---
@@ -13,31 +13,36 @@ atualizado: 2026-12-30
 
 ### Úlcera duodenal ativa
 
-> [!dose] 40 mg à noite ou 20 mg 12/12 h, até 8 semanas (bula)
+> [!dose] 40 mg ao deitar, 4–8 semanas (bula)
 
 - A maioria cicatriza em 4 semanas (bula).
+- Alternativa: 20 mg 12/12 h (bula americana).
 
 ### Úlcera gástrica benigna
 
-> [!dose] 40 mg à noite, até 8 semanas (bula)
+> [!dose] 40 mg ao deitar, 4–8 semanas (bula)
 
-- Excluir câncer gástrico: melhora do sintoma não o afasta (bula).
+- Excluir câncer gástrico antes: melhora do sintoma não o afasta (bula).
 
-### Refluxo sem esofagite
+### Prevenção de recidiva da úlcera duodenal
 
-> [!dose] 20 mg 12/12 h, até 6 semanas (bula)
-
-### Esofagite erosiva
-
-> [!dose] 20 ou 40 mg 12/12 h, até 12 semanas (bula)
-
-### Prevenção de recidiva de úlcera
-
-> [!dose] 20 mg à noite (bula)
+> [!dose] 20 mg ao deitar (bula)
 
 ### Zollinger-Ellison
 
-> [!dose] Início 20 mg 6/6 h · máx. 160 mg 6/6 h (bula)
+> [!dose] Início 20 mg 6/6 h; ajustar pela resposta (bula)
+
+- Doses de até 800 mg/dia por 1 ano sem efeito adverso importante (bula).
+
+### Refluxo sem esofagite
+
+> [!dose] 20 mg 12/12 h, até 6 semanas (bula americana)
+
+- A bula brasileira cita a esofagite de refluxo como indicação, mas não traz a posologia (bula).
+
+### Esofagite erosiva
+
+> [!dose] 20 ou 40 mg 12/12 h, até 12 semanas (bula americana)
 
 ### Uso EV
 
@@ -45,72 +50,81 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-- Comprimidos de 20 e 40 mg só a partir de 40 kg; abaixo disso, outra formulação (bula).
+- Segurança e eficácia não estabelecidas em crianças; o Famox é de uso adulto (bula).
 
 ### Apresentações
 
-- Comprimidos de 20 e 40 mg (bula).
+- Famox: comprimidos de 20 e 40 mg; não partir nem mastigar (bula).
 - Não está na RENAME (RENAME).
 
 ## Ajustes
 
 ### Renal
 
-Máximos com comprimido (bula):
+- ClCr < 30: reduzir para 20 mg ao deitar (bula).
+- ClCr 30–60: ajustar também; máximo de 20 mg/dia ou 40 mg em dias alternados na úlcera (bula americana).
+- ClCr < 30, na úlcera ou no refluxo: 20 mg em dias alternados (bula americana).
+- Não sai na hemodiálise (bula).
 
-| Indicação | ClCr 30–60 | ClCr < 30 |
-|---|---|---|
-| Úlcera ativa | 20 mg/dia ou 40 mg em dias alternados | 20 mg em dias alternados |
-| Refluxo sem esofagite | 20 mg/dia | 20 mg em dias alternados |
-| Esofagite (esquema de 20 mg 12/12 h) | 20 mg/dia ou 40 mg em dias alternados | 20 mg em dias alternados |
-| Esofagite (esquema de 40 mg 12/12 h) | 40 mg/dia | 20 mg/dia |
+### Hepático
 
-- Zollinger-Ellison com ClCr < 30: evitar (bula).
+- Cautela (bula).
 
 ### Idoso
 
-- Sem ajuste só pela idade; conferir a função renal (bula espanhola).
+- Sem ajuste só pela idade (bula).
 
 ### Gestação
 
-- Dados insuficientes para estimar risco; usar só se claramente necessário (bula).
+- Categoria B: só com orientação médica (bula).
 
 ### Lactação
 
-- Passa para o leite: interromper um dos dois (bula espanhola).
+- Avaliar caso a caso (bula); passa para o leite (bula espanhola).
 
 ## Segurança
 
 ### Contraindicações
 
-- Hipersensibilidade à famotidina ou a outro antagonista H2 (bula).
+- Hipersensibilidade a um componente (bula).
+- Hipersensibilidade a outro antagonista H2 (bula espanhola).
 
 ### Alertas graves
 
-- Efeitos no sistema nervoso central no idoso e na insuficiência renal (bula).
-- Resposta dos sintomas não exclui neoplasia gástrica; investigar se responder mal ou recair cedo (bula).
+- **QT longo e torsades**, sobretudo na insuficiência renal (bula).
+- Efeitos no sistema nervoso central no idoso e na insuficiência renal (bula americana).
+- Stevens-Johnson (bula).
+- Famox 20 mg tem tartrazina: cautela em asmático e alérgico a AAS (bula).
 
 ### Efeitos adversos
 
-- Cefaleia, tontura, diarreia e constipação (bula espanhola).
+- Cefaleia, diarreia, constipação e tontura (bula).
+- Bradicardia, citopenias, hiperprolactinemia, icterícia colestática e pneumonia intersticial (bula).
 
 ### Interações
 
-- Reduz a absorção do que depende de acidez: não associar a dasatinibe, delavirdina, cefditoreno e fosamprenavir; cuidado com atazanavir, rilpivirina, cetoconazol, itraconazol e inibidores de tirosina quinase (bula).
-- Tizanidina: o nível sobe (hipotensão, bradicardia, sonolência); evitar (bula).
+- Reduz a absorção de cefpodoxima, domperidona, itraconazol, cetoconazol e melfalano (bula).
+- Probenecida aumenta o nível de famotidina; pentoxifilina pode subir (bula).
+- Sem interação relevante pelo citocromo P450 (varfarina, teofilina, diazepam) (bula).
+- Dasatinibe, delavirdina, cefditoreno e fosamprenavir: não associar (bula americana).
+- Tizanidina: o nível sobe (hipotensão, sonolência); evitar (bula americana).
 
 ### Superdose e reversão
 
-- Sem experiência relevante: suporte e monitorização (bula espanhola).
+- Sem experiência: remover o que não foi absorvido, monitorar e dar suporte (bula).
 
 ## Sobre
 
 ### Mecanismo
 
-- Bloqueia de forma competitiva o receptor H2 e reduz a secreção ácida (bula espanhola).
+- Antagonista H2: reduz ácido, pepsina e volume da secreção gástrica (bula).
 
 ### Farmacocinética
 
-- Efeito em até 1 h, máximo em 1–3 h (bula espanhola).
+- Efeito em 1 h, pico em 1–4 h, dura 10–12 h; meia-vida de 2,5–4 h; biodisponibilidade 40–50% (bula).
 
-**Fontes:** fda-famotidina, cima-famotidina, rename-2024
+### Nomes comerciais
+
+- Famox (Aché).
+
+**Fontes:** bula-famox, fda-famotidina, cima-famotidina, rename-2024

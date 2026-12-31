@@ -2,9 +2,9 @@
 farmaco: Mesalazina (mesalamina)
 classe_app: GI
 subclasse: Aminossalicilato (5-ASA)
-marcas: Pentasa, Asacol, Salofalk, Claversal, Lialda
+marcas: Mesacol
 sus: RENAME
-uso: Retocolite ulcerativa leve a moderada, na crise e na manutenção.
+uso: Retocolite ulcerativa, na crise e na manutenção; manutenção na doença de Crohn e doença diverticular sintomática.
 alertas: **Lesão renal (nefrite intersticial), miocardite, pericardite e reações cutâneas graves:** suspender se piorar o rim ou houver sinal de hipersensibilidade (bula). **Hipersensibilidade a salicilato (AAS) contraindica** (bula).
 status: rascunho
 atualizado: 2026-12-30
@@ -14,102 +14,129 @@ atualizado: 2026-12-30
 
 A dose muda conforme a formulação: conferir a do produto em mãos.
 
-### Crise leve a moderada — via oral
+### Retocolite — indução, comprimido de 800 mg
 
-> [!dose] 1,5–4 g/dia, em 1 ou mais tomadas (bula)
+> [!dose] 2,4–4,8 g/dia em doses divididas (bula)
 
-- Comprimido gastrorresistente de 500 mg: reservar 4 g para quem não responde a menos; reavaliar em 8 semanas (bula).
-- Granulado de liberação prolongada: 1,5–3 g 1×/dia, ou em 3 tomadas; costuma durar 8 semanas (bula).
-- Cápsula de liberação prolongada: 1 g 4×/dia (bula americana).
-- Comprimido de 1,2 g: 2,4–4,8 g 1×/dia, com alimento (bula americana).
+- Comprimido pode sair nas fezes; se persistir, reavaliar (bula).
 
-### Manutenção — via oral
+### Retocolite — manutenção, comprimido de 800 mg
 
-> [!dose] 1,5–3 g/dia (bula)
+> [!dose] 1,2–2,4 g/dia; pode subir a 4,8 g (bula)
 
-- 3 g para quem não mantém com menos ou precisou de dose maior na crise (bula).
-- Comprimido de 1,2 g: 2,4 g 1×/dia (bula americana).
+### Retocolite — comprimido MMX de 1,2 g
 
-### Proctite ulcerativa — supositório
+> [!dose] 2,4–4,8 g 1×/dia, 8 semanas (bula)
 
-> [!dose] 1.000 mg ao deitar, 3–6 semanas (bula)
+- Com 4,8 g: reavaliar em 8 semanas; sem sintomas, 2,4 g/dia de manutenção (bula).
+- Só a partir de 18 anos (bula).
 
-- Reter por 1–3 h ou mais; não cortar (bula).
+### Doença de Crohn — manutenção
+
+> [!dose] 2,4 g/dia (bula)
+
+### Doença diverticular sintomática
+
+> [!dose] 800 mg 2×/dia, 7 dias seguidos por mês (bula)
+
+### Supositório de 500 mg
+
+> [!dose] 1–2 supositórios, até 3×/dia, após evacuar (bula)
+
+- Colite grave com acometimento do reto ou resposta lenta ao oral: 1–2 de manhã e à noite, junto com o oral (bula).
+- A bula americana usa 1.000 mg ao deitar por 3–6 semanas na proctite (bula americana).
+
+### Supositório de 250 mg
+
+> [!dose] Fase aguda: 2–4 supositórios/dia (bula)
+
+- Manutenção: 1 ao dia, em dias alternados ou mais espaçado (bula).
 
 ### Como tomar
 
-- Não partir, mastigar ou triturar comprimido e grânulo; manter boa ingestão de líquido (bula).
+- Não partir, abrir ou mastigar comprimido; supositório inteiro (bula).
 
 ### Pediatria
 
-- Depende da formulação, e algumas não têm eficácia estabelecida em menores de 18 anos (bula).
-- Granulado, a partir de 6 anos, na crise: começar com 30–50 mg/kg/dia; máx. 75 mg/kg/dia, sem passar da dose adulta (bula espanhola).
+- Contraindicada abaixo de 2 anos (800 mg e supositório de 500 mg) e de 18 anos (MMX) (bula).
+- Segurança em crianças não estabelecida (bula).
 
 ### Apresentações
 
+- Mesacol: comprimido de 800 mg, MMX 1,2 g e supositórios de 250 e 500 mg (bula).
 - SUS: comprimidos de 400, 500 e 800 mg; granulado de 2 g; supositórios de 250, 500 e 1.000 mg; enema (RENAME).
 
 ## Ajustes
 
 ### Renal
 
-- Avaliar a função renal antes e durante; suspender se piorar (bula).
-- Bula espanhola: não usar na insuficiência renal; contraindicada na grave (bula espanhola).
+- **TFG < 30 ou insuficiência renal grave: contraindicada** (bula).
+- Função renal prejudicada: não recomendada no comprimido de 800 mg (bula).
 
 ### Hepático
 
-- Há relato de falência hepática em quem já tinha doença do fígado: pesar risco e benefício (bula).
-- Insuficiência grave: contraindicada (bula espanhola).
+- Insuficiência grave: contraindicada (bula).
+- Doença hepática: há relato de falência; pesar risco e benefício (bula).
 
 ### Idoso
 
-- Mais discrasia sanguínea: acompanhar hemograma e plaquetas (bula).
+- Mais risco de discrasia sanguínea; usar com cuidado e só com rim normal (bula).
 
 ### Gestação
 
-- Sem associação clara com malformação; a doença em atividade piora o desfecho da gestação (bula).
+- Categoria B: só se o benefício superar o risco (bula).
+- A bula do supositório de 250 mg contraindica nas últimas semanas (bula).
 
 ### Lactação
 
-- Passa em pequena quantidade; observar diarreia no bebê (bula).
+- Passa em baixa concentração: cautela (bula); a bula do supositório de 250 mg contraindica (bula).
+- Observar diarreia no bebê (bula americana).
 
 ## Segurança
 
 ### Contraindicações
 
-- Hipersensibilidade a salicilato ou aminossalicilato (bula).
-- Insuficiência renal ou hepática grave; diátese hemorrágica (bula espanhola).
+- Hipersensibilidade a salicilato, mesalazina ou um componente (bula).
+- Insuficiência renal ou hepática grave (bula).
+- Úlcera gástrica ou duodenal ativa e tendência a sangramento (bula).
 
 ### Alertas graves
 
-- **Lesão renal**, inclusive insuficiência; e nefrolitíase com cálculo que não aparece em raio X nem TC (bula).
-- **Intolerância aguda:** cólica, dor, diarreia com sangue e febre, que imita crise da doença; suspender (bula).
-- Miocardite, pericardite, pneumonite, hepatite e discrasia sanguínea (bula).
-- Stevens-Johnson, NET e DRESS: suspender no primeiro sinal (bula).
-- Evitar na estenose de piloro ou outra obstrução digestiva alta (bula).
+- **Lesão renal** (nefrite intersticial, síndrome nefrótica, insuficiência) (bula).
+- **Discrasia sanguínea:** sangramento, púrpura, febre ou dor de garganta pedem hemograma e suspensão (bula).
+- Miocardite e pericardite (bula).
+- **Stevens-Johnson, NET e DRESS:** suspender no primeiro sinal (bula).
+- **Intolerância aguda** (cólica, dor, febre, cefaleia, rash): suspender (bula).
+- Alergia à sulfassalazina e asma: cautela (bula).
 
 ### Efeitos adversos
 
-- Cefaleia, flatulência, dor abdominal, diarreia e alteração de função hepática (bula).
-- Fotossensibilidade em quem já tem doença de pele (bula).
+- Cefaleia (muito comum), náusea, dispepsia, dor abdominal, diarreia, rash e artralgia (bula).
+- Nefrolitíase, pancreatite e hepatite (bula).
 
 ### Interações
 
-- AINE e outros nefrotóxicos: mais risco renal (bula).
-- Azatioprina ou mercaptopurina: mais risco de discrasia; hemograma e plaquetas (bula).
+- Varfarina e outros cumarínicos: cautela, mais sangramento (bula).
+- Sulfonilureia: hipoglicemia mais intensa (bula).
+- Metotrexato: mais toxicidade (bula).
+- Azatioprina ou mercaptopurina: mais imunossupressão; acompanhar leucócitos (bula).
+- AINE e nefrotóxicos: mais risco renal (bula).
+- Pode reduzir o efeito de furosemida, espironolactona, probenecida e rifampicina (bula).
+- Lactulose e outros que baixam o pH do cólon podem reduzir a liberação (bula).
 
 ### Monitorização
 
-- Creatinina, urina, hemograma e função hepática antes; repetir com 2 semanas, depois a cada 4 semanas (2–3 vezes) e, se normal, a cada 3 meses (bula espanhola).
+- Hemograma antes, 14 dias depois do início, mais 2–3 vezes a cada 4 semanas e, se normal, trimestral (bula).
+- Função renal no mesmo ritmo; com supositório, depois a cada 6 meses e anual após 5 anos (bula).
 
 ### Superdose e reversão
 
-- Como salicilato: náusea, vômito, zumbido, taquipneia, confusão, convulsão; sem antídoto, suporte, descontaminação e correção de eletrólitos (bula).
+- Como salicilato: distúrbio ácido-base, hiperventilação, vômito, hipoglicemia, sintomas neurológicos; tratar sintomas, hidratar e dar glicose (bula).
 
 ## Sobre
 
 ### Nomes comerciais
 
-- Pentasa, Asacol, Salofalk e Claversal (bulas espanholas), Lialda (bula americana); os nomes no Brasil não foram conferidos.
+- Mesacol (Takeda). Outras marcas não foram conferidas em bula brasileira.
 
-**Fontes:** fda-mesalazina, fda-mesalazina-capsula, fda-mesalazina-supositorio, cima-mesalazina, cima-mesalazina-granulado, rename-2024
+**Fontes:** bula-mesacol, bula-mesacol-mmx, bula-mesacol-supositorio, fda-mesalazina, fda-mesalazina-supositorio, rename-2024

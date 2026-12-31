@@ -2,9 +2,9 @@
 farmaco: Sumatriptano
 classe_app: NE
 subclasse: Triptano (agonista 5-HT1B/1D)
-marcas: Imitrex, Imigran
-uso: Crise de enxaqueca e, na via SC, cefaleia em salvas. Não é profilaxia.
-alertas: **Contraindicado em doença coronariana, AVC ou AIT, doença arterial periférica e HAS não controlada:** infarto, arritmia fatal e AVC (bula). **Não usar com IMAO-A (ou até 2 semanas depois) nem até 24 h de ergotamina ou outro triptano** (bula).
+marcas: Sumax
+uso: Crise de enxaqueca, com ou sem aura. Não é profilaxia.
+alertas: **Contraindicado em doença coronariana, AVC ou AIT, doença arterial periférica e HAS não controlada:** infarto, arritmia fatal e AVC (bula). **Não usar com IMAO (nem até 2 semanas depois), ergotamina ou outro triptano** (bula).
 status: rascunho
 atualizado: 2026-12-30
 ---
@@ -13,87 +13,99 @@ atualizado: 2026-12-30
 
 ### Enxaqueca — via oral
 
-> [!dose] 25, 50 ou 100 mg · máx. 200 mg/24 h (bula)
+> [!dose] 50 mg (alguns: 100 mg) · máx. 200 mg/24 h (bula)
 
-- Segunda dose só se houve alguma resposta à primeira, com pelo menos 2 h de intervalo (bula).
-- 100 mg pode não render mais que 50 mg e tem mais efeito adverso (bula).
-- Depois de uma injeção SC, se a dor voltar: até 100 mg/dia VO, com 2 h de intervalo (bula).
+- Sem resposta à primeira dose: **não repetir** na mesma crise (bula).
+- Respondeu e voltou: segunda dose com pelo menos 2 h de intervalo (bula).
+- Comprimido de 25 mg: 1 comprimido; a bula desse admite outro também na resposta parcial (bula).
+- Tomar o quanto antes na crise; engolir inteiro (bula).
 - Conduta: [cefaleia](#tema-cefaleia).
 
 ### Enxaqueca — subcutâneo
 
-> [!dose] 6 mg SC (4 mg se intolerância) · máx. 12 mg/24 h (bula)
+> [!dose] 6 mg SC · máx. 12 mg/24 h (bula)
 
-- Segunda dose com pelo menos 1 h de intervalo e só se houve alguma resposta (bula).
-- Só subcutâneo: **não fazer IM nem EV** (bula).
+- Segunda dose só depois de 1 h (bula); e só se houve alguma resposta (bula americana).
+- Só subcutâneo, na face externa do braço, coxa ou abdome: **não fazer IM nem EV** (bula).
 
 ### Cefaleia em salvas
 
-> [!dose] 6 mg SC · máx. 12 mg/24 h, intervalo ≥ 1 h (bula)
+> [!dose] 6 mg SC · máx. 12 mg/24 h, intervalo ≥ 1 h (bula americana)
 
-- Doses menores não têm eficácia estabelecida (bula).
+- Indicação da bula americana; a brasileira do Sumax injetável só traz enxaqueca (bula).
 
 ### Antes da primeira dose
 
 - Cefaleia sem diagnóstico ou atípica: excluir causa neurológica grave antes (bula).
-- Vários fatores de risco cardiovascular: avaliar o coração antes; considerar a primeira injeção sob supervisão, com ECG (bula).
+- Mulher na pós-menopausa, homem acima de 40 anos ou com fator de risco coronariano: avaliar o coração antes (bula).
 
 ### Pediatria
 
-- Não recomendado abaixo de 18 anos; nos ensaios de 12 a 17 anos não superou o placebo (bula).
+- Abaixo de 18 anos: não recomendado (comprimido) e contraindicado (injeção) (bula).
 
 ### Apresentações
 
-- Comprimidos de 25, 50 e 100 mg (bula).
-- Injeção SC de 4 e 6 mg em 0,5 mL, para autoinjetor (bula).
+- Sumax: comprimidos de 25, 50 e 100 mg; seringa preenchida de 6 mg em 0,5 mL (bula).
 
 ## Ajustes
 
+### Renal
+
+- Cautela na insuficiência renal (bula).
+
 ### Hepático
 
-- Leve a moderado: dose oral única de no máximo 50 mg (bula).
+- Leve a moderado: cautela (bula); dose oral única de no máximo 50 mg (bula americana).
 - Grave: contraindicado (bula).
 
 ### Idoso
 
-- Acima de 65 anos, não recomendado (bula espanhola).
+- Acima de 65 anos: **contraindicado** (injeção) e não recomendado (comprimido) (bula).
 
 ### Gestação
 
-- Registro de gestantes e estudos epidemiológicos sem aumento de malformação; houve dano fetal em animais (bula).
+- Categoria C: só com orientação médica; os registros não mostraram aumento de malformação (bula).
 
 ### Lactação
 
-- Passa para o leite; evitar amamentar por 12 h depois da injeção reduz a exposição (bula).
+- A bula brasileira contraindica; passa para o leite (bula).
+- A exposição do bebê cai se não amamentar por 12 h depois da dose (bula).
 
 ## Segurança
 
 ### Contraindicações
 
-- Coronariopatia isquêmica (angina, infarto, isquemia silenciosa) ou vasoespasmo coronariano (bula).
-- Wolff-Parkinson-White ou arritmia por via acessória (bula).
+- Infarto, doença isquêmica do coração, angina ou vasoespasmo coronariano (bula).
 - AVC, AIT, enxaqueca hemiplégica ou basilar (bula).
-- Doença arterial periférica, isquemia intestinal, HAS não controlada (bula).
-- Ergotamina, derivado do ergot ou outro triptano nas últimas 24 h; IMAO-A em uso ou nas últimas 2 semanas (bula).
+- Doença vascular periférica, isquemia intestinal, HAS descompensada (bula).
+- IMAO em uso ou nas últimas 2 semanas; ergotamina e derivados; outro triptano (bula).
 - Insuficiência hepática grave; hipersensibilidade ao sumatriptano (bula).
+- Wolff-Parkinson-White ou arritmia por via acessória (bula americana).
 
 ### Alertas graves
 
-- **Isquemia miocárdica, infarto, arritmia ventricular** e hemorragia cerebral ou AVC (bula).
-- Vasoespasmo periférico, intestinal ou esplênico: dor abdominal e diarreia com sangue (bula).
-- **Síndrome serotoninérgica** com ISRS, IRSN, tricíclico ou IMAO (bula).
-- Crise hipertensiva, mesmo sem HAS prévia (bula).
-- Cefaleia por uso excessivo: triptano 10 dias ou mais por mês (bula).
-- Convulsão: cautela em epilepsia (bula).
+- **Isquemia miocárdica, arritmia e AVC** (bula americana).
+- **Síndrome serotoninérgica** com ISRS ou IRSN: observar se associar (bula).
+- Dor e aperto no peito e na garganta: avaliar se houver risco cardíaco (bula).
+- Cefaleia por uso excessivo: limitar a 9 dias por mês (bula).
+- Hepatotoxicidade: acompanhar a função hepática no uso contínuo (bula).
+- Epilepsia: cautela; alergia a sulfonamida: cautela (bula).
 
 ### Efeitos adversos
 
-- Parestesia, calor ou queimação, tontura, rubor, peso ou aperto no peito, pescoço e mandíbula (bula).
-- Reação no local da injeção (bula).
+- Tontura, sonolência, parestesia, rubor, náusea, vômito e aumento transitório da pressão (bula).
+- Sensação de pressão, aperto, calor ou frio em qualquer parte do corpo (bula).
+- Dor no local da injeção, muito comum (bula).
+
+### Interações
+
+- Ergotamina: esperar 24 h antes do sumatriptano, e 6 h depois dele antes da ergotamina (bula).
+- Outro triptano: intervalo de 24 h (bula).
+- ISRS e IRSN: risco de síndrome serotoninérgica (bula).
 
 ### Superdose e reversão
 
-- Monitorar por pelo menos 10 h depois da superdose da injeção, ou enquanto houver sintomas (bula).
+- Monitorar por pelo menos 10 h depois de superdose da injeção, ou enquanto houver sintomas (bula americana).
 
 ## Sobre
 
@@ -108,6 +120,6 @@ atualizado: 2026-12-30
 
 ### Nomes comerciais
 
-- Imitrex (bula americana) e Imigran (bula espanhola); os nomes no Brasil não foram conferidos.
+- Sumax (Libbs).
 
-**Fontes:** fda-sumatriptano-oral, fda-sumatriptano-sc, cima-sumatriptano
+**Fontes:** bula-sumax, bula-sumax-25, bula-sumax-injetavel, fda-sumatriptano-oral, fda-sumatriptano-sc

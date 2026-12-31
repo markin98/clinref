@@ -2,8 +2,8 @@
 farmaco: Carbamazepina
 classe_app: EH
 subclasse: Estabilizador
-marcas: Tegretol, Tegretol CR
-uso: Epilepsia (focal e tônico-clônica), neuralgia do trigêmeo, mania do bipolar I (2ª linha) e abstinência alcoólica leve a moderada.
+marcas: Tegretol, Tegretol CR, Tegretard
+uso: Epilepsia (focal e tônico-clônica), neuralgia do trigêmeo, mania do bipolar I (2ª linha) e abstinência alcoólica.
 alertas: **Stevens-Johnson e necrólise epidérmica tóxica:** testar HLA-B*1502 antes em ascendência asiática de risco (bula). **Anemia aplásica e agranulocitose:** hemograma basal (bula).
 status: revisado
 atualizado: 2026-12-30
@@ -13,140 +13,154 @@ atualizado: 2026-12-30
 
 ### Epilepsia
 
-> [!dose] > 12 anos: 200 mg 2×/dia · usual 800–1.200 mg/dia (bula)
+> [!dose] 100–200 mg 1–2×/dia · usual até 400 mg 2–3×/dia (bula)
 
-- Subir até 200 mg/dia a cada semana, até a resposta (bula).
-- Máximo habitual: 1.000 mg/dia dos 12 aos 15 anos; 1.200 mg/dia acima de 15; 1.600 mg/dia só em casos raros no adulto (bula).
-- Não controla crise de ausência; na epilepsia mista com ausência atípica pode aumentar as crises generalizadas (bula).
+- Aumentar aos poucos até a resposta; alguns precisam de 1.600 ou mesmo 2.000 mg/dia (bula).
+- Não costuma funcionar em ausência e mioclonia e pode piorar a ausência (bula).
 
 ### Neuralgia do trigêmeo
 
-> [!dose] 100 mg 2×/dia · usual 400–800 mg/dia · máx. 1.200 mg (bula)
+> [!dose] 200–400 mg/dia → 200 mg 3–4×/dia · máx. 1.200 mg (bula)
 
-- Subir até 200 mg/dia, em passos de 100 mg a cada 12 h, só o necessário para tirar a dor (bula).
-- Pelo menos a cada 3 meses, tentar reduzir à menor dose eficaz ou suspender (bula).
+- Subir devagar até tirar a dor; depois reduzir à menor dose eficaz e tentar suspender (bula).
+- Idoso: começar com 100 mg 2×/dia (bula).
+- Vale também para neuralgia glossofaríngea (bula).
 
 ### Mania (bipolar I)
 
-> [!dose] 200 mg 2×/dia · ↑ 200 mg/dia · máx. 1.600 mg/dia (bula)
+> [!dose] Usual 400–600 mg/dia em 2–3 tomadas · máx. 1.600 mg/dia (bula)
 
-- Dose da formulação de liberação prolongada (Equetro, EUA); acima de 1.600 mg/dia não foi estudada (bula).
+- Na mania aguda, subir mais rápido; na manutenção, em passos pequenos (bula).
+- Liberação prolongada: 200 mg 2×/dia, subindo 200 mg/dia (Equetro, bula EUA).
 - Papel no bipolar: [estabilizadores do humor](#tema-estabilizadores-humor).
 
-### Abstinência alcoólica leve a moderada
+### Abstinência alcoólica
 
-> [!dose] 600–800 mg no 1º dia, reduzindo até 200 mg em 5 dias (Mirijello 2015)
+> [!dose] 200 mg 3×/dia · grave: 400 mg 3×/dia nos primeiros dias (bula)
 
-- Alternativa em quadro leve a moderado; no grave, a base é o benzodiazepínico (Mirijello 2015). Ver [abstinência alcoólica](#tema-abstinencia-alcool).
+- Na abstinência grave, iniciar junto com sedativo-hipnótico (bula): ver [abstinência alcoólica](#tema-abstinencia-alcool).
+- Esquema alternativo no quadro leve a moderado: 600–800 mg no 1º dia, reduzindo até 200 mg em 5 dias (Mirijello 2015).
+
+### Neuropatia diabética dolorosa
+
+> [!dose] 200 mg 2–4×/dia (bula)
 
 ### Nível sérico
 
-- Faixa terapêutica usual no adulto e na criança: 4–12 µg/mL (bula).
-- Útil se as crises aumentam, para checar adesão e na suspeita de toxicidade em politerapia (bula).
+- Faixa usual: 4–12 µg/mL (bula).
+- Útil se as crises aumentam, para checar adesão, na gravidez, em criança, na suspeita de toxicidade e em politerapia (bula).
+
+### Dose esquecida
+
+- Tomar quando lembrar; se já for hora da próxima, não dobrar (bula).
 
 ### Suspensão
 
-- Retirar aos poucos: parar de vez pode provocar crise e estado de mal (bula).
-- A indução passa depois da retirada: o nível dos outros fármacos sobe; rever as doses, como a do aripiprazol (bula).
+- **Retirar aos poucos, ao longo de 6 meses** (bula). Parar de vez pode provocar crise.
+- A indução passa depois da retirada: o nível dos outros fármacos sobe; rever as doses (bula).
 
 ### Pediatria
 
-- 6–12 anos: 100 mg 2×/dia, subir até 100 mg/dia por semana; usual 400–800 mg/dia, máximo habitual 1.000 mg/dia (bula).
-- Abaixo de 6 anos: {peso:10-20:mg:0}/dia em 2–3 tomadas, subir a cada semana; em geral abaixo de 35 mg/kg/dia (bula).
-- Suspensão tem propilenoglicol: risco de toxicidade abaixo de 5 anos, sobretudo no recém-nascido (bula).
+- 4 semanas a 4 anos: 20–60 mg/dia, subir 20–60 mg a cada 2 dias (bula).
+- Acima de 4 anos: 100 mg/dia, subir 100 mg por semana (bula).
+- Manutenção: {peso:10-20:mg:0}/dia em tomadas divididas (bula).
+- Máximo: 35 mg/kg/dia até 6 anos; 1.000 mg/dia dos 6 aos 15; 1.200 mg/dia acima de 15 (bula).
 
 ### Apresentações
 
-- RENAME: comprimidos de 200 e 400 mg e suspensão oral de 20 mg/mL (RENAME).
-- Liberação prolongada (bula EUA): não partir nem mastigar o comprimido; mesma dose diária, em 2 tomadas.
-- Suspensão dá pico maior: começar com menos e dividir em mais tomadas; não misturar com outro líquido (bula).
+- Comprimido de 200 mg (bula) e de 400 mg; suspensão oral de 20 mg/mL (RENAME).
+- Comprimido convencional: não partir para tomar só metade da dose (bula).
+- Liberação prolongada (bula EUA): não partir nem mastigar.
+- Suspensão dá pico maior: começar com menos e dividir em mais tomadas (bula EUA).
 
 ## Ajustes
 
 ### Renal
 
-- Cautela em lesão renal; urina e ureia basais e periódicas (bula).
+- Sem dados de farmacocinética; prescrever sob monitorização rigorosa (bula).
 
 ### Hepático
 
-- Suspender se surgir ou piorar disfunção hepática, ou em doença hepática ativa (bula).
+- Sem dados de farmacocinética (bula). Suspender se surgir ou piorar disfunção hepática (bula EUA).
 
 ### Idoso
 
-- Mais hiponatremia (bula).
-- Pode causar confusão ou agitação (bula).
+- Escolher a dose com cautela (bula). Mais hiponatremia, confusão e agitação (bula EUA).
 
 ### Gestação
 
-- **Causa dano fetal:** espinha bífida, anomalias craniofaciais e cardiovasculares e atraso do desenvolvimento (bula).
-- Transtorno mental: não começar em quem planeja engravidar, está grávida ou amamenta; se já usa, discutir a suspensão (NICE).
-- Epilepsia: não parar de vez, pelo risco de estado de mal; preferir monoterapia (bula). Ver [gestação e lactação](#tema-gestacao-lactacao).
+- **Categoria D, causa dano fetal:** espinha bífida, anomalias craniofaciais e cardiovasculares (bula). Risco parece menor abaixo de 400 mg/dia (bula).
+- Contracepção eficaz no tratamento e por 2 semanas depois; o hormonal pode falhar (bula).
+- Se engravidar em uso para epilepsia: não interromper; monoterapia, menor dose e nível sérico (bula).
+- Ácido fólico antes e durante; vitamina K1 para a mãe no fim da gestação e para o recém-nascido (bula).
+- Transtorno mental: não começar em quem planeja engravidar, está grávida ou amamenta; se já usa, discutir a suspensão (NICE). Ver [gestação e lactação](#tema-gestacao-lactacao).
 
 ### Lactação
 
-- Passa para o leite (fármaco ~0,4 e epóxido ~0,5 do nível materno); a bula manda escolher entre amamentar e manter o remédio (bula).
+- Passa para o leite (25–60% da concentração plasmática). A bula permite amamentar, observando sonolência, exantema e hepatite no bebê.
 - No transtorno mental, o NICE desaconselha amamentar em uso (NICE).
 
 ## Segurança
 
 ### Contraindicações
 
-- Depressão de medula óssea prévia (bula).
 - Hipersensibilidade à carbamazepina ou aos tricíclicos (bula).
-- IMAO: não recomendado; suspender pelo menos 14 dias antes (bula).
-- Nefazodona (bula).
+- Bloqueio atrioventricular (bula).
+- Depressão de medula óssea prévia (bula).
+- Porfiria hepática (bula).
+- **IMAO:** suspender pelo menos 2 semanas antes (bula).
+- Nefazodona (bula EUA).
 
 ### Alertas graves
 
-- **Pele:** SJS/NET em 1–6 por 10.000 novos usuários em populações brancas e cerca de 10× mais em alguns países asiáticos; mais de 90% nos primeiros meses (bula).
-- Suspender no primeiro exantema, a menos que claramente não seja do remédio (bula). Ver [farmacodermia grave](#tema-farmacodermia-grave).
-- HLA-B*1502 positivo: não usar, salvo benefício claramente maior; HLA-A*3101 também aumenta reações de hipersensibilidade (bula).
-- **DRESS:** febre, linfonodos ou edema de face podem vir antes do exantema (bula).
-- Cerca de 1/3 de quem teve hipersensibilidade reage também à oxcarbazepina (bula).
-- **Sangue:** acompanhar de perto se leucócitos ou plaquetas caírem; suspender se houver depressão medular importante (bula).
-- **Hiponatremia por SIADH**, dose-dependente, maior no idoso e com diurético (bula).
-- Bloqueio AV, inclusive 2º e 3º graus (bula).
-- Hepatite, às vezes progressiva apesar da retirada (bula).
-- Ideação suicida, como todo anticonvulsivante (bula).
-- Evitar em porfiria hepática (bula).
+- **Pele:** SJS/NET em 1–6 por 10.000 novos usuários em populações brancas, mais em asiáticos; a maioria nos primeiros meses. Suspender de imediato (bula). Ver [farmacodermia grave](#tema-farmacodermia-grave).
+- HLA-B*1502 ou HLA-A*3101 positivo: evitar, salvo benefício claramente maior (bula). A bula cita HLA-A*3101 acima de 15% em alguns grupos do Brasil.
+- **DRESS** e hipersensibilidade de vários órgãos (bula). 25–30% também reagem à oxcarbazepina (bula).
+- **Sangue:** suspender se houver sinal importante de depressão medular (bula).
+- **Hiponatremia** por efeito tipo ADH (bula).
+- Bloqueio AV e arritmia; hepatite e insuficiência hepática (bula).
+- Ideação suicida, como todo anticonvulsivante (bula EUA).
 
 ### Efeitos adversos
 
-- Mais comuns, sobretudo no início: tontura, sonolência, instabilidade, náusea e vômito (bula).
+- Mais comuns, sobretudo no início: tontura, ataxia, sonolência, diplopia, náusea, vômito, reação de pele e leucopenia; GGT sobe (bula).
 
 ### Interações
 
-- **Indutor potente da CYP3A4** (e de 1A2, 2B6 e 2C): derruba o próprio nível e o de muitos fármacos (bula).
-- **Anticoncepcional hormonal pode falhar:** usar outro método ou reforço (bula).
-- Também caem: varfarina, metadona, buprenorfina, lamotrigina, valproato, topiramato, clozapina, olanzapina, risperidona, quetiapina, haloperidol, aripiprazol (dobrar a dose dele), tricíclicos, sertralina, citalopram, bupropiona, benzodiazepínicos e corticoides (bula).
-- Anticoagulantes orais diretos: evitar a associação (bula).
-- **Sobem a carbamazepina:** macrolídeos, azóis, ciprofloxacino, isoniazida, fluoxetina, fluvoxamina, verapamil, diltiazem, omeprazol e toranja (bula).
-- Valproato, quetiapina e loxapina sobem o epóxido, metabólito ativo (bula).
-- **Baixam:** fenitoína, fenobarbital, primidona, rifampicina e teofilina (bula).
-- Lítio: mais neurotoxicidade (bula).
+- **Indutor potente da CYP3A4** e de outras enzimas: derruba o nível de muitos fármacos (bula).
+- **Anticoncepcional hormonal pode falhar:** usar método não hormonal (bula).
+- Também caem: varfarina e anticoagulantes diretos (risco de trombose), metadona, buprenorfina, tramadol, lamotrigina, valproato, topiramato, antipsicóticos (clozapina, olanzapina, risperidona, quetiapina, haloperidol, aripiprazol), tricíclicos, sertralina, citalopram, bupropiona, benzodiazepínicos, corticoides, imunossupressores e levotiroxina (bula).
+- **Sobem a carbamazepina:** macrolídeos, azóis, ciprofloxacino, isoniazida, fluoxetina, fluvoxamina, verapamil, diltiazem, acetazolamida, ibuprofeno, omeprazol e toranja (bula).
+- Valproato, quetiapina, primidona e loxapina sobem o epóxido, metabólito ativo (bula).
+- **Baixam:** fenitoína, fenobarbital, primidona, oxcarbazepina, rifampicina e teofilina (bula).
+- Lítio e neurolépticos: mais neurotoxicidade. Hidroclorotiazida e furosemida: hiponatremia (bula).
 
 ### Monitorização
 
-- Antes: HLA-B*1502 se ascendência de risco, hemograma com plaquetas, função hepática, ureia e urina (bula).
-- Exame oftalmológico basal e periódico (bula).
-- Depois: função hepática periódica; sódio se houver sintoma ou risco. Ver [monitorização](#tema-monitorizacao-interacoes).
-- Exames de tireoide podem vir baixos e há interferência em alguns testes de gravidez (bula).
+- Antes: hemograma com plaquetas e ferro sérico (bula); HLA se ascendência de risco (bula).
+- Função hepática, urina e ureia basais e periódicas; sódio se risco (bula EUA). Ver [monitorização](#tema-monitorizacao-interacoes).
+- Imunoensaio pode dar falso-positivo para tricíclico (bula).
 
 ### Superdose e reversão
 
-- Sinais em 1–3 h: rebaixamento até coma, convulsão (sobretudo em criança), ataxia, nistagmo, depressão respiratória, taquicardia e alteração de condução (bula).
-- **Sem antídoto:** via aérea, carvão ativado, ECG e suporte; diálise só em intoxicação grave com falência renal (bula).
+- Rebaixamento até coma, convulsão, ataxia, nistagmo, depressão respiratória, hipotensão, QRS largo, hiponatremia e rabdomiólise (bula).
+- **Sem antídoto:** UTI, monitor cardíaco, lavagem com carvão ativado; hemoperfusão com carvão ou hemodiálise (bula).
+- Pode piorar de novo no 2º–3º dia por absorção tardia (bula).
 
 ## Sobre
 
 ### Mecanismo
 
-- Desconhecido; reduz respostas polissinápticas e a potenciação pós-tetânica (bula).
+- Desconhecido; reduz respostas polissinápticas (bula EUA).
 
 ### Farmacocinética
 
-- Pico em 1,5 h (suspensão), 4–5 h (comprimido) e 3–12 h (prolongada) (bula).
-- Meia-vida de 25–65 h no início e 12–17 h após a autoindução, que se completa em 3–5 semanas (bula).
-- Metabolizada pela CYP3A4 em epóxido ativo; 76% ligada a proteínas (bula).
+- Pico em 1,5 h (suspensão), 4–5 h (comprimido) e 3–12 h (prolongada) (bula EUA).
+- Meia-vida de 25–65 h no início e 12–17 h após a autoindução, completa em 3–5 semanas (bula EUA).
+- Metabolizada pela CYP3A4 em epóxido ativo; 76% ligada a proteínas (bula EUA).
 
-**Fontes:** fda-carbamazepina, fda-equetro, mirijello-2015, nice-cg192, nice-cg185, rename-2024
+### Nomes comerciais
+
+- Tegretol e Tegretol CR (Novartis); Tegretard (Cristália).
+
+**Fontes:** cristalia-tegretard, fda-carbamazepina, fda-equetro, mirijello-2015, nice-cg192, nice-cg185, rename-2024

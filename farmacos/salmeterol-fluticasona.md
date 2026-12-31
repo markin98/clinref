@@ -24,9 +24,10 @@ Força escrita como **salmeterol/fluticasona em mcg**. Escolher pela dose de flu
 
 ### DPOC
 
-> [!dose] Pó 50/500: 1 inalação 12/12 h (bula)
+> [!dose] Pó 50/250 ou 50/500: 1 inalação 12/12 h (bula)
 
-- Adulto com VEF₁ < 60% e exacerbações repetidas apesar de broncodilatador (bula). Sem LAMA, ver ressalva em [DPOC](#tema-asma-dpoc-crise).
+- Spray: 2 jatos de 25/125 ou 25/250, 12/12 h; são as doses máximas (bula).
+- Na bula europeia: VEF₁ < 60% e exacerbações repetidas apesar de broncodilatador, só 50/500 (CIMA). Sem LAMA, ver ressalva em [DPOC](#tema-asma-dpoc-crise).
 
 ### Crise
 
@@ -60,17 +61,21 @@ Força escrita como **salmeterol/fluticasona em mcg**. Escolher pela dose de flu
 
 ### Hepático
 
-- Sem dados (bula).
+- Sem ajuste (bula).
 
 ### Idoso
 
 - Sem ajuste (bula).
 
+### Gestação
+
+- Categoria C; só se o benefício superar o risco (bula).
+
 ## Segurança
 
 ### Contraindicações
 
-- Hipersensibilidade aos componentes (bula).
+- Hipersensibilidade aos componentes; o pó (Diskus) é contraindicado na alergia grave à proteína do leite (bula).
 
 ### Efeitos adversos
 
@@ -79,7 +84,7 @@ Força escrita como **salmeterol/fluticasona em mcg**. Escolher pela dose de flu
 ### Interações
 
 - **Ritonavir** e outros inibidores fortes do CYP3A4 elevam muito a fluticasona, com supressão adrenal (bula).
-- Betabloqueadores, seletivos ou não, antagonizam o salmeterol: evitar (bula).
+- Betabloqueadores, seletivos ou não, antagonizam o salmeterol: evitar (CIMA).
 - Hipocalemia somada a xantinas, corticoides e diuréticos na crise grave (bula).
 
 ### Superdose e reversão
@@ -93,4 +98,4 @@ Força escrita como **salmeterol/fluticasona em mcg**. Escolher pela dose de flu
 
 - Seretide (SBPT).
 
-**Fontes:** cima-seretide-accuhaler, cima-seretide-spray, sbpt-asma-2020
+**Fontes:** bula-seretide-diskus, bula-seretide-spray, cima-seretide-accuhaler, cima-seretide-spray, sbpt-asma-2020

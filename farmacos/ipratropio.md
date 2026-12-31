@@ -5,7 +5,7 @@ subclasse: Anticolinérgico de curta ação (SAMA)
 marcas: Atrovent, Alvent, Iprabon
 sus: RENAME
 uso: Broncodilatador somado ao beta-2 na crise; manutenção do broncoespasmo na DPOC.
-alertas: **Nos olhos pode precipitar glaucoma agudo de ângulo fechado:** usar boquilha ou máscara bem ajustada, ainda mais junto de beta-2 nebulizado (bula). **Sozinho não serve para resgate rápido** (bula).
+alertas: **Nos olhos pode precipitar glaucoma agudo de ângulo fechado:** usar boquilha ou máscara bem ajustada, ainda mais junto de beta-2 nebulizado (bula). **Sozinho não serve para resgate rápido** (CIMA).
 status: rascunho
 atualizado: 2026-12-30
 ---
@@ -18,13 +18,13 @@ atualizado: 2026-12-30
 
 - Adulto e criança acima de 6 anos; em regra não passar de 12 jatos (240 mcg) por dia (bula).
 - Necessidade crescente de dose pede outro tratamento (bula).
-- Nebulização: 1 flaconete 3–4×/dia, acima de 12 anos (bula).
+- Nebulização, acima de 12 anos: 40 gotas (0,5 mg) 3–4×/dia (bula).
 
 ### Crise
 
 - Dose adulto e quando somar: [crise de asma e DPOC](#tema-asma-dpoc-crise).
 - Repetir até estabilizar; acima de **2 mg/dia** só sob supervisão médica (bula).
-- Criança, nebulização: 10–20 gotas (0,125–0,25 mg) junto do beta-2 (MS 2009).
+- Nebulização, 6–12 anos: 20 gotas (0,25 mg); abaixo de 6: 8–20 gotas (0,1–0,25 mg), junto do beta-2. Abaixo de 12 anos, mais de 1 mg/dia só sob supervisão (bula).
 
 ### Dispositivo e técnica
 
@@ -32,12 +32,13 @@ atualizado: 2026-12-30
 
 ### Pediatria
 
-- Spray: 1–2 jatos a cada 6 h, com espaçador (MS 2009). A bula pede supervisão médica por falta de dados (bula).
+- Manutenção nebulizada: 6–12 anos, 20 gotas; abaixo de 6, 8–20 gotas; 3–4×/dia, sob supervisão (bula).
+- Spray: 1–2 jatos a cada 6 h, com espaçador (MS 2009).
 
 ### Apresentações
 
 - Spray 20 mcg/jato (cerca de 200 jatos) (bula).
-- Solução para nebulização 0,25 mg/mL (MS 2009; RENAME).
+- Solução para nebulização 0,25 mg/mL, frasco de 20 mL: 20 gotas = 1 mL (bula). Diluir em SF até 3–4 mL (bula).
 - No SUS: os dois (RENAME).
 
 ## Ajustes
@@ -79,4 +80,4 @@ atualizado: 2026-12-30
 
 - Atrovent, Alvent, Iprabon (MS 2009).
 
-**Fontes:** cima-ipratropio-neb, cima-ipratropio-mdi, ms-cab25-drc, rename-2024
+**Fontes:** bula-ipratropio-teuto, cima-ipratropio-neb, cima-ipratropio-mdi, ms-cab25-drc, rename-2024

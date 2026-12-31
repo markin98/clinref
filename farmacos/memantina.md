@@ -2,7 +2,7 @@
 farmaco: Memantina
 classe_app: NE
 subclasse: Antagonista do receptor NMDA
-marcas: Ebixa
+marcas: Vie
 sus: RENAME
 receituario: controle especial (C1)
 uso: Doença de Alzheimer moderada a grave.
@@ -28,7 +28,7 @@ atualizado: 2026-12-30
 ### Apresentações
 
 - SUS: comprimido de 10 mg (RENAME).
-- Na Espanha: comprimidos de 10 e 20 mg e solução oral de 5 mg por acionamento (CIMA).
+- Vie: comprimido de 10 mg, com sulco, pode ser partido e não deve ser mastigado (bula).
 
 ## Ajustes
 
@@ -49,7 +49,7 @@ atualizado: 2026-12-30
 
 ### Gestação
 
-- Dados limitados; não usar, salvo se claramente necessário (bula).
+- Categoria B; sem dados clínicos: não usar, salvo se absolutamente necessário (bula).
 
 ### Lactação
 
@@ -93,10 +93,10 @@ atualizado: 2026-12-30
 
 ### Farmacocinética
 
-- Eliminação principalmente renal, sem transformação; meia-vida de 60–80 h (bula americana).
+- Biodisponibilidade ~100%, pico em 3–8 h, meia-vida de 60–100 h (bula).
 
 ### Nomes comerciais
 
-- Ebixa é o nome europeu; os nomes no Brasil não foram conferidos.
+- Vie (Aché).
 
-**Fontes:** cima-memantina, fda-memantina, rename-2024, anvisa-rdc-985-2025
+**Fontes:** bula-vie, cima-memantina, rename-2024, anvisa-rdc-985-2025

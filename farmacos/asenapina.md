@@ -57,6 +57,10 @@ atualizado: 2026-12-30
 
 ## Sobre
 
+### Mecanismo
+
+- Antagonismo D₂ e 5-HT₂A provavelmente participa do efeito; o mecanismo clínico segue incerto (bula).
+
 ## Aprofundar
 
 ### Alvos

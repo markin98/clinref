@@ -29,7 +29,7 @@ atualizado: 2026-12-30
 - Adulto (nebulização, spray com espaçador e escalonamento): [crise de asma e DPOC](#tema-asma-dpoc-crise).
 - Criança, spray com espaçador: 50 mcg/kg (1 jato para cada 2 kg) a cada 20 min na 1ª hora, depois espaçar conforme a resposta (MS 2009).
 - Criança, nebulização: 0,1 mg/kg (1 gota da solução 5 mg/mL para cada 2–4 kg) a cada 20 min na 1ª hora (MS 2009).
-- **Injetável**, só no broncoespasmo grave, a partir de 12 anos: 8 mcg/kg SC ou IM, pode repetir a cada 4 h; ou 4 mcg/kg (cerca de 250 mcg) EV muito lento, pode repetir (bula).
+- **Injetável**, adulto, só no broncoespasmo grave: 500 mcg (8 mcg/kg) SC ou IM a cada 4 h se preciso; ou 250 mcg (4 mcg/kg) EV lento, pode repetir (bula).
 
 ### Dispositivo e técnica
 
@@ -45,18 +45,18 @@ atualizado: 2026-12-30
 
 - Antes de exercício: 100–200 mcg (bula).
 - Nebulização intermitente: 2,5 mg, até 4×/dia; alguns acima de 18 meses precisam de 5 mg (bula). Menor de 18 meses: eficácia incerta, pode dar hipoxemia (bula).
-- Injetável abaixo de 12 anos: segurança não estabelecida (bula).
+- Injetável: a bula brasileira é de uso adulto, sem posologia para criança (bula).
 
 ### Apresentações
 
 - No SUS: spray 100 mcg/dose, solução para nebulização 5 mg/mL e injetável 0,5 mg/mL (RENAME).
-- Injetável: ampola de 1 mL (0,5 mg); diluir em água para injeção, SF ou glicose; não misturar com outro fármaco na seringa (bula).
+- Injetável: ampola de 1 mL (0,5 mg). **Diluir antes** (reduzir a concentração à metade) em água para injeção, SF ou glicose; para EV lento, 250 mcg em 5 mL (50 mcg/mL). Não misturar com outro fármaco (bula).
 
 ## Ajustes
 
 ### Gestação
 
-- Usar se o benefício superar o risco (bula). Na crise, tratar como fora da gestação: [crise de asma](#tema-asma-dpoc-crise).
+- Categoria C; usar se o benefício superar o risco (bula). Na crise, tratar como fora da gestação: [crise de asma](#tema-asma-dpoc-crise).
 
 ### Lactação
 
@@ -106,4 +106,4 @@ atualizado: 2026-12-30
 
 - Aerolin, Aerojet (MS 2009).
 
-**Fontes:** cima-salbutamol-mdi, cima-salbutamol-neb, cima-salbutamol-iv, ms-cab25-drc, sbpt-asma-2020, rename-2024
+**Fontes:** bula-aerolin-spray, bula-aerolin-nebulizacao, bula-aerolin-injetavel, cima-salbutamol-mdi, cima-salbutamol-neb, cima-salbutamol-iv, ms-cab25-drc, sbpt-asma-2020, rename-2024

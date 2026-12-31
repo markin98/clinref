@@ -4,7 +4,7 @@ classe_app: ED
 subclasse: Sal de ferro oral
 marcas: 
 uso: Prevenção e tratamento da deficiência de ferro e da anemia ferropriva.
-alertas: **Intoxicação por ferro mata**, sobretudo criança: choque, acidose e lesão do fígado, às vezes depois de uma falsa melhora. Guardar fora do alcance (bula).
+alertas: **Intoxicação por ferro mata**, sobretudo criança: choque, acidose e lesão do fígado, às vezes depois de uma falsa melhora. Guardar fora do alcance (bula AEMPS).
 status: rascunho
 atualizado: 2026-12-30
 ---
@@ -17,7 +17,7 @@ A dose é sempre em **ferro elementar**, não no peso do sal.
 
 > [!dose] 120 mg/dia de ferro elementar VO (PCDT)
 
-- 3 comprimidos de 40 mg por dia (PCDT).
+- 3 comprimidos de 40 mg por dia (PCDT). A bula dá 1 a 3 comprimidos/dia, fracionando se não tolerar (bula).
 - Manter por 6 meses depois de a Hb normalizar, para repor o estoque (PCDT).
 - Sem subida da Hb em 8 semanas ou intolerância absoluta: ferro EV (PCDT).
 - Conduta: [Vitaminas e suplementação](#tema-vitaminas-suplementacao).
@@ -34,29 +34,32 @@ A dose é sempre em **ferro elementar**, não no peso do sal.
 
 > [!dose] 3–6 mg/kg/dia de ferro elementar, máx. 60 mg/dia (PCDT)
 
+- Acima de 7 anos, comprimido de 40 mg: 1 a 2 por dia (bula).
 - O mesmo protocolo cita teto de 150 mg/dia no texto; aqui fica o do quadro de doses (PCDT).
 
 ### Apresentações e preparo
 
-- Comprimido de 40 mg de ferro elementar; solução de 25 mg/mL; xarope de 5 mg/mL (PCDT).
-- Longe das refeições absorve mais; com comida tolera melhor (bula).
-- Comprimido de liberação prolongada: engolir inteiro, sem chupar nem mastigar (úlcera na boca) (bula AEMPS).
+- Comprimido revestido de 40 mg de ferro elementar; não partir nem mastigar (bula). Solução de 25 mg/mL e xarope de 5 mg/mL (PCDT).
+- O comprimido é contraindicado abaixo de 7 anos (bula).
+- Longe das refeições absorve mais; com comida tolera melhor (bula AEMPS).
+- Liberação prolongada (Espanha): engolir inteiro, sem chupar nem mastigar (úlcera na boca) (bula AEMPS).
 
 ## Ajustes
 
 ### Gestação
 
-- Pode usar se necessário (bula).
+- Pode usar se necessário (bula AEMPS).
 
 ### Lactação
 
-- Pode usar (bula).
+- Pode usar (bula AEMPS).
 
 ## Segurança
 
 ### Contraindicações
 
-- **Sobrecarga de ferro** e anemia sem falta de ferro (talassemia, anemia refratária, aplasia) (bula).
+- Hipersensibilidade; **hemocromatose**, talassemia maior, hemossiderose transfusional e outras hemólises (bula).
+- **Sobrecarga de ferro** e anemia sem falta de ferro (talassemia, anemia refratária, aplasia) (bula AEMPS).
 
 ### Alertas graves
 
@@ -65,7 +68,7 @@ A dose é sempre em **ferro elementar**, não no peso do sal.
 
 ### Efeitos adversos
 
-- Constipação, diarreia, dor abdominal, náusea; **fezes escuras são esperadas** (bula).
+- Constipação, diarreia, dor abdominal, náusea; **fezes escuras são esperadas** (bula AEMPS).
 
 ### Interações
 
@@ -87,10 +90,10 @@ A dose é sempre em **ferro elementar**, não no peso do sal.
 
 ### Mecanismo
 
-- Repõe o ferro da hemoglobina e das enzimas (bula).
+- Repõe o ferro da hemoglobina e das enzimas (bula AEMPS).
 
 ### Farmacocinética
 
 - Absorção no duodeno e jejuno, maior na deficiência; não há via ativa de eliminação (bula AEMPS).
 
-**Fontes:** ms-pcdt-ferro-2014, cima-sulfato-ferroso
+**Fontes:** ms-pcdt-ferro-2014, bula-sulfato-ferroso-far, cima-sulfato-ferroso
