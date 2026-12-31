@@ -1520,3 +1520,10 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
 | hu-ufgd-noripurum-2025 | HU-UFGD/Ebserh — PRT.SFH.001: prescrição, preparo, administração e monitoramento de sacarato de óxido férrico (Noripurum) | 2025 | vigente | https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-centro-oeste/hu-ufgd/acesso-a-informacao/pops-protocolos-e-processos/gad/prt-sfh-001-prescricao-preparo-administracao-e-monitoramento-de-sacarato-de-oxido-ferrico-noripurum.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| sbd-urticaria-2019 | Criado PR et al. — Diagnóstico e tratamento da urticária crônica espontânea no adulto: consenso da Sociedade Brasileira de Dermatologia, An Bras Dermatol 2019 | 2019 | vigente | https://www.scielo.br/j/abd/a/bcWZgmS7S79Wwzwr7pTw4RG/?lang=en |
+| sbp-anafilaxia-2016 | Sociedade Brasileira de Pediatria, Departamento de Alergia — Guia prático de atualização: anafilaxia (gestão 2016–2018) | 2016 | vigente | https://www.sbp.com.br/fileadmin/user_upload/2012/12/Alergia-GuiaPratico-Anafilaxia-Final.pdf |
