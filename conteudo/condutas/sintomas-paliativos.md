@@ -3,7 +3,7 @@ titulo: Sintomas no paciente em cuidados paliativos
 area: pal
 ordem: 20
 tags: cuidados paliativos dispneia náusea vômito delirium agitação terminal sororoca secreção tosse broncorreia escopolamina octreotida haloperidol
-fontes: ms-cp-2023
+fontes: ms-cp-2023, esmo-delirium-2018
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -51,6 +51,8 @@ Use para controlar dispneia, náusea, delirium e secreção em cuidados paliativ
 | [Haloperidol](#farmaco-haloperidol) | Idoso 0,5–1 mg; jovem 1–2 mg VO/SC/EV/IM; repetir em 45–60 min; depois a mesma dose 8/8 ou 12/12 h | Delirium hiperativo com risco | Extrapiramidal acima de 4,5 mg/dia; SC é uso fora da bula. |
 | [Risperidona](#farmaco-risperidona) | 0,5–2 mg VO 12/12 h | Alternativa oral | Mais sonolência. |
 | [Quetiapina](#farmaco-quetiapina) | 12,5–100 mg VO até 8/8 h | Alternativa oral | Sonolência. |
+| [Levomepromazina](#farmaco-levomepromazina) | 5–12,5 mg VO/SC; se preciso a cada 2 h; fixa a cada 8–12 h. Idoso ou frágil: 2,5 mg (ESMO 2018) | Agitação que pede mais sedação | Sedação, hipotensão; SC pode irritar. Pouca evidência (ESMO). |
+| [Clorpromazina](#farmaco-clorpromazina) | 12,5–25 mg VO; fixa a cada 6–12 h. Também EV lento ou IM (ESMO 2018) | Agitação que pede mais sedação | Sedação, hipotensão. Cautela em rim e fígado. |
 
 - Benzodiazepínico não trata delirium (exceto abstinência ou sedação paliativa).
 - Refratário: considerar sedação paliativa.
