@@ -1949,3 +1949,18 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | fda-lidocaina-anestesica | Lidocaine hydrochloride injection — prescribing information, Dosage and Administration (Pfizer) | consultada em 2026-12 | vigente | https://www.pfizermedical.com/lidocaine/dosage-admin |
 | fda-lidocaina-epinefrina | Lidocaine hydrochloride and epinephrine injection — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3490a23-14c4-43f7-b066-96a4c4298fde |
 | msd-crupe | Manual MSD (profissional) — Crupe (dose máxima de dexametasona) | consultada em 2026-12 | vigente | https://www.msdmanuals.com/pt/profissional/pediatria/dist%C3%BArbios-respirat%C3%B3rios-em-crian%C3%A7as-pequenas/crupe |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| cochrane-debriefing | Cochrane — Psychological debriefing for preventing PTSD (resumo) | 2000 | vigente | https://doi.org/10.1002/14651858.CD000560 |
+| cochrane-tpas-farmaco-2020 | Cochrane — Pharmacological interventions for antisocial personality disorder (resumo) | 2020 | vigente | https://doi.org/10.1002/14651858.CD007667.pub3 |
+| cochrane-tpas-psico-2020 | Cochrane — Psychological interventions for antisocial personality disorder (resumo) | 2020 | vigente | https://doi.org/10.1002/14651858.CD007668.pub3 |
+| guina-bzd-tept-2015 | Guina et al. — Benzodiazepines for PTSD: systematic review and meta-analysis (resumo) | 2015 | vigente | https://doi.org/10.1097/pra.0000000000000091 |
+| pcdt-esquizofrenia-2013 | Brasil, MS — Protocolo Clínico e Diretrizes Terapêuticas: Esquizofrenia (Portaria SAS/MS nº 364/2013) | 2013 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-esquizofrenia-livro-2013-1.pdf |
+| pcdt-tab1-2016 | Brasil, MS — Protocolo Clínico e Diretrizes Terapêuticas do Transtorno Afetivo Bipolar do tipo I (Portaria SAS/MS nº 315/2016) | 2016 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt_transtornoafetivobipolar_tipoi.pdf |
+| pcdt-tdah-2022 | Ministério da Saúde — PCDT do transtorno do déficit de atenção com hiperatividade (Portaria Conjunta nº 14/2022) | 2022 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/portariaconjuntan14pcdttranstornododeficitdeatencaocomhiperatividadetdah.pdf |
+| pcdt-tea-agressivo-2022 | Ministério da Saúde — PCDT do comportamento agressivo no transtorno do espectro do autismo (Portaria Conjunta nº 7/2022) | 2022 | vigente | https://www.gov.br/conitec/pt-br/midias/protocolos/20220419_portal-portaria_conjunta_7_comportamento_agressivo_tea.pdf |
+| tpb-aps-2022 | Demystifying borderline personality disorder in primary care, Frontiers in Medicine (revisão) | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9668888 |
+| vadod-tept-2023 | VA/DoD — Management of PTSD and acute stress disorder, sinopse, Ann Intern Med (resumo) | 2024 | vigente | https://doi.org/10.7326/M23-2757 |
