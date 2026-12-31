@@ -1439,3 +1439,14 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | ms-raiva | Ministério da Saúde — Normas técnicas de profilaxia da raiva humana (classificação da exposição e observação; esquema de doses não usado) | 2011 | parcialmente desatualizada | https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/raiva/normas-tecnicas-da-profilaxia-da-raiva-humana.pdf |
 | nice-mordedura | NICE NG184 — Human and animal bites: antimicrobial prescribing | 2020 | vigente | https://www.nice.org.uk/guidance/ng184/chapter/Recommendations |
 | oms-aware-2022 | WHO — The WHO AWaRe (Access, Watch, Reserve) antibiotic book (caps. 16, 18 e 37) | 2022 | vigente | https://iris.who.int/handle/10665/365237 |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| braspen-realimentacao-2019 | Sad MH et al. — Manejo nutricional em pacientes com risco de síndrome de realimentação, BRASPEN J 2019;34:414–7 (figuras 1 e 2: risco, calorias, tiamina) | 2019 | vigente | https://doi.org/10.37111/braspenj.AE2019344001 |
+| sbd-cad-2023 | Sociedade Brasileira de Diabetes — Diagnóstico e tratamento da cetoacidose diabética (revisão 03/2023) | 2023 | vigente | https://diretriz.diabetes.org.br/diagnostico-e-tratamento-da-cetoacidose-diabetica/ |
+| sbd-cade-2023 | Sociedade Brasileira de Diabetes — Diagnóstico e tratamento da cetoacidose diabética euglicêmica (revisão 04/2023) | 2023 | vigente | https://diretriz.diabetes.org.br/diagnostico-e-tratamento-da-cetoacidose-diabetica-euglicemica-cad-e/ |
+| sbd-hh-critico-2025 | Sociedade Brasileira de Diabetes — Hiperglicemia hospitalar no paciente crítico (08/2025) | 2025 | vigente | https://diretriz.diabetes.org.br/hiperglicemia-hospitalar-no-paciente-critico/ |
+| sbd-hh-naocritico-2025 | Sociedade Brasileira de Diabetes — Manejo da hiperglicemia hospitalar em pacientes não críticos (07/2025) | 2025 | vigente | https://diretriz.diabetes.org.br/manejo-da-hiperglicemia-hospitalar-em-pacientes-nao-criticos/ |
+| sbd-shh-2025 | Sociedade Brasileira de Diabetes — Manejo da síndrome hiperglicêmica hiperosmolar não cetótica (06/2025) | 2025 | vigente | https://diretriz.diabetes.org.br/manejo-da-sindrome-hiperglicemica-hiperosmolar-nao-cetotica-shhnc/ |

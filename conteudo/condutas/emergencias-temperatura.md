@@ -1,7 +1,7 @@
 ---
 titulo: Hipotermia e emergências por calor
-area: pal
-ordem: 18
+area: emerg
+ordem: 10
 tags: guia de plantão emergencias temperatura hipotermia intermação golpe de calor insolação exaustão reaquecimento
 fontes: rcuk-especiais-2025, wms-hipotermia-aafp-2020, aafp-calor-2026
 status: revisado

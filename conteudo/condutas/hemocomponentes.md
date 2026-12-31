@@ -1,7 +1,7 @@
 ---
 titulo: Hemocomponentes
-area: pal
-ordem: 6
+area: hemato
+ordem: 1
 tags: guia de plantão hemocomponentes
 fontes: Guia de Plantão ClinRef
 status: migrado

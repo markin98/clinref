@@ -1,7 +1,7 @@
 ---
 titulo: Doença falciforme
-area: pal
-ordem: 15
+area: hemato
+ordem: 5
 tags: guia de plantão doenca falciforme
 fontes: Guia de Plantão ClinRef
 status: migrado

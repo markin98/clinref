@@ -1,7 +1,7 @@
 ---
 titulo: Manejo perioperatório
-area: pal
-ordem: 10
+area: cir
+ordem: 2
 tags: guia de plantão manejo perioperatorio
 fontes: Guia de Plantão ClinRef · fda-clopidogrel · fda-dabigatrana · fda-rivaroxabana · fda-apixabana
 status: migrado

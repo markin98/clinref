@@ -1,7 +1,7 @@
 ---
 titulo: Idoso internado
-area: pal
-ordem: 16
+area: neuro
+ordem: 12
 tags: guia de plantão idoso internado
 fontes: Guia de Plantão ClinRef
 status: migrado

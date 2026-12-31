@@ -1,7 +1,7 @@
 ---
 titulo: Coagulograma alterado e vitamina K
-area: pal
-ordem: 11
+area: hemato
+ordem: 4
 tags: guia de plantão coagulograma vitamina k
 fontes: Guia de Plantão ClinRef
 status: migrado

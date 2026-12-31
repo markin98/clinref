@@ -1,7 +1,7 @@
 ---
 titulo: Sintomas gastrointestinais
-area: pal
-ordem: 3
+area: gi
+ordem: 10
 tags: náusea vômito cólica abdominal antiemético ondansetrona bromoprida metoclopramida plasil buscopan escopolamina
 fontes: ms-cp-2023, anvisa-buscopan-composto-inj
 status: revisado

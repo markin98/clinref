@@ -1,7 +1,7 @@
 ---
 titulo: Reversão de anticoagulação — sangramento grave
-area: pal
-ordem: 7
+area: hemato
+ordem: 3
 tags: guia de plantão reversao anticoagulacao
 fontes: Guia de Plantão ClinRef
 status: migrado
