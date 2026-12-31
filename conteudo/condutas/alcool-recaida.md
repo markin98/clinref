@@ -2,19 +2,56 @@
 titulo: Álcool: prevenção de recaída
 area: dep
 ordem: 2
-tags: naltrexona topiramato dissulfiram gabapentina baclofeno acamprosato manutenção
-fontes: Maudsley Prescribing Guidelines · revisões Cochrane de farmacoterapia no TUA
+tags: naltrexona acamprosato dissulfiram topiramato gabapentina baclofeno manutenção TUA
+fontes: aus-alcool-2021, anvisa-revia, bula-antietanol, anvisa-cmed
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-31
 ---
 
-| Fármaco | Dose | Quando / cuidado |
-|---|---|---|
-| Naltrexona (1ª) | 50 mg/dia | Reduz beber pesado; pode iniciar bebendo. Evitar em hepatite aguda e em quem usa opioide |
-| Topiramato | 25 mg → ↑ 25–50 mg/sem → 100–200 mg/dia | Off-label, boa evidência. Parestesia, lentificação, cálculo renal; teratogênico |
-| Dissulfiram | 250 mg/dia | Só com consentimento, ≥ 12–24 h sem álcool, tomada supervisionada. CI: cardiopatia grave, psicose, gestação |
-| Gabapentina | 900–1.800 mg/dia | Insônia ou abstinência residual. Mau uso com opioides |
-| Baclofeno | 30–80 mg/dia | Evidência mista; opção na hepatopatia |
-| Acamprosato | — | Não comercializado no Brasil |
+Use diante de dependência ou uso problemático de álcool, depois de tratada a abstinência, em quem quer parar ou reduzir.
 
-> [!nota] ISRS não tratam o uso de álcool em si. Na depressão comórbida, reavaliar após 2–4 semanas de abstinência. Evitar duloxetina com uso pesado; trazodona após desintoxicação associou-se a mais consumo.
+## Conduta
+
+### 1. Antes de prescrever
+
+> [!resumo] meta · abstinência tratada · fígado, rim · opioide · gestação
+
+- Tratar antes a [abstinência](#tema-abstinencia-alcool).
+- Combinar a meta (parar ou reduzir) e medir o consumo: [AUDIT](#ferramenta-audit).
+- Ver função hepática e renal, uso de opioide, gestação, psicose e risco de suicídio.
+- **Remédio junto de acompanhamento psicossocial** (CAPS AD, UBS, grupos).
+
+### 2. Primeira escolha
+
+> [!resumo] naltrexona ou acamprosato · dissulfiram só com consentimento
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Naltrexona](#farmaco-naltrexona) | Álcool, na ficha | Reduzir o beber pesado ou manter abstinência; começar 3–7 dias após o último gole | **Contraindicada com opioide**, hepatite aguda e insuficiência hepática. |
+| Acamprosato | 666 mg 3×/dia (< 60 kg: 1.332 mg/dia) | Manter abstinência; pode em hepatopatia leve a moderada | Contraindicado na insuficiência renal e na cirrose Child C; consta na CMED (Campral), disponibilidade não conferida. |
+| [Dissulfiram](#farmaco-dissulfiram) | Ficha | Motivado, que quer abstinência, de preferência com tomada supervisionada | **Nunca sem consentimento**; contraindicado em cardiopatia grave, psicose, hepatopatia e gestação; a bula brasileira contraindica quem bebeu nas últimas 24 h. |
+
+### 3. Segunda linha (fora de bula)
+
+> [!resumo] topiramato · gabapentina · baclofeno em caso selecionado
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Topiramato](#farmaco-topiramato) | Álcool, na ficha | Falha ou contraindicação da 1ª linha | **Teratogênico**; parestesia, lentificação, cálculo renal. |
+| [Gabapentina](#farmaco-gabapentina) | Manutenção no uso de álcool, na ficha | Insônia ou fissura persistentes | Mau uso e depressão respiratória com opioides. |
+| [Baclofeno](#farmaco-baclofeno) | Início 5–10 mg 3×/dia; alvo 30–60 mg/dia | Hepatopatia alcoólica em serviço especializado | **Risco de superdose**; não usar com sedativos; não parar de repente; evitar na insuficiência renal. |
+
+### 4. Seguimento
+
+> [!resumo] adesão · recaída não é fim · tratar comorbidade
+
+- Retorno frequente no início; rever consumo, adesão e efeitos; exames do fígado com naltrexona e dissulfiram.
+- Recaída pede revisão do plano, não alta.
+- **Antidepressivo não trata o uso de álcool**: reservar para depressão que veio antes ou persiste na abstinência, ou grave.
+- [Duloxetina](#farmaco-duloxetina): não usar com consumo pesado.
+
+## Em outras condutas
+
+[→ Abstinência alcoólica](#tema-abstinencia-alcool)
+
+[→ Fissura](#tema-fissura)

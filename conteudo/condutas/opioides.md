@@ -2,44 +2,77 @@
 titulo: Opioides: abstinência e manutenção
 area: dep
 ordem: 3
-tags: buprenorfina metadona naltrexona COWS fentanil MOUD clonidina loperamida TUO heroína
-fontes: ASAM — buprenorfina em opioides sintéticos potentes (2024) · ASAM TUO (2020)
+tags: buprenorfina metadona naltrexona naloxona overdose COWS fentanil MOUD clonidina loperamida TUO heroína codeína tramadol
+fontes: asam-oud, baltieri-opioides-2004, anvisa-mytedom, anvisa-atensina, anvisa-revia, cows-nida
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-31
 ---
 
-> [!aviso] **Agonista (buprenorfina ou metadona) é a 1ª linha** — é o que reduz mortalidade. Desintoxicação isolada derruba a tolerância e aumenta o risco de overdose fatal. **No Brasil**, buprenorfina SL para TUO tem acesso restrito e naltrexona IM não é comercializada.
+Use diante de overdose, abstinência ou uso problemático de opioide (inclusive tramadol, codeína e opioide de prescrição).
 
-## Abstinência
+## Conduta
 
-Midríase, lacrimejamento, rinorreia, piloereção, bocejos, mialgia, diarreia. Desconfortável, raramente fatal. Quantificar pela [COWS](#ferramenta-cows).
+### 1. Overdose
 
-| Sintoma | Fármaco | Dose |
-|---|---|---|
-| Autonômicos | Clonidina | 0,1 mg a cada 6–8 h; não dar se PAS < 90 ou FC < 55; retirar em 3–5 dias |
-| Diarreia | Loperamida | 4 mg, depois 2 mg por evacuação (máx 16 mg/dia) |
-| Náusea | [Ondansetrona](#farmaco-ondansetrona) | 4–8 mg a cada 8 h |
-| Dor | Ibuprofeno | 400–600 mg a cada 6–8 h |
-| Ansiedade, insônia | Hidroxizina | 25–50 mg a cada 6–8 h |
+> [!resumo] ventilar · naloxona · observar: o opioide pode durar mais
 
-## Buprenorfina
+- Rebaixamento, miose e bradipneia: **ventilar** e dar [naloxona](#farmaco-naloxona) (dose, infusão e tempo de observação na ficha).
+- Outros diagnósticos e antídotos: [toxíndromes](#tema-toxindromes-antidotos).
 
-1. **Iniciar com COWS ≥ 8–12**, ≥ 12 h após opioide de curta ação (24–72 h após metadona)
-2. **Fentanil:** esperar COWS ≥ 13 ou indução em baixa dose (0,25–1 mg, subindo em 3–7 dias sem suspender o agonista)
-3. **D1:** 2–4 mg SL → reavaliar em 1–2 h → até 8–16 mg (24 mg se tolerância alta)
-4. **Manutenção:** 16–24 mg/dia; > 24 mg pode ser necessário
-5. **Abstinência precipitada:** dar **mais** buprenorfina (4–8 mg), não suspender
+### 2. Abstinência — medir
 
-## Metadona
+> [!resumo] COWS · tempo desde o último uso · gestação
 
-- Início 10–30 mg; **máx 30–40 mg no D1**
-- ↑ 5 (até 10) mg a cada 3–5 dias — o nível acumula por ~5 dias; mortes concentradas nas 2 primeiras semanas
-- Manutenção 60–120 mg/dia
-- **ECG** basal, com 30 dias e acima de 100 mg; QTc > 500 → reduzir ou trocar
-- Carbamazepina, fenitoína, rifampicina e efavirenz derrubam o nível
+- Midríase, lacrimejamento, rinorreia, piloereção, bocejos, mialgia, diarreia, taquicardia. Muito desconfortável, raramente fatal.
+- Quantificar pela [COWS](#ferramenta-cows); perguntar qual opioide, dose e hora do último uso.
+- Pesquisar gestação, benzodiazepínico, álcool e risco de suicídio.
 
-## Naltrexona
+### 3. Tratar a abstinência
 
-- Só desintoxicado: 7–10 dias sem opioide de curta ação (10–14 após metadona/buprenorfina) e motivação alta
-- 50 mg/dia VO (iniciar com 25 mg); envolver familiar
-- Abandono → tolerância zerada → maior risco de overdose; bloqueia analgesia opioide
+> [!resumo] agonista primeiro · clonidina e sintomáticos como apoio
+
+**Buprenorfina ou metadona são a 1ª linha** e aliviam mais que a clonidina.
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Buprenorfina](#farmaco-buprenorfina) SL | Indução na ficha | Só com abstinência já clara | **Cedo demais precipita abstinência**; as doses SL de tratamento não constam na lista brasileira. |
+| [Metadona](#farmaco-metadona) | Indução e retirada na ficha | Disponível no Brasil; dependência grave | **Acumula por dias**; morte na indução; ECG se houver risco de QT longo. |
+| [Clonidina](#farmaco-clonidina) | Ficha (abstinência de opioides) | Sinais autonômicos, sem agonista ou somada a ele | Fora de bula; medir PA e FC; não suspender de repente. |
+
+| Sintoma | Fármaco (dose na ficha) |
+|---|---|
+| Diarreia | [Loperamida](#farmaco-loperamida) |
+| Náusea | [Ondansetrona](#farmaco-ondansetrona) |
+| Dor | [Ibuprofeno](#farmaco-ibuprofeno) |
+| Ansiedade, insônia | [Hidroxizina](#farmaco-hidroxizina) |
+
+- **Desintoxicação sozinha não é tratamento:** derruba a tolerância e aumenta o risco de overdose fatal.
+
+### 4. Manutenção, alta e seguimento
+
+> [!resumo] manter agonista · naloxona de resgate · CAPS AD
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Buprenorfina](#farmaco-buprenorfina) | Manutenção na ficha | Mais segura em depressão respiratória | Depressores somam. |
+| [Metadona](#farmaco-metadona) | Manutenção na ficha | Tolerância alta ou falha da buprenorfina | ECG; muitas interações. |
+| [Naltrexona](#farmaco-naltrexona) | Opioides, na ficha | Já desintoxicado e muito motivado | **Só 7–10 dias ou mais sem opioide**; abandono = risco de overdose; bloqueia analgesia. |
+
+- Avisar paciente e família do risco de overdose na recaída; orientar naloxona de resgate.
+- Encaminhar (CAPS AD) com abordagem psicossocial.
+
+## Diagnóstico diferencial
+
+- Abstinência de álcool ou sedativos ([abstinência alcoólica](#tema-abstinencia-alcool)), intoxicação por estimulante, infecção, gastroenterite.
+
+## Complicações e prognóstico
+
+- Overdose é mais comum após perda de tolerância, com depressores associados (álcool, benzodiazepínico) e com variação de dose.
+
+## Em outras condutas
+
+[→ Toxíndromes e antídotos](#tema-toxindromes-antidotos)
+
+[→ Opioides na dor paliativa](#tema-opioides-dor-paliativa)
+
+[→ Fissura](#tema-fissura)

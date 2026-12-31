@@ -1495,3 +1495,22 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | ms-pcdt-falciforme-2024 | Brasil, MS — PCDT da Doença Falciforme (Portaria Conjunta SAES/SECTICS nº 16, de 01/11/2024) | 2024 | vigente | https://www.gov.br/saude/pt-br/assuntos/pcdt/d/doenca-falciforme |
 | msd-sangramento | Manual MSD, edição em português (versão para profissionais) — Sangramento excessivo (padrões de TP, TTPa e plaquetas; teste da mistura) | consultada em 2026-12 | vigente | https://www.msdmanuals.com/pt/profissional/hematologia-e-oncologia/hemostasia/sangramento-excessivo |
 | pcdt-tabagismo-2020 | Ministério da Saúde/Conitec — Protocolo Clínico e Diretrizes Terapêuticas do Tabagismo (Portaria Conjunta SCTIE/SAES nº 10/2020) | 2020 | vigente | https://ninho.inca.gov.br/jspui/bitstream/123456789/4842/1/Protocolo%20Cl%c3%adnico%20e%20Diretrizes%20Terap%c3%aauticas%20do%20Tabagismo.pdf |
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+
+## Fichas de fármaco — leva de 2026-12-30
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| bula-antietanol | Sanofi — Antietanol (dissulfiram) 250 mg: bula (cópia hospedada em saudedireta.com.br) | IB201101B | vigência não conferida na Anvisa | https://www.saudedireta.com.br/catinc/drugs/bulas/antietanol.pdf |
+| cbmpi-2016 | Oliveira MG et al. — Consenso brasileiro de medicamentos potencialmente inapropriados para idosos, Geriatr Gerontol Aging 2016;10(4):168-81 | 2016 | vigente | https://ggaging.com/export-pdf/397/v10n4a02.pdf |
+| cerveira-delirium-2017 | Cerveira CCT et al. — Delirium in the elderly: a systematic review of pharmacological and non-pharmacological treatments, Dement Neuropsychol 2017;11(3) | 2017 | vigente | https://doi.org/10.1590/1980-57642016dn11-030009 |
+| cima-vareniclina | AEMPS/EMA — Champix (vareniclina) 0,5 e 1 mg: ficha técnica (CIMA) | 2023 | vigente | https://cima.aemps.es/cima/dochtml/ft/06360003/FT_06360003.html |
+| ms-manual-do-2022 | Ministério da Saúde — Declaração de Óbito: manual de instruções para preenchimento (Portaria SVS/MS 116/2009; Resolução CFM 1.779/2005) | 2022 | vigente | http://bvsms.saude.gov.br/bvs/publicacoes/declaracao_obito_manual_preenchimento.pdf |
+| ms-quedas-2013 | Ministério da Saúde/Anvisa/Fiocruz — Protocolo de prevenção de quedas (Programa Nacional de Segurança do Paciente) | 2013 | vigente | https://proqualis.fiocruz.br/sites/proqualis.fiocruz.br/files/Protocolo%20-%20Preven%C3%A7%C3%A3o%20de%20Quedas.pdf |
+| sbc-perioperatorio-2017 | 3ª Diretriz de Avaliação Cardiovascular Perioperatória da SBC, Arq Bras Cardiol 2017;109(3 Supl.1):1-104 (exames laboratoriais, raio X, diabetes) | 2017 | vigente | https://scielo.br/pdf/abc/v109n3s1/pt_0066-782X-abc-109-03-s1-0001.pdf |
+| sbc-perioperatorio-2024 | Gualandro DM et al. — Diretriz de Avaliação Cardiovascular Perioperatória da Sociedade Brasileira de Cardiologia, Arq Bras Cardiol 2024;121(9):e20240590 | 2024 | vigente | https://abccardiol.org/wp-content/uploads/articles_xml/0066-782X-abc-121-09-e20240590/0066-782X-abc-121-09-e20240590.x66747.pdf |
+| ufpel-do | UFPel, Departamento de Medicina Social — Atenção domiciliar e cuidados paliativos: preenchimento da declaração de óbito (modos de morrer) | consultada em 2026-12 | vigente | https://dms.ufpel.edu.br/static/bib/apoio/declaracao_obito_orientacoes_preenchimento.pdf |

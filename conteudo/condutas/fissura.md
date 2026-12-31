@@ -2,33 +2,60 @@
 titulo: Fissura: o que funciona
 area: dep
 ordem: 4
-tags: craving desejo crack cocaína álcool recaída
-fontes: ASAM · NIDA · revisões Cochrane de farmacoterapia em transtornos por uso de estimulantes
+tags: craving desejo crack cocaína álcool tabaco recaída
+fontes: amb-cocaina, cfm-crack, amb-maconha, asam-oud, pcdt-tabagismo-2020
 status: revisado
-atualizado: 2026-12-07
+atualizado: 2026-12-31
 ---
 
-> [!info] Fissura vem em ondas que costumam durar 15–30 min. **Não existe fármaco "anti-fissura" de uso agudo** com evidência: na crise, o tratamento é a abordagem.
+Use diante de desejo intenso de usar, com ou sem agitação, em quem quer não recair.
 
-## Na crise, no serviço
+> [!info] **Não há remédio "anti-fissura" para a crise**: o centro é a abordagem.
 
-1. **Acolher** em ambiente calmo e avaliar se há intoxicação, abstinência ou risco (suicida, heteroagressivo)
-2. **Nomear a onda:** a fissura sobe, atinge um pico e passa — adiar o uso, distrair, respirar, falar sobre ela
-3. **Plano concreto** para as próximas horas: com quem fica, como evita o gatilho, quando volta
-4. **Só medicar se houver agitação ou ansiedade intensa** — BZD VO (ex.: diazepam 10 mg) se não estiver intoxicado por depressor; antipsicótico só se houver psicose
+## Conduta
 
-## Manutenção por substância
+### 1. Avaliar o que está por trás
 
-| Substância | O que reduz fissura e recaída |
+> [!resumo] intoxicação · abstinência · suicídio · violência
+
+- Intoxicação ou abstinência mudam a conduta: [álcool](#tema-abstinencia-alcool), [opioides](#tema-opioides), [cocaína e cannabis](#tema-estimulantes-cannabis).
+- Perguntar sobre ideação suicida e risco de violência.
+
+### 2. Atravessar a crise
+
+> [!resumo] ambiente calmo · falar sobre o gatilho · plano para hoje
+
+- Acolher em ambiente calmo, sem julgamento.
+- Identificar o gatilho e combinar como evitá-lo; a vontade passa sem precisar usar: ocupar-se, beber água, respirar.
+- Plano para as próximas horas: com quem fica, onde, quando volta.
+
+### 3. Medicar só o que houver
+
+> [!resumo] ansiedade ou agitação: benzodiazepínico · antipsicótico só se psicose
+
+| Fármaco | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Diazepam](#farmaco-diazepam) VO | 10 mg | Ansiedade ou inquietação intensas | Não dar se intoxicado por álcool ou sedativo. |
+
+- Psicose ou agitação grave: [agitação](#tema-agitacao).
+- **Clorpromazina e levomepromazina: evitar** (baixam o limiar convulsivo).
+
+### 4. Depois da crise
+
+> [!resumo] tratar a dependência de base
+
+| Substância | O que ajuda |
 |---|---|
-| Álcool | Naltrexona (1ª), topiramato; gabapentina como opção |
-| Opioides | Buprenorfina ou metadona — fissura persistente costuma ser **dose insuficiente** |
-| Tabaco | TRN combinada (goma ou pastilha na fissura) ou vareniclina |
-| Cocaína/crack | Nenhum fármaco aprovado. **Manejo de contingência** é o que tem melhor evidência; topiramato, modesto |
-| Cannabis | Nenhum fármaco aprovado; abordagem psicossocial |
+| Álcool | [Prevenção de recaída](#tema-alcool-recaida) |
+| Opioides | [Buprenorfina ou metadona](#tema-opioides); rever se a dose basta |
+| Tabaco | [Goma ou pastilha na fissura](#tema-tabaco) |
+| Cocaína, crack | Nenhum medicamento comprovado; terapia cognitivo-comportamental e manejo de contingências |
+| Cannabis | Abordagem psicossocial |
 
-## O que não usar para fissura
+- Para cocaína e crack, anticonvulsivantes, antidepressivos, estabilizadores e antipsicóticos **não têm evidência consistente** (CFM).
 
-- **Clorpromazina e outros antipsicóticos:** sem evidência para fissura, e baixam o limiar convulsivo — justamente na abstinência alcoólica
-- **Valproato:** sem evidência em fissura ou poliuso, e teratogênico
-- **Lítio e ISRS:** não reduzem recaída em álcool ou cocaína (tratam o transtorno de humor comórbido, se houver)
+## Em outras condutas
+
+[→ Cocaína, crack e cannabis](#tema-estimulantes-cannabis)
+
+[→ Agitação aguda](#tema-agitacao)
