@@ -6,7 +6,7 @@ marcas:
 uso: Tocólise de curto prazo; doenças reumáticas e crise de gota.
 alertas: **AINE:** úlcera, sangramento e perfuração digestiva. **Na gestação, fecha o canal arterial e causa oligoâmnio:** como tocolítico, só até 48 h e antes de 32 semanas.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -15,24 +15,44 @@ atualizado: 2026-12-31
 
 > [!dose] 50 mg VO (ou 100 mg retal), depois 25 mg VO 4/4–6/6 h, até 48 h (ms-gestacao-alto-risco)
 
-- Uso obstétrico fora da bula: a bula contraindica no 3º trimestre (cima-indometacina).
+- 50 mg = 1 cápsula de 50 mg ou 2 de 25 mg; 25 mg = 1 cápsula de 25 mg (conta).
+- Retal: não há supositório na lista de preços (CMED); pode ser manipulado (ms-gestacao-alto-risco).
+- Uso obstétrico fora da bula: a bula não recomenda na gestação (bula).
 - **Não usar a partir de 32 semanas**, nem com oligoâmnio ou restrição de crescimento (ms-gestacao-alto-risco).
 - Conduta: [Trabalho de parto prematuro](#tema-trabalho-parto-prematuro).
 
-### Dor e inflamação — adulto
+### Doenças reumáticas — adulto
 
-> [!dose] 50–200 mg/dia divididos; máx. 200 mg/dia (cima-indometacina)
+> [!dose] 50–200 mg/dia em 2–4 tomadas; máx. 200 mg/dia (bula)
 
-- Gota aguda: 50 mg 8/8 h até passar (cima-indometacina).
-- Com comida (cima-indometacina).
+- 25 mg 8/8 h = 1 cápsula de 25 mg; 50 mg 8/8 h = 1 cápsula de 50 mg (conta).
+- Dor noturna ou rigidez matinal: até 100 mg ao deitar (bula).
+- Com comida, leite ou antiácido (bula).
+
+### Gota aguda
+
+> [!dose] 150–200 mg/dia divididos até os sintomas sumirem (bula)
+
+- 50 mg 8/8 h (bula espanhola) = 1 cápsula de 50 mg por tomada (conta).
+
+### Dismenorreia
+
+> [!dose] 75 mg/dia, em 1 ou mais tomadas (bula)
+
+- 25 mg 8/8 h = 75 mg/dia (conta).
 
 ### Pediatria
 
-- Contraindicada abaixo de 14 anos (cima-indometacina).
+> [!dose] Artrite juvenil, ≥ 2 anos: 2 mg/kg/dia em 2–3 tomadas; máx. 4 mg/kg ou 200 mg/dia (bula)
 
-### Apresentações e preparo
+- Não recomendada abaixo de 2 anos (bula).
+- **A bula espanhola contraindica abaixo de 14 anos** (bula espanhola).
 
-- Cápsula de 25 mg; há liberação prolongada de 75 mg e supositório de 100 mg na Espanha (cima-indometacina). Supositório pode ser manipulado (ms-gestacao-alto-risco).
+### Apresentações
+
+- Cápsulas de 25 e 50 mg (Indocid) (CMED); a bula cita também 30 mg.
+- Na Espanha há liberação prolongada de 75 mg e supositório de 100 mg (cima-indometacina).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -46,17 +66,19 @@ atualizado: 2026-12-31
 
 ### Gestação
 
-- A partir de 20 semanas, oligoâmnio; no 3º trimestre, contraindicada pela bula (cima-indometacina).
+- A bula brasileira não recomenda em toda a gestação (bula).
+- A partir de 20 semanas, oligoâmnio; no 3º trimestre, contraindicada pela bula espanhola (cima-indometacina).
 
 ### Lactação
 
-- Contraindicada pela bula (cima-indometacina).
+- Não recomendada (bula); contraindicada pela bula espanhola (cima-indometacina).
 
 ## Segurança
 
 ### Contraindicações
 
-- Asma ou urticária com AINE; sangramento ou perfuração digestiva por AINE; úlcera ativa ou recorrente; IC grave; 3º trimestre e lactação; dor de revascularização do miocárdio; menor de 14 anos (cima-indometacina).
+- Bula brasileira: hipersensibilidade; asma, urticária ou rinite por AAS ou AINE; doença péptica ativa ou recorrente; dor peri-operatória de revascularização do miocárdio (bula).
+- Bula espanhola: asma ou urticária com AINE; sangramento ou perfuração digestiva por AINE; úlcera ativa ou recorrente; IC grave; 3º trimestre e lactação; dor de revascularização do miocárdio; menor de 14 anos (cima-indometacina).
 
 ### Alertas graves
 
@@ -76,4 +98,4 @@ atualizado: 2026-12-31
 
 - Inibe a ciclo-oxigenase e a síntese de prostaglandinas (cima-indometacina).
 
-**Fontes:** cima-indometacina, ms-gestacao-alto-risco
+**Fontes:** br-indocid, cima-indometacina, ms-gestacao-alto-risco, cmed-pmc-2026, rename-2024

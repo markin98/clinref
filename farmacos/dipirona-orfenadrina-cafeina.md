@@ -6,21 +6,29 @@ marcas: Dorflex
 uso: Dor associada a contratura muscular, inclusive cefaleia tensional.
 alertas: **Dipirona:** agranulocitose, choque anafilático e reações cutâneas graves. **Orfenadrina:** contraindicada em glaucoma, hipertrofia prostática e miastenia (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
 
 ### Dor com contratura muscular — adulto
 
-> [!dose] 1–2 comprimidos VO, 3–4×/dia (bula)
+> [!dose] 1–2 comprimidos ou 30–60 gotas, 3–4×/dia (bula)
 
-- Não ultrapassar; início de ação a partir de 30 min (bula-dorflex).
-- Componentes: [dipirona](#farmaco-dipirona), orfenadrina 35 mg e cafeína 50 mg (bula-dorflex).
+- 30 gotas = 1 mL = 1 comprimido (dipirona 300 mg) (bula).
+- Não ultrapassar; início de ação a partir de 30 min (bula).
+- Componentes: [dipirona](#farmaco-dipirona), orfenadrina e cafeína.
 
-### Apresentações e preparo
+### Pediatria
 
-- Comprimido com dipirona 300 mg + citrato de orfenadrina 35 mg + cafeína 50 mg (bula-dorflex). Outras apresentações da marca não foram conferidas.
+- Não dar a menores de 12 anos (bula).
+
+### Apresentações
+
+- Comprimido com dipirona 300 mg + citrato de orfenadrina 35 mg + cafeína 50 mg (bula).
+- Solução oral (gotas): por mL, dipirona 300 mg + orfenadrina 35 mg + cafeína 50 mg; 30 gotas/mL (bula, CMED).
+- Comprimido de dose dobrada (600 + 70 + 100 mg) (CMED); posologia não conferida.
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -54,4 +62,4 @@ atualizado: 2026-12-31
 
 - Uso prolongado: hemograma, função hepática e renal (bula-dorflex).
 
-**Fontes:** bula-dorflex
+**Fontes:** bula-dorflex, bula-dorflex-gotas, cmed-pmc-2026, rename-2024

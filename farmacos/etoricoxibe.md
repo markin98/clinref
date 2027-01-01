@@ -6,7 +6,7 @@ marcas: Arcoxia
 uso: Osteoartrite, artrite reumatoide, espondilite anquilosante e dor aguda ou crônica.
 alertas: **Contraindicado em insuficiência cardíaca (NYHA II–IV), cardiopatia isquêmica, doença arterial periférica e cerebrovascular.** Menor dose pelo menor tempo (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -15,14 +15,14 @@ atualizado: 2026-12-31
 
 > [!dose] 90 mg 1×/dia, no máximo 8 dias (bula)
 
-- Com ou sem comida (bula-arcoxia).
-- Pós-operatório odontológico: máximo 3 dias; ginecológico: 5 dias (bula-arcoxia).
+- 90 mg = 1 comprimido de 90 mg (conta). Com ou sem comida (bula).
+- Pós-operatório odontológico: máximo 3 dias; ginecológico: 5 dias (bula).
 
 ### Osteoartrite e dor crônica
 
 > [!dose] 60 mg 1×/dia (bula)
 
-- Não passar de 60 mg nessas indicações (bula-arcoxia).
+- 60 mg = 1 comprimido de 60 mg; não passar disso nessas indicações (bula).
 
 ### Artrite reumatoide e espondilite anquilosante
 
@@ -30,11 +30,12 @@ atualizado: 2026-12-31
 
 ### Pediatria
 
-- Não estabelecido em crianças (bula-arcoxia).
+- Não estabelecido em crianças (bula).
 
 ### Apresentações
 
-- Comprimido revestido; 60 e 90 mg (bula-arcoxia).
+- Comprimido revestido de 60 e 90 mg (bula, CMED).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -72,4 +73,4 @@ atualizado: 2026-12-31
 - Varfarina: INR sobe; monitorar no início (bula-arcoxia).
 - Rifampicina reduz o nível em 65%; metotrexato: vigiar toxicidade com mais de 90 mg/dia (bula-arcoxia).
 
-**Fontes:** bula-arcoxia
+**Fontes:** bula-arcoxia, cmed-pmc-2026, rename-2024

@@ -6,7 +6,7 @@ marcas: Nisulid, Scaflogin, Arflex
 uso: Dor aguda, osteoartrite dolorosa e dismenorreia primária, como 2ª linha.
 alertas: **Hepatotoxicidade, rara e às vezes fatal:** contraindicada na hepatopatia; no máximo 15 dias (EMA). **Sangramento e perfuração digestiva**, com ou sem aviso (EMA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -15,19 +15,22 @@ atualizado: 2026-12-30
 
 > [!dose] 100 mg VO 12/12 h após a refeição · máx. 15 dias (EMA)
 
+- 100 mg = 1 comprimido = 2 mL da suspensão 50 mg/mL = 40 gotas (20 gotas/mL) (br-nisulid-gotas; conta).
 - **2ª linha** (EMA).
 - Menor tempo possível; parar se não houver benefício (EMA).
+- A bula brasileira admite 50–100 mg 2×/dia e, em exceção, até 200 mg 2×/dia (br-nimesulida): acima do limite europeu.
 - No plantão: [analgésicos e AINEs](#tema-analgesicos-aine).
 
 ### Pediatria
 
-- **Contraindicada abaixo de 12 anos** (EMA).
+- **Contraindicada abaixo de 12 anos** (bula, EMA).
 - De 12 a 18 anos: mesma dose do adulto (EMA).
+- Bula brasileira das gotas, acima de 12 anos: 1 gota (2,5 mg)/kg 2×/dia, máx. 80 gotas/dia (br-nisulid-gotas).
 
-### Apresentações e preparo
+### Apresentações
 
-- Comprimido e comprimido dispersível de 100 mg; suspensão e gotas de 50 mg/mL; comprimido de nimesulida betaciclodextrina 400 mg; gel 20 mg/g (CMED).
-- As gotas existem no mercado, mas não mudam a contraindicação abaixo de 12 anos (EMA).
+- Comprimido e comprimido dispersível de 100 mg; cápsula de liberação prolongada de 200 mg; suspensão e gotas 50 mg/mL; betaciclodextrina 400 mg; gel 20 mg/g (CMED).
+- Conferir no frasco quantas gotas tem 1 mL: varia com o fabricante; os números acima são do Nisulid (br-nisulid-gotas).
 - Não está na RENAME (RENAME).
 
 ## Ajustes
@@ -85,4 +88,4 @@ atualizado: 2026-12-30
 
 - Nisulid, Scaflogin, Arflex Retard, entre outros (CMED).
 
-**Fontes:** ema-nimesulida-2012, cmed-pmc-2026, rename-2024
+**Fontes:** ema-nimesulida-2012, br-nisulid-gotas, br-nimesulida, cmed-pmc-2026, rename-2024

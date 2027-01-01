@@ -2,89 +2,104 @@
 farmaco: Codeína
 classe_app: SX
 subclasse: Analgésico opioide fraco e antitussígeno (pró-fármaco da morfina)
-marcas: Codein; Tylex (com paracetamol)
+marcas: Codein, Cod; Tylex (com paracetamol)
 uso: Dor leve a moderada e tosse.
 alertas: **Depressão respiratória**, sobretudo no metabolizador ultrarrápido da CYP2D6 e com outros depressores. **Contraindicada** na amamentação e em criança < 12 anos com tosse ou após adenoamigdalectomia por apneia.
+sus: RENAME
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
 
-### Dor — adulto e ≥ 12 anos, VO
+### Dor — adulto, VO
 
-> [!dose] 28,7–57 mg a cada 6 h; máx. 240 mg/dia (bula)
+> [!dose] 30 mg (15–60 mg) a cada 4–6 h · máx. 360 mg/dia (bula)
 
-- A bula usa comprimido de 28,7 mg: 1 por tomada, até 2; no máximo 6 comprimidos em 24 h (bula).
-- Intervalo mínimo de 6 h; limitar a 3 dias e reavaliar (bula).
+- 30 mg = 1 comprimido de 30 mg ou 10 mL da solução 3 mg/mL; 60 mg = 1 comprimido de 60 mg ou 20 mL (bula).
+- Dor aguda: em geral até 4 dias (bula).
+- Bula espanhola, mais restritiva: máx. 240 mg/dia, intervalo mínimo de 6 h e reavaliar em 3 dias (bula espanhola).
 - Em cuidados paliativos, ver [Opioides na dor](#tema-opioides-dor-paliativa).
+
+### Dor — injetável (IM ou SC)
+
+- Ampola de 30 mg/mL, **só IM ou SC** (CMED). Posologia do injetável: não achei bula aberta.
 
 ### Tosse — adulto, VO
 
-> [!dose] 28,7 mg a cada 6 h (bula)
+> [!dose] 28,7 mg a cada 6 h (bula espanhola)
 
+- ≈ 10 mL da solução 3 mg/mL (30 mg) (conta).
+- A posologia da bula brasileira consultada é só analgésica.
 - Em paliativos, ver [Sintomas em paliativos](#tema-sintomas-paliativos).
 
 ### Pediatria
 
-- 12 a 18 anos: como o adulto, na faixa de 0,5–1 mg/kg (bula).
-- Não usar para tosse com função respiratória alterada (bula).
-- **< 12 anos: contraindicada para tosse** (bula).
+> [!dose] ≥ 12 anos, solução: 0,5–1 mg/kg a cada 4–6 h · máx. 60 mg/dia (bula)
 
-### Apresentações e preparo
+- 10 kg no exemplo da bula = 1,7–3,3 mL por dose; a solução é contraindicada abaixo de 12 anos (bula).
+- **Comprimido: só adulto** (bula).
+- Bula espanhola: 12 a 18 anos como o adulto; não usar para tosse com função respiratória alterada (bula espanhola).
+- **< 12 anos: contraindicada** (bula).
 
-- Comprimido (bula).
+### Apresentações
+
+- Comprimidos de 30 e 60 mg; solução oral 3 mg/mL; ampola 30 mg/mL IM/SC (CMED, RENAME).
+- Associações com paracetamol ([paracetamol + codeína](#farmaco-paracetamol-codeina)) e com diclofenaco 50 + 50 mg (CMED).
 
 ## Ajustes
 
 ### Renal
 
-- Cautela; eliminação principalmente renal (bula).
+- TFG 10–50: 75% da dose; TFG < 10: 50%; acima de 50 sem ajuste (bula).
+- Eliminação principalmente renal (bula espanhola).
 
 ### Hepático
 
-- Cautela (bula).
+- Começar com a menor dose e titular; provável redução de dose (bula).
 
 ### Idoso
 
-- Reduzir a dose máxima diária e aumentar o intervalo (bula).
+- Reduzir a dose máxima diária e aumentar o intervalo (bula espanhola).
 
 ### Gestação
 
-- Não recomendada no 1º trimestre; só sem alternativa. Perto do parto, depressão respiratória neonatal; uso regular causa abstinência (bula).
+- Não recomendada no 1º trimestre; só sem alternativa. Perto do parto, depressão respiratória neonatal; uso regular causa abstinência (bula espanhola).
 
 ### Lactação
 
-- **Contraindicada** (bula).
+- **Contraindicada** (bula espanhola).
 
 ## Segurança
 
 ### Contraindicações
 
-- DPOC, crise de asma, depressão respiratória (bula).
-- Íleo paralítico ou risco de íleo; diarreia por colite pseudomembranosa ou intoxicação (bula).
-- Metabolizador ultrarrápido da CYP2D6; amamentação (bula).
-- Adenoamigdalectomia por apneia do sono em menor de 18 anos (bula).
+- Depressão respiratória; dependência de drogas ou álcool; risco de suicídio; hipertensão intracraniana, arritmia, convulsão (bula).
+- Função hepática ou renal prejudicada, inflamação intestinal, hipertrofia prostática, hipotireoidismo, cirurgia intestinal ou urinária recente (bula).
+- DPOC, crise de asma (bula espanhola).
+- Íleo paralítico ou risco de íleo (bula espanhola); diarreia por colite pseudomembranosa ou intoxicação (bula).
+- Metabolizador ultrarrápido da CYP2D6; amamentação (bula espanhola).
+- Adenoamigdalectomia por apneia do sono em menor de 18 anos (bula espanhola).
 
 ### Interações
 
-- Benzodiazepínico, gabapentinoide, álcool e outros depressores: sedação, depressão respiratória e morte (bula).
-- Anticolinérgicos: íleo e retenção urinária (bula).
-- IMAO e tricíclicos potencializam (bula).
-- Buprenorfina e naltrexona alteram o efeito (bula).
+- Benzodiazepínico, gabapentinoide, álcool e outros depressores: sedação, depressão respiratória e morte (bula espanhola).
+- Anticolinérgicos: íleo e retenção urinária (bula espanhola).
+- IMAO e tricíclicos potencializam (bula espanhola).
+- Buprenorfina e naltrexona alteram o efeito (bula espanhola).
 
 ### Superdose e reversão
 
-- Depressão respiratória, coma, miose, hipotensão, bradicardia; naloxona e suporte ventilatório (bula).
+- Depressão respiratória, coma, miose, hipotensão, bradicardia; naloxona e suporte ventilatório (bula espanhola).
 
 ## Sobre
 
 ### Mecanismo
 
-- Parte é convertida em morfina pela CYP2D6: o metabolizador lento não tem efeito; o ultrarrápido intoxica (bula).
+- Parte é convertida em morfina pela CYP2D6: o metabolizador lento não tem efeito; o ultrarrápido intoxica (bula espanhola).
 
 ### Farmacocinética
 
-- Pico em 1–2 h, efeito de 4–6 h, meia-vida de 2,5–4 h; eliminação renal (bula).
+- Pico em 1–2 h, efeito de 4–6 h, meia-vida de 2,5–4 h; eliminação renal (bula espanhola).
 
-**Fontes:** cima-codeina
+**Fontes:** bula-codein, bula-codein-solucao, cima-codeina, cmed-pmc-2026, rename-2024
