@@ -7,7 +7,7 @@ sus: RENAME
 uso: Alívio do broncoespasmo na asma e na DPOC; prevenção do broncoespasmo de exercício.
 alertas: **Uso crescente de resgate é asma descontrolada, com risco de exacerbação grave e morte:** rever o tratamento e o corticoide inalatório (bula). **Hipocalemia potencialmente grave**, sobretudo com nebulização e injetável (bula).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -29,7 +29,38 @@ atualizado: 2026-12-30
 - Adulto (nebulização, spray com espaçador e escalonamento): [crise de asma e DPOC](#tema-asma-dpoc-crise).
 - Criança, spray com espaçador: 50 mcg/kg (1 jato para cada 2 kg) a cada 20 min na 1ª hora, depois espaçar conforme a resposta (MS 2009).
 - Criança, nebulização: 0,1 mg/kg (1 gota da solução 5 mg/mL para cada 2–4 kg) a cada 20 min na 1ª hora (MS 2009).
-- **Injetável**, adulto, só no broncoespasmo grave: 500 mcg (8 mcg/kg) SC ou IM a cada 4 h se preciso; ou 250 mcg (4 mcg/kg) EV lento, pode repetir (bula).
+- **Injetável**, adulto, só no broncoespasmo grave: 500 mcg (8 mcg/kg) SC ou IM a cada 4 h se preciso; EV nos blocos de preparo abaixo (bula).
+
+### Nebulização: intermitente
+
+- Colocar: 0,5–1 mL (2,5–5 mg) da solução 5 mg/mL + SF 0,9% até 2–2,5 mL (bula).
+- Menor de 12 anos: 0,5 mL (2,5 mg) + SF 0,9% até 2–2,5 mL; alguns precisam de 5 mg (bula).
+- Sem diluir (adulto): 2 mL (10 mg), dura 3–5 min (bula).
+- Gás: O₂ cerca de 6 L/min; com hipercapnia ou acidose, **ar comprimido**, com O₂ por cateter (BTS).
+- Duração: cerca de 10 min, até parar a névoa (bula).
+
+### Nebulização: contínua
+
+- Diluir: 1–2 mL (5–10 mg) em SF 0,9% até 100 mL = 50–100 mcg/mL (bula).
+- Correr: 1–2 mg/h (bula).
+- **Divergência:** a conduta de [crise de asma](#tema-asma-dpoc-crise) usa 5–10 mg/h na crise grave, acima da bula.
+
+### Preparo EV: bolus lento
+
+> [!dose] 250 mcg (4 mcg/kg), pode repetir (bula)
+
+- Diluir: 0,5 mL (250 mcg) em água para injeção (ABD) até 5 mL = 50 mcg/mL (bula).
+- Correr: lento; a bula não diz em quantos minutos.
+
+### Preparo EV: infusão contínua
+
+> [!dose] Começar 5 mcg/min = 30 mL/h; usual 3–20 mcg/min = 18–120 mL/h (Medsafe)
+
+- Diluir: 5 mg (10 ampolas de 0,5 mg = 10 mL) + 490 mL de SF 0,9% ou SG 5% = 10 mcg/mL (Medsafe; ampolas contadas para a apresentação brasileira).
+- No diabético, preferir SF (bula).
+- A bula brasileira cita a infusão, mas não traz a velocidade.
+- Cuidado: bomba de infusão; **não misturar com outro fármaco**; descartar em 24 h (bula). Vigiar FC, ECG, potássio e lactato.
+- Criança: sem posologia na bula.
 
 ### Dispositivo e técnica
 
@@ -37,7 +68,7 @@ atualizado: 2026-12-30
 - Sem coordenação, criança ou crise: usar espaçador (com máscara no lactente) (bula).
 - Antes do 1º uso, ou parado há 5 dias: agitar e disparar 2 jatos no ar (bula).
 - São 200 doses: depois disso o spray pode continuar soltando jato sem a dose; agitar ou boiar o frasco não serve para conferir (bula).
-- Nebulização: completar com SF 0,9% até 2–2,5 mL (bula). Não injetar nem engolir a solução (bula).
+- Solução para nebulização: não injetar nem engolir (bula).
 
 ### Pediatria
 
@@ -45,12 +76,12 @@ atualizado: 2026-12-30
 
 - Antes de exercício: 100–200 mcg (bula).
 - Nebulização intermitente: 2,5 mg, até 4×/dia; alguns acima de 18 meses precisam de 5 mg (bula). Menor de 18 meses: eficácia incerta, pode dar hipoxemia (bula).
-- Injetável: a bula brasileira é de uso adulto, sem posologia para criança (bula).
+- Injetável: uso adulto, sem posologia para criança (bula).
 
 ### Apresentações
 
 - No SUS: spray 100 mcg/dose, solução para nebulização 5 mg/mL e injetável 0,5 mg/mL (RENAME).
-- Injetável: ampola de 1 mL (0,5 mg). **Diluir antes** (reduzir a concentração à metade) em água para injeção, SF ou glicose; para EV lento, 250 mcg em 5 mL (50 mcg/mL). Não misturar com outro fármaco (bula).
+- Injetável: ampola de 1 mL (0,5 mg). **Nunca sem diluir na veia** (bula): ver os blocos de preparo EV.
 
 ## Ajustes
 
@@ -106,4 +137,4 @@ atualizado: 2026-12-30
 
 - Aerolin, Aerojet (MS 2009).
 
-**Fontes:** bula-aerolin-spray, bula-aerolin-nebulizacao, bula-aerolin-injetavel, cima-salbutamol-mdi, cima-salbutamol-neb, cima-salbutamol-iv, ms-cab25-drc, sbpt-asma-2020, rename-2024
+**Fontes:** bula-aerolin-spray, bula-aerolin-nebulizacao, bula-aerolin-injetavel, medsafe-ventolin-iv, bts-oxigenio-2017, cima-salbutamol-mdi, cima-salbutamol-neb, cima-salbutamol-iv, ms-cab25-drc, sbpt-asma-2020, rename-2024

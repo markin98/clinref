@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Convulsão na pré-eclâmpsia grave e na eclâmpsia; hipomagnesemia; torsades de pointes; crise de asma grave refratária.
 alertas: **Intoxicação:** queda da PA e paralisia respiratória; a perda do reflexo patelar avisa antes (bula EUA). **Contraindicado:** bloqueio cardíaco ou lesão miocárdica (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -41,6 +41,27 @@ atualizado: 2026-12-30
 ### Asma grave refratária
 
 - Dose única: [Asma e DPOC — crise](#tema-asma-dpoc-crise).
+
+### Preparo EV: hipomagnesemia grave
+
+- Diluir: 5 g (10 mL a 50%) em 1 L de SG 5% ou SF 0,9% (bula BR).
+- Correr: em 3 h, cerca de 330 mL/h (bula BR).
+
+### Preparo EV: pré-eclâmpsia e eclâmpsia
+
+- Ataque (4 g): 8 mL a 50% + 12 mL de água destilada (ABD) = 20 mL, em 5–10 min (MS).
+- Manutenção (1–2 g/h): 10 mL a 50% + 240 mL de SF 0,9% = 20 mg/mL; 50 mL/h = 1 g/h, 100 mL/h = 2 g/h; em bomba (MS).
+- Duração e critérios de suspensão: [conduta](#tema-pre-eclampsia-eclampsia).
+
+### Preparo EV: asma grave
+
+- Diluir: 2 g (20 mL a 10%) + 80 mL de SF 0,9% = 100 mL.
+- Correr: em 20 min (300 mL/h), **dose única**: [conduta](#tema-asma-dpoc-crise).
+
+### Preparo EV: torsades de pointes
+
+- Diluir: 2 g (4 mL a 50%) até pelo menos 10 mL, para não passar de 20% (bula BR).
+- Correr: em 10 min: [conduta](#tema-arritmias-ecg).
 
 ### Diluição e acesso
 

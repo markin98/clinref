@@ -69,6 +69,11 @@ As quatro abas são as mesmas; muda o eixo da aba Dose.
 
 Tabela usada por várias fichas mora em `farmacos/_tabelas/<nome>.md` e entra com `{{tabela:<nome>}}`.
 
+- **Preparo de EV e nebulização** (decidido em 2027-01-01): um bloco por via, na aba Dose, logo depois das doses.
+  Títulos `### Preparo EV: <situação>` e `### Nebulização: <tipo>`, com os itens nesta ordem:
+  EV — Diluir (ampolas, volume de SF, SG ou ABD) · concentração · Correr (tempo ou mL/h) · Cuidado;
+  nebulização — Colocar · Completar · Gás (O₂ ou ar, L/min) · Duração. Sem o dado na fonte, dizer que não há.
+  O preparo mora só nesse bloco: não repetir em "Crise", "Dispositivo" ou "Apresentações". Exemplo: `salbutamol.md`.
 - **Nomes de seção fixos:** usar os do molde (ex.: "Alertas graves", nunca "Alertas" ou "Alertas e interações").
 - **Pílula** (`> [!dose] …`): resumo da dose no topo da seção, com a fonte; só quando há número. Sem dose com
   fonte, escrever uma linha de texto.

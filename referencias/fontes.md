@@ -1107,6 +1107,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | baveno-vii | de Franchis R et al. — Baveno VII: renewing consensus in portal hypertension, J Hepatol 2022;76:959–974 | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/ |
 | bula-acido-folico-far | Ácido fólico 5 mg, Farmanguinhos — bula profissional | 2018 | vigente | https://www.far.fiocruz.br/wp-content/uploads/2018/02/DMG-Farmanguinhos-%C3%A1cido-f%C3%B3lico_Bula_Profissional.pdf |
 | bula-aerolin-injetavel | Aerolin injetável 0,5 mg/mL — bula profissional, GSK Brasil | consultada em 2026 | vigente | https://br.gsk.com/media/6243/aerolin-iv.pdf |
+| medsafe-ventolin-iv | Medsafe (Nova Zelândia) — Ventolin injetável e solução para infusão (salbutamol), datasheet GSK: diluição e velocidade da infusão | consultada em 2027-01 | vigente | https://www.medsafe.govt.nz/profs/Datasheet/v/VentolininjIV.pdf |
 | bula-aerolin-nebulizacao | Aerolin solução para nebulização 5 mg/mL — bula profissional, GSK Brasil | consultada em 2026 | vigente | https://br.gsk.com/media/6246/aerolin-solu%C3%A7%C3%A3o-para-nebuliza%C3%A7%C3%A3o.pdf |
 | bula-aerolin-spray | Aerolin spray (salbutamol 100 mcg) — bula profissional, GSK Brasil | 2025 | vigente | https://br.gsk.com/media/5wtj4ekh/aerolin-spray.pdf |
 | bula-alenia | Alenia (formoterol + budesonida 6/200) — bula profissional, Aché | consultada em 2026 | vigente | https://www.ache.com.br/wp-content/uploads/ALENIA-6-200-VPS-4.pdf |

@@ -7,7 +7,7 @@ sus: RENAME
 uso: Broncodilatador somado ao beta-2 na crise; manutenção do broncoespasmo na DPOC.
 alertas: **Nos olhos pode precipitar glaucoma agudo de ângulo fechado:** usar boquilha ou máscara bem ajustada, ainda mais junto de beta-2 nebulizado (bula). **Sozinho não serve para resgate rápido** (CIMA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,17 +18,24 @@ atualizado: 2026-12-30
 
 - Adulto e criança acima de 6 anos; em regra não passar de 12 jatos (240 mcg) por dia (bula).
 - Necessidade crescente de dose pede outro tratamento (bula).
-- Nebulização, acima de 12 anos: 40 gotas (0,5 mg) 3–4×/dia (bula).
+- Nebulização, acima de 12 anos: 40 gotas 3–4×/dia; preparo no bloco abaixo (bula).
 
 ### Crise
 
 - Dose adulto e quando somar: [crise de asma e DPOC](#tema-asma-dpoc-crise).
 - Repetir até estabilizar; acima de **2 mg/dia** só sob supervisão médica (bula).
-- Nebulização, 6–12 anos: 20 gotas (0,25 mg); abaixo de 6: 8–20 gotas (0,1–0,25 mg), junto do beta-2. Abaixo de 12 anos, mais de 1 mg/dia só sob supervisão (bula).
+- Abaixo de 12 anos, mais de 1 mg/dia só sob supervisão (bula).
 
-### Dispositivo e técnica
+### Nebulização
 
-- Nebulizar só por boquilha ou máscara ajustada, sem deixar a névoa chegar aos olhos (bula).
+> [!dose] Adulto: 40 gotas (0,5 mg) + SF até 3–4 mL (bula)
+
+- Colocar: acima de 12 anos, 40 gotas (0,5 mg); 6–12 anos, 20 gotas (0,25 mg); abaixo de 6, 8–20 gotas (0,1–0,25 mg) (bula).
+- Completar: SF 0,9% até 3–4 mL (bula).
+- Gás: O₂ 6–8 L/min (bula); com hipercapnia ou acidose, **ar comprimido** (BTS).
+- Duração: até acabar a solução; a bula não fixa os minutos.
+- Pode ir no mesmo nebulizador com salbutamol ou fenoterol; não misturar com cromoglicato (bula).
+- Boquilha ou máscara ajustada, **sem névoa nos olhos** (bula).
 
 ### Pediatria
 
@@ -38,7 +45,7 @@ atualizado: 2026-12-30
 ### Apresentações
 
 - Spray 20 mcg/jato (cerca de 200 jatos) (bula).
-- Solução para nebulização 0,25 mg/mL, frasco de 20 mL: 20 gotas = 1 mL (bula). Diluir em SF até 3–4 mL (bula).
+- Solução para nebulização 0,25 mg/mL, frasco de 20 mL: 20 gotas = 1 mL (bula).
 - No SUS: os dois (RENAME).
 
 ## Ajustes
@@ -80,4 +87,4 @@ atualizado: 2026-12-30
 
 - Atrovent, Alvent, Iprabon (MS 2009).
 
-**Fontes:** bula-ipratropio-teuto, cima-ipratropio-neb, cima-ipratropio-mdi, ms-cab25-drc, rename-2024
+**Fontes:** bula-ipratropio-teuto, cima-ipratropio-neb, cima-ipratropio-mdi, bts-oxigenio-2017, ms-cab25-drc, rename-2024
