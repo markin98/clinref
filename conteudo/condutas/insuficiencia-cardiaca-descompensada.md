@@ -56,11 +56,9 @@ Use diante de IC que piorou, ou de quadro novo de dispneia e congestão com susp
 
 ### 4. Edema agudo de pulmão
 
-> [!resumo] VNI, diurético e vasodilatador · sem morfina de rotina
+> [!resumo] Tem conduta própria
 
-- Oxigênio se hipoxemia, **VNI** (passo 1), diurético e vasodilatador EV; controlar a PA.
-- PA muito alta: a diretriz brasileira admite **[nitroglicerina](#farmaco-nitroglicerina) em bolus de 1–2 mg EV**, com PA monitorizada. Confirmar antes que não usou inibidor de PDE-5.
-- **Não usar morfina de rotina** (associada a piores desfechos). Só para dor intensa ou ansiedade refratária, em paciente selecionado: [morfina](#farmaco-morfina).
+- Ver [edema agudo de pulmão](#tema-edema-agudo-pulmao).
 
 ### 5. Tratamento
 
