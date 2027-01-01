@@ -27,7 +27,7 @@ atualizado: 2026-12-31
 
 - Manutenção de 4 meses (10 na meningoencefálica e osteoarticular); rifampicina 15 (10–20) e isoniazida 10 (7–15) mg/kg/dia, ajustadas pelas faixas do Manual (MS), sem passar de 600 e 300 mg.
 
-### Apresentações e preparo
+### Apresentações
 
 - **150/75 mg** e **300/150 mg** (rifampicina/isoniazida) (MS).
 - O de 300/150 mg é só para **≥ 10 anos e ≥ 20 kg**; contém lecitina de soja e corante ponceau 4R (bula).

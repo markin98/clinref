@@ -18,7 +18,7 @@ atualizado: 2026-12-31
 - Evitar com alimentos; não partir nem mastigar (bula-allegra-d).
 - Componentes: [fexofenadina](#farmaco-fexofenadina) e pseudoefedrina.
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de fexofenadina 60 mg + pseudoefedrina 120 mg, caixa com 10 (bula-allegra-d). A versão de 24 horas não foi conferida.
 

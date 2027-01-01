@@ -64,7 +64,7 @@ atualizado: 2026-12-30
 - Manter por 48–72 h depois de sumirem os sintomas (bula).
 - *Streptococcus pyogenes*: pelo menos 10 dias (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 500 e 875 mg; suspensão de 125 e 250 mg/5 mL, entre outras. Calcular pela concentração dispensada (bula americana).
 - Tomar no início da refeição para reduzir intolerância gástrica (bula).

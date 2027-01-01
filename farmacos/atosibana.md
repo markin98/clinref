@@ -23,7 +23,7 @@ atualizado: 2026-12-31
 
 - Menores de 18 anos: eficácia e segurança não estabelecidas (ema-atosibana).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco de 6,75 mg em 0,9 mL (bolus) e concentrado de 37,5 mg em 5 mL (infusão) (ema-atosibana).
 

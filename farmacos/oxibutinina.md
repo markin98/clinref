@@ -82,7 +82,7 @@ atualizado: 2026-12-30
 - Cetoconazol e outros inibidores do CYP3A4: sobem o nível (bula).
 - Metoclopramida e procinéticos: efeito antagonizado (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Agitação, delirium, convulsão, febre, arritmia, retenção e coma; carvão ativado e suporte (bula). Ver [toxíndromes](#tema-toxindromes-antidotos).
 

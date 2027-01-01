@@ -19,7 +19,7 @@ atualizado: 2027-01-01
 - Associado ao [tiotrópio](#farmaco-tiotropio) no mesmo inalador (cima-spiolto).
 - Conduta: [Asma e DPOC: manutenção](#tema-asma-dpoc-manutencao).
 
-### Apresentações e preparo
+### Apresentações
 
 - Striverdi Respimat, 2,5 mcg por jato, refil de 4 mL com inalador (cmed-pmc-2026).
 - Antes do primeiro uso, acionar para o chão até sair a névoa e repetir 3 vezes; parado por mais de 3 dias, 1 jato antes (fda-olodaterol).

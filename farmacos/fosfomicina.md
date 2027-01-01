@@ -22,7 +22,7 @@ atualizado: 2026-12-30
 
 > [!dose] 3 g VO 3 h antes e 3 g 24 h depois (bula espanhola)
 
-### Apresentações e preparo
+### Apresentações
 
 - Envelope de 3 g de granulado.
 - Dissolver em um copo de água e tomar na hora; nunca seco (bula).

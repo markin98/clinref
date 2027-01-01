@@ -45,7 +45,7 @@ atualizado: 2026-12-30
 - Discutir com o centro de intoxicações; uso fora de bula (Utah Poison Control).
 - Como anti-histamínico: **contraindicada no recém-nascido e no prematuro** (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Sem forma parenteral: só VO ou sonda (Utah Poison Control).
 - Solução oral de 2 mg/5 mL é a forma preferida por sonda; comprimido de 2 ou 4 mg, triturado (CIUSSS; bula).

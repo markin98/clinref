@@ -44,7 +44,7 @@ atualizado: 2026-12-30
 
 - Começar 1–2 dias antes, manter na área e por 4 semanas depois; até 4 meses de viagem (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - A concentração varia com o produto; a bula consultada tem comprimidos de 50, 150 e 200 mg (bula americana).
 - Tomar com bastante líquido para não lesar o esôfago; se irritar o estômago, com comida ou leite (bula).
@@ -98,14 +98,14 @@ atualizado: 2026-12-30
 
 ## Sobre
 
+### Mecanismo
+
+- Inibe a síntese proteica na subunidade 30S (bula).
+
 ### Espectro
 
 - Clamídia, micoplasma, riquétsias, espiroquetas, *V. cholerae* e parte dos gram-negativos e do pneumococo; bacteriostático (bula).
 - Resistência comum em vários grupos: confirmar sensibilidade (bula).
-
-### Mecanismo
-
-- Inibe a síntese proteica na subunidade 30S (bula).
 
 ### Farmacocinética
 

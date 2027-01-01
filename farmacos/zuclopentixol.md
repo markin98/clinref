@@ -67,7 +67,7 @@ atualizado: 2026-12-31
 
 - **Não recomendado** para menores de 18 anos: não há experiência clínica (bula BR; CIMA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** Clopixol comprimidos revestidos de **10 e 25 mg** (dicloridrato; caixa com 2 cartelas de 10) (bula BR).
 - **Brasil:** Clopixol Acuphase **50 mg/mL** (acetato; ampola de 1 mL em óleo vegetal de triglicerídeos de cadeia média) e Clopixol Depot **200 mg/mL** (decanoato; ampola de 1 mL no mesmo veículo) (bula BR).

@@ -35,7 +35,7 @@ atualizado: 2026-12-31
 
 - Alternativa quando não se usa a tripla combinação ou a [hidroquinona](#farmaco-hidroquinona). Conduta: [Melasma](#tema-melasma).
 
-### Apresentações e preparo
+### Apresentações
 
 - Creme 200 mg/g (20%) e gel 150 mg/g (15%), bisnaga de 30 g. O creme vale 6 meses depois de aberto (bula).
 

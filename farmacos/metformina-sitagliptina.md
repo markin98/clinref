@@ -19,7 +19,7 @@ atualizado: 2026-12-31
 - Vindo de metformina: sitagliptina 50 mg 2×/dia com a metformina já em uso (bula-janumet).
 - Componentes: [sitagliptina](#farmaco-sitagliptina) e [metformina](#farmaco-metformina).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 50/500, 50/850 e 50/1.000 mg de sitagliptina/metformina (bula-janumet).
 
@@ -33,11 +33,6 @@ atualizado: 2026-12-31
 
 - Insuficiência hepática: contraindicado (bula-janumet).
 
-### Perioperatório e contraste
-
-- Suspender 48 h antes de cirurgia eletiva de grande porte; retomar 48 h depois, com função renal reavaliada (bula-janumet).
-- Suspender temporariamente para contraste iodado (bula-janumet).
-
 ## Segurança
 
 ### Contraindicações
@@ -49,3 +44,9 @@ atualizado: 2026-12-31
 - Com sulfonilureia ou insulina: hipoglicemia (bula-janumet).
 
 **Fontes:** bula-janumet
+
+### Perioperatório
+
+- Suspender 48 h antes de cirurgia eletiva de grande porte; retomar 48 h depois, com função renal reavaliada (bula-janumet).
+- Suspender temporariamente para contraste iodado (bula-janumet).
+

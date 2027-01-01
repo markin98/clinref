@@ -34,7 +34,7 @@ atualizado: 2027-01-01
 
 - Mesma lógica de tabela (fda-omalizumabe).
 
-### Apresentações e preparo
+### Apresentações
 
 - Brasil: pó para solução 75 e 150 mg; seringa preenchida 75 mg/0,5 mL e 150 mg/1 mL (cmed-pmc-2026).
 - Frasco de 150 mg: reconstituir com água para injeção; entrega 150 mg em 1,2 mL (fda-omalizumabe).

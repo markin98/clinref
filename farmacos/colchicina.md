@@ -44,7 +44,7 @@ Comprimido de 0,5 mg (bula). A bula dos EUA usa 0,6 mg.
 - Gota: sem dose estabelecida (bula estrangeira).
 - Febre familiar do Mediterrâneo, com especialista: < 5 anos 0,5 mg/dia; 5–10 anos 1 mg/dia; > 10 anos 1,5 mg/dia (bula AEMPS).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 0,5 mg; o genérico brasileiro consultado não deve ser partido (bula). Há de 1 mg na Espanha (bula AEMPS).
 

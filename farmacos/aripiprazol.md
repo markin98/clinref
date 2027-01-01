@@ -82,7 +82,7 @@ atualizado: 2026-12-30
 - **De outro antipsicótico para o aripiprazol:** não há dados sistemáticos. Suspender o anterior de uma vez pode servir a alguns; outros pedem retirada mais gradual. Em todos os casos, **reduzir ao mínimo a sobreposição** (bula BR; bula EUA).
 - **Ao entrar ou sair de inibidor ou indutor da CYP:** ver Segurança, Interações.
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** Abilify, comprimidos de 10, 15 e 20 mg (embalagens de 10 ou 30) e de 30 mg (30) (bula BR). Aristab, comprimidos de 10 e 15 mg (10, 30 ou 60) e de 20 e 30 mg (30), e suspensão oral de 1 mg/mL em frasco de 100 ou 150 mL com seringa dosadora (bula BR). As bulas brasileiras não listam comprimidos de 2 e 5 mg.
 - Comprimido: via oral, sem partir, abrir ou mastigar (bula BR). Suspensão: agitar e usar a seringa que vem na caixa (bula BR).

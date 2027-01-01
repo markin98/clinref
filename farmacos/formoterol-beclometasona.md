@@ -29,7 +29,7 @@ atualizado: 2026-12-31
 
 - Adulto (bula-fostair).
 
-### Apresentações e preparo
+### Apresentações
 
 - Spray com 100/6 mcg por jato, 120 doses; há pó inalatório (DPI) (bula-fostair).
 - Spray novo ou parado há 14 dias ou mais: testar antes (bula-fostair).

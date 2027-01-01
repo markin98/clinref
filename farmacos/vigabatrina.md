@@ -34,7 +34,7 @@ atualizado: 2026-12-31
 
 - Retirar aos poucos; nos estudos, 1 g/dia por semana no adulto (bula FDA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 500 mg (bula; CMED).
 

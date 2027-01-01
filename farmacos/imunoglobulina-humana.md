@@ -32,7 +32,7 @@ atualizado: 2026-12-31
 
 - Sem rotina: benefício incerto; decidir com especialista. Ver [Farmacodermias graves](#tema-farmacodermia-grave).
 
-### Apresentações e preparo
+### Apresentações
 
 - Blauimuno 50 mg/mL: frascos de 50 mL (2,5 g) e 100 mL (5 g) (bula). O PCDT cita frascos de 0,5, 1, 2,5 e 5 g (PCDT).
 - Começar a **0,5 mL/kg/h por 20 min**, subir para 1 mL/kg/h por 20 min e, se tolerar, até 3 mL/kg/h na primeira vez (bula).

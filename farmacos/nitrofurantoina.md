@@ -28,7 +28,7 @@ atualizado: 2026-12-30
 - Ver [ITU](#tema-itu).
 - **As bulas divergem:** a brasileira admite uso prolongado com dose reduzida (100 mg ao deitar) e pede vigilância pulmonar e hepática (bula BR); a espanhola contraindica uso contínuo (> 7 dias) ou intermitente pela toxicidade (bula espanhola).
 
-### Apresentações e preparo
+### Apresentações
 
 - Brasil: cápsula de 100 mg (Macrodantina), sem partir nem abrir (bula BR).
 - Comprimido de 50 mg e suspensão de 10 mg/mL (Espanha); cápsula de 100 mg de liberação modificada (EUA).

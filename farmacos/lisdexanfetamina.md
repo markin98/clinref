@@ -38,7 +38,7 @@ atualizado: 2026-12-30
 - Indicada a partir de 6 anos; não é recomendada abaixo disso (bula).
 - Acompanhar peso e altura: houve perda de peso dose-dependente e possível lentidão do crescimento; se não crescer ou ganhar peso como esperado, pode ser preciso interromper (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - **No Brasil (Venvanse):** cápsulas duras de 30, 50 e 70 mg, em caixa de 28; a bula brasileira não traz comprimido mastigável (bula BR do paciente).
 - Nos EUA: cápsulas de 10, 20, 30, 40, 50, 60 e 70 mg e comprimidos mastigáveis de 10, 20, 30, 40, 50 e 60 mg (bula EUA).

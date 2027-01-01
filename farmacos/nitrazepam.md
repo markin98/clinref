@@ -47,20 +47,24 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
+### Renal
+
+- Na doença renal crônica, a dose pode precisar ser menor (bula RU). A bula brasileira diz só que a posologia deve ser adaptada à função renal e hepática (bula BR).
+
+### Hepático
+
+- **Contraindicado na insuficiência hepática grave**; na doença hepática crônica, a dose pode precisar ser menor, porque a meia-vida pode aumentar (bula BR; bula RU).
+
+### Respiratório
+
+- Na insuficiência pulmonar crônica, a dose pode precisar ser menor (bula RU).
+
 ### Idoso
 
 - **Não mais que a metade da dose normal do adulto** (bula BR). Com lesão cerebral orgânica, no máximo 5 mg (bula RU).
 - O idoso fica mais sensível ao efeito central, em parte por fatores farmacocinéticos: meia-vida plasmática de 40 h e volume de distribuição de 4,8 L/kg, contra 2–2,5 L/kg no jovem (bula RU).
 - Risco de queda e de fratura de quadril pelo efeito relaxante muscular, ao levantar de noite (bula RU).
 - Nos idosos com lesão cerebral orgânica ou cardiorrespiratória, adaptar a dose à tolerância, que varia muito (bula BR).
-
-### Hepático
-
-- **Contraindicado na insuficiência hepática grave**; na doença hepática crônica, a dose pode precisar ser menor, porque a meia-vida pode aumentar (bula BR; bula RU).
-
-### Renal e pulmonar
-
-- Na doença renal crônica e na insuficiência pulmonar crônica, a dose pode precisar ser menor (bula RU). A bula brasileira diz só que a posologia deve ser adaptada à função renal e hepática (bula BR).
 
 ### Gestação
 

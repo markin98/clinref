@@ -41,7 +41,7 @@ atualizado: 2026-12-31
 - Outras indicações: 0,14–2 mg/kg/dia (ou 4–60 mg/m²/dia) em 3–4 tomadas (bula-prednisolona-uniaoquimica).
 - Síndrome nefrótica (bula): 60 mg/m²/dia em 3 tomadas por 4 semanas, depois 40 mg/m² em dias alternados por 4 semanas (bula-prednisolona-uniaoquimica).
 
-### Apresentações e preparo
+### Apresentações
 
 - Solução oral 3 mg/mL (4,02 mg do fosfato sódico), frascos de 60, 100 ou 120 mL com seringa (bula-prednisolona-uniaoquimica).
 

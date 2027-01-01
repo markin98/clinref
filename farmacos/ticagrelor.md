@@ -35,7 +35,7 @@ atualizado: 2026-12-30
 
 - Não estabelecido abaixo de 18 anos (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 90 mg (bula). Pode ser triturado em água e dado na hora, inclusive por sonda nasogástrica (bula).
 

@@ -36,7 +36,7 @@ atualizado: 2026-12-31
 
 - Vai na dose fixa do esquema: ver [TDF/3TC](#farmaco-tenofovir-lamivudina) e [Acidente perfurocortante](#tema-acidente-perfurocortante) (MS).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 150 mg (sulcado) e 300 mg; solução oral 10 mg/mL (bula EUA).
 - No SUS: TDF/3TC 300/300 mg, AZT/3TC 300/150 mg e dolutegravir/3TC 50/300 mg (MS).

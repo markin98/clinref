@@ -19,7 +19,7 @@ sus: RENAME
 - O texto do MSD não separa adulto de criança nem dá teto: na dúvida, ficar na ponta baixa da faixa.
 - Conduta: [Carências no uso de álcool](#tema-carencias-alcool).
 
-### Apresentações e preparo
+### Apresentações
 
 - RENAME: sulfato de zinco em comprimido mastigável de 10 mg, xarope com 4 mg/mL de zinco elementar e solução injetável (RENAME 2024).
 

@@ -67,7 +67,7 @@ atualizado: 2026-12-30
 
 - Segurança e eficácia em crianças e adolescentes não foram estabelecidas (bula BR; bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** Leponex, comprimido de 25 mg (caixa com 20) e de 100 mg (caixa com 30), ambos com sulco; o comprimido partido deve ser consumido no mesmo dia ou no seguinte, e não deve ser mastigado (bula BR).
 - **EUA:** Clozaril, comprimido de 25 mg e de 100 mg, com sulco (bula EUA). Também existem genéricos em comprimido orodispersível e uma suspensão oral (Versacloz) no DailyMed; as bulas desses não foram lidas.

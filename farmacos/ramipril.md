@@ -120,7 +120,7 @@ atualizado: 2026-12-30
 
 - Creatinina e potássio; na estenose de artéria renal, função renal nas primeiras semanas (bula EUA).
 
-### Superdose
+### Superdose e reversão
 
 - Hipotensão; suporte (bula EUA).
 

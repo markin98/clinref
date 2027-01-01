@@ -29,7 +29,7 @@ atualizado: 2027-01-01
 
 - Segurança e eficácia não estabelecidas (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Suspensão oftálmica 5% (50 mg/mL), frasco de 15 mL, com cloreto de benzalcônio (bula EUA).
 - **Agitar antes de usar**; guardar entre 2 e 24 °C, sem congelar, longe da luz (bula EUA).

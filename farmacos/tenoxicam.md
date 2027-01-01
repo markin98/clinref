@@ -41,7 +41,7 @@ atualizado: 2027-01-01
 
 - **Contraindicado em menores de 18 anos** (bula Tilatil).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido revestido 20 mg (Tilatil): com ou logo após refeição; não partir.
 - Pó liofilizado de 20 ou 40 mg com diluente de 2 mL, IM ou EV (bula Cristália).

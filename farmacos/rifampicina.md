@@ -52,7 +52,7 @@ atualizado: 2026-12-31
 
 - Associada a outros antibióticos; dose em [Endocardite](#tema-endocardite).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsula de **300 mg** (MS). Suspensão oral **20 mg/mL**, frasco de 50 mL com copo-medida (bula).
 - **Em jejum** (1 h antes ou 2 h depois de comer); refeição leve se houver desconforto. Agitar a suspensão (bula).

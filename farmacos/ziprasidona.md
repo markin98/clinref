@@ -32,7 +32,7 @@ atualizado: 2026-12-31
 - Manter a dose em que o paciente estabilizou e reavaliar periodicamente a necessidade do tratamento (bula).
 - Para depressão bipolar não há indicação na bula consultada; não extrapolar a dose de esquizofrenia (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsulas de 20, 40, 60 e 80 mg; tomar com alimento, que aumenta a absorção (bula).
 

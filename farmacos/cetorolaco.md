@@ -60,7 +60,7 @@ atualizado: 2027-01-01
 - Só acima de 16 anos (bula BR).
 - 16 anos ou mais: 1 mg/kg IM (máx. 30 mg) ou 0,5–1 mg/kg EV (máx. 15 mg); máximo 90 mg/dia, ou 60 mg se < 50 kg ou renal (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 30 mg/1 mL; comprimido de 10 mg (bula ES).
 - IM lenta e profunda (bula BR).

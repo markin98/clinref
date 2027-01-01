@@ -67,7 +67,7 @@ atualizado: 2026-12-30
 - Alfabloqueador ([tansulosina](#farmaco-tansulosina), [doxazosina](#farmaco-doxazosina)) e anti-hipertensivo: somam hipotensão (bula).
 - Ritonavir, cetoconazol, itraconazol, saquinavir e eritromicina: sobem o nível (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Suporte; diálise não remove (bula).
 

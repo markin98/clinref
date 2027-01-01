@@ -36,7 +36,7 @@ atualizado: 2026-12-31
 
 - O normal no SUS é a dose fixa: [RHZE](#farmaco-rhze) e [RH](#farmaco-rifampicina-isoniazida) ([Tuberculose](#tema-tuberculose)).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de **100 e 300 mg** (o de 300 mg é sulcado) (bula). Duas concentrações: conferir na dispensação (MS).
 - Criança que não engole: macerar 1 comprimido de **100 mg** em 5 mL de água potável = **20 mg/mL**; aspirar o volume prescrito com seringa (MS).

@@ -39,26 +39,26 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
+### Renal
+
+- Não houve acúmulo de zopiclona nem de seus metabólitos, mas o tratamento começa com **3,75 mg** (bula BR; CIMA).
+- A zopiclona é removida por hemodiálise, mas isso não serve para tratar superdose, pelo grande volume de distribuição (bula BR; CIMA).
+
 ### Hepático
 
 - **Dose inicial de 3,75 mg**, podendo subir a 7,5 mg se necessário (bula BR; CIMA).
 - Em cirróticos, a depuração plasmática cai cerca de 40%, por menor desmetilação (bula BR; CIMA).
 - **Insuficiência grave: contraindicado**, pelo risco de encefalopatia (CIMA); a bula brasileira também a contraindica (bula BR).
 
-### Renal
+### Respiratório
 
-- Não houve acúmulo de zopiclona nem de seus metabólitos, mas o tratamento começa com **3,75 mg** (bula BR; CIMA).
-- A zopiclona é removida por hemodiálise, mas isso não serve para tratar superdose, pelo grande volume de distribuição (bula BR; CIMA).
+- Dose inicial de 3,75 mg, podendo subir a 7,5 mg, pelo risco de depressão respiratória (bula BR; CIMA). Insuficiência respiratória (sem o adjetivo "crônica") é contraindicação (ver Segurança).
 
 ### Idoso
 
 - **Dose inicial de 3,75 mg**, podendo subir a 7,5 mg (bula BR; CIMA).
 - A meia-vida chega a cerca de 7 h, sem acúmulo com doses repetidas (bula BR; CIMA).
 - Reações psiquiátricas e paradoxais são mais prováveis, e quedas ocorrem sobretudo em idosos (bula BR; CIMA).
-
-### Insuficiência respiratória crônica
-
-- Dose inicial de 3,75 mg, podendo subir a 7,5 mg, pelo risco de depressão respiratória (bula BR; CIMA). Insuficiência respiratória (sem o adjetivo "crônica") é contraindicação (ver Segurança).
 
 ### Gestação
 

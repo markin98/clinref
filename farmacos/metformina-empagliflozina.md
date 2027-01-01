@@ -20,7 +20,7 @@ atualizado: 2026-12-31
 - Com sulfonilureia ou insulina, pode ser preciso reduzi-las (bula-jardiance-duo).
 - Componentes: [empagliflozina](#farmaco-empagliflozina) e [metformina](#farmaco-metformina).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 5/850, 12,5/850 e 12,5/1.000 mg, caixas com 60 (bula-jardiance-duo).
 

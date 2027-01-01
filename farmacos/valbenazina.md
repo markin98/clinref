@@ -30,13 +30,13 @@ atualizado: 2027-01-01
 
 ## Ajustes
 
-### Hepático
-
-- Child-Pugh 7–15: **40 mg/dia** (bula americana).
-
 ### Renal
 
 - Sem ajuste, inclusive na insuficiência grave (bula americana).
+
+### Hepático
+
+- Child-Pugh 7–15: **40 mg/dia** (bula americana).
 
 ### Idoso
 

@@ -81,7 +81,7 @@ atualizado: 2027-01-01
 - Esofagite por 8 semanas (10–20 kg: 10 mg); a partir de 10 kg (CIMA).
 - A partir de 12 anos: doses de adulto no refluxo; H. pylori, 20 mg 2×/dia (CIMA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de liberação retardada de 20 e 40 mg; não partir nem mastigar; pode dispersar em meio copo de água sem gás e dar em até 30 min, também por sonda nasoenteral (bula).
 - Granulado de 10 mg para suspensão (CIMA).

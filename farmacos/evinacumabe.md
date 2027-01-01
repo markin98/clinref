@@ -25,7 +25,7 @@ atualizado: 2027-01-01
 
 - Aplicar assim que possível e contar 4 semanas a partir dela (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frascos de uso único de 345 mg/2,3 mL e 1.200 mg/8 mL (150 mg/mL) (bula EUA).
 - Diluir em SF 0,9% ou SG 5%, concentração final de 0,5 a 20 mg/mL; misturar por inversão, sem agitar (bula EUA).

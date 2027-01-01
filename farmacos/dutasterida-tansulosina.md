@@ -19,7 +19,7 @@ atualizado: 2026-12-31
 - Reduz o risco de retenção urinária aguda e de cirurgia (bula-combodart).
 - Componentes: [dutasterida](#farmaco-dutasterida) e [tansulosina](#farmaco-tansulosina).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsula com dutasterida 0,5 mg + cloridrato de tansulosina 0,4 mg, caixas com 7, 30 ou 90 (bula-combodart).
 

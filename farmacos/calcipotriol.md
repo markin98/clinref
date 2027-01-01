@@ -24,7 +24,7 @@ atualizado: 2026-12-31
 
 - Segurança e eficácia não estabelecidas; criança absorve proporcionalmente mais (bula, dailymed-calcipotriol).
 
-### Apresentações e preparo
+### Apresentações
 
 - Pomada 50 mcg/g (0,005%), bisnaga de 30 g (bula).
 

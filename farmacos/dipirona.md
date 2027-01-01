@@ -50,7 +50,7 @@ atualizado: 2027-01-01
 - **Contraindicada < 3 meses ou < 5 kg.** **De 3 a 11 meses ou < 9 kg: nunca EV**, só IM (bula BR).
 - Gotas de 500 mg/mL: 1 gota = 25 mg (EMA 2018; CIMA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 2 ou 5 mL a 500 mg/mL (bula BR) · comprimido de 500 mg · gotas 500 mg/mL, 1 mL = 20 gotas (RENAME).
 - IM profunda. **Nunca intra-arterial** (necrose) (CIMA).

@@ -43,16 +43,16 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
+### Hepático e renal
+
+- Considerar a doença hepática e a renal, que são mais frequentes no idoso, ao escolher a dose (bula EUA).
+- Sem ajuste numérico na bula americana (bula EUA).
+
 ### Idoso
 
 - Dose inicial menor e aumento cauteloso (bula EUA).
 - A idade abaixo de 80 anos não muda de forma importante a cinética; acima de 80, a meia-vida sobe por maior volume de distribuição e queda de 50% da depuração do fármaco livre (bula EUA).
 - Pode haver hipotensão, rara, mas importante no idoso e em quem não tolera queda de pressão (bula EUA).
-
-### Hepático e renal
-
-- Considerar a doença hepática e a renal, que são mais frequentes no idoso, ao escolher a dose (bula EUA).
-- Sem ajuste numérico na bula americana (bula EUA).
 
 ### Gestação
 

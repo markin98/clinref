@@ -54,13 +54,13 @@ atualizado: 2026-12-30
 
 - Mononitrato: sem ajuste (bula EUA).
 
-### Lactação
-
-- Não se sabe se passa para o leite; cautela (bula EUA).
-
 ### Gestação
 
 - Categoria C (bula BR).
+
+### Lactação
+
+- Não se sabe se passa para o leite; cautela (bula EUA).
 
 ## Segurança
 

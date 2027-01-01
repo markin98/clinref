@@ -62,7 +62,7 @@ atualizado: 2026-12-31
 
 - Bula europeia: não recomendado abaixo de 17 anos (bula europeia). Bula americana: tratamento de TEV a partir de 1 ano e 10 kg, 0,1 mg/kg SC 1×/dia, ajustado por anti-Xa (FDA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Seringas preenchidas: 1,5 mg/0,3 mL, 2,5 mg/0,5 mL, 5 mg/0,4 mL, 7,5 mg/0,6 mL (bula europeia) e 10 mg (CMED).
 - SC profundo na parede abdominal, deitado, alternando os lados; **não expulsar a bolha de ar** (bula europeia). **Nunca IM** (bula europeia).
@@ -83,10 +83,6 @@ atualizado: 2026-12-31
 - Tabela da bula europeia. **A bula americana contraindica tudo com ClCr < 30** (FDA).
 - Hemodiálise aumenta a depuração em cerca de 20% (FDA).
 
-### Peso extremo
-
-- < 50 kg: mais sangramento (bula europeia); a bula americana **contraindica a profilaxia** (FDA).
-
 ### Hepático
 
 - Leve ou moderada: sem ajuste; grave: cautela (bula europeia).
@@ -94,6 +90,10 @@ atualizado: 2026-12-31
 ### Idoso
 
 - Sangra mais; meia-vida maior e função renal menor (bula europeia).
+
+### Peso extremo
+
+- < 50 kg: mais sangramento (bula europeia); a bula americana **contraindica a profilaxia** (FDA).
 
 ### Gestação
 

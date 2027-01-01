@@ -36,7 +36,7 @@ atualizado: 2026-12-31
 
 - Na hemorragia fetomaterna acima de 4 mL, somar ao 300 mcg; com hematologia ou banco de sangue (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - No Brasil há apresentações de **250 e 300 mcg** (MS). Rhophylac: seringa com 300 mcg em 2 mL (1.500 UI), **IM ou IV lenta** (bula). Outras marcas podem ser só IM: conferir a bula.
 - Guardar de 2 a 8 °C; deixar chegar à temperatura ambiente; observar o paciente por 20 minutos (bula).

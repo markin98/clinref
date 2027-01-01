@@ -52,7 +52,7 @@ atualizado: 2027-01-01
 - EV > 10 a 33 kg: 15 mg/kg por dose; máximo 60 mg/kg/dia, sem passar de 2 g (bula ES, EV).
 - EV: intervalo mínimo de 4 h (6 h se ClCr ≤ 30) (bula ES, EV).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 500 mg, 650 mg e 1 g (bula ES).
 - Solução oral pediátrica de 100 mg/mL: 15 mg/kg = 0,15 mL/kg (bula ES, pediátrica).

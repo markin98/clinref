@@ -35,7 +35,7 @@ atualizado: 2026-12-30
 
 - Não estudado na criança (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco de pó com diluente: **500 UI + 20 mL** ou **1.000 UI + 40 mL** de água estéril; reconstituído, fica a 20–31 UI/mL (bula). No SUS: 500 e 600 UI (RENAME).
 - Frascos à temperatura ambiente; reconstituir com o dispositivo de transferência; solução límpida a levemente opalescente; dose única, descartar a sobra (bula).

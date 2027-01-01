@@ -22,7 +22,7 @@ atualizado: 2026-12-31
 
 - Adulto e criança; a critério médico pode ir a 6.000 UI (MS).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco-ampola de 1 ou 2 mL com **250 UI**, líquida ou liofilizada (CRIE).
 - **IM**, em grupo muscular diferente do da vacina (CRIE).

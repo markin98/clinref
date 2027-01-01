@@ -30,7 +30,7 @@ atualizado: 2026-12-31
 
 - Teto de cada um: 900 mg por semana (bula americana). Abaixo de 2 anos não é usado (bula americana).
 
-### Apresentações e preparo
+### Apresentações
 
 - Isoniazida **100 e 300 mg** e rifapentina **150 mg**, comprimidos separados (MS).
 - Rifapentina com alimento; isoniazida de preferência em jejum (MS).

@@ -43,7 +43,7 @@ atualizado: 2026-12-31
 
 - Abaixo de 18 anos não é recomendada (bula BR); no TEV pediátrico o ensaio não demonstrou eficácia (FDA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos revestidos de **15, 30 e 60 mg** (bula BR). O de 15 mg serve para a transição para varfarina (bula BR).
 - Pode triturar e misturar em água ou purê de maçã, ou dar por sonda gástrica em um pouco de água; usar logo (estável por até 4 h) (bula BR).
@@ -61,10 +61,6 @@ atualizado: 2026-12-31
 
 - Dosar creatinina antes de começar e quando houver suspeita de mudança (desidratação, remédio novo) (bula BR).
 
-### Peso extremo
-
-- ≤ 60 kg: 30 mg/dia (bula BR).
-
 ### Hepático
 
 - Leve a moderada: 60 mg/dia (bula BR). Grave: não recomendada (bula BR).
@@ -73,6 +69,10 @@ atualizado: 2026-12-31
 ### Idoso
 
 - Sem ajuste pela idade (bula BR).
+
+### Peso extremo
+
+- ≤ 60 kg: 30 mg/dia (bula BR).
 
 ### Gestação
 

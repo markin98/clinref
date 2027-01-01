@@ -42,20 +42,20 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- **EUA:** no idoso ou debilitado, a dose total **não deve passar de 2 mg**. Em quem tem 65 anos ou mais, a exposição é 41% maior e a meia-vida chega a cerca de 9 h (bula EUA).
-- **Brasil:** a bula diz, em dois pontos, que em "pacientes até 65 anos" a dose inicial é 1 mg e **não deve ultrapassar 2 mg**, e que em "idosos com até 65 anos" ou debilitados e em quem usa inibidor potente da CYP3A4 a dose total não passa de 2 mg (bula BR). A bula também afirma que o medicamento é **contraindicado acima de 65 anos**, por falta de estudo de segurança e eficácia, e o texto é internamente inconsistente quanto à faixa etária: confirmar na bula vigente antes de prescrever ao idoso (bula BR).
-- Quedas: sonolência e rebaixamento da consciência elevam o risco, sobretudo no idoso (bula EUA).
+- Sem ajuste em qualquer grau de insuficiência renal, pois menos de 10% sai inalterado na urina (bula EUA; bula BR).
 
 ### Hepático
 
 - **EUA:** sem ajuste na insuficiência hepática leve ou moderada; **na grave, máximo 2 mg**, porque a exposição dobra (bula EUA).
 - **Brasil:** a segurança e a eficácia não foram estabelecidas em doença hepática, cirrose ou insuficiência hepática; a bula diz que o produto não deve ser usado na doença hepática grave nem com história de abuso de álcool e drogas (bula BR).
 
-### Renal
+### Idoso
 
-- Sem ajuste em qualquer grau de insuficiência renal, pois menos de 10% sai inalterado na urina (bula EUA; bula BR).
+- **EUA:** no idoso ou debilitado, a dose total **não deve passar de 2 mg**. Em quem tem 65 anos ou mais, a exposição é 41% maior e a meia-vida chega a cerca de 9 h (bula EUA).
+- **Brasil:** a bula diz, em dois pontos, que em "pacientes até 65 anos" a dose inicial é 1 mg e **não deve ultrapassar 2 mg**, e que em "idosos com até 65 anos" ou debilitados e em quem usa inibidor potente da CYP3A4 a dose total não passa de 2 mg (bula BR). A bula também afirma que o medicamento é **contraindicado acima de 65 anos**, por falta de estudo de segurança e eficácia, e o texto é internamente inconsistente quanto à faixa etária: confirmar na bula vigente antes de prescrever ao idoso (bula BR).
+- Quedas: sonolência e rebaixamento da consciência elevam o risco, sobretudo no idoso (bula EUA).
 
 ### Gestação
 

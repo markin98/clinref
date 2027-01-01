@@ -31,7 +31,7 @@ atualizado: 2026-12-31
 
 - O MS indica o tenofovir a partir de **35 kg**: mesma dose do adulto (MS; bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido em dose fixa de **300 mg de tenofovir (TDF) + 300 mg de lamivudina** (MS).
 - Também no SUS a “3 em 1” com [efavirenz](#farmaco-efavirenz) (300/300/600 mg), 1×/dia (MS).

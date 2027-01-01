@@ -38,7 +38,7 @@ atualizado: 2026-12-30
 
 - Esquema na conduta [IST](#tema-ist).
 
-### Apresentações e preparo
+### Apresentações
 
 - Gel oral 20 mg/g e creme 20 mg/g (bula AEMPS).
 

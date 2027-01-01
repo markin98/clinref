@@ -30,7 +30,7 @@ atualizado: 2026-12-30
 
 - Oncocercose: 150 mcg/kg em dose única (bula). Microfilaremia por *W. bancrofti*, em campanha: 150–200 mcg/kg a cada 6 meses (bula espanhola).
 
-### Apresentações e preparo
+### Apresentações
 
 - Tomar em jejum, com água; sem comer 2 h antes e depois (bula).
 - Abaixo de 6 anos, triturar o comprimido (bula espanhola).

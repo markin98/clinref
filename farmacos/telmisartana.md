@@ -86,7 +86,7 @@ atualizado: 2026-12-30
 
 - Pressão, eletrólitos e função renal no paciente de risco (bula EUA).
 
-### Superdose
+### Superdose e reversão
 
 - Hipotensão, tontura, taquicardia ou bradicardia vagal; suporte. Hemofiltração não remove (bula EUA).
 

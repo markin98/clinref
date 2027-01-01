@@ -19,7 +19,7 @@ atualizado: 2026-12-31
 - Titular com intervalo mínimo de 2 semanas; com ou sem comida (bula-benicar-anlo).
 - Componentes: [olmesartana](#farmaco-olmesartana) e [anlodipino](#farmaco-anlodipino).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 20/5, 40/5 e 40/10 mg; não partir nem mastigar (bula-benicar-anlo).
 

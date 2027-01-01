@@ -43,7 +43,7 @@ atualizado: 2027-01-01
 
 - Sem dados (bula americana).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Hoje a lista de preços da Anvisa só traz spray nasal** de calcitonina sintética de salmão, 200 UI por dose; sem injetável (cmed-precos-2026-12). As doses injetáveis desta ficha dependem de produto disponível no serviço.
 - A bula brasileira antiga descrevia seringa de 100 UI/mL e spray nasal de 200 UI por jato.

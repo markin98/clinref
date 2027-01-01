@@ -26,7 +26,7 @@ atualizado: 2026-12-31
 - Homem adulto; estudada dos 18 aos 50 anos; avaliar com pelo menos 6 meses (bula-avodart).
 - Conduta: [Queda de cabelo](#tema-alopecia).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsula mole de 0,5 mg, caixas com 10, 30 ou 90 (bula-avodart).
 

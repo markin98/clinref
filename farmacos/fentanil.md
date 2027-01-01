@@ -61,14 +61,6 @@ atualizado: 2027-01-01
 
 ## Ajustes
 
-### Idoso
-
-- Acima de 65 anos e debilitado: reduzir a dose inicial (bula BR).
-
-### Peso extremo
-
-- **Obesidade: dosar pela massa magra estimada**, não pelo peso total (bula BR).
-
 ### Renal
 
 - Insuficiência renal: considerar dose menor e vigiar toxicidade (bula BR).
@@ -76,6 +68,14 @@ atualizado: 2027-01-01
 ### Hepático
 
 - Insuficiência hepática: titular com cuidado e monitorar por mais tempo (bula BR).
+
+### Idoso
+
+- Acima de 65 anos e debilitado: reduzir a dose inicial (bula BR).
+
+### Peso extremo
+
+- **Obesidade: dosar pela massa magra estimada**, não pelo peso total (bula BR).
 
 ### Gestação
 

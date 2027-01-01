@@ -31,7 +31,7 @@ atualizado: 2026-12-30
 - 1.200.000 UI IM a cada 4 semanas; considerar a cada 3 semanas com recorrência, múltiplos surtos ou valvopatia grave (bula BR).
 - Indicação, faixa de peso e duração: conduta [Febre reumática](#tema-febre-reumatica).
 
-### Apresentações e preparo
+### Apresentações
 
 - Pó de 600.000 e 1.200.000 UI: reconstituir com 3,6 mL e 3,2 mL de água (volume final de 4 mL) (bula BR).
 - Ressuspender ao lado do paciente e **aplicar em até 2 minutos** (bula BR).

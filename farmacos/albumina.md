@@ -45,7 +45,7 @@ atualizado: 2026-12-31
 - Antes da exsanguineotransfusão: 1 g/kg cerca de 1 h antes (bula americana da 25%); a bula Blaubimax traz 5–14 mL/kg da 20%, 30 min antes.
 - Criança com infecção e hipoperfusão: não usar para reduzir mortalidade (ICTMG 2024).
 
-### Apresentações e preparo
+### Apresentações
 
 - 20% (200 mg/mL): frasco de 50 mL = 10 g (bula Hemobrás); Blaubimax em 10, 50 e 100 mL (bula Blaubimax).
 - Outras concentrações (5%, 25%) existem fora do Brasil (bula americana); conferir a disponível.

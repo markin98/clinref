@@ -48,7 +48,7 @@ atualizado: 2026-12-31
 
 - A dose da clindamicina está na ficha dela e em [HIV](#tema-hiv).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de **5 mg e 15 mg** (bula). Há esquemas por faixa de peso no folheto do MS.
 - Depois de uma refeição, sem partir nem mastigar. Vômito em até 60 min: repetir (bula; MS).

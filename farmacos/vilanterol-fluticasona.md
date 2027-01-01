@@ -28,7 +28,7 @@ atualizado: 2026-12-31
 
 - Menor de 12 anos: não estabelecido na asma; sem indicação na DPOC infantil (bula-relvar).
 
-### Apresentações e preparo
+### Apresentações
 
 - Pó inalatório de furoato de fluticasona/vilanterol 100/25 e 200/25 mcg (bula-relvar).
 

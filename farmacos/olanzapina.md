@@ -90,7 +90,7 @@ atualizado: 2026-12-31
 - Houve relato pós-comercialização de reação de descontinuação (sudorese, náusea ou vômito) (bula EUA). A bula brasileira a lista como muito rara (bula BR).
 - As bulas lidas não trazem esquema de retirada gradual.
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** Zyprexa, comprimido revestido de 2,5, 5 e 10 mg, caixa com 30; Zyprexa Zydis, comprimido orodispersível de 5 e 10 mg, caixa com 28 (bula BR).
 - **EUA:** comprimidos de 2,5, 5, 7,5, 10, 15 e 20 mg; orodispersível de 5, 10, 15 e 20 mg; IM, frasco-ampola de 10 mg; Relprevv, frascos de 210, 300 e 405 mg (bula EUA; bula EUA, Relprevv).

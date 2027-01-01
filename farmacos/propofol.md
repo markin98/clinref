@@ -94,15 +94,15 @@ atualizado: 2027-01-01
 - Contaminação: a emulsão favorece crescimento de microrganismos (bula BR).
 - Convulsão ao despertar no epiléptico (bula BR).
 
-### Monitorização
-
-- Pressão, saturação e respiração contínuas; triglicérides no uso prolongado (bula BR).
-- Infusão por mais de 5 dias: pausar para repor zinco (perda urinária de ~2,5–3 mg/dia) (bula EUA).
-
 ### Interações
 
 - Opioide e benzodiazepínico: reduzem a dose e aprofundam a hipotensão (bula BR).
 - Fentanil na criança: bradicardia grave (bula EUA).
+
+### Monitorização
+
+- Pressão, saturação e respiração contínuas; triglicérides no uso prolongado (bula BR).
+- Infusão por mais de 5 dias: pausar para repor zinco (perda urinária de ~2,5–3 mg/dia) (bula EUA).
 
 ## Sobre
 

@@ -40,7 +40,7 @@ atualizado: 2027-01-01
 - Injetável: 0,5–1 mg/kg/dia IM ou EV (bula-digesan).
 - Atenção à reação extrapiramidal, mesmo após uma única dose (bula-digesan).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsula de 10 mg e de liberação prolongada; solução oral 1 mg/mL; gotas 4 mg/mL (24 gotas/mL); ampola 10 mg/2 mL (bula-digesan).
 

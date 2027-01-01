@@ -36,7 +36,7 @@ atualizado: 2026-12-30
 
 > [!dose] {peso:20:mg:0:1000} VO a cada 8 h por 5 dias (bula)
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 500 mg e 1 g; com ou sem comida (bula).
 

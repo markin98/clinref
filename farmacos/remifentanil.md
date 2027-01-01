@@ -48,7 +48,7 @@ atualizado: 2026-12-31
 - 1–12 anos, manutenção: bólus de 1 mcg/kg e infusão inicial de 0,25 mcg/kg/min (0,4 com N₂O) (bula BR).
 - Sem dados para indução nem para UTI; **contraindicado abaixo de 1 ano** (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco-ampola de 2 mg ou 5 mg de pó (bula BR: Remifas).
 - Reconstituir com água e diluir a 20–250 mcg/mL: **50 mcg/mL no adulto** (2 mg em 40 mL; 5 mg em 100 mL); 20–25 na criança. Estável 24 h (bula BR).

@@ -43,7 +43,7 @@ atualizado: 2027-01-01
 - ≥ 2 anos: menor dose eficaz, **no máximo metade da dose do adulto**; evitar outros depressores respiratórios (bula EUA).
 - Não usar como antiemético no vômito de causa desconhecida; evitar se houver suspeita de Reye ou hepatopatia (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 2 mL = 50 mg (25 mg/mL) · comprimido de 25 mg (RENAME).
 - **Via preferida: IM profunda** (bula EUA).

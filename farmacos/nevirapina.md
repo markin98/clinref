@@ -34,7 +34,7 @@ atualizado: 2026-12-31
 
 - 150 mg/m² 1×/dia por 14 dias, depois 12/12 h; máx. 400 mg/dia (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 200 mg (MS). Suspensão oral 50 mg/5 mL, agitar e medir com seringa (bula EUA).
 

@@ -17,7 +17,7 @@ atualizado: 2026-12-31
 - Mesma dose em adulto e criança (PCDT).
 - Leve: observar pelo menos 24 h e dar o soro se surgir miastenia (PCDT).
 
-### Apresentações e preparo
+### Apresentações
 
 - Imunoglobulina contra *Micrurus*: 1,5 mg/mL (PCDT).
 - **EV**, diluído **1:2 a 1:5** em SF 0,9% ou SG 5%, **8 a 12 mL/min**, sem fracionar a dose (PCDT).

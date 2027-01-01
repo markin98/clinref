@@ -34,7 +34,7 @@ atualizado: 2026-12-31
 
 - A bula admite mais que 300 mg em alguns casos; sem teto definido, não passar de 300 sem o especialista (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de **100 mg** (bula). No SUS vem na cartela da PQT-U (adulto, 100 mg; infantil, 50 mg) (MS).
 

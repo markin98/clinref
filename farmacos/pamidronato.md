@@ -43,7 +43,7 @@ atualizado: 2026-12-31
 
 - Segurança não estabelecida (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco de 60 mg e de 90 mg pó + diluente 10 mL (Pamidrom) (cmed-precos-2026-12). Fora do Brasil há 30, 60 e 90 mg em solução (bula americana).
 - Reconstituir com 10 mL de água; diluir em SF 0,9% ou SG 5%. **Nunca em solução com cálcio** (Ringer) (bula).

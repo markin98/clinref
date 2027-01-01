@@ -34,7 +34,7 @@ atualizado: 2026-12-30
 
 - Fora de bula; discutir com toxicologia (CIUSSS; bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 2,5 mg e cápsula de 5 mg (bula; CIUSSS).
 - Sonda: triturar o comprimido ou abrir a cápsula, diluir em 10–30 mL de água e lavar a sonda com 15–30 mL antes e depois (CIUSSS).

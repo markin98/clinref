@@ -102,11 +102,10 @@ atualizado: 2027-01-01
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- **2–2,5 mg 1–2×/dia** para começar, subindo devagar (bula EUA; CIMA); injetável, em geral 2–5 mg (bula EUA).
-- A meia-vida sobe cerca de 1 h por ano de idade, a partir de 20 h aos 20 anos (bula EUA).
-- No uso crônico, o diazepam e o desmetildiazepam se acumulam muito (bula EUA).
+- Os metabólitos saem pelo rim: cautela, para não acumularem (bula EUA).
+- Leve a moderada: 2–2,5 mg 1–2×/dia para começar (CIMA).
 
 ### Hepático
 
@@ -114,15 +113,16 @@ atualizado: 2027-01-01
 - Na cirrose, a meia-vida fica 2–5 vezes maior, às vezes acima de 500 h (bula EUA).
 - Leve a moderada: 2–2,5 mg 1–2×/dia para começar, com vigilância de perto (CIMA).
 
-### Renal
-
-- Os metabólitos saem pelo rim: cautela, para não acumularem (bula EUA).
-- Leve a moderada: 2–2,5 mg 1–2×/dia para começar (CIMA).
-
 ### Respiratório
 
 - **Contraindicado na insuficiência respiratória grave e na apneia do sono** (bula BR; CIMA).
 - Insuficiência respiratória crônica: dose menor (bula EUA). Injetável: extrema cautela na doença pulmonar crônica e na instabilidade cardiovascular (bula EUA).
+
+### Idoso
+
+- **2–2,5 mg 1–2×/dia** para começar, subindo devagar (bula EUA; CIMA); injetável, em geral 2–5 mg (bula EUA).
+- A meia-vida sobe cerca de 1 h por ano de idade, a partir de 20 h aos 20 anos (bula EUA).
+- No uso crônico, o diazepam e o desmetildiazepam se acumulam muito (bula EUA).
 
 ### Gestação
 

@@ -103,7 +103,7 @@ atualizado: 2027-01-01
 - Inderal LA, enxaqueca: início de 80 mg/dia; faixa de 160–240 mg/dia. Estenose subaórtica hipertrófica: 80–160 mg/dia (bula EUA).
 - Trocar de outro betabloqueador na doença isquêmica: usar dose equivalente (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** comprimidos de 10 e 40 mg, caixa com 30, na bula do genérico lida; o histórico dessa bula cita também 80 mg (bula BR). Engolir inteiros com água (bula BR). Contém lactose (bula BR).
 - **EUA:** comprimidos de 10, 20, 40, 60 e 80 mg (bula EUA); Inderal LA em cápsulas de 60, 80, 120 e 160 mg (bula EUA).

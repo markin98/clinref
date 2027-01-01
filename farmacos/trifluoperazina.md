@@ -50,7 +50,7 @@ atualizado: 2026-12-31
 - A bula EUA diz que fenotiazinas não causam dependência física nem psíquica, mas a suspensão súbita em quem usa há muito tempo pode causar sintomas passageiros: náusea, vômito, tontura e tremor (bula EUA).
 - A bula brasileira orienta não interromper sem o médico (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - Brasil: comprimidos revestidos de 2 e 5 mg (Stelazine), em caixa com 20; uso oral e adulto; não partir nem mastigar (bula BR).
 - EUA: comprimidos revestidos de 1, 2, 5 e 10 mg (bula EUA).

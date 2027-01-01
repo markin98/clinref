@@ -150,14 +150,14 @@ atualizado: 2027-01-01
 
 ## Sobre
 
+### Mecanismo
+
+- Ativado pela timidina quinase viral; o trifosfato inibe a DNA polimerase e encerra a cadeia de DNA (bula EUA).
+
 ### Espectro
 
 - Herpes simples 1 e 2 e varicela-zóster; atividade maior contra o simples (bula EUA).
 - Resistência a considerar se não houver resposta, sobretudo no HIV avançado (bula EUA).
-
-### Mecanismo
-
-- Ativado pela timidina quinase viral; o trifosfato inibe a DNA polimerase e encerra a cadeia de DNA (bula EUA).
 
 ### Farmacocinética
 

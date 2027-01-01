@@ -71,7 +71,7 @@ Dose única pela manhã é possível em muitos casos; tomar depois de comer (bul
 - Na retocolite, tratar estrongiloides antes (PCDT). Não usar para manter.
 - Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 5 mg e de 20 mg (RENAME).
 - Prednisolona (metabólito ativo, mesma potência): solução oral de 1 mg/mL e 3 mg/mL (RENAME).

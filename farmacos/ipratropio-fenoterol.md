@@ -24,7 +24,7 @@ atualizado: 2026-12-31
 
 - Na asma, só conforme a necessidade; na DPOC moderada, por demanda pode ser preferível (bula-duovent-n).
 
-### Apresentações e preparo
+### Apresentações
 
 - Aerossol com 0,02 mg de ipratrópio + 0,05 mg de fenoterol por jato, 200 doses (bula-duovent-n).
 - Antes do primeiro uso, acionar 2 vezes; evitar contato com os olhos (bula-duovent-n).

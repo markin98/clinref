@@ -19,7 +19,7 @@ atualizado: 2026-12-31
 - Falhas múltiplas: estender para 24 semanas (PCDT).
 - Child B ou C: usar [sofosbuvir/velpatasvir](#farmaco-sofosbuvir-velpatasvir) por 24 semanas (PCDT).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido **400/100/100 mg** (PCDT; bula americana). Vômito em até 4 h da dose: tomar outro comprimido (bula).
 

@@ -48,7 +48,7 @@ atualizado: 2026-12-30
 - Teto: 1.000 UI/dia < 1 ano; 2.000 UI/dia de 1–10 anos; 4.000 UI/dia a partir dos 11 (bula AEMPS).
 - A cápsula de 25.000 UI não é indicada abaixo de 18 anos (bula AEMPS).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 1.000, 2.000, 5.000, 7.000, 10.000 e 50.000 UI; cápsula de 5.000, 7.000, 10.000 e 50.000 UI (bula; bula ao paciente).
 - Gotas: conferir a concentração do frasco (exemplo espanhol: 10.000 UI/mL, 4 gotas = 800 UI) (bula AEMPS).

@@ -44,7 +44,7 @@ atualizado: 2027-01-01
 - Acima de 12 anos: como adulto (bula BR).
 - **Não usar** em metabolizador ultrarrápido nem após adenoamigdalectomia com problema respiratório (bula ES).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 50 mg/mL (1 ou 2 mL), para EV, IM ou SC (bula BR).
 - Cápsula de 50 mg (bula ES).

@@ -27,7 +27,7 @@ atualizado: 2026-12-30
 - Lavar antes com xampu comum e secar com toalha; depois, pente fino (bula).
 - Reaplicar se houver piolho vivo 7 dias ou mais depois (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Creme 50 mg/g (5%) e loção 1% (bula).
 
@@ -47,12 +47,12 @@ atualizado: 2026-12-30
 
 - Alergia ao produto, a piretroides ou a piretrinas (bula).
 
-### Efeitos adversos
-
-- Ardor, pontada e prurido no local, leves e passageiros (bula).
-
 ### Alertas graves
 
 - Evitar os olhos; se cair, lavar com água (bula).
 
 **Fontes:** fda-permetrina-creme, fda-permetrina-locao
+
+### Efeitos adversos
+
+- Ardor, pontada e prurido no local, leves e passageiros (bula).

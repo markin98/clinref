@@ -63,7 +63,7 @@ atualizado: 2027-01-01
 - Correr: 5–10 min; depois 10–20 UI diluídas, em 4 h (OMS 2025). **Nunca em bolus rápido** (OMS 2025).
 - Casos graves, pela bula brasileira: 5–20 UI em 500 mL de solução eletrolítica, no ritmo que controle a atonia (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de **5 UI/mL** (bula BR). Há ampola de 10 UI/mL fora do Brasil (CIMA): conferir o rótulo.
 - Guardar entre 2 e 8 °C, ao abrigo da luz (bula BR).

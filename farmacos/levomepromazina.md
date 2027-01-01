@@ -51,7 +51,7 @@ atualizado: 2026-12-31
 
 - Equivalência entre antipsicóticos e esquema de troca: ver [antipsicóticos](#tema-antipsicoticos).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** Neozine, comprimido revestido de 25 e 100 mg, caixa com 20 (bula BR).
 - **Brasil, gotas:** solução oral a 1% (10 mg/mL) e a 4% (40 mg/mL), frasco de 20 mL; na de 4%, 1 mL = 40 gotas e 1 gota = 1 mg (bula BR, gotas).

@@ -40,13 +40,13 @@ atualizado: 2027-01-01
 
 ## Ajustes
 
-### Idoso
-
-- Pode deprimir o coração, sobretudo no hipertenso; menor volume de distribuição e depuração: usar dose menor (bula EUA).
-
 ### Hepático
 
 - Na cirrose com varizes, o volume de distribuição e a meia-vida dobram (bula EUA).
+
+### Idoso
+
+- Pode deprimir o coração, sobretudo no hipertenso; menor volume de distribuição e depuração: usar dose menor (bula EUA).
 
 ### Gestação
 

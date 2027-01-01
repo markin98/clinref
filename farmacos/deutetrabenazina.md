@@ -42,13 +42,13 @@ atualizado: 2027-01-01
 
 ## Ajustes
 
-### Hepático
-
-- **Contraindicada** (bula).
-
 ### Renal
 
 - Sem dados (bula).
+
+### Hepático
+
+- **Contraindicada** (bula).
 
 ### Idoso
 

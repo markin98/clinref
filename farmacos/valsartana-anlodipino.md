@@ -18,7 +18,7 @@ atualizado: 2026-12-31
 - Mesmo horário, com ou sem comida; não partir nem mastigar (bula-diovan-amlo).
 - Componentes: [valsartana](#farmaco-valsartana) e [anlodipino](#farmaco-anlodipino).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 80/5, 160/5, 160/10, 320/5 e 320/10 mg de valsartana/anlodipino (bula-diovan-amlo).
 

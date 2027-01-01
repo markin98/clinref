@@ -37,7 +37,7 @@ A dose é sempre em **ferro elementar**, não no peso do sal.
 - Acima de 7 anos, comprimido de 40 mg: 1 a 2 por dia (bula).
 - O mesmo protocolo cita teto de 150 mg/dia no texto; aqui fica o do quadro de doses (PCDT).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido revestido de 40 mg de ferro elementar; não partir nem mastigar (bula). Solução de 25 mg/mL e xarope de 5 mg/mL (PCDT).
 - O comprimido é contraindicado abaixo de 7 anos (bula).

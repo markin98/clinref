@@ -18,7 +18,7 @@ atualizado: 2026-12-31
 - Sem dose alta ou uso prolongado sem prescrição; engolir inteiro (bula-buscopan-composto).
 - Componentes: [escopolamina](#farmaco-escopolamina) e [dipirona](#farmaco-dipirona).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido revestido: butilbrometo de escopolamina 10 mg + dipirona 250 mg (bula-buscopan-composto). Gotas e injetável não foram conferidos.
 

@@ -26,7 +26,7 @@ atualizado: 2026-12-31
 - 6 a 12 anos, gotas: 12 gotas 3×/dia, máximo de 96 (bula-celestamine).
 - 2 a 6 anos: xarope 1,25–2,5 mL ou 6–12 gotas 3×/dia; máximo de 10 mL ou 48 gotas (bula-celestamine).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido 2 + 0,25 mg; xarope 0,4 + 0,05 mg/mL; gotas 2 + 0,25 mg/mL (dexclorfeniramina + betametasona) (bula-celestamine).
 

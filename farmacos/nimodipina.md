@@ -20,7 +20,7 @@ atualizado: 2026-12-30
 - Iniciar assim que possível, em até 96 horas do início da HSA (bula EUA). Conduta: [Hemorragia subaracnoidea](#tema-hemorragia-subaracnoidea).
 - Cirrose: 30 mg a cada 4 horas, com monitorização de pressão e frequência cardíaca; considerar suspender se necessário (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - No Brasil há comprimido revestido de 30 mg (Miocardil; bula do paciente BR).
 - A bula consultada descreve cápsula gelatinosa de 30 mg. Se não puder engolir, extrair o conteúdo e administrar por sonda enteral; usar seringa oral sem conexão para agulha, identificada "não usar EV". Lavar a sonda com 30 mL de SF 0,9% (bula EUA).

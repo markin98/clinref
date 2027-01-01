@@ -26,7 +26,7 @@ atualizado: 2026-12-31
 
 - Não está no PCDT da retocolite.
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco de 130 mg/26 mL (EV); seringa de 45 mg/0,5 mL e de 90 mg/1 mL e frasco de 45 mg (SC) (CMED).
 

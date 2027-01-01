@@ -56,7 +56,7 @@ atualizado: 2027-01-01
 - Pós-operatório: até 48 h; quimioterapia: até 5 dias (CIMA).
 - **Contraindicada < 1 ano** (EMA 2013).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 2 mL = 10 mg (5 mg/mL) · comprimido de 10 mg · solução oral de 4 mg/mL (RENAME).
 - Líquidos orais concentrados já causaram superdose em criança: conferir o volume (EMA 2013).

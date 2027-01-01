@@ -33,7 +33,7 @@ atualizado: 2026-12-31
 - Dose (mg) = 7 × superfície corporal × ClCr de Schwartz (máximo 150 na conta), 1×/dia; **máximo 900 mg** (bula).
 - Retinite na criança: eficácia e segurança não estabelecidas (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido revestido de 450 mg (bula).
 - Com alimento; não partir, abrir nem mastigar. Comprimido quebrado: não tocar; lavar pele e olhos se houver contato (bula).

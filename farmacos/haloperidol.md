@@ -127,7 +127,7 @@ atualizado: 2027-01-01
 - Oral para decanoato e de volta: ver Decanoato e Agitação aguda acima.
 - Equivalência entre antipsicóticos e esquema de troca: ver [antipsicóticos](#tema-antipsicoticos).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** Haldol, comprimido de 1 mg e de 5 mg (caixa com 20); solução oral (gotas) de 2 mg/mL, frasco de 30 mL, em que **1 gota = 0,1 mg** e 20 gotas = 2 mg (bula BR).
 - **Brasil:** Haldol Decanoato, solução injetável de decanoato de haloperidol de 70,52 mg/mL, **equivalente a 50 mg/mL de haloperidol**, ampola de 1 mL (caixa com 5), com óleo de gergelim e álcool benzílico (bula BR, decanoato).

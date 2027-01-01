@@ -34,7 +34,7 @@ atualizado: 2026-12-30
 - Faringite e impetigo: pode ser em dose única diária (bula).
 - Infecção por estreptococo beta-hemolítico: pelo menos 10 dias (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsula de 500 mg; pode tomar com comida para reduzir o desconforto (bula).
 

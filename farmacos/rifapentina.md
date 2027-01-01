@@ -15,7 +15,7 @@ atualizado: 2026-12-31
 
 - Só em associação: dose por idade e peso na ficha [3HP](#farmaco-isoniazida-rifapentina).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de **150 mg** (MS). Não há bula brasileira: o registro na Anvisa não foi localizado; segurança abaixo pela bula americana.
 - **Com alimento** (aumenta a absorção); pode ser triturado em alimento pastoso e tomado na hora (bula americana).

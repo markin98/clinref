@@ -33,7 +33,7 @@ atualizado: 2026-12-31
 - Comprimido dispersível, 4 semanas ou mais, 1×/dia: 3 a < 6 kg, 5 mg; 6 a < 10 kg, 15 mg (bula EUA). Demais faixas: conferir na bula.
 - Comprimido e dispersível **não se trocam mg por mg** (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de **50 mg** e dispersível de **5 mg** (MS). Há dose fixa dolutegravir + lamivudina 50/300 mg, 1×/dia (MS).
 - Antiácido com alumínio ou magnésio e polivitamínico: dolutegravir **2 h antes ou 6 h depois** (MS).

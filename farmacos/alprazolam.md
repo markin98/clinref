@@ -60,25 +60,25 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- **0,25 mg 2–3×/dia** para começar; subir aos poucos (bula); faixa de 0,5–0,75 mg/dia (CIMA). XR: 0,5 mg 1×/dia (bula).
-- Concentração maior pela depuração menor; meia-vida média de 16 h, contra 11 h no adulto jovem (bula).
-- Sedação e fraqueza muscular levam a quedas, muitas vezes graves (CIMA).
+- Cuidado na dose inicial (CIMA).
 
 ### Hepático
 
 - **0,25 mg 2–3×/dia** para começar (XR: 0,5 mg 1×/dia); na hepatopatia alcoólica, meia-vida de cerca de 20 h, contra 11 h (bula).
 - **Contraindicado na insuficiência hepática grave**: risco de encefalopatia (CIMA).
 
-### Renal
-
-- Cuidado na dose inicial (CIMA).
-
 ### Respiratório
 
 - Doença pulmonar grave: houve morte logo depois do início; vigiar e parar se houver hipoventilação ou apneia (bula).
 - Insuficiência respiratória crônica: dose menor (CIMA). Contraindicado na insuficiência respiratória grave e na apneia do sono (CIMA).
+
+### Idoso
+
+- **0,25 mg 2–3×/dia** para começar; subir aos poucos (bula); faixa de 0,5–0,75 mg/dia (CIMA). XR: 0,5 mg 1×/dia (bula).
+- Concentração maior pela depuração menor; meia-vida média de 16 h, contra 11 h no adulto jovem (bula).
+- Sedação e fraqueza muscular levam a quedas, muitas vezes graves (CIMA).
 
 ### Gestação
 

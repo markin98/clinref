@@ -30,7 +30,7 @@ atualizado: 2026-12-30
 
 - A partir de 60 kg: 400 mg 12/12 h; 14 dias de intervalo, 3 ciclos (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido mastigável de 400 mg no SUS (MS).
 - Pode ser triturado ou mastigado (bula).

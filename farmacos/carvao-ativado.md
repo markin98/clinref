@@ -29,7 +29,7 @@ atualizado: 2026-12-30
 
 - Teto de 50 g (revisão no PMC).
 
-### Apresentações e preparo
+### Apresentações
 
 - Granulado para suspensão, frascos de 25 g e 50 g, 125 mg/mL (50 g = 400 mL) (bula AEMPS).
 - Completar com água e agitar bem; suspensão vale 72 h na geladeira (bula AEMPS).

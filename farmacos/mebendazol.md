@@ -25,7 +25,7 @@ atualizado: 2026-12-30
 
 > [!dose] 500 mg VO, mastigado, dose única (bula)
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 100 mg, suspensão 20 mg/mL (5 mL = 100 mg) e comprimido mastigável de 500 mg (bula, bula AEMPS).
 - Com ou sem comida. Quem não engole comprimido: suspensão (bula AEMPS).

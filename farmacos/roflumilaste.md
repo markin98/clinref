@@ -24,7 +24,7 @@ atualizado: 2026-12-31
 
 - Sem uso na DPOC (bula europeia).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 250 e 500 mcg, mesma hora, com ou sem alimento (bula europeia; Daxas). Contém lactose.
 

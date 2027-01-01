@@ -40,7 +40,7 @@ atualizado: 2026-12-31
 
 - A partir de 3 anos e 15 kg, para quem engole o comprimido (MS). Dose por peso: conferir na bula (bula EUA). Não usar abaixo de 3 anos (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 800 mg e 600 mg no SUS (MS); há 75 e 150 mg e suspensão 100 mg/mL (bula EUA).
 

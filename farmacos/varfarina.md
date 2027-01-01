@@ -50,7 +50,7 @@ atualizado: 2026-12-30
 
 - Sem estudos controlados; dose por kg maior no lactente e menor no adolescente, sempre pelo INR (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos sulcados de **1, 2, 2,5, 3, 4, 5, 6, 7,5 e 10 mg** (bula). No SUS: **1 mg e 5 mg** (RENAME).
 
@@ -61,10 +61,6 @@ atualizado: 2026-12-30
 - **Sem ajuste de dose**; INR mais frequente (bula).
 - Com doença renal ou glomerular, pode haver **lesão renal aguda**, ligada a excesso de anticoagulação e hematúria (bula).
 
-### Peso extremo
-
-- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
-
 ### Hepático
 
 - A hepatopatia potencializa o efeito (menos fatores de coagulação e menos metabolismo): vigiar sangramento mais de perto (bula).
@@ -73,6 +69,10 @@ atualizado: 2026-12-30
 
 - A partir de 60 anos, o INR sobe mais que o esperado: **doses menores** de início e manutenção (bula).
 - **Contraindicada** no idoso com demência sem supervisão (bula).
+
+### Peso extremo
+
+- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
 
 ### Gestação
 

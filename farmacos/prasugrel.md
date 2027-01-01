@@ -31,7 +31,7 @@ atualizado: 2026-12-30
 
 - Não recomendado abaixo de 18 anos (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 5 mg e 10 mg; não partir nem mastigar (bula).
 
@@ -41,13 +41,13 @@ atualizado: 2026-12-30
 
 - Sem ajuste, inclusive na doença renal terminal (bula); há mais risco de sangramento na disfunção moderada ou grave (bula).
 
-### Peso extremo
-
-- Abaixo de 60 kg: manutenção de 5 mg (bula).
-
 ### Hepático
 
 - Child-Pugh A e B: sem ajuste. **C: contraindicado** (bula).
+
+### Peso extremo
+
+- Abaixo de 60 kg: manutenção de 5 mg (bula).
 
 ### Gestação
 

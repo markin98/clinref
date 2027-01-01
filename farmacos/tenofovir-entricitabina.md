@@ -27,7 +27,7 @@ atualizado: 2026-12-31
 - Sexo no dia seguinte ao fim do 2+1+1: seguir 1/dia até 48 h depois do último ato; intervalo maior que um dia: recomeçar o 2+1+1 (MS).
 - Sem evidência de proteção para sexo neovaginal receptivo (MS).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de **300 mg de tenofovir (TDF) + 200 mg de entricitabina** (MS).
 - Com ou sem alimento (bula EUA).

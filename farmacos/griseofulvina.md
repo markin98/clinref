@@ -32,7 +32,7 @@ atualizado: 2026-12-31
 - Couro cabeludo 4–6 semanas; corpo 2–4; pé 4–8; unha da mão pelo menos 4 meses e do pé pelo menos 6 (bulas). A SBP usa cerca de 8 semanas no couro cabeludo.
 - Manter até a cura clínica e micológica; confirmar o diagnóstico antes (micológico direto ou cultura) (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 500 mg (bulas). Suspensão oral existe nos EUA (bula EUA); **não achei suspensão em bula brasileira**.
 - Tomar após refeição, de preferência gordurosa (bula; SBP).

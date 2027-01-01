@@ -57,25 +57,25 @@ atualizado: 2027-01-01
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- Começar com dose baixa e observar de perto: confusão e sedação excessiva (bula).
-- Avaliar as funções hepática e renal ao escolher a dose (bula).
+- Os metabólitos saem pelo rim: cautela, para não acumularem (bula).
+- A insuficiência renal não muda a cinética do clonazepam; pela farmacocinética, sem ajuste (CIMA).
 
 ### Hepático
 
 - **Contraindicado na hepatopatia importante** (bula) e na insuficiência hepática grave, por risco de encefalopatia (CIMA).
 - Leve a moderada: cuidado especial (CIMA).
 
-### Renal
-
-- Os metabólitos saem pelo rim: cautela, para não acumularem (bula).
-- A insuficiência renal não muda a cinética do clonazepam; pela farmacocinética, sem ajuste (CIMA).
-
 ### Respiratório
 
 - Pode deprimir a respiração: cautela na DPOC e na apneia do sono (bula). Contraindicado na insuficiência respiratória grave (CIMA).
 - Aumenta a saliva e a secreção brônquica, sobretudo em lactentes: cuidado em quem não maneja secreções (bula; CIMA).
+
+### Idoso
+
+- Começar com dose baixa e observar de perto: confusão e sedação excessiva (bula).
+- Avaliar as funções hepática e renal ao escolher a dose (bula).
 
 ### Gestação
 

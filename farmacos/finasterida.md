@@ -82,7 +82,7 @@ atualizado: 2026-12-30
 
 - PSA com o ajuste acima (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Doses únicas de até 400 mg sem efeito adverso; sem tratamento específico (bula).
 

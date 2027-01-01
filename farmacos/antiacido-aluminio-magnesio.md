@@ -28,7 +28,7 @@ atualizado: 2026-12-31
 
 - Antes, fracionar as refeições e não deitar após comer. Conduta: [Medicamentos na gestação](#tema-medicamentos-gestacao).
 
-### Apresentações e preparo
+### Apresentações
 
 - Pepsamar: comprimido mastigável de 230 mg de hidróxido de alumínio; mastigar ou dissolver na boca (bula).
 - Mylanta Plus: suspensão, 240 mL; por mL, 61,2 mg de hidróxido de alumínio, 80 mg de hidróxido de magnésio e 6 mg de simeticona; agitar (bula).

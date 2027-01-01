@@ -26,7 +26,7 @@ atualizado: 2026-12-31
 - Várias lesões: diluir o mínimo em SF, até o dobro do volume (CRIE; MS).
 - O restante IM, longe do local da vacina (poupar o deltoide); criança pequena, vasto lateral da coxa oposta (CRIE; MS).
 
-### Apresentações e preparo
+### Apresentações
 
 - 150 UI/mL; frascos de 1 mL (150 UI), 2 mL (300 UI) e 10 mL (1.500 UI), conforme o produtor (MS).
 - Guardar de 2 a 8 °C, não congelar (CRIE).

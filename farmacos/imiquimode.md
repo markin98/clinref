@@ -33,7 +33,7 @@ atualizado: 2026-12-31
 
 - Só primário, confirmado por biópsia, até 2 cm, em tronco, pescoço ou membros (fora mãos, pés e mucosa anogenital), quando a cirurgia é menos apropriada e há seguimento (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Creme 50 mg/g (5%), caixa com 12 sachês de 250 mg (bula).
 

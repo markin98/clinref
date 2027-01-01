@@ -24,7 +24,7 @@ atualizado: 2026-12-31
 
 - O pó de 200 mg é de uso adulto e pediátrico, inclusive criança pequena (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - No Brasil: envelope de 1 g com 200 mg, direto na boca, na mamadeira ou em alimento (bula). Na Europa há 50 e 250 mg (CIMA).
 - Não misturar em líquido ou comida acima de 60 °C, gelado ou com álcool (bula); a europeia põe o limite em 50 °C (CIMA).

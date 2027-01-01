@@ -43,7 +43,7 @@ atualizado: 2026-12-30
 - A bula não dá máximo para o lactente; o cálculo trava em 15 mg, o teto do adulto na má absorção (bula AEMPS).
 - Acima de 1 ano, como o adulto (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 5 mg; não partir nem mastigar (bula). Há de 1 mg nos EUA (bula FDA).
 

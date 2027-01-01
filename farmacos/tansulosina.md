@@ -78,7 +78,7 @@ atualizado: 2026-12-30
 
 - Pressão e sintomas urinários; rastreio de câncer de próstata (bula).
 
-### Superdose
+### Superdose e reversão
 
 - Hipotensão: deitar, volume e, se preciso, vasopressor. Diálise não ajuda (bula).
 

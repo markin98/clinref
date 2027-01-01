@@ -25,7 +25,7 @@ atualizado: 2026-12-31
 - 13 a 27 kg: 1 sachê de 30 mg 3×/dia; acima de 27 kg: 2 sachês 3×/dia (CIMA infantil).
 - Até 2 evacuações normais, no máximo 7 dias; sem estudos abaixo de 3 meses (CIMA infantil).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsula de 100 mg, só adulto, com 6 ou 9 (bula).
 - Granulado de 10 e 30 mg e suspensão de 4 mg/mL para criança; o granulado pode ir na comida, na água ou na mamadeira, tomado na hora (CIMA infantil).

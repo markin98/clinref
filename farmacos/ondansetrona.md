@@ -66,7 +66,7 @@ atualizado: 2027-01-01
 - Quimioterapia (a partir de 6 meses): 0,15 mg/kg por dose, até 3 doses a cada 4 h, **máx. 8 mg por dose** (bula BR).
 - < 4 meses: eliminação mais lenta, monitorar (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 2 mg/mL: 2 mL = 4 mg e 4 mL = 8 mg, EV ou IM · comprimido e orodispersível de 4 e 8 mg (bula BR; RENAME).
 

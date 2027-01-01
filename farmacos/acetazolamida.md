@@ -53,7 +53,7 @@ atualizado: 2026-12-31
 
 - Segurança não estabelecida; uso prolongado atrasa o crescimento (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 250 mg (Diamox): não partir nem mastigar (bula brasileira).
 - A lista de preços da Anvisa só traz o comprimido, sem forma injetável (cmed-precos-2026-12).
