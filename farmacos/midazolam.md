@@ -49,7 +49,11 @@ atualizado: 2027-01-01
 
 ### Agitação grave
 
-- Dose IM e associação com haloperidol: [Agitação psicomotora](#tema-agitacao).
+> [!dose] 7,5–15 mg IM, repetir em 30 min se preciso (ABP) — máx. diário não definido
+
+- Início em 15–20 min; risco de sedação excessiva e depressão respiratória: oximetria e via aérea à mão (ABP).
+- **A dose é de adulto:** a ABP não dá dose própria para idoso; para pré-medicação, a bula usa 2–3 mg IM a partir dos 60 anos.
+- Escolha por situação e monitorização: [agitação aguda](#tema-agitacao).
 
 ### Apresentações
 
@@ -138,4 +142,4 @@ atualizado: 2027-01-01
 | **Tronco encefálico** | Deprime o impulso respiratório (bula EUA) | Apneia, maior com opioide, álcool ou antipsicótico e no idoso (bula EUA) |
 | **Medula e cerebelo** | Relaxamento muscular (Engin 2022) | Risco de queda depois da sedação (Engin 2022) |
 
-**Fontes:** cristalia-dormire, fda-midazolam, rename-2024, ismp-alta-vigilancia, sati-sedacao-2021, engin-2022
+**Fontes:** cristalia-dormire, fda-midazolam, rename-2024, ismp-alta-vigilancia, sati-sedacao-2021, engin-2022, abp-agitacao-2019

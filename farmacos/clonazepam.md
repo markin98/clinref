@@ -8,7 +8,7 @@ receituario: controle especial (B1)
 uso: Transtorno de pânico; epilepsia (Lennox-Gastaut, crises acinéticas e mioclônicas, ausência que não respondeu às succinimidas; na Europa, também crises focais e generalizadas).
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula). **Abuso, dependência e abstinência que pode matar (convulsão)**; no epiléptico, a parada brusca pode dar estado de mal; retirar aos poucos (bula; CIMA). **Contraindicado na hepatopatia importante e no glaucoma agudo de ângulo fechado** (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -35,7 +35,10 @@ atualizado: 2026-12-31
 
 ### Agitação aguda
 
-- Dose oral e máximo próprios, acima do teto do pânico: [agitação aguda](#tema-agitacao).
+> [!dose] 2 mg VO, repetir em 1 h se preciso · máx. 8 mg/dia (ABP)
+
+- O máximo é o da agitação, acima do teto do pânico (ABP).
+- Escolha por situação e monitorização: [agitação aguda](#tema-agitacao).
 
 ### Suspensão
 
@@ -168,4 +171,4 @@ atualizado: 2026-12-31
 | **Área tegmentar ventral → núcleo accumbens** | Inibe os interneurônios GABA da área tegmentar ventral pelo α1 e libera os neurônios de dopamina (Engin 2022) | Reforço e risco de abuso (bula) |
 | **Hipocampo** | Reforça a inibição, e quase não há tolerância à amnésia (Engin 2022) | Prejuízo de memória no uso longo (bula) |
 
-**Fontes:** fda-clonazepam, cima-clonazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, jensen-2014, piot-2026, kyriakoulis-2025, horowitz-2026
+**Fontes:** fda-clonazepam, cima-clonazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, jensen-2014, piot-2026, kyriakoulis-2025, horowitz-2026, abp-agitacao-2019

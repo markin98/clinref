@@ -29,7 +29,9 @@ atualizado: 2027-01-01
 
 ### Agitação aguda (IM e VO)
 
-> [!dose] 5 mg IM, repetir de 1/1 h se preciso · máx. 20 mg/dia (CIMA)
+> [!dose] 5 mg IM, repetir em 30–60 min se preciso · máx. 20 mg/dia (ABP; CIMA)
+
+- Intervalo: 30 min na ABP, que admite até 30 mg/dia; 1 h na ficha espanhola (CIMA).
 
 - **IM, EUA:** 2–5 mg para controle rápido da agitação; repetir até de hora em hora, embora intervalos de 4–8 h possam bastar; máximo de 20 mg/dia (bula EUA, injetável).
 - **IM, Espanha:** repetir até o controle; 15 mg/dia bastam na maioria (CIMA).
@@ -312,4 +314,4 @@ atualizado: 2027-01-01
 | **Zona de gatilho quimiorreceptora (área postrema)** | Bloqueia a dopamina na zona de gatilho | Efeito antiemético (bula BR) |
 | **Canais cardíacos hERG** | Bloqueia o canal em estudos in vitro; em animais, cerca de 0,3 mg/kg EV prolongou o QTc, com Cmáx 4–8 vezes a máxima terapêutica | Prolongamento de QTc e risco de torsades, maior com dose alta e via EV (bula BR; bula EUA) |
 
-**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023, chembl
+**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023, chembl, abp-agitacao-2019

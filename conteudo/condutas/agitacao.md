@@ -6,7 +6,7 @@ ordem: 6
 tags: agitação psicomotora contenção química tranquilização rápida HF haldol fenergan midazolam olanzapina risperidona contenção mecânica desescalada
 fontes: abp-agitacao-2019, abp-agitacao-nao-farm-2019, beta-psicofarmaco-2012, beta-avaliacao-2012, beta-desescalada-2012, nice-ng10, trec-hf-2007, fda-haloperidol-inj, cima-haloperidol-inj, anvisa-fenergan-inj, fda-prometazina, fda-zyprexa, fda-flumazenil
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 Use diante de adulto agitado ou agressivo, depois de garantir a segurança de quem atende. O objetivo é **acalmar sem derrubar**, para conseguir avaliar.
@@ -68,7 +68,7 @@ Use diante de adulto agitado ou agressivo, depois de garantir a segurança de qu
 | [Olanzapina](#farmaco-olanzapina) | 10 mg (comum ou orodispersível); máx. 30 mg/dia (ABP; a bula vai até 20) | Psicose ou mania | Hipotensão, sedação |
 | [Haloperidol](#farmaco-haloperidol) | 5 mg (50 gotas); máx. 15 mg/dia | Psicose ou mania | Sintomas extrapiramidais, QT |
 | [Diazepam](#farmaco-diazepam) | 10 mg; máx. 60 mg/dia | Abstinência alcoólica, cocaína | Acumula, sobretudo no idoso |
-| [Lorazepam](#farmaco-lorazepam) | 2–4 mg; máx. 4 mg/dia | Agitação leve a moderada por abstinência ou cocaína | Sedação, reação paradoxal |
+| [Lorazepam](#farmaco-lorazepam) | 2–4 mg; máx. 4 mg/dia | Agitação leve a moderada por abstinência ou cocaína | **4 mg já é o máximo do dia**; sedação, reação paradoxal |
 | [Clonazepam](#farmaco-clonazepam) | 2 mg (20 gotas); máx. 8 mg/dia | Agitação leve a moderada por abstinência ou cocaína | Sedação, ataxia |
 
 #### Intramuscular
@@ -77,7 +77,7 @@ Use diante de adulto agitado ou agressivo, depois de garantir a segurança de qu
 |---|---|---|---|
 | **HF:** [haloperidol](#farmaco-haloperidol) + [prometazina](#farmaco-prometazina) | Haloperidol 5 mg + prometazina 25–50 mg IM; prometazina máx. 100 mg/dia | Agitação psicótica ou maníaca grave | Tranquiliza mais rápido que o haloperidol sozinho e protege contra distonia |
 | [Haloperidol](#farmaco-haloperidol) | 5 mg IM; repetir em 30–60 min; **máx. 20 mg/dia** | Psicose; intoxicação por álcool | Distonia; não fazer EV |
-| [Midazolam](#farmaco-midazolam) | 7,5–15 mg IM; repetir em 30 min se preciso | Agitação intensa, sozinho ou com [haloperidol](#farmaco-haloperidol) | **Depressão respiratória:** oximetria e via aérea à mão |
+| [Midazolam](#farmaco-midazolam) | 7,5–15 mg IM; repetir em 30 min se preciso | Agitação intensa, sozinho ou com [haloperidol](#farmaco-haloperidol) | **Depressão respiratória:** oximetria e via aérea à mão. Dose de adulto: no idoso, reduzir |
 | [Olanzapina](#farmaco-olanzapina) | 10 mg IM (5 mg ou 7,5 mg se o quadro pedir) | Psicose ou mania | **Não associar a benzodiazepínico parenteral** |
 
 > [!aviso] **[Clorpromazina](#farmaco-clorpromazina) injetável: evitar** na tranquilização rápida (hipotensão súbita e convulsão).
