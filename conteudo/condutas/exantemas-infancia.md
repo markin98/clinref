@@ -3,7 +3,7 @@ titulo: Exantemas e doenças comuns da infância
 area: ped
 ordem: 12
 tags: exantema varicela catapora sarampo rubéola escarlatina exantema súbito roséola eritema infeccioso parvovírus mão-pé-boca Koplik notificação afastamento da escola isolamento vitamina A
-fontes: ms-gvs-2024, sbp-mpb-2019, sbp-mpb-2025, sbp-dermatoses-2012, spp-afastamento-2020, cevs-rs-parvovirus-2026
+fontes: ms-gvs-2024, sbp-mpb-2019, sbp-mpb-2025, sbp-dermatoses-2012, spp-afastamento-2020, cevs-rs-parvovirus-2026, ms-crie-2023
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -93,7 +93,7 @@ Palmitato de retinol, VO, **2 doses: no dia da suspeita e no dia seguinte** (ms-
 
 - **Sarampo e rubéola:** vacinar contatos a partir de 6 meses **em até 72 h**, exceto gestantes e quem já tem sintomas.
 - **Varicela, vacina:** contato suscetível a partir de 9 meses, **em até 120 h (5 dias)**.
-- **Varicela, imunoglobulina (IGHAV):** até 96 h, para suscetível de alto risco (imunodeprimido, gestante, menor de 9 meses em surto); recém-nascido e prematuro têm critérios próprios. Dose {peso:12.5:UI:0:625}.
+- **Varicela, imunoglobulina ([IGHAV](#farmaco-imunoglobulina-antivaricela)):** até 96 h, para suscetível de alto risco (imunodeprimido, gestante, menor de 9 meses em contato hospitalar); recém-nascido e prematuro têm critérios próprios. Dose {peso:12.5:UI:0:625}, **mínimo 125 UI** (CRIE).
 - **Gestante exposta a rubéola:** IgM e IgG; se suscetível, repetir em 3–4 semanas e, se seguir negativa, em 6 semanas.
 - **Gestante exposta a parvovírus:** IgM; infecção confirmada pede vigilância fetal (anemia, hidropisia ou perda em 5–10%, mais entre 9 e 20 semanas). Encaminhar ao pré-natal de alto risco.
 - **Parvovírus em anemia falciforme, outra hemólise crônica ou imunossupressão:** risco de anemia aplásica; pedir hemograma e encaminhar.

@@ -6,7 +6,7 @@ marcas: Carbolitium, Literata
 uso: Bipolar (mania e manutenção), potencializar antidepressivo.
 alertas: **Intoxicação com dose próxima da terapêutica:** dosar litemia; diurético, AINE, IECA/BRA, desidratação e pouco sal elevam o nível (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -142,4 +142,29 @@ atualizado: 2026-12-30
 
 - Carbolitium (Eurofarma); Literata (Cristália).
 
-**Fontes:** cristalia-literata, fda-litio, nice-cg185, nice-cg192, nice-ng222-depressao, rename-2024, canmat-depressao-2023, canmat-bipolar-2018
+## Aprofundar
+
+### Alvos
+
+- Não há receptor-alvo: o lítio age dentro da célula, em várias enzimas e processos que usam magnésio, com o qual compete (Alda 2015).
+- Inositol monofosfatase e inositol polifosfato-1-fosfatase: a inibição reduz o inositol disponível; a espectroscopia em pacientes mostra queda do mio-inositol. A depleção de inositol é uma das hipóteses mais fortes, não comprovada (Alda 2015).
+- GSK3: inibida em concentração terapêutica; a enzima regula expressão gênica, sobrevivência neuronal e ritmo circadiano (Alda 2015).
+
+### Do bloqueio ao efeito
+
+- Com menos inositol, caem o IP3, a liberação de cálcio e a atividade da proteína quinase C (Alda 2015).
+- O uso crônico age sobre o fator de transcrição CREB: sobem BDNF e Bcl-2 (proteção) e caem p53 e Bax (morte celular) (Alda 2015).
+- Glutamato: na exposição aguda, sobe; depois de dias, a recaptação se estabiliza e a concentração sináptica cai (Alda 2015). Num piloto com 19 bipolares II deprimidos, o glutamato do hipocampo caiu com litemia de 0,2–0,49 e subiu com 0,5 ou mais (Zanetti 2014).
+- O tempo de resposta varia muito: dias em alguns, meses em outros; quem vai responder pode ainda adoecer no 1º ano (Alda 2015).
+
+### Circuitos
+
+| Via | O que o lítio faz | Na prática |
+|---|---|---|
+| **Serotonina** | Em animais, aumenta a síntese e a liberação e ativa o 5-HT1A pós-sináptico (Alda 2015) | Explicação proposta para potencializar antidepressivo e para o efeito antiagressivo e antissuicida (Alda 2015) |
+| **Dopamina** | Não baixa o tônus basal; freia a atividade aumentada, talvez pelo complexo da β-arrestina (Alda 2015) | Possível base do efeito antimaníaco (Alda 2015) |
+| **Córtex, tálamo e substância branca** | Em imagem, quem usa lítio tem córtex mais espesso, tálamo maior e substância branca mais íntegra (Ching 2022) | Compatível com neuroproteção, mas são estudos transversais, com confusão pelo quadro clínico (Ching 2022) |
+| **Controle de impulso** | Hipótese: reduz impulsividade e agressividade (Lewitzka 2015) | Reduz o risco de suicídio; o mecanismo não está esclarecido (Lewitzka 2015) |
+| **Relógio circadiano** | Modifica os ritmos e alonga o período em livre curso (Alda 2015) | No bipolar, privação de sono e mudança de fuso desestabilizam (Alda 2015) |
+
+**Fontes:** cristalia-literata, fda-litio, nice-cg185, nice-cg192, nice-ng222-depressao, rename-2024, canmat-depressao-2023, canmat-bipolar-2018, alda-2015, zanetti-2014, ching-2022, lewitzka-2015

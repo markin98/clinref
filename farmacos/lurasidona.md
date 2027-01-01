@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Esquizofrenia e depressão do transtorno bipolar I; tomar com refeição de pelo menos 350 kcal.
 alertas: **Idoso com psicose da demência: risco maior de morte** (caixa preta, bula EUA). **Inibidor ou indutor forte de CYP3A4 (cetoconazol, rifampicina, carbamazepina, fenitoína, erva-de-são-joão): contraindicado** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -191,14 +191,29 @@ atualizado: 2026-12-30
 
 ### Alvos
 
-- Quimicamente, a lurasidona é um benzisotiazol, próxima da perospirona e da ziprasidona (revisão 2023).
-- Além de D2 e 5-HT2A, é antagonista potente de 5-HT7, agonista parcial moderado de 5-HT1A e antagonista moderado de α2C; a revisão aponta pouca afinidade por 5-HT2C, H1, M1 e α1 (revisão 2023).
-- **Divergência:** a bula brasileira lista antagonismo de α1 com Ki de 47,9 nM, e a bula americana atribui a hipotensão ortostática ao antagonismo α1 (bula BR; bula EUA).
+Ki, como ordem de grandeza; os valores da bula estão em Mecanismo:
+
+- **Muito alta:** 5-HT7 e 5-HT2A (~0,5 nM na bula) e D2 (~1–2 nM) (bula; ChEMBL, poucos ensaios).
+- **Ações medidas em ensaio funcional:** antagonista em D2 e 5-HT7 e agonista parcial em 5-HT1A (Ishibashi 2010).
+- **Alta a moderada:** 5-HT1A e α2C; mais fraca em α1, α2A e 5-HT2C (Ishibashi 2010).
+- **Desprezível:** H1 e muscarínicos (Ishibashi 2010).
 
 ### Do bloqueio ao efeito
 
-- Numa análise de estudos curtos, a chance de síndrome metabólica na 6ª semana foi parecida com a do placebo para a lurasidona, e maior para olanzapina e quetiapina (revisão 2023).
-- Em estudos de 12 meses, a chance de síndrome metabólica foi maior com risperidona e quetiapina XR do que com lurasidona (revisão 2023).
-- Num estudo com 80 e 160 mg, o ganho de peso de 7% ou mais ocorreu em 4% com lurasidona, 15% com quetiapina XR 600 mg e 3% com placebo (revisão 2023).
+- **Ocupação de D2** em voluntários, dose única: 41–43% com 10 mg, 51–55% com 20 mg, 63–67% com 40 mg, 77–84% com 60 mg e 73–79% com 80 mg (Wong 2013).
+- Em pacientes com 80–160 mg/dia, a ocupação acompanhou o nível sérico (fármaco e principal metabólito), não a dose, e o nível variou muito de um paciente a outro; acima de 70 ng/mL costuma ser preciso para 65% de ocupação, e alguns precisam de dose maior (Potkin 2014).
+- Em modelos animais, tem efeito antidepressivo, ansiolítico e pró-cognitivo, e o uso crônico aumenta o BDNF em córtex e áreas límbicas; o bloqueio 5-HT7 é o candidato proposto (Tarazi 2013; Luoni 2014). **Não demonstrado como causa no paciente.**
+- Sem ação relevante em H1 e M1 (Ishibashi 2010): combina com o perfil metabólico favorável. Em estudos de 6 semanas, a chance de síndrome metabólica foi parecida com a do placebo e maior com olanzapina e quetiapina (revisão 2023).
+- Em estudos de 12 meses, foi maior com risperidona e quetiapina XR. Com 80 e 160 mg, o ganho de peso de 7% ou mais ocorreu em 4%, contra 15% com quetiapina XR 600 mg e 3% com placebo (revisão 2023).
 
-**Fontes:** fda-lurasidona, anvisa-latuda, rename-2024, anvisa-rdc-985-2025, revisao-lurasidona-2023, canmat-bipolar-2018
+### Circuitos
+
+| Via | O que a lurasidona faz | Na prática |
+|---|---|---|
+| **Mesolímbica** | Bloqueia D2, mais de 60% a partir de 40 mg (Wong 2013) | Faixa em que se espera efeito antipsicótico |
+| **Nigroestriatal** | Risco extrapiramidal cresce com a dose, médio a grande até 160 mg/dia (Siafis 2023) | Acatisia e parkinsonismo: preferir a menor dose que funciona |
+| **Córtex frontal** | Aumenta o metabolismo de dopamina mais no córtex que no estriado, em ratos (Ishibashi 2010) | Base teórica para sintomas negativos e cognição |
+| **Hipocampo e córtex pré-frontal** | Bloqueio 5-HT7 e agonismo parcial 5-HT1A; mais BDNF em modelos (Tarazi 2013) | Hipótese para a ação na depressão bipolar |
+| **Histaminérgica** | Quase sem ação em H1 (Ishibashi 2010) | Pouco ganho de peso por essa via; a sonolência, ainda assim, é comum (ver Segurança) |
+
+**Fontes:** fda-lurasidona, anvisa-latuda, rename-2024, anvisa-rdc-985-2025, revisao-lurasidona-2023, canmat-bipolar-2018, chembl, ishibashi-2010, wong-2013, potkin-2014, tarazi-2013, luoni-2014, siafis-2023

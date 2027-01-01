@@ -8,7 +8,7 @@ alertas: **Depressão respiratória** com opioides ou outros depressores e em pn
 sus: RENAME
 receituario: controle especial (C1)
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -122,4 +122,26 @@ atualizado: 2026-12-30
 
 - Neurontin, Gamibetal, Gabaneurin, entre outros (CMED).
 
-**Fontes:** anvisa-neurontin, asam-alcool-abstinencia-2020, mason-gabapentina-2014, fda-neurontin, anvisa-cmed, rename-2024, anvisa-rdc-985-2025
+## Aprofundar
+
+### Alvos
+
+- Subunidade α2δ-1 dos canais de cálcio: alta afinidade, IC50 de ~30 nM no receptor humano (um único ensaio) (ChEMBL); estudos genéticos a sustentam como o alvo da analgesia (Patel 2016).
+- Não tem efeito agonista relevante em GABA-A nem GABA-B nas preparações clássicas (Patel 2016).
+
+### Do bloqueio ao efeito
+
+- A α2δ-1 leva o canal de cálcio até o terminal; os gabapentinoides inibem esse transporte e a reciclagem do canal (Patel 2016).
+- A inibição aguda da corrente de cálcio é inconsistente; aparece com exposição prolongada e sobretudo em tecido lesado, o que ajuda a explicar por que não altera o limiar de dor normal (Patel 2016).
+- Também inibe a formação de sinapses excitatórias mediada por trombospondina; o peso disso na clínica é duvidoso (Patel 2016).
+- GABA cerebral: em voluntários, subiu 48% em 6 h e 25% em 4 semanas (Kuzniecky 2002); já em pacientes em abstinência recente de álcool, não havia aumento de GABA cortical, e o glutamato da substância branca frontal era menor (Meyerhoff 2018).
+
+### Circuitos
+
+| Via | O que a gabapentina faz | Na prática |
+|---|---|---|
+| **Gânglio da raiz dorsal → corno dorsal** | Após lesão do nervo, a α2δ-1 aumenta; a droga freia sua chegada ao terminal e reduz a resposta do corno dorsal (Patel 2016) | Dor neuropática |
+| **Vias descendentes** (bulbo → medula) | O efeito depende em parte da facilitação serotoninérgica descendente, aumentada na neuropatia (Patel 2016) | Ajuda a explicar resposta diferente entre pacientes (Patel 2016) |
+| **Núcleo central da amígdala** (GABA) | Em ratos dependentes de álcool, reverte a alteração da transmissão GABAérgica (via GABA-B) e reduz o consumo e a ansiedade da abstinência; em não dependentes, o efeito sobre a sinapse é o oposto (Roberto 2008) | Base do uso no álcool: age na dependência, não no beber de quem não é dependente (em animal) |
+
+**Fontes:** anvisa-neurontin, asam-alcool-abstinencia-2020, mason-gabapentina-2014, fda-neurontin, anvisa-cmed, rename-2024, anvisa-rdc-985-2025, chembl, patel-2016, kuzniecky-2002, meyerhoff-2018, roberto-2008

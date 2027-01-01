@@ -23,8 +23,8 @@ Use para **preparar a solução e acertar a bomba**. Qual droga, quando e quanto
 | [Adrenalina](#farmaco-adrenalina) 1 mg/mL | 1 ampola em 250 mL de SG 5% | 4 mcg/mL |
 | [Adrenalina](#farmaco-adrenalina) concentrada | 4 ampolas em 250 mL de SG 5% | 16 mcg/mL |
 | [Dopamina](#farmaco-dopamina) 50 mg/10 mL | 5 ampolas (50 mL) + 200 mL de SG 5% ou SF 0,9% (250 mL) | 1 mg/mL |
-| Vasopressina 20 U/mL | 1 mL (20 U) em 200 mL de SG 5% ou SF 0,9% | 0,1 U/mL |
-| Vasopressina concentrada | 1 mL (20 U) em 100 mL de SG 5% ou SF 0,9% | 0,2 U/mL |
+| [Vasopressina](#farmaco-vasopressina) 20 U/mL | 1 mL (20 U) em 200 mL de SG 5% ou SF 0,9% | 0,1 U/mL |
+| [Vasopressina](#farmaco-vasopressina) concentrada | 1 mL (20 U) em 100 mL de SG 5% ou SF 0,9% | 0,2 U/mL |
 
 - **Há duas diluições usuais (64 e 100 mcg/mL):** conferir no rótulo da solução qual está correndo antes de mudar a vazão. A mesma vazão entrega cerca de 56% mais noradrenalina na de 100.
 - **Noradrenalina — diluente:** a bula americana usa glicosado e não recomenda SF 0,9% puro (oxidação); um estudo de estabilidade não achou diferença entre SF 0,9% e SG 5%. **Proteger da luz.**
@@ -61,8 +61,8 @@ Dose inicial, titulação e teto de cada um: na ficha do fármaco. Indicações:
 | [Dobutamina](#farmaco-dobutamina) 2.000 mcg/mL | 1 mcg/kg/min = {peso:0.03:mL/h:1} |
 | [Nitroprussiato](#farmaco-nitroprussiato) 200 mcg/mL | 1 mcg/kg/min = {peso:0.3:mL/h:1} |
 | [Nitroglicerina](#farmaco-nitroglicerina) 200 mcg/mL | 10 mcg/min = 3 mL/h |
-| Vasopressina 0,1 U/mL | 0,01 U/min = 6 mL/h |
-| Vasopressina 0,2 U/mL | 0,01 U/min = 3 mL/h |
+| [Vasopressina](#farmaco-vasopressina) 0,1 U/mL | 0,01 U/min = 6 mL/h |
+| [Vasopressina](#farmaco-vasopressina) 0,2 U/mL | 0,01 U/min = 3 mL/h |
 
 Infusões em mL/h sem máx. definido; titular pela resposta.
 

@@ -9,7 +9,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Esquizofrenia; mania e manutenção do transtorno bipolar I; agitação aguda por via IM (esquizofrenia e mania); com fluoxetina, depressão bipolar I e depressão resistente.
 alertas: **Idosos com psicose da demência: mortalidade maior que a do placebo; não é aprovada para essa indicação** (bula). **IM junto de benzodiazepínico parenteral: não recomendado, por sedação excessiva e depressão cardiorrespiratória** (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -276,6 +276,33 @@ atualizado: 2026-12-30
 
 ## Aprofundar
 
+### Alvos
+
+Ki em receptores humanos, como ordem de grandeza (mediana dos ensaios do ChEMBL); os valores da bula estão em Mecanismo:
+
+- **Mais fortes:** H1 ~3 nM, 5-HT2A ~4 nM, 5-HT6 ~7 nM, M1 ~7 nM, 5-HT2C ~9 nM (ChEMBL).
+- **Intermediárias:** D2 ~20 nM, D4 ~30 nM, D3 ~45 nM, D1 ~50 nM, M2 a M5 ~20–100 nM, α1A ~60 nM (ChEMBL).
+- **Fraca ou nula:** 5-HT1A (micromolar) e transportador de serotonina (ChEMBL).
+
+### Do bloqueio ao efeito
+
+- **5-HT2 quase saturado já com 5 mg/dia**; a ocupação de D2 sobe com a dose: 43–80% com 5–20 mg/dia e 83–88% com 30–40 mg/dia. Na faixa usual de 10–20 mg, fica em 71–80% (Kapur 1998).
+- Acima de 30 mg/dia, a ocupação passa de 80%, com mais chance de prolactina alta e sintomas extrapiramidais (Kapur 1998).
+- **Peso, fome:** entre 17 antipsicóticos, a afinidade por H1 foi o melhor preditor de ganho de peso de curto prazo (Kroeze 2003). O bloqueio de H1 no hipotálamo ativa a AMPK e aumenta a ingestão; a longo prazo, também pode reduzir o gasto de energia e favorecer o acúmulo de gordura (He 2013, revisão sobretudo pré-clínica).
+- O antagonismo de 5-HT2C e de H1 se associa ao ganho de peso; o de M3 periférico pode contribuir para diabetes mesmo sem obesidade (Reynolds 2010).
+- Em ratos, o bloqueio de M3 em áreas do hipotálamo e do tronco que regulam ingestão e insulina acompanhou o ganho de peso (Weston-Green 2012).
+- Em ratos, aumenta dopamina e noradrenalina no córtex pré-frontal, no accumbens e no estriado, mais no córtex, sem mudar a serotonina (Li 1998). Com fluoxetina, o aumento pré-frontal de dopamina e noradrenalina foi maior que com cada uma sozinha, base proposta para a combinação na depressão resistente (Zhang 2000).
+
+### Circuitos
+
+| Via | O que a olanzapina faz | Na prática |
+|---|---|---|
+| **Mesolímbica** | Bloqueia D2 em 71–80% com 10–20 mg/dia (Kapur 1998) | Efeito antipsicótico e antimaníaco |
+| **Nigroestriatal** | Risco extrapiramidal desprezível até 20 mg/dia e pequeno a médio acima (Siafis 2023) | Subir além de 20 mg troca segurança motora por pouca informação: há poucos dados (Siafis 2023) |
+| **Córtex pré-frontal** | Mais dopamina e noradrenalina, em ratos (Li 1998); sinergia com fluoxetina (Zhang 2000) | Racional da associação olanzapina + fluoxetina na depressão bipolar e resistente |
+| **Túbero-infundibular** | Ocupação de D2 acima de 80% nas doses de 30 mg ou mais (Kapur 1998) | Prolactina sobe mais em dose alta |
+| **Hipotálamo** | Bloqueia H1, 5-HT2C e M3 (Reynolds 2010; He 2013) | Fome e ganho de peso desde o início: pesar e dosar glicemia e lipídios |
+
 ### Fumo e CYP1A2
 
 - A CYP1A2 responde por cerca de 50 a 60% do metabolismo da olanzapina, e o fumo a induz (Ferhi 2026).
@@ -286,4 +313,4 @@ atualizado: 2026-12-30
 - O hábito costuma voltar após a alta, e a dose precisa ser reavaliada de novo (Ferhi 2026).
 - O artigo é uma revisão narrativa de 13 estudos comparativos e 5 relatos de caso, sem consenso sobre ajuste de dose pelo fumo (Ferhi 2026).
 
-**Fontes:** fda-zyprexa, fda-zyprexa-relprevv, anvisa-zyprexa, anvisa-zyprexa-zydis, rename-2024, anvisa-rdc-985-2025, ferhi-2026, canmat-bipolar-2018, canmat-ansiedade-2014
+**Fontes:** fda-zyprexa, fda-zyprexa-relprevv, anvisa-zyprexa, anvisa-zyprexa-zydis, rename-2024, anvisa-rdc-985-2025, ferhi-2026, canmat-bipolar-2018, canmat-ansiedade-2014, chembl, kapur-1998, kroeze-2003, he-2013, reynolds-2010, weston-green-2012, li-1998, zhang-2000, siafis-2023

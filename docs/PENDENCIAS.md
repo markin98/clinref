@@ -66,3 +66,26 @@ Já avisado no próprio texto, é forma ou é conteúdo novo.
 ## 3. Só o dono faz
 
 - [ ] Testar no celular o que foi publicado em 31/12 (peso, cards fechados, áreas novas).
+
+## Achados da leva de 2026-12-31 (fichas novas e Aprofundar) — conferir antes de mudar a conduta
+Vieram dos relatórios dos agentes; nenhuma conduta foi alterada por estes itens.
+- **glaucoma, olho-vermelho:** pilocarpina 2% na crise de ângulo fechado, mas a bula brasileira contraindica no glaucoma por bloqueio pupilar. Conferir contra diretriz.
+- **arritmias-ecg, crise-hipertensiva:** esmolol "máx. 300" e "sem máx. definido"; a bula brasileira não recomenda acima de 200 mcg/kg/min na taquicardia.
+- **reversao-anticoagulacao, hemorragia-intracraniana:** andexanete como reversor de edoxabana; a bula brasileira da Lixiana diz que não há reversor específico.
+- **sindrome-coronariana-aguda:** Arixtra 2,5 mg com fim de fabricação comunicado à Anvisa (nota de 2023).
+- **alcool-recaida:** acamprosato "contraindicado na Child C"; a bula europeia só diz segurança não estabelecida.
+- **climaterio-menopausa:** bula brasileira da fezolinetante já existe (risco hepático, exames mensais, inibidor de CYP1A2).
+- **psoriase:** calcipotriol "não usar em menor de 1 ano" sem apoio (no PCDT é do clobetasol).
+- **parasitoses-micoses:** ciclopirox esmalte não deve passar de 6 meses (bula); amorolfina contraindicada em menor de 18 anos e na amamentação.
+- **ist:** CDC 2021 não recomenda mais podofilina; podofilotoxina é contraindicada na gestação.
+- **olho-vermelho:** acetazolamida "500 mg EV" sem apresentação injetável achada no Brasil.
+- **disturbi-calcio-magnesio:** calcitonina (perda de efeito em 48–72 h, não 24 h); pamidronato sem ajuste renal.
+- **neutropenia-febril-lise-tumoral:** aztreonam 1 g 8/8 h abaixo da dose de infecção grave (2 g 6–8 h).
+- **febre-reumatica:** sulfadiazina sem corte por peso (500 mg até 30 kg na bula dos EUA); penicilina V em mg x unidades no comprimido brasileiro.
+- **toxindromes-antidotos:** fomepizol, alvo de parada < 25 (MS) x < 20 mg/dL (bula).
+- **sindromes-febris / malária:** primaquina na deficiência de G6PD, ASMQ (1º trimestre, amamentação, < 6 meses) e *P. malariae* divergem entre bula e MS.
+- **desmame-bzd:** zaleplona meia-vida ~1 h na bula (conduta: 2 h).
+- **demencia-comportamento:** zopiclona "até 14 dias" x ficha até 4 semanas com retirada.
+- **hiv:** valganciclovir citado e sem ficha.
+
+Fontes fracas: várias bulas vieram de cópias em sites de terceiros ou dos EUA/Europa (o texto da ficha avisa) e boa parte das fontes de Aprofundar foi lida só pelo resumo (a linha em `fontes.md` diz).

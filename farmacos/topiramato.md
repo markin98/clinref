@@ -6,7 +6,7 @@ marcas: Topamax
 uso: Epilepsia e profilaxia da enxaqueca; off-label no álcool, compulsão alimentar e ganho de peso por antipsicótico. Sem efeito antimaníaco.
 alertas: **Teratogênico** (categoria D): contracepção altamente eficaz. **Glaucoma agudo:** perda de visão ou dor ocular, suspender (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -136,4 +136,28 @@ atualizado: 2026-12-30
 
 - Topamax (Janssen).
 
-**Fontes:** janssen-topamax-br, kranzler-2021, leombruni-2009, mizuno-2014, rename-2024
+## Aprofundar
+
+### Alvos
+
+- Canais de sódio e de cálcio dependentes de voltagem: inibição; no sódio, parece mais fraca que a de outros anticonvulsivantes (Shank 2008).
+- Glutamato: inibe os receptores AMPA e cainato (Shank 2008), incluindo os que têm a subunidade GluK1 (Knapp 2015).
+- GABA-A: o efeito varia com a composição e o estado do receptor; em geral aumenta a resposta ou não faz nada (Shank 2008).
+- Anidrase carbônica: inibe algumas isoformas, com Ki de ~1 nM (CA VII) e ~10 nM (CA II) (ChEMBL); potência moderada, bem menor que a da acetazolamida (Shank 2008).
+
+### Do bloqueio ao efeito
+
+- GABA cerebral: em voluntários, sobe ~70% horas depois da 1ª dose e segue ~46% acima do basal na 4ª semana (Kuzniecky 2002).
+- Os autores de uma revisão atribuem o efeito antienxaqueca sobretudo à inibição da excitação glutamatérgica (Shank 2008).
+- A inibição da anidrase carbônica explica parte das parestesias, da acidose metabólica e do cálculo renal (Shank 2008).
+- Várias dessas ações, inclusive a sobre o glutamato, podem contribuir para o prejuízo cognitivo (Shank 2008).
+
+### Circuitos
+
+| Via | O que o topiramato faz | Na prática |
+|---|---|---|
+| **Via mesolímbica** (VTA → estriado ventral) | Hipótese: ao reforçar o GABA e frear o glutamato, diminui a dopamina liberada pelo álcool (Wetherill 2021) | Menos reforço ao beber (Wetherill 2021) |
+| **Estriado ventral e córtex orbitofrontal** | Contra placebo, reduziu a ativação diante de pistas de álcool e a fissura; a queda acompanhou a redução dos dias de beber pesado (Wetherill 2021) | Base do uso *off-label* no álcool; estudo preliminar |
+| **Redes frontais e parietais da linguagem e da memória de trabalho** | Em pacientes com epilepsia focal, menos ativação que com levetiracetam e falha em desativar a rede de modo padrão (Wandschneider 2017) | Dificuldade para achar palavras e de atenção |
+
+**Fontes:** janssen-topamax-br, kranzler-2021, leombruni-2009, mizuno-2014, rename-2024, chembl, shank-2008, knapp-2015, kuzniecky-2002, wetherill-2021, wandschneider-2017

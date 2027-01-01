@@ -93,12 +93,12 @@ Metas iniciais: menos dispneia, estabilidade hemodinâmica e **diurese ≥ {peso
 | Diurese > 100–150 mL/h nas primeiras 6 h | Repetir o bolus de 12/12 h |
 | Insuficiente | **Dobrar a dose** e reavaliar em 6 h (melhor que repetir a mesma dose mais vezes) |
 | Ao longo da internação | Meta > 3–4 L/24 h, com restrição hídrica de 2 L |
-| Teto de [furosemida](#farmaco-furosemida) (400–600 mg/dia) sem resposta | Associar tiazídico ou acetazolamida; infusão contínua é alternativa (até 1.000 mg/dia se função renal muito ruim) |
+| Teto de [furosemida](#farmaco-furosemida) (400–600 mg/dia) sem resposta | Associar tiazídico ou [acetazolamida](#farmaco-acetazolamida); infusão contínua é alternativa (até 1.000 mg/dia se função renal muito ruim) |
 | Refratário a tudo | Ultrafiltração em casos selecionados |
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **Acetazolamida VO** | 250–500 mg/dia | Junto da [furosemida](#farmaco-furosemida) desde a admissão no hipervolêmico (diretriz brasileira), ou na congestão refratária | Não usar com sódio ou potássio baixos, acidose hiperclorêmica, cirrose ou disfunção renal ou hepática acentuada |
+| **[Acetazolamida](#farmaco-acetazolamida) VO** | 250–500 mg/dia | Junto da [furosemida](#farmaco-furosemida) desde a admissão no hipervolêmico (diretriz brasileira), ou na congestão refratária | Não usar com sódio ou potássio baixos, acidose hiperclorêmica, cirrose ou disfunção renal ou hepática acentuada |
 | **[Hidroclorotiazida](#farmaco-hidroclorotiazida) VO** | 50–100 mg 1×/dia | Congestão refratária ao diurético de alça | Mais aumento de creatinina; vigiar sódio e potássio; não usar em anúria |
 
 - Alternativa guiada por urina: sódio urinário < 70 mmol/L ou diurese < 150 mL/h pede intensificar.

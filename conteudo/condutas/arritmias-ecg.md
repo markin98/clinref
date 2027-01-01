@@ -65,7 +65,7 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Amiodarona](#farmaco-amiodarona)** | **300 mg EV em 10–20 min**; depois pode 900 mg em 24 h | Antes de novo choque | Hipotensão |
-| Procainamida | {peso:10-15:mg:0:1000} EV em 20 min | Alternativa à [amiodarona](#farmaco-amiodarona) | Hipotensão, QT longo |
+| [Procainamida](#farmaco-procainamida) | {peso:10-15:mg:0:1000} EV em 20 min | Alternativa à [amiodarona](#farmaco-amiodarona) | Hipotensão, QT longo |
 
 - **FA ou flutter:** anticoagular **sem atrasar o choque** (passo 5) e manter **≥ 4 semanas** depois.
 
@@ -116,7 +116,7 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 | **[Metoprolol](#farmaco-metoprolol)** | **2,5–5 mg EV em 2 min**, até 3 doses | 1ª linha | Contraindicações na ficha |
 | [Diltiazem](#farmaco-diltiazem) | {peso:0.25:mg:0} EV em 2 min; repetir com {peso:0.35:mg:0}; depois 5–15 mg/h — sem máx. definido na fonte | FE > 40% | **Não usar na FE reduzida** |
 | [Verapamil](#farmaco-verapamil) | **5–10 mg EV em ≥ 2 min** (pode repetir 2 vezes); depois 5 mg/h, até 20 mg/h | FE > 40% | **Não usar na FE reduzida** |
-| Esmolol | {peso:500:mcg:0} em 1 min; depois {peso:50-300:mcg/min:0} — sem máx. definido; titular pela resposta | Quando se quer meia-vida curta (9 min) | Hipotensão |
+| [Esmolol](#farmaco-esmolol) | {peso:500:mcg:0} em 1 min; depois {peso:50-300:mcg/min:0} — sem máx. definido; titular pela resposta | Quando se quer meia-vida curta (9 min) | Hipotensão |
 | **[Amiodarona](#farmaco-amiodarona)** | **150–300 mg EV em 1 h**; depois 10–50 mg/h por 24 h | Paciente crítico ou outras falharam | Pode cardioverter: considerar anticoagulação |
 
 #### Controle do ritmo
@@ -144,8 +144,8 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Procainamida | {peso:10-15:mg:0:1000} EV em 20 min | 1ª opção da RCUK | Hipotensão, QT longo; evitar somar com [amiodarona](#farmaco-amiodarona) |
-| **[Amiodarona](#farmaco-amiodarona)** | **150 mg EV em 10 min**, repetir se voltar; depois 1 mg/min por 6 h e 0,5 mg/min por 18 h | Procainamida indisponível ou contraindicada | A RCUK usa 300 mg em 10–60 min e 900 mg em 24 h; **não usar com QT longo** |
+| [Procainamida](#farmaco-procainamida) | {peso:10-15:mg:0:1000} EV em 20 min | 1ª opção da RCUK | Hipotensão, QT longo; evitar somar com [amiodarona](#farmaco-amiodarona) |
+| **[Amiodarona](#farmaco-amiodarona)** | **150 mg EV em 10 min**, repetir se voltar; depois 1 mg/min por 6 h e 0,5 mg/min por 18 h | [Procainamida](#farmaco-procainamida) indisponível ou contraindicada | A RCUK usa 300 mg em 10–60 min e 900 mg em 24 h; **não usar com QT longo** |
 | **[Lidocaína](#farmaco-lidocaina)** | {peso:1-1.5:mg:0:100} EV em bolus (25–50 mg/min) — máx. 100 mg (RCUK) | Alternativa (ex.: QT longo) | Parar se PR ou QRS alargarem |
 
 > [!aviso] **Cocaína:** sem betabloqueador; QRS largo pede bicarbonato ([toxíndromes](#tema-toxindromes-antidotos)).
@@ -158,14 +158,14 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 
 > [!aviso] **Não dar [adenosina](#farmaco-adenosina), betabloqueador, [diltiazem](#farmaco-diltiazem), [verapamil](#farmaco-verapamil), digoxina nem [amiodarona](#farmaco-amiodarona):** podem levar a FV.
 
-- Instável: cardioversão. Estável: procainamida (dose do passo 6) ou cardioversão.
+- Instável: cardioversão. Estável: [procainamida](#farmaco-procainamida) (dose do passo 6) ou cardioversão.
 
 #### TV polimórfica com QT longo (torsades)
 
 - Instável, sustentada ou sem pulso: **desfibrilar** (sem sincronizar).
 - **[Sulfato de magnésio](#farmaco-sulfato-magnesio) 2 g EV em 10 min** (4 mL da ampola a 50%, diluídos).
 - Corrigir K⁺ (no limite alto do normal), Mg²⁺ e hipóxia; **suspender o que alonga o QT**.
-- Recorrente: aumentar a FC com isoprenalina ou marca-passo.
+- Recorrente: aumentar a FC com [isoprenalina](#farmaco-isoprenalina) ou marca-passo.
 - **Evitar [amiodarona](#farmaco-amiodarona).**
 
 #### TV polimórfica com QT normal
@@ -180,7 +180,7 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 |---|---|---|---|
 | **[Atropina](#farmaco-atropina)** | **0,5–1 mg EV a cada 3–5 min, máx. 3 mg** | 1ª linha | **Não usar** no BAV de alto grau com QRS largo nem no transplantado cardíaco |
 | **[Adrenalina](#farmaco-adrenalina)** | **2–10 mcg/min** em infusão | [Atropina](#farmaco-atropina) falhou | Arritmia, isquemia |
-| Isoprenalina | 5 mcg/min em infusão (dose inicial) | [Atropina](#farmaco-atropina) falhou | Arritmia |
+| [Isoprenalina](#farmaco-isoprenalina) | 5 mcg/min em infusão (dose inicial) | [Atropina](#farmaco-atropina) falhou | Arritmia |
 | **[Dopamina](#farmaco-dopamina)** | {peso:5-20:mcg/min:0} — sem máx. definido; titular pela resposta | Alternativa | Arritmia; extravasamento |
 | [Aminofilina](#farmaco-aminofilina) | 100–200 mg EV lento | Transplante cardíaco ou lesão medular | — |
 | [Glucagon](#farmaco-glucagon) | Ver [toxíndromes](#tema-toxindromes-antidotos) | Causa por betabloqueador ou bloqueador de canal de cálcio | — |

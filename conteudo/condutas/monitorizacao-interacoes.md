@@ -72,7 +72,7 @@ Use para pedir exames de quem toma psicofármaco e checar combinações perigosa
 | ISRS + [tramadol](#farmaco-tramadol), triptano, [lítio](#farmaco-litio) ou outro serotoninérgico | Risco de síndrome serotoninérgica |
 | **[Olanzapina](#farmaco-olanzapina) IM + benzodiazepínico parenteral** | Sedação excessiva e depressão cardiorrespiratória |
 | **Benzodiazepínico + opioide (ou álcool)** | Depressão respiratória, coma e morte |
-| **Dois ou mais que alongam o QT** ([ziprasidona](#farmaco-ziprasidona), [haloperidol](#farmaco-haloperidol), [metadona](#farmaco-metadona), [citalopram](#farmaco-citalopram), eritromicina, [moxifloxacino](#farmaco-moxifloxacino-oftalmico), [amiodarona](#farmaco-amiodarona)) | Torsades |
+| **Dois ou mais que alongam o QT** ([ziprasidona](#farmaco-ziprasidona), [haloperidol](#farmaco-haloperidol), [metadona](#farmaco-metadona), [citalopram](#farmaco-citalopram), [eritromicina](#farmaco-eritromicina), [moxifloxacino](#farmaco-moxifloxacino-oftalmico), [amiodarona](#farmaco-amiodarona)) | Torsades |
 | [Fluoxetina](#farmaco-fluoxetina) ou [paroxetina](#farmaco-paroxetina) + tricíclico | Sobe o tricíclico (CYP2D6): toxicidade |
 
 ## Antes de prescrever

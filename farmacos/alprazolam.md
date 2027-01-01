@@ -7,7 +7,7 @@ receituario: controle especial (B1)
 uso: Transtorno de pânico, com ou sem agorafobia; ansiedade generalizada aguda; na Europa, ansiedade grave e incapacitante, por pouco tempo.
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula). **Abuso, dependência e abstinência que pode matar (convulsão)** na parada brusca ou com flumazenil; retirar aos poucos (bula). **Contraindicado com inibidor forte do CYP3A** (cetoconazol, itraconazol, claritromicina), exceto ritonavir (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -150,22 +150,28 @@ atualizado: 2026-12-30
 
 ### Alvos
 
-- O sítio benzodiazepínico fica entre as subunidades α e γ dos receptores GABA-A com α1, α2, α3 ou α5 (Engin 2022).
-- O BZD aumenta a frequência de abertura do canal de cloreto para a mesma concentração de GABA, sem aumentar o efeito máximo (Engin 2022).
+- Sítio benzodiazepínico do GABA-A, interface α/γ, em receptores com α1, α2, α3 ou α5 (Engin 2022).
+- **Afinidade (Ki, ChEMBL, receptores humanos recombinantes, deslocamento de flunitrazepam):** α2 0,6 nM; α1 0,8 nM; α3 1,4 nM; α5 1,5 nM. Diferença menor que 3 vezes: **sem preferência relevante por subtipo** (ChEMBL).
+- Em ensaio funcional antigo (EC50, ChEMBL, J Med Chem 2002): α5 10 nM; α2 12 nM; α1 37 nM; α3 69 nM. O desenho do ensaio não foi aberto; os valores servem só como ordem de grandeza.
+- Potência por miligrama: uma fração de um quarto do menor comprimido (0,25 mg) já ocupa cerca de 5% dos receptores GABA-A, estimativa por equivalência com o diazepam e não por PET (Horowitz 2026).
+- A relação entre dose e ocupação é hiperbólica: sobe rápido nas doses baixas e achata nas altas (Horowitz 2026).
 
 ### Do bloqueio ao efeito
 
-- α1 responde pela sedação e por boa parte do efeito anticonvulsivante; α2, pelo efeito ansiolítico (Engin 2022).
-- A tolerância vem logo para a sedação e o sono, depois para o efeito anticonvulsivante; ao ansiolítico, é pequena ou não aparece (Engin 2022).
-- À amnésia quase não há tolerância (Engin 2022).
+- α1 responde pela sedação e por boa parte do efeito anticonvulsivante; α2, pelo efeito ansiolítico (Engin 2022). **Isso é hipótese para o desenho de fármacos:** agonistas α2-seletivos nunca tiveram eficácia ansiolítica comprovada em humanos (Chen 2019). O alprazolam liga-se a todos os subtipos com afinidade parecida (ChEMBL).
+- A tolerância vem logo para a sedação e o sono, depois para o efeito anticonvulsivante; ao ansiolítico e à amnésia ela demora, em animais (Engin 2022; Piot 2026). Em pacientes, a tolerância ao efeito ansiolítico não foi bem demonstrada, exceto com os benzodiazepínicos de ação curta (Piot 2026).
+- Benzodiazepínicos de alta potência e meia-vida alfa curta, como o alprazolam, dão mais retirada, inclusive entre as doses (Horowitz 2026). Na bula, a ansiedade de manhã cedo ou entre as doses já é lida como dose que não cobre o intervalo ou tolerância (bula).
+- **Retirada:** a bula manda reduzir no máximo 0,5 mg a cada 3 dias (bula). A revisão de Horowitz argumenta que cortes lineares mudam cada vez mais a ocupação e propõe reduções proporcionais, de cerca de 10% da dose atual, com 2–4 semanas de observação (Horowitz 2026; proposta ainda sem ensaio comparativo). Ver [desmame de BZD](#tema-desmame-bzd).
 
 ### Circuitos
 
 | Via | O que o alprazolam faz | Na prática |
 |---|---|---|
-| **Receptores GABA-A com α2** (amígdala, córtex) | Reforça a inibição pelo GABA (bula; Engin 2022) | Alívio rápido da ansiedade e das crises de pânico (bula) |
-| **Receptores GABA-A com α1** | Reforça a inibição; a tolerância a esse efeito vem logo (Engin 2022) | Sonolência em 41–77% (bula) |
+| **Circuito do medo no pânico** (amígdala, hipocampo, tálamo, ínsula, cíngulo anterior, locus coeruleus, substância cinzenta periaquedutal) | Reforça a inibição GABA numa rede em que serotonina, GABA e opioides são centrais (Kyriakoulis 2025). O efeito do alprazolam em cada nó não foi medido nas fontes lidas | Alívio das crises; início 0,5 mg 3×/dia (bula) |
+| **Amígdala central → substância cinzenta periaquedutal** | Projeção que organiza as defesas inatas, como evitação e congelamento (Kyriakoulis 2025) | Sem efeito do alprazolam medido nas fontes lidas |
+| **Locus coeruleus** | Hipótese de Gorman: a crise nasce de excesso de atividade noradrenérgica do locus coeruleus (Kyriakoulis 2025) | Sem efeito do alprazolam medido nas fontes lidas |
+| **GABA-A com α1** | Reforça a inibição; a tolerância a esse efeito vem logo (Engin 2022) | Sonolência em 41–77% (bula) |
 | **Área tegmentar ventral → núcleo accumbens** | Inibe os interneurônios GABA da área tegmentar ventral pelo α1 e libera os neurônios de dopamina (Engin 2022) | Reforço e risco de abuso (bula) |
 | **Hipocampo** | Reforça a inibição, e quase não há tolerância à amnésia (Engin 2022) | Amnésia anterógrada (CIMA) |
 
-**Fontes:** fda-alprazolam, fda-alprazolam-xr, cima-alprazolam, rename-2024, anvisa-rdc-985-2025, engin-2022
+**Fontes:** fda-alprazolam, fda-alprazolam-xr, cima-alprazolam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, kyriakoulis-2025, chen-2019, piot-2026, horowitz-2026

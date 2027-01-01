@@ -193,13 +193,13 @@ Alívio sempre com [salbutamol](#farmaco-salbutamol) se necessário.
 |---|---|
 | Dispneia ou exacerbação com um broncodilatador | LABA + LAMA |
 | Exacerbação com LABA + LAMA, eosinófilos ≥ 100 | LABA + LAMA + corticoide |
-| Exacerbação com LABA + LAMA, eosinófilos < 100 | Roflumilaste ou [azitromicina](#farmaco-azitromicina) |
-| Exacerbação com a tripla | Roflumilaste ou [azitromicina](#farmaco-azitromicina); eosinófilos ≥ 300: biológico (especialista) |
+| Exacerbação com LABA + LAMA, eosinófilos < 100 | [Roflumilaste](#farmaco-roflumilaste) ou [azitromicina](#farmaco-azitromicina) |
+| Exacerbação com a tripla | [Roflumilaste](#farmaco-roflumilaste) ou [azitromicina](#farmaco-azitromicina); eosinófilos ≥ 300: biológico (especialista) |
 | Já usa LABA + corticoide, sem asma e bem | Pode manter |
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| Roflumilaste | 250 mcg/dia por 28 dias, depois 500 mcg/dia | VEF₁ < 50% com bronquite crônica e exacerbações | Somar ao broncodilatador |
+| [Roflumilaste](#farmaco-roflumilaste) | 250 mcg/dia por 28 dias, depois 500 mcg/dia | VEF₁ < 50% com bronquite crônica e exacerbações | Somar ao broncodilatador |
 | [Azitromicina](#farmaco-azitromicina) | 250 mg/dia ou 500 mg 3×/semana (GOLD) | Exacerbador, sobretudo sem tabagismo ativo | Até 1 ano; resistência, QT e audição |
 
 - Tirar o corticoide só se indicado sem motivo, sem resposta ou com efeito adverso; com eosinófilos ≥ 300 a retirada tende a piorar.

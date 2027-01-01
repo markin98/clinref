@@ -27,7 +27,7 @@ Use diante de manchas acastanhadas simétricas na face.
 |---|---|---|---|
 | Tripla combinação ([hidroquinona](#farmaco-hidroquinona), [tretinoína](#farmaco-tretinoina), fluocinolona) creme | 1×/noite por até 6 semanas | Opção tópica principal | Irrita; **não na gestação ou amamentação** |
 | [Hidroquinona](#farmaco-hidroquinona) 4% | 1×/noite por até 6 semanas; manutenção com 2% | Alternativa | **Não na gestação ou amamentação**; ocronose no uso longo |
-| Ácido azelaico, niacinamida, ácido kójico, ácido tranexâmico tópico | Conforme o produto | Alternativas e manutenção | — |
+| [Ácido azelaico](#farmaco-acido-azelaico), niacinamida, ácido kójico, [ácido tranexâmico](#farmaco-acido-tranexamico) tópico | Conforme o produto | Alternativas e manutenção | — |
 
 - Divergência: a bula brasileira da hidroquinona traz 2×/dia (br-hidropeek); o consenso latino-americano, à noite.
 - Manutenção: fotoproteção e clareador menos frequente.

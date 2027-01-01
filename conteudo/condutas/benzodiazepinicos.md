@@ -40,7 +40,7 @@ Use antes de prescrever, renovar ou escolher um benzodiazepínico (BZD) ou droga
 | [Bromazepam](#farmaco-bromazepam) | Ansiedade, por pouco tempo | [Fluvoxamina](#farmaco-fluvoxamina) e cimetidina aumentam a exposição |
 | [Midazolam](#farmaco-midazolam) | Sedação para procedimento, intubação, agitação grave | **Depressão respiratória e apneia**: oximetria e material de via aérea |
 
-- Oxazepam: sem metabólito ativo; alternativa na hepatopatia.
+- [Oxazepam](#farmaco-oxazepam): sem metabólito ativo; alternativa na hepatopatia.
 - Doses nas fichas. Condutas: [abstinência alcoólica](#tema-abstinencia-alcool), [agitação](#tema-agitacao), [crise convulsiva](#tema-crise-convulsiva).
 
 ### 3. Prescrever com data de saída
@@ -89,16 +89,16 @@ Meia-vida do manual de Ashton (as bulas podem trazer outros valores; entre colch
 
 | Fármaco | Meia-vida (h) |
 |---|---|
-| Triazolam | 2 |
+| [Triazolam](#farmaco-triazolam) | 2 |
 | [Alprazolam](#farmaco-alprazolam) | 6–12 |
-| Oxazepam | 4–15 |
-| Temazepam | 8–22 |
+| [Oxazepam](#farmaco-oxazepam) | 4–15 |
+| [Temazepam](#farmaco-temazepam) | 8–22 |
 | [Lorazepam](#farmaco-lorazepam) | 10–20 |
 | [Bromazepam](#farmaco-bromazepam) | 10–20 |
-| Nitrazepam | 15–38 |
+| [Nitrazepam](#farmaco-nitrazepam) | 15–38 |
 | [Clonazepam](#farmaco-clonazepam) | 18–50 |
-| Flunitrazepam | 18–26 [36–200] |
-| Clordiazepóxido | 5–30 [36–200] |
+| [Flunitrazepam](#farmaco-flunitrazepam) | 18–26 [36–200] |
+| [Clordiazepóxido](#farmaco-clordiazepoxido) | 5–30 [36–200] |
 | [Diazepam](#farmaco-diazepam) | 20–100 [36–200] |
 
 - [Midazolam](#farmaco-midazolam): 1,8–6,4 h pela bula.

@@ -29,7 +29,7 @@ Use no adulto recém-intubado: **primeiro a dor, depois a sedação**, na menor 
 |---|---|---|---|
 | [Fentanil](#farmaco-fentanil) | 0,7–2,5 mcg/kg/h | 50 mL + 50 mL de SF 0,9% (25 mcg/mL): {peso:0.028-0.1:mL/h:1} | Hipotensão, depressão respiratória |
 | [Morfina](#farmaco-morfina) | 0,07–0,5 mg/kg/h | 20 mg em 100 mL de SF 0,9% (0,2 mg/mL): {peso:0.35-2.5:mL/h:1} | Acumula na disfunção renal; evitar na hepática |
-| Remifentanil | 0,5–15 mcg/kg/h | Bomba de infusão, pela apresentação local | Sem ajuste renal ou hepático; hiperalgesia ao parar |
+| [Remifentanil](#farmaco-remifentanil) | 0,5–15 mcg/kg/h | Bomba de infusão, pela apresentação local | Sem ajuste renal ou hepático; hiperalgesia ao parar |
 
 Infusões em mL/h sem máx. definido; titular pela resposta.
 

@@ -7,7 +7,7 @@ guias_relacionados: [psiquiatria]
 uso: Prurido por urticária e dermatites (indicação da bula brasileira); ansiedade (bulas dos EUA e da Espanha); sedação pré-operatória (bula dos EUA).
 alertas: **Prolonga o QT e pode causar torsades de pointes: contraindicada com QT longo ou fator de risco e com outros fármacos que prolonguem o QT** (bula BR; CIMA). **Contraindicada na gestação e na lactação** (bula BR; CIMA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -142,4 +142,30 @@ atualizado: 2026-12-30
 
 - Brasil: Hixizine (fabricante Theraskin); Espanha: Atarax.
 
-**Fontes:** anvisa-hixizine, fda-hydroxyzine, cima-atarax
+## Aprofundar
+
+### Alvos
+
+- H1: afinidade muito alta, Ki ~2 nM (ChEMBL).
+- 5-HT2A: Ki ~50 nM; D2: Ki ~380 nM (ChEMBL; uma medida cada).
+- A fonte aberta mais forte para o efeito ansiolítico não identifica um alvo próprio, e os valores de 5-HT2A e D2 vêm de um único ensaio: o mecanismo da ansiólise fica sem sustentação nas fontes abertas lidas.
+
+### Do bloqueio ao efeito
+
+- A histamina cerebral vem só do núcleo tuberomamilar, que inerva córtex e tálamo e **promove a vigília**; o H1 despolariza o neurônio pós-sináptico e é essencial para esse efeito (Scammell 2019).
+- Reduzir a atividade desses neurônios produz sedação; mais da metade dos auxiliares de sono vendidos sem receita contêm antagonista H1 (Scammell 2019).
+- Em PET, 25 mg de hidroxizina ocuparam mais de 50% dos H1 corticais, faixa de anti-histamínico sedativo (Farré 2014); cetirizina 20 mg ocupa ~26% e fexofenadina, perto de zero (Farré 2014).
+- Na direção de carro, a hidroxizina 30 mg aumentou o tempo de reação ao freio e a fexofenadina, não (Kawauchi 2019).
+- Anti-histamínicos de segunda geração têm grupos hidrofílicos e são substratos da glicoproteína P, o que restringe a entrada no cérebro; a hidroxizina, de primeira geração, não tem essa barreira (Kawauchi 2019).
+- No mesmo estudo de PET, a hidroxizina teve ocupação acima de 50% sem efeito significativo nos testes de função do SNC, o que os autores chamam de resultado inesperado (Farré 2014).
+
+### Circuitos
+
+| Via | O que a hidroxizina faz | Na prática |
+|---|---|---|
+| **Núcleo tuberomamilar → córtex e tálamo** | Bloqueia o H1 onde a histamina sustenta a vigília (Scammell 2019) | Sonolência e alerta para dirigir (bula BR) |
+| **Córtex cerebral** (ocupação H1) | Mais de 50% de ocupação com dose única (Farré 2014) | Prejuízo psicomotor (Kawauchi 2019) |
+| **Pele** (prurido) | Bloqueio H1 periférico, com ação central contribuindo (bula BR) | Indicação principal da bula brasileira |
+| **Miocárdio** | Prolongamento do QT (bula BR; CIMA) | Ver Segurança: o risco pesa mais que o ganho em ansiedade |
+
+**Fontes:** anvisa-hixizine, fda-hydroxyzine, cima-atarax, chembl, scammell-2019, farre-2014, kawauchi-2019

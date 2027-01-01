@@ -42,7 +42,7 @@ Use diante de dor em cólica por cálculo urinário ou de crise de gota.
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Naproxeno](#farmaco-naproxeno) sódico | 825 mg, depois 275 mg a cada 8 h até resolver | Sem contraindicação a AINE | Rim, estômago, IC. |
-| [Colchicina](#farmaco-colchicina) | 1 mg no início; 0,5–1 mg após 1–2 h; máx. 2 mg/24 h | Alternativa ao AINE | **Superdose mata**; não associar [claritromicina](#farmaco-claritromicina), ritonavir ou [ciclosporina](#farmaco-ciclosporina). Idoso ou rim alterado: máx. 3 mg em 4 dias. |
+| [Colchicina](#farmaco-colchicina) | 1 mg no início; 0,5–1 mg após 1–2 h; máx. 2 mg/24 h | Alternativa ao AINE | **Superdose mata**; não associar [claritromicina](#farmaco-claritromicina), [ritonavir](#farmaco-ritonavir) ou [ciclosporina](#farmaco-ciclosporina). Idoso ou rim alterado: máx. 3 mg em 4 dias. |
 
 ## Em outras condutas
 

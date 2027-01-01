@@ -8,7 +8,7 @@ marcas: Geodon (EUA); disponibilidade brasileira não conferida
 uso: Esquizofrenia e episódios maníacos ou mistos do transtorno bipolar I.
 alertas: **Prolongamento do QT e risco de arritmia fatal**; evitar em QT longo, IAM recente, insuficiência cardíaca descompensada ou junto de outro fármaco que prolonga QT (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -87,19 +87,29 @@ atualizado: 2026-12-30
 
 ### Alvos
 
-| Alvo | Afinidade aproximada | Ação descrita na bula |
-|---|---:|---|
-| D₂ | 4,8 nM | Antagonista |
-| 5-HT₂A | 0,4 nM | Antagonista |
-| 5-HT₁A | 3,4 nM | Agonista |
-| SERT/NET | — | Inibe recaptação de serotonina e noradrenalina |
+Ki em receptores humanos, como ordem de grandeza (mediana dos ensaios do ChEMBL; quanto menor, mais forte):
 
-Ki e perfil de ação vêm de ensaios in vitro; não predizem sozinhos resposta clínica (bula).
+- **Muito alta:** 5-HT2A ~0,3 nM, cerca de 10 vezes mais forte que no D2 (ChEMBL).
+- **Alta:** 5-HT2C ~1 nM, 5-HT1A ~2,5 nM, D2 ~3 nM, 5-HT7 ~5 nM, α1A ~6 nM (ensaio único) e D3 ~7 nM (ChEMBL).
+- **Menor:** H1 ~50 nM, 5-HT6 ~60 nM e transportador de serotonina ~100 nM (ChEMBL).
+- **Desprezível:** muscarínicos, com Ki na casa dos micromolar (ChEMBL).
 
-### Do receptor ao plantão
+### Do bloqueio ao efeito
 
-- A bula propõe antagonismo D₂ e 5-HT₂ como parte do mecanismo antipsicótico, mas declara que o mecanismo clínico não está estabelecido (bula).
-- A afinidade por 5-HT₂A não elimina a ação em D₂: sintomas extrapiramidais continuam possíveis (bula).
-- A diferença prática mais forte do perfil é a decisão cardiovascular: o prolongamento do QT pode tornar outra opção mais adequada (bula).
+- Em 16 pacientes com 40–160 mg/dia, medidos no vale (12–16 h após a dose), a ocupação média foi de **76% no 5-HT2 e 56% no D2**; os autores estimaram a dose ótima mais perto de 120 mg/dia que das doses menores (Mamo 2004).
+- **A ocupação de D2 sobe e desce com o nível sérico.** Com 60 mg 2×/dia, a ocupação no putâmen foi de 66% em 5 h, 39% em 13 h e quase zero em 23 h; a meia-vida da ocupação foi de 8,3 h. Para os autores, 60 mg 2×/dia parece a dose mínima para chegar a 60% (Suzuki 2013).
+- Fora do estriado, a ocupação de D2/D3 foi cerca de 10% maior que dentro dele (Vernaleken 2008).
+- O agonismo 5-HT1A aumenta a dopamina no córtex pré-frontal do rato, e o antagonista WAY-100635 atenua o efeito (Rollema 2000). **Divergência:** outro grupo não bloqueou o aumento com o mesmo antagonista e atribui o efeito sobretudo a outros mecanismos (Assié 2005).
+- No canal cardíaco HERG, a razão entre a concentração plasmática e a CI50 acompanhou o grau de prolongamento do QT entre antipsicóticos, num ensaio in vitro comparado a dados clínicos (Kongsamut 2002).
+- O ganho de peso pequeno pode refletir ações que protegem contra a alteração da ingestão e do metabolismo; é hipótese de revisão, não mecanismo demonstrado (Reynolds 2010).
 
-**Fontes:** fda-geodon
+### Circuitos
+
+| Via | O que a ziprasidona faz | Na prática |
+|---|---|---|
+| **Mesolímbica** (área tegmentar ventral → estriado ventral) | Bloqueia D2, com ocupação que acompanha o nível sérico (Suzuki 2013) | Efeito antipsicótico depende de tomar as duas doses; a absorção varia com alimento (ver Sobre) |
+| **Nigroestriatal** | Bloqueio 5-HT2 maior que o D2 (Mamo 2004); o risco de sintomas extrapiramidais cresce de forma quase linear com a dose, de pequeno a médio (Siafis 2023) | Subir dose aumenta o risco de parkinsonismo e acatisia |
+| **Mesocortical** (córtex pré-frontal) | Aumenta a dopamina pré-frontal em ratos, em parte via 5-HT1A (Rollema 2000) | Base teórica para sintomas negativos; o dado é animal |
+| **Túbero-infundibular** | Prolactina com pico junto do pico de ocupação (5 h), sem hiperprolactinemia em 23 h (Suzuki 2013) | O horário da coleta muda o resultado da prolactina |
+
+**Fontes:** fda-geodon, chembl, mamo-2004, suzuki-2013, vernaleken-2008, rollema-2000, assie-2005, kongsamut-2002, reynolds-2010, siafis-2023

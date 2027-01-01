@@ -7,7 +7,7 @@ uso: Transtorno por uso de álcool e prevenção de recaída em opioides (já de
 alertas: **Precipita abstinência grave** em quem tem opioide no organismo. **Overdose** ao parar ou falhar dose (tolerância perdida) e ao tentar vencer o bloqueio.
 receituario: controle especial (C1)
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -113,4 +113,32 @@ atualizado: 2026-12-30
 
 - Revia, Uninaltrex (CMED).
 
-**Fontes:** anvisa-revia, fda-naltrexona, asam-oud, anvisa-cmed, anvisa-rdc-985-2025
+## Aprofundar
+
+### Alvos
+
+- Receptor µ: afinidade muito alta, Ki abaixo de 1 nM (ChEMBL).
+- Receptor κ: Ki ~1 nM; δ: bem mais fraco, Ki ~20 nM (ChEMBL).
+- Com 50 mg VO, o bloqueio µ no cérebro passa de 90%; em PET, chega a ~95% (Trøstheim 2023).
+- Na mesma dose, o bloqueio κ estimado é de ~82% e o δ é baixo: 10% na simulação, 20–40% em medidas por PET (Trøstheim 2023).
+- A meia-vida do **bloqueio** no cérebro é estimada em 72 h; para eliminar o efeito por completo, são pelo menos 15 dias (Trøstheim 2023).
+- Doses menores já ocupam muito o µ: metade do bloqueio com cerca de 5,6 mg (Trøstheim 2023).
+
+### Do bloqueio ao efeito
+
+- O álcool faz liberar peptídeos opioides endógenos, que respondem por parte do reforço positivo; antagonistas opioides reduzem o consumo em várias espécies (Gilpin 2008).
+- Em animais, o álcool aumenta a endorfina no núcleo accumbens, e o sistema opioide age tanto por via dopaminérgica mesolímbica quanto independente dela (Gilpin 2008).
+- O efeito clínico aparece sobretudo no **beber pesado** (Gilpin 2008).
+- Em ratos, a naltrexona bloqueou a recaída disparada por pistas do álcool, mas não a disparada por estresse, que dependeu do CRF (Gilpin 2008).
+- Na dependência, o sistema dinorfina/κ fica hiperativo e sustenta o mal-estar da abstinência e o aumento do consumo; antagonistas κ reduziram a autoadministração só em ratos dependentes (Sirohi 2012). Quanto o bloqueio κ da naltrexona contribui na clínica não está estabelecido.
+
+### Circuitos
+
+| Via | O que a naltrexona faz | Na prática |
+|---|---|---|
+| **Área tegmental ventral → núcleo accumbens** | Antagonistas opioides atrapalham o efeito recompensador do álcool na área tegmental ventral e no accumbens (Gilpin 2008) | Beber dá menos prazer; menos episódios de beber pesado (Gilpin 2008) |
+| **Núcleo central da amígdala** | Também é sítio de ação dos antagonistas opioides sobre o consumo (Gilpin 2008) | Dado pré-clínico sobre onde o consumo é reduzido |
+| **Recaída por pista** × **por estresse** | Em ratos, só a por pista é bloqueada (Gilpin 2008) | Gatilho de estresse pede outra abordagem, como a psicossocial |
+| **Receptores µ no resto do sistema** (dor, recompensa) | Ocupados por dias após 50 mg (Trøstheim 2023) | Opioide analgésico não funciona como esperado (bula Revia) |
+
+**Fontes:** anvisa-revia, fda-naltrexona, asam-oud, anvisa-cmed, anvisa-rdc-985-2025, chembl, trostheim-2023, gilpin-koob-2008, sirohi-2012

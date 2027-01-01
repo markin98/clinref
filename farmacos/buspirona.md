@@ -6,7 +6,7 @@ marcas: Buspar, Ansitec
 uso: Ansiedade generalizada (não serve para crise); potencialização de ISRS na depressão; disfunção sexual por ISRS (evidência conflitante).
 alertas: **Contraindicada com IMAO** (também 14 dias antes e depois), linezolida e azul de metileno EV: síndrome serotoninérgica e hipertensão (bula). **Não evita a abstinência de benzodiazepínico**, que pode incluir convulsão: retirar o BZD aos poucos (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -137,4 +137,31 @@ atualizado: 2026-12-30
 - Meia-vida de cerca de 2–3 h; ligação a proteínas de 86% (bula).
 - Metabolizada pelo **CYP3A4**, com um metabólito ativo, a 1-pirimidinilpiperazina (bula).
 
-**Fontes:** fda-buspirona, goa-1986, trivedi-2006, lipman-2024
+## Aprofundar
+
+### Alvos
+
+- 5-HT1A: afinidade alta, Ki ~20 nM (ChEMBL); agonista parcial (Smith 2026).
+- D2: Ki ~170 nM; D3: Ki de dezenas a centenas de nM, com muita variação entre ensaios (ChEMBL).
+- 5-HT2A e 5-HT2B: Ki acima de 400 nM; α1: acima de 500 nM; sigma-1: dezenas a centenas de nM (ChEMBL).
+- Não liga o receptor benzodiazepínico (bula).
+- Em ratos, aumentou a noradrenalina (112%) e a dopamina (169%) no córtex frontal, o que a monoterapia com quetiapina também fez (Silverstone 2012).
+
+### Do bloqueio ao efeito
+
+- O 5-HT1A tem dois papéis: **autorreceptor** somatodendrítico na rafe, que freia o disparo serotoninérgico, e **heterorreceptor** pós-sináptico no córtex pré-frontal, amígdala e hipocampo, que medeia medo, ansiedade e estresse (Albert 2014).
+- Na rafe, o agonismo reduz a liberação de serotonina; o efeito ansiolítico leva 1–2 semanas para aparecer (Goa 1986).
+- Dose única de 20 mg em voluntários sadios: piorou a memória verbal e deu um viés negativo no reconhecimento de emoções (Smith 2025), e aumentou o peso de estímulos aversivos em tarefas de recompensa (Smith 2026).
+- Esses são estudos agudos em sadios: não predizem o efeito em ansiosos tratados por semanas.
+- A dose aguda de buspirona eleva o cortisol e o hormônio do crescimento, sinal de ação pós-sináptica no hipotálamo (Smith 2025, citando Cowen).
+
+### Circuitos
+
+| Via | O que a buspirona faz | Na prática |
+|---|---|---|
+| **Rafe → prosencéfalo** | Ativa o autorreceptor 5-HT1A e reduz o disparo serotoninérgico (Albert 2014) | Latência de 1–2 semanas (Goa 1986); não serve para crise (bula) |
+| **Córtex pré-frontal, amígdala, hipocampo** | Heterorreceptor 5-HT1A pós-sináptico: medeia as respostas a medo e estresse (Albert 2014) | Alvo provável da ação ansiolítica |
+| **Hipotálamo** | Eleva cortisol e hormônio do crescimento em dose única (Smith 2025) | Marcador de atividade pós-sináptica, sem uso clínico |
+| **Vias dopaminérgicas e noradrenérgicas corticais** | Em ratos, sobe a dopamina e a noradrenalina no córtex frontal (Silverstone 2012) | Raciocínio por trás da associação com antipsicóticos; o ensaio em ratos não apoiou a soma com quetiapina (Silverstone 2012) |
+
+**Fontes:** fda-buspirona, goa-1986, trivedi-2006, lipman-2024, chembl, albert-2014, smith-2025-buspirona, smith-2026-buspirona, silverstone-2012

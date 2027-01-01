@@ -9,7 +9,7 @@ guias_relacionados: [psiquiatria]
 uso: Esquizofrenia, mania e depressão bipolar, manutenção do transtorno bipolar; no XR (EUA e Seroquel XRO no Brasil), também adjuvante na depressão maior. Insônia não é indicação de bula.
 alertas: **Aumenta a mortalidade em idoso com psicose da demência** (bula EUA, alerta em destaque). **Pode aumentar pensamento e comportamento suicida em jovem até 24 anos** (bula EUA, alerta em destaque).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -265,4 +265,27 @@ atualizado: 2026-12-30
 
 - Brasil: Seroquel, Seroquel XRO; EUA: Seroquel, Seroquel XR.
 
-**Fontes:** fda-seroquel, fda-seroquel-xr, anvisa-seroquel, rename-2024, anvisa-rdc-985-2025, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014
+## Aprofundar
+
+### Alvos
+
+- Por ordem de afinidade da quetiapina: H1 (Ki ~10 nM) e α1 (~10 nM) primeiro; depois 5-HT2A e 5-HT1A (centenas de nM), D2 (~300 nM) e M1 (~400 nM), com grande variação entre ensaios (ChEMBL).
+- Norquetiapina, além do que está em Mecanismo: bloqueia o transportador de noradrenalina (NET, Ki ~60 nM; a quetiapina não), o 5-HT7 (~75 nM) e o 5-HT2C (~110 nM) e é agonista parcial 5-HT1A (López-Muñoz 2013).
+
+### Do bloqueio ao efeito
+
+- D2 transitório: com 150–600 mg/dia, a ocupação 12 h após a dose era de 0–27%; 2–3 h após uma dose, 58–64% (Kapur 2000). Há efeito antipsicótico com pouco sintoma extrapiramidal e sem elevar a prolactina (Kapur 2000).
+- A liberação muda o pico: com 300 mg, a ocupação máxima de D2 foi de 50% no comprimido comum e 32% no XR; para chegar a 50% com o XR, estimam-se ~640 mg (Nord 2011).
+- NET: em 10 deprimidos (unipolares e bipolares), a ocupação cresceu com a dose de XR, com 50% no hipotálamo em ~260 mg, e a ocupação ali previu melhora (Yatham 2018).
+
+### Circuitos
+
+| Via | O que a quetiapina faz | Na prática |
+|---|---|---|
+| **H1** (vigília) e **5-HT2A** | Bloqueio, com H1 já em dose baixa pela alta afinidade (ChEMBL, López-Muñoz 2013) | Sedação; em deprimidos, mais sono não REM e menos REM nos primeiros dias, sem mudança sustentada após 3–4 semanas (Gedge 2010) |
+| **Mesolímbica** | Bloqueio de D2 de curta duração (Kapur 2000) | Efeito antipsicótico |
+| **Nigroestriatal e túbero-infundibular** | Ocupação baixa e passageira de D2, somada ao bloqueio 5-HT2A (Kapur 2000, López-Muñoz 2013) | Pouco sintoma extrapiramidal e pouca hiperprolactinemia |
+| **Córtex pré-frontal** | NET, 5-HT2C, 5-HT2A e 5-HT1A da norquetiapina aumentam dopamina e noradrenalina ali (López-Muñoz 2013) | Explicação proposta para o efeito antidepressivo |
+| **H1 + 5-HT2C** | Bloqueio conjunto (López-Muñoz 2013) | Ganho de peso, possivelmente puxado pela norquetiapina (López-Muñoz 2013) |
+
+**Fontes:** fda-seroquel, fda-seroquel-xr, anvisa-seroquel, rename-2024, anvisa-rdc-985-2025, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, chembl, lopez-munoz-2013, kapur-2000-quetiapina, nord-2011, yatham-2018, gedge-2010

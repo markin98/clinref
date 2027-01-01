@@ -8,7 +8,7 @@ receituario: controle especial (B1)
 uso: Transtorno de pânico; epilepsia (Lennox-Gastaut, crises acinéticas e mioclônicas, ausência que não respondeu às succinimidas; na Europa, também crises focais e generalizadas).
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula). **Abuso, dependência e abstinência que pode matar (convulsão)**; no epiléptico, a parada brusca pode dar estado de mal; retirar aos poucos (bula; CIMA). **Contraindicado na hepatopatia importante e no glaucoma agudo de ângulo fechado** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -141,21 +141,27 @@ atualizado: 2026-12-30
 
 ### Alvos
 
-- O sítio benzodiazepínico fica entre as subunidades α e γ dos receptores GABA-A com α1, α2, α3 ou α5 (Engin 2022).
-- O BZD aumenta a frequência de abertura do canal de cloreto para a mesma concentração de GABA, sem aumentar o efeito máximo (Engin 2022).
+- Sítio benzodiazepínico do GABA-A, interface α/γ (Engin 2022). Potência muito alta: Ki de 0,26 nM em homogenado de cérebro de rato, contra 151 nM do clobazam (Jensen 2014).
+- **Receptores humanos recombinantes (Ki, deslocamento de flumazenil):** α1 0,65 nM; α2 0,72 nM; α5 0,78 nM; α3 2,2 nM. **Sem distinção entre α1 e α2**; o clobazam, em contraste, prefere α2 (Jensen 2014).
+- Não se liga à proteína translocadora TSPO, ao contrário de diazepam, midazolam e lorazepam (Piot 2026).
+- Estimativa de ocupação: um quarto do comprimido de 0,5 mg já ocupa cerca de 9% dos receptores GABA-A, por equivalência com o diazepam e não por PET (Horowitz 2026).
+- ChEMBL não traz Ki por subunidade para o clonazepam; o valor de TSPO que aparece lá é de ensaio de 1996 e não foi interpretado.
 
 ### Do bloqueio ao efeito
 
-- α1 responde pela sedação e por boa parte do efeito anticonvulsivante; α2, pelo efeito ansiolítico (Engin 2022).
-- A tolerância vem logo para a sedação, depois para o efeito anticonvulsivante; ao ansiolítico, é pequena ou não aparece (Engin 2022).
+- Como o clonazepam liga-se igual a α1 e α2, as hipóteses de subtipo não separam o efeito anticonvulsivante do sedativo: em camundongos com mutações do sítio benzodiazepínico, o α2 mediaria o efeito anticonvulsivante sem sedação (Jensen 2014); revisões de dependência atribuem ao α1 boa parte do efeito anticonvulsivante (Engin 2022). As fontes não concordam.
+- A tolerância vem primeiro para a sedação e depois para o efeito anticonvulsivante; ao ansiolítico e à amnésia ela demora (Piot 2026). Coincide com a bula: até 30% perdem o efeito anticonvulsivante, em geral em 3 meses (bula).
+- Benzodiazepínicos de alta potência dão mais retirada; no clonazepam, as meias-vidas alfa e beta longas deixam o nível mais estável e reduzem a ansiedade entre as doses (Horowitz 2026).
+- A relação dose–ocupação é hiperbólica; reduzir em passos lineares muda cada vez mais a ocupação (Horowitz 2026). A bula do pânico traz redução de 0,125 mg 2×/dia a cada 3 dias (bula). Ver [desmame de BZD](#tema-desmame-bzd).
 
 ### Circuitos
 
 | Via | O que o clonazepam faz | Na prática |
 |---|---|---|
-| **Receptores GABA-A com α2** (amígdala, córtex) | Reforça a inibição pelo GABA (Engin 2022) | No pânico, 1 mg/dia basta para a maioria (bula) |
-| **Receptores GABA-A com α1** (córtex) | Reforça a inibição; a tolerância ao efeito anticonvulsivante vem depois da tolerância à sedação (Engin 2022) | Até 30% perdem o efeito anticonvulsivante, muitas vezes em 3 meses (bula) |
+| **GABA-A com α1 e α2** | Reforça a inibição com a mesma afinidade nos dois (Jensen 2014) | Sonolência em 37% no pânico e em cerca de 50% na epilepsia (bula) |
+| **Circuito do medo no pânico** (amígdala, hipocampo, tálamo, ínsula, cíngulo, locus coeruleus, substância cinzenta periaquedutal) | Reforça a inibição numa rede em que GABA, serotonina e opioides são centrais (Kyriakoulis 2025); efeito do clonazepam em cada nó não medido nas fontes lidas | No pânico, 1 mg/dia basta para a maioria (bula) |
+| **Inibição GABA em redes epileptogênicas** | Reforça a inibição, mecanismo geral dos benzodiazepínicos (Engin 2022); nenhuma fonte lida mapeou o efeito do clonazepam na crise | Perda de efeito anticonvulsivante em até 30% (bula) |
 | **Área tegmentar ventral → núcleo accumbens** | Inibe os interneurônios GABA da área tegmentar ventral pelo α1 e libera os neurônios de dopamina (Engin 2022) | Reforço e risco de abuso (bula) |
 | **Hipocampo** | Reforça a inibição, e quase não há tolerância à amnésia (Engin 2022) | Prejuízo de memória no uso longo (bula) |
 
-**Fontes:** fda-clonazepam, cima-clonazepam, rename-2024, anvisa-rdc-985-2025, engin-2022
+**Fontes:** fda-clonazepam, cima-clonazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, jensen-2014, piot-2026, kyriakoulis-2025, horowitz-2026

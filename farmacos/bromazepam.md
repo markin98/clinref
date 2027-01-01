@@ -7,7 +7,7 @@ receituario: controle especial (B1)
 uso: Ansiedade, angústia, obsessões, compulsões, fobias e reações emocionais exageradas ao estresse, por pouco tempo (ficha espanhola).
 alertas: **Com álcool ou outro depressor do SNC: sedação intensa, depressão respiratória, coma e morte** (CIMA). **Dependência e abstinência, inclusive com convulsão, na parada brusca**; retirar aos poucos (CIMA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -127,22 +127,27 @@ atualizado: 2026-12-30
 
 ### Alvos
 
-- O sítio benzodiazepínico fica entre as subunidades α e γ dos receptores GABA-A com α1, α2, α3 ou α5 (Engin 2022).
-- O BZD aumenta a frequência de abertura do canal de cloreto para a mesma concentração de GABA, sem aumentar o efeito máximo (Engin 2022).
+- Sítio benzodiazepínico do GABA-A, interface α/γ, em receptores com α1, α2, α3 ou α5 (Engin 2022; CIMA).
+- **Sem dado de afinidade por subunidade nas fontes lidas.** O ChEMBL (CHEMBL277062, consulta em 2026-12) não traz Ki, IC50 nem EC50 de alvo para o bromazepam; a seletividade por α não é afirmada aqui.
+- Em camundongos, bromazepam (50 e 100 µg/kg) aumentou o tempo na área clara da caixa claro–escuro, e **o efeito sumiu nos animais sem o receptor canabinoide CB1**: o sistema endocanabinoide participa do efeito ansiolítico (Navarrete 2026, citando estudo em animais). Não há dado em humanos nas fontes lidas.
+- A ficha espanhola traz o metabolismo hepático por CYP1A2 (CIMA); a fluvoxamina eleva a exposição 2,4 vezes (CIMA). A ficha não relaciona uma coisa à outra.
 
 ### Do bloqueio ao efeito
 
-- α1 responde pela sedação e por boa parte do efeito anticonvulsivante; α2, pelo efeito ansiolítico (Engin 2022).
-- A tolerância vem logo para a sedação, depois para o efeito anticonvulsivante; ao ansiolítico, é pequena ou não aparece (Engin 2022).
-- À amnésia quase não há tolerância (Engin 2022).
+- α1 responde pela sedação e por boa parte do efeito anticonvulsivante; α2, pelo efeito ansiolítico (Engin 2022). É hipótese; agonistas α2-seletivos não tiveram eficácia ansiolítica comprovada em humanos (Chen 2019).
+- A tolerância vem primeiro para a sedação e depois para o efeito anticonvulsivante; ao ansiolítico e à amnésia ela demora (Piot 2026; Engin 2022). A ficha espanhola diz que o efeito se perde em parte após semanas de uso contínuo (CIMA).
+- Em revisão de 2026, o bromazepam é classificado como benzodiazepínico de ação intermediária (Navarrete 2026). A tabela de ocupação de Horowitz 2026 **não inclui o bromazepam**; não há estimativa de ocupação por dose nas fontes lidas.
+- Como em todo benzodiazepínico, a relação dose–ocupação é hiperbólica: reduções lineares mudam cada vez mais a ocupação, e a retirada deve ser proporcional e lenta (Horowitz 2026). Ver [desmame de BZD](#tema-desmame-bzd).
 
 ### Circuitos
 
 | Via | O que o bromazepam faz | Na prática |
 |---|---|---|
-| **Receptores GABA-A com α2** (amígdala, córtex) | Reforça a inibição pelo GABA (Engin 2022) | Alívio da tensão e da ansiedade (CIMA) |
-| **Receptores GABA-A com α1** (córtex) | Reforça a inibição; a tolerância à sedação vem logo (Engin 2022) | Sonolência no início do tratamento (CIMA) |
+| **GABA-A com α2** | Reforça a inibição pelo GABA (Engin 2022); não medido especificamente para o bromazepam | Alívio da tensão e da ansiedade (CIMA) |
+| **GABA-A com α1** | Reforça a inibição; a tolerância à sedação vem logo (Engin 2022) | Sonolência no início do tratamento (CIMA) |
+| **Sistema endocanabinoide (CB1)** | Em camundongos, o efeito ansiolítico depende do CB1 (Navarrete 2026) | Sem implicação clínica estabelecida |
 | **Área tegmentar ventral → núcleo accumbens** | Inibe os interneurônios GABA da área tegmentar ventral pelo α1 e libera os neurônios de dopamina (Engin 2022) | Reforço e risco de dependência (CIMA) |
 | **Hipocampo** | Reforça a inibição, e quase não há tolerância à amnésia (Engin 2022) | Amnésia anterógrada (CIMA) |
+| **Fígado (CYP1A2)** | Metabolismo hepático com participação do CYP1A2 (CIMA) | Fluvoxamina eleva a exposição 2,4 vezes (CIMA) |
 
-**Fontes:** cima-bromazepam, rename-2024, anvisa-rdc-985-2025, engin-2022
+**Fontes:** cima-bromazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, chen-2019, piot-2026, horowitz-2026, navarrete-2026

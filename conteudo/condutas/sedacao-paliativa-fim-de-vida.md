@@ -48,7 +48,7 @@ Use no paciente em fim de vida: para ajustar a prescrição e, diante de sintoma
 
 | Situação | O que checar |
 |---|---|
-| Voltou o desconforto | Acesso, bomba, doses, abstinência (opioide, corticoide, nicotina), bexigoma, posição e fralda; só então titular. |
+| Voltou o desconforto | Acesso, bomba, doses, abstinência (opioide, corticoide, [nicotina](#farmaco-nicotina)), bexigoma, posição e fralda; só então titular. |
 
 ## Em outras condutas
 

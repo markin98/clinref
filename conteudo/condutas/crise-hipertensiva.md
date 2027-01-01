@@ -59,10 +59,10 @@ Regra geral: **baixar até 25% na 1ª hora**; estável, 160/100 mmHg em 2–6 h;
 
 | Situação | Meta e escolha |
 |---|---|
-| Encefalopatia hipertensiva | 20–25% na 1ª hora; [nitroprussiato](#farmaco-nitroprussiato), [nitroglicerina](#farmaco-nitroglicerina) ou esmolol (cautela com os nitratos: podem reduzir o fluxo cerebral). Déficit focal: imagem |
+| Encefalopatia hipertensiva | 20–25% na 1ª hora; [nitroprussiato](#farmaco-nitroprussiato), [nitroglicerina](#farmaco-nitroglicerina) ou [esmolol](#farmaco-esmolol) (cautela com os nitratos: podem reduzir o fluxo cerebral). Déficit focal: imagem |
 | Hipertensiva maligna-acelerada (retinopatia grave, lesão renal) | [Nitroprussiato](#farmaco-nitroprussiato); depois IECA ou BRA e o que mais for preciso |
 | Edema agudo de pulmão | PAS < 140 na 1ª hora; **[nitroglicerina](#farmaco-nitroglicerina)** (ou [nitroprussiato](#farmaco-nitroprussiato)) + diurético de alça; considerar VNI |
-| Síndrome coronariana aguda | PAS < 140 (evitar < 120), PAD 70–80; [nitroglicerina](#farmaco-nitroglicerina), [metoprolol](#farmaco-metoprolol) ou esmolol. **Sem [nitroprussiato](#farmaco-nitroprussiato) e sem [hidralazina](#farmaco-hidralazina)** ([conduta](#tema-sindrome-coronariana-aguda)) |
+| Síndrome coronariana aguda | PAS < 140 (evitar < 120), PAD 70–80; [nitroglicerina](#farmaco-nitroglicerina), [metoprolol](#farmaco-metoprolol) ou [esmolol](#farmaco-esmolol). **Sem [nitroprussiato](#farmaco-nitroprussiato) e sem [hidralazina](#farmaco-hidralazina)** ([conduta](#tema-sindrome-coronariana-aguda)) |
 | **Dissecção de aorta** | **FC < 60 e PAS 90–120 em 20 min**; **betabloqueador antes**, [nitroprussiato](#farmaco-nitroprussiato) depois; analgesia com [morfina](#farmaco-morfina). Asma: bloqueador de cálcio não di-hidropiridínico |
 | AVE isquêmico | Não tratar como as demais: [alvos com e sem trombólise](#tema-ave-isquemico) |
 | Hemorragia intracraniana | [Meta própria](#tema-hemorragia-intracraniana) |
@@ -81,7 +81,7 @@ Regra geral: **baixar até 25% na 1ª hora**; estável, 160/100 mmHg em 2–6 h;
 | [Nitroprussiato](#farmaco-nitroprussiato) | Preparo em [aminas vasoativas](#tema-aminas-vasoativas); início e teto na ficha | Maioria das emergências | Proteger da luz; cianeto; evitar na síndrome coronariana |
 | [Nitroglicerina](#farmaco-nitroglicerina) | Preparo em [aminas vasoativas](#tema-aminas-vasoativas); início na ficha | Síndrome coronariana, edema agudo de pulmão | **Não com [sildenafila](#farmaco-sildenafila) ou [tadalafila](#farmaco-tadalafila) nas últimas 48 h**, hipotensão ou infarto de VD |
 | [Metoprolol](#farmaco-metoprolol) | 5 mg EV; repetir a cada 10 min se preciso, até 20 mg | Síndrome coronariana, dissecção | Bradicardia, BAV, IC, broncoespasmo |
-| Esmolol | Ataque {peso:0.5:mg:0} em 1 min; infusão {peso:50:mcg/min:0}, subindo a cada 10–20 min; máx. {peso:300:mcg/min:0} — sem máx. definido; titular pela resposta | Dissecção, síndrome coronariana, encefalopatia, pós-operatório | Frasco de 10 mg/mL; cuidados do [metoprolol](#farmaco-metoprolol); não associar a [verapamil](#farmaco-verapamil) EV |
+| [Esmolol](#farmaco-esmolol) | Ataque {peso:0.5:mg:0} em 1 min; infusão {peso:50:mcg/min:0}, subindo a cada 10–20 min; máx. {peso:300:mcg/min:0} — sem máx. definido; titular pela resposta | Dissecção, síndrome coronariana, encefalopatia, pós-operatório | Frasco de 10 mg/mL; cuidados do [metoprolol](#farmaco-metoprolol); não associar a [verapamil](#farmaco-verapamil) EV |
 | [Furosemida](#farmaco-furosemida) | Na [IC descompensada](#tema-insuficiencia-cardiaca-descompensada) | Congestão, hipervolemia | Potássio |
 
 - [Hidralazina](#farmaco-hidralazina) EV fica para a eclâmpsia: taquicardia, piora da angina e do IAM, cuidado com a pressão intracraniana.

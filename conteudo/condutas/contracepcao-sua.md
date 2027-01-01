@@ -20,7 +20,7 @@ Use para iniciar ou trocar anticoncepção, atender relação desprotegida ou sa
 |---|---|---|---|
 | **DIU de cobre** | Inserção até 120 h | Mais eficaz (> 99%); segue como método | Excluir gravidez; não exige proteção extra |
 | **[Levonorgestrel](#farmaco-levonorgestrel)** | 1,5 mg VO dose única | O quanto antes; até 120 h, com eficácia menor | Começar o método regular já; 2 dias de proteção extra se progestagênio oral, 7 nos demais |
-| Ulipristal | 30 mg dose única | Onde disponível; pode ser melhor entre 72 e 120 h | Método com progestagênio só a partir do 6º dia |
+| [Ulipristal](#farmaco-ulipristal) | 30 mg dose única | Onde disponível; pode ser melhor entre 72 e 120 h | Método com progestagênio só a partir do 6º dia |
 | [Etinilestradiol + levonorgestrel](#farmaco-etinilestradiol-levonorgestrel) (Yuzpe) | 100 mcg + 0,5 mg, repetir em 12 h | Sem as opções acima | Mais náusea e vômito |
 
 - Pode repetir no mesmo ciclo. Não protege contra IST.

@@ -76,7 +76,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 |---|---|---|---|
 | **[Permetrina 5%](#farmaco-permetrina)** | Do pescoço aos pés à noite, lavar após 8–14 h (criança: incluir couro cabeludo e face) | 1ª escolha, ≥ 2 meses | SBP: repetir em 7 e 14 dias; a bula, só se houver ácaro vivo aos 14 dias |
 | [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} — sem máx. definido na fonte | Alternativa, ≥ 15 kg | SBP repete em 7 dias; não na gestação |
-| Enxofre 5–10% creme | 3 noites, lavar de manhã | < 2 meses e gestação | Repetir em 7 dias |
+| [Enxofre](#farmaco-enxofre) 5–10% creme | 3 noites, lavar de manhã | < 2 meses e gestação | Repetir em 7 dias |
 
 - **Crostosa** (imunossuprimido, muito contagiosa): permetrina 3 noites seguidas, pausa de 7 dias e repetir até curar **+** ivermectina nos dias 1, 2 e 8 (graves: mais doses). Especialista.
 - Coceira pode durar até 4 semanas sem ser falha; emoliente e anti-histamínico por pouco tempo. Cura: sem lesão nova 1 semana após o fim.
@@ -90,7 +90,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Permetrina 1%](#farmaco-permetrina)** | Cabelo limpo e úmido, 10 min e enxaguar | 1ª opção, ≥ 2 meses | Repetir após 7–10 dias; pente fino |
-| Dimeticona 4% loção | Conforme o rótulo | Resistência; ação física | Repetir após 7–10 dias |
+| [Dimeticona](#farmaco-dimeticona) 4% loção | Conforme o rótulo | Resistência; ação física | Repetir após 7–10 dias |
 | [Ivermectina](#farmaco-ivermectina) | {peso:200:mcg:0} — sem máx. definido na fonte | Falha do tópico, ≥ 15 kg | Repetir em 7–14 dias; graves até 400 mcg/kg |
 
 - Lavar a quente roupas, pentes e acessórios; o que não puder, guardar 2 semanas. Não usar querosene nem inseticida.
@@ -119,7 +119,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| Griseofulvina | < 50 kg: {peso:15-20:mg:0:1000}/dia; ≥ 50 kg: 1 g/dia | 1ª escolha na criança (*Microsporum*) | 8 semanas, com refeição gordurosa |
+| [Griseofulvina](#farmaco-griseofulvina) | < 50 kg: {peso:15-20:mg:0:1000}/dia; ≥ 50 kg: 1 g/dia | 1ª escolha na criança (*Microsporum*) | 8 semanas, com refeição gordurosa |
 | **[Terbinafina](#farmaco-terbinafina)** | < 20 kg: 62,5 mg; 20–40 kg: 125 mg; > 40 kg: 250 mg/dia | *Trichophyton* | 4 semanas; fígado e hemograma |
 | [Fluconazol](#farmaco-fluconazol) | {peso:6:mg:0:400}/dia — máx. 400 mg/dia | Alternativa | 3–6 semanas |
 
@@ -137,7 +137,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | **[Terbinafina](#farmaco-terbinafina)** | 250 mg/dia | 1ª escolha na unha | 6 semanas (mão) a 3 meses ou mais (pé); fígado |
 | [Itraconazol](#farmaco-itraconazol) | Pulso: 200 mg 12/12 h por 1 semana ao mês | Alternativa | 2 pulsos (mão), 3 (pé) |
 | [Fluconazol](#farmaco-fluconazol) | 150 mg por semana | Menos eficaz | Mão 12–16 semanas; pé 18–26 |
-| Amorolfina ou ciclopirox esmalte | Semanal (amorolfina) ou diário (ciclopirox) | Sem matriz, contraindicação ao oral | 6–12 meses |
+| [Amorolfina](#farmaco-amorolfina) ou [ciclopirox](#farmaco-ciclopirox) esmalte | Semanal (amorolfina) ou diário (ciclopirox) | Sem matriz, contraindicação ao oral | 6–12 meses |
 
 - **Versicolor:** xampu de sulfeto de selênio 2,5% ou [cetoconazol](#farmaco-cetoconazol) 2% por 10 min, diário por 15 dias, depois 2×/semana; creme antifúngico 1×/dia por 30 dias. Extensa ou recorrente: [fluconazol](#farmaco-fluconazol) 300 mg e repetir em 14 dias, ou [itraconazol](#farmaco-itraconazol) 200 mg/dia por 7 dias. Terbinafina oral não funciona. Mancha clara demora meses.
 

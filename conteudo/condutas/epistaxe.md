@@ -16,7 +16,7 @@ Use diante de sangramento nasal ativo ou recorrente.
 
 > [!resumo] sentado, cabeça para a frente · comprimir sem soltar
 
-- Sangramento volumoso ou instabilidade: ABC, acesso venoso, hemograma e coagulograma; tampão posterior temporário e otorrino já.
+- Sangramento volumoso ou instabilidade: [ABC](#farmaco-abacavir), acesso venoso, hemograma e coagulograma; tampão posterior temporário e otorrino já.
 - **Sentado, cabeça inclinada para a frente**, comprimir as asas nasais contra o septo por **10–15 min sem soltar**.
 - Depois, limpar os coágulos (assoar ou aspirar) e procurar o ponto na rinoscopia anterior.
 

@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria]
 uso: Sonolência excessiva diurna da narcolepsia, da apneia obstrutiva do sono e do distúrbio do sono por trabalho em turnos, em adultos. Não é indicado para TDAH nem para depressão.
 alertas: **Erupção cutânea grave (Stevens-Johnson, necrólise epidérmica tóxica, DRESS) e hipersensibilidade multiorgânica: suspender ao primeiro sinal de rash** (bula). **Pode causar mania, psicose e ideação suicida; cautela com história psiquiátrica** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -148,4 +148,32 @@ atualizado: 2026-12-30
 
 - Brasil: Stavigile; EUA: Provigil. O armodafinil (enantiômero R) é outro produto.
 
-**Fontes:** fda-provigil, anvisa-stavigile, rename-2024, anvisa-rdc-985-2025, canmat-depressao-2023
+## Aprofundar
+
+### Alvos
+
+- Transportador de dopamina (DAT): Ki mediano de ~2.000 nM em ChEMBL (faixa de ~900 a 13.000 nM entre ensaios), afinidade fraca (ChEMBL).
+- Transportadores de noradrenalina (IC50 ~284 µM) e de serotonina (Ki ≥ 31 µM): praticamente sem ligação (ChEMBL).
+- Receptor D3: Ki de ~39 µM; CYP2C19: IC50 de ~11 µM, o que combina com a inibição reversível da bula (ChEMBL; bula).
+- Em voluntários, 200 e 400 mg por via oral ocuparam o DAT em ~54% no caudado, ~47% no putâmen e ~39% no núcleo accumbens, sem diferença entre as duas doses (Volkow 2009).
+
+### Do bloqueio ao efeito
+
+- Bloquear o DAT sobe a dopamina extracelular: o [11C]raclopride caiu ~6% no caudado, ~7% no putâmen e ~19% no accumbens (Volkow 2009).
+- Os autores leem isso como bloqueio do DAT com aumento de dopamina em humanos, o que contraria a ideia de ação sem dopamina; o raclopride não exclui regulação para baixo de D2/D3 como explicação (Volkow 2009).
+- O estudo teve 10 homens saudáveis, doses em ordem fixa e nenhum desfecho clínico (Volkow 2009).
+- A revisão de Minzenberg e Carter descreve efeitos sobre catecolaminas, serotonina, glutamato, GABA, orexina e histamina, muitos deles talvez secundários à ação catecolaminérgica, e com alguma seletividade por sítios corticais sobre subcorticais (Minzenberg 2008).
+- A elevação da histamina some em camundongos sem neurônios de orexina, o que sugere que o modafinil sobe o tônus histaminérgico por esses neurônios; em estudos clínicos e experimentais, o sistema da orexina parece menos importante para o efeito de vigília (Ishizuka 2012).
+- A ação histaminérgica seria indireta, talvez por atenuar a entrada GABAérgica inibitória sobre os neurônios de histamina (Ishizuka 2012).
+
+### Circuitos
+
+| Via | O que o modafinil faz | Na prática |
+|---|---|---|
+| **Estriado** (caudado e putâmen) | Ocupa o DAT em ~47–54% e sobe a dopamina extracelular (Volkow 2009) | Mesmo alvo dos estimulantes, com ocupação menor no accumbens |
+| **Núcleo accumbens** (recompensa) | Ocupação do DAT de ~39% e a maior queda de raclopride (~19%) (Volkow 2009) | Os autores pedem atenção a abuso em vulneráveis; a bula brasileira alerta para o abuso (Volkow 2009; bula BR) |
+| **Córtex pré-frontal** | Efeitos neuroquímicos com alguma seletividade cortical; melhora de memória de trabalho e funções de controle cognitivo em roedores, adultos saudáveis e vários transtornos (Minzenberg 2008) | Base para o uso off-label em fadiga da depressão; a ficha cita só CANMAT, efeito pequeno |
+| **Hipotálamo**: neurônios de orexina → núcleo tuberomamilar (histamina) | Sobe o tônus histaminérgico, dependente dos neurônios de orexina em camundongos (Ishizuka 2012) | Diferença do mecanismo em relação aos estimulantes clássicos (Ishizuka 2012) |
+| **Fígado** (CYP3A4, CYP2C19) | Induz a CYP3A4 e inibe de forma reversível a CYP2C19 (bula BR; bula EUA) | Contraceptivo hormonal perde eficácia até 1 mês depois (bula) |
+
+**Fontes:** fda-provigil, anvisa-stavigile, rename-2024, anvisa-rdc-985-2025, canmat-depressao-2023, volkow-2009, minzenberg-2008, ishizuka-2012, chembl

@@ -28,15 +28,15 @@ Use diante de olho vermelho doloroso com baixa de visão, ou de paciente em col�
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| Acetazolamida | 500 mg de ataque; depois 250 mg VO 6/6 h | De imediato | Não usar em anemia falciforme ou litíase renal |
+| [Acetazolamida](#farmaco-acetazolamida) | 500 mg de ataque; depois 250 mg VO 6/6 h | De imediato | Não usar em anemia falciforme ou litíase renal |
 | Manitol 20% | {peso:1.5-2:g:0} EV (SBG) — sem máx. definido na fonte | De imediato, se puder | Anúria, edema pulmonar, IC, PA muito alta, insuficiência renal; [ficha](#farmaco-manitol) |
 | [Timolol](#farmaco-timolol) 0,5% | 1 gota 12/12 h | De imediato | Asma, IC, arritmia e bloqueio |
 | [Brimonidina](#farmaco-brimonidina) 0,15–0,2% | 1 gota 12/12 h | Se [timolol](#farmaco-timolol) contraindicado | Menor de 2 anos e IMAO |
-| Pilocarpina 2% | SBG: 1/1 h por 3 h, depois 6/6 h | Ataque | HC-UFMG usa a cada 5 min, 3 vezes, depois 6/6 h |
+| [Pilocarpina](#farmaco-pilocarpina) 2% | SBG: 1/1 h por 3 h, depois 6/6 h | Ataque | HC-UFMG usa a cada 5 min, 3 vezes, depois 6/6 h |
 | Corticoide colírio | SBG: 2/2 h nas primeiras 24 h | Inflamação da crise | HC-UFMG: [dexametasona](#farmaco-dexametasona) 8/8 h; com oftalmologista |
 
 - Analgesia e antiemético.
-- **Divergência:** as doses brasileiras são de 2006 (SBG) e 2017 (HC-UFMG). Há autores que só dão pilocarpina quando a pressão começa a cair (ver [olho vermelho](#tema-olho-vermelho)).
+- **Divergência:** as doses brasileiras são de 2006 (SBG) e 2017 (HC-UFMG). Há autores que só dão [pilocarpina](#farmaco-pilocarpina) quando a pressão começa a cair (ver [olho vermelho](#tema-olho-vermelho)).
 - Medir a PA e reavaliar a pressão ocular em 2 h (HC-UFMG).
 
 ### 3. Depois da crise

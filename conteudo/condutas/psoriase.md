@@ -38,7 +38,7 @@ Use diante de placas eritematosas bem delimitadas com escama, em cotovelos, joel
 | Hidratante (ureia 5–20%) | 1×/dia nas lesões | Sempre, também na manutenção | — |
 | [Clobetasol](#farmaco-clobetasol) creme ou solução capilar 0,05% | 1–3×/dia por menos de 30 dias; depois 2×/semana. **Máx. 50 g/semana** | Corpo e couro cabeludo | Não em face e dobras; duração e idade na ficha |
 | [Dexametasona](#farmaco-dexametasona) creme 0,1% | 1–3×/dia por menos de 30 dias | Face, dobras e genitais | — |
-| Calcipotriol pomada 50 mcg/g | 2×/dia; manutenção 1×/dia. **Máx. 100 g/semana** | Sem melhora com o corticoide, associar | Não usar em menor de 1 ano |
+| [Calcipotriol](#farmaco-calcipotriol) pomada 50 mcg/g | 2×/dia; manutenção 1×/dia. **Máx. 100 g/semana** | Sem melhora com o corticoide, associar | Não usar em menor de 1 ano |
 
 - Hiperceratose: ácido salicílico 5% ou alcatrão 1%, 1×/dia.
 - Melhorou: espaçar o corticoide (ex.: fins de semana) e manter hidratante.

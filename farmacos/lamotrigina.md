@@ -6,7 +6,7 @@ marcas: Lamictal, Neural
 uso: Manutenção do bipolar, sobretudo contra depressão (não trata mania), e epilepsia.
 alertas: **Rash grave (Stevens-Johnson, NET):** não passar da dose inicial e da titulação, menos ainda com valproato; suspender ao primeiro exantema (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -148,4 +148,26 @@ atualizado: 2026-12-30
 
 - Lamictal (GSK); Neural (Cristália).
 
-**Fontes:** gsk-lamictal-disp-br, cristalia-neural, fda-lamictal-ir, nice-cg192, rename-2024, canmat-depressao-2023, canmat-bipolar-2018
+## Aprofundar
+
+### Alvos
+
+- Canais de sódio dependentes de voltagem: afinidade baixa, IC50 de ~10–100 µM nos canais humanos (ChEMBL).
+- Canais de cálcio ativados por alta voltagem: possível segundo alvo (Prabhavalkar 2015).
+- Serotonina: em roedores, reduz a resposta dos receptores 5-HT1A corticais (Prabhavalkar 2015).
+
+### Do bloqueio ao efeito
+
+- O bloqueio de sódio e cálcio dependente de voltagem reduz a hiperexcitabilidade e a liberação excessiva de neurotransmissor (Prabhavalkar 2015).
+- GABA: em voluntários, sobe ~25% no córtex occipital depois de 4 semanas; uma dose isolada não muda (Kuzniecky 2002).
+- Plasticidade: em voluntários, 300 mg atenuaram tanto a potenciação quanto a depressão induzidas por estimulação no córtex motor, conforme o padrão de cada pessoa (Delvendahl 2013).
+
+### Circuitos
+
+| Via | O que a lamotrigina faz | Na prática |
+|---|---|---|
+| **Córtex** | Na estimulação magnética com EEG, aumenta a inibição, de modo parecido com o levetiracetam (Premoli 2017) | Efeito anticrise (Premoli 2017) |
+| **Amígdala, ínsula e cíngulo anterior** | Uma dose reduziu a ativação diante de faces de medo, raiva e alegria em voluntários (Martens 2024) | Hipótese para a estabilização do humor: menos reatividade a estímulos dos dois sinais (Martens 2024) |
+| **Rafe → prosencéfalo** | Em ratos, o uso prolongado reduz o disparo da rafe e aumenta a transmissão serotoninérgica no prosencéfalo (Prabhavalkar 2015) | Possível base do efeito na depressão bipolar; só em animal |
+
+**Fontes:** gsk-lamictal-disp-br, cristalia-neural, fda-lamictal-ir, nice-cg192, rename-2024, canmat-depressao-2023, canmat-bipolar-2018, chembl, prabhavalkar-2015, kuzniecky-2002, delvendahl-2013, premoli-2017, martens-2024

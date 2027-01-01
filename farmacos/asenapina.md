@@ -8,7 +8,7 @@ marcas: Saphris (EUA); disponibilidade brasileira não conferida
 uso: Esquizofrenia e episódios maníacos ou mistos do transtorno bipolar I.
 alertas: Pode causar hipotensão ortostática, síncope e quedas, sobretudo no início ou após aumento de dose (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -70,20 +70,30 @@ atualizado: 2026-12-30
 
 ### Alvos
 
-| Alvo | Ki aproximado | Ação in vitro |
-|---|---:|---|
-| 5-HT₂C | 0,03 nM | Antagonista |
-| D₃ | 0,42 nM | Antagonista |
-| 5-HT₂A | 0,07 nM | Antagonista |
-| D₂ | 1,3 nM | Antagonista |
-| H₁ | 1,0 nM | Antagonista |
+Ki em receptores humanos clonados, como ordem de grandeza (Shahid 2009, valores em Musselman 2021); quase tudo é antagonismo (Shahid 2009):
 
-O perfil liga-se a muitos receptores; afinidade in vitro não equivale a ocupação nem a benefício clínico (bula; Musselman et al.).
+- **Muito alta:** 5-HT2C ~0,03 nM, 5-HT2A ~0,07 nM, 5-HT7 ~0,1 nM, 5-HT2B ~0,2 nM, 5-HT6 ~0,25 nM.
+- **Alta:** α2B ~0,3 nM, D3 ~0,4 nM, H1 ~1 nM, α1A, α2A, α2C, D1, D2 e D4 ~1–1,4 nM.
+- **5-HT1A e 5-HT1B:** alta afinidade, também como antagonista, em ensaio funcional (Shahid 2009).
+- **Muscarínicos:** afinidade muito baixa (pKi ≤ 5, ou seja, micromolar para cima) (Shahid 2009).
+- Em relação ao D2, ocupa antes os 5-HT2, 5-HT6, 5-HT7, α2B e D3, o que sugere que esses alvos estão engajados na dose terapêutica (Shahid 2009).
 
-### Do receptor ao plantão
+### Do bloqueio ao efeito
 
-- O mecanismo clínico segue incerto; a bula sugere participação de antagonismo D₂ e 5-HT₂A (bula).
-- A apresentação sublingual contorna o metabolismo de primeira passagem. Engolir reduz a biodisponibilidade a menos de 2%, e comer ou beber nos 10 minutos seguintes pode atrapalhar a absorção (bula; Musselman et al.).
-- O perfil multirreceptor acompanha efeitos como sonolência, acatisia, tontura e hipoestesia oral; o mecanismo específico de cada efeito não está estabelecido (bula).
+- Com 4,8 mg SL 2×/dia, a ocupação média de D2 foi de 79% 3 a 6 h após a dose; a ocupação cresce com a concentração plasmática (Musselman 2021).
+- Em ratos, aumenta o disparo dos neurônios dopaminérgicos (área tegmentar ventral) e noradrenérgicos (locus coeruleus) e a liberação de dopamina, noradrenalina e serotonina no córtex pré-frontal (Frånberg 2009).
+- O aumento cortical vem em boa parte de ação local, por bloqueio de 5-HT2A e α2 no próprio córtex (Frånberg 2012).
+- Em células piramidais de rato, facilita a corrente NMDA por via dependente de D1 e reverte o bloqueio pela fenciclidina, como a clozapina (Jardemark 2010). **São dados pré-clínicos:** não provam ganho cognitivo nem em sintomas negativos.
+- Em ratos, dose baixa somada ao escitalopram aumenta mais as monoaminas pré-frontais e a transmissão glutamatérgica, base proposta para potencializar antidepressivo (Björkholm 2014).
 
-**Fontes:** fda-saphris, musselman-asenapina-2021, canmat-bipolar-2018
+### Circuitos
+
+| Via | O que a asenapina faz | Na prática |
+|---|---|---|
+| **Mesolímbica** | Bloqueia D2 (79% com 4,8 mg 2×/dia) (Musselman 2021) | Efeito antipsicótico e antimaníaco |
+| **Nigroestriatal** | Risco extrapiramidal cresce de forma linear, até pequeno a médio com 20 mg/dia (Siafis 2023) | Acatisia e parkinsonismo pesam mais na dose alta |
+| **Córtex pré-frontal** | Mais dopamina, noradrenalina, serotonina e transmissão NMDA, em ratos (Frånberg 2009; Jardemark 2010) | Hipótese para humor e cognição |
+| **Histaminérgica (vigília)** | Bloqueia H1 com Ki ~1 nM (Musselman 2021) | Sonolência é dos efeitos mais comuns (Musselman 2021) |
+| **Mucosa oral** | Provável ação anestésica local (Musselman 2021) | Hipoestesia e gosto ruim, em geral passam em até 1 h (Musselman 2021) |
+
+**Fontes:** fda-saphris, musselman-asenapina-2021, canmat-bipolar-2018, shahid-2009, franberg-2009, franberg-2012, jardemark-2010, bjorkholm-2014, siafis-2023

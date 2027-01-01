@@ -9,7 +9,7 @@ sus: RENAME
 receituario: A1 (amarela)
 alta_vigilancia: sim
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -130,4 +130,33 @@ atualizado: 2026-12-30
 
 - Mytedom (CMED).
 
-**Fontes:** anvisa-mytedom, asam-oud, fda-metadona, anvisa-cmed, rename-2024, anvisa-rdc-985-2025, ismp-alta-vigilancia
+## Aprofundar
+
+### Alvos
+
+- Receptor µ: Ki ~13 nM em um ensaio (ChEMBL); agonista total (bula Mytedom).
+- Também ativa δ e κ (Sunilkumar 2018), com bem menos potência (ChEMBL).
+- É uma mistura racêmica: a **R-metadona** tem cerca de 10 vezes mais afinidade pelo µ e responde por quase toda a analgesia, até 50 vezes a da S (Sunilkumar 2018).
+- NMDA: os dois enantiômeros antagonizam (Sunilkumar 2018).
+- A S-metadona inibe a recaptação de serotonina e noradrenalina (Sunilkumar 2018).
+- Canal hERG: a **S-metadona** é a que bloqueia o hERG, com bloqueio de 3,5 vezes (Sunilkumar 2018); a CI50 da mistura é micromolar (ChEMBL).
+
+### Do bloqueio ao efeito
+
+- No µ, em células, recruta β-arrestina e internaliza o receptor de forma parecida com o fentanil e diferente da morfina; o antagonismo NMDA não pareceu ser o principal no perfil dela (Doi 2016, pré-clínico).
+- O antagonismo NMDA pode impedir e reverter tolerância a outros opioides e ajudar na dor neuropática (Sunilkumar 2018).
+- O bloqueio do hERG atrasa a repolarização e alonga o QT (Santin 2023). Em 10 pacientes em manutenção com QTc longo, a troca para levometadona normalizou o QTc em 9 (Santin 2023, retrospectivo).
+- Muito lipofílica, acumula nos tecidos: o estado de equilíbrio leva 5 a 14 dias, e a analgesia (8–12 h) acaba antes do risco respiratório (Sunilkumar 2018).
+- CYP2B6 depura de preferência a S, que é a mais arritmogênica; CYP2C19, a R (Sunilkumar 2018).
+
+### Circuitos
+
+| Via | O que a metadona faz | Na prática |
+|---|---|---|
+| **Locus ceruleus** (noradrenalina) | Agonista µ de longa ação mantém freado o neurônio que dispara na abstinência (Kosten 2019) | Controla a abstinência; a retirada dela é mais branda e mais longa, de 2 semanas ou mais (Kosten 2019) |
+| **Centros respiratórios** | Agonismo total, sem teto, somado a acúmulo (Sunilkumar 2018) | Risco maior na indução e nos aumentos; esperar o equilíbrio antes de subir |
+| **Vias de sensibilização da dor** (NMDA) | Antagonismo (Sunilkumar 2018) | Opção na dor neuropática e no tolerante a opioide |
+| **Serotonina e noradrenalina** | Recaptação inibida pela S-metadona (Sunilkumar 2018) | Síndrome serotoninérgica com outros serotoninérgicos; não usar com IMAO (Sunilkumar 2018) |
+| **Miocárdio ventricular** | Bloqueio do hERG, dependente de dose (Santin 2023) | ECG conforme o risco |
+
+**Fontes:** anvisa-mytedom, asam-oud, fda-metadona, anvisa-cmed, rename-2024, anvisa-rdc-985-2025, ismp-alta-vigilancia, chembl, sunilkumar-2018, doi-2016, santin-2023, kosten-baxter-2019

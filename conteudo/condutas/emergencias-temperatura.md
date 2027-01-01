@@ -65,7 +65,7 @@ Use diante de hipotermia, exaustão pelo calor ou suspeita de intermação. Medi
 > [!resumo] imersão em água gelada · antitérmico não serve
 
 - **Imersão em água gelada**, o mais rápido possível. **Alvo < 39 °C em até 30 min.** Sem imersão: gelo, evaporação e ventilação.
-- **Antitérmico e dantroleno não servem.**
+- **Antitérmico e [dantroleno](#farmaco-dantrolene) não servem.**
 - Pensar no diagnóstico diferencial: hiponatremia do exercício e rabdomiólise.
 - Intoxicação ou medicamento como causa: ver [Toxíndromes e antídotos](#tema-toxindromes-antidotos).
 

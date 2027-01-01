@@ -41,7 +41,7 @@ Use diante de crise de dor, febre, queixa respiratória, piora da anemia, défic
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Ceftriaxona](#farmaco-ceftriaxona)** | **1–2 g EV 12/12 h** (máx. 4 g/dia) | Infecção no adulto (cobre pneumococo) | Meningite: ver [Meningite](#tema-meningite) |
-| **[Azitromicina](#farmaco-azitromicina)** | **500 mg EV ou VO 1×/dia** | Associar se suspeita de *Mycoplasma* ou síndrome torácica | Alternativas: [claritromicina](#farmaco-claritromicina), eritromicina; QT |
+| **[Azitromicina](#farmaco-azitromicina)** | **500 mg EV ou VO 1×/dia** | Associar se suspeita de *Mycoplasma* ou síndrome torácica | Alternativas: [claritromicina](#farmaco-claritromicina), [eritromicina](#farmaco-eritromicina); QT |
 
 ### 3. Síndrome torácica aguda
 

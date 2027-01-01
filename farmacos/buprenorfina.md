@@ -8,7 +8,7 @@ alertas: **Abstinência precipitada** se começar antes de haver abstinência cl
 receituario: A1 (amarela)
 alta_vigilancia: sim
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -126,4 +126,32 @@ atualizado: 2026-12-30
 
 - Temgesic (SL 0,2 mg e injetável); Restiva e Transtec (adesivos) (CMED).
 
-**Fontes:** anvisa-restiva, anvisa-cmed, fda-buprenorfina, asam-oud, anvisa-rdc-985-2025, ismp-alta-vigilancia
+## Aprofundar
+
+### Alvos
+
+- Receptor µ: afinidade muito alta, Ki abaixo de 1 nM (ChEMBL); 5 a 6 vezes a da morfina e a do fentanil, com **dissociação lenta** (De Aquino 2021).
+- Atividade intrínseca baixa no µ: agonista parcial, com efeito máximo menor que o de um agonista total (De Aquino 2021).
+- Receptor κ: afinidade ainda maior, Ki ~0,1 nM (ChEMBL); age como antagonista (De Aquino 2021).
+- Receptor δ: Ki ~5 nM, antagonista; ORL-1 (nociceptina): Ki ~150 nM, agonista (ChEMBL; De Aquino 2021).
+- Na sinalização, ativa a proteína G e recruta pouca β-arrestina (Gudin 2020).
+
+### Do bloqueio ao efeito
+
+- Ocupando o µ com alta afinidade e baixa eficácia, **desloca o agonista total** e reduz de repente a ativação: é a abstinência precipitada (De Aquino 2021).
+- A dissociação lenta sustenta o efeito e permite tomada 1 vez ao dia (De Aquino 2021).
+- Em PET, ocupar pelo menos 70% dos receptores µ bloqueia o "barato" de outro opioide; isso pede nível plasmático de 2 ng/mL ou mais, e a abstinência e a fissura voltam quando a ocupação cai (Heidbreder 2023).
+- Entre 70% e 90% de ocupação, sobe a chance de abstinência de opioide ilícito e de fissura zero (Heidbreder 2023).
+- O efeito teto vale sobretudo para a respiração: em voluntários e em tolerantes, níveis sustentados de buprenorfina **reduziram** a depressão respiratória do fentanil EV, sem anulá-la (Moss 2022).
+
+### Circuitos
+
+| Via | O que a buprenorfina faz | Na prática |
+|---|---|---|
+| **Locus ceruleus** (noradrenalina) | Como agonista µ, freia o neurônio hiperativo na abstinência (Kosten 2019) | Alivia os sintomas autonômicos (Kosten 2019) |
+| **Vias de recompensa** | Com ocupação µ alta, outro opioide quase não acrescenta efeito (Heidbreder 2023) | Dose baixa pode não bloquear; por isso o alvo de manutenção |
+| **Centros respiratórios** | Agonismo parcial, com teto, e competição com o fentanil pelo receptor (Moss 2022) | O teto **não protege** quando há benzodiazepínico ou álcool junto (bula EUA) |
+| **Sistema κ** (disforia, estresse) | Antagonismo (De Aquino 2021) | Hipótese de ganho no humor; efeito clínico não estabelecido |
+| **Medula espinhal** | Ação espinhal proeminente, com ajuda do ORL-1 (Gudin 2020, revisão sobre dor) | Analgesia sem teto demonstrado em humanos (Gudin 2020) |
+
+**Fontes:** anvisa-restiva, anvisa-cmed, fda-buprenorfina, asam-oud, anvisa-rdc-985-2025, ismp-alta-vigilancia, chembl, de-aquino-2021, gudin-2020, heidbreder-2023, moss-2022, kosten-baxter-2019

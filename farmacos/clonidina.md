@@ -6,7 +6,7 @@ marcas: Atensina
 uso: Sintomas autonômicos da abstinência de opioides (fora de bula); a bula brasileira é só para hipertensão.
 alertas: **Parar de repente dá rebote hipertensivo.** **Bradicardia e bloqueio AV**, sobretudo com betabloqueador ou digoxina.
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -103,4 +103,30 @@ atualizado: 2026-12-30
 
 - Atensina (CMED).
 
-**Fontes:** anvisa-atensina, asam-oud, fda-clonidina, fda-clonidina-lp, anvisa-cmed
+## Aprofundar
+
+### Alvos
+
+- Receptores α2: Ki de dezenas de nM, sem grande seletividade entre os subtipos: α2A ~26, α2B ~12, α2C ~30 nM (ChEMBL).
+- Receptores α1: bem mais fraca, Ki de ~500 nM a 1,5 µM (ChEMBL).
+- Liga também o nischarin, uma proteína de função ainda pouco definida, Ki ~30 nM (ChEMBL).
+- É mais potente que a guanfacina em reduzir a liberação de noradrenalina e muito mais sedativa; por isso a guanfacina, mais seletiva por α2A, rendeu melhor no córtex pré-frontal (Arnsten 2020).
+
+### Do bloqueio ao efeito
+
+- O α2 pré-sináptico é autorreceptor: ativado, **freia a liberação de noradrenalina** e o disparo do neurônio (Gold 2024).
+- Na abstinência de opioide, o locus ceruleus perde o freio do µ; o AMPc rebota e o neurônio libera noradrenalina em excesso por dias a semanas, o que gera muitos dos sintomas (Kosten 2019).
+- A clonidina age no mesmo ponto, por outra via: contém o disparo do locus ceruleus sem ser opioide (Gold 2024).
+- Em ensaios, α2-agonistas superaram o placebo na gravidade da abstinência e na conclusão da retirada, e igualaram a redução gradual de metadona (a abstinência passou mais cedo); a hipotensão foi mais problemática com clonidina que com lofexidina (Kosten 2019, citando Gowing 2016).
+- Pré-clínico: injetada no BNST, reduziu a aversão condicionada à abstinência (Kaplan 2023).
+
+### Circuitos
+
+| Via | O que a clonidina faz | Na prática |
+|---|---|---|
+| **Locus ceruleus → prosencéfalo, amígdala** | Reduz o disparo tônico e a noradrenalina liberada (Arnsten 2015; Gold 2024) | Alivia taquicardia, sudorese, inquietação e ansiedade da abstinência (Kosten 2019) |
+| **Tronco e simpático** | A descarga simpática central cai (bula Atensina) | Hipotensão e bradicardia limitam a dose |
+| **Córtex pré-frontal** | α2A pós-sináptico reforça redes locais e enfraquece a amígdala; nos testes de PTSD, clonidina e guanfacina reduziram sintomas (Arnsten 2015) | Fundamenta usos fora de bula; a evidência na prática é menor que a da guanfacina |
+| **Extended amygdala (BNST)** | α2-agonista reduz a aversão da abstinência em roedores (Kaplan 2023) | Sustenta o uso na abstinência; dado animal |
+
+**Fontes:** anvisa-atensina, asam-oud, fda-clonidina, fda-clonidina-lp, anvisa-cmed, chembl, gold-2024, arnsten-2020, arnsten-2015, kaplan-2023, kosten-baxter-2019

@@ -80,7 +80,7 @@ Use na avaliação pré-operatória de **cirurgia não cardíaca**: o que pedir 
 | [Dabigatrana](#farmaco-dabigatrana), ClCr < 50 | 48 h | 96 h |
 | [Rivaroxabana](#farmaco-rivaroxabana) | 24 h (48 h se ClCr 15–30) | 48 h |
 | [Apixabana](#farmaco-apixabana) | 24 h (48 h se ClCr 15–50) | 48 h |
-| Edoxabana | 24 h | 48–72 h |
+| [Edoxabana](#farmaco-edoxabana) | 24 h | 48–72 h |
 
 - **Alto sangramento:** raqui ou peridural, neurocirurgia e grandes cirurgias (torácica, vascular, abdominal, pélvica, ortopédica de quadril ou joelho, oncológica).
 - Retorno com hemostasia: 24 h após baixo risco; 48 h após alto risco (dabigatrana com ClCr < 50 e risco baixo: 24 h).

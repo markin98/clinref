@@ -35,13 +35,13 @@ Use diante de alteração aguda de comportamento, movimento ou consciência em q
 |---|---|
 | Leve: rigidez leve, < 38 °C, FC < 100 | Considerar [lorazepam](#farmaco-lorazepam) |
 | Moderada: 38–40 °C, FC 100–120 | [Lorazepam](#farmaco-lorazepam); considerar [bromocriptina](#farmaco-bromocriptina) ou amantadina; considerar eletroconvulsoterapia |
-| Grave: > 40 °C, FC > 120, rigidez intensa ou coma | [Lorazepam](#farmaco-lorazepam) e considerar **dantrolene**; [bromocriptina](#farmaco-bromocriptina) ou amantadina; eletroconvulsoterapia |
+| Grave: > 40 °C, FC > 120, rigidez intensa ou coma | [Lorazepam](#farmaco-lorazepam) e considerar **[dantrolene](#farmaco-dantrolene)**; [bromocriptina](#farmaco-bromocriptina) ou amantadina; eletroconvulsoterapia |
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Lorazepam](#farmaco-lorazepam) | Como na catatonia (passo 4) | Toda gravidade | Resposta pode ser passageira |
 | [Bromocriptina](#farmaco-bromocriptina) | 2,5 mg 3 vezes ao dia, subindo 2,5–7,5 mg/dia; máx. 45 mg/dia | Moderada e grave | Náusea, piora do estado mental; evidência de séries de casos |
-| Dantrolene | EV {peso:1-10:mg:0} (a fonte não detalha o fracionamento) — sem máx. definido na fonte | Hipertermia extrema com rigidez intensa | **Não associar EV a [verapamil](#farmaco-verapamil) ou [diltiazem](#farmaco-diltiazem)**; evidência de séries de casos |
+| [Dantrolene](#farmaco-dantrolene) | EV {peso:1-10:mg:0} (a fonte não detalha o fracionamento) — sem máx. definido na fonte | Hipertermia extrema com rigidez intensa | **Não associar EV a [verapamil](#farmaco-verapamil) ou [diltiazem](#farmaco-diltiazem)**; evidência de séries de casos |
 
 - Sem resposta em 2–3 dias: eletroconvulsoterapia.
 - **Antipsicótico só 2 semanas ou mais depois de resolver**, em dose baixa, de 2ª geração, subindo devagar.

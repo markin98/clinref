@@ -27,7 +27,7 @@ Use diante de potássio sérico fora de 3,5–5,0 mEq/L, ou de ECG ou fraqueza q
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Gluconato de cálcio](#farmaco-gluconato-calcio) 10% | 30 mL EV em 10 min | ECG alterado | Efeito de 30–60 min: repetir se o ECG não melhorar. **Não reduz o K.** |
-| Cloreto de cálcio 10% | 10 mL EV em 5 min | Na PCR ou pré-parada | Preferido ao gluconato nessa situação. |
+| [Cloreto de cálcio 10%](#farmaco-cloreto-calcio) | 10 mL EV em 5 min | Na PCR ou pré-parada | Preferido ao gluconato nessa situação. |
 
 - **Digitálico:** o cálcio pode precipitar intoxicação; dar diluído, devagar e com ECG.
 

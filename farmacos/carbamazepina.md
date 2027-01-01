@@ -6,7 +6,7 @@ marcas: Tegretol, Tegretol CR, Tegretard
 uso: Epilepsia (focal e tônico-clônica), neuralgia do trigêmeo, mania do bipolar I (2ª linha) e abstinência alcoólica.
 alertas: **Stevens-Johnson e necrólise epidérmica tóxica:** testar HLA-B*1502 antes em ascendência asiática de risco (bula). **Anemia aplásica e agranulocitose:** hemograma basal (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2026-12-31
 ---
 
 ## Dose
@@ -163,4 +163,29 @@ atualizado: 2026-12-30
 
 - Tegretol e Tegretol CR (Novartis); Tegretard (Cristália).
 
-**Fontes:** cristalia-tegretard, fda-carbamazepina, fda-equetro, mirijello-2015, nice-cg192, nice-cg185, rename-2024
+## Aprofundar
+
+### Alvos
+
+- Canais de sódio dependentes de voltagem: é o alvo principal, com afinidade baixa (IC50 de ~20–130 µM nos canais humanos e de rato) (ChEMBL).
+- O bloqueio depende do estado: pega sobretudo o canal inativado e cresce com o disparo repetido (Gambeta 2020, Jang 2025).
+- Nav1.6, abundante no segmento inicial do axônio e nos nódulos de Ranvier, é mais sensível que o Nav1.3 (Gambeta 2020).
+- Canal de cálcio tipo L: também bloqueado (Grunze 2021).
+- Adenosina: liga-se aos receptores; em estudos experimentais, age como antagonista A1 e agonista A2A (Okada 2019).
+
+### Do bloqueio ao efeito
+
+- Ao desviar o canal para a inativação, inclusive a lenta, freia o disparo repetitivo de alta frequência e poupa o disparo esparso (Gambeta 2020, Jang 2025).
+- No bipolar, a ideia é que o efeito anticonvulsivante sobre o *kindling* (sensibilização progressiva) se traduza em proteção contra recaída; é teoria (Grunze 2021).
+- O derivado ativo, carbamazepina-epóxido, provavelmente responde pela neurotoxicidade (Grunze 2021).
+
+### Circuitos
+
+| Via | O que a carbamazepina faz | Na prática |
+|---|---|---|
+| **Córtex e hipocampo** | Limita a descarga repetitiva que sustenta a crise (Gambeta 2020) | Crises focais e tônico-clônicas (bula) |
+| **Raiz do trigêmeo** | A compressão vascular desmieliniza fibras, que passam a disparar sozinhas, com canais de sódio alterados; o bloqueio reduz essa descarga (Gambeta 2020) | Primeira linha na neuralgia do trigêmeo, com cerca de 70% de resposta (Gambeta 2020) |
+| **Núcleo reticular do tálamo → tálamo → córtex** | Em camundongos, inibe o disparo tônico do núcleo reticular e enfraquece a inibição GABAérgica sobre o tálamo (Jang 2025) | Explica a piora das crises de ausência (Jang 2025) |
+| **Astrócitos** | Em cultura, o uso prolongado, via A2A, atenua a liberação de glutamato induzida por citocinas (Okada 2019) | Achado experimental, sem efeito clínico demonstrado |
+
+**Fontes:** cristalia-tegretard, fda-carbamazepina, fda-equetro, mirijello-2015, nice-cg192, nice-cg185, rename-2024, chembl, gambeta-2020, jang-2025, grunze-2021, okada-2019
