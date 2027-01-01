@@ -16,7 +16,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
 // [ferramenta, campos preenchidos, resultado em destaque, trechos que a explicação precisa ter]
 const CASOS = [
   // 70 kg: 60 × 70 = 4200; ⅓ = 1400; C: 700 na 1ª h; 1750 em 6 h (292 mL/h) e em 8 h (219 mL/h); D: 1400
-  ['dengue', { peso: 70 }, '4.200 mL/dia', ['(1.400 mL)', '700 mL na 1ª hora', '1.750 mL em 6 h (292 mL/h)', '(219 mL/h)', '1.400 mL em até 20 min']],
+  ['dengue', { peso: 70 }, '4.200 mL/dia', ['1.400 mL (⅓)', '1ª hora: 700 mL', '1.750 mL em 6 h (292 mL/h)', '(219 mL/h)', '1.400 mL em até 20 min']],
   // mulher 60 a, Cr 1,0: 142 × (1/0,7)^−1,2 × 0,9938^60 × 1,012 = 64,5; CG (80 × 60)/72 × 0,85 = 56,7
   ['tfg', { cr: 1, idade: 60, sexo: 'f', peso: 60 }, '64', ['G2', 'Cockcroft-Gault: 57 mL/min']],
   // homem 50 a, Cr 0,8: 142 × (0,8/0,9)^−0,302 × 0,9938^50 = 107,8
@@ -28,16 +28,16 @@ const CASOS = [
   // 1000 mL / 8 h = 125 mL/h; 41,7 gotas
   ['gotejamento', { vol: 1000, h: 8 }, '125 mL/h', ['42 gotas/min', '125 microgotas/min']],
   // RR 0,667 s: 400/0,8165 = 490; 400/0,8736 = 458
-  ['qtc', { qt: 400, fc: 90 }, '490 ms', ['Fridericia 458 ms']],
+  ['qtc', { qt: 400, fc: 90 }, '490 ms', ['Fridericia: 458 ms']],
   // RR 0,6 s: 440/0,7746 = 568; 440/0,8434 = 522
-  ['qtc', { qt: 440, fc: 100 }, '568 ms', ['Fridericia 522 ms', 'Acima de 500 ms']],
+  ['qtc', { qt: 440, fc: 100 }, '568 ms', ['Fridericia: 522 ms', 'Acima de 500 ms']],
   // exemplo do próprio artigo do PREVENT: mulher de 50 anos, DCVA em 10 anos = 3,6% (IMC não entra nesta equação)
-  ['prevent', { sexo: 'f', idade: 50, ct: 240, hdl: 55, pas: 160, tfg: 90, antiHas: 1 }, '3,6%', ['risco baixo']],
-  ['prevent', { sexo: 'm', idade: 70, ct: 260, hdl: 35, pas: 170, tfg: 45, fuma: 1, dm: 1 }, '31,3%', ['risco alto', 'Com diabetes']],
+  ['prevent', { sexo: 'f', idade: 50, ct: 240, hdl: 55, pas: 160, tfg: 90, antiHas: 1 }, '3,6%', ['Risco baixo']],
+  ['prevent', { sexo: 'm', idade: 70, ct: 260, hdl: 35, pas: 170, tfg: 45, fuma: 1, dm: 1 }, '31,3%', ['Risco alto', 'Com diabetes']],
   ['prevent', { sexo: 'm', idade: 80, ct: 200, hdl: 50, pas: 120, tfg: 90 }, '—', ['idade (30 a 79)']],
   // exemplo da tabela S12A: 50 anos, CT 200, HDL 45, PAS 160 tratada, diabetes, TFG 90 → DCVA 9,2% (mulher) e 10,2% (homem)
   ['prevent', { sexo: 'f', idade: 50, ct: 200, hdl: 45, pas: 160, tfg: 90, antiHas: 1, dm: 1 }, '9,2%', ['Com diabetes']],
-  ['prevent', { sexo: 'm', idade: 50, ct: 200, hdl: 45, pas: 160, tfg: 90, antiHas: 1, dm: 1 }, '10,2%', ['risco intermediário']],
+  ['prevent', { sexo: 'm', idade: 50, ct: 200, hdl: 45, pas: 160, tfg: 90, antiHas: 1, dm: 1 }, '10,2%', ['Risco intermediário']],
   ['prevent', { sexo: 'm', idade: 50, ct: 200, hdl: 45, pas: 201, tfg: 151 }, '—', ['PAS (90 a 200)', 'TFG (15 a 150)']],
   // homem 170 cm: 50 + 0,91 × 17,6 = 66,0 kg; mulher 160 cm: 45,5 + 0,91 × 7,6 = 52,4 kg
   ['vc', { sexo: 'm', alt: 170 }, '396 mL', ['66 kg', '264–528 mL', '396–528 mL']],
