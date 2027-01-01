@@ -133,8 +133,8 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .row .tx small{color:var(--mut);font-size:13px}
 /* Resultado de busca e lista de fármacos: nome e selo (classe ou área); marcas em destaque; detalhe embaixo. */
 .row .tx{min-width:0}
-.row .nome{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}
-.row .nome .tag{font-size:13px;white-space:normal;background:var(--cat-s);color:var(--cat)}
+.row .nome{line-height:1.7}
+.row .nome .tag{margin-left:8px;font-size:13px;line-height:1.3;background:var(--cat-s);color:var(--cat)}
 .row .marcas{font-size:14px;font-weight:600}
 .row .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .row .det{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
@@ -551,6 +551,9 @@ const ref=h=>{const[k,...r]=h.split('-');const id=r.join('-');
  if(h==='referencias')return{t:'Referências',s:'Todas as fontes do app',ic:I.book};
  return null};
 const areaName=a=>(AREAS.find(x=>x[0]===a)||[,''])[1];
+/* Selo do resultado: uma palavra, para caber ao lado do nome. Os filtros seguem com o nome completo. */
+const SELO_AREA={emerg:'Emergência',resp:'Respiratório',gi:'Gastro',cir:'Cirurgia',renal:'Renal',gine:'Ginecologia',pal:'Paliativos',hemato:'Hematologia'};
+const SELO_CLASSE={AN:'Ansiolíticos',SV:'Sono',SB:'Sedação',TX:'Antídotos',IN:'Diabetes',CV:'Cardiovascular',CM:'Cardiologia',HO:'Hormônios',RM:'Reumatologia',AT:'Coagulação',ED:'Eletrólitos',SX:'Sintomáticos'};
 /* Marcas no card: no máximo 3 e "+N"; a que foi digitada vem primeiro. A lista completa fica na ficha. */
 /* Todas as marcas conhecidas: as do Brasil (Anvisa) e as escritas na ficha. */
 const marcasFicha=d=>d.b.split(/[,;](?![^()]*\))/).filter(m=>!/\(EUA\)/.test(m)).map(m=>m.replace(/\([^)]*\)/g,'').trim()).filter(m=>m&&!/^gen[ée]ric/i.test(m));
@@ -560,11 +563,11 @@ function marcasCard(d,q=[]){const br=d.bc||marcasFicha(d),bate=m=>q.some(w=>norm
  const l=[...new Set([...br,...marcasFicha(d).filter(bate)])].sort((a,b)=>bate(b)-bate(a));
  return l.slice(0,3).join(' · ')+(l.length>3?` +${l.length-3}`:'')}
 function linhaFarmaco(d,q=[],tr=''){const m=marcasCard(d,q);
- return`<a class="row" data-tone="${paletteForArea(d.k)}" href="#farmaco-${d.id}"><span class="tx"><span class="nome"><span>${esc(d.n)}</span><span class="tag">${esc(C[d.k]||d.k)}</span></span>${m?`<span class="marcas">${esc(m)}</span>`:''}<small class="sub">${esc(d.s)}</small>${tr?`<small>${esc(tr)}</small>`:''}</span>${I.chev}</a>`}
+ return`<a class="row" data-tone="${paletteForArea(d.k)}" href="#farmaco-${d.id}"><span class="tx"><span class="nome"><span>${esc(d.n)}</span><span class="tag">${esc(SELO_CLASSE[d.k]||C[d.k]||d.k)}</span></span>${m?`<span class="marcas">${esc(m)}</span>`:''}<small class="sub">${esc(d.s)}</small>${tr?`<small>${esc(tr)}</small>`:''}</span>${I.chev}</a>`}
 /* Conduta, ferramenta e referência na busca, no mesmo desenho do fármaco. */
 function linhaBusca(h,o,q=[],tr=''){if(h.startsWith('farmaco-'))return linhaFarmaco(D.find(d=>'farmaco-'+d.id===h),q,tr);
  const i=h.indexOf('-'),k=i<0?h:h.slice(0,i),id=h.slice(i+1),area=k==='tema'?T[id]?.a:k==='ferramenta'?areaForTool(id):undefined;
- const selo=area!==undefined?areaName(area):k==='ferramenta'?'Ferramenta':k==='tema'?'Conduta':'Referência',det=tr||(k==='tema'?'':o.s);
+ const selo=area!==undefined?SELO_AREA[area]||areaName(area):k==='ferramenta'?'Ferramenta':k==='tema'?'Conduta':'Referência',det=tr||(k==='tema'?'':o.s);
  return`<a class="row" data-tone="${area!==undefined?paletteForArea(area):8}" href="#${h}"><span class="tx"><span class="nome"><span>${esc(o.t)}</span><span class="tag">${esc(selo)}</span></span>${det?`<small class="det">${esc(det)}</small>`:''}</span>${I.chev}</a>`}
 const row=(h,o,extra='',tone=undefined)=>h.startsWith('farmaco-')?linhaFarmaco(D.find(d=>'farmaco-'+d.id===h)):`<a class="row"${tone===undefined?'':` data-tone="${tone}"`} href="#${h}"><span aria-hidden="true">${o.ic}</span><span class="tx"><span>${esc(o.t)}</span>${o.s?`<small>${esc(o.s)}</small>`:''}</span>${extra}${I.chev}</a>`;
 

@@ -57,6 +57,11 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     const linhas = await page.locator('#sr a.row').count(), comSelo = await page.locator('#sr a.row .nome .tag').count();
     ok(linhas > 1 && linhas === comSelo, 'todo resultado da busca tem o selo', [linhas, comSelo]);
 
+    const longos = await page.evaluate(() => [...new Set([
+      ...CR.areas.map(a => linhaBusca('tema-' + Object.keys(CR.T).find(k => CR.T[k].a === a.id), { t: '' })),
+      ...CR.D.map(d => linhaFarmaco(d))].map(h => (h.match(/class="tag">([^<]*)</) || [])[1]))].filter(t => /\s/.test(t || '')));
+    ok(!longos.length, 'selos com uma palavra só', longos);
+
     const vazios = await page.evaluate(() => CR.D.filter(d => textoDe('farmaco-' + d.id).includes('· ·')).length);
     ok(vazios === 0, 'trecho da busca não repete separador por campo vazio', vazios);
   } catch (e) {
