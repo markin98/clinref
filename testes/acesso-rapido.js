@@ -44,6 +44,20 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     ok(await usos('#farmaco-haloperidol'.slice(1)) === 4, 'reabrir o mesmo item (recarregar) não conta de novo', await usos('farmaco-haloperidol'));
     await inicio();
 
+    // troca: com 6 escolhidos, marcar outro pergunta qual sai e o novo entra no lugar
+    await page.click('#edit-quick');
+    const chips = () => page.locator('#quick-selected .qchip').evaluateAll(bs => bs.map(b => b.dataset.h));
+    const antes = await chips();
+    ok(antes.length === 6, 'selecionados aparecem no topo', antes);
+    await page.fill('#quick-search', 'sincope');
+    await page.locator('#quick-options input[value="tema-sincope"]').click();
+    ok((await page.textContent('#quick-selected')).includes('Trocar qual por'), 'sétimo item: pergunta qual trocar');
+    ok(!(await page.locator('#quick-options input[value="tema-sincope"]').isChecked()), 'sétimo item só marca depois da troca');
+    await page.click(`#quick-selected .qchip[data-h="${antes[1]}"]`);
+    const depois = await chips();
+    ok(JSON.stringify(depois) === JSON.stringify(antes.map((h, i) => i === 1 ? 'tema-sincope' : h)), 'o novo entra no lugar do trocado', depois);
+    await page.click('#quick-cancel');
+
     // escolha manual no lápis: só a CIWA
     await page.click('#edit-quick');
     for (const h of await page.locator('#quick-options input:checked').evaluateAll(cs => cs.map(c => c.value)))

@@ -92,11 +92,16 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .quick-editor .qh{display:flex;align-items:center;gap:10px;padding:14px 16px 6px}
 .quick-editor .qh h2{font-size:19px;line-height:1.25;margin:0;flex:1}
 .quick-editor .qhelp{font-size:14px;color:var(--mut);margin:0;padding:0 16px 12px}
+.quick-editor .qsel{padding:0 16px 10px}
+.quick-editor .qsel p{font-size:14px;margin:0 0 6px;font-weight:600}
+.quick-editor .qchips{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.quick-editor .qchip{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:44px;padding:4px 12px;border:1px solid var(--line);border-radius:14px;background:var(--card2);color:var(--ink);font:inherit;font-size:13px;line-height:1.25;text-align:left;cursor:pointer}
+.quick-editor .qchip b{font-weight:400;color:var(--mut);font-size:16px;flex:none}
+.quick-editor .qsel.troca .qchip{border:2px solid var(--acc)}
 .quick-editor .qsearch{padding:0 16px 8px}
-.quick-editor .qoptions{overflow:auto;overscroll-behavior:contain;padding:0 16px 12px;flex:1;min-height:120px}
+.quick-editor .qoptions{overflow:auto;overscroll-behavior:contain;padding:0 16px 12px;flex:1;min-height:72px}
 .quick-editor .qgroup h3{font-size:13px;color:var(--mut);font-weight:600;margin:14px 4px 4px}
 .quick-editor .qoption{display:flex;align-items:center;gap:12px;min-height:48px;padding:7px 8px;border-bottom:1px solid var(--line);border-radius:8px;cursor:pointer}
-.quick-editor .qoption:has(input:disabled){opacity:.55;cursor:not-allowed}
 .quick-editor .qoption input{width:22px;height:22px;margin:0;accent-color:var(--acc);flex:none}
 .quick-editor .qoption span{font-size:14px;line-height:1.3}
 .quick-editor .qauto{padding:0 16px 8px}
@@ -314,8 +319,9 @@ details.ar .row:hover{border-left-color:var(--cat)}
 <dialog class="quick-editor" id="quick-editor" aria-labelledby="quick-title">
   <form method="dialog">
     <div class="qh"><h2 id="quick-title">Personalizar acesso rápido</h2><button class="ib" id="quick-close" type="button" aria-label="Fechar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-    <p class="qhelp">A estrela salva Favoritos; aqui você escolhe até 6 atalhos. Para trocar com 6 selecionados, desmarque um antes. Enquanto você não escolher, aparecem os itens que você mais abre.</p>
+    <p class="qhelp">Até 6 atalhos. Sem escolha sua, aparecem os que você mais abre.</p>
     <div class="qauto" id="quick-auto-wrap" hidden><button class="qlink" id="quick-auto" type="button">Voltar aos mais acessados</button></div>
+    <div class="qsel" id="quick-selected" aria-live="polite"></div>
     <div class="qsearch"><label class="sr" for="quick-search">Filtrar itens</label><input class="fi" id="quick-search" type="search" placeholder="Filtrar itens…" autocomplete="off"></div>
     <div class="qoptions" id="quick-options"></div>
     <div class="qfoot"><span class="qcount" id="quick-count" aria-live="polite"></span><button class="qaction" id="quick-cancel" type="button">Cancelar</button><button class="qaction primary" id="quick-save" type="button">Salvar</button></div>
@@ -906,12 +912,15 @@ panico:marcar({t:'Ataque de pânico',semPontos:true,intro:'DSM-5: surto abrupto 
  depois:`<div class="cl info">Os critérios do transtorno de pânico não estão na fonte aberta conferida: consulte o DSM-5-TR.</div>`,fonte:lnk('SAMHSA — critérios do DSM-5 (tabelas 3.4, 3.6, 3.10 e 3.15), 2016','https://www.ncbi.nlm.nih.gov/books/NBK519704/')+'.'}),
 };
 
-let quickDraft=new Set();
+let quickDraft=new Set(),quickPendente=null;
 $('quick-editor').querySelector('form').addEventListener('submit',e=>e.preventDefault());
 function syncQuickEditor(){
  const n=quickDraft.size;
  $('quick-count').textContent=`${n} de 6 selecionados`;
- $('quick-options').querySelectorAll('input[type=checkbox]').forEach(c=>{c.checked=quickDraft.has(c.value);c.disabled=!c.checked&&n>=6});
+ $('quick-options').querySelectorAll('input[type=checkbox]').forEach(c=>{c.checked=quickDraft.has(c.value)});
+ const nomes=new Map(quickOptions().map(o=>[o.h,o.t])),cx=$('quick-selected');
+ cx.classList.toggle('troca',!!quickPendente);
+ cx.innerHTML=`<p>${quickPendente?`Já são 6. Trocar qual por <em>${esc(nomes.get(quickPendente))}</em>?`:n?'Selecionados (toque para tirar)':'Nenhum selecionado'}</p><div class="qchips">${[...quickDraft].map(h=>`<button type="button" class="qchip" data-h="${esc(h)}" aria-label="${quickPendente?'Trocar':'Tirar'} ${esc(nomes.get(h))}"><span>${esc(nomes.get(h))}</span><b aria-hidden="true">${quickPendente?'⇄':'×'}</b></button>`).join('')}${quickPendente?'<button type="button" class="qchip" data-h="">Não trocar</button>':''}</div>`;
 }
 function renderQuickOptions(){
  const q=norm($('quick-search').value).trim(),groups=new Map();
@@ -921,15 +930,18 @@ function renderQuickOptions(){
  syncQuickEditor()
 }
 function editarQuick(){
- quickDraft=new Set(quickSelection);$('quick-auto-wrap').hidden=!quickManual;$('quick-search').value='';renderQuickOptions();$('quick-editor').showModal();$('quick-search').focus()
+ quickDraft=new Set(quickSelection);quickPendente=null;$('quick-auto-wrap').hidden=!quickManual;$('quick-search').value='';renderQuickOptions();$('quick-editor').showModal();$('quick-search').focus()
 }
 $('edit-quick').addEventListener('click',editarQuick);
 $('quick-search').addEventListener('input',renderQuickOptions);
 $('quick-options').addEventListener('change',e=>{
  const c=e.target.closest('input[type=checkbox]');if(!c)return;
- if(c.checked)quickDraft.add(c.value);else quickDraft.delete(c.value);
+ if(!c.checked)quickDraft.delete(c.value),quickPendente=null;else if(quickDraft.size<6)quickDraft.add(c.value);else quickPendente=c.value;
  syncQuickEditor()
 });
+$('quick-selected').addEventListener('click',e=>{const b=e.target.closest('.qchip');if(!b)return;const h=b.dataset.h;
+ if(!quickPendente)quickDraft.delete(h);else if(h)quickDraft=new Set([...quickDraft].map(x=>x===h?quickPendente:x));
+ quickPendente=null;syncQuickEditor()});
 $('quick-close').addEventListener('click',()=>$('quick-editor').close());
 $('quick-cancel').addEventListener('click',()=>$('quick-editor').close());
 $('quick-save').addEventListener('click',()=>{
