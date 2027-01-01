@@ -2,12 +2,12 @@
 farmaco: Bromazepam
 classe_app: AN
 subclasse: BZD
-marcas: Lexatin
+marcas: Lexotan, Somalium; genéricos
 receituario: controle especial (B1)
 uso: Ansiedade, angústia, obsessões, compulsões, fobias e reações emocionais exageradas ao estresse, por pouco tempo (ficha espanhola).
 alertas: **Com álcool ou outro depressor do SNC: sedação intensa, depressão respiratória, coma e morte** (CIMA). **Dependência e abstinência, inclusive com convulsão, na parada brusca**; retirar aos poucos (CIMA).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -20,12 +20,14 @@ atualizado: 2026-12-31
 - Paciente grave, em especial internado: 6–12 mg 2 ou 3 vezes ao dia (CIMA).
 - A duração total não deve passar de 8–12 semanas, contando a retirada gradual; prolongar só depois de reavaliação por especialista (CIMA).
 - Ao começar, usar a menor dose e a menor frequência possíveis, para não acumular (CIMA).
+- 1,5 mg = 0,6 mL da solução de 2,5 mg/mL; 3 mg = 1 comprimido de 3 mg (1,2 mL); 6 mg = 1 comprimido de 6 mg (2,4 mL); 12 mg = 2 comprimidos de 6 mg (conta).
 
 ### Pediatria
 
 > [!dose] 0,1–0,3 mg/kg/dia, só se necessário (CIMA)
 
 - Em geral não é indicado; se o médico julgar necessário, dividir em mais de uma tomada (CIMA).
+- Na solução de 2,5 mg/mL: 0,04–0,12 mL/kg/dia (conta).
 
 ### Suspensão
 
@@ -35,8 +37,9 @@ atualizado: 2026-12-31
 
 ### Apresentações
 
-- Na Espanha, cápsulas de 1,5 e 3 mg, em blíster de 30 (CIMA).
-- Não está na RENAME (RENAME). As apresentações brasileiras não foram conferidas.
+- **Brasil:** comprimidos de 3 e 6 mg; cápsulas com microgrânulos de liberação prolongada de 3 e 6 mg; solução oral de 2,5 mg/mL (CMED).
+- **Não há 1,5 mg no Brasil** (CMED); as cápsulas de 1,5 e 3 mg são da Espanha (CIMA).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -150,4 +153,4 @@ atualizado: 2026-12-31
 | **Hipocampo** | Reforça a inibição, e quase não há tolerância à amnésia (Engin 2022) | Amnésia anterógrada (CIMA) |
 | **Fígado (CYP1A2)** | Metabolismo hepático com participação do CYP1A2 (CIMA) | Fluvoxamina eleva a exposição 2,4 vezes (CIMA) |
 
-**Fontes:** cima-bromazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, chen-2019, piot-2026, horowitz-2026, navarrete-2026
+**Fontes:** cima-bromazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, chen-2019, piot-2026, horowitz-2026, navarrete-2026, cmed-pmc-2026

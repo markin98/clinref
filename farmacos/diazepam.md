@@ -22,6 +22,7 @@ atualizado: 2027-01-01
 - IM ou EV: 2–5 mg na moderada e 5–10 mg na grave; repetir em 3–4 h se preciso (bula EUA).
 - A eficácia por mais de 4 meses não foi estudada: reavaliar periodicamente (bula EUA).
 - Depois de 6 semanas não se espera mais melhora; o tratamento deve ser o mais curto possível (CIMA).
+- 5 mg = 1 comprimido de 5 mg ou 1 mL da ampola; 10 mg = 1 comprimido de 10 mg ou 1 ampola de 2 mL (conta).
 
 ### Agitação aguda (VO)
 
@@ -29,6 +30,7 @@ atualizado: 2027-01-01
 
 - Acumula, sobretudo no idoso (ABP).
 - Escolha por situação e monitorização: [agitação aguda](#tema-agitacao).
+- 10 mg = 1 comprimido de 10 mg; 60 mg = 6 comprimidos de 10 mg (conta).
 
 ### Abstinência alcoólica
 
@@ -40,6 +42,7 @@ atualizado: 2027-01-01
 - A bula americana dá menos: 10 mg IM ou EV, depois 5–10 mg em 3–4 h (bula EUA).
 - Bula brasileira (agitação, delirium tremens): 0,1–0,2 mg/kg EV a cada 8 h até ceder; depois, VO (bula BR).
 - Conduta: [abstinência alcoólica](#tema-abstinencia-alcool).
+- EV: 5 mg = 1 mL; 10 mg = 2 mL = 1 ampola; 20 mg = 4 mL = 2 ampolas (conta).
 
 ### Estado de mal epiléptico
 
@@ -50,6 +53,7 @@ atualizado: 2027-01-01
 - A crise volta em boa parte dos casos, porque o efeito EV é curto; o diazepam não serve para manutenção: iniciar um anticonvulsivante de longo prazo (bula EUA).
 - Eclâmpsia: 10–20 mg EV; mais doses EV ou em infusão, até 100 mg em 24 h (bula BR). Só se não houver sulfato de magnésio (CIMA).
 - Conduta: [crise convulsiva](#tema-crise-convulsiva).
+- 10 mg = 2 mL = 1 ampola (conta).
 
 ### Espasmo muscular e tétano
 
@@ -58,6 +62,7 @@ atualizado: 2027-01-01
 - IM ou EV: repetir em 3–4 h se preciso (bula EUA).
 - Tétano, bula brasileira: 0,1–0,3 mg/kg EV a cada 1–4 h ou em infusão (3–4 mg/kg em 24 h) (bula BR).
 - Tétano: pode exigir doses maiores (bula EUA). Lactente com mais de 30 dias: 1–2 mg IM ou EV lento a cada 3–4 h; a partir de 5 anos, 5–10 mg a cada 3–4 h (bula EUA).
+- VO 10 mg = 1 comprimido de 10 mg; IM ou EV 5–10 mg = 1–2 mL (conta).
 
 ### Sedação para procedimento
 
@@ -68,6 +73,7 @@ atualizado: 2027-01-01
 - Pré-medicação: 10–20 mg IM 1 h antes; criança 0,1–0,2 mg/kg (bula BR).
 - Indução anestésica: 0,2–0,5 mg/kg EV (bula BR).
 - Na endoscopia oral, pode haver tosse e laringoespasmo: usar anestésico tópico e ter como reverter (bula EUA).
+- 5 mg = 1 mL; 2,5 mg = 0,5 mL; 10–30 mg = 2–6 mL = 1–3 ampolas (conta).
 
 ### Preparo EV: bolus lento
 
@@ -86,6 +92,7 @@ atualizado: 2027-01-01
 > [!dose] VO, > 6 meses: início 1–2,5 mg 3–4×/dia (bula EUA)
 
 - Acima de 6 meses: subir conforme a tolerância (bula EUA); em geral, 0,1–0,3 mg/kg/dia (CIMA).
+- 2,5 mg = meio comprimido de 5 mg (conta); não há solução oral na CMED para doses menores (CMED).
 
 ### Suspensão
 
@@ -94,9 +101,9 @@ atualizado: 2027-01-01
 
 ### Apresentações
 
-- SUS: comprimidos de 5 e 10 mg; injetável de 5 mg/mL (RENAME).
-- Comprimidos de 5 e 10 mg (bula BR).
+- **Brasil:** comprimidos de 5 e 10 mg (bula BR; CMED).
 - Injetável: **ampola de 2 mL = 10 mg (5 mg/mL)** (bula BR).
+- SUS: comprimidos de 5 e 10 mg; injetável de 5 mg/mL (RENAME).
 - O injetável tem propilenoglicol e álcool benzílico (bula BR).
 - IM: injeção profunda (bula EUA).
 
@@ -217,4 +224,4 @@ atualizado: 2027-01-01
 | **Área tegmentar ventral → núcleo accumbens** | Inibe os interneurônios GABA da área tegmentar ventral pelo α1 e libera os neurônios de dopamina; α2 e talvez α3 também participam do reforço, em camundongos (Engin 2022) | Reforço e risco de abuso (bula EUA) |
 | **Hipocampo** | Reforça a inibição; em camundongos, a tolerância à sedação veio com menos α5 no giro denteado (Engin 2022) | Amnésia anterógrada, maior com a dose (bula EUA) |
 
-**Fontes:** asam-alcool-abstinencia-2020, asam-delirium-alcool-2004, cristalia-compaz, fda-diazepam, fda-diazepam-inj, cima-diazepam, cima-diazepam-inj, rename-2024, anvisa-rdc-985-2025, engin-2022, aes-estado-de-mal, abp-agitacao-2019
+**Fontes:** asam-alcool-abstinencia-2020, asam-delirium-alcool-2004, cristalia-compaz, fda-diazepam, fda-diazepam-inj, cima-diazepam, cima-diazepam-inj, rename-2024, anvisa-rdc-985-2025, engin-2022, aes-estado-de-mal, abp-agitacao-2019, cmed-pmc-2026

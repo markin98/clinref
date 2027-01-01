@@ -7,7 +7,7 @@ guias_relacionados: [psiquiatria]
 uso: Prurido por urticária e dermatites (indicação da bula brasileira); ansiedade (bulas dos EUA e da Espanha); sedação pré-operatória (bula dos EUA).
 alertas: **Prolonga o QT e pode causar torsades de pointes: contraindicada com QT longo ou fator de risco e com outros fármacos que prolonguem o QT** (bula BR; CIMA). **Contraindicada na gestação e na lactação** (bula BR; CIMA).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -22,6 +22,8 @@ atualizado: 2026-12-31
 - **Espanha, criança a partir de 12 meses:** 1 a 2 mg/kg/dia, em várias tomadas; até 40 kg, máximo de 2 mg/kg/dia; acima de 40 kg, máximo de 100 mg/dia (CIMA).
 - **EUA:** adulto 25 mg, 3 ou 4 vezes ao dia; menores de 6 anos, 50 mg/dia divididos; maiores de 6 anos, 50 a 100 mg/dia divididos (bula EUA).
 - Usar a menor dose eficaz pelo menor tempo possível (bula BR; CIMA).
+- 25 mg = 1 comprimido de 25 mg ou 12,5 mL da solução de 2 mg/mL; 100 mg = 4 comprimidos ou 50 mL (conta).
+- Criança: 0,7 mg/kg = 0,35 mL/kg da solução de 2 mg/mL por dose (conta).
 
 ### Ansiedade
 
@@ -31,6 +33,7 @@ atualizado: 2026-12-31
 - **Espanha (adulto, mais de 18 anos):** 50 mg/dia em 3 tomadas de 12,5, 12,5 e 25 mg; o médico avalia dose maior à noite. Em casos mais graves, até 100 mg/dia, que é o máximo diário (CIMA).
 - **EUA:** adultos, 50 a 100 mg, 4 vezes ao dia; menores de 6 anos, 50 mg/dia divididos; maiores de 6 anos, 50 a 100 mg/dia divididos (bula EUA). **A dose americana é muito maior que a espanhola, que limita o adulto a 100 mg/dia** (CIMA). A bula brasileira dá 25 mg 3 a 4 vezes ao dia para o adulto, sem teto diário descrito, e 100 mg/dia só para criança com mais de 40 kg (bula BR). As fontes divergem e esta ficha não escolhe entre elas.
 - A eficácia como ansiolítico por mais de 4 meses não foi avaliada em estudos sistemáticos; reavaliar o uso periodicamente (bula EUA).
+- 12,5 mg = 6,25 mL da solução; 50 mg = 2 comprimidos de 25 mg ou 25 mL (conta).
 
 ### Sedação pré-operatória
 
@@ -38,10 +41,12 @@ atualizado: 2026-12-31
 
 - Pode potencializar meperidina e barbitúricos; ajustar essas doses caso a caso (bula EUA).
 - Não consta nas bulas brasileira e espanhola consultadas.
+- 50–100 mg = 2–4 comprimidos de 25 mg; criança 0,6 mg/kg = 0,3 mL/kg da solução de 2 mg/mL (conta).
 
 ### Apresentações
 
-- **Brasil (Hixizine):** comprimido de 25 mg, caixas com 10 ou 30; solução oral de 2 mg/mL, frascos de 60 ou 120 mL com seringa dosadora de 10 mL. A solução contém sacarose e o comprimido, lactose. Venda sob prescrição médica (bula BR).
+- **Brasil:** comprimido de 25 mg e solução oral de 2 mg/mL (Hixizine, genéricos e outras marcas) (CMED).
+- Hixizine: comprimido de 25 mg, caixas com 10 ou 30; solução oral de 2 mg/mL, frascos de 60 ou 120 mL com seringa dosadora de 10 mL. A solução contém sacarose e o comprimido, lactose. Venda sob prescrição médica (bula BR).
 - **Espanha (Atarax):** comprimido de 25 mg, que pode ser dividido, e jarabe de 2 mg/mL, com a dose expressa em volume (CIMA).
 - Registro no SUS e receituário não foram conferidos.
 
@@ -168,4 +173,4 @@ atualizado: 2026-12-31
 | **Pele** (prurido) | Bloqueio H1 periférico, com ação central contribuindo (bula BR) | Indicação principal da bula brasileira |
 | **Miocárdio** | Prolongamento do QT (bula BR; CIMA) | Ver Segurança: o risco pesa mais que o ganho em ansiedade |
 
-**Fontes:** anvisa-hixizine, fda-hydroxyzine, cima-atarax, chembl, scammell-2019, farre-2014, kawauchi-2019
+**Fontes:** anvisa-hixizine, fda-hydroxyzine, cima-atarax, chembl, scammell-2019, farre-2014, kawauchi-2019, cmed-pmc-2026

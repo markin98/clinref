@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Insônia por curto prazo em adultos.
 alertas: **Comportamentos complexos do sono (dormir andando, dirigir dormindo), por vezes fatais: parar na hora e não usar mais** (bula BR; CIMA). **Com opioide: sedação, depressão respiratória, coma e morte; o álcool soma efeito sedativo** (bula BR; CIMA).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -24,6 +24,7 @@ atualizado: 2026-12-31
 - O tratamento deve ser o mais curto possível e **não passar de 4 semanas, incluindo a redução gradual** (bula BR; CIMA).
 - A ficha espanhola descreve duração usual de poucos dias a duas semanas (CIMA).
 - Estender além disso só depois de reavaliar o paciente, porque o risco de abuso e dependência cresce com a duração (bula BR; CIMA).
+- 7,5 mg = 1 comprimido de 7,5 mg (conta).
 
 ### Troca
 
@@ -31,7 +32,7 @@ atualizado: 2026-12-31
 
 ### Apresentações
 
-- **Brasil:** Imovane, comprimido revestido de 7,5 mg, caixa com 20 (bula BR).
+- **Brasil:** Imovane, comprimido revestido de 7,5 mg, caixa com 20 (bula BR; CMED).
 - **Espanha:** comprimidos de 7,5 mg, ranhurados e divisíveis em doses iguais (Limován, caixa com 28) (CIMA).
 - Contém lactose; o Limován contém também amido de trigo (CIMA).
 - Não usei bula americana: não foi consultada. Não está na RENAME (RENAME).
@@ -160,4 +161,4 @@ atualizado: 2026-12-31
 | **Área tegmentar ventral → núcleo accumbens** | Nos benzodiazepínicos, a inibição dos interneurônios GABA da área tegmentar ventral pelo α1 libera os neurônios de dopamina (Engin 2022). Nas fontes lidas, isso não foi mostrado para a zopiclona | Dependência: casos mais frequentes após mais de 4 semanas (bula BR; CIMA) |
 | **Neuroadaptação à retirada** | A relação dose–ocupação do GABA-A é hiperbólica: cortes lineares de dose mudam cada vez mais a ocupação (Horowitz 2026) | Reduzir aos poucos; ver [desmame de BZD](#tema-desmame-bzd). Um ensaio pequeno (n = 24, uso crônico de flunitrazepam) teve retirada bem mais branda com zopiclona que com flunitrazepam (Navarrete 2026) |
 
-**Fontes:** anvisa-imovane, cima-zopiclona, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, hanson-2008, monti-2007, pinto-2016, leufkens-2014, horowitz-2026, navarrete-2026
+**Fontes:** anvisa-imovane, cima-zopiclona, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, hanson-2008, monti-2007, pinto-2016, leufkens-2014, horowitz-2026, navarrete-2026, cmed-pmc-2026

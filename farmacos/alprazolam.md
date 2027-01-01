@@ -2,12 +2,12 @@
 farmaco: Alprazolam
 classe_app: AN
 subclasse: BZD
-marcas: Xanax, Xanax XR, Trankimazin
+marcas: Frontal, Apraz, Tranquinal; genéricos
 receituario: controle especial (B1)
 uso: Transtorno de pânico, com ou sem agorafobia; ansiedade generalizada aguda; na Europa, ansiedade grave e incapacitante, por pouco tempo.
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula). **Abuso, dependência e abstinência que pode matar (convulsão)** na parada brusca ou com flumazenil; retirar aos poucos (bula). **Contraindicado com inibidor forte do CYP3A** (cetoconazol, itraconazol, claritromicina), exceto ritonavir (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -20,6 +20,7 @@ atualizado: 2026-12-31
 - Quem usou mais de 4 mg/dia por 3 meses conseguiu baixar para metade da dose de manutenção sem perder o efeito (bula).
 - Ansiedade de manhã cedo ou entre as doses: a dose pode não cobrir o intervalo, ou já há tolerância (bula).
 - A duração ideal é desconhecida; depois de longo tempo sem crise, tentar a retirada supervisionada, muitas vezes difícil (bula).
+- 0,5 mg = 1 comprimido de 0,5 mg; 5 mg/dia = 2 comprimidos de 2 mg + 1 de 1 mg no dia (conta).
 
 ### Ansiedade
 
@@ -28,6 +29,7 @@ atualizado: 2026-12-31
 - Ansiedade generalizada aguda: ajustar a cada 3–4 dias, em tomadas divididas (bula).
 - Na Europa, só na ansiedade grave e incapacitante, de 0,5 a 4 mg/dia, por **no máximo 2–4 semanas**, incluída a retirada (CIMA).
 - Usar a menor dose eficaz e reavaliar com frequência a necessidade (bula; CIMA).
+- 0,25–0,5 mg = 1 comprimido de 0,25 ou de 0,5 mg; 4 mg/dia = 2 comprimidos de 2 mg (conta).
 
 ### Liberação prolongada (XR)
 
@@ -37,6 +39,7 @@ atualizado: 2026-12-31
 - Engolir inteiro, sem partir, mastigar ou triturar (bula).
 - Do comprimido comum para o XR: a mesma dose total, 1×/dia (bula).
 - Uso acima de 8 semanas: reavaliar periodicamente (bula).
+- 0,5–1 mg = 1 comprimido de liberação prolongada de 0,5 ou 1 mg; 6 mg = 3 de 2 mg; 10 mg = 5 de 2 mg (conta).
 
 ### Ajuste por interação
 
@@ -51,12 +54,13 @@ atualizado: 2026-12-31
 - Alguns precisam ir mais devagar e alguns não conseguem parar com nenhum esquema (bula).
 - Abstinência: parar a redução ou voltar à dose anterior e depois descer mais devagar (bula).
 - Esquemas e equivalências: [desmame de BZD](#tema-desmame-bzd).
+- Passo de 0,5 mg = 1 comprimido de 0,5 mg (conta).
 
 ### Apresentações
 
-- Comprimidos de 0,25, 0,5, 1 e 2 mg; XR de 0,5, 1, 2 e 3 mg (bula).
-- Na Espanha, também gotas orais de 0,75 mg/mL: 10 gotas = 0,25 mg (CIMA).
-- Não está na RENAME (RENAME). As apresentações brasileiras não foram conferidas.
+- **Brasil:** comprimidos de 0,25, 0,5, 1 e 2 mg; liberação prolongada de 0,5, 1 e 2 mg; sublingual de 0,5 mg (CMED).
+- Lá fora há XR de 3 mg (bula) e gotas orais de 0,75 mg/mL, 10 gotas = 0,25 mg (CIMA); nenhum dos dois consta na CMED (CMED).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -174,4 +178,4 @@ atualizado: 2026-12-31
 | **Área tegmentar ventral → núcleo accumbens** | Inibe os interneurônios GABA da área tegmentar ventral pelo α1 e libera os neurônios de dopamina (Engin 2022) | Reforço e risco de abuso (bula) |
 | **Hipocampo** | Reforça a inibição, e quase não há tolerância à amnésia (Engin 2022) | Amnésia anterógrada (CIMA) |
 
-**Fontes:** fda-alprazolam, fda-alprazolam-xr, cima-alprazolam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, kyriakoulis-2025, chen-2019, piot-2026, horowitz-2026
+**Fontes:** fda-alprazolam, fda-alprazolam-xr, cima-alprazolam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, kyriakoulis-2025, chen-2019, piot-2026, horowitz-2026, cmed-pmc-2026

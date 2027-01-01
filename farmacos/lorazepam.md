@@ -2,7 +2,7 @@
 farmaco: Lorazepam
 classe_app: AN
 subclasse: BZD
-marcas: Ativan, Orfidal
+marcas: Lorax; genérico
 receituario: controle especial (B1)
 guias_relacionados: [psiquiatria, plantao]
 uso: Ansiedade por curto prazo; abstinência alcoólica em idosos ou hepatopatas; catatonia; estado de mal epiléptico e pré-anestesia pela via injetável.
@@ -21,6 +21,7 @@ atualizado: 2027-01-01
 - A faixa total descrita é 1–10 mg/dia; individualizar e usar pelo menor tempo possível (bula).
 - Ficha técnica espanhola: 0,5–1 mg, 2–3 vezes ao dia; individualizar pela idade e resposta (CIMA).
 - Reavaliar periodicamente; a eficácia por mais de 4 meses não foi avaliada sistematicamente (bula). A ficha espanhola limita em geral a duração total a 8–12 semanas, incluindo retirada (CIMA).
+- 2–3 mg/dia = 2–3 comprimidos de 1 mg no dia; 6 mg/dia = 3 comprimidos de 2 mg (conta).
 
 ### Abstinência alcoólica
 
@@ -38,6 +39,8 @@ atualizado: 2027-01-01
 - **IM:** 2–4 mg, repetir em 1 h, máx. 4 mg/dia (ABP).
 - **Quem toma 4 mg já chegou ao máximo do dia** (ABP).
 - Escolha por situação e monitorização: [agitação aguda](#tema-agitacao).
+- VO 2–4 mg = 1–2 comprimidos de 2 mg (conta).
+- Não há lorazepam injetável na CMED, então a via IM não está à mão no Brasil (CMED).
 
 ### Catatonia
 
@@ -52,6 +55,7 @@ atualizado: 2027-01-01
 - **Catatonia maligna:** suspender os antagonistas de dopamina e começar **8 mg/dia (VO, IM ou EV)**, subindo conforme a resposta e a tolerância até **24 mg/dia**. Sem resposta total ou parcial em 48–72 h, eletroconvulsoterapia (BAP 2023).
 - Manter a dose eficaz até tratar a causa; parar antes pode trazer a catatonia de volta (Rasmussen 2016).
 - Conduta: [emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas).
+- VO 2 mg = 1 comprimido de 2 mg; 8 mg/dia = 4 comprimidos de 2 mg; 24 mg/dia = 12 (conta). Não há injetável na CMED (CMED).
 
 ### Estado de mal epiléptico (EV)
 
@@ -61,6 +65,7 @@ atualizado: 2027-01-01
 - Monitorar sinais vitais, manter via aérea pérvia e ter ventilação assistida disponível (bula injetável).
 - A eficácia e a segurança não foram estabelecidas em pacientes pediátricos; ensaio em crianças de 3 meses a 17 anos não demonstrou eficácia (bula injetável).
 - Conduta: [crise convulsiva](#tema-crise-convulsiva).
+- Não há lorazepam injetável na CMED; no Brasil, ver [diazepam](#farmaco-diazepam) (CMED).
 
 ### Pré-anestesia
 
@@ -83,10 +88,10 @@ atualizado: 2027-01-01
 
 ### Apresentações
 
-- Comprimidos de 0,5, 1 e 2 mg (bula); na Espanha, comprimido de 1 mg (CIMA).
-- Injetável de 2 ou 4 mg/mL; contém polietilenoglicol, propilenoglicol e álcool benzílico (bula injetável).
-- A formulação é contraindicada em prematuros por conter álcool benzílico (bula injetável).
-- **Não está na RENAME** (RENAME). As apresentações brasileiras não foram conferidas.
+- **Brasil:** comprimidos de 1 e 2 mg (Lorax, genérico) (CMED). **Não há 0,5 mg nem injetável** (CMED).
+- Lá fora: comprimidos de 0,5 mg (bula) e injetável de 2 ou 4 mg/mL, com polietilenoglicol, propilenoglicol e álcool benzílico (bula injetável).
+- A formulação injetável é contraindicada em prematuros por conter álcool benzílico (bula injetável).
+- **Não está na RENAME** (RENAME).
 
 ## Ajustes
 
@@ -187,4 +192,4 @@ atualizado: 2027-01-01
 | **Hipocampo, receptores GABA-A** | Reforça a inibição; quase não há tolerância à amnésia (Engin 2022) | Amnésia anterógrada, especialmente com dose sedativa (Engin 2022; bula injetável) |
 | **Área tegmentar ventral → núcleo accumbens** | Potencializa sinalização GABAérgica e pode desinibir neurônios dopaminérgicos | Reforço e risco de uso problemático (Engin 2022) |
 
-**Fontes:** fda-lorazepam, fda-lorazepam-inj, cima-lorazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, rasmussen-2016, rogers-2023, asam-bzd-tapering, jesse-2017, kattimani-2013, abp-agitacao-2019
+**Fontes:** fda-lorazepam, fda-lorazepam-inj, cima-lorazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, rasmussen-2016, rogers-2023, asam-bzd-tapering, jesse-2017, kattimani-2013, abp-agitacao-2019, cmed-pmc-2026

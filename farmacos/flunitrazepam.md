@@ -7,7 +7,7 @@ receituario: controle especial (B1)
 uso: Insônia grave, incapacitante ou com desconforto extremo, em tratamento de curta duração.
 alertas: **Álcool ou outro depressor do SNC junto: sedação grave e depressão cardiovascular e respiratória** (bula BR). **Dependência e abstinência, com convulsão na parada brusca**: tratamento o mais breve possível, no máximo 4 semanas, com retirada gradual (bula BR). **Amnésia anterógrada e reação paradoxal, mais no idoso** (bula BR). **Contraindicado em miastenia grave, insuficiência respiratória grave, apneia do sono, insuficiência hepática grave e criança** (bula BR).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -22,6 +22,7 @@ atualizado: 2026-12-31
 - Comprimido com um pouco de líquido não alcoólico, com ou sem alimento; não partir nem mastigar (bula BR).
 - Garantir 7–8 h de sono ininterrupto depois da dose, para reduzir a amnésia (bula BR).
 - Escolha e prazo de uso: [insônia](#tema-insonia) e [benzodiazepínicos e drogas Z](#tema-benzodiazepinicos).
+- 1 mg = 1 comprimido de 1 mg; 2 mg = 1 comprimido de 2 mg ou 2 de 1 mg (conta). Para 0,5 mg não há comprimido, e a bula do de 1 mg manda não partir (bula BR; CMED).
 
 ### Troca e suspensão
 

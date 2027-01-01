@@ -2,7 +2,7 @@
 farmaco: Clonazepam
 classe_app: AN
 subclasse: BZD
-marcas: Klonopin, Rivotril
+marcas: Rivotril, Clopam, Zilepam; genéricos
 sus: RENAME
 receituario: controle especial (B1)
 uso: Transtorno de pânico; epilepsia (Lennox-Gastaut, crises acinéticas e mioclônicas, ausência que não respondeu às succinimidas; na Europa, também crises focais e generalizadas).
@@ -21,6 +21,7 @@ atualizado: 2027-01-01
 - Se preciso, subir 0,125–0,25 mg 2×/dia a cada 3 dias (bula).
 - Uma das doses ao deitar reduz o incômodo da sonolência (bula).
 - Uso por mais de 9 semanas não foi estudado: reavaliar periodicamente (bula).
+- 0,25 mg = 1 comprimido sublingual de 0,25 mg (em gotas não dá exato); 1 mg/dia = 2 comprimidos de 0,5 mg ou 10 gotas no dia; 4 mg/dia = 2 comprimidos de 2 mg ou 40 gotas (conta).
 
 ### Epilepsia
 
@@ -32,6 +33,8 @@ atualizado: 2027-01-01
 - 10–16 anos: 1–1,5 mg/dia para começar, em 2–3 tomadas; manutenção em geral de 3–6 mg/dia (CIMA).
 - Até 30% dos que responderam perdem o efeito anticonvulsivante, muitas vezes em 3 meses; ajustar a dose pode recuperá-lo (bula).
 - Estado de mal epiléptico: [crise convulsiva](#tema-crise-convulsiva).
+- 1,5 mg = 15 gotas ou 3 comprimidos de 0,5 mg; 3–6 mg = 30–60 gotas; 20 mg = 10 comprimidos de 2 mg (conta).
+- Criança, em gotas: 0,01–0,03 mg/kg/dia = 0,1–0,3 gota/kg/dia; 0,1–0,2 mg/kg/dia = 1–2 gotas/kg/dia (conta).
 
 ### Agitação aguda
 
@@ -39,6 +42,7 @@ atualizado: 2027-01-01
 
 - O máximo é o da agitação, acima do teto do pânico (ABP).
 - Escolha por situação e monitorização: [agitação aguda](#tema-agitacao).
+- 2 mg = 1 comprimido de 2 mg ou 20 gotas; 8 mg = 4 comprimidos de 2 mg (conta).
 
 ### Suspensão
 
@@ -50,10 +54,9 @@ atualizado: 2027-01-01
 
 ### Apresentações
 
+- **Brasil:** comprimidos de 0,5 e 2 mg; sublingual de 0,25 mg; solução oral (gotas) de 2,5 mg/mL (CMED). Não há comprimido de 1 mg (CMED).
+- Gotas: **1 gota = 0,1 mg**; misturar em água, chá ou suco e dar de colher, nunca direto do frasco na boca (CIMA).
 - SUS: solução oral de 2,5 mg/mL (RENAME).
-- Gotas de 2,5 mg/mL: **1 gota = 0,1 mg**; misturar em água, chá ou suco e dar de colher, nunca direto do frasco na boca (CIMA).
-- Comprimidos de 0,5, 1 e 2 mg (bula); na Espanha, de 0,5 e 2 mg, partíveis (CIMA).
-- As apresentações brasileiras não foram conferidas.
 
 ## Ajustes
 
@@ -171,4 +174,4 @@ atualizado: 2027-01-01
 | **Área tegmentar ventral → núcleo accumbens** | Inibe os interneurônios GABA da área tegmentar ventral pelo α1 e libera os neurônios de dopamina (Engin 2022) | Reforço e risco de abuso (bula) |
 | **Hipocampo** | Reforça a inibição, e quase não há tolerância à amnésia (Engin 2022) | Prejuízo de memória no uso longo (bula) |
 
-**Fontes:** fda-clonazepam, cima-clonazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, jensen-2014, piot-2026, kyriakoulis-2025, horowitz-2026, abp-agitacao-2019
+**Fontes:** fda-clonazepam, cima-clonazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, jensen-2014, piot-2026, kyriakoulis-2025, horowitz-2026, abp-agitacao-2019, cmed-pmc-2026
