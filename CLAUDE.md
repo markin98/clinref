@@ -1,7 +1,6 @@
 # ClinRef — instruções para o Claude Code
 
-Guias clínicos de bolso do Markim (uso pessoal, publicados no GitHub Pages). Em migração dos três
-guias HTML antigos (`arquivo/`) para um app único (`app/`).
+Guias clínicos de bolso do Markim (uso pessoal, publicados no GitHub Pages). O app único fica em `app/`.
 
 - **Leia primeiro:** `docs/MIGRACAO.md` (roteiro e decisões já tomadas), `conteudo/README.md`
   (como escrever condutas) e `farmacos/README.md` (fichas de fármaco).

@@ -89,7 +89,7 @@ Sem doença conhecida, 30–79 anos: escore **PREVENT** (10 anos). Idoso, jovem 
 | Extremo | Estatina forte + [ezetimiba](#farmaco-ezetimiba) + anti-PCSK9 |
 | LDL ≥ 190 ou hipercolesterolemia familiar | Estatina forte + [ezetimiba](#farmaco-ezetimiba) |
 | Síndrome coronariana aguda | Estatina potente nas 24 h + [ezetimiba](#farmaco-ezetimiba): ver [SCA](#tema-sindrome-coronariana-aguda) |
-| Sem meta com estatina e [ezetimiba](#farmaco-ezetimiba) | Anti-PCSK9 (ou inclisirana), ou ácido bempedoico |
+| Sem meta com estatina e [ezetimiba](#farmaco-ezetimiba) | Anti-PCSK9 (ou [inclisirana](#farmaco-inclisirana)), ou [ácido bempedoico](#farmaco-acido-bempedoico) |
 
 - **Antes:** ALT, AST e CK de base (CK sobretudo se risco de miopatia).
 - Perfil lipídico em **cerca de 4 semanas** após iniciar ou ajustar; na meta, 1×/ano.
@@ -111,7 +111,7 @@ Sem doença conhecida, 30–79 anos: escore **PREVENT** (10 anos). Idoso, jovem 
 | [Fenofibrato](#farmaco-fenofibrato) | 160 mg (comprimido) ou 200 mg (cápsula) 1×/dia | **TG ≥ 500** persistente; retinopatia diabética leve | Não em doença renal grave, hepatopatia ou doença da vesícula |
 | [Semaglutida](#farmaco-semaglutida) | Ver ficha | Obesidade ou diabetes com dislipidemia | Reduz eventos; não é hipolipemiante |
 
-Sem ficha: evolocumabe e alirocumabe (anti-PCSK9); inclisirana; ácido bempedoico (intolerantes); evinacumabe (forma homozigótica).
+Outros: [evolocumabe](#farmaco-evolocumabe) e [alirocumabe](#farmaco-alirocumabe) (anti-PCSK9); [inclisirana](#farmaco-inclisirana); [ácido bempedoico](#farmaco-acido-bempedoico) (intolerantes); [evinacumabe](#farmaco-evinacumabe) (forma homozigótica).
 
 > [!aviso] **Genfibrozila com estatina: não.** Se precisar de fibrato junto, fenofibrato.
 
@@ -143,7 +143,7 @@ Sem ficha: evolocumabe e alirocumabe (anti-PCSK9); inclisirana; ácido bempedoic
 
 - Checar TSH, interações, exercício e doença muscular.
 - Retirar por 2 semanas e reintroduzir em dose menor, outra estatina ([rosuvastatina](#farmaco-rosuvastatina), [pravastatina](#farmaco-pravastatina), [pitavastatina](#farmaco-pitavastatina)) ou tomada intermitente.
-- **Na pausa, cobrir** com [ezetimiba](#farmaco-ezetimiba), ácido bempedoico ou anti-PCSK9.
+- **Na pausa, cobrir** com [ezetimiba](#farmaco-ezetimiba), [ácido bempedoico](#farmaco-acido-bempedoico) ou anti-PCSK9.
 - Não repor [vitamina D](#farmaco-vitamina-d) nem coenzima Q10 para o sintoma.
 - Há pequeno aumento de diabetes novo; o benefício supera.
 
@@ -164,7 +164,7 @@ Sem ficha: evolocumabe e alirocumabe (anti-PCSK9); inclisirana; ácido bempedoic
 | HIV | Estatina pensando em interação ([pitavastatina](#farmaco-pitavastatina), [pravastatina](#farmaco-pravastatina)) |
 | Insuficiência cardíaca com aterosclerose | Manter estatina |
 
-> [!aviso] **Gestação e amamentação: sem estatina, [ezetimiba](#farmaco-ezetimiba), anti-PCSK9 ou ácido bempedoico.** Quem planeja engravidar para a estatina 60 dias antes. TG > 880 apesar da dieta: [fenofibrato](#farmaco-fenofibrato) no 2º trimestre ou ômega-3.
+> [!aviso] **Gestação e amamentação: sem estatina, [ezetimiba](#farmaco-ezetimiba), anti-PCSK9 ou [ácido bempedoico](#farmaco-acido-bempedoico).** Quem planeja engravidar para a estatina 60 dias antes. TG > 880 apesar da dieta: [fenofibrato](#farmaco-fenofibrato) no 2º trimestre ou ômega-3.
 
 ### 10. Encaminhamento e urgência
 

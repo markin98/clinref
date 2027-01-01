@@ -49,7 +49,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | **[Secnidazol](#farmaco-secnidazol)** | Adulto: 2 g dose única | Giardíase, amebíase intestinal | **Sem álcool até 4 dias**; não na gestação nem amamentação |
 | [Tinidazol](#farmaco-tinidazol) | Ver ficha | Alternativa na giardíase e na amebíase | Sem amamentação; potencializa anticoagulante |
 | [Nitazoxanida](#farmaco-nitazoxanida) | 500 mg 12/12 h por 3 dias; criança {peso:7.5:mg:0:500} 12/12 h | Giardíase, ameba, *Cryptosporidium* | Imunodeprimido: curso longo (ficha) |
-| [Metronidazol](#farmaco-metronidazol) | Amebíase: 750 mg 8/8 h por 5–10 dias | Ameba invasiva ou extraintestinal | Seguir com amebicida de luz (teclosan ou etofamida) |
+| [Metronidazol](#farmaco-metronidazol) | Amebíase: 750 mg 8/8 h por 5–10 dias | Ameba invasiva ou extraintestinal | Seguir com amebicida de luz (teclosan ou [etofamida](#farmaco-etofamida)) |
 
 - Portador assintomático de giárdia: em geral não tratar (exceto imunodeficiência no domicílio).
 - Diarreia: [conduta](#tema-diarreia).

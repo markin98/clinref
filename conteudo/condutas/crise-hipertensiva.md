@@ -85,7 +85,7 @@ Regra geral: **baixar até 25% na 1ª hora**; estável, 160/100 mmHg em 2–6 h;
 | [Furosemida](#farmaco-furosemida) | Na [IC descompensada](#tema-insuficiencia-cardiaca-descompensada) | Congestão, hipervolemia | Potássio |
 
 - [Hidralazina](#farmaco-hidralazina) EV fica para a eclâmpsia: taquicardia, piora da angina e do IAM, cuidado com a pressão intracraniana.
-- Labetalol e nicardipino, citados em textos estrangeiros, a diretriz de 2025 dá como indisponíveis no Brasil.
+- Labetalol e [nicardipino](#farmaco-nicardipino), citados em textos estrangeiros, a diretriz de 2025 dá como indisponíveis no Brasil.
 - Nas primeiras 24–48 h, introduzir os anti-hipertensivos orais.
 
 ## Definição

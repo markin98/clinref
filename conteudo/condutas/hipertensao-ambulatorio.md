@@ -137,7 +137,7 @@ Perguntar sempre por medicamentos, hormônios e drogas que sobem a PA.
 | [Nifedipino](#farmaco-nifedipino) (liberação prolongada) | 10–60 mg/dia, em 1–3 tomadas | 1ª linha; gestante | Mesmos; a cápsula de ação rápida não é para baixar PA |
 | [Felodipino](#farmaco-felodipino), [lercanidipino](#farmaco-lercanidipino), [manidipino](#farmaco-manidipino), [nitrendipino](#farmaco-nitrendipino), [lacidipino](#farmaco-lacidipino) | ver a ficha | Outras di-hidropiridinas | Mesmos |
 
-Outros da classe: [felodipino](#farmaco-felodipino), [nitrendipino](#farmaco-nitrendipino), [manidipino](#farmaco-manidipino), [lercanidipino](#farmaco-lercanidipino), levanlodipino (sem ficha) (os três últimos dão opção no edema).
+Outros da classe: [felodipino](#farmaco-felodipino), [nitrendipino](#farmaco-nitrendipino), [manidipino](#farmaco-manidipino), [lercanidipino](#farmaco-lercanidipino), [levanlodipino](#farmaco-levanlodipino) (os três últimos dão opção no edema).
 
 #### IECA
 
@@ -179,7 +179,7 @@ IC, doença coronariana, fibrilação atrial e arritmias, hemodiálise, enxaquec
 | [Propranolol](#farmaco-propranolol) | 80–320 mg/dia, em 2–3 tomadas | Enxaqueca, tremor, tireotoxicose | Broncoespasmo |
 | [Pindolol](#farmaco-pindolol) | 10–60 mg/dia | Não cardiosseletivo | Asma; não suspender de repente |
 
-Também da classe: [pindolol](#farmaco-pindolol) e nadolol (sem ficha).
+Também da classe: [pindolol](#farmaco-pindolol) e [nadolol](#farmaco-nadolol).
 
 #### 4ª droga e adicionais
 
@@ -195,7 +195,7 @@ Também da classe: [pindolol](#farmaco-pindolol) e nadolol (sem ficha).
 | [Diltiazem](#farmaco-diltiazem) | 80–240 mg/dia, em 1–2 tomadas | Intolerância ao [anlodipino](#farmaco-anlodipino), casos escolhidos | Não na IC com FE reduzida; cuidado com betabloqueador |
 | [Verapamil](#farmaco-verapamil) | 120–360 mg/dia, em 1–2 tomadas | Idem | Idem; constipação |
 
-Outras opções: [eplerenona](#farmaco-eplerenona) 25–100 mg/dia (se a espironolactona não é tolerada), amilorida (alternativa na resistente; sem ficha), [prazosina](#farmaco-prazosina), terazosina (sem ficha), [minoxidil](#farmaco-minoxidil) (resistente; não na gravidez).
+Outras opções: [eplerenona](#farmaco-eplerenona) 25–100 mg/dia (se a espironolactona não é tolerada), [amilorida](#farmaco-amilorida) (alternativa na resistente), [prazosina](#farmaco-prazosina), [terazosina](#farmaco-terazosina), [minoxidil](#farmaco-minoxidil) (resistente; não na gravidez).
 
 ### 9. Situações especiais
 

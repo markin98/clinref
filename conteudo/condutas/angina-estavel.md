@@ -152,7 +152,7 @@ A diretriz brasileira de 2025 **não fixa primeira e segunda linha:** escolher p
 | **BCC não di-hidropiridínico** ([diltiazem](#farmaco-diltiazem), [verapamil](#farmaco-verapamil)) | No lugar do betabloqueador contraindicado; vasoespasmo | **Não na disfunção de VE.** Com betabloqueador: risco de BAV (evitar verapamil). Nunca com [ivabradina](#farmaco-ivabradina) |
 | **[Trimetazidina](#farmaco-trimetazidina)** | Somar (ou usar só); não mexe em pressão nem FC | **Não no Parkinson** ou ClCr < 30. Alivia sintoma, não reduz evento |
 | **[Ivabradina](#farmaco-ivabradina)** | **Ritmo sinusal e FC ≥ 70**, apesar do betabloqueador ou sem poder usá-lo | Não na fibrilação atrial, com [diltiazem](#farmaco-diltiazem) ou [verapamil](#farmaco-verapamil) |
-| **Ranolazina** (sem ficha) 500 mg 12/12 h, até 1.000 mg 12/12 h | Somar; pressão ou FC baixas; diabetes | Não na insuficiência hepática ou renal nem com QT longo; muitas interações |
+| **[Ranolazina](#farmaco-ranolazina)** 500 mg 12/12 h, até 1.000 mg 12/12 h | Somar; pressão ou FC baixas; diabetes | Não na insuficiência hepática ou renal nem com QT longo; muitas interações |
 | **Nitrato de ação prolongada** ([mononitrato](#farmaco-isossorbida)) | Ainda sintomático com os outros | **Não usar sozinho.** Intervalo livre de 10–14 h; não na estenose aórtica grave nem na miocardiopatia hipertrófica obstrutiva |
 
 #### Conforme o paciente
@@ -161,7 +161,7 @@ A diretriz brasileira de 2025 **não fixa primeira e segunda linha:** escolher p
 |---|---|
 | FC ≥ 70 | Betabloqueador, [diltiazem](#farmaco-diltiazem) ou [verapamil](#farmaco-verapamil), [ivabradina](#farmaco-ivabradina) |
 | FC < 55 | BCC di-hidropiridínico, nitrato; evitar quem baixa a FC |
-| Pressão baixa | [Ivabradina](#farmaco-ivabradina) (se FC alta), [trimetazidina](#farmaco-trimetazidina), ranolazina |
+| Pressão baixa | [Ivabradina](#farmaco-ivabradina) (se FC alta), [trimetazidina](#farmaco-trimetazidina), [ranolazina](#farmaco-ranolazina) |
 | FEVE reduzida | Betabloqueador; [ivabradina](#farmaco-ivabradina) se FC ≥ 70 |
 | DPOC | Betabloqueador beta-1 seletivo ([bisoprolol](#farmaco-bisoprolol)) |
 | Vasoespasmo | BCC; **sem betabloqueador** |

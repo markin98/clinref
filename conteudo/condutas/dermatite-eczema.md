@@ -61,7 +61,7 @@ Use diante de eczema (pele seca, vermelha e que coça), sobretudo a dermatite at
 > [!resumo] Proativo 2×/semana · grave ou refratária: especialista
 
 - Áreas que recidivam: [tacrolimo](#farmaco-tacrolimo) ou corticoide 2 vezes por semana (pcdt-dermatite-atopica-2025).
-- Moderada a grave sem resposta ao tópico: fototerapia ou sistêmico ([ciclosporina](#farmaco-ciclosporina), [metotrexato](#farmaco-metotrexato), dupilumabe, [upadacitinibe](#farmaco-upadacitinibe)) com especialista, pelos critérios do PCDT (pcdt-dermatite-atopica-2025).
+- Moderada a grave sem resposta ao tópico: fototerapia ou sistêmico ([ciclosporina](#farmaco-ciclosporina), [metotrexato](#farmaco-metotrexato), [dupilumabe](#farmaco-dupilumabe), [upadacitinibe](#farmaco-upadacitinibe)) com especialista, pelos critérios do PCDT (pcdt-dermatite-atopica-2025).
 
 ## Em outras condutas
 

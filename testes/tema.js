@@ -45,13 +45,8 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     await page.waitForURL(/\/app\/$/);
     ok(true, 'página inicial abre o app');
     await page.goto(BASE + '/?anterior');
-    ok(await barra() === '#10161C', 'página dos guias anteriores, aparelho escuro: barra escura', await barra());
+    ok(await barra() === '#10161C', 'página inicial, aparelho escuro: barra escura', await barra());
 
-    await page.goto(BASE + '/arquivo/plantao/guia_bolso_plantao.html');
-    await page.evaluate(() => localStorage.removeItem('gb-theme')); await page.reload();
-    ok(await page.evaluate(() => document.documentElement.dataset.theme) === 'dark', 'guia antigo abre escuro com aparelho escuro');
-    await claro();
-    ok(await page.evaluate(() => document.documentElement.dataset.theme) === 'light', 'guia antigo, sem escolha manual: muda junto com o aparelho');
   } catch (e) {
     console.log('ERRO ' + e.message); falhas++;
   }

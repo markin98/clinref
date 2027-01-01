@@ -101,7 +101,7 @@ Use diante de espirros, coriza, prurido e obstrução nasal, ou de vergões que 
 |---|---|
 | 1 | Anti-histamínico de 2ª geração, **todo dia**, dose padrão |
 | 2 | Sem controle em 1–4 semanas: **subir até 4× a dose** (fora de bula) |
-| 3 | Somar omalizumabe 300 mg SC a cada 4 semanas (especialista) |
+| 3 | Somar [omalizumabe](#farmaco-omalizumabe) 300 mg SC a cada 4 semanas (especialista) |
 | 4 | [Ciclosporina](#farmaco-ciclosporina) 3–5 mg/kg/dia, se falha ou indisponibilidade (especialista) |
 
 | Fármaco | Dose padrão | Quando usar | Duração e cuidados |
@@ -114,7 +114,7 @@ Use diante de espirros, coriza, prurido e obstrução nasal, ou de vergões que 
 | [Prednisona](#farmaco-prednisona) | 20–50 mg/dia (adulto) | Só na crise ou urticária aguda intensa | **Máximo 10 dias**; nunca contínuo |
 
 - **Não usar 1ª geração** de rotina ([hidroxizina](#farmaco-hidroxizina), [dexclorfeniramina](#farmaco-dexclorfeniramina)).
-- Outras opções na falha: dupilumabe ou remibrutinibe (especialista).
+- Outras opções na falha: [dupilumabe](#farmaco-dupilumabe) ou [remibrutinibe](#farmaco-remibrutinibe) (especialista).
 - Suspender o que piora (AINE); afastar o gatilho; tratar *H. pylori* se presente; corticoide tópico não serve.
 - **Criança:** mesma sequência com cautela, pela idade aprovada. **Gestação e lactação:** preferir loratadina (ou desloratadina, cetirizina); subir a dose só com cautela.
 

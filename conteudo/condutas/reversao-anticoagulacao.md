@@ -40,8 +40,8 @@ Use diante de sangramento grave em quem usa anticoagulante, antiagregante ou rec
 
 | Em uso de | Dose | Cuidados |
 |---|---|---|
-| **[Dabigatrana](#farmaco-dabigatrana)** → idarucizumabe | **5 g EV** (2 frascos de 2,5 g/50 mL), 5–10 min cada ou em bolus | 2ª dose de 5 g se voltar a sangrar, ou nova cirurgia urgente, com coagulação alargada. Contém sorbitol (intolerância à frutose) |
-| [Dabigatrana](#farmaco-dabigatrana) **sem idarucizumabe** | [Complexo protrombínico](#farmaco-complexo-protrombinico) pode ser considerado | **Hemodiálise** remove a dabigatrana |
+| **[Dabigatrana](#farmaco-dabigatrana)** → [idarucizumabe](#farmaco-idarucizumabe) | **5 g EV** (2 frascos de 2,5 g/50 mL), 5–10 min cada ou em bolus | 2ª dose de 5 g se voltar a sangrar, ou nova cirurgia urgente, com coagulação alargada. Contém sorbitol (intolerância à frutose) |
+| [Dabigatrana](#farmaco-dabigatrana) **sem [idarucizumabe](#farmaco-idarucizumabe)** | [Complexo protrombínico](#farmaco-complexo-protrombinico) pode ser considerado | **Hemodiálise** remove a dabigatrana |
 | **[Rivaroxabana](#farmaco-rivaroxabana)** ou **[apixabana](#farmaco-apixabana)** → andexanete (se houver) | **400 mg em bolus (30 mg/min) + 4 mg/min por 2 h**; dose alta: **800 mg + 8 mg/min** | Dose alta: apixabana > 5 mg, rivaroxabana > 10 mg tomada há < 8 h. Pouca disponibilidade; retirado do mercado dos EUA em 12/2025 (mais trombose; FDA) |
 | Os mesmos sem andexanete, e **[edoxabana](#farmaco-edoxabana)** | **[Complexo protrombínico](#farmaco-complexo-protrombinico) {peso:50:UI:0:5000}**; mais {peso:25:UI:0:2500} se preciso | Fora da indicação da bula brasileira; exames não medem a reversão |
 
@@ -75,7 +75,7 @@ Use diante de sangramento grave em quem usa anticoagulante, antiagregante ou rec
 > [!resumo] sem plaquetas de rotina na hemorragia intracraniana
 
 - Hemorragia intracraniana: **não transfundir plaquetas** de rotina.
-- Desmopressina: benefício e risco incertos; não usar de rotina.
+- [Desmopressina](#farmaco-desmopressina): benefício e risco incertos; não usar de rotina.
 
 ### 7. Depois de controlar
 

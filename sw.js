@@ -9,16 +9,7 @@ const ESPERA = 3000;
 const ARQUIVOS = [
   './', './index.html',
   './manifest-clinref.webmanifest','./icones/clinref.svg','./icones/clinref-192.png','./icones/clinref-512.png',
-  './app/', './app/index.html', './app/dados.js?v=' + VERSAO, './app/manifest.webmanifest', './app/fontes/figtree.woff2',
-  './arquivo/paciente_critico/guia_bolso_paciente_critico.html',
-  './arquivo/paciente_critico/manifest-critico.webmanifest',
-  './arquivo/paciente_critico/icones/critico-192.png','./arquivo/paciente_critico/icones/critico-512.png','./arquivo/paciente_critico/icones/critico.svg',
-  './arquivo/plantao/guia_bolso_plantao.html',
-  './arquivo/plantao/manifest-plantao.webmanifest',
-  './arquivo/plantao/icones/plantao-192.png','./arquivo/plantao/icones/plantao-512.png','./arquivo/plantao/icones/plantao.svg',
-  './arquivo/psiquiatria/guia_bolso_psiquiatria.html',
-  './arquivo/psiquiatria/manifest-psiquiatria.webmanifest',
-  './arquivo/psiquiatria/icones/psiquiatria-192.png','./arquivo/psiquiatria/icones/psiquiatria-512.png','./arquivo/psiquiatria/icones/psiquiatria.svg'
+  './app/', './app/index.html', './app/dados.js?v=' + VERSAO, './app/manifest.webmanifest', './app/fontes/figtree.woff2'
 ];
 
 self.addEventListener('install', e => {
