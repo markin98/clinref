@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão (a partir dos 12 anos) e TAG (a partir dos 7); na ficha europeia, também pânico, ansiedade social e TOC.
 alertas: **QT longo dose-dependente:** contraindicado em quem tem QT longo e junto com outros fármacos que alongam o QT (CIMA). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV: 14 dias de intervalo nos dois sentidos (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,8 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 10 mg 1×/dia · máx. 20 mg/dia (bula)
 
+- 10 mg = 1 comprimido de 10 mg ou 10 gotas; 20 mg = 1 de 20 mg ou 20 gotas (anvisa-lexapro).
+- 5 mg = 5 gotas, 1 orodispersível de 5 mg ou meio comprimido de 10 mg, sulcado (anvisa-lexapro; CMED).
 - **Metabolizador lento do CYP2C19:** 5 mg por 2 semanas, depois até **10 mg/dia** (bula BR). Mesmo esquema na insuficiência hepática leve a moderada (bula BR).
 - No ensaio de dose fixa, 20 mg não superou 10 mg (bula).
 - Subir só se preciso, com pelo menos 1 semana entre ajustes (bula).
@@ -27,6 +29,7 @@ atualizado: 2026-12-30
 
 > [!dose] 10 mg/dia · até 20 mg/dia (bula)
 
+- 10 mg = 1 comprimido de 10 mg ou 10 gotas; 20 mg = 1 de 20 mg ou 20 gotas (anvisa-lexapro).
 - Adulto: pelo menos 1 semana entre ajustes (bula).
 - A partir dos 7 anos: mesmas doses, com pelo menos 2 semanas entre ajustes (bula).
 
@@ -34,18 +37,22 @@ atualizado: 2026-12-30
 
 > [!dose] 5 mg/dia na 1ª semana, depois 10 mg · até 20 mg (CIMA)
 
+- 5 mg = 5 gotas; 10 mg = 1 comprimido de 10 mg ou 10 gotas; 20 mg = 20 gotas (anvisa-lexapro).
 - O efeito máximo leva cerca de 3 meses (CIMA).
 
 ### Ansiedade social
 
 > [!dose] 10 mg/dia · faixa 5–20 mg (CIMA)
 
+- 5 mg = 5 gotas; 10 mg = 1 comprimido de 10 mg ou 10 gotas; 20 mg = 20 gotas (anvisa-lexapro).
 - Ajustar conforme a resposta (CIMA).
 - Alívio em 2–4 semanas; manter pelo menos 12 semanas para consolidar (CIMA).
 
 ### TOC
 
 > [!dose] 10 mg/dia · até 20 mg (CIMA)
+
+- 10 mg = 1 comprimido de 10 mg ou 10 gotas; 20 mg = 1 de 20 mg ou 20 gotas (anvisa-lexapro).
 
 ### Troca
 
@@ -59,8 +66,10 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimidos de 5, 10 e 20 mg e solução oral (bula americana); na Europa, também comprimido de 15 mg (CIMA).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Comprimidos revestidos de 10, 15 e 20 mg (CMED).
+- Orodispersíveis de 5, 10, 15 e 20 mg (CMED).
+- Solução oral (gotas) de 20 mg/mL; no Lexapro, 1 gota = 1 mg (CMED, anvisa-lexapro).
+- Não está na RENAME (RENAME).
 - 1×/dia, de manhã ou à noite, com ou sem comida (bula).
 
 ## Ajustes
@@ -176,4 +185,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea está entre os efeitos mais comuns (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** anvisa-lexapro, fda-escitalopram, cima-escitalopram, rename-2024, anvisa-rdc-985-2025, chembl, sanchez-2014, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020
+**Fontes:** anvisa-lexapro, fda-escitalopram, cima-escitalopram, rename-2024, anvisa-rdc-985-2025, chembl, sanchez-2014, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020, cmed-pmc-2026

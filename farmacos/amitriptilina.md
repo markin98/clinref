@@ -8,7 +8,7 @@ receituario: controle especial (C1)
 uso: Depressão maior; dor neuropática; profilaxia de cefaleia tensional crônica e de enxaqueca; enurese noturna a partir dos 6 anos.
 alertas: **Superdose cardiotóxica e letal:** QRS largo, arritmia, hipotensão, convulsão e coma; prescrever a menor quantidade possível a quem tem risco de suicídio (bula). **Contraindicada no IAM recente, em qualquer bloqueio ou arritmia e com IMAO** (14 dias de intervalo nos dois sentidos) (CIMA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,7 @@ atualizado: 2026-12-30
 
 > [!dose] Início 25 mg 2×/dia · até 150 mg/dia em 2 tomadas (CIMA)
 
+- 25 mg = 1 comprimido de 25 mg; 100 mg/dia = 4 comprimidos de 25 mg; 150 mg/dia = 1 comprimido de 75 mg 2×/dia (conta).
 - Adulto: subir 25 mg em dias alternados (CIMA).
 - Internado: começar com 100 mg/dia, até 200 mg/dia; poucos precisam de 300 mg/dia (bula).
 - A sedação vem antes; o efeito antidepressivo leva 2–4 semanas (CIMA).
@@ -27,6 +28,7 @@ atualizado: 2026-12-30
 
 > [!dose] Início 10–25 mg à noite · usual 25–75 mg/dia (CIMA)
 
+- 10 mg = 1 comprimido de 10 mg; 25 mg = 1 de 25 mg; 75 mg = 1 de 75 mg ou 3 de 25 mg (conta).
 - Adulto: subir 10–25 mg a cada 3–7 dias, conforme a tolerância (CIMA).
 - Acima de 100 mg/dia, com cautela; dose única de no máximo 75 mg (CIMA).
 - O efeito analgésico leva 2–4 semanas e não depende do efeito antidepressivo (CIMA).
@@ -36,6 +38,7 @@ atualizado: 2026-12-30
 
 > [!dose] 6–10 anos: 10–20 mg/dia · 11 ou mais: 25–50 mg/dia (CIMA)
 
+- 10–20 mg = 1–2 comprimidos de 10 mg; 25–50 mg = 1–2 comprimidos de 25 mg (conta).
 - Só depois de excluir causa orgânica e de falhar o tratamento sem fármaco e com outros fármacos, como os antiespasmódicos e os análogos da vasopressina; prescrição por quem tem experiência em enurese (CIMA).
 - Dose 1 h a 1 h 30 antes de deitar, subindo aos poucos (CIMA).
 - **ECG antes**, para excluir QT longo; não associar anticolinérgico (CIMA).
@@ -54,8 +57,9 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
+- Comprimidos revestidos de 10, 25 e 75 mg (CMED).
+- Associação com clordiazepóxido em cápsula (12,5 mg + 5 mg) (CMED).
 - SUS: comprimidos de 25 e 75 mg (RENAME).
-- Na Europa: comprimidos de 10, 25, 50 e 75 mg (CIMA).
 
 ## Ajustes
 
@@ -191,4 +195,4 @@ atualizado: 2026-12-30
 | **Muscarínicos periféricos** | Bloqueia o receptor muscarínico (CIMA) | Boca seca, constipação, retenção urinária, visão borrada e taquicardia (CIMA) |
 | **Canais de sódio do coração** | Bloqueia os canais de sódio (CIMA) | QRS largo e arritmia na superdose; bicarbonato EV (bula) |
 
-**Fontes:** fda-amitriptilina, cima-amitriptilina, rename-2024, anvisa-rdc-985-2025, chembl, obata-2017
+**Fontes:** fda-amitriptilina, cima-amitriptilina, rename-2024, anvisa-rdc-985-2025, chembl, obata-2017, cmed-pmc-2026

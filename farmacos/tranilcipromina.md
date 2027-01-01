@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão maior em adultos que não responderam a outros antidepressivos; não serve para começar o tratamento.
 alertas: **Crise hipertensiva** com alimento rico em tiramina e com simpaticomimético, também nas 2 semanas depois de parar (bula). **Síndrome serotoninérgica:** contraindicada com ISRS, IRSN, tricíclico, bupropiona, triptano e meperidina; antes de começar, esperar 4–5 meias-vidas do anterior (fluoxetina: 5 semanas) (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Início 30 mg/dia divididos · máx. 60 mg/dia (bula)
 
+- 30 mg/dia = 3 comprimidos de 10 mg divididos; 60 mg/dia = 3 comprimidos 2×/dia (conta).
 - Sem resposta: subir 10 mg/dia a cada 1–3 semanas; no máximo, 30 mg 2×/dia (bula).
 - Subir mais devagar em quem tem risco de hipotensão, como o idoso (bula).
 - Só depois de falha de outros antidepressivos, por causa das reações graves, das interações e da dieta (bula).
@@ -37,8 +38,8 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimido de 10 mg (bula americana).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Comprimido revestido de 10 mg (CMED).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -155,4 +156,4 @@ atualizado: 2026-12-30
 | **Substância negra → estriado** | A MAO-A está nos neurônios dopaminérgicos; a MAO-B, na glia (Finberg 2016) | Levodopa e rasagilina são contraindicadas (bula) |
 | **Vias serotoninérgicas** | Somada a outro serotoninérgico, aumenta demais a serotonina (bula) | Síndrome serotoninérgica, às vezes fatal (bula) |
 
-**Fontes:** fda-tranilcipromina, rename-2024, anvisa-rdc-985-2025, finberg-2016
+**Fontes:** fda-tranilcipromina, rename-2024, anvisa-rdc-985-2025, finberg-2016, cmed-pmc-2026

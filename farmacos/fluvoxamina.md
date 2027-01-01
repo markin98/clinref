@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: TOC, a partir dos 8 anos.
 alertas: **Contraindicada com tizanidina, tioridazina, pimozida e alosetrona:** a fluvoxamina inibe forte o CYP1A2 e também o 3A4, 2C9 e 2C19 (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV: 14 dias de intervalo nos dois sentidos (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,8 @@ atualizado: 2026-12-30
 
 > [!dose] Início 50 mg à noite · máx. 300 mg/dia (bula)
 
+- 50 mg = 1 comprimido de 50 mg; 100 mg = 1 de 100 mg; 300 mg = 3 de 100 mg (conta).
+- A bula brasileira só manda dividir acima de 150 mg/dia (br-luvox).
 - Subir 50 mg a cada 4–7 dias, conforme a tolerância (bula).
 - Faixa dos ensaios: 100–300 mg/dia (bula).
 - Acima de 100 mg/dia, dividir em 2 tomadas; se forem diferentes, a maior à noite (bula).
@@ -25,6 +27,7 @@ atualizado: 2026-12-30
 
 > [!dose] Início 25 mg à noite; subir 25 mg a cada 4–7 dias (bula)
 
+- 25 mg = meio comprimido de 50 mg, que pode ser dividido em partes iguais (br-luvox); 200 mg = 2 de 100 mg (conta).
 - Acima de 50 mg/dia, dividir em 2 tomadas, a maior à noite (bula).
 - Até 11 anos, máximo 200 mg/dia; meninas podem responder com dose menor; adolescente pode ir até 300 mg (bula).
 
@@ -39,8 +42,8 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimidos de 25, 50 e 100 mg (bula americana).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Comprimidos revestidos de 50 e 100 mg (CMED, br-luvox).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -145,4 +148,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea está entre os efeitos mais comuns (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** fda-fluvoxamina, rename-2024, anvisa-rdc-985-2025, chembl, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020
+**Fontes:** fda-fluvoxamina, rename-2024, anvisa-rdc-985-2025, chembl, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020, br-luvox, cmed-pmc-2026

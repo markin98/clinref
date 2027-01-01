@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão, TOC, pânico, ansiedade social, TAG e TEPT, só em adulto.
 alertas: **Contraindicada com fármacos que alongam o QT e são substratos do CYP2D6:** a paroxetina inibe forte o CYP2D6 e sobe o nível deles (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV: 14 dias de intervalo nos dois sentidos (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 20 mg pela manhã · máx. 50 mg (bula)
 
+- 20 mg = 1 comprimido de 20 mg; 50 mg = 1 de 30 mg + 1 de 20 mg (conta).
 - Sem resposta: subir 10 mg por semana (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
@@ -24,25 +25,33 @@ atualizado: 2026-12-30
 
 > [!dose] 20 mg/dia, +10 mg por semana · máx. 60 mg (bula)
 
+- 20 mg = 1 comprimido de 20 mg; 60 mg = 2 de 30 mg (conta).
+
 ### Pânico
 
 > [!dose] Início 10 mg/dia, +10 mg por semana · máx. 60 mg (bula)
+
+- 10 mg = 1 comprimido de 10 mg; 60 mg = 2 de 30 mg (conta).
 
 ### Ansiedade social
 
 > [!dose] 20 mg/dia · máx. 60 mg (bula)
 
+- 20 mg = 1 comprimido de 20 mg; 60 mg = 2 de 30 mg (conta).
 - Depois de 1–2 semanas, pode subir 10 mg por semana (bula).
 
 ### TAG
 
 > [!dose] 10 mg/dia na 1ª semana, depois 20 mg · máx. 50 mg (bula)
 
+- 10 mg = 1 comprimido de 10 mg; 20 mg = 1 de 20 mg; 50 mg = 30 mg + 20 mg (conta).
 - Pode subir 10 mg por semana (bula).
 
 ### TEPT
 
 > [!dose] 20 mg/dia, +10 mg por semana · máx. 50 mg (bula)
+
+- 20 mg = 1 comprimido de 20 mg; 50 mg = 30 mg + 20 mg (conta).
 
 ### Troca
 
@@ -60,8 +69,10 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimidos de 10, 20, 30 e 40 mg e suspensão oral (bula americana).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Comprimidos revestidos de 10, 15, 20, 25, 30 e 40 mg (CMED).
+- Liberação modificada de 12,5 e 25 mg (CMED): **as doses desta ficha são do comprimido comum** (bula).
+- A suspensão oral da bula americana não consta na CMED (bula; CMED).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -171,4 +182,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea está entre os efeitos mais comuns (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** fda-paroxetina, rename-2024, anvisa-rdc-985-2025, chembl, sanchez-2014, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020
+**Fontes:** fda-paroxetina, rename-2024, anvisa-rdc-985-2025, chembl, sanchez-2014, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020, cmed-pmc-2026

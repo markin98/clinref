@@ -8,7 +8,7 @@ receituario: controle especial (C1)
 uso: TOC (adulto e a partir dos 10 anos); depressão; fobias e pânico; cataplexia da narcolepsia; enurese noturna a partir dos 5 anos.
 alertas: **Convulsão dependente de dose:** no máximo 250 mg/dia no adulto e 3 mg/kg ou 200 mg/dia (o menor) na criança (bula). **Superdose cardiotóxica e letal**, com morte já a partir de 750 mg; prescrever a menor quantidade possível (bula). **Contraindicada no IAM recente, no QT longo congênito e com IMAO** (14 dias de intervalo nos dois sentidos) (bula; CIMA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,8 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: início 25 mg/dia · máx. 250 mg/dia (bula)
 
+- 25 mg = 1 comprimido de 25 mg; 100 mg = 4 comprimidos; 250 mg = 10 comprimidos de 25 mg (conta).
+- O de 75 mg de liberação prolongada troca dose a dose (CIMA): 150 mg = 2 comprimidos.
 - Adulto: subir conforme a tolerância até cerca de **100 mg/dia nas 2 primeiras semanas**, em tomadas divididas, com as refeições, para menos efeito gastrointestinal (bula).
 - Depois, subir aos poucos nas semanas seguintes (bula).
 - Depois da titulação, a dose inteira pode ir ao deitar, para menos sedação de dia (bula).
@@ -30,6 +32,7 @@ atualizado: 2026-12-30
 
 > [!dose] 25 mg 2×/dia; 100–150 mg/dia na 1ª semana · máx. 250 (CIMA)
 
+- 25 mg = 1 comprimido de 25 mg; 100–150 mg = 4–6 comprimidos de 25 mg; 250 mg = 10 (conta).
 - Adulto: de preferência à noite; o teto é para os casos graves (CIMA).
 - Com melhora clara, baixar aos poucos até a manutenção de **50–100 mg/dia**; no uso crônico, reavaliar a cada 6–12 meses (CIMA).
 - A resposta leva de 10 dias a 4 semanas; subir a dose não encurta a espera e aumenta os efeitos adversos (CIMA).
@@ -39,6 +42,7 @@ atualizado: 2026-12-30
 
 > [!dose] Início 10 mg/dia · usual 25–100 · até 150 mg/dia (CIMA)
 
+- 10 mg = 1 comprimido de 10 mg; 100 mg = 4 comprimidos de 25 mg; 150 mg = 6 de 25 mg ou 2 de 75 mg (conta).
 - Subir conforme a tolerância; a dose varia muito (CIMA).
 - A ansiedade costuma piorar nos primeiros dias e melhora em até 2 semanas (CIMA).
 - Não parar antes de 6 meses; nesse período, baixar devagar a dose de manutenção (CIMA).
@@ -47,12 +51,14 @@ atualizado: 2026-12-30
 
 > [!dose] 25–75 mg/dia (CIMA)
 
+- 25–75 mg = 1–3 comprimidos de 25 mg, ou 75 mg = 1 de liberação prolongada (conta).
 - Parada brusca pode piorar a cataplexia, até o estado catapléctico (CIMA).
 
 ### Enurese noturna (criança de 5 anos ou mais)
 
 > [!dose] Início 10 mg/dia, em dose única depois do jantar (CIMA)
 
+- 10 mg = 1 comprimido de 10 mg; 20 mg = 2 de 10 mg; 50 mg = 2 de 25 mg (conta).
 - Só depois de excluir causa orgânica, pesando risco e benefício e considerando outras opções (CIMA).
 - Em 10 dias, chegar a 20 mg/dia (5–7 anos), 20–50 mg/dia (8–14 anos) ou 50 mg/dia (acima de 14 anos) (CIMA).
 - Quem molha a cama cedo na noite toma parte da dose às 16 h (CIMA).
@@ -70,16 +76,15 @@ atualizado: 2026-12-30
 - Parada brusca: tontura, náusea, vômito, cefaleia, mal-estar, distúrbio do sono, hipertermia, irritabilidade e piora psiquiátrica; retirar aos poucos (bula).
 - Também dor abdominal, diarreia, nervosismo e ansiedade (CIMA).
 
-### Apresentações
-
-- SUS: comprimidos de 10 e 25 mg (RENAME).
-- Nos EUA: cápsulas de 25, 50 e 75 mg (bula).
-- Na Espanha: comprimidos de 10 e 25 mg e comprimido de liberação prolongada de 75 mg, trocáveis dose a dose (CIMA).
-
 ### Associações
 
 - Com ISRS: TOC refratário, até 75 mg com fluoxetina até 40 mg; **ECG e níveis** (evidência fraca).
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- Comprimidos revestidos de 10 e 25 mg e de 75 mg de liberação prolongada (CMED).
+- SUS: comprimidos de 10 e 25 mg (RENAME).
 
 ## Ajustes
 
@@ -225,4 +230,4 @@ atualizado: 2026-12-30
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Falha ejaculatória em 42% dos homens (bula); galactorreia e prolactina alta (CIMA) |
 | **Coração** | Alonga a condução: QRS, QT e PQ (CIMA) | QRS de 0,10 s ou mais indica gravidade na superdose; bicarbonato EV (bula) |
 
-**Fontes:** fda-clomipramina, cima-clomipramina, rename-2024, anvisa-rdc-985-2025, chembl, del-casale-2019, jalal-2023, atmaca-2020, btocs-toc-2023
+**Fontes:** fda-clomipramina, cima-clomipramina, rename-2024, anvisa-rdc-985-2025, chembl, del-casale-2019, jalal-2023, atmaca-2020, btocs-toc-2023, cmed-pmc-2026

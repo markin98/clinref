@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão; pânico; dor crônica; enurese noturna da criança, como tratamento auxiliar temporário.
 alertas: **Superdose cardiotóxica e letal:** QRS largo, arritmia, hipotensão, convulsão e coma; a criança é mais sensível, e qualquer quantidade é grave nela (bula). **Na enurese, no máximo 2,5 mg/kg/dia** (bula). **Contraindicada no pós-IAM recente e com IMAO** (14 dias de intervalo nos dois sentidos) (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Ambulatório: início 75 mg/dia, até 150 mg/dia (bula)
 
+- 75 mg = 3 comprimidos de 25 mg; 150 mg = 6; 200 mg = 8; 300 mg = 12 (conta).
 - Ambulatório: acima de 200 mg/dia, não recomendado (bula).
 - Internado: 100 mg/dia em tomadas divididas, até 200 mg/dia; sem resposta em 2 semanas, 250–300 mg/dia (bula). **Máximo de 300 mg/dia** (CIMA).
 - Manutenção: **50–150 mg/dia**, a menor dose que mantém a remissão (bula).
@@ -27,6 +28,8 @@ atualizado: 2026-12-30
 
 > [!dose] Início 10 mg/dia · usual 75–150 · máx. 200 mg/dia (CIMA)
 
+- 75 mg = 3 comprimidos de 25 mg; 150 mg = 6; 200 mg = 8 (conta).
+- **Os 10 mg do início não se fazem:** só há comprimido de 25 mg, que não deve ser partido (CMED, br-imipra).
 - Subir conforme a tolerância; a dose varia muito (CIMA).
 - A ansiedade costuma piorar nos primeiros dias e melhora em até 2 semanas (CIMA).
 - Não parar antes de 6 meses; nesse período, baixar devagar a dose de manutenção (CIMA).
@@ -35,12 +38,14 @@ atualizado: 2026-12-30
 
 > [!dose] 25–75 mg/dia em geral bastam (CIMA)
 
+- 25–75 mg = 1–3 comprimidos de 25 mg (conta).
 - Dose individual, de 25 a 300 mg/dia (CIMA).
 
 ### Enurese noturna (criança de 6 anos ou mais)
 
 > [!dose] 25 mg 1 h antes de deitar · máx. 2,5 mg/kg/dia (bula)
 
+- 25 mg = 1 comprimido de 25 mg; 50 mg = 2; 75 mg = 3 (conta).
 - Tratamento auxiliar temporário, depois de excluir causa orgânica com exames; com urgência e frequência de dia, investigar com uretrocistografia miccional e cistoscopia, se preciso (bula).
 - A ficha espanhola permite a partir dos 5 anos, quando outras opções não servem (CIMA).
 - Sem resposta em 1 semana: 50 mg (até 12 anos) ou até 75 mg (acima de 12 anos) (bula).
@@ -63,8 +68,8 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Nos EUA: comprimidos de 10, 25 e 50 mg (bula).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Comprimido revestido de 25 mg, sem sulco: não partir nem mastigar (CMED, br-imipra).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -212,4 +217,4 @@ atualizado: 2026-12-30
 | **Histamina H1 e muscarínicos** | Bloqueia o H1 (Ki ~10 nM) e os muscarínicos (ChEMBL; CIMA) | Sonolência, boca seca, constipação e retenção urinária; delírio no idoso (CIMA) |
 | **Coração** | Alonga a condução: QRS, PQ e bloqueio de ramo (CIMA) | QRS de 0,10 s ou mais indica gravidade na superdose; bicarbonato EV (bula) |
 
-**Fontes:** fda-imipramina, cima-imipramina, rename-2024, anvisa-rdc-985-2025, chembl, obata-2017
+**Fontes:** fda-imipramina, cima-imipramina, rename-2024, anvisa-rdc-985-2025, chembl, obata-2017, br-imipra, cmed-pmc-2026
