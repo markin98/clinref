@@ -50,7 +50,7 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 | [Abacavir](#farmaco-abacavir) ou [zidovudina](#farmaco-zidovudina) | Conforme o PCDT | No lugar do [TDF](#farmaco-tenofovir-lamivudina) | Abacavir só com HLA-B*5701 negativo |
 | [Darunavir](#farmaco-darunavir) + [ritonavir](#farmaco-ritonavir) ou [efavirenz](#farmaco-efavirenz) | Darunavir 800 mg + ritonavir 100 mg/dia; efavirenz 600 mg/dia | No lugar do [DTG](#farmaco-dolutegravir) | Efavirenz de preferência com genotipagem (resistência transmitida); darunavir/r não combina com [rifampicina](#farmaco-rifampicina) |
 
-- **Hepatite B ativa:** se não puder [TDF](#farmaco-tenofovir-lamivudina), usar outro fármaco ativo contra o HBV (tenofovir alafenamida ou entecavir).
+- **Hepatite B ativa:** se não puder [TDF](#farmaco-tenofovir-lamivudina), usar outro fármaco ativo contra o HBV (tenofovir alafenamida ou [entecavir](#farmaco-entecavir)).
 - **TB junto:** manter o [DTG](#farmaco-dolutegravir) 12/12 h até 15 dias depois do fim da rifampicina.
 
 ### 3. Pulmão — pneumocistose, TB, histoplasmose

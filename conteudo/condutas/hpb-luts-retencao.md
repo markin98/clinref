@@ -79,7 +79,7 @@ Use diante de homem com jato fraco, hesitação, urgência, frequência ou noct�
 
 - Procurar causas sistêmicas, do sono, de hábitos e do trato urinário.
 - Com sintomas de esvaziamento: alfabloqueador; com bexiga hiperativa: antimuscarínico; próstata > 40 mL: inibidor da 5-alfa.
-- Poliúria noturna em menor de 65 anos: desmopressina, com **sódio antes, no 3º e 7º dias, em 1 mês e depois periodicamente** (risco de hiponatremia).
+- Poliúria noturna em menor de 65 anos: [desmopressina](#farmaco-desmopressina), com **sódio antes, no 3º e 7º dias, em 1 mês e depois periodicamente** (risco de hiponatremia).
 
 ### 6. Cirurgia e seguimento
 

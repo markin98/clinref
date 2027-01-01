@@ -45,7 +45,7 @@ Use diante de fratura por queda da própria altura, densitometria alterada, uso 
 | [Ácido zoledrônico](#farmaco-acido-zoledronico) | 5 mg EV 1×/ano | Intolerância, má absorção, não deglute | Cálcio e rim antes |
 | [Denosumabe](#farmaco-denosumabe) | 60 mg SC a cada 6 meses | Ver ficha; não consta no PCDT | **Não interromper sem substituto** |
 
-- Outras opções do SUS: [pamidronato](#farmaco-pamidronato); raloxifeno (baixo risco de trombose); romosozumabe na doença grave ou falha (especialista, máx. 1 ano, depois bisfosfonato).
+- Outras opções do SUS: [pamidronato](#farmaco-pamidronato); raloxifeno (baixo risco de trombose); [romosozumabe](#farmaco-romosozumabe) na mulher pós-menopausa com doença grave **e** falha terapêutica (especialista, máx. 1 ano, depois bisfosfonato).
 
 ### 4. Seguimento e encaminhamento
 

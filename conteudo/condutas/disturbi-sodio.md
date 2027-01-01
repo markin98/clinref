@@ -52,7 +52,7 @@ Use diante de sódio sérico fora de 135–145 mEq/L. **O sintoma decide a urgê
 - **Teto (ESE):** +10 mmol/L nas primeiras 24 h e +8 a cada 24 h depois, até 130 mmol/L.
 - **Máximo de 8 mEq/L em 24 h** se Na < 105, etilismo, desnutrição, hepatopatia ou hipocalemia.
 - Corrigindo ativamente: sódio a cada 2–4 h.
-- **Passou do teto:** parar o tratamento e discutir com especialista água livre (SG 5%) 10 mL/kg em 1 h e desmopressina 2 mcg EV (não repetir antes de 8 h).
+- **Passou do teto:** parar o tratamento e discutir com especialista água livre (SG 5%) 10 mL/kg em 1 h e [desmopressina](#farmaco-desmopressina) 2 mcg EV (não repetir antes de 8 h).
 - **Desmielinização osmótica:** aparece em 2 a 6 dias (disartria, disfagia, tetraparesia, síndrome do cativeiro); pode ser irreversível.
 
 ### 5. Hipernatremia

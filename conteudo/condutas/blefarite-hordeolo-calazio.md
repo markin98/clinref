@@ -29,7 +29,7 @@ Use diante de pálpebra inflamada, com nódulo ou crostas nos cílios.
 > [!resumo] Compressa morna · antibiótico só se preciso · drenagem
 
 - **Compressa morna 5–10 min, 2–3×/dia** (MSD).
-- Hordéolo externo que não responde: incisão. Antibiótico sistêmico (ex.: dicloxacilina ou [eritromicina](#farmaco-eritromicina)) se houver celulite pré-septal.
+- Hordéolo externo que não responde: incisão. Antibiótico sistêmico (ex.: [dicloxacilina](#farmaco-dicloxacilina) ou [eritromicina](#farmaco-eritromicina)) se houver celulite pré-septal.
 - Hordéolo interno: antibiótico oral e, se preciso, drenagem; **colírio ou pomada costumam não resolver**.
 - Calázio grande, incômodo ou que persiste por semanas: incisão e curetagem ou corticoide intralesional (oftalmologista).
 - Calázio crônico que não responde ou recorre no mesmo local: **biópsia** (afastar tumor).

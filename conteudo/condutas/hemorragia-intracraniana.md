@@ -42,7 +42,7 @@ Use diante de adulto com hemorragia intraparenquimatosa **espontânea** (não tr
 | Em uso de | O que fazer |
 |---|---|
 | [Varfarina](#farmaco-varfarina) (INR alterado) | **[Complexo protrombínico](#farmaco-complexo-protrombinico) + [vitamina K](#farmaco-vitamina-k) EV**; alvo INR < 1,3 em até 1 h |
-| [Dabigatrana](#farmaco-dabigatrana) | Idarucizumabe imediato |
+| [Dabigatrana](#farmaco-dabigatrana) | [Idarucizumabe](#farmaco-idarucizumabe) imediato |
 | [Apixabana](#farmaco-apixabana), [rivaroxabana](#farmaco-rivaroxabana) | A ESO sugere considerar andexanete (última dose há < 15 h); sem ele, [complexo protrombínico](#farmaco-complexo-protrombinico) |
 | [Edoxabana](#farmaco-edoxabana) | Sem reversor específico: [complexo protrombínico](#farmaco-complexo-protrombinico) |
 | Antiagregante | **Não transfundir plaquetas** |

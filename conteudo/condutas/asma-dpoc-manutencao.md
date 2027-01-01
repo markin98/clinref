@@ -180,7 +180,7 @@ Alívio sempre com [salbutamol](#farmaco-salbutamol) se necessário.
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **Umeclidínio + vilanterol** (pó) | 1 inalação 1×/dia | B e E (no SUS, qualquer VEF₁) | Dose máxima |
-| **[Tiotrópio](#farmaco-tiotropio) + olodaterol** (névoa) | 2 jatos de 2,5/2,5 mcg 1×/dia | SUS: grupo E com VEF₁ < 50%; quem não usa pó | Mesmo horário |
+| **[Tiotrópio](#farmaco-tiotropio) + [olodaterol](#farmaco-olodaterol)** (névoa) | 2 jatos de 2,5/2,5 mcg 1×/dia | SUS: grupo E com VEF₁ < 50%; quem não usa pó | Mesmo horário |
 | [Fluticasona](#farmaco-fluticasona) + umeclidínio + vilanterol (pó) | 1 inalação 1×/dia | Tripla; SUS: VEF₁ < 50% e exacerbador | Risco de pneumonia |
 | [Tiotrópio](#farmaco-tiotropio) | Respimat 2 jatos de 2,5 mcg 1×/dia | Monoterapia em caso selecionado | Sem outro anticolinérgico de horário |
 | [Salbutamol](#farmaco-salbutamol) | 200–400 mcg (2–4 jatos) a cada 4–6 h se precisar (PCDT) | Alívio | Não é manutenção |
