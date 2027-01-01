@@ -9,7 +9,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Esquizofrenia; mania e manutenção do transtorno bipolar I; agitação aguda por via IM (esquizofrenia e mania); com fluoxetina, depressão bipolar I e depressão resistente.
 alertas: **Idosos com psicose da demência: mortalidade maior que a do placebo; não é aprovada para essa indicação** (bula). **IM junto de benzodiazepínico parenteral: não recomendado, por sedação excessiva e depressão cardiorrespiratória** (bula EUA).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,6 +18,7 @@ atualizado: 2026-12-31
 
 > [!dose] 10 mg 1×/dia · faixa 5–20 mg/dia (bula)
 
+- Na mão (VO): 5 mg = 1 comprimido de 5 mg; 10 mg = 1 de 10 mg; 20 mg = 2 de 10 mg (conta).
 - **Brasil:** com ou sem refeição; ajustar pela evolução clínica; passar de 10 mg só após avaliação clínica (bula BR).
 - **EUA:** começar com 5 a 10 mg e chegar a **10 mg/dia em poucos dias**; ajustes a intervalos de pelo menos 1 semana, em passos de 5 mg (bula EUA).
 - Doses acima de 10 mg/dia não se mostraram mais eficazes que 10 mg; subir para 15 mg ou mais só após avaliação clínica, e **não há indicação acima de 20 mg/dia** (bula EUA).
@@ -28,6 +29,7 @@ atualizado: 2026-12-31
 
 > [!dose] Monoterapia 10–15 mg/dia; com lítio ou valproato 10 mg (bula)
 
+- Na mão (VO): 10 mg = 1 comprimido de 10 mg; 15 mg = 10 mg + 5 mg (conta).
 - **Brasil, mania aguda:** **15 mg/dia** em monoterapia ou **10 mg/dia** com lítio ou valproato; faixa de 5 a 20 mg/dia; aumentos a intervalos de pelo menos 24 h (bula BR).
 - **EUA, mania ou episódio misto:** começar com 10 ou 15 mg/dia em monoterapia, ou 10 mg/dia como adjuvante de lítio ou valproato; aumentos a intervalos de pelo menos 24 h, em passos de 5 mg; a segurança acima de 20 mg/dia não foi avaliada (bula EUA).
 - **Manutenção:** 5 a 20 mg/dia em monoterapia após resposta (bula EUA). No Brasil, quem está em remissão começa com 10 mg/dia e ajusta de 5 a 20 mg/dia; quem já usava a olanzapina na mania continua com a mesma dose (bula BR).
@@ -38,6 +40,8 @@ atualizado: 2026-12-31
 
 > [!dose] 10 mg IM; idoso 5 mg (bula EUA)
 
+- Na mão (IM, frasco de 10 mg): 10 mg = o frasco todo; 5 mg = 1 mL depois de reconstituído (bula EUA).
+- **A ampola IM não aparece na lista da CMED:** conferir se há na farmácia (CMED).
 - **EUA:** na agitação por esquizofrenia ou mania bipolar, 5 ou 7,5 mg se o quadro clínico justificar; a eficácia foi demonstrada de 2,5 a 10 mg (bula EUA).
 - Debilitado, predisposto a hipotensão ou mais sensível ao fármaco: **2,5 mg** (bula EUA).
 - Se a agitação persistir, doses seguintes de até 10 mg. Não foram avaliados mais de 30 mg por dia, nem injeções de 10 mg com menos de 2 h após a primeira e menos de 4 h após a segunda (bula EUA).
@@ -52,6 +56,7 @@ atualizado: 2026-12-31
 
 > [!dose] Olanzapina 5 mg + fluoxetina 20 mg à noite (bula EUA)
 
+- Na mão (VO): 1 comprimido de olanzapina 5 mg + 1 unidade de fluoxetina 20 mg (conta).
 - **Depressão bipolar I (adulto):** faixa de olanzapina 5 a 12,5 mg e fluoxetina 20 a 50 mg (bula EUA).
 - **Depressão resistente (adulto, sem resposta a dois antidepressivos em dose e tempo adequados):** mesmo início; faixa de olanzapina 5 a 20 mg e fluoxetina 20 a 50 mg (bula EUA).
 - Não foi avaliada a segurança acima de 18 mg de olanzapina com 75 mg de fluoxetina (bula EUA).
@@ -64,6 +69,7 @@ atualizado: 2026-12-31
 
 > [!dose] 13–17 anos: início 2,5–5 mg; alvo 10 mg/dia (bula EUA)
 
+- Na mão (VO): 2,5 mg = 1 comprimido de 2,5 mg; 10 mg = 1 de 10 mg (conta).
 - **EUA, 13 a 17 anos (esquizofrenia ou mania):** ajustes de 2,5 ou 5 mg; eficácia em faixa de 2,5 a 20 mg/dia (bula EUA).
 - Adolescentes ganham mais peso e têm mais sedação e aumento de colesterol, triglicerídeos, LDL, prolactina e transaminases que adultos; a bula sugere considerar outros fármacos antes (bula EUA).
 - **Brasil:** indicada para adultos; o uso em monoterapia não foi estudado abaixo de 13 anos (bula BR). Nos EUA, segurança e eficácia abaixo de 13 anos não foram estabelecidas (bula EUA).
@@ -90,6 +96,13 @@ atualizado: 2026-12-31
 - Houve relato pós-comercialização de reação de descontinuação (sudorese, náusea ou vômito) (bula EUA). A bula brasileira a lista como muito rara (bula BR).
 - As bulas lidas não trazem esquema de retirada gradual.
 
+### Associações
+
+- Com [fluoxetina](#farmaco-fluoxetina): depressão bipolar e resistente, à noite 5 mg + 20 mg (bula EUA).
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania, 10 mg/dia (2ª linha, CANMAT).
+- Somada ao antidepressivo: TEPT refratário (2ª linha, CANMAT).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ### Apresentações
 
 - **Brasil:** Zyprexa, comprimido revestido de 2,5, 5 e 10 mg, caixa com 30; Zyprexa Zydis, comprimido orodispersível de 5 e 10 mg, caixa com 28 (bula BR).
@@ -104,13 +117,6 @@ atualizado: 2026-12-31
 - **Relprevv, diluente (por dose):** 150 e 210 mg, 1,3 mL; 300 mg, 1,8 mL; 405 mg, 2,3 mL (bula EUA, Relprevv).
 - **SUS:** a olanzapina em comprimido consta na RENAME 2024, no Componente Especializado (grupo de financiamento 1A, com os PCDT de esquizofrenia, transtorno afetivo bipolar do tipo I e transtorno esquizoafetivo) (RENAME). A tabela extraída do PDF saiu desalinhada; não conferi as concentrações de cada linha.
 - As bulas brasileiras foram lidas em cópia de terceiros (Consulta Remédios): a do Zyprexa tem histórico até 28/03/2022 e a do Zyprexa Zydis, até 07/05/2018. Não foi conferida a versão vigente no bulário da Anvisa.
-
-### Associações
-
-- Com [fluoxetina](#farmaco-fluoxetina): depressão bipolar e resistente, à noite 5 mg + 20 mg (bula EUA).
-- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania, 10 mg/dia (2ª linha, CANMAT).
-- Somada ao antidepressivo: TEPT refratário (2ª linha, CANMAT).
-- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
 
 ## Ajustes
 
@@ -314,4 +320,4 @@ Ki em receptores humanos, como ordem de grandeza (mediana dos ensaios do ChEMBL)
 - O hábito costuma voltar após a alta, e a dose precisa ser reavaliada de novo (Ferhi 2026).
 - O artigo é uma revisão narrativa de 13 estudos comparativos e 5 relatos de caso, sem consenso sobre ajuste de dose pelo fumo (Ferhi 2026).
 
-**Fontes:** abp-agitacao-2019, fda-zyprexa, fda-zyprexa-relprevv, anvisa-zyprexa, anvisa-zyprexa-zydis, rename-2024, anvisa-rdc-985-2025, ferhi-2026, canmat-bipolar-2018, canmat-ansiedade-2014, chembl, kapur-1998, kroeze-2003, he-2013, reynolds-2010, weston-green-2012, li-1998, zhang-2000, siafis-2023
+**Fontes:** abp-agitacao-2019, fda-zyprexa, fda-zyprexa-relprevv, anvisa-zyprexa, anvisa-zyprexa-zydis, rename-2024, anvisa-rdc-985-2025, ferhi-2026, canmat-bipolar-2018, canmat-ansiedade-2014, chembl, kapur-1998, kroeze-2003, he-2013, reynolds-2010, weston-green-2012, li-1998, zhang-2000, siafis-2023, cmed-pmc-2026

@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Sedação e controle de psicose, agitação e delírio (fenotiazina sedativa); terapia adjuvante de delírio, agitação e dor em paciente terminal.
 alertas: **Idoso com psicose da demência: risco de morte 1,6 a 1,7 vez maior com antipsicótico** (bula). **Prolonga o QT: torsades de pointes e morte súbita** (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 
 > [!dose] Início 25–50 mg/dia · dose útil 150–250 mg/dia (bula BR)
 
+- Na mão (VO): 25 mg = 1 comprimido de 25 mg ou 25 gotas (40 mg/mL); 200 mg = 2 comprimidos de 100 mg (conta).
 - **Brasil:** dividir em 2 a 4 tomadas; nos dias seguintes, subir de forma lenta e progressiva (bula BR).
 - **Espanha:** iniciar com 25 a 50 mg em 2 a 4 tomadas ao dia e subir devagar até a dose ótima, em geral 100 a 200 mg (CIMA).
 - **Manutenção:** dose média de cerca de 75 mg por dia (CIMA).
@@ -26,6 +27,7 @@ atualizado: 2026-12-31
 
 > [!dose] 50 mg 2–5×/dia; se preciso, até 300–500 mg (bula BR)
 
+- Na mão (VO): 50 mg = 2 comprimidos de 25 mg ou 50 gotas (40 mg/mL); 300 mg = 3 comprimidos de 100 mg (conta).
 - **Brasil:** aumentar aos poucos, se preciso; depois reduzir de forma progressiva até a média de 50 a 75 mg por dia (bula BR).
 - **Espanha:** 50 mg, 2 a 5 vezes ao dia; se preciso, subir a 300 mg ou mais e reduzir depois até a manutenção média de 50 a 75 mg por dia; com dose alta, vigiar a hipotensão ortostática (CIMA).
 - A bula não dá dose para náusea nem para sedação paliativa.
@@ -34,6 +36,7 @@ atualizado: 2026-12-31
 
 > [!dose] 75–100 mg/dia IM em 3–4 doses · máx. 200 mg/dia (CIMA)
 
+- **Não há ampola de levomepromazina na lista da CMED** (CMED); a dose IM é da bula espanhola.
 - **Espanha:** injeções de 25 mg até a dose ótima (CIMA, injetável).
 - Manter o paciente no leito nos primeiros dias, para evitar hipotensão, tontura e desmaio (CIMA, injetável).
 - A bula brasileira dos comprimidos diz que a via é só a oral (bula BR).
@@ -55,6 +58,7 @@ atualizado: 2026-12-31
 
 - **Brasil:** Neozine, comprimido revestido de 25 e 100 mg, caixa com 20 (bula BR).
 - **Brasil, gotas:** solução oral a 1% (10 mg/mL) e a 4% (40 mg/mL), frasco de 20 mL; na de 4%, 1 mL = 40 gotas e 1 gota = 1 mg (bula BR, gotas).
+- Na lista da CMED: comprimidos de 25 e 100 mg e solução oral de 40 mg/mL; a de 10 mg/mL e a ampola não aparecem (CMED).
 - A ampola injetável não consta nas bulas brasileiras consultadas.
 - **Espanha:** Sinogan, comprimido de 25 e 100 mg; gotas de 40 mg/mL; solução injetável de 25 mg/mL, ampola de 1 mL (CIMA; CIMA, injetável).
 - A solução injetável contém sulfito de sódio (CIMA, injetável).
@@ -235,4 +239,4 @@ Não achei Ki em receptor humano clonado (o ChEMBL não traz). O que existe é p
 | **Colinérgica** | Bloqueio muscarínico (Bush 2017; Obara 2019) | Boca seca, retenção urinária, constipação; cuidado no idoso |
 | **Náusea e vômito** | Perfil que soma D2, H1, 5-HT2A e muscarínico (Bush 2017) | Usada como antiemético em paliativos, sem ensaio randomizado que confirme (Cochrane 2015) |
 
-**Fontes:** anvisa-neozine, anvisa-neozine-gotas, cima-sinogan, cima-sinogan-inj, rename-2024, anvisa-rdc-985-2025, cochrane-levomepromazina-esquizofrenia-2010, cochrane-levomepromazina-nv-paliativo-2015, bush-2017, lal-1993, hals-1986, obara-2019, patt-1994, robert-1982, stjohn-1979, lal-2006
+**Fontes:** anvisa-neozine, anvisa-neozine-gotas, cima-sinogan, cima-sinogan-inj, rename-2024, anvisa-rdc-985-2025, cochrane-levomepromazina-esquizofrenia-2010, cochrane-levomepromazina-nv-paliativo-2015, bush-2017, lal-1993, hals-1986, obara-2019, patt-1994, robert-1982, stjohn-1979, lal-2006, cmed-pmc-2026

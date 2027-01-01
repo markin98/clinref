@@ -8,7 +8,7 @@ marcas: Geodon (EUA); disponibilidade brasileira não conferida
 uso: Esquizofrenia e episódios maníacos ou mistos do transtorno bipolar I.
 alertas: **Prolongamento do QT e risco de arritmia fatal**; evitar em QT longo, IAM recente, insuficiência cardíaca descompensada ou junto de outro fármaco que prolonga QT (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,24 +17,29 @@ atualizado: 2026-12-31
 
 > [!dose] 20 mg VO 12/12 h com alimento; usual até 80 mg 12/12 h (bula)
 
+- Na mão (VO): 40 mg = 1 cápsula de 40 mg; 80 mg = 1 de 80 mg (conta).
+- **Não há cápsula de 20 mg na CMED** (a menor é de 40 mg): o início de 20 mg 12/12 h não se faz com o que está à venda (CMED).
 - Ajustar conforme resposta, com intervalos de pelo menos 2 dias. Usar a menor dose eficaz (bula).
 
 ### Mania ou episódio misto bipolar I — adulto
 
 > [!dose] 40 mg VO 12/12 h no dia 1; 60–80 mg do dia 2 em diante (bula)
 
+- Na mão (VO): 40 mg = 1 cápsula de 40 mg; 60 mg pede cápsula de 20 mg, que não está na CMED; 80 mg = 1 de 80 mg (conta, CMED).
 - Depois do aumento inicial, ajustar dentro de 40–80 mg 2 vezes ao dia conforme resposta e tolerância (bula).
 
 ### Manutenção bipolar I — adulto
 
 > [!dose] 40–80 mg VO 12/12 h com lítio ou valproato (bula)
 
+- Na mão (VO): 40 mg = 1 cápsula de 40 mg; 80 mg = 1 de 80 mg (conta).
 - Manter a dose em que o paciente estabilizou e reavaliar periodicamente a necessidade do tratamento (bula).
 - Para depressão bipolar não há indicação na bula consultada; não extrapolar a dose de esquizofrenia (bula).
 
 ### Apresentações
 
 - Cápsulas de 20, 40, 60 e 80 mg; tomar com alimento, que aumenta a absorção (bula).
+- Na CMED, só cápsulas de 40 e 80 mg; nenhum injetável (CMED).
 
 ## Ajustes
 
@@ -112,4 +117,4 @@ Ki em receptores humanos, como ordem de grandeza (mediana dos ensaios do ChEMBL;
 | **Mesocortical** (córtex pré-frontal) | Aumenta a dopamina pré-frontal em ratos, em parte via 5-HT1A (Rollema 2000) | Base teórica para sintomas negativos; o dado é animal |
 | **Túbero-infundibular** | Prolactina com pico junto do pico de ocupação (5 h), sem hiperprolactinemia em 23 h (Suzuki 2013) | O horário da coleta muda o resultado da prolactina |
 
-**Fontes:** fda-geodon, chembl, mamo-2004, suzuki-2013, vernaleken-2008, rollema-2000, assie-2005, kongsamut-2002, reynolds-2010, siafis-2023
+**Fontes:** fda-geodon, chembl, mamo-2004, suzuki-2013, vernaleken-2008, rollema-2000, assie-2005, kongsamut-2002, reynolds-2010, siafis-2023, cmed-pmc-2026

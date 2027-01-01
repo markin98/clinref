@@ -15,6 +15,7 @@ atualizado: 2027-01-01
 
 > [!dose] 40 mg 1×/dia · após 1 semana, 80 mg 1×/dia (bula americana)
 
+- Na mão (VO): 40, 60 e 80 mg = 1 cápsula da mesma dose (bula americana).
 - 40 ou 60 mg/dia podem bastar, conforme resposta e tolerância (bula americana).
 - Com ou sem alimento (bula americana).
 - Antes, rever o antipsicótico: [emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas).
@@ -22,11 +23,13 @@ atualizado: 2027-01-01
 ### Coreia de Huntington
 
 > [!dose] 40 mg 1×/dia · +20 mg a cada 2 semanas até 80 mg (bula americana)
+- Na mão (VO): 40, 60 e 80 mg = 1 cápsula da mesma dose (bula americana).
 
 ### Apresentações
 
 - Cápsula e grânulos para polvilhar em alimento pastoso (não usar em leite nem por sonda) (bula americana).
 - Não aparece na lista de preços da CMED de dezembro de 2026; a dose aqui é da bula americana (CMED).
+- Cápsulas de 40, 60 e 80 mg; grânulos de 40, 60 e 80 mg (bula americana).
 
 ## Ajustes
 

@@ -16,6 +16,7 @@ atualizado: 2027-01-01
 
 > [!dose] 400–800 mg/dia em 2 tomadas · máx. 1.200 mg/dia (bula)
 
+- Na mão (VO): 400 mg = 2 comprimidos de 200 mg; 800 mg = 4; 1.200 mg = 6 comprimidos de 200 mg (conta).
 - Sintomas positivos: começar com 400 mg 2×/dia e subir, se preciso (bula).
 - A bula brasileira para em 1.200 mg/dia; a britânica admite até 1.200 mg **2×/dia** (bula, SmPC).
 - Sintomas depressivos predominantes: até 800 mg/dia (bula).
@@ -26,11 +27,13 @@ atualizado: 2027-01-01
 
 > [!dose] 100–200 mg/dia em 2 tomadas, manhã e noite (bula)
 
+- Na mão (VO): 100 mg = 2 cápsulas de 50 mg; 200 mg = 1 comprimido de 200 mg (conta).
 - Indicação da bula brasileira; a britânica consultada só traz esquizofrenia (bula, SmPC).
 
 ### Síndromes vertiginosas
 
 > [!dose] 150–300 mg/dia em 2 tomadas (bula)
+- Na mão (VO): 150 mg = 3 cápsulas de 50 mg; 300 mg = 6 cápsulas (conta).
 
 ### Suspensão
 
@@ -43,6 +46,7 @@ atualizado: 2027-01-01
 ### Apresentações
 
 - Cápsulas de 50 mg e comprimidos de 200 mg (CMED, bula).
+- Há ainda a associação com bromazepam em cápsula (25 mg + 1 mg) (CMED).
 
 ## Ajustes
 

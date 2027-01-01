@@ -9,7 +9,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Esquizofrenia resistente ao tratamento; redução do risco de comportamento suicida recorrente na esquizofrenia e no transtorno esquizoafetivo; no Brasil, também psicose na doença de Parkinson.
 alertas: **Neutropenia grave e infecção fatal: hemograma com contagem de neutrófilos antes de começar e em série; febre ou dor de garganta exigem hemograma na hora** (bula). **Miocardite e cardiomiopatia fatais; hipotensão, bradicardia e parada cardíaca desde a primeira dose: titular devagar** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,6 +18,7 @@ atualizado: 2026-12-30
 
 > [!dose] 12,5 mg 1–2×/dia; usual 300–450 · máx. 800 mg/dia (PCDT); bula: 900
 
+- Na mão (VO): 12,5 mg = ½ comprimido de 25 mg; 300 mg = 3 comprimidos de 100 mg; 450 mg = 4 de 100 mg + 2 de 25 mg; 800 mg = 8 de 100 mg (conta).
 - **Definição (BR):** ausência de melhora com pelo menos dois antipsicóticos, em doses e tempo adequados, ou intolerância aos clássicos por reações neurológicas graves e intratáveis (extrapiramidais ou discinesia tardia) (bula BR).
 - **Definição (EUA):** pacientes gravemente doentes que não respondem de forma adequada ao tratamento antipsicótico padrão; usar só nesses casos, pelo risco de neutropenia grave e de convulsão (bula EUA).
 - **Antes de iniciar:** hemograma com contagem de neutrófilos. No Brasil, em até 10 dias antes, com leucócitos ≥ 3.500/mm³ e neutrófilos ≥ 2.000/mm³; nos EUA, neutrófilos (ANC) ≥ 1.500/µL (bula BR; bula EUA). Detalhes em Segurança, Monitorização.
@@ -41,6 +42,7 @@ atualizado: 2026-12-30
 
 > [!dose] 12,5 mg à noite; usual 25–37,5 · máx. 100 mg/dia (bula BR)
 
+- Na mão (VO): 12,5 mg = ½ comprimido de 25 mg; 25 mg = 1; 37,5 mg = 1½; 100 mg = 1 comprimido de 100 mg (conta).
 - **Indicação (BR):** transtornos psicóticos na doença de Parkinson sem resultado com o tratamento padrão, isto é, sem controle dos sintomas ou com piora motora inaceitável depois de retirar anticolinérgicos, inclusive tricíclicos, e de tentar reduzir o antiparkinsoniano dopaminérgico (bula BR).
 - **Início:** aumentar de 12,5 mg por vez, no máximo duas vezes por semana, sem chegar a 50 mg antes do fim da segunda semana (bula BR).
 - **Dose efetiva:** de preferência em dose única à noite. Se uma semana a 50 mg não bastar, subir cerca de 12,5 mg por semana (bula BR).
@@ -52,6 +54,7 @@ atualizado: 2026-12-30
 
 > [!dose] Mais de 2 dias sem tomar: 12,5 mg 1–2×/dia (bula)
 
+- Na mão (VO): 12,5 mg = ½ comprimido de 25 mg (conta).
 - **EUA, por dias perdidos:** 1 dia sem dose, retomar com 40% a 50% da dose anterior; 2 dias, com cerca de 25%; interrupção mais longa, 12,5 mg uma ou duas vezes ao dia. Se tolerado, a dose pode voltar à anterior mais depressa que na titulação inicial (bula EUA).
 - **Brasil:** mais de 2 dias sem tomar, recomeçar com 12,5 mg uma ou duas vezes no primeiro dia; se tolerado, subir mais rápido que na titulação inicial. Quem teve parada respiratória ou cardíaca na titulação e chegou à dose terapêutica deve reiniciar com extremo cuidado (bula BR).
 - Hipotensão, bradicardia e síncope podem ocorrer ao retomar após interrupção mesmo breve (bula EUA).
@@ -247,4 +250,4 @@ atualizado: 2026-12-30
 | **Córtex frontal, receptor α2A** | Antagonismo α2A; o α2A predomina no córtex frontal (Reynolds 2025) | Em animais, o α2A está ligado à cognição (Reynolds 2025) |
 | **Glândula salivar, receptores muscarínicos** | Ação agonista da clozapina e da norclozapina; o α2 central inibe a salivação muscarínica (Reynolds 2025; Morrison 2025) | Hipersalivação, o efeito adverso mais comum (Morrison 2025) |
 
-**Fontes:** pcdt-esquizofrenia-2013, pcdt-tab1-2016, ms-pcdt-esquizoafetivo-2021, fda-clozaril, anvisa-leponex, rename-2024, anvisa-rdc-985-2025, morrison-2025, reynolds-2025
+**Fontes:** pcdt-esquizofrenia-2013, pcdt-tab1-2016, ms-pcdt-esquizoafetivo-2021, fda-clozaril, anvisa-leponex, rename-2024, anvisa-rdc-985-2025, morrison-2025, reynolds-2025, cmed-pmc-2026
