@@ -8,7 +8,7 @@ marcas: Gardenal; genéricos
 uso: Estado de mal epiléptico: alternativa na fase inicial se não houver benzodiazepínico, ou na segunda fase se não houver fenitoína, valproato ou levetiracetam (AES 2016); sedação.
 alertas: **Injeção rápida:** depressão respiratória grave, apneia, laringoespasmo, hipotensão — ter material de via aérea pronto (bula BR). **Bula brasileira contraindica na gestação, em mulher em idade fértil, na lactação, no recém-nascido e na insuficiência hepática, renal ou respiratória grave** (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -134,4 +134,26 @@ atualizado: 2026-12-30
 
 - Gardenal; genéricos.
 
-**Fontes:** fda-fenobarbital, aes-estado-de-mal, rename-2024, cristalia-fenocris, choc-estado-de-mal-2026
+## Aprofundar
+
+### Alvos
+
+- Receptor GABA-A: modulador alostérico positivo (Czapińska 2024).
+- Receptor AMPA de glutamato: antagonista (Czapińska 2024).
+
+### Do bloqueio ao efeito
+
+- Aumenta a inibição e reduz a excitação; eleva o limiar e limita a propagação da crise (bula EUA).
+- A margem é estreita: a mesma depressão do sistema nervoso vai de sedação a coma e apneia conforme a dose (bula EUA).
+
+### Circuitos
+
+| Via | O que o fenobarbital faz | Na prática |
+|---|---|---|
+| **Córtex sensorial e motor** | Deprime a atividade cortical e motora (bula EUA) | Sedação e lentificação (bula EUA) |
+| **Cerebelo** | Altera a função cerebelar (bula EUA) | Ataxia (bula EUA) |
+| **Sono** | Reduz o sono REM e os estágios profundos (bula EUA) | Rebote de sonhos e insônia na retirada (bula EUA) |
+| **Centro respiratório** | Depressão dose-dependente (bula EUA) | Hipoventilação e apneia, sobretudo com injeção rápida ou outros depressores (bula EUA) |
+| **Fígado** | Indutor enzimático (bula EUA) | Anticoagulante, corticoide e anticoncepcional perdem efeito (bula EUA) |
+
+**Fontes:** fda-fenobarbital, aes-estado-de-mal, rename-2024, cristalia-fenocris, choc-estado-de-mal-2026, czapinska-2024

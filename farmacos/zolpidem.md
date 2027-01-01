@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Insônia por curto prazo (início do sono; a forma de liberação prolongada também a manutenção).
 alertas: **Comportamentos complexos do sono (dormir andando, dirigir dormindo), por vezes fatais: parar na hora e não usar mais** (bula). **Com opioide ou álcool: sedação profunda e depressão respiratória** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -148,6 +148,9 @@ atualizado: 2026-12-30
 - O sítio benzodiazepínico fica na interface entre subunidades α e γ do receptor GABA-A com α1, α2, α3 ou α5 (Engin 2022).
 - O zolpidem é um modulador **de preferência α1**, e a bula lhe atribui menos efeito miorrelaxante nos animais (Engin 2022; bula EUA).
 
+- Receptor com α1: Ki ~30 nM; α2: ~150 nM; α3: ~400 nM (ChEMBL).
+- Em receptores recombinantes, é seletivo para os que têm a subunidade γ2 (Richter 2020).
+
 ### Do bloqueio ao efeito
 
 - A modulação de α1 é necessária para o efeito sedativo dos benzodiazepínicos; a de α2, para o ansiolítico (Engin 2022).
@@ -161,5 +164,8 @@ atualizado: 2026-12-30
 |---|---|---|
 | **Córtex, receptores GABA-A com α1** | Reforça a inibição; α1 participa da sedação e do efeito anticonvulsivante | Sono e sedação (Engin 2022) |
 | **Área tegmentar ventral → núcleo accumbens** | A ligação ao α1 basta, em camundongos, para desinibir e potenciar neurônios dopaminérgicos da VTA | Reforço e risco de uso problemático (Engin 2022) |
+| **Memória** | Amnésia anterógrada (bula BR) | Em geral nas primeiras horas após a dose: tomar já na cama (bula BR) |
+| **Comportamento durante o sono** | Mecanismo não conferido | Sonambulismo e atos complexos desde a primeira dose: suspender (bula EUA) |
+| **Vigília no dia seguinte** | Efeito residual, maior com menos de 7–8 h de sono (bula) | Prejuízo para dirigir; queda no idoso (bula) |
 
-**Fontes:** fda-ambien, fda-ambien-cr, fda-edluar, anvisa-stilnox, anvisa-patz-sl, rename-2024, anvisa-rdc-985-2025, engin-2022
+**Fontes:** fda-ambien, fda-ambien-cr, fda-edluar, anvisa-stilnox, anvisa-patz-sl, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, richter-2020

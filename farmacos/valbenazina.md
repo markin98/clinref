@@ -114,6 +114,8 @@ atualizado: 2027-01-01
 |---|---|---|
 | **Estriado motor** | Contém a hiperatividade dopaminérgica ligada aos quadros hipercinéticos (Patel 2025) | Reduz a discinesia; em excesso, parkinsonismo (bula americana) |
 | **Hipófise** | Eleva a prolactina, conforme a dose (bula americana) | Galactorreia, amenorreia (bula americana) |
+| **Vigília** | Reduz monoaminas disponíveis (Patel 2025) | Sonolência é o efeito mais comum na discinesia tardia (bula americana) |
+| **Coração** | Prolonga o QT (bula americana) | Evitar no QT longo ou arritmia com QT longo (bula americana) |
 
 - A revisão usada tem apoio e autores ligados à fabricante (Patel 2025).
 

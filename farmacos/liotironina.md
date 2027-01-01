@@ -69,4 +69,26 @@ atualizado: 2027-01-01
 
 - T3, a forma ativa do hormônio tireoidiano; o mecanismo antidepressivo não foi conferido.
 
-**Fontes:** canmat-depressao-2023, nierenberg-2006-t3, fda-cytomel
+## Aprofundar
+
+### Alvos
+
+- Receptor nuclear do hormônio tireoidiano: o complexo ativa a transcrição de genes (bula EUA).
+- Há receptores no córtex pré-frontal, na amígdala e no hipocampo (Norman 2024).
+
+### Do bloqueio ao efeito
+
+- O hormônio influencia a síntese, a liberação e os transportadores de serotonina, noradrenalina e dopamina (Norman 2024).
+- Em roedores, hormônio tireoidiano aumentou a serotonina cortical, com provável dessensibilização do autorreceptor 5-HT1A da rafe (Norman 2024, citando Bauer).
+- Efeito em horas, com resposta máxima em 2 a 3 dias para a ação hormonal (bula EUA); não é o prazo do efeito antidepressivo.
+- Evidência divergente: metanálise recente não achou resposta significativamente maior que placebo com T3 como potencializador, em 6 estudos (OR 1,19; IC 95% 0,53–2,70) (Hsu 2026); a CANMAT e o STAR*D sustentam o uso, ver Dose.
+
+### Circuitos
+
+| Via | O que a liotironina faz | Na prática |
+|---|---|---|
+| **Rafe → córtex** | Pode aumentar a transmissão serotoninérgica (dados em roedores; Norman 2024) | Racional da potencialização, não provado em pessoas |
+| **Córtex pré-frontal, amígdala e hipocampo** | Regula genes e plasticidade (bula EUA; Norman 2024) | Humor e cognição acompanham o estado tireoidiano (Norman 2024) |
+| **Coração** | Aumenta a demanda cardíaca (bula) | Taquicardia, arritmia e angina: cautela no idoso e no cardiopata (bula) |
+
+**Fontes:** canmat-depressao-2023, nierenberg-2006-t3, fda-cytomel, norman-2024, hsu-2026

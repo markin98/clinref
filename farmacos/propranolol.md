@@ -7,7 +7,7 @@ marcas: Genérico (cloridrato de propranolol); Inderal LA (EUA)
 uso: Hipertensão, angina, arritmias, profilaxia da enxaqueca, tremor essencial, cardiomiopatia hipertrófica, tireotoxicose e feocromocitoma (adjuvante); a bula brasileira inclui ansiedade e taquicardia por ansiedade.
 alertas: **Não suspender de repente: piora da angina e infarto após a retirada brusca; reduzir ao longo de semanas** (bula). **Contraindicado na asma, no bloqueio AV de 2º ou 3º grau, na bradicardia e no choque cardiogênico** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -227,4 +227,27 @@ atualizado: 2026-12-30
 
 - Brasil: genéricos de cloridrato de propranolol; EUA: Inderal LA.
 
-**Fontes:** anvisa-propranolol, fda-propranolol, fda-inderal-la, eta-crise-tireotoxica, sbc-has-2025
+## Aprofundar
+
+### Alvos
+
+- Beta-2: Ki ~0,8 nM; beta-1: ~2 nM (ChEMBL). Não seletivo e sem atividade agonista (bula).
+- Fora do beta, afinidade muito menor: SERT ~200 nM e 5-HT2A ~400 nM, um ensaio cada (ChEMBL).
+
+### Do bloqueio ao efeito
+
+- É lipofílico e atravessa bem a barreira hematoencefálica (Zhao 2026).
+- Na ansiedade, bloqueia a parte adrenérgica (taquicardia, tremor); a metanálise não achou evidência para uso de rotina em transtorno de ansiedade (Steenen 2016).
+- No tremor, o mecanismo não está estabelecido; podem participar receptores beta-2 e efeito central (bula EUA).
+
+### Circuitos
+
+| Via | O que o propranolol faz | Na prática |
+|---|---|---|
+| **Coração (beta-1)** | Reduz frequência, contratilidade e consumo de oxigênio (bula EUA) | Bradicardia, hipotensão e piora de insuficiência cardíaca descompensada (bula) |
+| **Brônquio (beta-2)** | Bloqueia a broncodilatação (bula) | Contraindicado na asma (bula) |
+| **Músculo e tremor (beta-2)** | Ação periférica e talvez central (bula EUA) | Reduz a amplitude do tremor essencial, não a frequência (bula EUA) |
+| **Amígdala e memória emocional** | Bloqueio beta pode atrapalhar a reconsolidação de memórias de medo, em estudos experimentais (Steenen 2016; Zhao 2026) | Uso no TEPT é experimental (Zhao 2026) |
+| **Metabolismo** | Bloqueia os sinais adrenérgicos (bula) | Pode mascarar hipoglicemia e tireotoxicose (bula) |
+
+**Fontes:** anvisa-propranolol, fda-propranolol, fda-inderal-la, eta-crise-tireotoxica, sbc-has-2025, chembl, zhao-2026-propranolol, steenen-2016

@@ -8,7 +8,7 @@ receituario: controle especial (B1)
 uso: Ansiedade; abstinência alcoólica aguda (agitação, tremor, delirium tremens iminente ou instalado, alucinose); espasmo muscular e espasticidade, como adjuvante; convulsão (por via oral, só como adjuvante; injetável no estado de mal); injetável também no tétano, antes de endoscopia e cardioversão e como pré-medicação.
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula BR). **Abuso, dependência e abstinência que pode matar (convulsão)**; retirar aos poucos (bula EUA). **Contraindicado na miastenia grave, na insuficiência respiratória ou hepática grave, na apneia do sono e no glaucoma agudo de ângulo fechado** (bula BR). **EV lento**: 0,5–1 mL/min (2,5–5 mg/min); rápido pode dar apneia (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -22,6 +22,13 @@ atualizado: 2026-12-30
 - IM ou EV: 2–5 mg na moderada e 5–10 mg na grave; repetir em 3–4 h se preciso (bula EUA).
 - A eficácia por mais de 4 meses não foi estudada: reavaliar periodicamente (bula EUA).
 - Depois de 6 semanas não se espera mais melhora; o tratamento deve ser o mais curto possível (CIMA).
+
+### Agitação aguda (VO)
+
+> [!dose] 10 mg VO, repetir em 1 h se preciso · máx. 60 mg/dia (ABP)
+
+- Acumula, sobretudo no idoso (ABP).
+- Escolha por situação e monitorização: [agitação aguda](#tema-agitacao).
 
 ### Abstinência alcoólica
 
@@ -203,4 +210,4 @@ atualizado: 2026-12-30
 | **Área tegmentar ventral → núcleo accumbens** | Inibe os interneurônios GABA da área tegmentar ventral pelo α1 e libera os neurônios de dopamina; α2 e talvez α3 também participam do reforço, em camundongos (Engin 2022) | Reforço e risco de abuso (bula EUA) |
 | **Hipocampo** | Reforça a inibição; em camundongos, a tolerância à sedação veio com menos α5 no giro denteado (Engin 2022) | Amnésia anterógrada, maior com a dose (bula EUA) |
 
-**Fontes:** asam-alcool-abstinencia-2020, asam-delirium-alcool-2004, cristalia-compaz, fda-diazepam, fda-diazepam-inj, cima-diazepam, cima-diazepam-inj, rename-2024, anvisa-rdc-985-2025, engin-2022, aes-estado-de-mal
+**Fontes:** asam-alcool-abstinencia-2020, asam-delirium-alcool-2004, cristalia-compaz, fda-diazepam, fda-diazepam-inj, cima-diazepam, cima-diazepam-inj, rename-2024, anvisa-rdc-985-2025, engin-2022, aes-estado-de-mal, abp-agitacao-2019

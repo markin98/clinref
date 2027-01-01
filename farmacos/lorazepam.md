@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Ansiedade por curto prazo; abstinência alcoólica em idosos ou hepatopatas; catatonia; estado de mal epiléptico e pré-anestesia pela via injetável.
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula). **Dependência e abstinência potencialmente fatal, inclusive convulsões: não interromper abruptamente** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -30,6 +30,14 @@ atualizado: 2026-12-30
 - Convulsão de abstinência: profilaxia para quem já convulsionou neste episódio ou tem história de convulsão (Kattimani 2013).
 - Esquema e dose de rotina: na conduta, guiados pelo CIWA-Ar.
 - Conduta: [abstinência alcoólica](#tema-abstinencia-alcool).
+
+### Agitação aguda
+
+> [!dose] VO 2–4 mg, repetir em 2 h se couber no máximo de 4 mg/dia (ABP)
+
+- **IM:** 2–4 mg, repetir em 1 h, máx. 4 mg/dia (ABP).
+- **Quem toma 4 mg já chegou ao máximo do dia** (ABP).
+- Escolha por situação e monitorização: [agitação aguda](#tema-agitacao).
 
 ### Catatonia
 
@@ -175,4 +183,4 @@ atualizado: 2026-12-30
 | **Hipocampo, receptores GABA-A** | Reforça a inibição; quase não há tolerância à amnésia (Engin 2022) | Amnésia anterógrada, especialmente com dose sedativa (Engin 2022; bula injetável) |
 | **Área tegmentar ventral → núcleo accumbens** | Potencializa sinalização GABAérgica e pode desinibir neurônios dopaminérgicos | Reforço e risco de uso problemático (Engin 2022) |
 
-**Fontes:** fda-lorazepam, fda-lorazepam-inj, cima-lorazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, rasmussen-2016, rogers-2023, asam-bzd-tapering, jesse-2017, kattimani-2013
+**Fontes:** fda-lorazepam, fda-lorazepam-inj, cima-lorazepam, rename-2024, anvisa-rdc-985-2025, engin-2022, rasmussen-2016, rogers-2023, asam-bzd-tapering, jesse-2017, kattimani-2013, abp-agitacao-2019

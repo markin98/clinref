@@ -8,7 +8,7 @@ receituario: controle especial (C1)
 uso: Demência de Alzheimer e demência da doença de Parkinson, leves a moderadamente graves.
 alertas: **Adesivo: retirar o anterior antes de colar o novo** — adesivos somados já mataram (bula). **Bradicardia, bloqueio AV e QT longo** (bula). **Parou por mais de 3 dias: recomeçar pela menor dose** (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -136,4 +136,25 @@ atualizado: 2026-12-31
 
 - Exelon e Exelon Patch (United Medical).
 
-**Fontes:** bula-exelon, bula-exelon-patch, pcdt-alzheimer-2025, abn-demencia-tratamento-2022, abn-demencia-lewy-2022, rename-2024, anvisa-rdc-985-2025
+## Aprofundar
+
+### Alvos
+
+- Acetilcolinesterase e butirilcolinesterase (bula; Sharma 2019).
+- IC50 da ordem de centenas de nM para a butirilcolinesterase e de alguns µM para a acetilcolinesterase em enzima humana (ChEMBL).
+
+### Do bloqueio ao efeito
+
+- Carbamato: a inibição reversível deixa mais acetilcolina disponível; depois de 6 mg, a atividade no líquor dura cerca de 10 h, com inibição máxima em torno de 60% (bula EUA).
+- Não há evidência de que mude o curso da doença, e o efeito pode diminuir com a perda de neurônios colinérgicos (bula EUA).
+
+### Circuitos
+
+| Via | O que a rivastigmina faz | Na prática |
+|---|---|---|
+| **Córtex e hipocampo** | Aumenta a acetilcolina disponível (bula EUA) | Efeito sintomático sobre a cognição (bula) |
+| **Trato gastrointestinal** | Excesso colinérgico, maior por via oral e na titulação (bula) | Náusea, vômito, perda de apetite e de peso; o adesivo poupa em parte (bula) |
+| **Coração** | Efeito colinérgico sobre o ritmo (bula) | Os inibidores aumentam a internação por bradicardia (Park-Wyllie 2009) |
+| **Sistema motor** | Mais tônus colinérgico (bula) | Tremor e queda (bula) |
+
+**Fontes:** bula-exelon, bula-exelon-patch, pcdt-alzheimer-2025, abn-demencia-tratamento-2022, abn-demencia-lewy-2022, rename-2024, anvisa-rdc-985-2025, chembl, sharma-2019-ache, park-wyllie-2009, fda-rivastigmina
