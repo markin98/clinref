@@ -16,6 +16,7 @@ atualizado: 2027-01-01
 
 > [!dose] 10 mg 1×/dia por 7 dias, depois 20 mg · alvo 20–40 mg/dia, com alimento (bula; CANMAT)
 
+- 10 mg, 20 mg e 40 mg = 1 comprimido da mesma força (conta).
 - Subir de 20 para 40 mg só depois de pelo menos mais 7 dias (bula americana).
 - Tomar **com alimento**: sem ele a exposição cai bastante (com comida, a área sob a curva sobe 64–85%) (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
@@ -43,6 +44,7 @@ atualizado: 2027-01-01
 ### Apresentações
 
 - Comprimidos revestidos de 10, 20 e 40 mg e kit de início com 7 de 10 mg e 7 de 20 mg (bula; CMED).
+- A lista CMED não registra comercialização em 2025: conferir se há na farmácia (CMED).
 - Não partir nem mastigar (bula).
 
 ## Ajustes
@@ -146,4 +148,4 @@ atualizado: 2027-01-01
 | **Córtex frontal** | Em ratos, aumenta a serotonina extracelular (bula) | Dado pré-clínico |
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Diarreia, náusea e vômito são os efeitos mais comuns; tomar com alimento (bula) |
 
-**Fontes:** anvisa-viibryd, fda-vilazodona, canmat-depressao-2023, chauhan-vilazodona-2022, chembl, carhart-harris-2017, browning-2015, anvisa-cmed, anvisa-port344
+**Fontes:** anvisa-viibryd, fda-vilazodona, canmat-depressao-2023, chauhan-vilazodona-2022, chembl, carhart-harris-2017, browning-2015, anvisa-cmed, anvisa-port344, cmed-pmc-2026, rename-2024

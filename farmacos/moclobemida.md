@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão maior.
 alertas: **Contraindicada com selegilina, bupropiona, triptanos, meperidina (petidina), tramadol, dextrometorfano e linezolida** (CIMA). **De um IMAO irreversível para a moclobemida: 14 dias** de intervalo (CIMA).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 
 > [!dose] Início 300 mg/dia em 2–3 tomadas · até 600 mg/dia (CIMA)
 
+- 300 mg/dia = 1 comprimido de 150 mg 2×/dia; 600 mg/dia = 1 comprimido de 300 mg 2×/dia (conta).
 - Adulto: tomar **depois das refeições** (CIMA).
 - Subir conforme a gravidade (CIMA).
 - **Só subir depois da 1ª semana**, porque a biodisponibilidade aumenta nesse período (CIMA).
@@ -33,7 +34,8 @@ atualizado: 2026-12-31
 ### Apresentações
 
 - Comprimidos de 150 e 300 mg (CIMA).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- **Não consta na lista de preços da CMED:** sem apresentação à venda no Brasil confirmada (CMED).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -142,4 +144,4 @@ atualizado: 2026-12-31
 | **Intestino e neurônios noradrenérgicos** | A tiramina da dieta compete com a moclobemida e a desloca da MAO-A (Finberg 2016) | Sem dieta rígida; evitar mais de 100 g de queijo curado numa refeição (CIMA) |
 | **Primeira passagem hepática** | A biodisponibilidade sobe de 60% para 80% na 1ª semana, porque o metabolismo satura (CIMA) | Só subir a dose depois da 1ª semana (CIMA) |
 
-**Fontes:** cima-moclobemida, rename-2024, anvisa-rdc-985-2025, finberg-2016, chembl, sacher-2011, chiuccariello-2015, hart-2024
+**Fontes:** cima-moclobemida, rename-2024, anvisa-rdc-985-2025, finberg-2016, chembl, sacher-2011, chiuccariello-2015, hart-2024, cmed-pmc-2026

@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão em adultos.
 alertas: **PA sobe:** medir antes e durante; controlar a hipertensão antes de começar (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 50 mg 1×/dia, inicial e terapêutica (bula)
 
+- 50 mg = 1 comprimido de 50 mg (conta).
 - **Acima de 50 mg não houve benefício** nos estudos, e os efeitos adversos e abandonos aumentaram (bula).
 - Antes de começar, rastrear bipolaridade (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
@@ -34,8 +35,8 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimidos de liberação prolongada de 25, 50 e 100 mg (bula americana).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Comprimidos de liberação prolongada de 50 e 100 mg; o de 25 mg está na lista, sem comercialização registrada em 2025 (CMED).
+- Não está na RENAME (RENAME).
 - 1×/dia, no mesmo horário, com ou sem comida (bula).
 - Engolir o comprimido inteiro; não partir, mastigar nem dissolver (bula).
 - A matriz vazia do comprimido pode sair nas fezes: o remédio já foi absorvido (bula).
@@ -144,4 +145,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea é o efeito mais comum (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** fda-desvenlafaxina, rename-2024, anvisa-rdc-985-2025, chembl, sansone-2014, yohn-2017, liu-2017, obata-2017, carhart-harris-2017, moron-2002, browning-2015, atmaca-2020
+**Fontes:** fda-desvenlafaxina, rename-2024, anvisa-rdc-985-2025, chembl, sansone-2014, yohn-2017, liu-2017, obata-2017, carhart-harris-2017, moron-2002, browning-2015, atmaca-2020, cmed-pmc-2026

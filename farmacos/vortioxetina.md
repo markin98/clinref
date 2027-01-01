@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão em adultos.
 alertas: **IMAO só 21 dias depois de parar a vortioxetina** (e vortioxetina só 14 dias depois de parar o IMAO): síndrome serotoninérgica (bula). **Metade da dose com inibidor forte do CYP2D6** (bupropiona, fluoxetina, paroxetina) (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 10 mg 1×/dia; 20 mg/dia se tolerar (bula)
 
+- 5 mg = 1 comprimido de 5 mg; 10 mg = 1 de 10 mg; 20 mg = 1 de 20 mg (conta).
 - **Metabolizador lento do CYP2D6: máximo 10 mg/dia** (bula EUA). A bula brasileira não fixa esse teto, só manda ajustar pela resposta (bula BR).
 - Inibidor forte do CYP2D6: metade da dose (bula EUA); a brasileira diz que se pode considerar dose menor (bula BR).
 - Com ou sem comida (bula).
@@ -36,8 +37,8 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimidos de 5, 10 e 20 mg (bula americana).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Comprimidos revestidos de 5, 10, 15 e 20 mg (CMED).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -136,4 +137,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | Bloqueia o 5-HT3 (bula), o receptor dos aferentes vagais ligados a náusea e vômito (Browning 2015), mas também aumenta a serotonina pelo SERT (bula) | Mesmo assim, a náusea é o efeito mais comum, sobretudo na 1ª semana (bula) |
 | **Vias da função sexual** | Inibe o SERT, como os ISRS (bula) | Melhor que o escitalopram na disfunção sexual de quem vinha de um ISRS (bula) |
 
-**Fontes:** anvisa-brintellix, fda-vortioxetina, rename-2024, anvisa-rdc-985-2025, katona-2014, browning-2015
+**Fontes:** anvisa-brintellix, fda-vortioxetina, rename-2024, anvisa-rdc-985-2025, katona-2014, browning-2015, cmed-pmc-2026

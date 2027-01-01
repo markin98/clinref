@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão em adultos.
 alertas: **Agranulocitose:** com febre, dor de garganta ou estomatite e leucócitos baixos, parar e acompanhar de perto (bula). **Sonolência em mais da metade** dos pacientes; somada a álcool e benzodiazepínico (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 15 mg à noite · máx. 45 mg/dia (bula)
 
+- 15 mg = 1 orodispersível de 15 mg; 30 mg = 1 comprimido de 30 mg; 45 mg = 1 de 45 mg (conta).
 - Adulto: 1×/dia, de preferência à noite, antes de deitar (bula).
 - Sem resposta: subir, com pelo menos 1–2 semanas entre ajustes (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
@@ -30,18 +31,18 @@ atualizado: 2026-12-30
 - Reduzir aos poucos, sem parar de vez (bula).
 - Ao parar: tontura, sonhos anormais, parestesia, sensação de choque elétrico, agitação, ansiedade, náusea e sudorese (bula).
 
-### Apresentações
-
-- Comprimidos de 15 e 30 mg; orodispersíveis de 15, 30 e 45 mg (bula americana).
-- O orodispersível tem fenilalanina: 2,6 mg no de 15 mg, 5,2 mg no de 30 mg e 7,8 mg no de 45 mg; atenção na fenilcetonúria (bula).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
-- O orodispersível só sai do blíster na hora, com as mãos secas; vai inteiro na língua, sem mastigar nem partir, e se desfaz na saliva (bula).
-
 ### Associações
 
 - Com ISRS ou IRSN: depressão resistente, 15–45 mg/dia (CANMAT 2ª linha).
 - Somada ao antidepressivo: insônia com depressão, 15 mg à noite.
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- Comprimidos revestidos de 30 e 45 mg; orodispersíveis de 15, 30 e 45 mg (CMED).
+- Não está na RENAME (RENAME).
+- O orodispersível tem fenilalanina: 2,6 mg no de 15 mg, 5,2 mg no de 30 mg e 7,8 mg no de 45 mg; atenção na fenilcetonúria (bula).
+- O orodispersível só sai do blíster na hora, com as mãos secas; vai inteiro na língua, sem mastigar nem partir, e se desfaz na saliva (bula).
 
 ## Ajustes
 
@@ -147,4 +148,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** (5-HT3) | Bloqueia o 5-HT3 (bula), o receptor dos aferentes vagais ligados a náusea e vômito (Browning 2015) | Náusea não está entre os efeitos comuns (bula) |
 | **Função sexual** | Bloqueia o 5-HT2 (bula) | Sem efeito sexual, ao contrário dos ISRS (Anttila 2001) |
 
-**Fontes:** fda-mirtazapina, rename-2024, anvisa-rdc-985-2025, chembl, anttila-2001, browning-2015, canmat-depressao-2023, abs-insonia-2023
+**Fontes:** fda-mirtazapina, rename-2024, anvisa-rdc-985-2025, chembl, anttila-2001, browning-2015, canmat-depressao-2023, abs-insonia-2023, cmed-pmc-2026

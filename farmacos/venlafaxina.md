@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão, TAG, ansiedade social e pânico, em adultos.
 alertas: **PA sobe conforme a dose:** medir antes e durante; controlar a hipertensão antes de começar (bula). **Síndrome de descontinuação**, às vezes grave e prolongada: reduzir aos poucos (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 75 mg 1×/dia · até 225 mg/dia (bula)
 
+- 37,5 mg = 1 cápsula de 37,5 mg; 75 mg = 1 de 75 mg; 225 mg = 150 mg + 75 mg; 375 mg = 2 de 150 mg + 1 de 75 mg (conta).
 - Adulto: para adaptar, pode começar com 37,5 mg por 4–7 dias (bula).
 - Sem resposta: subir de 75 em 75 mg, com pelo menos 4 dias entre ajustes (bula).
 - Na ficha europeia, até **375 mg/dia**, com 2 semanas entre ajustes, ou 4 dias se a gravidade justificar (CIMA).
@@ -26,6 +27,7 @@ atualizado: 2026-12-30
 
 > [!dose] 75 mg 1×/dia · até 225 mg/dia (bula)
 
+- 37,5 mg = 1 cápsula de 37,5 mg; 75 mg = 1 de 75 mg; 225 mg = 150 mg + 75 mg (conta).
 - Pode começar com 37,5 mg por 4–7 dias (bula).
 - Subir de 75 em 75 mg, com pelo menos 4 dias entre ajustes (bula).
 
@@ -33,6 +35,7 @@ atualizado: 2026-12-30
 
 > [!dose] 75 mg 1×/dia (bula)
 
+- 75 mg = 1 cápsula de 75 mg; 225 mg = 150 mg + 75 mg (conta).
 - Doses maiores não trouxeram benefício (bula).
 - Na ficha europeia, até 225 mg/dia em quem não responde a 75 mg (CIMA).
 
@@ -40,6 +43,7 @@ atualizado: 2026-12-30
 
 > [!dose] 37,5 mg/dia por 7 dias, depois 75 mg (bula)
 
+- 37,5 mg = 1 cápsula de 37,5 mg; 75 mg = 1 de 75 mg; 225 mg = 150 mg + 75 mg (conta).
 - Até ~225 mg/dia, de 75 em 75 mg, com pelo menos 7 dias entre ajustes (bula).
 
 ### Troca
@@ -55,8 +59,9 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Cápsulas de liberação prolongada de 37,5, 75 e 150 mg (bula americana); na Espanha, também 225 mg (CIMA).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Cápsulas de liberação prolongada de 37,5, 75 e 150 mg (CMED).
+- Há também comprimidos comuns de 37,5 e 75 mg; as doses desta ficha são da liberação prolongada (CMED).
+- Não está na RENAME (RENAME).
 - 1×/dia, **com comida**, de manhã ou à noite, sempre no mesmo horário (bula).
 - Engolir a cápsula inteira; não partir, mastigar nem dissolver (bula).
 - Também pode abrir a cápsula e espalhar todo o conteúdo numa colher de purê de maçã, engolido logo, sem mastigar, com um copo de água (bula).
@@ -178,4 +183,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea é o efeito mais comum (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** fda-venlafaxina, cima-venlafaxina, rename-2024, anvisa-rdc-985-2025, chembl, sansone-2014, yohn-2017, liu-2017, obata-2017, carhart-harris-2017, moron-2002, browning-2015, atmaca-2020
+**Fontes:** fda-venlafaxina, cima-venlafaxina, rename-2024, anvisa-rdc-985-2025, chembl, sansone-2014, yohn-2017, liu-2017, obata-2017, carhart-harris-2017, moron-2002, browning-2015, atmaca-2020, cmed-pmc-2026

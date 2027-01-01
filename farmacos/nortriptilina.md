@@ -8,7 +8,7 @@ receituario: controle especial (C1)
 uso: Depressão.
 alertas: **Superdose cardiotóxica e letal:** QRS largo, arritmia, hipotensão, convulsão e coma; dispensar a menor quantidade possível a quem tem risco de suicídio (bula). **Contraindicada no pós-IAM recente e com IMAO** (14 dias de intervalo nos dois sentidos) (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,7 @@ atualizado: 2026-12-31
 
 > [!dose] Adulto: 25 mg 3–4×/dia · máx. 150 mg/dia (bula)
 
+- 25 mg = 1 cápsula de 25 mg; 100 mg = 2 cápsulas de 50 mg; 150 mg = 2 cápsulas de 75 mg (conta).
 - Adulto: começar baixo e subir conforme a necessidade; pode ser dada 1×/dia (bula).
 - **Acima de 100 mg/dia, dosar o nível**: manter entre **50 e 150 ng/mL** (bula).
 - Ambulatório usa dose menor que internação (bula).
@@ -37,11 +38,14 @@ atualizado: 2026-12-31
 ### Pediatria
 
 - Adolescente: 30–50 mg/dia; não recomendada para criança (bula).
+- 30 mg = 3 cápsulas de 10 mg; 50 mg = 1 cápsula de 50 mg (conta).
 
 ### Apresentações
 
+- Cápsulas de 10, 25, 50 e 75 mg (CMED).
 - SUS: cápsulas de 10, 25, 50 e 75 mg (RENAME).
-- Também solução oral de 10 mg/5 mL (bula americana).
+- Não partir, abrir nem mastigar a cápsula (br-pamelor).
+- A solução oral de 10 mg/5 mL da bula americana não consta na CMED (bula; CMED).
 
 ## Ajustes
 
@@ -154,4 +158,4 @@ atualizado: 2026-12-31
 | **Serotonina 5-HT2A e 5-HT2C** | Bloqueio com Ki de ~15 e ~8 nM (ChEMBL) | Sem efeito clínico atribuído nas fontes lidas |
 | **Coração** | Alonga a condução (bula) | Brugada, bloqueio e QRS largo na superdose (bula) |
 
-**Fontes:** fda-nortriptilina, cima-amitriptilina, rename-2024, anvisa-rdc-985-2025, chembl, obata-2017, aboukaoud-2026, derry-2015
+**Fontes:** fda-nortriptilina, cima-amitriptilina, rename-2024, anvisa-rdc-985-2025, chembl, obata-2017, aboukaoud-2026, derry-2015, br-pamelor, cmed-pmc-2026
