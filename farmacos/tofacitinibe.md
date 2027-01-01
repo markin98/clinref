@@ -18,6 +18,13 @@ atualizado: 2026-12-31
 - Início e ajuste pelo especialista.
 - Ver [Artrite reumatoide](#tema-artrite-reumatoide).
 
+### Retocolite moderada a grave — adulto
+
+> [!dose] 10 mg 12/12 h por 8 semanas (até 16) → 5 mg 12/12 h (PCDT)
+
+- Sem benefício em 16 semanas, suspender (PCDT).
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Comprimido de 5 e 10 mg; 11 mg de liberação prolongada (CMED).
@@ -57,4 +64,4 @@ atualizado: 2026-12-31
 
 - Xeljanz, entre outros (CMED).
 
-**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, fda-tofacitinibe, cmed-pmc-2026
+**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, fda-tofacitinibe, cmed-pmc-2026, pcdt-retocolite-2024

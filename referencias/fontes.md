@@ -2446,3 +2446,59 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | br-vosevi | Gilead — Vosevi (sofosbuvir/velpatasvir/voxilaprevir): bula do profissional de saúde (Brasil), jun/2023 | 2023 | vigente | https://www.gilead.com/-/media/files/pdfs/feedbacks/brazil/vosevi_bula-profissional-de-sade_jun2023.pdf |
 | aus-alcool-acamprosato | Haber e Riordan — Guidelines for the Treatment of Alcohol Problems (governo australiano), capítulo 10: acamprosato (contraindicações, inclusive Child-Pugh C) | 2021 | vigente | https://alcoholtreatmentguidelines.com.au/frontline-pharmacotherapy-tgaapproved-medications/acamprosate |
 | choc-estado-de-mal-2026 | CHOC (Children's Hospital of Orange County) — Status Epilepticus (SE) Treatment, Emergency Department and Inpatient Care Guideline (fenobarbital 20 mg/kg, máx. 1.000 mg) | 2026 | vigente | https://choc.org/files/careguidelines/Status_Epilepticus_Care_Guideline.pdf |
+
+## Fichas de fármaco — condutas que faltavam, 2026-12-31
+
+| Chave | Fonte | Versão/Ano | Situação | Link |
+|---|---|---|---|---|
+| nice-ng217-2026 | NICE NG217 — Epilepsies in children, young people and adults (capítulos 1, 3–6, 8–10) | 2022, atualizada 2026 | vigente | https://www.nice.org.uk/guidance/ng217 |
+| pcdt-epilepsia-2018 | Ministério da Saúde — PCDT da Epilepsia (Portaria Conjunta nº 17, de 21/06/2018) | 2018 | vigente | https://www.gov.br/saude/pt-br/assuntos/pcdt/e/epilepsia |
+| mhra-anticrise-gestacao | MHRA Drug Safety Update — Antiepileptic drugs in pregnancy: updated advice following comprehensive safety review | 2021 | vigente | https://www.gov.uk/drug-safety-update/antiepileptic-drugs-in-pregnancy-updated-advice-following-comprehensive-safety-review |
+| vossler-gestacao-2019 | Vossler DG. Comparative risk of major congenital malformations with antiepileptic drugs (EURAP e NAAPR), Epilepsy Currents | 2019 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6610403/ |
+| ilae-classificacao-2025 | Beniczky S et al. Updated classification of epileptic seizures: position paper of the ILAE | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC12169392/ |
+| aan-primeira-crise-2015 | Krumholz A et al. AAN/AES — management of an unprovoked first seizure in adults (lido o resumo) | 2015 | vigente | https://doi.org/10.1212/wnl.0000000000001487 |
+| aan-retirada-2021 | AAN — antiseizure medication withdrawal in seizure-free patients, practice advisory update (lido o resumo) | 2021 | vigente | https://doi.org/10.1212/wnl.0000000000012944 |
+| bula-etoxin | Etoxin (etossuximida), Apsen — bula reproduzida no Consulta Remédios (não é o PDF da Anvisa) | consultada em 2026-12 | vigente | https://consultaremedios.com.br/etoxin/bula |
+| bula-sabril | Sabril (vigabatrina), Sanofi — bula reproduzida no bula.com.br (não é o PDF da Anvisa) | consultada em 2026-12 | vigente | https://bula.com.br/original/sabril |
+| fda-etossuximida | Zarontin (ethosuximide) — prescribing information (DailyMed) | 2023 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e008f33-70a1-4bc6-b3a0-d45214418ab6 |
+| fda-vigabatrina | Sabril (vigabatrin) — prescribing information (DailyMed) | 2021 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5d389d2-d0e1-4395-a2a2-b552808e7f98 |
+| pcdt-retocolite-2024 | Ministério da Saúde — PCDT da Retocolite Ulcerativa (Portaria Conjunta SAES/SECTICS nº 9, de 12/09/2024) | 2024 | vigente | https://www.gov.br/saude/pt-br/assuntos/pcdt/r/retocolite-ulcerativa/@@download/file |
+| pcdt-crohn-2026 | Conitec — Relatório de Recomendação nº 1.079, PCDT da Doença de Crohn (texto do relatório; portaria final não aberta) | 2025 | vigente | https://www.gov.br/conitec/pt-br/midias/relatorios/2026/relatorio-de-recomendacao-no-1079-pcdt-doenca-de-crohn/@@download/file |
+| bsg-retocolite-2025 | BSG 2025 — ulcerative colitis, resumo em Frontline Gastroenterology (parte 2) | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7619135/ |
+| bsg-crohn-2025 | BSG 2025 — Crohn's disease, resumo em Frontline Gastroenterology (parte 1) | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7619136/ |
+| nice-ng130 | NICE NG130 — Ulcerative colitis: management | 2019 | vigente | https://www.nice.org.uk/guidance/ng130/chapter/Recommendations |
+| nice-ng129 | NICE NG129 — Crohn's disease: management | 2019 | vigente | https://www.nice.org.uk/guidance/ng129/chapter/Recommendations |
+| asuc-revisao-2024 | Revisão narrativa sobre colite ulcerativa aguda grave, Journal of Clinical Medicine | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11678293/ |
+| bula-entocort | Entocort cápsulas (budesonida), AstraZeneca — bula reproduzida no Saúde Direta (texto antigo) | sem data | vigente | https://www.saudedireta.com.br/catinc/drugs/bulas/entocort.pdf |
+| cima-entocord | Entocord 3 mg (budesonida) — ficha técnica, CIMA/AEMPS | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/61728/FichaTecnica_61728.html |
+| fda-vedolizumabe | Entyvio (vedolizumab) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e94621c-1a95-4af9-98d1-52b9e6f1949c |
+| fda-ustequinumabe | Stelara (ustekinumab) — prescribing information (DailyMed) | 2026 | vigente | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c77a9664-e3bb-4023-b400-127aa53bca2b |
+| sbd-areata-2025 | Müller Ramos P et al. — II Consenso da Sociedade Brasileira de Dermatologia para o tratamento da alopecia areata, An Bras Dermatol 2025 | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11962811/ |
+| alopecia-masc-2025 | Cortez GL et al. — Male androgenetic alopecia (revisão), An Bras Dermatol 2025 | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11962920/ |
+| alopecia-fem-2023 | Müller Ramos P et al. — Female-pattern hair loss: therapeutic update, An Bras Dermatol 2023 | 2023 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC10334345/ |
+| efluvio-2020 | Asghar F et al. — Telogen effluvium: a review of the literature, Cureus 2020 | 2020 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC7320655/ |
+| lpp-afft-2022 | Fechine COC et al. — Lichen planopilaris and frontal fibrosing alopecia: review and update, An Bras Dermatol 2022 | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9133245/ |
+| br-finasterida-1mg | Bula do profissional (Brasil) — finasterida 1 mg, Biosintética (atualizada em 28/04/2023; cópia em bulas.med.br) | 2023 | vigente | https://www.bulas.med.br/bula/finasterida-comprimido-1-mg-profissional |
+| br-triancil | Bula do paciente (Brasil) — Triancil (triancinolona hexacetonida 20 mg/mL), Apsen; cópia da Drogasil | consultada em 2026-12 | vigente | https://img.drogasil.com.br/raiadrogasil_bula/TRIANCIL.pdf |
+| ema-litfulo | Litfulo (ritlecitinibe) — resumo das características do medicamento (EMA) | consultada em 2026-12 | vigente | https://www.ema.europa.eu/en/documents/product-information/litfulo-epar-product-information_en.pdf |
+| nice-catarata-2017 | NICE NG77 — Cataracts in adults: management (revisada em 2025) | 2017 | vigente | https://www.nice.org.uk/guidance/ng77/chapter/Recommendations |
+| escrs-catarata-2026 | Wanten JC et al. — ESCRS guideline for cataract surgery 2024: executive summary, J Cataract Refract Surg 2026 | 2026 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC13528843/ |
+| ses-sc-oftalmo-2023 | SES-SC — Protocolo de acesso e classificação de risco: oftalmologia adulto (11/2022, retificado 06/2023) | 2023 | vigente | https://www.saude.sc.gov.br/index.php/pt/regulacao/protocolo-de-acesso-e-classificacao-de-risco/oftalmologia-adulto-geral/download |
+| ses-es-oftalmo-2021 | SESA-ES — Protocolo de encaminhamento em oftalmologia (2021) | 2021 | vigente | https://saude.es.gov.br/Media/sesa/Publica%C3%A7%C3%B5es%20em%20PDF/ARFT%20Oftalmologia%20site.pdf |
+| sbp-reflexo-2022 | Sociedade Brasileira de Pediatria — Teste do reflexo vermelho, atualização (27/04/2022) | 2022 | vigente | https://www.sbp.com.br/fileadmin/user_upload/23360b-DC_Teste_do_reflexo_vermelho-Atualiz.pdf |
+| ms-ton-2026 | Ministério da Saúde — Guia de triagem ocular neonatal e seguimento, versão em consulta pública (proposta) | 2026 | proposta | https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/consultas-publicas/2026/revisao-e-atualizacao-do-guia-para-realizacao-da-triagem-ocular-neonatal-ton-e-seguimento-assistencial/caderno-da-consulta-publica |
+| ceh-catarata-infantil-2024 | Sitati S — Recognising and managing bilateral cataracts in children, Community Eye Health 2024 | 2024 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11146274/ |
+| catarata-ped-2025 | Wójcik-Niklewska B et al. — Intraocular lens power calculation in pediatric cataract surgery (revisão), Medicine 2025 | 2025 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC11977731/ |
+| oms-corticoide-antenatal-2022 | WHO — WHO recommendations on antenatal corticosteroids for improving preterm birth outcomes | 2022 | vigente | https://docs.bvsalud.org/biblioref/2022/10/1398125/9789240057296-eng.pdf |
+| oms-tocolise-2022 | WHO — WHO recommendation on tocolytics for improving preterm birth outcomes | 2022 | vigente | https://docs.bvsalud.org/biblioref/2022/10/1398130/9789240057227-eng.pdf |
+| oms-mgso4-neuroprotecao-2015 | WHO — Recommendations on interventions to improve preterm birth outcomes: sulfato de magnésio para neuroproteção (lida pela ficha da recomendação na BIGG-REC/BVS) | 2015 | vigente | https://bigg-rec.bvsalud.org/en/recommendations/e1d023a4bc7411cead9caab55763fafe84105ba8 |
+| nice-ng25 | NICE NG25 — Preterm labour and birth | 2015, atualizada 2022 | vigente | https://www.nice.org.uk/guidance/ng25/chapter/Recommendations |
+| ema-atosibana | EMA — Tractocile (atosibano): resumo das características do medicamento | consultada em 2026-12 | vigente | https://www.ema.europa.eu/pt/documents/product-information/tractocile-epar-product-information_pt.pdf |
+| cima-indometacina | AEMPS/CIMA — Inacid 25 mg cápsulas (indometacina): ficha técnica | consultada em 2026-12 | vigente | https://cima.aemps.es/cima/dochtml/ft/40537/FT_40537.html |
+| msd-afta-2026 | Merck/MSD Manual (profissional) — Recurrent aphthous stomatitis | 2026 | vigente | https://www.merckmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/recurrent-aphthous-stomatitis |
+| manfredini-afta-2021 | Manfredini M et al. — Recurrent aphthous stomatitis: treatment and management, Dermatol Pract Concept 2021;11:e2021099 | 2021 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8480451/ |
+| queiroz-afta-2018 | Queiroz SIML et al. — Recurrent aphthous ulceration: etiological factors, treatment and differential diagnosis, An Bras Dermatol 2018;93:341-346 | 2018 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC6001102/ |
+| zeng-ulcera-oral-2022 | Zeng X et al. — Difficult and complicated oral ulceration: an expert consensus guideline for diagnosis, Int J Oral Sci 2022;14:28 | 2022 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC9160262/ |
+| nice-ng12 | NICE NG12 — Suspected cancer: recognition and referral (câncer de boca, 1.8) | 2015, atualizada | vigente | https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer |
+| icbd-2014 | ITR-ICBD — The International Criteria for Behçet's Disease, J Eur Acad Dermatol Venereol 2014;28:338-347 (resumo) | 2014 | vigente | https://pubmed.ncbi.nlm.nih.gov/23441863/ |
+| ozguler-behcet-2021 | Ozguler Y, Ozdede A, Hatemi G — Recent insights into the management of Behçet syndrome, J Inflamm Res 2021;14:3429-3441 | 2021 | vigente | https://pmc.ncbi.nlm.nih.gov/articles/PMC8313432/ |

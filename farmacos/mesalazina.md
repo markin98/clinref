@@ -61,6 +61,13 @@ A dose muda conforme a formulação: conferir a do produto em mãos.
 - Contraindicada abaixo de 2 anos (800 mg e supositório de 500 mg) e de 18 anos (MMX) (bula).
 - Segurança em crianças não estabelecida (bula).
 
+### Retocolite — supositório de 1 g e enema (PCDT)
+
+> [!dose] Supositório 1 g/dia (proctite) · enema 1 g/dia (colite esquerda) (PCDT)
+
+- Manutenção da proctite: supositório 3×/semana (PCDT).
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Mesacol: comprimido de 800 mg, MMX 1,2 g e supositórios de 250 e 500 mg (bula).
@@ -139,4 +146,4 @@ A dose muda conforme a formulação: conferir a do produto em mãos.
 
 - Mesacol (Takeda). Outras marcas não foram conferidas em bula brasileira.
 
-**Fontes:** bula-mesacol, bula-mesacol-mmx, bula-mesacol-supositorio, fda-mesalazina, fda-mesalazina-supositorio, rename-2024
+**Fontes:** bula-mesacol, bula-mesacol-mmx, bula-mesacol-supositorio, fda-mesalazina, fda-mesalazina-supositorio, rename-2024, pcdt-retocolite-2024

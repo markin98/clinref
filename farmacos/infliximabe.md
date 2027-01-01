@@ -24,6 +24,15 @@ atualizado: 2026-12-31
 - Ver [Espondiloartrites](#tema-espondiloartrites).
 - Infusão: vigiar reação de hipersensibilidade (bula FDA).
 
+### Retocolite e doença de Crohn
+
+> [!dose] 5 mg/kg EV nas semanas 0, 2 e 6; depois a cada 8 (PCDT)
+
+- Crohn: sem resposta suficiente, até 10 mg/kg ou intervalo de 4–6 semanas (PCDT).
+- Crohn: manutenção SC de 120 mg a cada 2 semanas a partir da semana 6 é opção (≥ 18 anos) (PCDT).
+- Pediatria: a partir de 6 anos (PCDT).
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Pó para infusão de 100 mg; injetável SC de 120 mg (CMED).
@@ -61,4 +70,4 @@ atualizado: 2026-12-31
 
 - Remicade, Remsima, entre outros (CMED).
 
-**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-espondilite-2018, fda-infliximabe, cmed-pmc-2026
+**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-espondilite-2018, fda-infliximabe, cmed-pmc-2026, pcdt-retocolite-2024, pcdt-crohn-2026

@@ -79,3 +79,5 @@ Use na primeira consulta e no seguimento da gestante de risco habitual.
 [→ Sangramento na gestação](#tema-sangramento-gestacao)
 
 [→ Medicamentos na gestação e amamentação](#tema-medicamentos-gestacao)
+
+[→ Trabalho de parto prematuro](#tema-trabalho-parto-prematuro)

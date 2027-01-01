@@ -66,4 +66,4 @@ Use diante de cefaleia nova ou perda visual depois dos 50 anos, ou de doença si
 
 ## Em outras condutas
 
-[Cefaleia](#tema-cefaleia) | [Lúpus](#tema-lupus) | [Urgências oculares](#tema-urgencias-oculares)
+[Cefaleia](#tema-cefaleia) | [Lúpus](#tema-lupus) | [Urgências oculares](#tema-urgencias-oculares) | [Aftas e úlceras orais](#tema-aftas-ulceras-orais)

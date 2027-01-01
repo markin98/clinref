@@ -44,6 +44,13 @@ atualizado: 2026-12-30
 
 - Leucemia linfoblástica, linfoma e micose fungoide têm esquemas próprios, por protocolo (bula); não usar esta ficha para eles.
 
+### Doença de Crohn — adulto
+
+> [!dose] Indução 25 mg IM 1×/semana · manutenção 12,5–25 mg IM 1×/semana (PCDT)
+
+- Com ácido fólico. Não há evidência na retocolite (PCDT).
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Comprimido de 2,5 mg; injetável de 25 e 100 mg/mL (CMED).
@@ -129,4 +136,4 @@ atualizado: 2026-12-30
 
 - MTX, Tecnomet, Hytas, Fauldmetro, entre outros (CMED).
 
-**Fontes:** fda-metotrexato, pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-lupus-2022, cmed-pmc-2026, rename-2024, ismp-alta-vigilancia
+**Fontes:** fda-metotrexato, pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-lupus-2022, cmed-pmc-2026, rename-2024, ismp-alta-vigilancia, pcdt-crohn-2026, pcdt-retocolite-2024

@@ -18,6 +18,12 @@ atualizado: 2026-12-31
 - Esperar ao menos 4 h antes de lavar (br-minoxidil).
 - Resultado exige no mínimo 2 meses; ao parar, o quadro volta em 3–4 meses (br-minoxidil).
 - Não serve para queda súbita ou em placas, calvície total nem queda por remédio, deficiência ou quimioterapia (br-minoxidil).
+- Conduta: [Queda de cabelo](#tema-alopecia).
+
+### Fora de bula: mulher e alopecia areata
+
+- Padrão feminino: 5% 1×/dia é o preferido em revisão brasileira, **apesar de a bula contraindicar** (alopecia-fem-2023).
+- Areata: adjuvante, 1–2×/dia, em adulto (sbd-areata-2025).
 
 ### Apresentações
 
@@ -33,4 +39,4 @@ atualizado: 2026-12-31
 
 - Vermelhidão e irritação do couro cabeludo (br-minoxidil).
 
-**Fontes:** br-minoxidil
+**Fontes:** br-minoxidil, alopecia-fem-2023, sbd-areata-2025

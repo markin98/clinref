@@ -29,6 +29,13 @@ atualizado: 2026-12-31
 
 - Ver [Lúpus](#tema-lupus).
 
+### Colite aguda grave refratária ao corticoide
+
+> [!dose] 2 mg/kg/dia EV contínua até 7 dias → 5 mg/kg/dia VO em 2 doses por 12 semanas (PCDT)
+
+- Ponte para azatioprina; nível, creatinina e PA (PCDT).
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Cápsulas de 25, 50 e 100 mg; solução oral 100 mg/mL (CMED).
@@ -64,4 +71,4 @@ atualizado: 2026-12-31
 
 - Sandimmun, Sigmasporin, entre outros (CMED).
 
-**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-lupus-2022, fda-ciclosporina, cmed-pmc-2026
+**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-lupus-2022, fda-ciclosporina, cmed-pmc-2026, pcdt-retocolite-2024

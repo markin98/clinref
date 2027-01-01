@@ -151,4 +151,4 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 
 ## Em outras condutas
 
-[Diarreia](#tema-diarreia) | [Pele e partes moles](#tema-pele-partes-moles) | [IST](#tema-ist) | [HIV](#tema-hiv)
+[Diarreia](#tema-diarreia) | [Pele e partes moles](#tema-pele-partes-moles) | [IST](#tema-ist) | [HIV](#tema-hiv) | [Queda de cabelo](#tema-alopecia)

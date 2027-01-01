@@ -18,6 +18,13 @@ atualizado: 2026-12-31
 - Manutenção alternativa: 400 mg a cada 4 semanas (PCDT).
 - Início e ajuste pelo especialista.
 
+### Doença de Crohn
+
+> [!dose] 400 mg SC nas semanas 0, 2 e 4; depois a cada 4 semanas (PCDT)
+
+- 1ª escolha de biológico na gestação (PCDT).
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Injetável de 200 mg/mL (CMED).
@@ -55,4 +62,4 @@ atualizado: 2026-12-31
 
 - Cimzia, entre outros (CMED).
 
-**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-espondilite-2018, fda-certolizumabe, cmed-pmc-2026
+**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-espondilite-2018, fda-certolizumabe, cmed-pmc-2026, pcdt-crohn-2026

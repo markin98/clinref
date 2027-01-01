@@ -68,6 +68,13 @@ atualizado: 2026-12-31
 - Insuficiência adrenal (manutenção): 0,186–0,28 mg/kg/dia, ou 10–12 mg/m²/dia, divididos (bula BR).
 - Outros usos: 0,666–4 mg/kg IM a cada 12–24 h (bula BR); a bula americana usa 0,56–8 mg/kg/dia em 3–4 doses (bula EUA).
 
+### Colite aguda grave e Crohn grave
+
+> [!dose] Retocolite 100 mg EV 6/6 h · Crohn 100 mg EV 8/8 h (PCDT)
+
+- Até 7–10 dias; decidir resgate no 3º dia.
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações e preparo
 
 - Frasco-ampola de pó de 100 mg e de 500 mg (RENAME).
@@ -143,4 +150,4 @@ atualizado: 2026-12-31
 
 - EV: efeito em até 1 h; excreção quase completa em 12 h (bula EUA).
 
-**Fontes:** fda-hidrocortisona, es-insuficiencia-adrenal, ese-es-gc-2024, rename-2024, liu-corticoides-2013, blau-hidrocortisona, fresenius-gliocort, pcdt-dermatite-atopica-2025
+**Fontes:** fda-hidrocortisona, es-insuficiencia-adrenal, ese-es-gc-2024, rename-2024, liu-corticoides-2013, blau-hidrocortisona, fresenius-gliocort, pcdt-dermatite-atopica-2025, pcdt-retocolite-2024, pcdt-crohn-2026

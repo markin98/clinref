@@ -22,6 +22,13 @@ atualizado: 2026-12-31
 
 - Adjuvante ao corticoide, pelo especialista (EULAR). Ver [vasculites](#tema-vasculites).
 
+### Retocolite e doença de Crohn — adulto
+
+> [!dose] 45 mg/dia (8 sem na retocolite, 12 sem no Crohn) → 15–30 mg/dia (bula FDA)
+
+- Menor dose que mantenha a resposta (bula FDA). Fora do PCDT.
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Comprimido de liberação prolongada de 15, 30 e 45 mg (CMED).

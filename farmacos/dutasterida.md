@@ -24,6 +24,7 @@ atualizado: 2026-12-31
 > [!dose] 0,5 mg 1×/dia (bula)
 
 - Homem adulto; estudada dos 18 aos 50 anos; avaliar com pelo menos 6 meses (bula-avodart).
+- Conduta: [Queda de cabelo](#tema-alopecia).
 
 ### Apresentações e preparo
 

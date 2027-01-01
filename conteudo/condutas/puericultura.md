@@ -70,3 +70,4 @@ Não dosar 25(OH)D em quem não tem risco.
 
 - [→ Febre na criança](#tema-febre-crianca)
 - [→ Vitaminas e suplementação](#tema-vitaminas-suplementacao)
+- [→ Catarata e teste do olhinho](#tema-catarata)

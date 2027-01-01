@@ -75,3 +75,5 @@ Glaucoma é neuropatia óptica com perda de campo visual, em geral ligada à pre
 [→ Olho vermelho](#tema-olho-vermelho)
 
 [→ Urgências oculares](#tema-urgencias-oculares)
+
+[→ Catarata](#tema-catarata)

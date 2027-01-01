@@ -107,4 +107,4 @@ Depois do reimplante, encaminhar **imediatamente** ao dentista: contenção flex
 
 ## Em outras condutas
 
-[Faringoamigdalite](#tema-faringoamigdalite) | [Intubação](#tema-intubacao-sequencia-rapida) | [Ferimentos e sutura](#tema-ferimentos-sutura) | [TCE leve](#tema-tce-leve)
+[Faringoamigdalite](#tema-faringoamigdalite) | [Intubação](#tema-intubacao-sequencia-rapida) | [Ferimentos e sutura](#tema-ferimentos-sutura) | [TCE leve](#tema-tce-leve) | [Aftas e úlceras orais](#tema-aftas-ulceras-orais)

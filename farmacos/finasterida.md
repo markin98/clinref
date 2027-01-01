@@ -3,7 +3,7 @@ farmaco: Finasterida
 classe_app: UR
 subclasse: Inibidor da 5-alfa-redutase
 marcas: Proscar
-uso: Hiperplasia prostática benigna sintomática com próstata aumentada.
+uso: Hiperplasia prostática benigna com próstata aumentada (5 mg) e alopecia androgenética masculina (1 mg).
 alertas: **Teratogênica:** gestante não usa nem manuseia comprimido partido (bula). **Reduz o PSA pela metade** e pode esconder câncer (bula).
 status: rascunho
 atualizado: 2026-12-30
@@ -18,6 +18,15 @@ atualizado: 2026-12-30
 - Sozinha ou com [doxazosina](#farmaco-doxazosina), para reduzir a progressão (bula).
 - Reduz retenção urinária aguda e necessidade de cirurgia (bula).
 - Antes, pensar em outras causas e excluir câncer; acompanhar quem tem muito resíduo ou fluxo muito baixo (bula).
+
+### Alopecia androgenética — homem adulto
+
+> [!dose] 1 mg 1×/dia, com ou sem alimento (bula)
+
+- Efeito em 3 meses ou mais; ao parar, perde-se em até 12 meses (br-finasterida-1mg).
+- Comprimido revestido de 1 mg; não indicada para mulher nem criança (br-finasterida-1mg).
+- PSA cai; no mais velho com HPB, cerca de 50% (br-finasterida-1mg). Disfunção sexual pode persistir após parar; depressão (br-finasterida-1mg).
+- Conduta: [Queda de cabelo](#tema-alopecia).
 
 ### Interpretação do PSA
 
@@ -87,4 +96,4 @@ atualizado: 2026-12-30
 
 - Pico em 1–2 h; metabolismo hepático (bula).
 
-**Fontes:** fda-finasterida
+**Fontes:** fda-finasterida, br-finasterida-1mg

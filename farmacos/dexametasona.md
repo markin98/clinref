@@ -58,6 +58,12 @@ Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de ba
 
 - Depois da quimioterapia, se preciso: 4–8 mg 2–3×/dia por 1–3 dias (até 6 dias se muito emetogênica) (bula ES/EUA).
 
+### Maturação pulmonar fetal
+
+> [!dose] 6 mg IM 12/12 h, 4 doses (24 mg no total) (OMS 2022)
+
+- Conduta: [Trabalho de parto prematuro](#tema-trabalho-parto-prematuro) (oms-corticoide-antenatal-2022).
+
 ### Outras condutas
 
 - [Cefaleia](#tema-cefaleia) · [Faringoamigdalite](#tema-faringoamigdalite) · [Sintomas em paliativos](#tema-sintomas-paliativos).
@@ -174,4 +180,4 @@ Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de ba
 
 - Meia-vida no soro de cerca de 4 h; efeito biológico de cerca de 36 h (bula ES/EUA).
 
-**Fontes:** aemps-dexametasona, fda-dexametasona, nice-meningite, rename-2024, liu-corticoides-2013, ese-es-gc-2024, hypofarma-dexametasona, bula-maxidex, pcdt-dermatite-atopica-2025, sbp-crupe-2017, msd-crupe
+**Fontes:** aemps-dexametasona, fda-dexametasona, nice-meningite, rename-2024, liu-corticoides-2013, ese-es-gc-2024, hypofarma-dexametasona, bula-maxidex, pcdt-dermatite-atopica-2025, sbp-crupe-2017, msd-crupe, oms-corticoide-antenatal-2022

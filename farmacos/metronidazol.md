@@ -52,6 +52,13 @@ atualizado: 2026-12-30
 
 - Intervalo pela idade pós-menstrual: 23 a < 34 semanas, 12/12 h; 34 a 40, 8/8 h; > 40 a 48, 6/6 h (bula EUA).
 
+### Fístula perianal na doença de Crohn
+
+> [!dose] 20 mg/kg/dia VO de 8/8 h (PCDT)
+
+- Simples, sem supuração; com ou sem ciprofloxacino.
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações e preparo
 
 - Bolsa de 500 mg/100 mL, pronta, sem adição (bula BR).
@@ -122,4 +129,4 @@ atualizado: 2026-12-30
 - VO e EV se comportam de modo parecido; pico oral em 1–2 h; ligação proteica < 20% (bula EUA).
 - Chega ao liquor, saliva e leite em concentração próxima da do plasma (bula EUA).
 
-**Fontes:** br-metronidazol-abl, fda-metronidazol-ev, fda-metronidazol-vo, wses-ia-2017, nebraska-profilaxia-2026
+**Fontes:** br-metronidazol-abl, fda-metronidazol-ev, fda-metronidazol-vo, wses-ia-2017, nebraska-profilaxia-2026, pcdt-crohn-2026
