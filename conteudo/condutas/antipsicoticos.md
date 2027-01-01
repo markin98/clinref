@@ -4,14 +4,14 @@ area: psiq
 grupo: Psicofármacos
 ordem: 2
 tags: metabólico · EPS · prolactina · QT · troca · desmame · depot · clozapina
-fontes: nice-cg178, huhn-2019, pillinger-2020, keks-2019, horowitz-2021, fda-clozaril, fda-haloperidol-inj, fda-zyprexa, fda-risperdal, fda-abilify, fda-seroquel, fda-lurasidona, anvisa-neozine, fda-clorpromazina, fda-trifluoperazina, anvisa-clopixol-cp, fda-geodon, fda-saphris, fda-vraylar, br-neuleptil
+fontes: nice-cg178, huhn-2019, pillinger-2020, keks-2019, horowitz-2021, fda-clozaril, fda-haloperidol-inj, fda-zyprexa, fda-risperdal, fda-abilify, fda-seroquel, fda-lurasidona, anvisa-neozine, fda-clorpromazina, fda-trifluoperazina, anvisa-clopixol-cp, fda-geodon, fda-saphris, fda-vraylar, br-neuleptil, smpc-amisulprida, anvisa-rexulti, smpc-sulpirida, bula-equilid, fda-caplyta, fda-cobenfy, bula-austedo, fda-valbenazina, patel-2025
 status: revisado
 atualizado: 2026-12-30
 ---
 
 Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e interações estão na ficha de cada fármaco.**
 
-> [!nota] **Escolher principalmente pelo efeito adverso.** Os antipsicóticos diferem mais em efeitos adversos que em eficácia. A [clozapina](#farmaco-clozapina) é a exceção clara; amissulprida, [olanzapina](#farmaco-olanzapina) e [risperidona](#farmaco-risperidona) também superaram vários outros em sintomas totais.
+> [!nota] **Escolher principalmente pelo efeito adverso.** Os antipsicóticos diferem mais em efeitos adversos que em eficácia. A [clozapina](#farmaco-clozapina) é a exceção clara; [amissulprida](#farmaco-amissulprida), [olanzapina](#farmaco-olanzapina) e [risperidona](#farmaco-risperidona) também superaram vários outros em sintomas totais.
 
 ## Escolha pelo contexto
 
@@ -22,6 +22,7 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 | Peso, diabetes, dislipidemia | Preferir [aripiprazol](#farmaco-aripiprazol), [lurasidona](#farmaco-lurasidona), [ziprasidona](#farmaco-ziprasidona) ou [cariprazina](#farmaco-cariprazina); **[olanzapina](#farmaco-olanzapina) e [clozapina](#farmaco-clozapina) são as piores** |
 | Sintomas extrapiramidais | [Clozapina](#farmaco-clozapina), [quetiapina](#farmaco-quetiapina), [olanzapina](#farmaco-olanzapina) em dose baixa ou [aripiprazol](#farmaco-aripiprazol) |
 | Hiperprolactinemia | [Aripiprazol](#farmaco-aripiprazol), [asenapina](#farmaco-asenapina) ou [quetiapina](#farmaco-quetiapina) |
+| Discinesia tardia | Rever o antipsicótico; inibidor do VMAT2: [deutetrabenazina](#farmaco-deutetrabenazina) (no Brasil) ou [valbenazina](#farmaco-valbenazina) (exterior) |
 | Risco de QT longo | [Lurasidona](#farmaco-lurasidona) ou [aripiprazol](#farmaco-aripiprazol); evitar [ziprasidona](#farmaco-ziprasidona) |
 | Depressão bipolar | [Quetiapina](#farmaco-quetiapina), [lurasidona](#farmaco-lurasidona) ou [cariprazina](#farmaco-cariprazina) |
 | Má adesão ou preferência do paciente | Injetável de ação prolongada |
@@ -50,6 +51,8 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 | [Lurasidona](#farmaco-lurasidona) | Metabólico baixo; depressão bipolar | Acatisia; **tomar com ≥ 350 kcal** |
 | [Clozapina](#farmaco-clozapina) | **Refratariedade** e comportamento suicida recorrente | Neutropenia, miocardite, convulsão, **hipomotilidade intestinal que pode matar**, metabólico |
 | [Ziprasidona](#farmaco-ziprasidona) | Baixo impacto metabólico | **QT, IAM recente ou IC descompensada: evitar**; tomar com alimento |
+| [Amissulprida](#farmaco-amissulprida) | Boa eficácia; em dose baixa, sintomas negativos predominantes | Prolactina alta, QT dependente da dose, ajuste renal |
+| [Sulpirida](#farmaco-sulpirida) | Benzamida; dose alta para sintomas positivos, mais baixa para negativos e depressivos | Prolactina alta, QT, ajuste renal |
 | [Asenapina](#farmaco-asenapina) (sublingual) | A via sublingual pode ajudar | Não engolir; 10 min sem comer nem beber; hipoestesia oral |
 
 ## 3ª geração (agonista parcial)
@@ -58,6 +61,14 @@ Use para escolher, trocar ou retirar um antipsicótico. **Doses, ajustes e inter
 |---|---|---|
 | [Aripiprazol](#farmaco-aripiprazol) | Pouco peso e prolactina; há depot | Acatisia |
 | [Cariprazina](#farmaco-cariprazina) | Depressão bipolar; baixo impacto metabólico | Acatisia; metabólito de meia-vida longa |
+| [Brexpiprazol](#farmaco-brexpiprazol) | Esquizofrenia; adjuvante na depressão | Ganho de peso e acatisia; ajuste por CYP2D6 e CYP3A4 |
+
+## Outros mecanismos
+
+| Fármaco | Pesa a favor | Preço a pagar |
+|---|---|---|
+| [Lumateperona](#farmaco-lumateperona) (sem registro no Brasil encontrado) | Depressão bipolar; pouco extrapiramidal | Sonolência, boca seca; ajuste por CYP3A4 |
+| [Xanomelina + tróspio](#farmaco-xanomelina-trospio) (sem registro no Brasil encontrado) | Não bloqueia D2 | Náusea, constipação, taquicardia; **retenção urinária e fígado** |
 
 > [!aviso] **Clozapina:** perguntar sobre evacuação em toda consulta, tratar constipação sem demora, considerar laxativo profilático no alto risco e evitar anticolinérgicos. Hemograma: regras na [ficha](#farmaco-clozapina).
 

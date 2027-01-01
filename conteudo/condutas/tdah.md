@@ -4,7 +4,7 @@ area: psiq
 grupo: Transtornos
 ordem: 19
 tags: TDAH déficit de atenção hiperatividade metilfenidato lisdexanfetamina atomoxetina
-fontes: pcdt-tdah-2022
+fontes: pcdt-tdah-2022, nice-ng87, fda-guanfacina, cmed-pmc-2026
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -32,6 +32,7 @@ Use diante de desatenção, hiperatividade ou impulsividade persistentes que atr
 | [Metilfenidato](#farmaco-metilfenidato) | Ficha | A partir de 6 anos e adulto | Evitar em doença cardíaca grave |
 | [Lisdexanfetamina](#farmaco-lisdexanfetamina) | Ficha | A partir de 6 anos e adulto | Evitar em doença cardíaca grave |
 | [Atomoxetina](#farmaco-atomoxetina) | Ficha | A partir de 6 anos e adulto | Vigiar ideação suicida em jovens |
+| [Guanfacina](#farmaco-guanfacina) | Ficha | 6–17 anos, se [metilfenidato](#farmaco-metilfenidato) e [lisdexanfetamina](#farmaco-lisdexanfetamina) não forem tolerados ou falharem (NICE); sem registro de preço na CMED | Hipotensão e bradicardia; retirar aos poucos. Adulto: só com serviço especializado |
 
 ### 3. Seguimento
 

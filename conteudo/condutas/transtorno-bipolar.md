@@ -4,7 +4,7 @@ area: psiq
 grupo: Transtornos
 ordem: 18
 tags: TAB mania hipomania depressão bipolar manutenção lítio misto CERSAM
-fontes: pcdt-tab1-2016, canmat-bipolar-2018, portaria-3088-2011
+fontes: pcdt-tab1-2016, canmat-bipolar-2018, portaria-3088-2011, fda-caplyta
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -45,6 +45,7 @@ Use diante de mania, hipomania ou depressão em quem já teve um episódio desse
 
 - PCDT, em ordem: [lítio](#farmaco-litio), [quetiapina](#farmaco-quetiapina), [lamotrigina](#farmaco-lamotrigina); depois [fluoxetina](#farmaco-fluoxetina) sempre associada a [olanzapina](#farmaco-olanzapina), lítio ou [valproato](#farmaco-valproato-divalproato).
 - CANMAT inclui também [lurasidona](#farmaco-lurasidona) entre as de 1ª linha.
+- [Lumateperona](#farmaco-lumateperona): aprovada nos EUA para depressão bipolar I e II, sozinha ou com lítio ou valproato; sem registro no Brasil encontrado.
 - Preferir monoterapia; titular a lamotrigina devagar ([tabela](#tema-estabilizadores-humor)).
 
 ### 4. Manutenção

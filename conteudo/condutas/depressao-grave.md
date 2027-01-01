@@ -4,7 +4,7 @@ area: psiq
 grupo: Transtornos
 ordem: 19
 tags: depressão resistente refratária psicótica ECT eletroconvulsoterapia suicídio CERSAM
-fontes: canmat-depressao-2023, portaria-3088-2011
+fontes: canmat-depressao-2023, portaria-3088-2011, fda-caplyta
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -27,6 +27,8 @@ Use diante de depressão com psicose, risco de vida ou pouca resposta ao tratame
 - Conferir adesão, dose, tempo de uso e efeitos adversos.
 - Rever diagnóstico: [bipolaridade](#tema-transtorno-bipolar), álcool e drogas, causa clínica, remédios.
 - Trocas e associações: [antidepressivos](#tema-antidepressivos); somar psicoterapia e exercício.
+- Potencializar: o CANMAT põe como adjuvantes de 1ª linha [aripiprazol](#farmaco-aripiprazol) ou [brexpiprazol](#farmaco-brexpiprazol).
+- [Lumateperona](#farmaco-lumateperona) tem indicação como adjuvante nos EUA (fora do CANMAT 2023; sem registro no Brasil encontrado).
 - Na depressão persistente, mirar função e qualidade de vida além da remissão.
 
 ### 3. Psicose, risco de vida e ECT

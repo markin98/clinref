@@ -4,7 +4,7 @@ area: psiq
 grupo: Transtornos
 ordem: 17
 tags: primeiro episódio psicótico delírio alucinação esquizoafetivo resistente refratária clozapina CERSAM CAPS RAPS surto
-fontes: pcdt-esquizofrenia-2013, portaria-3088-2011
+fontes: pcdt-esquizofrenia-2013, portaria-3088-2011, smpc-amisulprida, anvisa-rexulti, bula-equilid, fda-caplyta, fda-cobenfy
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -45,6 +45,10 @@ Use diante de delírio, alucinação, fala desorganizada ou mudança marcante de
 
 - PCDT: exceto a [clozapina](#farmaco-clozapina), não há ordem de preferência. Escolher por efeitos adversos e comorbidades: [antipsicóticos](#tema-antipsicoticos).
 - Opções do PCDT (dose na ficha): [risperidona](#farmaco-risperidona), [olanzapina](#farmaco-olanzapina), [quetiapina](#farmaco-quetiapina), [ziprasidona](#farmaco-ziprasidona), [haloperidol](#farmaco-haloperidol), [clorpromazina](#farmaco-clorpromazina).
+- Fora da lista do PCDT: [amissulprida](#farmaco-amissulprida), com indicação de bula em dose baixa quando predominam sintomas negativos; [sulpirida](#farmaco-sulpirida), com indicação de bula para esquizofrenia.
+- Também fora do PCDT: [brexpiprazol](#farmaco-brexpiprazol), com indicação de bula a partir dos 13 anos.
+- [Lumateperona](#farmaco-lumateperona): aprovada nos EUA; sem registro no Brasil encontrado.
+- [Xanomelina + tróspio](#farmaco-xanomelina-trospio): muscarínico, aprovado nos EUA; sem registro no Brasil encontrado.
 - **Falha:** 6 semanas em dose adequada sem melhora de 30% na BPRS → conferir adesão e substância e tentar outro.
 - Má adesão: decanoato de [haloperidol](#farmaco-haloperidol) é o depot do PCDT.
 - Sintomas extrapiramidais: ajustar a dose; [biperideno](#farmaco-biperideno) ou [propranolol](#farmaco-propranolol); persistindo, trocar.
