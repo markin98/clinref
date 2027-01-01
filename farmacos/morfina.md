@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Dor intensa que exige opioide quando as alternativas não bastam; dor oncológica e cuidados paliativos.
 alertas: **Depressão respiratória** — naloxona e material de reanimação à mão ao começar (bula BR). **Erro de dose:** há ampolas de 0,1, 0,2, 1 e 10 mg/mL; não confundir mg com mL (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -25,17 +25,28 @@ atualizado: 2026-12-30
 - Titular pela resposta e reavaliar sempre dor, efeitos adversos e sinais de abuso (bula BR).
 - Titulação, resgate, infusão e equivalência entre vias: [Opioides na dor paliativa](#tema-opioides-dor-paliativa).
 
+### Preparo EV: bolus lento
+
+- Diluir: de preferência diluída (bula BR). Ampola de 10 mg (1 mL) + 9 mL de SF 0,9% = 1 mg/mL (calculado).
+- Correr: **lento**; a bula não diz em quantos minutos.
+- Cuidado: rápido dá rigidez torácica (bula EUA); naloxona e material de reanimação à mão (bula BR).
+
+### Preparo EV: infusão contínua
+
+- Diluir em SF 0,9% ou SG 5%: a ampola de 10 mg/mL, a 0,1–2 mg/mL; a de 1 mg/mL, a 0,1–0,5 mg/mL (bula BR). A 0,2 mg/mL: 20 mg (2 mL) + 98 mL (calculado).
+- Correr: dose e mL/h em [Sedoanalgesia pós-intubação](#tema-sedoanalgesia-pos-iot) (intubado) e [Opioides na dor paliativa](#tema-opioides-dor-paliativa).
+- Cuidado: vale 24 h entre 15 e 30 °C; proteger a ampola da luz (bula BR).
+
 ### Desmame
 
 > [!dose] Reduzir 25–50% a cada 2–4 dias (bula EUA)
 
 - Em quem pode ter dependência física, vigiar abstinência; se surgir, voltar à dose anterior e reduzir mais devagar; nunca suspender de vez (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Injetável: 1 mg/mL (ampola de 2 mL) e 10 mg/mL (ampola de 1 mL)**, EV, IM, peridural e intratecal; 0,1 e 0,2 mg/mL (1 mL) para EV, peridural e intratecal (bula BR).
 - Oral: solução gotas 10 mg/mL, comprimidos de 10 e 30 mg, cápsulas de liberação prolongada de 30, 60 e 100 mg (bula BR; cristalia-portfolio). No SUS: ampola de 10 mg/mL, solução oral e comprimidos (RENAME).
-- Diluir em SF 0,9% ou SG 5%: a de 1 mg/mL, a 0,1–0,5 mg/mL; a de 10 mg/mL, a 0,1–2 mg/mL; vale 24 h (bula BR).
 - Solução incolor a levemente amarelada; não congelar (bula BR). Não usar se escura ou com precipitado (bula EUA).
 
 ## Ajustes

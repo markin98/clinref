@@ -37,6 +37,13 @@ atualizado: 2027-01-01
 
 - **Injetável: não passar de 100 mg/dia** (bula BR). A bula americana só fixa esse teto no trabalho de parto (bula EUA).
 
+### Preparo EV: fora da bula brasileira
+
+- **A bula brasileira não recomenda a via EV** (bula BR). O que segue é da bula americana.
+- Diluir: 12,5–50 mg em 50 mL de SF 0,9%, no máximo 1 mg/mL (bula EUA).
+- Correr: 20–40 min, no máximo 2,5 mL/min (bula EUA).
+- Cuidado: veia calibrosa, de preferência central; **nunca na mão ou no punho**. Dor no local: parar na hora (bula EUA).
+
 ### Pediatria
 
 - **< 2 anos: contraindicada** (bula BR). A injetável brasileira é registrada para uso adulto (bula BR).
@@ -48,8 +55,6 @@ atualizado: 2027-01-01
 - Ampola de 2 mL = 50 mg (25 mg/mL) · comprimido de 25 mg (RENAME).
 - **Via preferida: IM profunda** (bula EUA).
 - **Brasil: somente IM; a via EV não é recomendada** e a SC e a intra-arterial não devem ser usadas (bula BR).
-- A bula americana admite EV diluída em SF 0,9%: 12,5–50 mg em 50 mL (≤ 1 mg/mL), em 20–40 min, no máximo 2,5 mL/min (bula EUA).
-- Se EV mesmo assim: veia calibrosa, de preferência central; **nunca na mão ou no punho**. Dor no local: parar na hora (bula EUA).
 
 ## Ajustes
 

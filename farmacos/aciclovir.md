@@ -7,7 +7,7 @@ marcas: Zovirax, Hervirax; genéricos
 uso: Infecções por herpes simples e varicela-zóster; via e dose dependem do foco e da gravidade.
 alertas: **EV sempre em pelo menos 1 hora, com hidratação**: bolus e dose alta causam lesão renal, às vezes fatal (bula EUA).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -67,13 +67,17 @@ atualizado: 2026-12-31
 - Imunossuprimido ou gestante: avisar o médico (br-hervirax-creme).
 - Creme 50 mg/g, 10 g (br-hervirax-creme).
 
-### Apresentações e preparo
+### Preparo EV: infusão em 1 hora
+
+- Diluir: reconstituir o frasco de 250 mg em 10 mL de ABD ou SF 0,9% (25 mg/mL). Adulto: 250–500 mg em bolsa de 100 mL; 500–1.000 mg pedem uma segunda bolsa. Criança: 4 mL (100 mg) em 20 mL (bula BR).
+- Diluente: SF 0,9% ou 0,45%, glicofisiológico ou Ringer lactato (bula BR).
+- Concentração: **no máximo 5 mg/mL** (bula BR); a americana aceita até cerca de 7 mg/mL (bula EUA).
+- Correr: **em 1 hora**, de preferência em bomba (bula BR).
+- Cuidado: **só infusão EV**, sem IM nem SC (bula EUA). Estável 12 h entre 15 e 25 °C, **não refrigerar**; descartar se turvar ou cristalizar (bula BR). Hidratar (bula BR).
+
+### Apresentações
 
 - EV: pó liofilizado, frasco de 250 mg (bula BR). Há também solução de 50 mg/mL, frasco de 20 mL (bula EUA). Oral: cápsula de 200 mg, comprimido de 800 mg e suspensão (bula EUA).
-- Reconstituir cada frasco em 10 mL de água ou SF (25 mg/mL) e diluir a no máximo 5 mg/mL; adulto: bolsa de 100 mL para 250–500 mg (bula BR).
-- **Infundir em 1 hora** (bula BR). A americana aceita diluição até cerca de 7 mg/mL (bula EUA).
-- Estável por 12 h entre 15 e 25 °C; **não refrigerar** (bula BR).
-- **Só infusão EV**: não fazer IM nem SC (bula EUA).
 - Dose máxima EV: 20 mg/kg a cada 8 h (bula EUA).
 
 ## Ajustes

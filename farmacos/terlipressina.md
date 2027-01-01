@@ -6,7 +6,7 @@ marcas:
 uso: Sangramento de varizes e síndrome hepatorrenal.
 alertas: **Insuficiência respiratória fatal** (hepatorrenal): não iniciar com SpO₂ < 90%; risco maior com sobrecarga de volume e ACLF grau 3. **Isquemia** coronária, mesentérica ou periférica (bula espanhola).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -32,9 +32,17 @@ Doses em **acetato** de terlipressina (1 mg de acetato = 0,85 mg de terlipressin
 - Com albumina: 1 g/kg no 1º dia, depois 20–40 g/dia (bula espanhola); reduzir se houver sobrecarga.
 - Abordagem: [ascite, PBE e hepatorrenal](#tema-ascite-pbe-shr).
 
+### Preparo EV: bolus
+
+- Diluir: o pó de 1 mg com os 5 mL do diluente próprio = 0,2 mg/mL; pode completar até 10 mL com SF 0,9% (bula BR). A solução pronta não precisa de preparo.
+- Correr: injeção lenta (bula BR); em 2 min (bula americana).
+- Cuidado: **só EV**, porque extravasar causa necrose (bula espanhola); controlar PA e FC (bula BR).
+- **Divergência:** a bula brasileira manda **não usar bomba de infusão**; a espanhola admite a infusão contínua de 2 mg/24 h na hepatorrenal.
+- **Divergência:** na hepatorrenal, a bula brasileira usa 0,5–2 mg a cada 4 h; esta ficha e a [conduta](#tema-ascite-pbe-shr), 1 mg a cada 6 h (bula espanhola).
+
 ### Apresentações
 
-- Sem bula brasileira aberta: conferir a apresentação disponível. Ampola ou frasco de 1 mg de acetato; só EV, porque extravasar causa necrose (bula espanhola).
+- Glypressin: frasco-ampola com 1 mg de acetato em pó e diluente de 5 mL; ou pronto para uso, 0,12 mg/mL em ampola de 8,5 mL (bula BR).
 
 ## Ajustes
 
@@ -102,4 +110,4 @@ Doses em **acetato** de terlipressina (1 mg de acetato = 0,85 mg de terlipressin
 
 - Meia-vida de 0,9 h; a do metabólito ativo, 3 h (bula americana).
 
-**Fontes:** cima-terlipressina, cima-terlipressina-altan, fda-terlipressina, baveno-vii, hepcomm-varizes-2025
+**Fontes:** cima-terlipressina, cima-terlipressina-altan, fda-terlipressina, baveno-vii, hepcomm-varizes-2025, bula-glypressin

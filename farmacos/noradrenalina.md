@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Vasopressor de 1ª linha no choque (séptico, cardiogênico, obstrutivo) para manter a PAM.
 alertas: **Prescrever e calcular pela base:** o rótulo "2 mg/mL" é do sal e equivale a 1 mg/mL de base (InCor). **Extravasamento causa necrose:** fentolamina 5–10 mg em 10–15 mL de SF 0,9% o quanto antes, em até 12 h (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -21,10 +21,18 @@ atualizado: 2026-12-30
 
 - **Corrigir a hipovolemia antes**; dose alta persistente: suspeitar de hipovolemia oculta (bula BR).
 - Ajustar pelo efeito; sem teto fixo (bula EUA).
-- PA a cada 2 min até chegar ao alvo, depois a cada 5 min enquanto durar a infusão (bula EUA).
-- Iniciar em veia periférica para restaurar a PAM, em vez de esperar o acesso central (SSC).
 - Dose por peso, alvo de PAM e associação com vasopressina: [Choque](#tema-choque).
-- Preparo e velocidade: [Aminas vasoativas](#tema-aminas-vasoativas).
+
+### Preparo EV: infusão contínua
+
+- Diluir (bula): 1 ampola (4 mg de base) em 1.000 mL de SG 5% (com ou sem NaCl) = 4 mcg de base/mL; concentração maior se precisar restringir volume (bula BR). Nessa solução, 8–12 mcg/min = 120–180 mL/h e 2–4 mcg/min = 30–60 mL/h (conta).
+- Soluções do serviço (16 a 128 mcg/mL) e mL/h: [Aminas vasoativas](#tema-aminas-vasoativas). **Conferir qual está correndo.**
+- **SF 0,9% sozinho não é recomendado**, pela oxidação (bula BR); um estudo de estabilidade não achou diferença entre SF 0,9% e SG 5%, protegido da luz (Walker).
+- Correr: com dispositivo que controle a vazão (bula BR).
+- Via: veia calibrosa; pode começar em veia periférica, sem esperar o acesso central (SSC). Evitar veias da perna no idoso e na doença vascular oclusiva; não usar cateter amarrado (bula BR).
+- Cuidado: PA a cada 2 min até o alvo, depois a cada 5 min (bula EUA).
+- Cuidado: dura 24 h em temperatura ambiente, protegida da luz e do calor; não usar se rosada, mais escura que amarelo-claro ou com precipitado (bula BR; bula EUA).
+- Cuidado: incompatível com sais de ferro, álcalis e oxidantes; sangue ou plasma em outra via (bula BR).
 
 ### Desmame
 
@@ -34,16 +42,10 @@ atualizado: 2026-12-30
 
 - Segurança e eficácia não estabelecidas (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Ampola de 4 mL = 8 mg de hemitartarato = 4 mg de base (1 mg/mL de base)**, só em infusão EV (bula BR). No SUS: hemitartarato 2 mg/mL (RENAME).
 - O rótulo "2 mg/mL" é do hemitartarato e equivale a **1 mg/mL de base**; "4 mg/4 mL" já é base (InCor).
-- **Diluente:** SG 5% (com ou sem NaCl); **SF 0,9% sozinho não é recomendado**, pela oxidação (bula BR); um estudo de estabilidade não achou diferença entre SF 0,9% e SG 5%, protegido da luz (Walker).
-- Bula: 1 ampola em 1.000 mL = 4 mcg de base/mL; concentração maior se precisar restringir volume (bula BR).
-- Diluída, dura 24 h em temperatura ambiente; proteger da luz e do calor (bula BR).
-- Não usar se estiver rosada, mais escura que amarelo-claro ou com precipitado (bula EUA).
-- Veia calibrosa; evitar veias da perna no idoso e na doença vascular oclusiva; não usar cateter amarrado (bula EUA).
-- Incompatível com sais de ferro, álcalis e oxidantes; sangue ou plasma em outra via (bula EUA).
 
 ## Ajustes
 

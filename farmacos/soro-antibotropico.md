@@ -6,7 +6,7 @@ marcas: Instituto Butantan
 uso: Acidente por serpente Bothrops (jararaca e afins).
 alertas: **Risco de anafilaxia: aplicar sob vigilância médica, com adrenalina à mão** (PCDT; bula). **Não fracionar a dose** (PCDT).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -27,12 +27,17 @@ atualizado: 2026-12-31
 - Falta do pentavalente ou dúvida com acidente laquético: [antibotrópico e antilaquético](#farmaco-soro-antilaquetico) (PCDT).
 - Dúvida com acidente crotálico: antibotrópico e anticrotálico (PCDT).
 
-### Apresentações e preparo
+### Preparo EV: soro antiveneno
+
+- Diluir: em SF 0,9% ou SG 5% (PCDT); as fontes não dizem o volume.
+- Correr: **8 a 12 mL/min** (PCDT; bula). Não fracionar a dose (PCDT).
+- Cuidado: atenção à sobrecarga de volume; usar logo após abrir (PCDT). Vigiar reação durante a infusão (ver Segurança).
+
+### Apresentações
 
 - Pentavalente: imunoglobulina que neutraliza 5 mg/mL de veneno-referência de *Bothrops* (PCDT).
 - Antibotrópico e anticrotálico: frasco-ampola de 10 mL; 5 mg/mL (*Bothrops*) e 1,5 mg/mL (*Crotalus*) (bula).
-- **EV**, diluído em SF 0,9% ou SG 5%, **8 a 12 mL/min**, atenção à sobrecarga de volume (PCDT).
-- Guardar de 2 a 8 °C, não congelar; usar logo após abrir (PCDT).
+- Guardar de 2 a 8 °C, não congelar (PCDT).
 
 ## Ajustes
 

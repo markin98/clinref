@@ -6,7 +6,7 @@ marcas:
 uso: Infecções graves intra-abdominais, hospitalares e outras por Gram-negativos, inclusive *Pseudomonas*.
 alertas: **Anafilaxia**: contraindicada com alergia prévia a penicilina, cefalosporina ou inibidor de betalactamase (bula BR). **Lesão renal**, sobretudo no paciente crítico e com vancomicina (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -41,14 +41,15 @@ atualizado: 2026-12-30
 
 - **2 a 9 meses:** 90 mg/kg por dose, de 6/6 h (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: reconstituir com 10 mL (2,25 g) ou 20 mL (4,5 g) de SF, ABD ou SG 5% e passar para 50–150 mL de um dos três (em ABD, no máximo 50 mL) (bula BR).
+- Correr: **20–30 min** (bula BR).
+- Cuidado: **Ringer lactato é incompatível**, assim como bicarbonato puro e sangue; aminoglicosídeo correr separado (bula BR). Estável 24 h em temperatura ambiente, 48 h na geladeira (bula BR).
+
+### Apresentações
 
 - Frascos de 2,25 g e 4,5 g, só EV (bula BR).
-- Reconstituir com 10 mL (2,25 g) ou 20 mL (4,5 g) de SF, água ou SG 5%; diluir em 50–150 mL (bula BR).
-- **Infundir em 20–30 min** (bula BR).
-- **Ringer lactato é incompatível**, assim como bicarbonato puro e sangue (bula BR).
-- Aminoglicosídeo: reconstituir, diluir e correr separado (bula BR).
-- Estável 24 h em temperatura ambiente, 48 h na geladeira (bula BR).
 
 ## Ajustes
 

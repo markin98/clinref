@@ -9,7 +9,7 @@ alta_vigilancia: sim
 uso: Bloqueio neuromuscular para intubação e para ventilação mecânica na UTI; eliminação que não depende de fígado nem de rim (via de Hofmann).
 alertas: **Não seda nem analgesia: só com sedação adequada** (bula BR). **Paralisa a respiração:** rotular a seringa e separar o frasco (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -35,20 +35,30 @@ atualizado: 2026-12-30
 - Vale na miastenia e em outras doenças neuromusculares (bula BR).
 - Queimado: pode precisar de dose maior (bula BR).
 
+### Preparo EV: bolus (intubação e manutenção)
+
+- Diluir: não precisa; a solução de 2 mg/mL vai direto (bula BR).
+- Correr: em 5–10 s (bula BR).
+- Cuidado: lavar a veia com SF 0,9% entre fármacos; **incompatível com propofol, cetorolaco e soluções alcalinas** (bula BR).
+
+### Preparo EV: infusão contínua
+
+- Diluir: sem diluir (2 mg/mL), ou em SF 0,9% ou SG 5% a 0,1–2 mg/mL (bula BR). A 1 mg/mL: 1 parte do frasco + 1 parte de diluente (calculado).
+- Correr: 3 mcg/kg/min = {peso:0.09:mL/h:1} sem diluir, ou {peso:0.18:mL/h:1} a 1 mg/mL (calculado) — sem máx. definido na fonte; titular pelo bloqueio.
+- Cuidado: estável por 24 h entre 5 e 25 °C; sem conservante, preparar na hora de usar. **Não é estável em Ringer lactato**; não correr na linha de transfusão. Em Y, é compatível com fentanil e midazolam (bula BR).
+
 ### Pediatria
 
 > [!dose] 2 a 12 anos: 0,1 mg/kg na intubação (bula BR)
 
-- Em 5–10 s; manutenção 0,02 mg/kg; infusão como no adulto (bula BR).
+- Manutenção 0,02 mg/kg; infusão como no adulto (bula BR).
 - **A bula brasileira libera a partir de 2 anos**; a americana, a partir de 1 mês, com 0,15 mg/kg (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **2 mg/mL: ampolas de 5 mL = 10 mg e de 10 mL = 20 mg** (bula BR). {peso:0.075-0.1:mL:1} = 0,15–0,2 mg/kg.
 - Bula americana: também frasco multidose (com álcool benzílico) e 10 mg/mL para UTI (bula EUA).
 - **Geladeira (2–8 °C)**, protegido da luz; não congelar (bula BR).
-- Diluir a 0,1–2 mg/mL em SF 0,9% ou SG 5%; estável por 24 h entre 5 e 25 °C (bula BR).
-- **Incompatível com Ringer lactato, propofol, cetorolaco e soluções alcalinas**; não correr na linha de transfusão (bula BR).
 
 ## Ajustes
 

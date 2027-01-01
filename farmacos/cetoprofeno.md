@@ -6,14 +6,14 @@ marcas: Profenid; genéricos
 uso: Dor e inflamação; cólica nefrética e dor pós-operatória.
 alertas: **AINE:** sangramento e perfuração digestiva, injúria renal e trombose. **Ampola de 2 mL (solução) é IM; EV é o frasco-ampola em pó** (bulas BR). **Contraindicado** no 3º trimestre.
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
 
 ### Dor aguda ou cólica nefrética — adulto, EV
 
-> [!dose] 100–300 mg/dia EV, cada 100 mg em ~20 min (bula BR)
+> [!dose] 100–300 mg/dia EV, 100 mg por vez (bula BR)
 
 - **Só o frasco-ampola de 100 mg em pó** (bula BR).
 - Máximo de 300 mg/dia; na cólica nefrética, por até 48 h (bula BR).
@@ -33,14 +33,21 @@ atualizado: 2026-12-30
 
 - VO: **200 mg** (bula ES). Injetável (EV ou IM): **300 mg** (bula BR).
 
+### Preparo EV: infusão
+
+- Diluir: 1 frasco-ampola de 100 mg em pó em 100–150 mL de SF 0,9% ou glicose 5% (bula BR).
+- Concentração: cerca de 0,7–1 mg/mL (calculada).
+- Correr: cerca de 20 min (bula BR); 100 mL em 20 min = 300 mL/h (calculado).
+- Cuidado: preparar na hora e não misturar com outro medicamento. **A ampola de 2 mL é só IM;** fazê-la EV é uso fora da bula (bula BR).
+
 ### Pediatria
 
 - Segurança e eficácia VO não estabelecidas em crianças e adolescentes (bula ES).
 
 ### Apresentações e preparo
 
-- **Frasco-ampola de 100 mg em pó, só EV:** diluir em 100–150 mL de SF 0,9% ou glicose 5%, correr em ~20 min e usar logo (bula BR).
-- **Ampola de 100 mg/2 mL (50 mg/mL), só IM** pela bula brasileira; contém álcool benzílico. Fazer essa ampola EV é uso fora da bula.
+- Frasco-ampola de 100 mg em pó, só EV (bula BR).
+- **Ampola de 100 mg/2 mL (50 mg/mL), só IM** pela bula brasileira; contém álcool benzílico (bula BR).
 - Cápsula de 50 mg: tomar com alimento (bula ES).
 
 ## Ajustes

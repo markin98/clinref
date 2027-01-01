@@ -8,7 +8,7 @@ marcas: Humulin R, Novolin R; genéricos (insulina humana regular)
 uso: Cetoacidose diabética e estado hiperglicêmico hiperosmolar; hipercalemia (com glicose); hiperglicemia no hospital; intoxicação por betabloqueador ou bloqueador de canal de cálcio (dose alta).
 alertas: **Hipoglicemia** — grave e súbita; betabloqueador mascara os sinais (bula). **Hipocalemia** pela entrada de potássio na célula: arritmia e paralisia respiratória (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -53,15 +53,20 @@ atualizado: 2026-12-30
 - Na infusão EV, vigiar glicemia e potássio de perto (bula).
 - Cetoacidose: K 2 h depois de iniciar e a cada 4 h (ADA 2024).
 
+### Preparo EV: infusão em bomba
+
+- Diluir: em SF 0,9% a 0,1–1 UI/mL; por exemplo, 100 UI em 100 mL (bula).
+- Concentração: nesse exemplo, 1 UI/mL (1 mL/h = 1 UI/h, conta).
+- Correr: na dose em U/h acima.
+- Cuidado: glicemia e potássio de perto. Bolsa: 48 h na geladeira, depois até 48 h em temperatura ambiente (bula).
+
 ### Pediatria
 
 - Dose individualizada pela necessidade metabólica, com glicemias frequentes (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - **100 UI/mL** (RENAME); frasco de 10 mL.
-- **EV: diluir em SF 0,9% a 0,1–1 UI/mL** (ex.: 100 UI em 100 mL = 1 UI/mL) (bula).
-- Bolsa preparada: 48 h na geladeira, depois até 48 h em temperatura ambiente (bula).
 - SC: ~30 min antes da refeição, em coxa, braço, abdome ou nádega, rodando o local (bula).
 
 ## Ajustes

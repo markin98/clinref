@@ -6,7 +6,7 @@ marcas: Levoid
 uso: Hipotireoidismo; supressão de TSH; coma mixedematoso (EV).
 alertas: **Insuficiência adrenal não corrigida: tratar com corticoide antes**, ou pode precipitar crise adrenal (bula FDA). **Idoso e cardiopata: arritmia e infarto** se a dose for alta; começar baixo (bula FDA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -47,6 +47,12 @@ atualizado: 2026-12-30
 - Não usar via oral no coma: absorção imprevisível (bula FDA).
 - Esquema da diretriz e conduta completa: [Crise tireotóxica e coma mixedematoso](#tema-crise-tireotoxica-mixedema).
 
+### Preparo EV: coma mixedematoso
+
+- Diluir: **não diluir nem pôr em soro** (bula FDA). Solução pronta de 20, 40 ou 100 mcg/mL, conforme o frasco.
+- Correr: **no máximo 100 mcg/min** (bula FDA): 500 mcg em 5 min ou mais (calculado).
+- Cuidado: corticoide antes; descartar a sobra; guardar na embalagem, ao abrigo da luz (bula FDA).
+
 ### Pediatria
 
 - Bula brasileira: 1–5 anos 5–6 mcg/kg/dia; 6–10 anos 4–5; acima de 10 anos 2–3 até a dose de adulto (bula).
@@ -57,7 +63,6 @@ atualizado: 2026-12-30
 
 - Comprimidos de 25, 38, 50, 75, 88, 100, 112, 125, 150, 175 e 200 mcg; só via oral (bula).
 - Injetável (dos EUA): frasco de 100, 200 ou 500 mcg em 5 mL (bula FDA).
-- **EV: no máximo 100 mcg/min; não acrescentar a soro** (bula FDA).
 
 ## Ajustes
 

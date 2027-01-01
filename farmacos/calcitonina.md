@@ -6,7 +6,7 @@ marcas: Miacalcic
 uso: Baixar rápido o cálcio na hipercalcemia grave, até o bisfosfonato agir; Paget (alternativa).
 alertas: **Anafilaxia, inclusive fatal** (teste cutâneo se suspeita de alergia). Uso prolongado associado a mais câncer.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,7 +18,7 @@ atualizado: 2026-12-31
 - Subir para 8 UI/kg 12/12 h se não houver resposta em 1–2 dias; depois 6/6 h (bula americana).
 - A revisão da diretriz cita 4–8 UI/kg SC 3–4×/dia por 2–3 dias; **não passar de 48–72 h** (perde efeito) (RCP 2023).
 - Sempre com bisfosfonato ou denosumabe e hidratação; baixa o cálcio em cerca de 1–2 mg/dL enquanto o outro não age (RCP 2023).
-- A bula brasileira (modelo antigo) traz 5–10 UI/kg/dia, inclusive EV em 6 h ou mais em 500 mL de SF.
+- A bula brasileira (modelo antigo) traz 5–10 UI/kg/dia, inclusive por via EV.
 - Abordagem: [cálcio e magnésio](#tema-disturbi-calcio-magnesio).
 
 ### Doença de Paget
@@ -31,6 +31,13 @@ atualizado: 2026-12-31
 
 - Só quando não há alternativa; redução de fratura não demonstrada com a injetável (bula americana). Spray: 200 UI/dia, alternando narinas (bula americana).
 - Reavaliar periodicamente a necessidade pelo risco de câncer (bula americana).
+
+### Preparo EV: emergência hipercalcêmica
+
+- Diluir: a dose do dia (5–10 UI/kg) em 500 mL de SF 0,9% (bula brasileira antiga).
+- Correr: no mínimo 6 h (bula brasileira antiga): até cerca de 83 mL/h (calculado).
+- Alternativa: injeção EV lenta, em 2–4 doses no dia; a bula não diz o tempo (bula brasileira antiga).
+- Cuidado: **hoje não há injetável na lista da Anvisa** (ver Apresentações); confirmar se o produto disponível permite a via EV.
 
 ### Pediatria
 

@@ -6,14 +6,14 @@ marcas: Polixil B, Spox
 uso: Gram-negativo multirresistente (Acinetobacter, Pseudomonas, enterobactérias), quando não há opção menos tóxica.
 alertas: **Nefrotóxica e neurotóxica**: pode paralisar a respiração, sobretudo depois de anestésico ou bloqueador neuromuscular (bula). **1 mg = 10.000 U**: conferir a unidade da prescrição.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
 
 ### Infecção sistêmica grave — adulto
 
-> [!dose] Ataque {peso:20000-25000:U:0} EV em 1 h; depois {peso:12500-15000:U:0} 12/12 h (consenso 2019) — sem máx. definido na fonte
+> [!dose] Ataque {peso:20000-25000:U:0} EV; depois {peso:12500-15000:U:0} 12/12 h (consenso 2019) — sem máx. definido na fonte
 
 - Equivale a 2–2,5 mg/kg no ataque e 1,25–1,5 mg/kg 12/12 h, pelo peso real (consenso 2019).
 - O consenso pede para não passar dessas doses sem dosagem sérica (consenso 2019).
@@ -39,14 +39,18 @@ atualizado: 2026-12-31
 - Vale para adulto e criança com função renal normal (bula).
 - Recém-nascido com rim normal pode receber até 40.000 U/kg/dia (bula).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: reconstituir o frasco de 500.000 U em 2 mL de ABD (ou SF, SG 5%) ou 10 mL de SF e passar para 250–500 mL de SF ou SG 5% (bula). Um dos produtos (Spox) pede 300–500 mL (bula).
+- Correr: **cada dose em 1 h** (consenso 2019).
+- **Divergência:** a bula descreve infusão contínua; o consenso usa cada dose em 1 h.
+- Cuidado: estável 24 h em temperatura ambiente e 72 h na geladeira; não misturar com solução alcalina (bula).
+
+### Apresentações
 
 - Frasco-ampola com pó de 500.000 U (cerca de 50 mg) (bula).
-- EV: reconstituir em 2 mL de água (ou 10 mL de SF) e diluir em 250–500 mL de SF ou SG 5% (bula).
-- Correr cada dose em 1 h (consenso 2019).
 - Intratecal: reconstituir em 10 mL de SF (50.000 U/mL) e injetar devagar (bula).
 - IM não é recomendada: dor intensa (bula).
-- Estável por 24 h em temperatura ambiente e 72 h na geladeira; não misturar com solução alcalina (bula).
 
 ## Ajustes
 

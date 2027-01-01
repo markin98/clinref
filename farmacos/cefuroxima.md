@@ -6,7 +6,7 @@ marcas:
 uso: Infecções respiratórias, urinárias, de pele e osso por bactérias suscetíveis, e profilaxia cirúrgica.
 alertas: **Anafilaxia**: perguntar antes sobre alergia a cefalosporina e penicilina (bula BR).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -43,13 +43,21 @@ atualizado: 2026-12-30
 - 60 mg/kg/dia costuma bastar. **Recém-nascido:** 30–100 mg/kg/dia em 2–3 doses (bula BR).
 - **Meningite:** 150–250 mg/kg/dia EV em 3–4 doses; recém-nascido, 100 mg/kg/dia (bula BR).
 
-### Apresentações e preparo
+### Preparo EV: injeção direta
+
+- Diluir: 750 mg em 8 mL de ABD (cerca de 87 mg/mL) (bula BR).
+- Correr: **3–5 min** (bula BR).
+
+### Preparo EV: infusão
+
+- Diluir: 750 mg em 8 mL de ABD e passar para 50–100 mL de SF, SG 5% ou SG 10% (bula BR). Dose de 1,5 g: 2 frascos (conta).
+- Correr: **30 min** (bula BR).
+- Cuidado: não misturar com aminoglicosídeo nem diluir em bicarbonato; estável 3 h em temperatura ambiente, 48 h na geladeira (bula BR).
+
+### Apresentações
 
 - Frasco de 750 mg (bula BR); há também de 1,5 g (bula EUA).
-- **EV direta:** 750 mg em 8 mL de água, em 3–5 min (bula BR).
-- **Infusão:** diluir em 50–100 mL de SF ou SG 5% e correr em 30 min (bula BR).
 - **IM:** 750 mg em 3 mL (fica em suspensão), em músculo grande (bula BR).
-- Estável por 3 h em temperatura ambiente; não misturar com aminoglicosídeo nem diluir em bicarbonato (bula BR).
 - **Oral: comprimido e suspensão não são equivalentes mg a mg** (bula EUA). O comprimido amassado é muito amargo: quem não engole inteiro usa a suspensão (bula EUA).
 
 ## Ajustes

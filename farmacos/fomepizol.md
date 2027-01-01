@@ -6,7 +6,7 @@ marcas:
 uso: Intoxicação por metanol ou etilenoglicol, confirmada ou suspeita.
 alertas: **Começar na suspeita**, sem esperar a dosagem. **Nunca em bólus nem sem diluir.** Acidose grave, alteração visual ou lesão renal ainda pedem **hemodiálise**, e a dose muda durante ela. Metanol por bebida: **notificação imediata**.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -29,17 +29,19 @@ atualizado: 2026-12-31
 - A bula americana repete a dose programada a cada 4 h. No início da diálise: menos de 6 h da última dose, não dar; 6 h ou mais, dar.
 - No fim da diálise, pelo tempo desde a última dose: < 1 h, nada; 1–3 h, meia dose; > 3 h, dose inteira. Depois, voltar a 12/12 h contadas da última (bula EUA).
 
+### Preparo EV: dose diluída
+
+- Diluir: a dose em **pelo menos 100 mL** de SF 0,9% ou SG 5% (bula EUA; SES-RJ).
+- Correr: a bolsa toda em 30 min (bula EUA).
+- Cuidado: **nunca em bólus nem puro** (irrita a veia). Não usar seringa nem agulha de policarbonato. Solidifica abaixo de 25 °C: liquefazer na mão ou em água morna, sem perda de efeito. Diluído, usar em até 24 h (bula EUA).
+
 ### Pediatria
 
 - Segurança não estabelecida na bula (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola ou frasco de 1,5 g em 1,5 mL (1 g/mL) (bula EUA; SES-RJ).
-- Diluir a dose em pelo menos 100 mL de SF 0,9% ou SG 5% e infundir em 30 min (bula EUA).
-- Solidifica abaixo de 25 °C: liquefazer na mão ou em água morna, sem perda de efeito (bula EUA).
-- **Não usar seringa nem agulha de policarbonato** (bula EUA).
-- Diluído: usar em até 24 h (bula EUA).
 - No SUS é distribuído pelo Ministério da Saúde às secretarias estaduais; pedir via CIATox e vigilância (SES-RJ). Sem ele, [etanol](#farmaco-etanol).
 
 ## Ajustes

@@ -35,7 +35,7 @@ atualizado: 2027-01-01
 > [!dose] VO 10 mg 3–4×/dia por 24 h → 5 mg 3–4×/dia (bula EUA; CIMA)
 
 - Via oral, depois das primeiras 24 h: conforme a necessidade (bula EUA; CIMA).
-- **Delirium ou sem via oral:** 5 mg EV (2,5 mg/min); repetir em 5–10 min; se a 2ª dose não bastar, 10 mg na 3ª e na 4ª e 20 mg da 5ª em diante, a cada 5–10 min, até sedar. Depois, 5–20 mg/h se preciso, para manter sonolência leve (ASAM 2004).
+- **Delirium ou sem via oral:** 5 mg EV; repetir em 5–10 min; se a 2ª dose não bastar, 10 mg na 3ª e na 4ª e 20 mg da 5ª em diante, a cada 5–10 min, até sedar. Depois, 5–20 mg/h se preciso, para manter sonolência leve (ASAM 2004).
 - Via EV preferida no delirium; vigiar sódio e acidose metabólica nas doses altas repetidas. Mais de 150–200 mg em 3–4 h sem controle: refratário, associar [fenobarbital](#farmaco-fenobarbital) (ASAM 2020).
 - A bula americana dá menos: 10 mg IM ou EV, depois 5–10 mg em 3–4 h (bula EUA).
 - Bula brasileira (agitação, delirium tremens): 0,1–0,2 mg/kg EV a cada 8 h até ceder; depois, VO (bula BR).
@@ -69,6 +69,18 @@ atualizado: 2027-01-01
 - Indução anestésica: 0,2–0,5 mg/kg EV (bula BR).
 - Na endoscopia oral, pode haver tosse e laringoespasmo: usar anestésico tópico e ter como reverter (bula EUA).
 
+### Preparo EV: bolus lento
+
+- Diluir: **não diluir nem misturar com outro fármaco** (precipita) (bula BR).
+- Correr: **0,5–1 mL/min (2,5–5 mg/min)** (bula BR). Criança no estado de mal: em 1 min (bula EUA).
+- Cuidado: rápido pode dar apneia; material de reanimação à mão (bula BR). Evitar veias pequenas (dorso da mão e punho), injeção intra-arterial e extravasamento. Se não der direto na veia, injetar lento no equipo, o mais perto possível da punção (bula EUA).
+
+### Preparo EV: infusão contínua
+
+- Diluir: no máximo 4 mL (20 mg) em pelo menos 250 mL de SF 0,9% ou SG 5–10%, misturando rápido (bula BR). Com 20 mg em 250 mL = 0,08 mg/mL (calculado).
+- Correr: pela dose da indicação; 5–20 mg/h (delirium da abstinência) = 62–250 mL/h nessa diluição (calculado).
+- Cuidado: usar logo após preparar (bula BR). **O PVC da bolsa e do equipo adsorve o diazepam** e a concentração pode cair 50% ou mais: usar material sem PVC (CIMA).
+
 ### Pediatria
 
 > [!dose] VO, > 6 meses: início 1–2,5 mg 3–4×/dia (bula EUA)
@@ -86,12 +98,7 @@ atualizado: 2027-01-01
 - Comprimidos de 5 e 10 mg (bula BR).
 - Injetável: **ampola de 2 mL = 10 mg (5 mg/mL)** (bula BR).
 - O injetável tem propilenoglicol e álcool benzílico (bula BR).
-- **Como aplicar (EV): lento, 0,5–1 mL/min**; rápido pode dar apneia; material de reanimação à mão (bula BR).
-- Não usar veias pequenas, como as do dorso da mão e do punho; evitar injeção intra-arterial e extravasamento (bula EUA).
-- **Não misturar com outros fármacos**: precipita (bula BR). Se não der direto na veia, injetar lento no equipo, o mais perto possível da punção (bula EUA).
-- Infusão: no máximo 4 mL em pelo menos 250 mL de SF 0,9% ou SG 5–10%, misturando rápido e usando logo (bula BR). O PVC da bolsa e do equipo adsorve o diazepam e a concentração pode cair 50% ou mais: evitar material com PVC (CIMA).
 - IM: injeção profunda (bula EUA).
-- Ter suporte ventilatório à mão (bula EUA).
 
 ## Ajustes
 

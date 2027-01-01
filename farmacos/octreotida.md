@@ -6,7 +6,7 @@ marcas:
 uso: Sangramento de varizes, hipoglicemia por sulfonilureia, fístula pancreática pós-cirúrgica, tumores neuroendócrinos e acromegalia.
 alertas: **Bradicardia e bloqueio AV** na infusão EV: não passar de 50 µg/h; monitorar o coração (bula espanhola).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -47,14 +47,21 @@ atualizado: 2026-12-30
 
 - Uso fora da bula; ver [sintomas paliativos](#tema-sintomas-paliativos).
 
+### Preparo EV: infusão contínua (varizes)
+
+- Diluir: 1 ampola de 0,5 mg em 60 mL de SF 0,9% (bula BR) = cerca de 8,3 mcg/mL (calculado).
+- Correr: em bomba (bula BR): 25 mcg/h = 3 mL/h; 50 mcg/h = 6 mL/h (calculado). Os 60 mL duram 20 h ou 10 h (calculado).
+- Bolus de 50 mcg: a bula não diz como diluir nem em quanto tempo.
+- Cuidado: preferir SF à glicose; estável por 24 h; **não misturar na bolsa ou no acesso com outro medicamento (há incompatibilidade com pantoprazol)** nem em nutrição parenteral (bula BR).
+
 ### Pediatria
 
 - Experiência limitada (bula espanhola). Na intoxicação por sulfonilureia, o mais relatado foi 1 µg/kg EV (revisão sistemática 2025).
 
 ### Apresentações
 
-- Sem bula brasileira aberta: conferir a apresentação disponível. Ampolas de 0,05, 0,1 e 0,5 mg/mL; a forma de depósito (LAR, mensal) não serve para urgência (bula espanhola).
-- SC direto ou EV diluída, de preferência em SF 0,9%, porque a glicose atrapalha a glicemia; usar logo (bula espanhola).
+- Ampolas de 0,05, 0,1 e 0,5 mg, SC ou EV diluída (bula BR).
+- A forma de depósito (LAR, mensal) não serve para urgência (bula espanhola).
 
 ## Ajustes
 
@@ -115,4 +122,4 @@ atualizado: 2026-12-30
 
 - Análogo da somatostatina de ação mais longa: inibe GH, insulina, glucagon e peptídeos digestivos (bula espanhola); reduz o fluxo portal ao inibir vasodilatadores esplâncnicos (revisão).
 
-**Fontes:** cima-octreotida, baveno-vii, hepcomm-varizes-2025, octreotida-sulfonilureia-2025
+**Fontes:** cima-octreotida, baveno-vii, hepcomm-varizes-2025, octreotida-sulfonilureia-2025, bula-sandostatin

@@ -6,7 +6,7 @@ marcas:
 uso: Neurossífilis, leptospirose grave, endocardite, meningite e outras infecções graves por germes sensíveis.
 alertas: **Anafilaxia:** perguntar alergia a betalactâmicos antes (bula BR). Potássica em dose alta: **hipercalemia** e **convulsão**, sobretudo na insuficiência renal (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -36,13 +36,17 @@ atualizado: 2026-12-30
 - **Acima de 7 dias:** < 2 kg, 75.000 UI/kg/dia 8/8 h; > 2 kg, 100.000 6/6 h (bula BR).
 - A americana usa 150.000–300.000 UI/kg/dia a cada 4–6 h (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: o frasco de 5 milhões UI com 10 mL de ABD (volume final 12 mL) e passar para SF ou SG 5% (bula BR).
+- Concentração: **50.000 UI/mL** (5 milhões UI = 100 mL, conta) (bula BR).
+- Correr: **30–60 min** (bula BR).
+- Cuidado: **potássio** 1 mEq por milhão de UI (bula BR; a americana informa 1,68 mEq e 0,3 mEq de sódio). Com 10 mEq/h ou mais, monitorar K e ECG; criança, no máximo 0,25 mEq/kg/h (bula BR).
+- Cuidado: não misturar com outro fármaco, nem com aminoglicosídeo (bula BR). A estabilidade após diluir, a bula não diz.
+
+### Apresentações
 
 - Frasco de 5 milhões UI (bula BR); há também de 20 milhões (bula EUA).
-- Reconstituir com 10 mL de água (volume final 12 mL) (bula BR).
-- **Infusão:** diluir em SF ou SG 5% a 50.000 UI/mL e correr em 30–60 min (bula BR).
-- **Potássio:** 1 mEq por milhão de UI (bula BR); a americana informa 1,68 mEq e 0,3 mEq de sódio (bula EUA).
-- Com 10 mEq/h de potássio ou mais, monitorar K e ECG; criança, no máximo 0,25 mEq/kg/h (bula BR).
 
 ## Ajustes
 

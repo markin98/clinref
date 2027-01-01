@@ -6,7 +6,7 @@ marcas:
 uso: Intoxicação por metanol ou etilenoglicol quando não há fomepizol.
 alertas: **Diluir o etanol absoluto a 10%** antes de correr (nunca direto). Deprime o SNC: **vigiar via aérea** em leito monitorado. Dosar **etanolemia e glicemia a cada 1–2 h**. Metanol por bebida: **notificação imediata**.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -30,11 +30,16 @@ atualizado: 2026-12-31
 - Na hemodiálise: {peso:0.5:mL/h:1} a 40% (etilista {peso:1:mL/h:0}) (McMartin 2016).
 - Esquema de revisão, não do MS: combinar com o CIATox.
 
-### Apresentações e preparo
+### Preparo EV: solução a 10%
+
+- Diluir: 100 mL de etanol absoluto (10 ampolas de 10 mL) + 900 mL de SG 5% (SES-RJ).
+- Concentração: 10% (cerca de 100 mL de etanol por litro).
+- Correr: ataque em 30–60 min; manutenção em mL/h, como na dose acima (SES-RJ).
+- Cuidado: **preferir veia central**, irrita a veia (McMartin 2016). Nunca correr o etanol absoluto sem diluir.
+
+### Apresentações
 
 - Ampola de 10 mL de etanol absoluto (99,5%) injetável (SES-RJ).
-- **Solução a 10%:** 100 mL de etanol absoluto (10 ampolas) + 900 mL de SG 5% (SES-RJ).
-- Preferir veia central: irrita a veia (McMartin 2016).
 - No SUS, distribuído pelo Ministério da Saúde via secretaria estadual (SES-RJ).
 
 ## Ajustes

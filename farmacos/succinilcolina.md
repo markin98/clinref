@@ -9,7 +9,7 @@ alta_vigilancia: sim
 uso: Bloqueio neuromuscular de início e fim rápidos para intubação, inclusive de emergência. Em criança, só na intubação de emergência ou quando a via aérea precisa ser garantida já.
 alertas: **Hipercalemia grave e parada cardíaca** em queimado, politrauma, desnervação ou lesão de neurônio motor superior depois da fase aguda, e em miopatia (bula BR). **Hipertermia maligna:** contraindicada em quem tem suscetibilidade (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -26,7 +26,18 @@ atualizado: 2026-12-30
 > [!dose] 0,6 mg/kg EV · sem veia: IM até 3–4 mg/kg, máx. 150 mg (bula BR)
 
 - Adulto EV: faixa de 0,3–1,1 mg/kg; bloqueio em ~1 min, recuperação em 4–6 min; IM age em 2–3 min (bula BR).
-- Infusão em cirurgia longa: 2,5–4,3 mg/min, com solução de 1–2 mg/mL e estimulador de nervo (bula BR).
+
+### Preparo EV: bolus (intubação)
+
+- Diluir (reconstituir o pó): frasco de 100 mg em 10 mL = **10 mg/mL**; em 2 mL = 50 mg/mL — conferir antes de aspirar. Frasco de 500 mg em 10 mL = 50 mg/mL (bula BR). A bula não diz qual diluente usar nesta etapa.
+- Correr: em bolus; a bula não dá o tempo.
+- Cuidado: não misturar com solução alcalina (barbitúrico); preparado, 24 h na geladeira (bula BR).
+
+### Preparo EV: infusão contínua (cirurgia longa)
+
+- Diluir: 1 g em 500–1.000 mL de SF 0,9% ou SG 5% = 1–2 mg/mL (bula BR).
+- Correr: 2,5–4,3 mg/min = 150–258 mL/h a 1 mg/mL, ou 75–129 mL/h a 2 mg/mL (calculado).
+- Cuidado: estimulador de nervo; usar em 24 h e descartar o resto. **Não é segura em neonatos e crianças** (hipertermia maligna) (bula BR).
 
 ### Pediatria (só emergência)
 
@@ -34,10 +45,10 @@ atualizado: 2026-12-30
 
 - Criança aparentemente saudável pode ter miopatia não diagnosticada (Duchenne): rabdomiólise, hipercalemia e parada — tratar como hipercalemia na hora (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
-- **Frasco-ampola de pó de 100 mg ou 500 mg** (bula BR). 100 mg em 10 mL = **10 mg/mL**; em 2 mL = 50 mg/mL — conferir antes de aspirar (bula BR). {peso:0.15:mL:1} de 10 mg/mL = 1,5 mg/kg.
-- Pó em temperatura ambiente; solução preparada, 24 h na geladeira (bula BR). Não misturar com solução alcalina (barbitúrico) (bula BR).
+- **Frasco-ampola de pó de 100 mg ou 500 mg** (bula BR). {peso:0.15:mL:1} de 10 mg/mL = 1,5 mg/kg.
+- Pó em temperatura ambiente (bula BR).
 - Bula americana: solução pronta de 20 mg/mL, na geladeira (bula EUA).
 
 ## Ajustes

@@ -6,7 +6,7 @@ marcas:
 uso: Alternativa ao tenofovir na TARV e na PEP; prevenção da transmissão vertical (parto e recém-nascido).
 alertas: **Anemia e neutropenia graves** (MS; bula EUA). Evitar com Hb < 10 g/dL ou neutrófilos < 1.000 (MS).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -22,7 +22,6 @@ atualizado: 2026-12-31
 > [!dose] EV: {peso:2:mg:0} na 1ª hora, depois {peso:1:mg/h:0} até clampear o cordão (bula EUA)
 
 - Quem recebe (carga viral, idade gestacional, momento de iniciar): ver [HIV](#tema-hiv).
-- Diluir em soro glicosado 5%, até 4 mg/mL (bula EUA).
 
 ### Recém-nascido exposto — 4 semanas, VO
 
@@ -40,10 +39,16 @@ atualizado: 2026-12-31
 - 4 a < 9 kg: {peso:12:mg:0} 12/12 h. 9 a < 30 kg: {peso:9:mg:0} 12/12 h. ≥ 30 kg: 300 mg 12/12 h (bula EUA).
 - Alternativa: 240 mg/m² 12/12 h; não passar da dose de adulto (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: **sempre**, em SG 5% (bula EUA).
+- Concentração: **no máximo 4 mg/mL** (bula EUA).
+- Correr: dose intermitente do adulto em 1 h; no parto, 1ª hora e depois contínua (ver a dose acima); recém-nascido, em 30 min (bula EUA).
+- Cuidado: diluída, usar em até 8 h em temperatura ambiente ou 24 h na geladeira (bula EUA).
+
+### Apresentações
 
 - AZT/3TC 300/150 mg (MS). Cápsula 100 mg, solução oral 10 mg/mL e injetável 10 mg/mL, frasco de 20 mL (bula EUA; MS).
-- Injetável: **sempre diluir** (bula EUA).
 
 ## Ajustes
 

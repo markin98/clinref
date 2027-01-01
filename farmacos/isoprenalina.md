@@ -6,7 +6,7 @@ marcas:
 uso: Bradicardia ou bloqueio AV até o marca-passo; torsades por QT longo adquirido e tempestade elétrica de Brugada ou FV idiopática.
 alertas: **Arritmia e isquemia:** não usar com taquicardia, angina, infarto recente ou intoxicação digitálica. **Não correr junto com adrenalina.** Reduzir se a FC passar de 110 no choque (bula EUA).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -48,19 +48,25 @@ atualizado: 2026-12-31
 
 > [!dose] 10–20 mcg EV, repetir se preciso (bula EUA)
 
-- Diluir 1 mL (0,2 mg) para 10 mL (bula EUA).
+### Preparo EV: infusão contínua
+
+- Diluir: 1 mg (5 mL) em 500 mL de SG 5% = 2 mcg/mL (bula EUA), ou 2 mg (10 mL) em 500 mL de SF 0,9% = 4 mcg/mL (bula espanhola). Até 10 vezes mais concentrada se for preciso restringir volume (bula EUA).
+- Correr em bomba: mL/h = mcg/min × 30 na de 2 mcg/mL; × 15 na de 4 mcg/mL (conta). Ex.: 5 mcg/min = 150 ou 75 mL/h.
+- Dose por peso (bloqueio AV, solução de 4 mcg/mL): 0,01 mcg/kg/min = {peso:0.15:mL/h:1}; máximo 0,15 mcg/kg/min = {peso:2.25:mL/h:0} (conta).
+- Cuidado: usar logo depois de diluir; não usar se rosada, escura ou com precipitado (bula EUA). ECG contínuo (bula EUA). Não correr junto com adrenalina (bula EUA).
+
+### Preparo EV: bolus no broncoespasmo
+
+- Diluir: 1 mL (0,2 mg) até 10 mL com SF 0,9% ou SG 5% = 20 mcg/mL (bula EUA); 10–20 mcg = 0,5–1 mL.
+- Correr: a bula não diz a velocidade.
 
 ### Pediatria
 
 - Segurança não estabelecida; a AHA sugere 0,1 mcg/kg/min, faixa 0,1–1 (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola ou frasco de 0,2 mg/mL: 1 mL (0,2 mg) ou 5 mL (1 mg) (bula EUA; bula espanhola). Sem bula brasileira aberta: conferir o que há no serviço.
-- 1 mg em 500 mL de SG 5% = 2 mcg/mL; 0,5–5 mcg/min = 15–150 mL/h (bula EUA).
-- 2 mg em 500 mL de SF 0,9% = 4 mcg/mL (bula espanhola).
-- Até 10 vezes mais concentrada se for preciso restringir volume (bula EUA).
-- Usar logo (bula EUA); não usar se rosada, escura ou com precipitado (bula EUA).
 
 ## Ajustes
 

@@ -6,7 +6,7 @@ marcas: Ptzol (EV)
 uso: Esofagite de refluxo, úlcera péptica, H. pylori, Zollinger-Ellison, sangramento de úlcera e úlcera de estresse.
 alertas: **Contraindicado com rilpivirina** (bula americana).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -56,6 +56,22 @@ atualizado: 2026-12-30
 
 - Ajustar pela secreção ácida; acima de 80 mg/dia, dividir em 2×. Acima de 160 mg/dia, só pelo tempo necessário (bula).
 
+### Preparo EV: bolus
+
+- Diluir: 1 frasco (40 mg) com os 10 mL do diluente = 4 mg/mL (bula; concentração calculada).
+- Correr: no mínimo 2 min (bula).
+
+### Preparo EV: infusão intermitente
+
+- Diluir: o frasco reconstituído em 100 mL de SF 0,9% ou SG 5–10% (bula).
+- Correr: 15 min (bula).
+- Cuidado: não usar outro diluente nem misturar com outro injetável; usar em até 12 h abaixo de 25 °C (bula).
+
+### Preparo EV: sangramento de úlcera (80 mg + 8 mg/h)
+
+- Bolus: 2 frascos (80 mg), no mínimo 2 min (bula).
+- Infusão: a bula não diz a diluição da contínua. Na diluição da bula (40 mg em 100 mL = 0,4 mg/mL), 8 mg/h = 20 mL/h, uma bolsa a cada 5 h, por 72 h (calculado).
+
 ### Pediatria
 
 - Oral, esofagite erosiva, acima de 5 anos, por até 8 semanas: 15 a menos de 40 kg, 20 mg/dia; a partir de 40 kg, 40 mg/dia (bula).
@@ -63,8 +79,7 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimido gastrorresistente de 20 e 40 mg; frasco-ampola de 40 mg com diluente (bula).
-- EV: reconstituir com os 10 mL do diluente; bólus em 2 min ou mais, ou diluir em 100 mL de SF ou SG 5–10% e correr em 15 min. Não misturar com outro injetável (bula).
+- Comprimido gastrorresistente de 20 e 40 mg; frasco-ampola de 40 mg com diluente de 10 mL (bula).
 
 ## Ajustes
 

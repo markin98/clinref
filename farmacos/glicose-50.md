@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Hipoglicemia; junto da insulina no tratamento da hipercalemia.
 alertas: **Contraindicada:** hemorragia intracraniana ou intrarraquiana; delirium tremens com desidratação (bula EUA). **No etilista ou desnutrido, tiamina antes** (AES 2016).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -30,16 +30,22 @@ atualizado: 2026-12-30
 - Glicemia antes < 126 mg/dL (7 mmol/L): depois SG 10% a 50 mL/h por 5 h (UKKA).
 - Conduta: [Distúrbios do potássio](#tema-disturbi-potasio).
 
-### Diluição e acesso
+### Preparo EV: hipoglicemia (bólus)
+
+- Diluir: vai puro no bólus (bula EUA).
+- Correr: **devagar**, em veia calibrosa e com agulha fina; a fonte não diz em quantos minutos (bula EUA). Acima de 0,5 g/kg/h aparece glicosúria; rápido demais, hiperosmolaridade (bula BR).
+- Cuidado: **só EV** (nunca SC nem IM); não correr no mesmo equipo que sangue (pseudoaglutinação) (bula EUA).
+- **Divergência:** uma bula brasileira (Fresenius) diz nas advertências que a solução a 50% só deve ser usada depois de diluída, mas na posologia da hipoglicemia indica 20 a 50 mL de SG 50%.
+
+### Preparo EV: infusão contínua
+
+- Diluir: antes, e correr por acesso central (bula BR).
+- Correr: pela glicemia; as fontes não dão receita de diluição.
+- Cuidado: ao suspender, seguir com SG 5% ou 10% (bula EUA).
+
+### Apresentações
 
 - Ampola de 10 mL = 5 g (500 mg/mL); no SUS também há SG 5% e 10% (RENAME).
-- **Hipertônica, só EV:** em veia periférica, veia calibrosa, agulha fina e devagar; em infusão por cateter central, diluir antes (bula BR).
-- **Não fazer SC nem IM** (bula EUA).
-- Não correr no mesmo equipo que sangue (pseudoaglutinação) (bula EUA).
-
-### Velocidade máxima
-
-- Injetar lentamente (bula EUA). Acima de 0,5 g/kg/h aparece glicosúria (bula BR); rápido demais, hiperosmolaridade (bula BR).
 
 ### Quando redosar o exame
 
@@ -87,4 +93,4 @@ atualizado: 2026-12-30
 
 - Restaura a glicemia e fornece 3,4 kcal/g (bula EUA).
 
-**Fontes:** fda-glicose-50, aes-estado-de-mal, ukka-hipercalemia, rename-2024, ismp-alta-vigilancia, samtec-glicose
+**Fontes:** fda-glicose-50, aes-estado-de-mal, ukka-hipercalemia, rename-2024, ismp-alta-vigilancia, samtec-glicose, fresenius-glicose

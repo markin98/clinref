@@ -9,7 +9,7 @@ sus: RENAME
 uso: Acidose metabólica grave; intoxicação por tricíclico com QRS largo; na PCR, só em situação específica. Na hipercalemia fora da parada, não é rotina.
 alertas: **Contraindicado:** perda de cloreto por vômito ou sonda gástrica e diurético que causa alcalose hipoclorêmica (bula EUA). **Carga de sódio:** hipernatremia, sobrecarga de volume e edema pulmonar (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,7 +18,7 @@ atualizado: 2026-12-30
 
 > [!dose] {peso:2-5:mEq:0:190} EV em 4–8 h, em etapas (bula BR) — máx. 190 mEq/dia (16 g), 95 mEq acima de 60 anos (bula BR)
 
-- Diluído em outro soro; o passo seguinte depende da resposta e da gasometria (bula BR).
+- O passo seguinte depende da resposta e da gasometria (bula BR).
 - **Não corrigir tudo no 1º dia:** CO₂ total ≈ 20 mEq/L ao fim de 24 h costuma dar pH normal; normalizar antes leva a alcalose (bula EUA).
 - Quando usar (choque séptico, acidose lática): [Acidose metabólica, IRA e diálise](#tema-acidose-ira-dialise).
 - Máximo de 16 g/dia abaixo de 60 anos e 8 g/dia acima de 60 (bula BR, Halex Istar).
@@ -39,20 +39,27 @@ atualizado: 2026-12-30
 
 - **Infusão de bicarbonato não é rotina** (UKKA). Esquema: [Distúrbios do potássio](#tema-disturbi-potasio).
 
+### Preparo EV: acidose (infusão)
+
+- Diluir: pode ser somado a outro soro (bula BR); a bula não diz volume nem qual. Abaixo de 2 anos, preferir 4,2% (bula EUA).
+- Concentração: 8,4% = 1 mEq/mL (RENAME).
+- Correr: em 4–8 h, em etapas, com gasometria entre elas (bula BR; bula EUA).
+- Cuidado: **não misturar com catecolaminas (noradrenalina, dopamina, dobutamina) nem soluções com cálcio** (bula BR). Extravasamento causa celulite química e necrose (bula EUA). Se houver cristais, aquecer em banho-maria; desprezar a sobra (bula).
+
+### Preparo EV: bólus (parada, tricíclico)
+
+- Diluir: sem diluição (8,4% = 1 mEq/mL) no adulto.
+- Correr: rápido (bula BR). Abaixo de 2 anos, **10 mL/min já pode causar** hipernatremia e hemorragia intracraniana (bula EUA).
+- Cuidado: lavar a via antes e depois de catecolamina ou cálcio; mesmas incompatibilidades da infusão (bula BR).
+
 ### Cálculo do déficit
 
 - Fórmula do déficit de HCO₃: [Acidose metabólica, IRA e diálise](#tema-acidose-ira-dialise).
 - A resposta a cada dose não é previsível: repor em etapas e conferir antes da próxima (bula BR).
 
-### Diluição e acesso
+### Apresentações
 
 - **8,4% = 1 mEq/mL** (RENAME). Ampola de 10 mL = 10 mEq; frasco de 250 mL = 250 mEq.
-- **Não misturar com noradrenalina, dobutamina nem soluções com cálcio** (precipita ou é incompatível) (bula BR).
-- Evitar extravasamento: celulite química e necrose (bula EUA).
-
-### Velocidade máxima
-
-- Fora de emergência, correr a dose em 4–8 h; rápido só na parada ou quando a acidose pesa mais que a hipernatremia (bula EUA).
 
 ### Quando redosar o exame
 

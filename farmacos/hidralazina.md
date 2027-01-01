@@ -9,7 +9,7 @@ sus: RENAME
 uso: Hipertensão grave quando a via oral não serve ou é preciso baixar a PA com urgência; pré-eclâmpsia grave (ver Pré-eclâmpsia).
 alertas: **Contraindicada em infarto recente, taquicardia grave, dissecção de aorta, valvopatia mitral reumática e lúpus**; cautela no coronariopata (bula BR). **A queda máxima vem em 10–80 min:** medir a PA a cada 5 min antes de repetir (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -20,14 +20,27 @@ atualizado: 2026-12-30
 - A diretriz cita a eclâmpsia como indicação principal (SBC 2025).
 - A bula brasileira titula mais devagar: 5–10 mg EV a cada 20–30 min, máx. 40 mg (bula BR).
 - Observar cerca de 20 min antes de repetir; alvo: queda de ~20% ou PAD 90–100 mmHg (bula BR).
-- Também IM ou em infusão: começar com 200–300 mcg/min; manutenção em geral 50–150 mcg/min (bula BR).
-- Medir PA e FC a cada 5 min; a PA cai em minutos, com máximo em 10–80 min; o efeito dura 2–6 h (bula BR).
 - **Dose menor na insuficiência renal** e cuidado no idoso (bula BR).
 - Na hipertensão intracraniana, baixar a PA pode aumentar a isquemia cerebral (bula BR).
 
 ### Pré-eclâmpsia grave
 
 - Dose e intervalo: [Pré-eclâmpsia e eclâmpsia](#tema-pre-eclampsia-eclampsia).
+- **Divergência:** a conduta dilui 1 ampola em 19 mL de água (1 mg/mL), com máximo de 30 mg; a bula dilui em 9 mL (2 mg/mL) e cita 40 mg (bula BR). Conferir a concentração antes de aspirar.
+
+### Preparo EV: bolus lento
+
+- Diluir: 1 ampola (20 mg) + 9 mL de SF 0,9% ou água para injeção = 2 mg/mL (bula BR). 5–10 mg = 2,5–5 mL (conta).
+- Correr: injeção lenta; a bula não diz em quantos minutos (bula BR).
+- Cuidado: medir PA e FC a cada 5 min; a PA cai em minutos, com máximo em 10–80 min; o efeito dura 2–6 h (bula BR).
+- Cuidado: muda de cor em contato com metal; descartar se mudou de cor (bula EUA).
+
+### Preparo EV: infusão contínua
+
+> [!dose] Começar com 200–300 mcg/min; manutenção em geral 50–150 mcg/min (bula BR)
+
+- Diluir: 1 ampola (20 mg) + 49 mL de SF 0,9% = 0,4 mg/mL (bula BR).
+- Correr (nessa solução, conta): 200–300 mcg/min = 30–45 mL/h; 50–150 mcg/min = 7,5–22,5 mL/h.
 
 ### Pediatria
 
@@ -35,11 +48,9 @@ atualizado: 2026-12-30
 
 > [!dose] Na bula americana: 1,7–3,5 mg/kg/dia EV ou IM, em 4–6 doses (bula EUA)
 
-### Apresentações e preparo
+### Apresentações
 
-- **Ampola de 1 mL = 20 mg (20 mg/mL)** (bula BR). No SUS: só comprimidos de 25 e 50 mg; a forma injetável não está na RENAME 2024 (RENAME).
-- **Diluir para aplicar:** 1 mL + 9 mL de SF 0,9% ou água = 2 mg/mL; 1 mL + 49 mL de SF 0,9% = 0,4 mg/mL (bula BR).
-- Muda de cor em contato com metal: descartar se a solução mudou de cor (bula EUA).
+- **Ampola de 1 mL = 20 mg (20 mg/mL)**, IM ou EV (bula BR). No SUS: só comprimidos de 25 e 50 mg; a forma injetável não está na RENAME 2024 (RENAME).
 
 ## Ajustes
 

@@ -9,7 +9,7 @@ alta_vigilancia: sim
 uso: Analgesia antes e durante a intubação e procedimentos; analgesia de curta duração; sedoanalgesia do paciente intubado.
 alertas: **Depressão respiratória**, maior com benzodiazepínico ou outro depressor; a depressão respiratória pode durar mais que a analgesia (bula BR). **Rigidez da parede torácica** ligada à dose e à velocidade: injetar devagar (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -27,13 +27,26 @@ atualizado: 2026-12-30
 
 - Dose baixa para procedimento de dor leve (bula BR).
 - Pré-medicação: 50–100 mcg IM 30–60 min antes (bula BR).
-- Dor no pós-operatório: 50–100 mcg IM, repetindo em 1–2 h se preciso (bula BR); EV em 1–2 min (bula EUA).
+- Dor no pós-operatório: 50–100 mcg IM, repetindo em 1–2 h se preciso (bula BR); EV lento (bula EUA).
 - 2–20 mcg/kg: espere depressão respiratória com necessidade de ventilação (bula BR).
 - Outro opioide depois: reduzir para 1/4 a 1/3 da dose habitual (bula BR).
 
 ### Sedoanalgesia do intubado
 
-- Infusão e diluição: [Sedoanalgesia pós-intubação](#tema-sedoanalgesia-pos-iot).
+- Dose da infusão: [Sedoanalgesia pós-intubação](#tema-sedoanalgesia-pos-iot); diluição no bloco de infusão abaixo.
+
+### Preparo EV: bolus lento
+
+- Diluir: não é obrigatório; a solução de 50 mcg/mL vai direto (bula BR).
+- Correr: **lento** (bula BR), em 1–2 min (bula EUA).
+- Cuidado: rápido dá rigidez torácica; naloxona, material de intubação e oxigênio à mão (bula BR).
+
+### Preparo EV: infusão contínua
+
+- Diluir: em SF 0,9% a 10 ou 20 mcg/mL, ou em SG 5% a 10 ou 40 mcg/mL (bula BR). A 10 mcg/mL: 20 mL (1.000 mcg) + 80 mL de SF 0,9% (calculado).
+- Correr: dose e mL/h em [Sedoanalgesia pós-intubação](#tema-sedoanalgesia-pos-iot).
+- **Divergência:** essa conduta usa 25 mcg/mL em SF, acima das concentrações que a bula traz para SF.
+- Cuidado: usar em 24 h; **não misturar com outros fármacos** (entre os incompatíveis: fenitoína, pantoprazol, azitromicina) (bula BR).
 
 ### Pediatria
 
@@ -42,11 +55,9 @@ atualizado: 2026-12-30
 - Vale para indução e manutenção; equivale a ~2–3 mcg/kg (bula BR).
 - Segurança não estabelecida abaixo de 2 anos (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **50 mcg/mL**: ampolas de 2 mL = 100 mcg e de 5 mL = 250 mcg; também bolsa de 20 mcg/mL para infusão (bula BR; cristalia-portfolio). A americana tem ampola de 10 mL (bula EUA). 1 mL = 50 mcg; {peso:0.04:mL:1} = 2 mcg/kg.
-- Diluir, se preciso, em SF 0,9% ou SG 5% e usar em 24 h; não misturar com outros produtos (bula BR).
-- Antídoto (naloxona), material de intubação e oxigênio à mão antes de dar (bula BR).
 
 ## Ajustes
 

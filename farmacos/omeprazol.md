@@ -7,7 +7,7 @@ sus: RENAME
 uso: Úlcera péptica, refluxo, H. pylori, proteção com AINE, Zollinger-Ellison e sangramento de úlcera.
 alertas: **Contraindicado com rilpivirina**; evitar com nelfinavir, atazanavir e clopidogrel (bula).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -57,7 +57,6 @@ atualizado: 2026-12-30
 > [!dose] 40 mg EV 1×/dia (bula)
 
 - Vale para úlcera sem sangramento ativo e para o doente grave sem via oral (bula).
-- Reconstituir só com os 10 mL do diluente que acompanha; injetar a 2,5–4 mL/min e usar em até 4 h. Não colocar em soro (bula).
 - Profilaxia de aspiração: 40 mg EV 1 h antes da cirurgia; repetir se atrasar mais de 2 h (bula).
 
 ### Úlcera de estresse
@@ -70,6 +69,13 @@ atualizado: 2026-12-30
 
 - Ajustar pela resposta. Dividir a dose se passar de 80 mg/dia por via oral ou de 60 mg/dia por via EV (bula).
 
+### Preparo EV: injeção lenta
+
+- Diluir: 1 frasco (40 mg) **só com os 10 mL do diluente que acompanha** (bula) = 4 mg/mL (calculado).
+- Correr: 2,5 a 4 mL/min (bula): os 10 mL em 2,5–4 min (calculado).
+- Cuidado: **não colocar em soro**; usar em até 4 h (bula); proteger da luz (bula Oprazon).
+- Para infusão contínua de 8 mg/h, usar [pantoprazol](#farmaco-pantoprazol) ou [esomeprazol](#farmaco-esomeprazol): estas bulas de omeprazol só permitem injeção direta.
+
 ### Pediatria
 
 - Acima de 2 anos e mais de 20 kg, refluxo e esofagite: 20 mg 1×/dia (bula).
@@ -77,7 +83,7 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Cápsula de liberação retardada de 10 e 20 mg no SUS (RENAME). Frasco-ampola de 40 mg com diluente (bula).
+- Cápsula de liberação retardada de 10 e 20 mg no SUS (RENAME). Frasco-ampola de 40 mg com diluente de 10 mL (bula).
 - Antes das refeições. A bula brasileira manda não abrir nem mastigar; a espanhola permite, para quem não engole, abrir em água sem gás ou suco ácido e tomar em até 30 min, sem mastigar os grânulos.
 
 ## Ajustes

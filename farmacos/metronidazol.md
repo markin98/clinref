@@ -6,7 +6,7 @@ marcas:
 uso: Infecções por anaeróbios, amebíase, tricomoníase e vaginose.
 alertas: **Contraindicado na síndrome de Cockayne** (hepatotoxicidade fatal) e **em quem tomou dissulfiram nas últimas 2 semanas** (psicose) (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -59,11 +59,15 @@ atualizado: 2026-12-30
 - Simples, sem supuração; com ou sem ciprofloxacino.
 - Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
 
-### Apresentações e preparo
+### Preparo EV: infusão
 
-- Bolsa de 500 mg/100 mL, pronta, sem adição (bula BR).
-- **Correr a 5 mL/min** (cerca de 20 min); usar na hora, sem guardar o resto (bula BR).
-- Proteger da luz (bula EUA).
+- Diluir: não precisa; bolsa pronta, sem adição de nada (bula BR).
+- Correr: **5 mL/min** (500 mg em 20 min = 300 mL/h, conta) (bula BR).
+- Cuidado: usar na hora, sem guardar o resto (bula BR). Proteger da luz (bula EUA). Não pôr em conexão em série (bula BR).
+
+### Apresentações
+
+- Bolsa de 500 mg/100 mL (bula BR).
 
 ## Ajustes
 

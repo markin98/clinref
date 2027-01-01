@@ -6,7 +6,7 @@ marcas: GlucaGen HypoKit
 uso: Hipoglicemia grave sem acesso venoso ou sem via oral; adjuvante na anafilaxia de quem usa betabloqueador e na intoxicação por betabloqueador.
 alertas: **Contraindicado no feocromocitoma** (crise hipertensiva). **Falha sem glicogênio** (jejum prolongado, álcool, insuficiência adrenal): puncionar e dar glicose.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -40,6 +40,19 @@ atualizado: 2026-12-31
 
 - Estômago e delgado: 0,2–0,5 mg EV ou 1 mg IM; cólon: 0,5–0,75 mg EV ou 1–2 mg IM (ficha técnica espanhola).
 
+### Preparo EV: bólus
+
+- Diluir: reconstituir o frasco de 1 mg com o 1 mL de diluente da seringa; girar até ficar límpido (bula).
+- Concentração: 1 mg/mL. Para 10 mg são 10 frascos.
+- Correr: em bólus; a ficha técnica só traz o uso EV no exame digestivo.
+- Cuidado: usar na hora (bula). Pode subir pressão e frequência cardíaca (ficha técnica espanhola).
+
+### Preparo EV: infusão (fora de bula)
+
+- Diluir: **as fontes não dizem em que nem quanto**; a ficha técnica espanhola manda não infundir.
+- Correr: na dose acima (anafilaxia ou intoxicação por betabloqueador), em bomba.
+- Cuidado: a bula de um SF 0,9% brasileiro (Samtec) declara incompatibilidade com glucagon. Combinar o preparo com a farmácia ou o toxicologista.
+
 ### Pediatria
 
 > [!dose] < 25 kg: 0,5 mg · ≥ 25 kg: 1 mg (máx.) IM ou SC (bula)
@@ -47,10 +60,10 @@ atualizado: 2026-12-31
 - Sem peso: abaixo de 6–8 anos, 0,5 mg; acima, 1 mg (bula).
 - Recém-nascido: dose por peso na conduta de [sinais de perigo no RN](#tema-rn-sinais-de-perigo).
 
-### Apresentações e preparo
+### Apresentações
 
 - GlucaGen HypoKit: frasco com 1 mg (1 UI) de pó + seringa com 1 mL de água (bula).
-- Injetar o diluente no frasco, girar até ficar límpido e aspirar; usar na hora. SC ou IM (bula).
+- SC e IM: reconstituir no próprio kit, aspirar e aplicar na hora (bula).
 - Antes de reconstituir, guardar a 2–8 °C, sem congelar (bula).
 
 ## Ajustes
@@ -118,4 +131,4 @@ atualizado: 2026-12-31
 
 - GlucaGen HypoKit (Novo Nordisk) (bula).
 
-**Fontes:** bula-glucagen, cima-glucagen, sbd-hh-naocritico-2025, rcuk-anafilaxia-2021, anvisa-propranolol, fda-propranolol, ciusss-algoritmo-bb-bcc-2026
+**Fontes:** bula-glucagen, cima-glucagen, sbd-hh-naocritico-2025, rcuk-anafilaxia-2021, anvisa-propranolol, fda-propranolol, ciusss-algoritmo-bb-bcc-2026, samtec-nacl

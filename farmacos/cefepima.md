@@ -6,7 +6,7 @@ marcas:
 uso: Pneumonia, neutropenia febril, ITU, pele e infecção intra-abdominal, com cobertura de *Pseudomonas*.
 alertas: **Neurotoxicidade (encefalopatia, convulsão, estado de mal não convulsivo), às vezes fatal**, sobretudo sem ajuste renal (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -53,13 +53,21 @@ atualizado: 2026-12-30
 - **Sepse, meningite e neutropenia febril:** 50 mg/kg de 8/8 h (bula BR).
 - 1 a 2 meses: 30 mg/kg de 8/8 ou 12/12 h pode ser considerada; experiência limitada (bula BR).
 
-### Apresentações e preparo
+### Preparo EV: injeção direta
+
+- Diluir: 10 mL de ABD, SF ou SG 5% (bula BR).
+- Correr: **3–5 min** (bula BR). Preferida no paciente grave ou com risco de choque (bula BR).
+
+### Preparo EV: infusão
+
+- Diluir: reconstituir em 10 mL e passar para 50–100 mL de SF ou SG 5% (bula BR).
+- Correr: **30 min** (bula BR).
+- Cuidado: estável 4 h em temperatura ambiente ou 3 dias na geladeira (bula BR).
+
+### Apresentações
 
 - Frascos de 1 e 2 g (bula BR).
-- **EV direta:** 10 mL de água, SF ou SG 5%, em 3–5 min; preferida no grave ou com risco de choque (bula BR).
-- **Infusão:** diluir em 50–100 mL de SF ou SG 5% e correr em 30 min (bula BR).
 - **IM:** 1 g em 3 mL; pode ser com lidocaína 1% (bula BR).
-- Solução estável por 4 h em temperatura ambiente (bula BR).
 
 ## Ajustes
 

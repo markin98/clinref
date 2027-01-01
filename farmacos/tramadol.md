@@ -6,7 +6,7 @@ marcas: Tramal; genéricos
 uso: Dor moderada a intensa.
 alertas: **Depressão respiratória**, sobretudo com benzodiazepínico, álcool, gabapentinoide ou outro depressor. **Convulsão e síndrome serotoninérgica.** **Contraindicado** com IMAO (até 14 dias antes), epilepsia não controlada e < 1 ano.
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -29,6 +29,12 @@ atualizado: 2026-12-30
 
 - **400 mg**, salvo circunstância clínica especial (bula BR).
 
+### Preparo EV: injeção lenta ou infusão
+
+- Diluir: opcional, em SF 0,9%, SG 5% ou Ringer lactato; 100 mg (2 mL) + 8 mL = 10 mg/mL (bula BR).
+- Correr: injeção lenta ou infusão (bula BR); injeção em 2–3 min (bula ES). A bula não diz o volume nem o tempo da infusão.
+- Cuidado: **não misturar com diclofenaco, indometacina, fenilbutazona, diazepam, flunitrazepam, midazolam ou nitroglicerina**; descartar a sobra (bula BR).
+
 ### Pediatria
 
 > [!dose] {peso:1-2:mg:0:100} por dose, a cada 6–8 h (bula BR)
@@ -40,8 +46,7 @@ atualizado: 2026-12-30
 
 ### Apresentações e preparo
 
-- Ampola de 50 mg/mL (1 ou 2 mL): EV lenta ou diluída em infusão; também IM e SC (bula BR). EV em 2–3 min (bula ES).
-- Diluir em SF 0,9%, SG 5% ou Ringer lactato; não misturar com diclofenaco, indometacina, diazepam, midazolam ou nitroglicerina (bula BR).
+- Ampola de 50 mg/mL (1 ou 2 mL), para EV, IM ou SC (bula BR).
 - Cápsula de 50 mg (bula ES).
 
 ## Ajustes

@@ -6,7 +6,7 @@ marcas: Akineton; genéricos
 uso: Sintomas extrapiramidais por medicamento (distonia aguda, parkinsonismo por antipsicótico); síndromes parkinsonianas.
 alertas: **Contraindicado:** glaucoma de ângulo fechado; obstrução gastrointestinal, megacolon ou íleo. **Delirium** anticolinérgico, sobretudo no idoso e em dose alta.
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -37,6 +37,12 @@ atualizado: 2026-12-31
 - Repetir a mesma dose injetável após 30 min, dentro do máximo diário (CIMA).
 - **Suspender aos poucos:** a parada brusca pode piorar os sintomas (CIMA).
 
+### Preparo EV: injeção lenta
+
+- Diluir: a bula não diz como nem em quê; a ampola tem 5 mg/mL (bula BR).
+- Correr: EV **lento**; a fonte não diz em quantos minutos (bula BR; CIMA).
+- Cuidado: a via injetável pode baixar a pressão (bula BR). Parar de injetar se os sintomas sumirem; desprezar a sobra da ampola (CIMA).
+
 ### Pediatria
 
 - Injetável IM ou EV lenta, teto por dose: < 1 ano 1 mg; até 6 anos 2 mg; até 10 anos 3 mg; pode repetir em 30 min (bula BR).
@@ -44,11 +50,10 @@ atualizado: 2026-12-31
 - VO, 3–15 anos: 1–2 mg, 1–3 vezes ao dia (bula BR).
 - A bula espanhola considera segurança e eficácia não estabelecidas abaixo de 18 anos (CIMA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 1 mL = 5 mg (lactato de biperideno) (bula BR).
 - Comprimido de 2 mg (cloridrato), divisível (CIMA); liberação prolongada de 4 mg (RENAME).
-- Via IM ou EV lenta; desprezar a sobra da ampola (CIMA).
 
 ## Ajustes
 

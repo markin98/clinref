@@ -7,7 +7,7 @@ marcas: Ciloxan (colírio)
 uso: Infecções urinárias complicadas, abdominais (com metronidazol), ósseas, de pele e respiratórias quando não há opção melhor.
 alertas: **Tendão, neuropatia e sistema nervoso**: lesão incapacitante e às vezes irreversível; **evitar na miastenia** (bula EUA). **Contraindicado com tizanidina** (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -64,11 +64,15 @@ atualizado: 2026-12-30
 - Com metronidazol, ou com anti-TNF na fístula complexa.
 - Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
 
-### Apresentações e preparo
+### Preparo EV: infusão
 
-- Frasco ou bolsa de 200 mg/100 mL e 400 mg/200 mL (2 mg/mL), pronta para uso (bula BR). Comprimido de 250, 500 e 750 mg (bula EUA).
-- **Infundir em pelo menos 60 min**, em veia calibrosa; nunca em bolus (bula BR). Manter hidratado (bula EUA).
-- Tirar da embalagem só na hora (fotossensível) e não refrigerar (bula BR).
+- Diluir: não precisa; solução pronta de 2 mg/mL (bula BR).
+- Correr: **em pelo menos 60 min**, em veia calibrosa; nunca em bolus (bula BR). 400 mg = 200 mL/h ou menos (conta).
+- Cuidado: tirar da embalagem só na hora (fotossensível); não refrigerar (bula BR). Manter hidratado (bula EUA).
+
+### Apresentações
+
+- Frasco ou bolsa de 200 mg/100 mL e 400 mg/200 mL (2 mg/mL) (bula BR). Comprimido de 250, 500 e 750 mg (bula EUA).
 
 ### Colírio — úlcera de córnea e conjuntivite
 

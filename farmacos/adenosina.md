@@ -9,7 +9,7 @@ alta_vigilancia: sim
 uso: Reversão da taquicardia supraventricular paroxística (TSVP), inclusive com via acessória (Wolff-Parkinson-White), depois da manobra vagal. Não reverte flutter, FA nem TV.
 alertas: **Bloqueio AV e assistolia**, às vezes prolongada e fatal — material de reanimação à mão (bula EUA). **Contraindicada na asma e na doença pulmonar broncoconstritiva** (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -20,27 +20,29 @@ atualizado: 2026-12-30
 
 - Tentar antes a manobra vagal (Valsalva), quando cabível (bula BR).
 - Bolus em 1–2 s; 2ª e 3ª doses (12 mg = 2 ampolas) após 1–2 min se a taquicardia persistir (bula BR).
-- Seguir com flush rápido de SF (bula EUA).
 - **Não passar de 12 mg por dose** (bula BR).
 - Alternativa da bula brasileira: 3 mg → 6 mg → 12 mg, com 1–2 min entre elas (bula BR).
-- Direto na veia periférica, ou na via de soro o mais perto possível do paciente (bula EUA).
 - Com 6 mg, 60% reverteram em 1 min; com 12 mg, 92% no total (bula BR).
 - No flutter ou na FA, pode só baixar a resposta ventricular por instantes; não reverte TV (bula BR).
 - A bula brasileira é só para adulto (bula BR).
 - Conduta: [Arritmias e ECG](#tema-arritmias-ecg).
 
+### Preparo EV: bolus rápido
+
+- Diluir: não diluir; 6 mg = 2 mL, 12 mg = 4 mL da ampola de 3 mg/mL (bula BR).
+- Correr: bolus em 1–2 s (bula BR), seguido de flush rápido de SF (bula EUA).
+- Via: veia periférica direta ou, se for pela linha de soro, o mais perto possível do paciente (bula EUA); na criança, periférica ou central (bula EUA).
+- Cuidado: monitor e material de reanimação (bula EUA). **Não refrigerar** (cristaliza); se cristalizar, aquecer até a temperatura ambiente; usar só límpida (bula EUA). Uso único: descartar a sobra (bula BR).
+
 ### Pediatria (< 50 kg)
 
 > [!dose] {peso:0.05-0.1:mg:2:12} EV em bolus rápido · máx. 0,3 mg/kg/dose (bula EUA)
 
-- Periférico ou central, com flush de SF (bula EUA).
 - Sem reversão em 1–2 min: subir 0,05–0,1 mg/kg a cada bolus até reverter ou até o máximo (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
-- **Ampola de 2 mL = 6 mg (3 mg/mL)**, só EV (bula BR).
-- Solução em cloreto de sódio, uso único: descartar a sobra (bula BR).
-- **Não refrigerar** (cristaliza); se cristalizar, aquecer até a temperatura ambiente; usar só límpida (bula EUA).
+- **Ampola de 2 mL = 6 mg (3 mg/mL)** em cloreto de sódio, só EV (bula BR).
 
 ## Ajustes
 

@@ -6,7 +6,7 @@ marcas:
 uso: TV monomórfica estável e FA pré-excitada (WPW); alternativa na taquiarritmia instável que não reverteu com choque.
 alertas: **Hipotensão** com infusão rápida e **QRS/QT alargados** (torsades). Não usar com BAV total, lúpus ou torsades. Uso prolongado: **agranulocitose** e lúpus induzido (bula EUA). Disponibilidade no Brasil não confirmada.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -32,15 +32,25 @@ atualizado: 2026-12-31
 
 > [!dose] 100 mg a cada 5 min (≤ 50 mg/min) ou 500–600 mg em 25–30 min · máx. 1 g no ataque (bula EUA)
 
-- Depois de 500 mg em bolus repetidos, esperar 10 min antes de continuar (bula EUA).
 - Manutenção: 2–6 mg/min (bula EUA).
 - **Parar** se a PA cair 15 mmHg ou mais (bula EUA), ou com QRS 50% mais largo (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: ataque
+
+- Diluir: 1 g até 50 mL com SG 5% = 20 mg/mL (bula EUA).
+- Correr: 1 mL/min (60 mL/h) por 25–30 min = 500–600 mg (bula EUA). **No máximo 50 mg/min** (bula EUA).
+- Em bolus: 100 mg a cada 5 min, diluídos para controlar a velocidade; depois de 500 mg, esperar 10 min (bula EUA).
+- Cuidado: ECG e PA, paciente deitado (bula EUA).
+- Os esquemas de 10–15 mg/kg em 20 min (PROCAMIO, RCUK) não dizem o volume da solução.
+
+### Preparo EV: manutenção
+
+- Diluir: 1 g em 500 mL de SG 5% = 2 mg/mL, ou, com restrição de volume, 1 g em 250 mL = 4 mg/mL (bula EUA).
+- Correr: 2–6 mg/min = 60–180 mL/h na de 2 mg/mL; 30–90 mL/h na de 4 mg/mL (bula EUA; mL/h por conta).
+
+### Apresentações
 
 - Injetável de 100 mg/mL (e frasco de 1 g); diluir sempre antes do EV (bula EUA; EHRA 2025).
-- Ataque: 1 g em 50 mL de SG 5% (20 mg/mL), a 1 mL/min por 25–30 min (bula EUA).
-- Manutenção: 1 g em 500 mL (2 mg/mL), 1–3 mL/min; ou 1 g em 250 mL de SG 5% (4 mg/mL), 0,5–1,5 mL/min (bula EUA).
 - Sem bula brasileira: não confirmei registro nem comercialização no país.
 
 ## Ajustes

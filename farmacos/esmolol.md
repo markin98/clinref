@@ -6,7 +6,7 @@ marcas: Brevibloc
 uso: Controle rápido da frequência em FA/flutter e taquicardia sinusal; taquicardia e hipertensão no perioperatório.
 alertas: **Não dar** com bradicardia sinusal grave, bloqueio AV de 2º–3º grau, doença do nó, IC descompensada, choque cardiogênico ou hipertensão pulmonar. **Verapamil EV perto do esmolol:** parada fatal. **Hipotensão** é muito comum.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -41,15 +41,20 @@ atualizado: 2026-12-31
 - 30 min após a 1ª dose do substituto, reduzir a infusão pela metade; após a 2ª, se o controle se mantiver na 1ª hora, suspender (bula BR).
 - Exemplos da bula: propranolol 10–20 mg 4/4–6/6 h; verapamil 80 mg 6/6 h; digoxina 0,125–0,5 mg 6/6 h (bula BR).
 
+### Preparo EV: bolsa pronta de 10 mg/mL
+
+- Diluir: não diluir; bolsa de 250 mL pronta (2,5 g), sem acrescentar nada (bula BR).
+- Ataque de 0,5 mg/kg = {peso:0.05:mL:1} em 1 min, tirado da própria bolsa pela porta de medicação (70 kg = 3,5 mL) (bula BR). A porta serve só para o primeiro bolus (bula BR).
+- Correr (em bomba): 50 mcg/kg/min = {peso:0.3:mL/h:0}; 200 mcg/kg/min = {peso:1.2:mL/h:0} (conta).
+- Cuidado: usar a bolsa em 24 h depois da 1ª retirada (bula BR). Evitar concentração acima de 10 mg/mL, veia fina e scalp: tromboflebite e necrose no extravasamento (bula BR).
+
 ### Pediatria
 
 - Segurança não estabelecida na bula. O consenso europeu cita, na taquicardia supraventricular, bolus de 100–500 mcg/kg e 25–100 mcg/kg/min (EHRA 2025).
 
-### Apresentações e preparo
+### Apresentações
 
-- Bolsa pronta de 250 mL a 10 mg/mL (2,5 g); não misturar nada nela (bula BR: Brevibloc Diluído).
-- Ataque de 0,5 mg/kg em 70 kg = 3,5 mL, retirado da própria bolsa pela porta de medicação (bula BR).
-- Evitar concentração acima de 10 mg/mL, veia fina e scalp: tromboflebite e necrose no extravasamento (bula BR).
+- Bolsa pronta de 250 mL a 10 mg/mL (2,5 g) (bula BR: Brevibloc Diluído).
 
 ## Ajustes
 

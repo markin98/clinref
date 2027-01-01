@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Trombolítico EV — AVC isquêmico em até 4,5 h, IAM com supra e TEP maciço.
 alertas: **Sangramento grave, inclusive intracraniano e fatal** — afastar hemorragia antes, evitar punções e IM, parar a infusão se sangrar (bula EUA). **Doses diferentes por indicação:** no AVC, nunca passar de 0,9 mg/kg nem de 90 mg (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -41,18 +41,20 @@ atualizado: 2026-12-30
 - Indicação: êmbolo que obstrui o fluxo de um lobo ou de vários segmentos, ou TEP com instabilidade hemodinâmica (bula EUA).
 - Começar a anticoagulação parenteral no fim ou logo depois da infusão, quando o TTPa ou o tempo de trombina voltar a ≤ 2 vezes o normal (bula EUA). Conduta: [TVP e TEP](#tema-tromboembolismo-venoso).
 
+### Preparo EV: AVC, IAM e TEP
+
+- Diluir: reconstituir só com a água que acompanha (1 mg/mL), girando sem agitar (bula BR; bula EUA). Pode ir assim ou diluído em SF 0,9% até no mínimo 0,2 mg/mL; **não diluir em água nem em soro glicosado** (bula BR).
+- Correr: bólus em 1–2 min (bula BR; no AVC a bula americana usa 1 min) e o restante em bomba, nos tempos da dose de cada indicação.
+- Cuidado: **sem outro medicamento na mesma solução nem no mesmo acesso, nem heparina** (bula BR). Extravasou: parar naquela veia (bula EUA). Reconstituído: 24 h na geladeira ou 8 h abaixo de 30 °C, mas o ideal é usar na hora (bula BR).
+- **Divergência:** a bula americana aceita diluir também em SG 5% (a 0,5 mg/mL) e manda usar em até 8 h.
+
 ### Pediatria
 
 - Segurança e eficácia não estabelecidas na criança (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
-- Frasco-ampola de pó com o próprio diluente. **No Brasil: 10 mg + 10 mL, 20 mg + 20 mL e 50 mg + 50 mL** (PCDT; RENAME). A americana tem 50 e 100 mg (bula EUA).
-- Reconstituído, fica a **1 mg/mL**; pode ir assim ou diluído em igual volume de SF 0,9% ou SG 5% (0,5 mg/mL) (bula EUA).
-- Usar só o diluente que vem junto (sem conservante); misturar girando, sem agitar; um pouco de espuma é normal (bula EUA).
-- Bolus: aspirar do frasco reconstituído, tirar de uma via do equipo ou programar a bomba (bula EUA).
-- **Não pôr outro medicamento na mesma solução.** Extravasou: parar naquela veia e tratar no local (bula EUA).
-- Usar em até 8 h depois de reconstituir; descartar a sobra (bula EUA).
+- Frasco-ampola de pó com o próprio diluente. **No Brasil: 10 mg + 10 mL, 20 mg + 20 mL e 50 mg + 50 mL** (bula BR; PCDT; RENAME). A americana tem 50 e 100 mg (bula EUA).
 
 ## Ajustes
 
@@ -120,6 +122,6 @@ atualizado: 2026-12-30
 
 ### Nomes comerciais
 
-- Actilyse; Activase (EUA). Bula brasileira da Actilyse não conferida (o site do fabricante recusou o acesso).
+- Actilyse; Activase (EUA). Bula brasileira da Actilyse conferida em cópia de site de terceiros (bula-actilyse-br).
 
-**Fontes:** ms-pcdt-avc-2023, fda-alteplase, ismp-alta-vigilancia, rename-2024
+**Fontes:** ms-pcdt-avc-2023, fda-alteplase, ismp-alta-vigilancia, rename-2024, bula-actilyse-br

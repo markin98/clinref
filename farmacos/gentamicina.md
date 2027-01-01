@@ -6,7 +6,7 @@ marcas:
 uso: Infecções graves por Gram-negativos e, em associação, endocardite e infecção pélvica.
 alertas: **Ototoxicidade em geral irreversível e nefrotoxicidade** (bula EUA). **Bloqueio neuromuscular e parada respiratória**: cuidado com miastenia, anestesia e bloqueadores (bula BR; a europeia contraindica na miastenia).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -46,12 +46,17 @@ atualizado: 2026-12-30
 - Calcular pela massa magra estimada (bula BR).
 - A europeia usa o peso ideal mais 40% do excesso (CIMA).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: a dose em 50–200 mL de SF ou SG 5%; volume menor na criança (bula BR).
+- Correr: **30 min a 2 h** (bula BR).
+- Em certas situações, direto, sem diluir, em 2–3 min (bula BR).
+- Cuidado: não misturar com outros fármacos no mesmo frasco (bula EUA).
+
+### Apresentações
 
 - Ampola de 40 mg/mL (2 mL = 80 mg) (bula BR); há outras concentrações.
-- **EV:** diluir em 50–200 mL de SF ou SG 5% e infundir em 30 min a 2 h; volume menor na criança (bula BR).
-- Em certas situações, direto em 2–3 min (bula BR). A dose IM é a mesma (bula BR).
-- Não misturar no mesmo frasco com outros fármacos (bula EUA).
+- A dose IM é a mesma da EV (bula BR).
 
 ## Ajustes
 

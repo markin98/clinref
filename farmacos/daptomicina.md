@@ -37,13 +37,22 @@ atualizado: 2027-01-01
 
 - A bula lida não aprova o uso pediátrico; evitar abaixo de 1 ano, por risco muscular e neurológico (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: injeção em 2 minutos (adulto)
+
+- Diluir: reconstituir o frasco de 500 mg com 10 mL de SF 0,9%, sem agitar com força (bula EUA).
+- Concentração: **50 mg/mL** (bula EUA).
+- Correr: **2 min** (bula EUA).
+
+### Preparo EV: infusão
+
+- Diluir: depois de reconstituída, passar para 50 mL de SF 0,9% (bula EUA); Ringer lactato também é compatível (bula EUA).
+- Correr: **30 min** (bula EUA).
+- Cuidado: **incompatível com soro glicosado**; não usar em bomba elastomérica ReadyMED (bula EUA). Reconstituída ou diluída, 12 h em temperatura ambiente (bula EUA).
+- Preparo e estabilidade mudam entre fabricantes: conferir o rótulo (bula EUA).
+
+### Apresentações
 
 - Frasco-ampola de 500 mg, pó liofilizado (CMED).
-- Reconstituir com 10 mL de SF (50 mg/mL), sem agitar com força (bula EUA).
-- EV em 2 min (a 50 mg/mL) ou diluída em SF ou Ringer lactato em 30 min (bula EUA).
-- **Incompatível com soro glicosado** (bula EUA).
-- Preparo e estabilidade mudam entre fabricantes: conferir o rótulo (bula EUA).
 
 ## Ajustes
 

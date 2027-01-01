@@ -55,7 +55,7 @@ atualizado: 2027-01-01
 
 ### Estado de mal epiléptico (EV)
 
-> [!dose] 4 mg EV a 2 mg/min · repetir 1× após 10–15 min (bula injetável)
+> [!dose] 4 mg EV · repetir 1× após 10–15 min (bula injetável)
 
 - Repetir só se a crise continuar ou recorrer (bula injetável).
 - Monitorar sinais vitais, manter via aérea pérvia e ter ventilação assistida disponível (bula injetável).
@@ -70,6 +70,12 @@ atualizado: 2027-01-01
 - EV: pode chegar a 0,05 mg/kg, máximo 4 mg, quando se deseja maior amnésia (bula injetável).
 - Não há recomendação de dose pré-anestésica para menores de 18 anos; reduzir outros depressores do SNC conforme necessário (bula injetável).
 
+### Preparo EV: bolus lento
+
+- Diluir: **obrigatório, com volume igual** de ABD, SF 0,9% ou SG 5%; misturar virando devagar, sem sacudir (bula EUA).
+- Correr: **no máximo 2 mg/min** (4 mg em pelo menos 2 min), direto na veia ou no equipo (bula EUA).
+- Cuidado: via aérea e ventilação à mão; não injetar em artéria; evitar extravasamento. Ampola na geladeira e protegida da luz (bula EUA).
+
 ### Suspensão
 
 - Reduzir gradualmente; a velocidade depende da dose, duração, resposta e sintomas de retirada (bula; ASAM).
@@ -79,9 +85,7 @@ atualizado: 2027-01-01
 
 - Comprimidos de 0,5, 1 e 2 mg (bula); na Espanha, comprimido de 1 mg (CIMA).
 - Injetável de 2 ou 4 mg/mL; contém polietilenoglicol, propilenoglicol e álcool benzílico (bula injetável).
-- Para uso EV, diluir com volume igual de diluente compatível e injetar lentamente, sem exceder 2 mg/min; monitorar respiração e manter suporte ventilatório disponível (bula injetável).
-- Não administrar intra-arterialmente; evitar extravasamento. A formulação é contraindicada em prematuros por conter álcool benzílico (bula injetável).
-- O injetável deve ser armazenado sob refrigeração, protegido da luz (bula injetável).
+- A formulação é contraindicada em prematuros por conter álcool benzílico (bula injetável).
 - **Não está na RENAME** (RENAME). As apresentações brasileiras não foram conferidas.
 
 ## Ajustes

@@ -37,10 +37,17 @@ atualizado: 2027-01-01
 - Terapia adjuvante, de 6 a 17 anos com menos de 50 kg; subir no máximo 10 mg/kg por tomada a cada 2 semanas (bula).
 - A bula brasileira não cobre menores de 6 anos com comprimido nem injetável.
 
-### Apresentações e preparo
+### Preparo EV: infusão em 15 min (toda dose)
+
+- Diluir: a dose (100 mg/mL) em 100 mL de diluente compatível (bula ao paciente do injetável): SF 0,9%, SG 5% ou Ringer lactato (bula FDA).
+- Volume menor (criança): no máximo 15 mg/mL (bula FDA).
+- Correr: em 15 min (bula ao paciente do injetável) = 400 mL/h para 100 mL (calculado; com o volume da dose junto, um pouco mais).
+- Cuidado: diluído, guardar no máximo 4 h entre 15 e 30 °C. Na mesma solução, há dado só com lorazepam, diazepam e valproato (bula FDA).
+
+### Apresentações
 
 - Comprimidos de 500 mg e 1.000 mg (bula).
-- Injetável de 100 mg/mL, frasco de 5 mL (500 mg): diluir em 100 mL e correr em 15 min (bula ao paciente do injetável).
+- Injetável de 100 mg/mL, frasco de 5 mL (500 mg) (bula ao paciente do injetável).
 - VO e EV na mesma dose (bula ao paciente do injetável).
 
 ## Ajustes

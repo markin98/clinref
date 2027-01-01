@@ -9,7 +9,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Psicose e esquizofrenia, agitação psicomotora e mania; náusea e vômito, soluço incoercível; pré-anestésico.
 alertas: **Idoso com demência: aumento de mortalidade; não é aprovada para psicose da demência** (bula EUA). **Síndrome neuroléptica maligna e prolongamento do QT com torsades de pointes, com morte súbita descrita** (bula BR; bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -49,7 +49,7 @@ atualizado: 2026-12-30
 
 > [!dose] 25–50 mg VO 3–4×/dia (bula EUA)
 
-- Se persistir por 2–3 dias, via parenteral: 25–50 mg IM; se ainda persistir, infusão EV lenta de 25–50 mg em 500–1.000 mL de soro fisiológico, com o paciente deitado e a pressão arterial acompanhada de perto (bula EUA).
+- Se persistir por 2–3 dias, via parenteral: 25–50 mg IM; se ainda persistir, EV (bloco de preparo abaixo) (bula EUA).
 
 ### Porfiria aguda intermitente
 
@@ -63,14 +63,23 @@ atualizado: 2026-12-30
 > [!dose] 25–50 mg IM 3–4×/dia (bula EUA)
 
 - **EUA, IM:** em geral junto com barbitúricos; começar com dose baixa e subir conforme a resposta (bula EUA).
-- **EUA, EV:** 25–50 mg diluídos a pelo menos 1 mg/mL, a 1 mg/min (bula EUA).
+- **EUA, EV:** 25–50 mg (preparo no bloco abaixo) (bula EUA).
 - A bula brasileira cita a associação aos barbitúricos no tétano, sem dose (bula BR).
 
 ### Pré-anestésico e intraoperatório
 
 > [!dose] Pré-op: 25–50 mg VO 2–3 h antes ou 12,5–25 mg IM 1–2 h (bula EUA)
 
-- **EUA, durante a cirurgia:** 12,5 mg IM, repetindo em 30 min se necessário e sem hipotensão; ou EV em frações de 2 mg a cada 2 min, sem passar de 25 mg, diluído a 1 mg/mL (1 mL de 25 mg/mL em 24 mL de soro fisiológico) (bula EUA).
+- **EUA, durante a cirurgia:** 12,5 mg IM, repetindo em 30 min se necessário e sem hipotensão; ou EV (bloco de preparo abaixo) (bula EUA).
+
+### Preparo EV: tétano, soluço e cirurgia (só bula EUA)
+
+- **A bula brasileira manda usar só IM** (bula BR, Longactil 2025): o que segue é da bula americana.
+- Diluir: com SF 0,9%, a **pelo menos 1 mg/mL**. Com a ampola brasileira (25 mg/5 mL): 5 mL + 20 mL de SF = 1 mg/mL (calculado). **Nunca sem diluir na veia** (bula EUA).
+- Tétano: 25–50 mg a **1 mg/min** (criança: 1 mg a cada 2 min) (bula EUA).
+- Soluço que não cede com VO nem IM: 25–50 mg em 500–1.000 mL de SF, infusão lenta (bula EUA).
+- Durante a cirurgia: 2 mg por vez a cada 2 min, sem passar de 25 mg (bula EUA).
+- Cuidado: paciente deitado, com a PA acompanhada de perto; não misturar na seringa; proteger a ampola da luz (bula EUA).
 
 ### Pediatria
 
@@ -88,13 +97,13 @@ atualizado: 2026-12-30
 - Reduzir a dose de forma gradual; a suspensão abrupta de doses altas pode causar náusea, vômito, dor de cabeça, ansiedade, agitação, discinesia, distonia, distúrbio de regulação da temperatura e insônia, e pode haver recaída (bula BR).
 - A bula americana descreve gastrite, náusea, vômito, tontura e tremor após a retirada abrupta de doses altas, que se evitam reduzindo aos poucos ou mantendo o antiparkinsoniano por algumas semanas (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil, Amplictil:** comprimido revestido de 25 mg e de 100 mg, blíster com 20; não partir nem mastigar (bula BR).
 - **Brasil, gotas:** solução oral de 40 mg/mL, frasco de 20 mL; 1 mL = 40 gotas e 1 gota = 1 mg de clorpromazina (bula BR).
-- **Brasil, injetável:** ampola de 25 mg/5 mL (5 mg/mL), caixa com 5; contém metabissulfito e sulfito de sódio; segundo uma bula antiga, não conferida na versão vigente (bula BR, injetável).
+- **Brasil, injetável:** ampola de 25 mg/5 mL (5 mg/mL), **só IM**; contém metabissulfito e sulfito de sódio (bula BR, Longactil 2025).
 - **EUA:** comprimido de 10, 25, 50, 100 e 200 mg (os de 100 e 200 mg só para condições neuropsiquiátricas graves); injetável de **25 mg/mL**; concentrado oral de 30 e 100 mg/mL, de uso institucional (bula EUA).
-- **Atenção à concentração:** o injetável brasileiro tem 5 mg/mL e o americano, 25 mg/mL (bula BR, injetável; bula EUA).
+- **Atenção à concentração:** o injetável brasileiro tem 5 mg/mL e o americano, 25 mg/mL (bula BR; bula EUA).
 - **Espanha, Largactil:** comprimido de 25 e 100 mg e gotas de 40 mg/mL; os comprimidos contêm amido de trigo (CIMA).
 - Os comprimidos brasileiros contêm sacarose e o corante amarelo crepúsculo (bula BR).
 - **Está na RENAME 2024** (cloridrato de clorpromazina, ATC N05AA01, componente básico); as concentrações e formas não foram lidas com segurança, porque a tabela extraída do PDF vem desalinhada (RENAME). Farmácia Popular: não conferida.
@@ -102,7 +111,7 @@ atualizado: 2026-12-30
 - Injetar lentamente, fundo, no quadrante superior externo do glúteo; não usar a via subcutânea (bula EUA).
 - Pela hipotensão possível, reservar a via parenteral a pacientes acamados ou a casos agudos ambulatoriais, e manter o paciente deitado por pelo menos 30 min após a injeção (bula EUA).
 - Se houver irritação, diluir com soro fisiológico ou procaína 2%; não é recomendado misturar com outros fármacos na seringa (bula EUA).
-- **Não injetar sem diluir na veia:** a via EV é só para soluço grave, anestesia e tétano (bula EUA).
+- EV: nos EUA, só para soluço grave, anestesia e tétano (bula EUA).
 - O contato com a solução pode causar dermatite de contato; evitar derramar nas mãos ou na roupa (bula EUA).
 - O injetável americano contém metabissulfito e sulfito de sódio, que podem causar reação alérgica, inclusive anafilaxia (bula EUA).
 
@@ -294,4 +303,4 @@ atualizado: 2026-12-30
 | **Eixo hipotálamo-hipófise, receptores D2** | Bloqueia o D2, que normalmente inibe a liberação de prolactina | Hiperprolactinemia: irregularidade menstrual, ginecomastia, galactorreia, queda da libido e perda de massa óssea (Meyer 2025) |
 | **Célula β pancreática e células hipotalâmicas sensíveis à glicose, receptores D2** | Bloqueia o D2 | Pior controle glicêmico, com risco de síndrome metabólica e diabetes (Meyer 2025) |
 
-**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-clorpromazina, fda-clorpromazina-inj, fda-clorpromazina-conc, cima-clorpromazina, anvisa-amplictil, anvisa-amplictil-inj, rename-2024, anvisa-rdc-985-2025, meyer-2025
+**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-clorpromazina, fda-clorpromazina-inj, fda-clorpromazina-conc, cima-clorpromazina, anvisa-amplictil, anvisa-amplictil-inj, rename-2024, anvisa-rdc-985-2025, meyer-2025, cristalia-longactil-inj

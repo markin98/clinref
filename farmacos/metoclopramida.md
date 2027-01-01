@@ -7,7 +7,7 @@ marcas: Plasil, Aristopramida; genéricos
 uso: Náusea e vômito (quimioterapia, radioterapia, pós-operatório, enxaqueca) e gastroparesia diabética; curso curto, até 5 dias.
 alertas: **Discinesia tardia**, muitas vezes irreversível: o risco sobe com a duração e a dose total (bula EUA). **Distonia e outros extrapiramidais**, mais em criança e jovem, mesmo com uma dose (CIMA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,8 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] 10 mg EV lento ou IM a cada 8 h (bula BR)
 
-- **EV em ≥ 3 min**: rápida, causa ansiedade e agitação intensas, depois sonolência (bula BR). Intervalo mínimo de 6 h, mesmo se vomitar (CIMA).
-- Ter material de reanimação: a injetável pode causar bradicardia e parada (bula BR).
+- Intervalo mínimo de 6 h, mesmo se vomitar (CIMA).
 - VO: 10 mg até 3×/dia (EMA 2013).
 - Inclui a náusea da enxaqueca (ver [Cefaleia](#tema-cefaleia)) e a profilaxia na radioterapia (CIMA).
 - Profilaxia no pós-operatório: 10 mg, dose única (CIMA).
@@ -41,6 +40,13 @@ atualizado: 2026-12-30
 - **30 mg ou 0,5 mg/kg por dia** (CIMA).
 - **Até 5 dias** (EMA 2013).
 
+### Preparo EV: injeção lenta
+
+- Diluir: a bula não manda diluir (bula BR).
+- Concentração da ampola: 5 mg/mL (2 mL = 10 mg).
+- Correr: **no mínimo 3 min**; rápida causa ansiedade e agitação intensas, depois sonolência (bula BR).
+- Cuidado: não misturar com outro medicamento na mesma aplicação; ter material de reanimação, porque pode causar bradicardia e parada (bula BR).
+
 ### Pediatria
 
 > [!dose] {peso:0.1-0.15:mg:1:10} por dose, até 3×/dia (EMA 2013)
@@ -53,7 +59,6 @@ atualizado: 2026-12-30
 ### Apresentações e preparo
 
 - Ampola de 2 mL = 10 mg (5 mg/mL) · comprimido de 10 mg · solução oral de 4 mg/mL (RENAME).
-- Não misturar na mesma seringa ou aplicação (bula BR).
 - Líquidos orais concentrados já causaram superdose em criança: conferir o volume (EMA 2013).
 
 ## Ajustes

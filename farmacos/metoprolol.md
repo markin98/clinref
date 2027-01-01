@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: IAM confirmado ou suspeito em paciente hemodinamicamente estável, seguido de metoprolol VO; controle da frequência na FA, no flutter e na taquicardia de QRS estreito (ver Arritmias).
 alertas: **Contraindicado em BAV de 2º ou 3º grau, IC descompensada, choque cardiogênico e bradicardia importante; no IAM, também com FC < 45, PR > 0,24 s ou PAS < 100** (bula BR). **Bradicardia, pausa, BAV e parada:** reduzir ou parar (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -20,16 +20,26 @@ atualizado: 2026-12-30
 > [!dose] 3 bolus de 5 mg EV, com 2 min entre eles (bula BR)
 
 - Começar na unidade coronariana assim que o quadro hemodinâmico estabilizar (bula BR).
-- Monitorar PA, FC e ECG durante os bolus (bula EUA).
 - Tolerou os 15 mg: **50 mg VO 6/6 h**, a partir de 15 min após o último bolus, por 48 h; depois 100 mg 12/12 h. Não tolerou: VO com dose menor (bula BR).
 - Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 
 ### Controle da frequência (FA, flutter, taquicardia de QRS estreito)
 
-> [!dose] Até 5 mg EV a 1–2 mg/min · repetir a cada 5 min (bula BR)
+> [!dose] Até 5 mg EV · repetir a cada 5 min (bula BR)
 
 - Em geral bastam 10–15 mg no total; 20 mg ou mais dificilmente ajudam (bula BR).
 - Escolha do fármaco: [Arritmias e ECG](#tema-arritmias-ecg).
+
+### Preparo EV: bolus
+
+- Diluir: não precisa; 5 mg = 5 mL da ampola de 1 mg/mL (bula BR).
+- Correr: nas arritmias, 1–2 mg/min (5 mg em 2,5–5 min, conta); no IAM, 3 bolus com 2 min entre eles (bula BR).
+- Cuidado: PA, FC e ECG durante a injeção (bula EUA). Proteger da luz, não congelar; descartar a sobra (bula EUA).
+
+### Preparo EV: diluído
+
+- Diluir: 40 mL (8 ampolas = 40 mg) em 1.000 mL de SF 0,9%, SG 5% ou Ringer (bula BR).
+- Correr: a bula não diz a velocidade dessa solução.
 
 ### Troca para via oral
 
@@ -39,11 +49,9 @@ atualizado: 2026-12-30
 
 - Experiência limitada em crianças (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Ampola de 5 mL = 5 mg (1 mg/mL)** (bula BR). No SUS: comprimidos; a ampola não está na RENAME 2024 (RENAME).
-- Pode ir sem diluir; ou 40 mL (8 ampolas) em 1.000 mL de SF, SG 5% ou Ringer (bula BR).
-- Proteger da luz, não congelar; descartar a sobra (bula EUA).
 
 ## Ajustes
 

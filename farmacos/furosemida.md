@@ -8,7 +8,7 @@ marcas: Lasix, genéricos
 uso: Congestão na IC descompensada; adjuvante no edema agudo de pulmão; edema de cirrose e de doença renal.
 alertas: **Contraindicada na anúria, hipovolemia ou desidratação, hipocalemia ou hiponatremia graves e pré-coma hepático** (bula BR). Diurese excessiva causa colapso e distúrbio eletrolítico grave: dosar eletrólitos e creatinina (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -35,12 +35,14 @@ atualizado: 2026-12-30
 - Sem diurese suficiente: subir 20 mg por vez, **com 2 h** entre as doses; achada a dose, 1–2 vezes ao dia (bula BR).
 - IM só em caso excepcional; passar para VO assim que possível (bula BR).
 
-### Velocidade e dose alta
+### Preparo EV: bolus lento e infusão
 
 > [!dose] No máximo 4 mg/min (bula BR)
 
-- Creatinina > 5 mg/dL: no máximo 2,5 mg/min (bula BR).
-- Diluente: SF 0,9%; precipita com pH abaixo de 7 (bula BR).
+- Diluir: pode ir sem diluir; se diluir, em SF 0,9% (precipita com pH abaixo de 7). A bula não diz o volume (bula BR).
+- Correr: **no máximo 4 mg/min** (40 mg em pelo menos 10 min, conta); com creatinina > 5 mg/dL, **no máximo 2,5 mg/min** (bula BR).
+- Cuidado: não misturar com outro fármaco na seringa nem na infusão; proteger da luz (bula BR).
+- Cuidado: não correr na mesma via com labetalol, ciprofloxacino ou milrinona (precipita) (bula EUA).
 
 ### Pediatria
 
@@ -50,12 +52,9 @@ atualizado: 2026-12-30
 - A bula americana vai até 6 mg/kg, subindo 1 mg/kg a cada ≥ 2 h (bula EUA).
 - **Prematuro:** em geral não passar de 1 mg/kg/dia (ototoxicidade); risco de nefrocalcinose e de canal arterial persistente (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Ampola de 2 mL = 20 mg (10 mg/mL)**, EV ou IM (bula BR). No SUS: injetável 10 mg/mL e comprimido 40 mg (RENAME).
-- Não misturar com outros fármacos na seringa nem na infusão (bula BR).
-- **Precipita em meio ácido:** não correr na mesma via com labetalol, ciprofloxacino ou milrinona (bula EUA).
-- Proteger da luz (bula BR).
 
 ## Ajustes
 

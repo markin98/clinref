@@ -6,7 +6,7 @@ marcas: Difenidrin
 uso: Reações alérgicas, quando se precisa da via parenteral.
 alertas: **Na anafilaxia é adjuvante: a adrenalina IM vem primeiro**. **Contraindicada na asma aguda** (bula).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,13 +18,19 @@ atualizado: 2026-12-30
 - Até 100 mg por dose se necessário (bula).
 - Anafilaxia: [conduta](#tema-anafilaxia-alergia).
 
+### Preparo EV: bolus
+
+- Diluir: a bula não diz.
+- Correr: a bula não diz a velocidade.
+- Cuidado: EV rápido pode baixar a PA ([anafilaxia](#tema-anafilaxia-alergia)).
+
 ### Pediatria
 
 > [!dose] A partir de 2 anos: 5 mg/kg/dia, em 3–4 doses (bula)
 
 - IV ou IM profunda; total {peso:5:mg:0:300} por dia, máximo 300 mg (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 50 mg/mL, 1 mL; uso IM ou IV (bula).
 

@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Trombolítico EV em bolus único — AVC isquêmico em até 4,5 h e IAM com supra.
 alertas: **Sangramento grave, inclusive intracraniano e fatal** (bula EUA). **A dose do AVC é metade da do IAM:** AVC no máximo 25 mg; IAM no máximo 50 mg — conferir a tabela da indicação (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -49,16 +49,19 @@ atualizado: 2026-12-30
 - No IAM extenso, escolher **ou** trombólise **ou** angioplastia primária: tenecteplase seguida de angioplastia planejada teve mais morte, choque e insuficiência cardíaca que a angioplastia sozinha. Angioplastia de resgate ou eletiva depois continua possível (bula EUA).
 - Conduta: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda).
 
+### Preparo EV: bólus único
+
+- Diluir: reconstituir só com o diluente que vem junto (5 mg/mL), jato no pó, girar **sem agitar** (bula EUA).
+- Correr: em 5 s, direto na via (bula EUA).
+- Cuidado: **precipita em soro glicosado**: lavar a via com SF 0,9% antes e depois. Reconstituir na hora; se não usar logo, 2–8 °C por até 8 h; descartar a sobra (bula EUA).
+
 ### Pediatria
 
 - Segurança e eficácia não estabelecidas na criança (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
-- Frasco-ampola de pó com diluente: **25 mg + 5,2 mL** ou **50 mg + 10 mL** de água estéril; reconstituído, fica a **5 mg/mL** (bula EUA). No SUS: 30, 40 e 50 mg (RENAME).
-- Usar só o diluente que vem junto; dirigir o jato ao pó e girar devagar — **não agitar**; espuma leve é normal (bula EUA).
-- **Lavar com SF 0,9% antes e depois** se a via tiver soro glicosado: precipita (bula EUA).
-- Bolus direto na via, em 5 s. Sem conservante: reconstituir na hora; se não usar logo, geladeira (2–8 °C) e usar em até 8 h. Descartar a sobra (bula EUA).
+- Frasco-ampola de pó com diluente: **25 mg + 5,2 mL** ou **50 mg + 10 mL** de água estéril (bula EUA). No SUS: 30, 40 e 50 mg (RENAME).
 
 ## Ajustes
 

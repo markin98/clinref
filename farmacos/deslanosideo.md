@@ -8,7 +8,7 @@ marcas: Deslanol; Cedilanide
 uso: Insuficiência cardíaca aguda ou crônica, sobretudo com FA ou flutter de resposta rápida; taquicardia supraventricular paroxística (bula BR).
 alertas: **Intoxicação digitálica é comum**, sobretudo com hipocalemia: bradicardia, bloqueio AV e arritmia ventricular (bula BR). **Não dar cálcio EV no paciente digitalizado** (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -30,16 +30,21 @@ atualizado: 2026-12-30
 
 > [!dose] 0,4 mg/dia (0,2–0,6), IM; EV é possível (bula BR)
 
+### Preparo EV: injeção lenta
+
+- Diluir: a bula não diz diluente nem volume.
+- Correr: **sempre devagar**; a bula não diz em quantos minutos (bula BR).
+- Cuidado: ECG e potássio; não dar cálcio EV no digitalizado (bula BR). Proteger da luz (bula BR).
+
 ### Pediatria
 
 > [!dose] Rápida: 0,02–0,04 mg/kg/dia em 1–3 doses (bula BR)
 
 - Por peso: {peso:0.02-0.04:mg/dia:2:2}. EV ou IM.
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 2 mL = 0,4 mg (0,2 mg/mL) (bula BR).
-- EV sempre devagar (bula BR).
 - Já houve falta: a única fabricante informou indisponibilidade ao InCor em 2021 (InCor).
 
 ## Ajustes

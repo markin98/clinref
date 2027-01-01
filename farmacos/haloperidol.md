@@ -37,8 +37,9 @@ atualizado: 2027-01-01
 - **IM, Espanha:** repetir até o controle; 15 mg/dia bastam na maioria (CIMA).
 - **VO, Espanha:** 5–10 mg, repetidos a cada 12 h se preciso, máximo de 20 mg/dia (CIMA).
 - Passar para a via oral assim que possível: na Espanha, na proporção 1:1 (CIMA); nos EUA, a dose parenteral das 24 h anteriores serve de estimativa inicial, com a primeira dose oral 12–24 h após a última injeção (bula EUA).
-- A bula brasileira indica o uso na agitação psicomotora, mas não traz dose IM nem de agitação aguda; a bula do injetável brasileiro não foi conferida (bula BR).
-- **Via EV: não é aprovada nos EUA.** Se usada, monitorar o ECG para QTc e arritmias (bula EUA, injetável); a ficha espanhola recomenda só a via IM e, se EV, ECG contínuo (CIMA).
+- **Brasil, injetável:** 2,5–5 mg IM, repetindo de hora em hora se preciso, embora 4–8 h costumem bastar (bula BR, Halo 2025).
+- **Via EV: fora da bula — a brasileira e a espanhola recomendam só IM, e a americana não aprova** (bula BR, Halo 2025; CIMA; bula EUA). Se usada, ECG contínuo. Nenhuma traz diluição nem velocidade.
+- **Divergência:** condutas de náusea e delirium citam haloperidol EV.
 - Conduta: [agitação aguda](#tema-agitacao).
 
 ### Delirium
@@ -136,7 +137,8 @@ atualizado: 2027-01-01
 - Decanoato: injeção IM profunda, agulha 21 G; conferir cor (amarelo-pálido a pêssego) e ausência de partículas; conservar em temperatura ambiente, sem refrigerar nem congelar, ao abrigo da luz (bula EUA, decanoato).
 - Injetável de lactato: conservar a 20–25 °C, sem congelar, ao abrigo da luz (bula EUA, injetável).
 - Está na RENAME: comprimidos de 1 e 5 mg e soluções oral e injetável (RENAME). A tabela extraída está desalinhada; a concentração de cada forma e o decanoato por nome não foram conferidos.
-- As bulas brasileiras foram lidas em cópia de terceiros; a versão vigente no bulário da Anvisa não foi conferida, e a bula brasileira do injetável de lactato não foi encontrada.
+- **Brasil, injetável de lactato:** 5 mg/mL, ampola de 1 mL, **só IM** (bula BR, Halo 2025).
+- As bulas dos comprimidos, das gotas e do decanoato foram lidas em cópia de terceiros; a versão vigente no bulário da Anvisa não foi conferida.
 
 ### Associações
 
@@ -314,4 +316,4 @@ atualizado: 2027-01-01
 | **Zona de gatilho quimiorreceptora (área postrema)** | Bloqueia a dopamina na zona de gatilho | Efeito antiemético (bula BR) |
 | **Canais cardíacos hERG** | Bloqueia o canal em estudos in vitro; em animais, cerca de 0,3 mg/kg EV prolongou o QTc, com Cmáx 4–8 vezes a máxima terapêutica | Prolongamento de QTc e risco de torsades, maior com dose alta e via EV (bula BR; bula EUA) |
 
-**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023, chembl, abp-agitacao-2019
+**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023, chembl, abp-agitacao-2019, cristalia-halo

@@ -6,7 +6,7 @@ marcas:
 uso: Profilaxia cirúrgica e infecções por bactérias suscetíveis (pele, urina, osso, endocardite).
 alertas: **Anafilaxia**, com reação cruzada em até 10% dos alérgicos a penicilina (bula EUA); a brasileira contraindica com alergia a penicilina (bula BR).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -44,13 +44,21 @@ atualizado: 2026-12-30
 - **Profilaxia de endocardite:** 25 mg/kg EV 30 min antes (bula BR).
 - **Profilaxia cirúrgica (10–17 anos):** menos de 50 kg, 1 g; 50 kg ou mais, 2 g (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: injeção direta
+
+- Diluir: 1 g em 10 mL de ABD (cerca de 94 mg/mL) (bula BR).
+- Correr: **3–5 min** (bula BR).
+
+### Preparo EV: infusão
+
+- Diluir: reconstituir em 10 mL de ABD e passar para 50–100 mL de SF ou SG 5% (bula BR).
+- Correr: **30–60 min** (bula BR).
+- Cuidado: não misturar com outro fármaco, nem com aminoglicosídeo; reconstituída, 12 h em temperatura ambiente protegida da luz (bula BR). **A solução IM com lidocaína não pode ir na veia** (bula BR).
+
+### Apresentações
 
 - Frasco de 1 g, IM ou EV; 48,3 mg de sódio por grama (bula BR).
-- **EV direta:** 10 mL de água, em 3–5 min (bula BR).
-- **Infusão:** reconstituir em 10 mL e diluir em 50–100 mL de SF ou SG 5%; correr em 30–60 min (bula BR).
-- **IM:** 2,5 mL de água ou lidocaína 0,5%; a solução com lidocaína **não pode ir na veia** (bula BR).
-- Estável 12 h em temperatura ambiente, protegida da luz; não misturar com aminoglicosídeo (bula BR).
+- **IM:** 2,5 mL de ABD ou lidocaína 0,5% (bula BR).
 
 ## Ajustes
 

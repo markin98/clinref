@@ -6,7 +6,7 @@ marcas: Glucantime
 uso: Leishmaniose visceral (calazar) e tegumentar.
 alertas: **Alarga o QT e pode causar arritmia fatal**: ECG antes e durante. **Dose sempre em mg de antimônio (Sb⁵⁺)**, não do sal (MS; bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -37,10 +37,15 @@ atualizado: 2026-12-31
 - Em centro de referência, com avaliação otorrinolaringológica (MS).
 - Lesão de laringe: internar nos primeiros 3 dias, pela piora inflamatória inicial (MS).
 
-### Apresentações e preparo
+### Preparo EV: injeção lenta ou infusão
+
+- Diluir: não precisa diluir (bula). Se diluir: em 100 mL de SG 5% (MS).
+- Correr: sem diluir, em **pelo menos 5 min**, com agulha fina (MS; bula); diluído, em cerca de 30 min (MS).
+- Cuidado: estabilidade e incompatibilidade, a bula não diz. ECG antes e durante (ver alerta).
+
+### Apresentações
 
 - Ampola de 5 mL com 1,5 g do sal (300 mg/mL) = **405 mg de Sb⁵⁺ (81 mg/mL)** (MS; bula).
-- EV sem diluir em pelo menos 5 min, ou diluído em 100 mL de SG 5% em cerca de 30 min (MS).
 - IM: alternar os locais, de preferência glúteo; no desnutrido ou com plaquetas baixas, preferir EV (MS).
 - Repouso relativo e sem álcool durante o tratamento (MS).
 

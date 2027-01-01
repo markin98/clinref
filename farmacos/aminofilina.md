@@ -6,7 +6,7 @@ marcas: Minoton; genérico (aminofilina)
 uso: Asma quase fatal sem resposta (com especialista); bradicardia do transplantado ou da lesão medular.
 alertas: **Margem estreita**: arritmia e convulsão. **Quem já usa teofilina não recebe ataque.** Injetar devagar.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -38,6 +38,18 @@ atualizado: 2026-12-31
 
 - Conduta: [Arritmias](#tema-arritmias-ecg). No transplantado, não usar atropina.
 
+### Preparo EV: ataque
+
+- Diluir: pode ir sem diluir, devagar, ou em SF 0,9% ou SG 5% (bula). A bula não diz o volume.
+- Correr: em 20 min (SIGN 158); **nunca mais de 25 mg/min** (≈ 1 mL/min da ampola pura, conta) (bula).
+- Cuidado: diluída, usar em 24 h (bula).
+
+### Preparo EV: infusão contínua
+
+- Diluir: em SF 0,9% ou SG 5% (bula). A bula não diz a concentração.
+- Correr: pela dose em mg/kg/h (acima); usar bomba e anotar a concentração preparada.
+- Cuidado: trocar a solução em até 24 h (bula).
+
 ### Pediatria
 
 > [!dose] 5 mg/kg EV em 20 min · depois 1 mg/kg/h (SIGN 158)
@@ -45,10 +57,10 @@ atualizado: 2026-12-31
 - Crise grave sem resposta a broncodilatador e corticoide em dose máxima, com ECG; sem ataque se usa teofilina (SIGN 158). Teto pela velocidade: 25 mg/min (bula).
 - Não usar abaixo de 6 meses (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 10 mL, 24 mg/mL (240 mg) (bula).
-- EV lenta, ou diluída em SF 0,9% ou SG 5% (usar em 24 h). IM dói: só se indispensável (bula).
+- IM dói: só se indispensável (bula).
 
 ## Ajustes
 

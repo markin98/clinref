@@ -6,7 +6,7 @@ marcas:
 uso: Pneumonia, infecção urinária complicada, prostatite e pele, quando a quinolona se justifica.
 alertas: **Tendão, neuropatia e sistema nervoso**: lesões incapacitantes, às vezes irreversíveis; suspender no primeiro sinal (bula EUA). **Evitar na miastenia gravis** (piora a fraqueza, inclusive respiratória) (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -39,13 +39,16 @@ atualizado: 2026-12-30
 - Sinusite bacteriana: 750 mg por 5 dias ou 500 mg por 10–14 dias, só sem alternativa (bula EUA).
 - Epididimite: ver [IST](#tema-ist).
 
-### Apresentações e preparo
+### Preparo EV: infusão
 
-- **EV:** bolsa pronta de 500 mg/100 mL (5 mg/mL), sem diluir (bula BR).
-- **Infundir em pelo menos 60 min (250 ou 500 mg) ou 90 min (750 mg)**; nunca em bolus, IM ou SC (bula BR).
-- Não misturar nem correr outro fármaco na mesma linha; lavar o equipo entre um e outro (bula BR).
-- Comprimidos de 250, 500 e 750 mg (bula EUA).
-- Tomar 2 h antes ou 2 h depois de antiácido com Mg/Al, sucralfato, ferro ou zinco (bula EUA).
+- Diluir: não precisa; bolsa pronta de 5 mg/mL (bula BR). Dose de 750 mg = 150 mL (conta).
+- Correr: **pelo menos 60 min (250 ou 500 mg) ou 90 min (750 mg)**; nunca em bolus, IM ou SC (bula BR).
+- Cuidado: não misturar nem correr outro fármaco na mesma linha; lavar o equipo entre um e outro (bula BR).
+
+### Apresentações
+
+- EV: bolsa de 500 mg/100 mL (bula BR). Comprimidos de 250, 500 e 750 mg (bula EUA).
+- Oral: tomar 2 h antes ou 2 h depois de antiácido com Mg/Al, sucralfato, ferro ou zinco (bula EUA).
 - Manter hidratado (cristalúria) (bula EUA).
 
 ## Ajustes

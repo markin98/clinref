@@ -6,7 +6,7 @@ marcas:
 uso: Candidíase e criptococose.
 alertas: **QT longo e torsades**: contraindicado com pimozida, quinidina e eritromicina (bula BR). **Hepatotoxicidade**, rara e às vezes fatal (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -57,12 +57,16 @@ atualizado: 2026-12-30
 - **Até 2 semanas de vida:** mesma dose em mg/kg a cada 72 h; 3ª e 4ª semanas, a cada 48 h (bula BR).
 - A americana usa 25 mg/kg e depois 12 mg/kg/dia na candidemia (≥ 3 meses); menor de 3 meses, 25 e depois 12 mg/kg/dia (IG ≥ 30 semanas) ou 9 (< 30) (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: não precisa; solução pronta de 2 mg/mL em SF (bula BR).
+- Correr: **no máximo 10 mL/min** (200 mg em 10 min ou mais; 400 mg em 20 min ou mais, conta) (bula BR).
+- Cuidado: não se recomenda misturar outro fármaco na infusão (bula BR). Cada 200 mg tem 15 mmol de sódio (bula BR).
+
+### Apresentações
 
 - VO e EV usam a **mesma dose** (bula BR).
-- **EV:** solução pronta de 2 mg/mL em SF; correr a no máximo **10 mL/min** (bula BR). Cada 200 mg tem 15 mmol de sódio (bula BR).
-- Não se recomenda misturar outro fármaco na infusão (bula BR).
-- Suspensão de 10 e 40 mg/mL; pode tomar com ou sem comida (bula EUA).
+- EV: solução de 2 mg/mL (bula BR). Suspensão de 10 e 40 mg/mL; pode tomar com ou sem comida (bula EUA).
 
 ## Ajustes
 

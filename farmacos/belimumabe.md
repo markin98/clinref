@@ -6,7 +6,7 @@ marcas: Benlysta
 uso: Lúpus ativo e nefrite lúpica, junto do tratamento padrão.
 alertas: **Infecção, reação infusional e depressão ou ideação suicida** (bula FDA).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -21,6 +21,13 @@ atualizado: 2026-12-31
 ### Lúpus ativo
 
 - Adjuvante quando há atividade apesar do tratamento padrão; **não incorporado ao SUS** para lúpus (PCDT).
+
+### Preparo EV: infusão em 1 h
+
+- Diluir: reconstituir com ABD, 1,5 mL no frasco de 120 mg e 4,8 mL no de 400 mg (80 mg/mL); girar de leve, sem agitar (10–30 min). Completar 250 mL com SF 0,9%, SF 0,45% ou Ringer lactato (bula BR).
+- Até 40 kg: pode ser 100 mL, sem passar de 4 mg/mL (bula BR).
+- Correr: 1 h (bula BR) = 250 mL/h (calculado). **Nunca rápido nem em bolus** (bula BR).
+- Cuidado: **nunca em glicose** (incompatível); no máximo 8 h entre a reconstituição e o fim da infusão; proteger da luz solar direta; reação infusional: reduzir ou parar (bula BR).
 
 ### Apresentações
 
@@ -58,4 +65,4 @@ atualizado: 2026-12-31
 
 - Benlysta, entre outros (CMED).
 
-**Fontes:** pcdt-lupus-2022, sbr-nefrite-lupica-2024, fda-belimumabe, cmed-pmc-2026
+**Fontes:** pcdt-lupus-2022, sbr-nefrite-lupica-2024, fda-belimumabe, cmed-pmc-2026, bula-benlysta

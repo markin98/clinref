@@ -6,7 +6,7 @@ marcas: Dramin; genéricos
 uso: Náusea, vômito, vertigem e cinetose.
 alertas: **Sedação e efeito anticolinérgico:** cuidado no idoso, em prostatismo e glaucoma de ângulo fechado. **Menor de 2 anos:** contraindicada a ampola EV brasileira (bula BR).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -23,21 +23,27 @@ atualizado: 2026-12-30
 
 > [!dose] 30 mg EV a cada 4–6 h (bula BR)
 
-- Ampola de 10 mL com piridoxina e glicose (Dramin B6 DL): diluir em 10 mL de SF 0,9% e injetar em pelo menos 2 min; só EV (bula BR).
 - Bula americana, com ampola de 50 mg/mL: 50 mg a cada 4 h (bula FDA).
 
 - 100 mg a cada 4 h se a sonolência for aceitável ou desejada (bula FDA).
-- **EV:** diluir cada 50 mg (1 mL) em 10 mL de SF 0,9% e injetar em 2 min (bula FDA).
 
 ### Máximo diário
 
 - VO, adulto: **400 mg** (bula ES).
 
+### Preparo EV: injeção lenta
+
+- Diluir: 1 ampola B6 DL (30 mg em 10 mL) em 10 mL de SF 0,9% (bula BR) = 20 mL com 1,5 mg/mL (calculado). Na criança, a dose calculada em 10 mL de SF 0,9% (bula BR).
+- Ampola de 50 mg/mL: cada 50 mg (1 mL) em 10 mL de SF 0,9% (bula FDA).
+- Correr: no mínimo 2 min (bula BR; bula FDA). A bula brasileira também admite infusão em solução compatível, como SF, sem dizer volume nem tempo.
+- Cuidado: nunca intra-arterial (bula FDA). A fórmula B6 DL tem frutose: pode ser fatal na intolerância hereditária (bula BR).
+- **Divergência:** a conduta de [náuseas e hiperêmese na gestação](#tema-nauseas-hiperemese-gestacao) usa 30 a 50 mg a cada 6 h, máx. 200 mg/dia; a bula brasileira da B6 DL dá 30 mg a cada 4–6 h no adulto.
+
 ### Pediatria
 
 > [!dose] EV: {peso:1.25:mg:1:30} a cada 6 h; máx. 300 mg/dia (bula BR)
 
-- Acima de 2 anos; diluir em 10 mL de SF 0,9% e injetar em pelo menos 2 min (bula BR).
+- Acima de 2 anos (bula BR); preparo no bloco acima.
 - **Menores de 2 anos: contraindicado** (bula BR).
 - Via IM, a bula americana usa a mesma dose por peso (bula FDA).
 
@@ -48,7 +54,8 @@ atualizado: 2026-12-30
 ### Apresentações e preparo
 
 - Comprimido de 50 mg (bula ES).
-- Injetável de 50 mg/mL; nunca intra-arterial (bula FDA).
+- Dramin B6 DL: ampola de 10 mL com 30 mg de dimenidrinato, com piridoxina e glicose; só EV (bula BR).
+- Injetável americano de 50 mg/mL (bula FDA).
 - Conferir se a ampola do serviço é de uso EV.
 
 ## Ajustes

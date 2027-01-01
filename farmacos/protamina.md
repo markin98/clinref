@@ -6,7 +6,7 @@ marcas: Prostamina 1000, Protamina 1000
 uso: Neutralizar a heparina não fracionada (e, em parte, a enoxaparina) no sangramento ou na cirurgia.
 alertas: **Injeção rápida derruba a PA e causa anafilaxia**: no máx. 50 mg em 10 min. **Excesso anticoagula.** Risco maior: alergia a peixe, insulina NPH, exposição prévia, vasectomia.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -31,10 +31,15 @@ atualizado: 2026-12-31
 
 - Mesma proporção, ajustada por tempo de trombina ou TTPa (bula).
 
-### Apresentações e preparo
+### Preparo EV: injeção lenta
+
+- Diluir: vai direto da ampola (10 mg/mL); a bula não pede diluição (bula).
+- Correr: **até 50 mg em cerca de 10 min**; em geral 1 mL em 1 a 3 min (bula). Acima de 1 mL/min há mais reação (bula).
+- Cuidado: ter como tratar choque e anafilaxia; ver a aba Segurança.
+
+### Apresentações
 
 - Ampola de 5 mL, 10 mg/mL (50 mg = 5.000 UI de protamina) (bula).
-- EV direto e lento: até 50 mg em cerca de 10 min; em geral 1 mL em 1 a 3 min (bula). Acima de 1 mL/min há mais reação (bula).
 
 ## Ajustes
 

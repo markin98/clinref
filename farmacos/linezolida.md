@@ -6,7 +6,7 @@ marcas:
 uso: Infecções por gram-positivos resistentes (MRSA, enterococo resistente à vancomicina), EV ou VO.
 alertas: **Síndrome serotoninérgica** com ISRS, tricíclicos, opioides e outros; **contraindicada com IMAO** nos últimos 14 dias (bula BR). **Mielossupressão:** hemograma semanal (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -31,11 +31,16 @@ atualizado: 2026-12-30
 - Pele não complicada: menor de 5 anos, a cada 8 h; de 5 a 11 anos, a cada 12 h (VO) (bula EUA).
 - Prematuro com menos de 7 dias de vida começa a cada 12 h (bula BR).
 
-### Apresentações e preparo
+### Preparo EV: infusão
 
-- Bolsa pronta de 600 mg/300 mL (2 mg/mL) (bula EUA); correr em 30–120 min (bula BR).
-- Compatível com SF, glicose 5% e Ringer lactato; não pôr aditivos (bula BR).
-- Incompatível em Y com anfotericina B, clorpromazina, diazepam, fenitoína e sulfametoxazol-trimetoprim, entre outros; não misturar com ceftriaxona (bula BR).
+- Diluir: não precisa; bolsa pronta de 600 mg/300 mL (bula BR).
+- Correr: **30–120 min** (bula BR).
+- Cuidado: não pôr aditivos; SF, glicose 5% e Ringer lactato são compatíveis; **incompatível em Y** com anfotericina B, clorpromazina, diazepam, pentamidina, eritromicina, fenitoína e sulfametoxazol-trimetoprim; não misturar com ceftriaxona (bula BR).
+- Cuidado: manter protegida da luz até o uso e usar logo depois de aberta (bula BR).
+
+### Apresentações
+
+- Bolsa de 600 mg/300 mL (2 mg/mL) (bula BR).
 
 ## Ajustes
 
