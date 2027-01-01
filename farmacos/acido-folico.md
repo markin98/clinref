@@ -40,6 +40,7 @@ atualizado: 2026-12-30
 
 > [!dose] Menor de 1 ano: {peso:500:mcg:0:15000} (500 mcg/kg) 1×/dia (bula)
 
+- A bula não dá máximo para o lactente; o cálculo trava em 15 mg, o teto do adulto na má absorção (bula AEMPS).
 - Acima de 1 ano, como o adulto (bula).
 
 ### Apresentações e preparo

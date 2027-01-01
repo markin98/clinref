@@ -3,7 +3,7 @@ titulo: PCR na criança
 area: ped
 ordem: 8
 tags: parada cardiorrespiratória PCR pediátrica PALS RCP desfibrilação cardioversão adrenalina amiodarona bradicardia taquicardia tubo traqueal lactente
-fontes: rcuk-pls-2025, rcuk-ped-alg-2025
+fontes: rcuk-pls-2025, rcuk-ped-alg-2025, kacpr-pals-2025
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -39,7 +39,7 @@ Use na criança sem sinais de vida, ou com FC < 60 e má perfusão apesar de oxi
 | Fármaco | Dose EV/IO | Quando | Cuidados |
 |---|---|---|---|
 | [Adrenalina](#farmaco-adrenalina) 1:10.000 | {peso:10:mcg:0:1000} = {peso:0.1:mL:1:10} | Após o 3º choque; repetir a cada 3–5 min | 1 mL da ampola de 1 mg/mL + 9 mL de SF. Flush |
-| [Amiodarona](#farmaco-amiodarona) | 1ª: {peso:5:mg:0:300} · 2ª: {peso:5:mg:0:150} | Após o 3º e o 5º choque | Bolus com flush |
+| [Amiodarona](#farmaco-amiodarona) | 1ª: {peso:5:mg:0:300} · 2ª: {peso:5:mg:0:150} | Após o 3º e o 5º choque | Bolus com flush. A tabela de fármacos da RCUK admite 300 mg também na 2ª; a diretriz, 150 mg |
 | [Lidocaína](#farmaco-lidocaina) | {peso:1:mg:0:100} — máx. 100 mg (dose do adulto, RCUK) | Alternativa à [amiodarona](#farmaco-amiodarona) | |
 
 ### 3. Ritmo não chocável — AESP, assistolia, FC < 60
@@ -95,7 +95,10 @@ Hipóxia, hipovolemia, hipo/hipercalemia e outros distúrbios (cálcio, magnési
 | Arritmia instável por hipercalemia, com pulso | [Gluconato de cálcio 10%](#farmaco-gluconato-calcio) {peso:0.5:mL:1:30} em 5–10 min |
 | Refratária, com recurso disponível | Considerar RCP extracorpórea |
 
-> [!nota] Bicarbonato e [adrenalina](#farmaco-adrenalina) pelo tubo traqueal não têm dose nas fontes desta conduta. Priorizar acesso EV ou IO.
+| Via ou fármaco de exceção | Dose | Quando usar | Cuidados |
+|---|---|---|---|
+| [Bicarbonato de sódio 8,4%](#farmaco-bicarbonato-sodio) | {peso:1:mEq:0} EV/IO lento — sem máx. definido na fonte | **Não é rotina:** hipercalemia, hipermagnesemia, intoxicação por tricíclico ou outro bloqueador de canal de sódio (Coreia 2025) | Só com ventilação adequada |
+| [Adrenalina](#farmaco-adrenalina) 1 mg/mL pelo tubo traqueal | {peso:0.1:mg:1:2.5} = {peso:0.1:mL:1:2.5} | Só sem acesso EV ou IO (Coreia 2025; a RCUK não traz essa via) | Seguir com 5 mL de SF e 5 ventilações. **10 vezes a dose EV em mg** |
 
 ### 6. Com pulso — bradicardia e taquicardia
 
@@ -106,7 +109,7 @@ Hipóxia, hipovolemia, hipo/hipercalemia e outros distúrbios (cálcio, magnési
 
 | Fármaco | Dose | Quando | Cuidados |
 |---|---|---|---|
-| [Atropina](#farmaco-atropina) | {peso:20:mcg:0:500} | Bradicardia vagal ou por doença de condução | Não é rotina |
+| [Atropina](#farmaco-atropina) | {peso:20:mcg:0:500} | Bradicardia vagal ou por doença de condução | Não é rotina. A tabela da RCUK admite até 600 mcg no adolescente |
 | [Adenosina](#farmaco-adenosina) | {peso:0.1-0.2:mg:1:12}; depois {peso:0.3:mg:1:18} | Taquicardia supraventricular | Flush rápido e ECG; 2ª dose após 1 min ou mais (máx. 12–18 mg). Recém-nascido: 150 mcg/kg, até 300 mcg/kg |
 | [Amiodarona](#farmaco-amiodarona) | {peso:5:mg:0:300} em mais de 20 min | Antes da 3ª cardioversão | Com cardiologista pediátrico |
 

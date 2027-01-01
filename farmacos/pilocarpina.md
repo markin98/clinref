@@ -14,7 +14,8 @@ atualizado: 2026-12-31
 ### Glaucoma (colírio)
 
 - Concentração e frequência definidas pelo médico conforme a pressão (bula brasileira).
-- Na crise de ângulo fechado, os esquemas estão em [glaucoma](#tema-glaucoma) e [olho vermelho](#tema-olho-vermelho). A bula brasileira **contraindica no glaucoma por bloqueio pupilar**: decidir com o oftalmologista.
+- Na crise de ângulo fechado com suspeita de bloqueio pupilar, a diretriz europeia indica o colírio a 2%, sem uso intensivo, e só depois de começar a baixar a pressão se ela for de 40 mmHg ou mais (egs-glaucoma-2025). Esquemas em [glaucoma](#tema-glaucoma) e [olho vermelho](#tema-olho-vermelho).
+- **Não usar no fechamento causado pelo cristalino ou atrás dele**: piora (egs-glaucoma-2025). A bula brasileira contraindica também no bloqueio pupilar.
 - Ocluir o canal lacrimal prolonga o efeito e reduz absorção (bula brasileira).
 
 ### Boca seca na síndrome de Sjögren (oral)
@@ -95,4 +96,4 @@ atualizado: 2026-12-31
 
 - Agonista muscarínico direto: contrai a íris e o músculo ciliar, abre a malha trabecular e facilita a saída do humor aquoso; estimula glândulas exócrinas (bulas).
 
-**Fontes:** bula-pilocarpina-allergan, dailymed-salagen, cima-salagen, eular-sjogren-rsl-2019
+**Fontes:** bula-pilocarpina-allergan, dailymed-salagen, cima-salagen, eular-sjogren-rsl-2019, egs-glaucoma-2025

@@ -20,7 +20,7 @@ atualizado: 2026-12-31
 
 ### Pediatria
 
-- Abaixo de 12 anos: {peso:0.2:mg:1:100} 1×/dia; faixa 0,25–1 mg/kg/dia (fda-minoxidil).
+- Abaixo de 12 anos: início {peso:0.2:mg:1:50} 1×/dia; faixa 0,25–1 mg/kg/dia; **máx. 50 mg/dia** (fda-minoxidil).
 
 ## Segurança
 

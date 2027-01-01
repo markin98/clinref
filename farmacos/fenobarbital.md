@@ -45,7 +45,7 @@ atualizado: 2026-12-30
 
 > [!dose] Estado de mal: 15–20 mg/kg EV em 10–15 min (bula BR)
 
-- Por peso: {peso:15-20:mg:0}; sem máx. definido na fonte.
+- Por peso: {peso:15-20:mg:0:1000} — **máx. 1 g por dose** na criança (CHOC 2026, que usa 20 mg/kg; a bula brasileira não traz teto).
 - **Recém-nascido:** a formulação com álcool benzílico (caso da americana) não é recomendada, pelo risco de "gasping" fatal (bula EUA).
 - Outras crises agudas: 3–5 mg/kg/dia IM ou EV (bula BR).
 
@@ -134,4 +134,4 @@ atualizado: 2026-12-30
 
 - Gardenal; genéricos.
 
-**Fontes:** fda-fenobarbital, aes-estado-de-mal, rename-2024, cristalia-fenocris
+**Fontes:** fda-fenobarbital, aes-estado-de-mal, rename-2024, cristalia-fenocris, choc-estado-de-mal-2026

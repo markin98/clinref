@@ -24,7 +24,7 @@ atualizado: 2026-12-31
 ### Como aplicar
 
 - Lavar o ferimento com água e sabão antes (MS).
-- Infiltrar dentro e ao redor de todas as lesões; se forem muitas, diluir em SF 0,9%, de preferência até o dobro (máx. 3 vezes) (MS).
+- Infiltrar dentro e ao redor de todas as lesões; se forem muitas, diluir em SF 0,9% o quanto for preciso para infiltrar, sem proporção máxima rígida e sem passar da dose em UI/kg (MS, NT 35/2026).
 - O que não couber: IM, no grupo muscular mais próximo da lesão, **nunca no mesmo músculo da vacina**; menor de 2 anos, face lateral da coxa (MS).
 - Se for suturar, infiltrar 1 h antes (MS).
 
@@ -59,4 +59,4 @@ atualizado: 2026-12-31
 
 - Anticorpos de equinos imunizados, que neutralizam o vírus no local antes de chegar às terminações nervosas (MS).
 
-**Fontes:** ms-gvs6-v3
+**Fontes:** ms-gvs6-v3, ms-nt35-2026-raiva

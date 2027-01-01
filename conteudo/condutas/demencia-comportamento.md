@@ -55,7 +55,7 @@ Faixas do consenso da ABN para demência de Alzheimer grave.
 
 | Fármaco | Dose no idoso e teto | Quando usar | Riscos e cuidados |
 |---|---|---|---|
-| [Risperidona](#farmaco-risperidona) | Ver ficha (bula: alvo 1 mg/dia, até 2 mg/dia) | 1ª escolha | AVC, morte, extrapiramidal. A ABN cita 1–3 mg/dia na demência grave: acima da bula |
+| [Risperidona](#farmaco-risperidona) | Início na ficha. Demência grave: 1–3 mg/dia (ABN). A bula vai só até 2 mg/dia (alvo 1) | 1ª escolha | AVC, morte, extrapiramidal; subir só se preciso |
 | [Quetiapina](#farmaco-quetiapina) | Começar em 25 mg/dia; 100–200 mg/dia; teto 200 mg | Alternativa; psicose que corta o sono | Sedação, hipotensão, QT, metabólico; evidência mais fraca |
 
 - Aripiprazol é alternativa (ABN); a faixa do consenso é alta para idoso — conferir a [ficha](#farmaco-aripiprazol).
@@ -73,7 +73,7 @@ Faixas do consenso da ABN para demência de Alzheimer grave.
 | Fármaco | Dose no idoso e teto | Quando usar | Riscos e cuidados |
 |---|---|---|---|
 | [Trazodona](#farmaco-trazodona) | 50 mg à noite (estudo de 2 semanas) | Alzheimer moderada a grave; efeito modesto | Sedação, queda, hipotensão |
-| [Zolpidem](#farmaco-zolpidem) ou [zopiclona](#farmaco-zopiclona) | Dose de idoso na ficha | Só curto prazo (até 14 dias) | Queda, confusão |
+| [Zolpidem](#farmaco-zolpidem) ou [zopiclona](#farmaco-zopiclona) | Dose de idoso na ficha | Só curto prazo: até 14 dias (ABN; a bula da zopiclona admite até 4 semanas) | Queda, confusão |
 
 - [Melatonina](#farmaco-melatonina) até 10 mg não melhorou o sono na Alzheimer.
 

@@ -123,10 +123,10 @@ Use diante de pessoa vivendo com HIV (ou com teste reagente): iniciar TARV, susp
 |---|---|---|---|
 | [Fluconazol](#farmaco-fluconazol) | 100 mg/dia por 7–14 dias | Candidíase só oral, leve a moderada | Alternativa: [nistatina](#farmaco-nistatina) suspensão 5 mL 4–5x/dia |
 | [Fluconazol](#farmaco-fluconazol) | 200–400 mg/dia VO, ou 400 mg/dia EV se disfagia importante; 7–14 dias | Candidíase esofágica | Dose do PCDT (a bula brasileira fala em 50–100 mg/dia por 14–30 dias). Refratária: anidulafungina 200 mg/dia ou [anfotericina](#farmaco-anfotericina-b) lipídica |
-| [Ganciclovir](#farmaco-ganciclovir) | {peso:5:mg:0} EV 12/12 h por 3–6 semanas, até resolver — sem máx. definido na fonte | CMV digestivo (CD4 < 50; úlcera bem delimitada) | **Neutropenia**; alternativa VO: valganciclovir 900 mg 12/12 h |
+| [Ganciclovir](#farmaco-ganciclovir) | {peso:5:mg:0} EV 12/12 h por 3–6 semanas, até resolver — sem máx. definido na fonte | CMV digestivo (CD4 < 50; úlcera bem delimitada) | **Neutropenia**; alternativa VO: [valganciclovir](#farmaco-valganciclovir) 900 mg 12/12 h |
 | [Aciclovir](#farmaco-aciclovir) | 400 mg VO 8/8 h por 7–10 dias | Herpes esofágico (vesículas, úlceras pequenas "em vulcão") | — |
 
-- **Retinite por CMV** (CD4 < 50): escotomas, baixa de visão. Fundoscopia com pupila dilatada; ganciclovir {peso:5:mg:0} EV 12/12 h por 14–21 dias, depois valganciclovir 900 mg/dia até CD4 > 100 e carga viral indetectável por mais de 3 meses; sem máx. definido na fonte.
+- **Retinite por CMV** (CD4 < 50): escotomas, baixa de visão. Fundoscopia com pupila dilatada; ganciclovir {peso:5:mg:0} EV 12/12 h por 14–21 dias, depois [valganciclovir](#farmaco-valganciclovir) 900 mg/dia até CD4 > 100 e carga viral indetectável por mais de 3 meses; sem máx. definido na fonte.
 
 ### 6. Profilaxia primária por CD4
 

@@ -53,7 +53,7 @@ atualizado: 2026-12-30
 - Amiodarona ou digoxina para controle agudo da frequência (RCUK).
 - Dose e cardioversão: [Arritmias e ECG](#tema-arritmias-ecg).
 
-- A bula brasileira dosa por peso: ataque de 5 mg/kg ({peso:5:mg:0:1200}) em SG 5% em 20 min a 2 h; manutenção de 10–20 mg/kg/dia, até 1.200 mg (bula BR); ataque máx. 1.200 mg.
+- A bula brasileira dosa por peso: ataque de 5 mg/kg ({peso:5:mg:0:1200}) em SG 5% em 20 min a 2 h; manutenção de 10–20 mg/kg/dia, até 1.200 mg em 24 h; o ataque pode ser repetido 2–3 vezes em 24 h (bula BR). Não há máximo para o ataque na bula: o cálculo acima para em 1.200 mg, o teto diário da manutenção.
 
 ### Troca para via oral
 

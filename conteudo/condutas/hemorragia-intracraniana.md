@@ -3,7 +3,7 @@ titulo: Hemorragia intracraniana (AVE hemorrágico)
 area: neuro
 ordem: 3
 tags: HIC AVC hemorrágico hematoma intraparenquimatoso pressão arterial reversão de anticoagulação plaquetas ICH Score neurocirurgia cerebelar hidrocefalia
-fontes: eso-eans-hic-2025, nice-avc, kim-bae-hic-2016, ncs-edema-cerebral
+fontes: eso-eans-hic-2025, nice-avc, kim-bae-hic-2016, ncs-edema-cerebral, br-lixiana-dd, ema-ondexxya
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -42,7 +42,8 @@ Use diante de adulto com hemorragia intraparenquimatosa **espontânea** (não tr
 |---|---|
 | [Varfarina](#farmaco-varfarina) (INR alterado) | **[Complexo protrombínico](#farmaco-complexo-protrombinico) + [vitamina K](#farmaco-vitamina-k) EV**; alvo INR < 1,3 em até 1 h |
 | [Dabigatrana](#farmaco-dabigatrana) | Idarucizumabe imediato |
-| [Apixabana](#farmaco-apixabana), [rivaroxabana](#farmaco-rivaroxabana), [edoxabana](#farmaco-edoxabana) | Reversor específico; a ESO sugere considerar andexanete (apixabana ou rivaroxabana há < 15 h) |
+| [Apixabana](#farmaco-apixabana), [rivaroxabana](#farmaco-rivaroxabana) | A ESO sugere considerar andexanete (última dose há < 15 h); sem ele, [complexo protrombínico](#farmaco-complexo-protrombinico) |
+| [Edoxabana](#farmaco-edoxabana) | Sem reversor específico: [complexo protrombínico](#farmaco-complexo-protrombinico) |
 | Antiagregante | **Não transfundir plaquetas** |
 
 - Doses e alternativas: [Reversão de anticoagulação](#tema-reversao-anticoagulacao).

@@ -33,6 +33,10 @@ atualizado: 2026-12-31
 - Até 30% dos que responderam perdem o efeito anticonvulsivante, muitas vezes em 3 meses; ajustar a dose pode recuperá-lo (bula).
 - Estado de mal epiléptico: [crise convulsiva](#tema-crise-convulsiva).
 
+### Agitação aguda
+
+- Dose oral e máximo próprios, acima do teto do pânico: [agitação aguda](#tema-agitacao).
+
 ### Suspensão
 
 > [!dose] Pânico: tirar 0,125 mg 2×/dia a cada 3 dias até parar (bula)

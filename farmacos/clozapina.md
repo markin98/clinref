@@ -16,7 +16,7 @@ atualizado: 2026-12-30
 
 ### Esquizofrenia resistente ao tratamento
 
-> [!dose] 12,5 mg 1–2×/dia; usual 300–450 · máx. 900 mg/dia (bula)
+> [!dose] 12,5 mg 1–2×/dia; usual 300–450 · máx. 800 mg/dia (PCDT); bula: 900
 
 - **Definição (BR):** ausência de melhora com pelo menos dois antipsicóticos, em doses e tempo adequados, ou intolerância aos clássicos por reações neurológicas graves e intratáveis (extrapiramidais ou discinesia tardia) (bula BR).
 - **Definição (EUA):** pacientes gravemente doentes que não respondem de forma adequada ao tratamento antipsicótico padrão; usar só nesses casos, pelo risco de neutropenia grave e de convulsão (bula EUA).
@@ -24,7 +24,7 @@ atualizado: 2026-12-30
 - **Início (BR):** 12,5 mg uma ou duas vezes no primeiro dia e 25 a 50 mg no segundo; se tolerado, subir 25 a 50 mg por dia até 300 mg/dia em 2 a 3 semanas. Depois, se preciso, 50 a 100 mg a cada 3 a 4 dias ou, de preferência, por semana (bula BR).
 - **Início (EUA):** 12,5 mg uma ou duas vezes ao dia; se tolerado, subir 25 a 50 mg por dia até **150 a 225 mg duas vezes ao dia** (300 a 450 mg/dia) ao fim de duas semanas. Depois, até 100 mg uma ou duas vezes por semana (bula EUA).
 - **Faixa usual (BR):** em doses fracionadas; alguns respondem com menos, outros precisam de até 600 mg/dia. A parte maior pode ir à noite (bula BR).
-- **Teto:** 450 mg duas vezes ao dia. No Brasil, acima de 450 mg/dia aumenta a chance de reações adversas, sobretudo convulsões (bula BR; bula EUA).
+- **Teto:** 800 mg/dia nos PCDT de esquizofrenia, bipolar e esquizoafetivo; as bulas vão a 450 mg duas vezes ao dia. No Brasil, acima de 450 mg/dia aumenta a chance de reações adversas, sobretudo convulsões (bula BR; bula EUA).
 - **Titulação cautelosa e dose dividida** reduzem hipotensão, convulsão e sedação; a dose deve ser a menor eficaz (bula BR; bula EUA).
 - **Manutenção (BR):** depois do efeito máximo, muitos pacientes se mantêm com doses menores; reduzir com cuidado e manter por, no mínimo, 6 meses. Com dose total até 200 mg/dia, pode-se dar uma vez à noite (bula BR).
 - **Com ou sem alimento** (bula EUA; bula BR).
@@ -247,4 +247,4 @@ atualizado: 2026-12-30
 | **Córtex frontal, receptor α2A** | Antagonismo α2A; o α2A predomina no córtex frontal (Reynolds 2025) | Em animais, o α2A está ligado à cognição (Reynolds 2025) |
 | **Glândula salivar, receptores muscarínicos** | Ação agonista da clozapina e da norclozapina; o α2 central inibe a salivação muscarínica (Reynolds 2025; Morrison 2025) | Hipersalivação, o efeito adverso mais comum (Morrison 2025) |
 
-**Fontes:** fda-clozaril, anvisa-leponex, rename-2024, anvisa-rdc-985-2025, morrison-2025, reynolds-2025
+**Fontes:** pcdt-esquizofrenia-2013, pcdt-tab1-2016, ms-pcdt-esquizoafetivo-2021, fda-clozaril, anvisa-leponex, rename-2024, anvisa-rdc-985-2025, morrison-2025, reynolds-2025

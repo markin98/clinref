@@ -30,7 +30,9 @@ atualizado: 2026-12-30
 
 ### Hemorragia pós-parto
 
-> [!dose] 1 g EV · repetir 1 g se o sangramento seguir ou voltar (WOMAN)
+> [!dose] 1 g EV em 10 min · repetir 1 g se o sangramento seguir ou voltar (OMS 2025)
+
+- A bula brasileira pede no máximo 50 mg/min (1 g em 20 min); a diretriz usa 10 min (oms-hpp-consolidada-2025).
 
 - O quanto antes depois do início do sangramento; repetir se continuar após 30 min, ou parar e voltar em até 24 h (WOMAN).
 - Reduziu a morte por sangramento (1,5% contra 1,9%), sobretudo quando dado em até 3 h do parto; não reduziu histerectomia (WOMAN).
@@ -42,7 +44,7 @@ atualizado: 2026-12-30
 
 ### Extração dentária na hemofilia
 
-> [!dose] {peso:10:mg:0:1000} EV antes · depois 3–4×/dia por 2–8 dias (bula) — máx. 1 g por dose, a dose do adulto
+> [!dose] {peso:10:mg:0:1000} EV antes · depois 3–4×/dia por 2–8 dias (bula) — máx. 1 g por dose, o topo da dose do adulto na fibrinólise local (bula brasileira: 500–1.000 mg, 3×/dia)
 
 - A primeira logo antes da extração; as seguintes, na mesma dose, EV (bula).
 
@@ -124,4 +126,4 @@ atualizado: 2026-12-30
 
 - Transamin; Cyklokapron (EUA).
 
-**Fontes:** fda-acido-tranexamico, fresenius-acido-tranexamico, crash-2, crash-3, woman, halt-it, rename-2024
+**Fontes:** fda-acido-tranexamico, fresenius-acido-tranexamico, crash-2, crash-3, woman, halt-it, rename-2024, oms-hpp-consolidada-2025

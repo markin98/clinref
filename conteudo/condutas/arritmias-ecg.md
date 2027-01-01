@@ -3,7 +3,7 @@ titulo: Arritmias e ECG
 area: cardio
 ordem: 1
 tags: taquicardia bradicardia FA flutter TSV TV torsades cardioversão desfibrilação OSACO adenosina amiodarona atropina WPW pré-excitação
-fontes: rcuk-als-2025, acc-aha-fa-2023, esc-fa-2024, sg-acls-2026, fda-adenosina, fda-amiodarona, fda-atropina, fda-lidocaina, fda-metoprolol, fda-diazepam-inj, fda-midazolam, fda-fentanil, abedin-wct-2021, khatib-qt-2021, hoevelmann-2018, cinier-bradi-2021, fresenius-amiodarona
+fontes: rcuk-als-2025, acc-aha-fa-2023, esc-fa-2024, sg-acls-2026, fda-adenosina, fda-amiodarona, fda-atropina, fda-lidocaina, fda-metoprolol, fda-diazepam-inj, fda-midazolam, fda-fentanil, ehra-antiarritmicos-2025, cristalia-brevibloc, abedin-wct-2021, khatib-qt-2021, hoevelmann-2018, cinier-bradi-2021, fresenius-amiodarona, fda-lidocaina-antiarritmica
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -116,7 +116,7 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 | **[Metoprolol](#farmaco-metoprolol)** | **2,5–5 mg EV em 2 min**, até 3 doses | 1ª linha | Contraindicações na ficha |
 | [Diltiazem](#farmaco-diltiazem) | {peso:0.25:mg:0} EV em 2 min; repetir com {peso:0.35:mg:0}; depois 5–15 mg/h — sem máx. definido na fonte | FE > 40% | **Não usar na FE reduzida** |
 | [Verapamil](#farmaco-verapamil) | **5–10 mg EV em ≥ 2 min** (pode repetir 2 vezes); depois 5 mg/h, até 20 mg/h | FE > 40% | **Não usar na FE reduzida** |
-| [Esmolol](#farmaco-esmolol) | {peso:500:mcg:0} em 1 min; depois {peso:50-300:mcg/min:0} — sem máx. definido; titular pela resposta | Quando se quer meia-vida curta (9 min) | Hipotensão |
+| [Esmolol](#farmaco-esmolol) | {peso:500:mcg:0} em 1 min; depois {peso:50-200:mcg/min:0}; máx. {peso:300:mcg/min:0} (EHRA 2025) | Quando se quer meia-vida curta (9 min) | Hipotensão. A bula brasileira não recomenda passar de 200 mcg/kg/min na taquicardia |
 | **[Amiodarona](#farmaco-amiodarona)** | **150–300 mg EV em 1 h**; depois 10–50 mg/h por 24 h | Paciente crítico ou outras falharam | Pode cardioverter: considerar anticoagulação |
 
 #### Controle do ritmo
@@ -126,7 +126,7 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| **[Amiodarona](#farmaco-amiodarona)** | {peso:5-7:mg:0:1200} ou 300 mg EV de ataque; depois 1.200–3.000 mg em infusão nas 24 h — ataque por peso máx. 1.200 mg (bula BR) | Cardioversão química no estável | Reverte em 8–12 h; hipotensão, bradicardia, QT longo |
+| **[Amiodarona](#farmaco-amiodarona)** | {peso:5-7:mg:0:1200} ou 300 mg EV de ataque; depois 1.200–3.000 mg em infusão nas 24 h — o cálculo por peso para em 1.200 mg, o teto diário da manutenção na bula BR; para o ataque ela não fixa máximo | Cardioversão química no estável | Reverte em 8–12 h; hipotensão, bradicardia, QT longo |
 
 #### Anticoagulação
 
@@ -146,7 +146,7 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 |---|---|---|---|
 | [Procainamida](#farmaco-procainamida) | {peso:10-15:mg:0:1000} EV em 20 min | 1ª opção da RCUK | Hipotensão, QT longo; evitar somar com [amiodarona](#farmaco-amiodarona) |
 | **[Amiodarona](#farmaco-amiodarona)** | **150 mg EV em 10 min**, repetir se voltar; depois 1 mg/min por 6 h e 0,5 mg/min por 18 h | [Procainamida](#farmaco-procainamida) indisponível ou contraindicada | A RCUK usa 300 mg em 10–60 min e 900 mg em 24 h; **não usar com QT longo** |
-| **[Lidocaína](#farmaco-lidocaina)** | {peso:1-1.5:mg:0:100} EV em bolus (25–50 mg/min) — máx. 100 mg (RCUK) | Alternativa (ex.: QT longo) | Parar se PR ou QRS alargarem |
+| **[Lidocaína](#farmaco-lidocaina)** | {peso:1-1.5:mg:0:100} EV em bolus (25–50 mg/min) — máx. 100 mg por bolus (bula EUA) | Alternativa (ex.: QT longo) | Parar se PR ou QRS alargarem |
 
 > [!aviso] **Cocaína:** sem betabloqueador; QRS largo pede bicarbonato ([toxíndromes](#tema-toxindromes-antidotos)).
 
@@ -170,7 +170,7 @@ Use diante de taquicardia ou bradicardia com pulso; sem pulso, ir para [Parada c
 
 #### TV polimórfica com QT normal
 
-- [Amiodarona](#farmaco-amiodarona) 150 mg em 15 min ou [lidocaína](#farmaco-lidocaina) {peso:1-1.5:mg:0:100}; instável: desfibrilar; lidocaína: máx. 100 mg (RCUK).
+- [Amiodarona](#farmaco-amiodarona) 150 mg em 15 min ou [lidocaína](#farmaco-lidocaina) {peso:1-1.5:mg:0:100}; instável: desfibrilar; lidocaína: máx. 100 mg por bolus (bula EUA).
 
 ### 8. Bradicardia com sinal de gravidade
 

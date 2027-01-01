@@ -3,7 +3,7 @@ titulo: Neutropenia febril e síndrome de lise tumoral
 area: infecto
 ordem: 10
 tags: neutropenia febril oncologia quimioterapia cefepima cefepime piperacilina tazobactam meropenem vancomicina MASCC CISNE lise tumoral Cairo-Bishop hipercalemia hiperfosfatemia hipocalcemia hiperuricemia alopurinol rasburicase G6PD diálise
-fontes: seom-neutropenia-febril, keck-neutropenia-2022, fda-cefepima, cjem-lise-tumoral, cheson-lise-tumoral, fda-rasburicase, fda-alopurinol, tomblyn-hct-2009
+fontes: seom-neutropenia-febril, keck-neutropenia-2022, fda-cefepima, dailymed-aztreonam, cjem-lise-tumoral, cheson-lise-tumoral, fda-rasburicase, fda-alopurinol, tomblyn-hct-2009
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -33,9 +33,9 @@ Use no paciente em quimioterapia com febre ou sinais de sepse, e diante de alter
 | [Cefepima](#farmaco-cefepima) | 2 g EV 8/8 h | 1ª linha | Ajustar à função renal |
 | [Piperacilina-tazobactam](#farmaco-piperacilina-tazobactam) | 4,5 g EV 6/6 h | 1ª linha | Cobre anaeróbio |
 | [Meropenem](#farmaco-meropenem) | 1 g EV 8/8 h | 1ª linha; risco de germe resistente | Ajustar à função renal |
-| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 a 12/12 h — máx. 4,5 g/dia | Cateter, pele, pneumonia ou **instabilidade**; MRSA | [Linezolida](#farmaco-linezolida) é alternativa (não em infecção de cateter). Suspender em 48 h se não confirmar gram-positivo |
+| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 a 12/12 h — máx. 4,5 g/dia (em 8/8 h, até 1,5 g por dose) | Cateter, pele, pneumonia ou **instabilidade**; MRSA | [Linezolida](#farmaco-linezolida) é alternativa (não em infecção de cateter). Suspender em 48 h se não confirmar gram-positivo |
 | [Metronidazol](#farmaco-metronidazol) | 500 mg EV 6/6 h | Enterocolite (tiflite) ou infecção perirretal | Somar ao betalactâmico |
-| [Aztreonam](#farmaco-aztreonam) | 1 g EV 8/8 h + [vancomicina](#farmaco-vancomicina) | Alergia a penicilina | Somar [amicacina](#farmaco-amicacina) se grave ou suspeita de *Pseudomonas* |
+| [Aztreonam](#farmaco-aztreonam) | 2 g EV 6/6 a 8/8 h (máx. 8 g/dia; bula) + [vancomicina](#farmaco-vancomicina) | Alergia a penicilina | Ajustar à função renal. Somar [amicacina](#farmaco-amicacina) se grave ou suspeita de *Pseudomonas* |
 
 [→ Outras doses de antimicrobianos EV](#tema-antimicrobianos-ev)
 

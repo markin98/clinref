@@ -24,6 +24,15 @@ atualizado: 2026-12-30
 - Passar para SC com 1–2 h de sobreposição (ADA 2024).
 - Conduta (volume, potássio, estado hiperosmolar): [Cetoacidose e hipoglicemia](#tema-cetoacidose-hipoglicemia-diabetes) · com iSGLT2: [Cetoacidose euglicêmica](#tema-cetoacidose-euglicemica-isglt2).
 
+### Estado hiperosmolar (adulto)
+
+> [!dose] 0,05 U/kg/h EV em infusão, sem bolus (sbd-shh-2025)
+
+- Por peso: {peso:0.05:U/h:1}; sem máx. definido; titular pela resposta.
+- Começar com K > 3,3 mEq/L, já hidratando (sbd-shh-2025).
+- Com cetose importante ou acidose (quadro misto), tratar como cetoacidose (ada-crises-hiperglicemicas).
+- Alvo e glicose: [Cetoacidose e hipoglicemia](#tema-cetoacidose-hipoglicemia-diabetes).
+
 ### Hipercalemia
 
 > [!dose] 10 UI EV com 25 g de glicose (UKKA)
@@ -126,4 +135,4 @@ atualizado: 2026-12-30
 
 - Humulin R, Novolin R.
 
-**Fontes:** fda-insulina-regular, ada-crises-hiperglicemicas, ukka-hipercalemia, rename-2024
+**Fontes:** fda-insulina-regular, ada-crises-hiperglicemicas, sbd-shh-2025, ukka-hipercalemia, rename-2024

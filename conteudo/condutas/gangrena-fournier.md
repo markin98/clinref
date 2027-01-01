@@ -42,7 +42,7 @@ Use diante de dor e edema de escroto, pênis ou períneo com infecção que avan
 | [Meropenem](#farmaco-meropenem) | 1 g EV 8/8 h (máx. 3 g/dia neste esquema) | Instável com risco de ESBL; com [clindamicina](#farmaco-clindamicina) e anti-MRSA | Ajustar pela cultura |
 | [Ceftriaxona](#farmaco-ceftriaxona) + [metronidazol](#farmaco-metronidazol) | 2 g EV 1×/dia + 500 mg EV 8/8 h (máx. 2 g e 1,5 g/dia) | Estável, com [clindamicina](#farmaco-clindamicina) | Ajustar pela cultura |
 | [Clindamicina](#farmaco-clindamicina) | 600–900 mg EV 8/8 h (máx. 2,7 g/dia) | Somar aos esquemas acima (inibe toxina) | Diarreia, *C. difficile* |
-| [Vancomicina](#farmaco-vancomicina) | Ataque {peso:20-35:mg:0:3000} EV; depois {peso:15-20:mg:0:2250} a cada 8–12 h (máx. 4,5 g/dia) | Anti-MRSA no instável | Nível sérico e rim |
+| [Vancomicina](#farmaco-vancomicina) | Ataque {peso:20-35:mg:0:3000} EV; depois {peso:15-20:mg:0:2250} a cada 8–12 h (máx. 4,5 g/dia; em 8/8 h, até 1,5 g por dose) | Anti-MRSA no instável | Nível sérico e rim |
 | [Linezolida](#farmaco-linezolida) | 600 mg EV 12/12 h (máx. 1,2 g/dia) | Alternativa à [vancomicina](#farmaco-vancomicina); também inibe toxina | Plaquetas; interação serotoninérgica |
 
 - Manter até não precisar mais desbridar e o quadro melhorar; estreitar pela cultura.

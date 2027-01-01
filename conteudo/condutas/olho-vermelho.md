@@ -3,7 +3,7 @@ titulo: Olho vermelho — o que não pode passar
 area: oftalmo
 ordem: 1
 tags: olho vermelho conjuntivite glaucoma agudo ângulo fechado uveíte irite ceratite úlcera de córnea esclerite episclerite lente de contato hemorragia subconjuntival oftalmologia fotofobia acetazolamida fluoresceína
-fontes: westjem-olho-vermelho, see-angulo-fechado, azari-conjuntivite, tarlan-hsa, bula-tobrex, bula-oflox, bula-tobradex, bula-mydriacyl, ema-nevanac
+fontes: westjem-olho-vermelho, see-angulo-fechado, egs-glaucoma-2025, cmed-precos-2026-12, azari-conjuntivite, tarlan-hsa, bula-tobrex, bula-oflox, bula-tobradex, bula-mydriacyl, ema-nevanac
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -37,10 +37,10 @@ Dor intensa, náusea e vômito (simula abdome agudo ou enxaqueca), visão turva 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Acetazolamida](#farmaco-acetazolamida) | 500 mg EV (sem EV: VO, 5–10 mg/kg) | De imediato | Evitar na anemia falciforme, alergia a sulfa, K ou Na baixos, doença renal ou hepática grave |
+| [Acetazolamida](#farmaco-acetazolamida) | 500 mg EV, ou 10 mg/kg (EGS 2025). No Brasil só há comprimido: VO, 5–10 mg/kg | De imediato | Evitar na anemia falciforme, alergia a sulfa, K ou Na baixos, doença renal ou hepática grave |
 | [Timolol](#farmaco-timolol) 0,5% colírio | Colírio | De imediato | Evitar em asma, DPOC e bloqueio cardíaco |
 | [Brimonidina](#farmaco-brimonidina) colírio | Colírio | De imediato | Evitar com IMAO |
-| [Pilocarpina](#farmaco-pilocarpina) 2% colírio | Colírio | Depois que a pressão começar a cair | Não usar concentração maior; evitar se o ângulo fecha por causa do cristalino |
+| [Pilocarpina](#farmaco-pilocarpina) 2% colírio | Colírio | Suspeita de bloqueio pupilar; com PIO a partir de 40 mmHg, depois que começar a cair (EGS 2025) | Não usar concentração maior nem repetir em excesso; **não usar se o ângulo fecha pelo cristalino ou atrás dele**. A bula brasileira contraindica no bloqueio pupilar |
 
 - Analgesia e antiemético. **Não usar fenilefrina nem dilatar** ([tropicamida](#farmaco-tropicamida) é contraindicada).
 - Rever medicamento desencadeante (ex.: [topiramato](#farmaco-topiramato)).

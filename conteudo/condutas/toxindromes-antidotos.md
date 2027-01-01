@@ -3,7 +3,7 @@ titulo: Toxíndromes e antídotos
 area: tox
 ordem: 1
 tags: intoxicação exógena envenenamento overdose toxíndrome antídoto opioide naloxona flumazenil paracetamol N-acetilcisteína tricíclico bicarbonato anticolinérgico simpatomimético cocaína colinérgico organofosforado carbamato chumbinho atropina pralidoxima lítio metanol etilenoglicol fomepizol etanol betabloqueador bloqueador de canal de cálcio insulina alta dose monóxido de carbono metemoglobinemia azul de metileno serotoninérgica carvão ativado CIATox
-fontes: ms-agrotoxicos-intox, ms-metanol-nt376-2025, ses-rj-fomepizol-2025, ciusss-algoritmo-bb-bcc-2026, ciusss-azul-metileno, ciusss-naloxona, ciusss-flumazenil, ciusss-ciproeptadina, dart-paracetamol, extrip-litio, octreotida-sulfonilureia-2025, ciatox
+fontes: ms-agrotoxicos-intox, ms-metanol-nt376-2025, ses-rj-fomepizol-2025, ms-fomepizol-nt127-2025, fda-fomepizol, ciusss-algoritmo-bb-bcc-2026, ciusss-azul-metileno, ciusss-naloxona, ciusss-flumazenil, ciusss-ciproeptadina, dart-paracetamol, extrip-litio, octreotida-sulfonilureia-2025, ciatox
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -106,10 +106,11 @@ Suspeitar de **acidose com ânion-gap e gap osmolar altos** (> 10); no metanol, 
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Fomepizol](#farmaco-fomepizol) | {peso:15:mg:0} EV em 30 min; depois {peso:10:mg:0} 12/12 h por 4 doses, então {peso:15:mg:0} 12/12 h. Na diálise, a cada 4 h — sem máx. definido na fonte | Intoxicação confirmada ou suspeita | Diluir em 100 mL de SF 0,9% ou SG 5%. Manter até álcool tóxico < 25 mg/dL. |
+| [Fomepizol](#farmaco-fomepizol) | {peso:15:mg:0} EV em 30 min; depois {peso:10:mg:0} 12/12 h por 4 doses, então {peso:15:mg:0} 12/12 h. Na diálise, a cada 4 h — sem máx. definido na fonte | Intoxicação confirmada ou suspeita | Diluir em 100 mL de SF 0,9% ou SG 5%. Suspensão: abaixo da tabela. |
 | [Etanol 10% EV](#farmaco-etanol) | {peso:8:mL:0} em 30–60 min; depois {peso:0.8-1.3:mL/h:0} (etilista {peso:1.5:mL/h:0}; na diálise {peso:2.5-3.5:mL/h:0}) — sem máx. definido; titular pela resposta | Alternativa ao [fomepizol](#farmaco-fomepizol) | 100 mL de etanol absoluto + 900 mL de SG 5%. Alvo de etanolemia 100–150 mg/dL; glicemia e etanolemia a cada 1–2 h. |
 | Ácido folínico | 30 mg EV 6/6 h por 48 h | Metanol | — |
 
+- **Suspender o [fomepizol](#farmaco-fomepizol) (metanol):** pH ≥ 7,35 sem bicarbonato há mais de 12 h, **ou** metanol indetectável, **ou** metanol < 20 mg/L com acidose e toxicidade resolvidas (MS, NT 127/2025). A bula dos EUA usa 20 **mg/dL** (também no etilenoglicol).
 - Bicarbonato pela gasometria; convulsão: benzodiazepínico.
 - **Hemodiálise:** metanol > 500 mg/L, acidose grave, alteração visual, coma ou convulsão, injúria renal.
 - Metanol por bebida: **notificação imediata** (suspeito ou confirmado).

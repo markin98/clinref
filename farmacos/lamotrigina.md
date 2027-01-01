@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 > [!dose] 25 mg/dia → alvo 200 mg/dia na 6ª semana (bula)
 
 - Sem valproato nem indutor: 25 mg nas semanas 1–2, 50 mg nas 3–4, 100 mg na 5, 200 mg na 6 (faixa 100–400) (bula).
+- **PCDT (MS):** alvo de 100–200 mg/dia no bipolar, máximo de 300 mg/dia.
 - Associar antimaníaco: a eficácia na mania não foi estabelecida (bula).
 - Papel no bipolar: [estabilizadores do humor](#tema-estabilizadores-humor).
 
@@ -170,4 +171,4 @@ atualizado: 2026-12-31
 | **Amígdala, ínsula e cíngulo anterior** | Uma dose reduziu a ativação diante de faces de medo, raiva e alegria em voluntários (Martens 2024) | Hipótese para a estabilização do humor: menos reatividade a estímulos dos dois sinais (Martens 2024) |
 | **Rafe → prosencéfalo** | Em ratos, o uso prolongado reduz o disparo da rafe e aumenta a transmissão serotoninérgica no prosencéfalo (Prabhavalkar 2015) | Possível base do efeito na depressão bipolar; só em animal |
 
-**Fontes:** gsk-lamictal-disp-br, cristalia-neural, fda-lamictal-ir, nice-cg192, rename-2024, canmat-depressao-2023, canmat-bipolar-2018, chembl, prabhavalkar-2015, kuzniecky-2002, delvendahl-2013, premoli-2017, martens-2024
+**Fontes:** pcdt-tab1-2016, gsk-lamictal-disp-br, cristalia-neural, fda-lamictal-ir, nice-cg192, rename-2024, canmat-depressao-2023, canmat-bipolar-2018, chembl, prabhavalkar-2015, kuzniecky-2002, delvendahl-2013, premoli-2017, martens-2024

@@ -23,6 +23,7 @@ atualizado: 2026-12-30
 > [!dose] {peso:15-20:mg:0:2250} EV a cada 8–12 h (ASHP/IDSA 2020) — máx. 4,5 g/dia
 
 - Peso real; supõe função renal normal e CIM 1 (ASHP/IDSA 2020).
+- O teto é por dia (4,5 g): até 2.250 mg por dose em 12/12 h e **1.500 mg em 8/8 h**.
 - A bula brasileira traz dose fixa, 500 mg 6/6 h ou 1 g 12/12 h (bula BR), que o guia de 2020 substitui por peso e nível.
 - Alvo e nível sérico: ver [Antimicrobianos EV](#tema-antimicrobianos-ev).
 - Por foco: [Meningite](#tema-meningite), [Endocardite](#tema-endocardite), [Pneumonia](#tema-pneumonia-comunitaria), [Neutropenia febril](#tema-neutropenia-febril-lise-tumoral).

@@ -3,7 +3,7 @@ titulo: Febre reumática
 area: cardio
 ordem: 10
 tags: FR critérios de Jones cardite artrite coreia de Sydenham estreptococo faringite penicilina benzatina Benzetacil profilaxia secundária
-fontes: sbc-valvopatias-2026, fda-penicilina-benzatina
+fontes: sbc-valvopatias-2026, fda-penicilina-benzatina, dailymed-sulfadiazina, br-penveoral
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -70,9 +70,9 @@ Via oral e alergia: ver [IVAS e faringoamigdalite](#tema-faringoamigdalite). Na 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | **[Penicilina G benzatina](#farmaco-penicilina-benzatina)** | **≤ 27 kg: 600.000 UI; > 27 kg: 1.200.000 UI**, IM, **a cada 21 dias** | Escolha, inclusive na gestante com valvopatia reumática | [Lidocaína](#farmaco-lidocaina) 2% sem vasoconstritor, 0,25 mL, reduz a dor |
-| [Penicilina V](#farmaco-penicilina-v) | 250 mg VO 12/12 h | Só excepcionalmente | Cerca de 10 vezes menos eficaz que a benzatina |
+| [Penicilina V](#farmaco-penicilina-v) | 250 mg (400.000 U) VO 12/12 h | Só excepcionalmente | Cerca de 10 vezes menos eficaz que a benzatina. O comprimido brasileiro é de 500.000 U: conferir a unidade |
 | [Eritromicina](#farmaco-eritromicina) | 250 mg VO 12/12 h | Alergia a penicilina | Pode ser usada até a dessensibilização |
-| [Sulfadiazina](#farmaco-sulfadiazina) | 1 g/dia VO | Alergia a penicilina | Idem |
+| [Sulfadiazina](#farmaco-sulfadiazina) | **Acima de 30 kg: 1 g/dia; até 30 kg: 500 mg/dia** VO | Alergia a penicilina | Idem. O corte por peso é da bula dos EUA; a SBC 2026 traz só 1 g/dia |
 
 | Situação | Duração (o que for mais longo) |
 |---|---|

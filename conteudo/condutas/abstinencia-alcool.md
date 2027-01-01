@@ -3,7 +3,7 @@ titulo: Abstinência alcoólica
 area: dep
 ordem: 1
 tags: CIWA delirium tremens convulsão tiamina wernicke diazepam lorazepam
-fontes: asam-alcool-abstinencia-2020, asam-delirium-alcool-2004, abp-saa-2000, hcufmg-saa-2023, ciwa-ar
+fontes: asam-alcool-abstinencia-2020, asam-delirium-alcool-2004, abp-saa-2000, hcufmg-saa-2023, ciwa-ar, cristalia-fenocris
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -44,7 +44,7 @@ Use diante de tremor, sudorese, ansiedade, alucinação, convulsão ou confusão
 
 > [!resumo] tiamina parenteral · corrigir Mg, K e P · ambiente calmo
 
-- **[Tiamina](#farmaco-tiamina) para todos**, de preferência IM ou EV; dose na ficha (profilaxia e Wernicke).
+- **[Tiamina](#farmaco-tiamina) para todos**, de preferência IM ou EV, sobretudo no desnutrido ou no quadro grave; VO também serve em quem está bem nutrido e sem complicação (ASAM 2020). Dose na [ficha](#farmaco-tiamina).
 - **Antes da glicose** em quem tem risco de deficiência, sem atrasar o tratamento da hipoglicemia.
 - Suspeita de Wernicke (confusão, ataxia, alteração ocular): [Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas).
 - Magnésio se baixo, arritmia, distúrbio eletrolítico ou convulsão prévia; fósforo se < 1 mg/dL.
@@ -70,7 +70,7 @@ Use diante de tremor, sudorese, ansiedade, alucinação, convulsão ou confusão
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Diazepam](#farmaco-diazepam) ou [lorazepam](#farmaco-lorazepam) parenteral | como em [crise convulsiva](#tema-crise-convulsiva) | Convulsão: tratar logo, EV (IM se sem acesso) | Internar e reavaliar por 6–24 h; vigiar delirium. |
-| [Fenobarbital](#farmaco-fenobarbital) | 100–260 mg EV (HC-UFMG) | Refratário ao benzodiazepínico (mais de 150–200 mg de [diazepam](#farmaco-diazepam) em 3–4 h), somado a ele | Depressão respiratória: só em urgência ou UTI. |
+| [Fenobarbital](#farmaco-fenobarbital) | 100–260 mg EV (HC-UFMG) | Refratário ao benzodiazepínico (mais de 150–200 mg de [diazepam](#farmaco-diazepam) em 3–4 h), somado a ele | Depressão respiratória: só em urgência ou UTI. A bula brasileira contraindica na insuficiência hepática, renal ou respiratória grave, na gestação e em mulher que possa engravidar. |
 | [Haloperidol](#farmaco-haloperidol) | 5 mg/dia (ABP); 5 mg IM no delirium difícil (HC-UFMG) | Alucinação ou agitação que o benzodiazepínico não controla | **Nunca sozinho**; baixa o limiar convulsivo; QT. |
 
 > [!aviso] **[Fenitoína](#farmaco-fenitoina) não trata convulsão de abstinência.** Não usar [clorpromazina](#farmaco-clorpromazina); **alfa-2 agonista e betabloqueador não tratam o delirium** (ASAM 2020).

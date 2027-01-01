@@ -3,7 +3,7 @@ titulo: Desmame de BZD e drogas Z
 area: psiq
 ordem: 5
 tags: clonazepam diazepam alprazolam zolpidem equivalência conversão redução gradual retirada abstinência
-fontes: asam-bzd-tapering, ashton-manual, nhs-equivalencia-bzd, fda-ambien, anvisa-stilnox
+fontes: asam-bzd-tapering, ashton-manual, nhs-equivalencia-bzd, fda-ambien, anvisa-stilnox, fda-zaleplon
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -93,7 +93,7 @@ Use para retirar BZD ou droga Z de quem usa com regularidade, ou diante de quem 
 | [Zolpidem](#farmaco-zolpidem) | 20 mg | 2 |
 | [Zopiclona](#farmaco-zopiclona) | 15 mg | 5–6 |
 | [Eszopiclona](#farmaco-eszopiclona) | 3 mg | 6 (9 no idoso) |
-| [Zaleplona](#farmaco-zaleplona) | 20 mg | 2 |
+| [Zaleplona](#farmaco-zaleplona) | 20 mg | 1 (bula; Ashton: 2) |
 
 ### 7. Seguimento
 

@@ -16,8 +16,9 @@ atualizado: 2026-12-30
 
 ### Psicose e esquizofrenia (VO)
 
-> [!dose] 25–100 mg VO 3–4×/dia · máx. 2 g/dia (bula BR)
+> [!dose] 25–100 mg VO 3–4×/dia · máx. 1 g/dia (PCDT); bula: 2 g
 
+- **PCDT (MS):** começar com 50–100 mg 2–3×/dia; média de 400–800 mg/dia; **máximo de 1 g/dia**.
 - **Brasil:** a dose varia de 25 a 1.600 mg/dia; subir até a dose útil em alguns dias; a maioria responde a 0,5–1 g/dia (bula BR).
 - **EUA, ambulatorial:** 10 mg 3 a 4 vezes ao dia ou 25 mg 2 a 3 vezes ao dia; nos casos mais graves, 25 mg 3 vezes ao dia, com aumento de 20–50 mg duas vezes por semana até o paciente ficar calmo e cooperativo (bula EUA).
 - **EUA, internado, menos agudo:** 25 mg 3 vezes ao dia, subindo até uma dose eficaz, em geral 400 mg/dia (bula EUA).
@@ -293,4 +294,4 @@ atualizado: 2026-12-30
 | **Eixo hipotálamo-hipófise, receptores D2** | Bloqueia o D2, que normalmente inibe a liberação de prolactina | Hiperprolactinemia: irregularidade menstrual, ginecomastia, galactorreia, queda da libido e perda de massa óssea (Meyer 2025) |
 | **Célula β pancreática e células hipotalâmicas sensíveis à glicose, receptores D2** | Bloqueia o D2 | Pior controle glicêmico, com risco de síndrome metabólica e diabetes (Meyer 2025) |
 
-**Fontes:** fda-clorpromazina, fda-clorpromazina-inj, fda-clorpromazina-conc, cima-clorpromazina, anvisa-amplictil, anvisa-amplictil-inj, rename-2024, anvisa-rdc-985-2025, meyer-2025
+**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-clorpromazina, fda-clorpromazina-inj, fda-clorpromazina-conc, cima-clorpromazina, anvisa-amplictil, anvisa-amplictil-inj, rename-2024, anvisa-rdc-985-2025, meyer-2025

@@ -30,7 +30,7 @@ atualizado: 2026-12-31
 
 ### Apresentações
 
-- Comprimido revestido de 45 mg, caixa com 30 (bula BR). Registrado na Anvisa em junho de 2026 (bula BR); não conferi se já está à venda.
+- Comprimido revestido de 45 mg, caixa com 30 (bula BR). Registrado na Anvisa em junho de 2026 (bula BR); já consta na lista de preços de 12/2026, com 20 e 30 comprimidos (cmed-precos-2026-12).
 
 ## Ajustes
 
@@ -103,4 +103,4 @@ atualizado: 2026-12-31
 
 - Veoza (Astellas) (bula BR).
 
-**Fontes:** br-veoza, dailymed-fezolinetante
+**Fontes:** br-veoza, dailymed-fezolinetante, cmed-precos-2026-12

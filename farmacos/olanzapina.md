@@ -44,6 +44,7 @@ atualizado: 2026-12-31
 - Antes de cada nova dose, **avaliar hipotensão ortostática**; com queda postural clinicamente significativa da pressão sistólica, não dar outra dose (bula EUA).
 - Passar para a via oral, 5 a 20 mg/dia, assim que clinicamente adequado (bula EUA).
 - **Não associar a benzodiazepínico parenteral** (bula EUA). Ver Segurança e Interações.
+- Por via oral na agitação, a diretriz da ABP admite até 30 mg/dia, acima do teto da bula ([agitação aguda](#tema-agitacao)).
 - A bula brasileira lida cobre só os comprimidos e o orodispersível; não conferi a apresentação injetável no Brasil.
 - Conduta: [agitação aguda](#tema-agitacao).
 
@@ -313,4 +314,4 @@ Ki em receptores humanos, como ordem de grandeza (mediana dos ensaios do ChEMBL)
 - O hábito costuma voltar após a alta, e a dose precisa ser reavaliada de novo (Ferhi 2026).
 - O artigo é uma revisão narrativa de 13 estudos comparativos e 5 relatos de caso, sem consenso sobre ajuste de dose pelo fumo (Ferhi 2026).
 
-**Fontes:** fda-zyprexa, fda-zyprexa-relprevv, anvisa-zyprexa, anvisa-zyprexa-zydis, rename-2024, anvisa-rdc-985-2025, ferhi-2026, canmat-bipolar-2018, canmat-ansiedade-2014, chembl, kapur-1998, kroeze-2003, he-2013, reynolds-2010, weston-green-2012, li-1998, zhang-2000, siafis-2023
+**Fontes:** abp-agitacao-2019, fda-zyprexa, fda-zyprexa-relprevv, anvisa-zyprexa, anvisa-zyprexa-zydis, rename-2024, anvisa-rdc-985-2025, ferhi-2026, canmat-bipolar-2018, canmat-ansiedade-2014, chembl, kapur-1998, kroeze-2003, he-2013, reynolds-2010, weston-green-2012, li-1998, zhang-2000, siafis-2023

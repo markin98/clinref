@@ -30,8 +30,8 @@ Use para consultar a dose de adulto. A escolha e a duração são da conduta do 
 
 | Fármaco | Dose | Quando usar mais | Ajuste renal |
 |---|---|---|---|
-| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 ou 12/12 h — máx. 4,5 g/dia | Grave: **ataque** {peso:20-35:mg:0:3000} | **Sim**, guiado por nível |
-| [Polimixina B](#farmaco-polimixina-b) | Ataque {peso:20000-25000:U:0}; depois {peso:12500-15000:U:0} 12/12 h — sem máx. definido na fonte | Gram-negativo multirresistente | **Não ajustar** |
+| [Vancomicina](#farmaco-vancomicina) | {peso:15-20:mg:0:2250} EV 8/8 ou 12/12 h — máx. 4,5 g/dia (em 8/8 h, até 1,5 g por dose) | Grave: **ataque** {peso:20-35:mg:0:3000} | **Sim**, guiado por nível |
+| [Polimixina B](#farmaco-polimixina-b) | Ataque {peso:20000-25000:U:0}; depois {peso:12500-15000:U:0} 12/12 h — sem teto na fonte; acima de 2 milhões U por infusão há pouca experiência ([ficha](#farmaco-polimixina-b)) | Gram-negativo multirresistente | **Não ajustar** |
 | [Ciprofloxacino](#farmaco-ciprofloxacino) | 400 mg EV 12/12 h | Pneumonia hospitalar: 8/8 h | ClCr < 30 |
 | [Levofloxacino](#farmaco-levofloxacino) | 750 mg EV 1×/dia | — | ClCr < 50 |
 | [Amicacina](#farmaco-amicacina) | Ver ficha (por peso) | Gram-negativo grave, inclusive *Pseudomonas*, em curso curto; ouvido e rim em risco | **Sim** |

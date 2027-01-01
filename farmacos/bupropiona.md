@@ -30,11 +30,13 @@ atualizado: 2026-12-30
 
 ### Tabagismo
 
-> [!dose] 150 mg/dia por 6 dias, depois 150 mg 2×/dia (CIMA)
+> [!dose] 150 mg de manhã nos dias 1–3; do 4º ao 84º dia, 150 mg 2×/dia (PCDT)
 
+- A ficha europeia usa 150 mg/dia por 6 dias e trata por 7–9 semanas (CIMA).
+- Evitar a 2ª dose depois das 16 h (PCDT).
 - Começar ainda fumando e marcar o dia de parar dentro das 2 primeiras semanas, de preferência na 2ª (CIMA).
 - Pelo menos 8 h entre as doses; máximo 300 mg/dia (CIMA).
-- Tratar por 7–9 semanas; parar se não houver efeito em 7 semanas (CIMA).
+- Duração: 12 semanas (PCDT); a ficha europeia para se não houver efeito em 7 semanas (CIMA).
 - A insônia diminui evitando a dose perto de deitar (CIMA).
 - Com adesivo de nicotina junto: mais hipertensão; medir a PA toda semana (CIMA). Conduta: [tabaco](#tema-tabaco).
 
@@ -174,4 +176,4 @@ atualizado: 2026-12-30
 | **Vias serotoninérgicas** | Não mexe na serotonina, nem antes nem depois da sinapse (Stahl 2004) | Sem disfunção sexual, ganho de peso e sedação acima do placebo (Stahl 2004) |
 | **Simpático** | Ação noradrenérgica central na dose terapêutica (Stahl 2004) | A PA pode subir, mais com IMAO ou adesivo de nicotina (bula) |
 
-**Fontes:** fda-bupropiona, cima-bupropiona, rename-2024, anvisa-rdc-985-2025, chembl, stahl-2004, moron-2002, canmat-depressao-2023, canmat-bipolar-2018
+**Fontes:** pcdt-tabagismo-2020, fda-bupropiona, cima-bupropiona, rename-2024, anvisa-rdc-985-2025, chembl, stahl-2004, moron-2002, canmat-depressao-2023, canmat-bipolar-2018

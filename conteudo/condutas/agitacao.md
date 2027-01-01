@@ -64,7 +64,7 @@ Use diante de adulto agitado ou agressivo, depois de garantir a segurança de qu
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Risperidona](#farmaco-risperidona) | 2–3 mg; máx. 8 mg/dia | Psicose ou mania; melhor evidência oral | Pode somar [lorazepam](#farmaco-lorazepam) 2 mg ou [clonazepam](#farmaco-clonazepam) 2 mg VO |
-| [Olanzapina](#farmaco-olanzapina) | 10 mg (comum ou orodispersível); máx. 30 mg/dia | Psicose ou mania | Hipotensão, sedação |
+| [Olanzapina](#farmaco-olanzapina) | 10 mg (comum ou orodispersível); máx. 30 mg/dia (ABP; a bula vai até 20) | Psicose ou mania | Hipotensão, sedação |
 | [Haloperidol](#farmaco-haloperidol) | 5 mg (50 gotas); máx. 15 mg/dia | Psicose ou mania | Sintomas extrapiramidais, QT |
 | [Diazepam](#farmaco-diazepam) | 10 mg; máx. 60 mg/dia | Abstinência alcoólica, cocaína | Acumula, sobretudo no idoso |
 | [Lorazepam](#farmaco-lorazepam) | 2–4 mg; máx. 4 mg/dia | Agitação leve a moderada por abstinência ou cocaína | Sedação, reação paradoxal |

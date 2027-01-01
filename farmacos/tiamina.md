@@ -27,6 +27,7 @@ atualizado: 2026-12-30
 
 > [!dose] 300 mg/dia EV ou IM por 3–5 dias, depois VO (Austrália)
 
+- A diretriz americana usa menos: 100 mg EV ou IM por dia, por 3–5 dias (asam-alcool-abstinencia-2020).
 - Etilista bem nutrido (via oral): [Encefalopatia de Wernicke](#tema-emergencias-neuropsiquiatricas).
 - Ver também [Abstinência de álcool](#tema-abstinencia-alcool).
 
@@ -91,4 +92,4 @@ atualizado: 2026-12-30
 
 - Absorção IM rápida e completa; excesso eliminado na urina (bula EUA).
 
-**Fontes:** fda-tiamina, msd-wernicke, aus-alcool-2021, efns-wernicke, sa-neml-tiamina, aes-estado-de-mal, rename-2024, hipolabor-hipovit, casula-acesyl
+**Fontes:** fda-tiamina, msd-wernicke, aus-alcool-2021, efns-wernicke, sa-neml-tiamina, aes-estado-de-mal, rename-2024, hipolabor-hipovit, casula-acesyl, asam-alcool-abstinencia-2020
