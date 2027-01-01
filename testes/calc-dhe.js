@@ -31,11 +31,11 @@ const CASOS = [
   ['bicarbonato', { peso: 70, hco3: 10, alvo: 22 }, '252 mEq', ['252 mL de NaHCO₃ 8,4%', '84–126 mL']],
   ['bicarbonato', { peso: 70, hco3: 24, alvo: 22 }, '0', ['sem déficit']],
   // 2 × 140 + 180/18 + 60/6 = 300; efetiva 290; gap 320 − 300 = 20
-  ['osmolaridade', { na: 140, gli: 180, ur: 60 }, '300', ['efetiva 290']],
+  ['osmolaridade', { na: 140, gli: 180, ur: 60 }, '300', ['Efetiva: 290']],
   ['osmolaridade', { na: 140, gli: 180, ur: 60, med: 320 }, '300', ['gap osmolar 20']],
   // 140 − (104 + 24) = 12; corrigido 12 + 2,5 × (4 − 2) = 17
-  ['anion-gap', { na: 140, cl: 104, hco3: 24 }, '12', ['informe a albumina']],
-  ['anion-gap', { na: 140, cl: 104, hco3: 24, alb: 2 }, '12', ['corrigido pela albumina: 17']],
+  ['anion-gap', { na: 140, cl: 104, hco3: 24 }, '12', ['Informe a albumina']],
+  ['anion-gap', { na: 140, cl: 104, hco3: 24, alb: 2 }, '12', ['Corrigido pela albumina: 17']],
 ];
 
 (async () => {

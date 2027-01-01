@@ -852,18 +852,18 @@ bicarbonato:calcular({t:'Bicarbonato — déficit',intro:'Estimativa do déficit
  fonte:'Déficit = 0,3 × peso × (alvo − atual), como no guia anterior · '+lnk('Surviving Sepsis Campaign, 2026','https://doi.org/10.1007/s00134-026-08361-1')+'.'}),
 osmolaridade:calcular({t:'Osmolaridade sérica',intro:'Osmolaridade calculada, efetiva (tonicidade) e gap osmolar.',
  campos:[['na','Na⁺ (mEq/L)'],['gli','Glicose (mg/dL)'],['ur','Ureia (mg/dL)'],['med','Osmolalidade medida (mOsm/kg) — opcional']],
- conta(v){if(v.na==null||v.gli==null||v.ur==null)return null;const t=2*v.na+v.gli/18+v.ur/6,e=2*v.na+v.gli/18;return[nf(t,0),`mOsm/kg calculada · efetiva ${nf(e,0)}${v.med!=null?`<br>gap osmolar ${nf(v.med-t,0)} (medida − calculada)`:''}`]},
+ conta(v){if(v.na==null||v.gli==null||v.ur==null)return null;const t=2*v.na+v.gli/18+v.ur/6,e=2*v.na+v.gli/18;return[nf(t,0),`mOsm/kg calculada<br>Efetiva: <b>${nf(e,0)} mOsm/kg</b>${v.med!=null?`<br>gap osmolar ${nf(v.med-t,0)} (medida − calculada)`:''}`]},
  depois:`<div class="cl info">Calculada = 2 × Na + glicose ÷ 18 + ureia ÷ 6 · efetiva = 2 × Na + glicose ÷ 18. Referência: 275–295 mOsm/kg. Gap osmolar alto aponta substância osmótica exógena, em geral álcool (metanol, etilenoglicol).</div><a class="go" href="#tema-toxindromes-antidotos">Toxíndromes e antídotos${I.chev}</a>`,
  fonte:lnk('StatPearls — Serum Osmolality','https://www.ncbi.nlm.nih.gov/books/NBK567764/')+'.'}),
 'anion-gap':calcular({t:'Ânion gap',intro:'Ânion gap e correção pela albumina, que esconde acidose de gap quando está baixa.',
  campos:[['na','Na⁺ (mEq/L)'],['cl','Cl⁻ (mEq/L)'],['hco3','HCO₃⁻ (mEq/L)'],['alb','Albumina (g/dL) — opcional']],
- conta(v){if(v.na==null||v.cl==null||v.hco3==null)return null;const g=v.na-(v.cl+v.hco3);return[nf(g,1),v.alb!=null?`mEq/L · corrigido pela albumina: <b>${nf(g+2.5*(4-v.alb),1)}</b>`:'mEq/L · informe a albumina para corrigir']},
+ conta(v){if(v.na==null||v.cl==null||v.hco3==null)return null;const g=v.na-(v.cl+v.hco3);return[nf(g,1),v.alb!=null?`mEq/L<br>Corrigido pela albumina: <b>${nf(g+2.5*(4-v.alb),1)}</b>`:'mEq/L<br>Informe a albumina para corrigir']},
  depois:`<div class="cl info">AG = Na − (Cl + HCO₃). Corrigido = AG + 2,5 × (4 − albumina em g/dL). A faixa normal depende do laboratório.</div><a class="go" href="#tema-leitura-gasometria-anion-gap">Gasometria e ânion gap${I.chev}</a>`,
  fonte:lnk('Figge et al., 1998','https://doi.org/10.1097/00003246-199811000-00019')+'.'}),
 
 dengue:calcular({t:'Dengue — hidratação do adulto',intro:'Volumes por grupo de risco para o adulto, pelo manual do Ministério da Saúde.',
  campos:[['peso','Peso (kg)',{peso:true}]],
- conta(v){if(v.peso==null)return null;const w=v.peso,f=n=>nf(n,0);return[f(60*w)+' mL/dia','<b>Grupos A e B</b> (oral): ⅓ em sais de reidratação oral ('+f(20*w)+' mL), mais no início; o resto em líquidos caseiros<br><b>Grupo C</b>: SF 0,9% '+f(10*w)+' mL na 1ª hora; manter '+f(10*w)+' mL/h na 2ª hora até o hematócrito · manutenção: '+f(25*w)+' mL em 6 h ('+f(25*w/6)+' mL/h), depois '+f(25*w)+' mL em 8 h ('+f(25*w/8)+' mL/h)<br><b>Grupo D</b>: SF 0,9% '+f(20*w)+' mL em até 20 min']},
+ conta(v){if(v.peso==null)return null;const w=v.peso,f=n=>nf(n,0);return[f(60*w)+' mL/dia','<br><b>Grupos A e B (oral)</b><br>Sais de reidratação oral: '+f(20*w)+' mL (⅓), mais no início<br>Líquidos caseiros: o restante<br><br><b>Grupo C (SF 0,9%)</b><br>1ª hora: '+f(10*w)+' mL<br>2ª hora, até o hematócrito: '+f(10*w)+' mL/h<br>Manutenção, 1ª fase: '+f(25*w)+' mL em 6 h ('+f(25*w/6)+' mL/h)<br>Manutenção, 2ª fase: '+f(25*w)+' mL em 8 h ('+f(25*w/8)+' mL/h)<br><br><b>Grupo D (SF 0,9%)</b><br>'+f(20*w)+' mL em até 20 min']},
  depois:`<div class="cl info"><b>Grupo C</b> (sinal de alarme): reavaliar em 1 h e o hematócrito em 2 h; sem melhora, repetir a expansão até 3 vezes; seguir sem melhora, conduzir como grupo D. <b>Grupo D</b> (choque, sangramento grave, disfunção de órgão): repetir até 3 vezes conforme a resposta; respondeu, conduzir como C. Choque persistente com hematócrito subindo: albumina 0,5–1 g/kg.</div><div class="cl warn"><b>Idoso, cardiopata e renal crônico:</b> maior risco de sobrecarga; ajustar o volume caso a caso.</div><a class="go" href="#tema-sindromes-febris">Síndromes febris${I.chev}</a>`,
  fonte:lnk('Ministério da Saúde — Dengue: diagnóstico e manejo clínico, 6ª ed., 2024','https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/dengue/dengue-diagnostico-e-manejo-clinico-adulto-e-crianca/view')+'.'}),
 tfg:calcular({t:'TFG — CKD-EPI 2021 e Cockcroft-Gault',intro:'Taxa de filtração estimada (CKD-EPI 2021, sem raça) e depuração de creatinina para ajuste de dose.',
@@ -871,14 +871,14 @@ tfg:calcular({t:'TFG — CKD-EPI 2021 e Cockcroft-Gault',intro:'Taxa de filtraç
  conta(v){if(v.cr==null||v.idade==null||v.cr<=0)return null;const fem=v.sexo==='f',k=fem?.7:.9,a=fem?-.241:-.302,r=v.cr/k;
   const g=142*Math.min(r,1)**a*Math.max(r,1)**-1.2*.9938**v.idade*(fem?1.012:1),st=g>=90?'G1':g>=60?'G2':g>=45?'G3a':g>=30?'G3b':g>=15?'G4':'G5';
   const cg=v.peso!=null?(140-v.idade)*v.peso/(72*v.cr)*(fem?.85:1):null;
-  return[nf(g,0),`mL/min/1,73 m² · <b>${st}</b> (CKD-EPI 2021)${cg!=null?`<br>Cockcroft-Gault: ${nf(cg,0)} mL/min`:'<br>informe o peso para Cockcroft-Gault'}`]},
+  return[nf(g,0),`mL/min/1,73 m² (CKD-EPI 2021)<br><b>${st}</b>${cg!=null?`<br>Cockcroft-Gault: ${nf(cg,0)} mL/min`:'<br>informe o peso para Cockcroft-Gault'}`]},
  depois:`<div class="cl info">Categorias: G1 ≥ 90 · G2 60–89 · G3a 45–59 · G3b 30–44 · G4 15–29 · G5 &lt; 15. Doença renal crônica pede alteração por 3 meses ou mais; na lesão renal aguda a creatinina não está estável e a estimativa não vale. Cockcroft-Gault = (140 − idade) × peso ÷ (72 × creatinina), × 0,85 na mulher.</div><a class="go" href="#tema-acidose-ira-dialise">Acidose, lesão renal e diálise${I.chev}</a>`,
  fonte:lnk('NIDDK — equações de TFG no adulto (Inker et al., NEJM 2021)','https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults')+' · '+lnk('NKF — estágios da DRC','https://www.kidney.org/kidney-topics/stages-chronic-kidney-disease-ckd')+' · '+lnk('Cockcroft e Gault, 1976','https://pubmed.ncbi.nlm.nih.gov/1244564/')+'.'}),
 infusao:calcular({t:'Infusão contínua — dose e mL/h',intro:'Converte dose em mcg/kg/min para mL/h e de volta, pela concentração da solução.',
  campos:[['peso','Peso (kg)',{peso:true}],['conc','Concentração (mcg/mL)'],['dose','Dose (mcg/kg/min) — ou'],['taxa','Vazão (mL/h)']],
  conta(v){if(v.peso==null||v.conc==null||v.peso<=0||v.conc<=0)return null;
-  if(v.dose!=null){const t=v.dose*v.peso*60/v.conc;return[nf(t,1)+' mL/h',`para ${nf(v.dose,2)} mcg/kg/min · ${nf(v.dose*v.peso,1)} mcg/min`]}
-  if(v.taxa!=null){const d=v.taxa*v.conc/60/v.peso;return[nf(d,2),`mcg/kg/min a ${nf(v.taxa,1)} mL/h · ${nf(v.taxa*v.conc/60,1)} mcg/min`]}
+  if(v.dose!=null){const t=v.dose*v.peso*60/v.conc;return[nf(t,1)+' mL/h',`para ${nf(v.dose,2)} mcg/kg/min<br>Total: ${nf(v.dose*v.peso,1)} mcg/min`]}
+  if(v.taxa!=null){const d=v.taxa*v.conc/60/v.peso;return[nf(d,2),`mcg/kg/min a ${nf(v.taxa,1)} mL/h<br>Total: ${nf(v.taxa*v.conc/60,1)} mcg/min`]}
   return['—','Informe a dose ou a vazão']},
  depois:`<div class="cl info">mL/h = dose × peso × 60 ÷ concentração. Concentração = mg da droga × 1000 ÷ mL da solução (ex.: 4 mg em 250 mL = 16 mcg/mL). Preenchida a dose, a vazão é ignorada.</div><a class="go" href="#tema-aminas-vasoativas">Aminas vasoativas${I.chev}</a>`,
  fonte:'conversão de unidades.'}),
@@ -888,23 +888,23 @@ prevent:calcular({t:'PREVENT — risco cardiovascular',intro:'Risco de evento ca
   const fora=PREVENT_FAIXA.filter(([id,,de,ate])=>v[id]<de||v[id]>ate);
   if(fora.length)return['—','Fora da faixa da equação: '+fora.map(([,n,de,ate])=>`${n} (${de} a ${ate})`).join(', ')+'.'];
   const r=prevent(v),cat=r<5?'baixo':r<20?'intermediário':'alto';
-  return[nf(r,1)+'%',`em 10 anos · <b>risco ${cat}</b> pelo escore${+v.dm?'<br><b>Com diabetes, a categoria não sai só do escore</b>':''}`]},
+  return[nf(r,1)+'%',`em 10 anos<br><b>Risco ${cat}</b> pelo escore${+v.dm?'<br><b>Com diabetes, a categoria não sai só do escore</b>':''}`]},
  depois:`<div class="cl warn">Categoria pelo escore (SBC 2025): baixo &lt; 5% · intermediário 5 a &lt; 20% · alto ≥ 20%. <b>Não vale sozinho</b> com diabetes, LDL ≥ 160 mg/dL (≥ 190 é alto), aterosclerose em exame de imagem ou agravantes (Lp(a) elevada, doença inflamatória crônica, história familiar), que reclassificam para cima.</div><a class="go" href="#ferramenta-tfg">Calcular a TFG${I.chev}</a>`,
  fonte:lnk('Khan et al. — equações PREVENT, Circulation 2024','https://pmc.ncbi.nlm.nih.gov/articles/PMC10910659/')+' (tabela S12A) · '+lnk('Diretriz Brasileira de Dislipidemias, SBC 2025','https://pmc.ncbi.nlm.nih.gov/articles/PMC12674852/')+'.'}),
 vc:calcular({t:'Volume corrente — peso predito',intro:'Volume corrente inicial do ventilador pelo sexo e pela altura do adulto. O peso real não entra.',
  campos:[['sexo','Sexo',SEXO],['alt','Altura (cm)']],
  conta(v){if(v.alt==null)return null;if(v.alt<130||v.alt>230)return['—','Informe a altura em centímetros (130 a 230).'];
-  const p=(v.sexo==='f'?45.5:50)+.91*(v.alt-152.4),ml=k=>nf(k*p,0);return[ml(6)+' mL',`6 mL/kg · peso predito ${nf(p,1)} kg<br>SDRA: ${ml(4)}–${ml(8)} mL (4–8) · pulmão normal, asma e DPOC: ${ml(6)}–${ml(8)} mL (6–8)`]},
+  const p=(v.sexo==='f'?45.5:50)+.91*(v.alt-152.4),ml=k=>nf(k*p,0);return[ml(6)+' mL',`a 6 mL/kg<br>Peso predito: ${nf(p,1)} kg<br><br>SDRA (4–8 mL/kg): <b>${ml(4)}–${ml(8)} mL</b><br>Pulmão normal, asma e DPOC (6–8 mL/kg): <b>${ml(6)}–${ml(8)} mL</b>`]},
  depois:`<a class="go" href="#tema-ventilacao-mecanica-inicial">Ventilação mecânica inicial${I.chev}</a>`,
  fonte:lnk('AMIB/SBPT — Orientações práticas em ventilação mecânica, 2024','https://d1xe7tfg0uwul9.cloudfront.net/amib-portal/wp-content/uploads/2026/03/06155703/Orienta_es_pr_ticas_VM_AMIB_SBPT.pdf')+' · '+lnk('ARDSNet — protocolo de ventilação','http://www.ardsnet.org/files/ventilator_protocol_2008-07.pdf')+'.'}),
 gotejamento:calcular({t:'Gotejamento',intro:'Vazão em mL/h e gotas por minuto para um volume num tempo.',
  campos:[['vol','Volume (mL)'],['h','Tempo (horas)']],
- conta(v){if(v.vol==null||v.h==null||v.h<=0)return null;const m=v.vol/v.h;return[nf(m,0)+' mL/h',`${nf(m/3,0)} gotas/min (macrogotas) · ${nf(m,0)} microgotas/min`]},
+ conta(v){if(v.vol==null||v.h==null||v.h<=0)return null;const m=v.vol/v.h;return[nf(m,0)+' mL/h',`Macrogotas: <b>${nf(m/3,0)} gotas/min</b><br>Microgotas: <b>${nf(m,0)} microgotas/min</b>`]},
  depois:`<div class="cl info">Equipo de macrogotas: 20 gotas = 1 mL (gotas/min = mL/h ÷ 3). Microgotas: 60 = 1 mL (microgotas/min = mL/h).</div>`,
  fonte:'conversão de unidades.'}),
 qtc:calcular({t:'QT corrigido',intro:'QT corrigido pela frequência cardíaca (Bazett e Fridericia).',
  campos:[['qt','QT medido (ms)'],['fc','Frequência cardíaca (bpm)']],
- conta(v){if(v.qt==null||v.fc==null||v.fc<=0)return null;const rr=60/v.fc,b=v.qt/Math.sqrt(rr),fr=v.qt/Math.cbrt(rr);return[nf(b,0)+' ms',`Bazett · Fridericia ${nf(fr,0)} ms${Math.max(b,fr)>500?'<br><b>Acima de 500 ms: risco maior de torsades de pointes</b>':''}`]},
+ conta(v){if(v.qt==null||v.fc==null||v.fc<=0)return null;const rr=60/v.fc,b=v.qt/Math.sqrt(rr),fr=v.qt/Math.cbrt(rr);return[nf(b,0)+' ms',`pela fórmula de Bazett<br>Fridericia: <b>${nf(fr,0)} ms</b>${Math.max(b,fr)>500?'<br><b>Acima de 500 ms: risco maior de torsades de pointes</b>':''}`]},
  depois:`<div class="cl info">Bazett = QT ÷ √RR; Fridericia = QT ÷ ∛RR (RR em segundos). Bazett superestima na taquicardia e subestima na bradicardia; é mais preciso entre 60 e 100 bpm. Fora dessa faixa, prefira Fridericia.</div><a class="go" href="#tema-arritmias-ecg">Arritmias e ECG${I.chev}</a>`,
  fonte:lnk('StatPearls — QT Prolonging Drugs','https://www.ncbi.nlm.nih.gov/books/NBK534864/')+'.'}),
 pam:calcular({t:'Pressão arterial média',intro:'PAM a partir da sistólica e da diastólica.',
@@ -963,7 +963,7 @@ assist:(()=>{const F=['Nunca','1 ou 2 vezes','Mensalmente','Semanalmente','Diari
   ['q5','5. Nos últimos 3 meses, com que frequência deixou de fazer o que se esperava por causa do uso? (não vale para tabaco)',fr([0,5,6,7,8])],
   ['q6','6. Alguém já se mostrou preocupado com o seu uso?',SN],['q7','7. Já tentou diminuir ou parar e não conseguiu?',SN]],
  conta(v){const tab=v.sub==='tab',t=['q2','q3','q4','q6','q7'].concat(tab?[]:['q5']).reduce((a,k)=>a+ +v[k],0),alc=v.sub==='alc',[b,m]=alc?[10,26]:[3,26];
-  return[String(t),t<=b?`<b>Risco baixo</b> (0–${b}) · sem intervenção`:t<=m?`<b>Risco moderado</b> (${b+1}–26) · intervenção breve`:'<b>Risco alto</b> (27 ou mais) · tratamento mais intensivo'+(tab?'<br>tabaco: a pergunta 5 não conta':'')]},
+  return[String(t),t<=b?`<b>Risco baixo</b> (0–${b})<br>Sem intervenção`:t<=m?`<b>Risco moderado</b> (${b+1}–26)<br>Intervenção breve`:'<b>Risco alto</b> (27 ou mais)<br>Tratamento mais intensivo'+(tab?'<br>tabaco: a pergunta 5 não conta':'')]},
  depois:`<div class="cl info">Escore = soma das perguntas 2 a 7 (no tabaco, sem a 5). A pergunta 8, sobre uso injetável, não entra no escore: injetou mais de 4 dias por mês, em média, nos últimos 3 meses, avaliação e tratamento mais intensivos.</div>`,
  fonte:lnk('OMS — ASSIST, manual para a atenção primária (2010), apêndice A','https://www.afro.who.int/sites/default/files/2017-06/9789241599382_eng.pdf')+'.'})})(),
 nihss:dominios({t:'NIHSS',intro:'Escala de AVC do NIH: pontue o que o paciente faz, não o que você acha que ele consegue. Primeira resposta vale; não volte atrás. UN (amputação, fusão articular, intubação) não pontua.',sep:' + ',
