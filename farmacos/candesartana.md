@@ -6,7 +6,7 @@ marcas: Atacand, Blopress
 uso: Hipertensão; insuficiência cardíaca.
 alertas: **Toxicidade fetal:** suspender assim que a gravidez for detectada (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -27,6 +27,12 @@ atualizado: 2026-12-31
 ### Pediatria
 
 - Hipertensão: de 1 a 5 anos, {peso:0.2:mg:1:32} 1×/dia (faixa 0,05–0,4 mg/kg); de 6 a 16 anos, < 50 kg inicia 4–8 mg e > 50 kg 8–16 mg 1×/dia (fda-candesartana).
+
+### Apresentações
+
+- Comprimidos de 8, 16 e 32 mg (CMED).
+- Não há comprimido de 4 mg na lista: 4 mg = ½ comprimido de 8 mg (CMED).
+- Associações: com [hidroclorotiazida](#farmaco-hidroclorotiazida) e com felodipino (CMED).
 
 ## Ajustes
 

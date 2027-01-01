@@ -60,14 +60,14 @@ atualizado: 2026-12-11
 
 ## Ajustes
 
+### Renal
+
+- Sem ajuste, inclusive em hemodiálise (bula).
+
 ### Hepático
 
 - Child-Pugh 5–6: **metade** da dose inicial e da faixa (bula).
 - Child-Pugh 7 ou mais: não recomendada, porque não foi estudada (bula).
-
-### Renal
-
-- Sem ajuste, inclusive em hemodiálise (bula).
 
 ### Idoso
 

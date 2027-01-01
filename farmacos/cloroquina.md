@@ -51,7 +51,7 @@ atualizado: 2026-12-31
 
 - Para uso reumatológico longo, ver [hidroxicloroquina](#farmaco-hidroxicloroquina).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido revestido de **150 mg de cloroquina base** (242 mg de difosfato) (bula).
 - Tomar depois da refeição, sem partir nem mastigar. Vômito: repetir a dose (bula); o MS repete se vomitar em até 60 min.

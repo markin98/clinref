@@ -27,11 +27,6 @@ atualizado: 2026-12-31
 
 - **Contraindicada**; excluir gravidez antes e manter contracepção (bula FDA).
 
-### Retirada acelerada
-
-- Colestiramina 8 g 3×/dia por 11 dias, ou carvão ativado 50 g 12/12 h por 11 dias (bula FDA).
-- Indicada em gestação, desejo de engravidar ou toxicidade grave (bula FDA).
-
 ## Segurança
 
 ### Contraindicações
@@ -48,6 +43,11 @@ atualizado: 2026-12-31
 
 - Hemograma, transaminases e creatinina a cada 2–4 semanas até 3 meses, 8–12 semanas até 6, depois a cada 12 (PCDT).
 - Pressão arterial (bula FDA).
+
+### Superdose e reversão
+
+- Colestiramina 8 g 3×/dia por 11 dias, ou carvão ativado 50 g 12/12 h por 11 dias (bula FDA).
+- Indicada em gestação, desejo de engravidar ou toxicidade grave (bula FDA).
 
 ## Sobre
 

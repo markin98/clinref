@@ -25,7 +25,7 @@ atualizado: AAAA-MM-DD
 
 - Condições, limites e link para a conduta (fonte).
 
-### Apresentações e preparo
+### Apresentações
 
 - Condições, limites e link para a conduta (fonte).
 

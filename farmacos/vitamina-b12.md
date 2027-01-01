@@ -46,7 +46,7 @@ atualizado: 2026-12-30
 
 > [!dose] 1.000 mcg IM 1×/mês (bula AEMPS)
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido sublingual de mecobalamina 1.000 mcg (Dodibe) (bula).
 - Ampola de 1.000 mcg para injeção IM (bula AEMPS). Nos EUA, 1.000 mcg/mL (bula FDA).

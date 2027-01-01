@@ -28,7 +28,7 @@ atualizado: 2026-12-31
 - O que não couber: IM, no grupo muscular mais próximo da lesão, **nunca no mesmo músculo da vacina**; menor de 2 anos, face lateral da coxa (MS).
 - Se for suturar, infiltrar 1 h antes (MS).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 5 mL com 1.000 UI (MS).
 - Guardar de 2 a 8 °C, não congelar (MS).

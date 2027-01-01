@@ -38,15 +38,15 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
-### Idoso
-
-- **7,5 mg** como dose inicial a partir dos 65 anos e no debilitado, porque o risco de sedação excessiva, tontura, confusão, ataxia e queda sobe muito com doses maiores (bula EUA).
-- A bula não encontrou diferença de resposta entre idosos e jovens, mas os estudos tiveram poucos idosos (bula EUA).
-
 ### Hepático e renal
 
 - Cuidado habitual na insuficiência hepática, na renal e na pulmonar crônica; sem ajuste numérico (bula EUA).
 - Provas de função hepática e discrasia sanguínea foram relatadas com benzodiazepínicos (bula EUA).
+
+### Idoso
+
+- **7,5 mg** como dose inicial a partir dos 65 anos e no debilitado, porque o risco de sedação excessiva, tontura, confusão, ataxia e queda sobe muito com doses maiores (bula EUA).
+- A bula não encontrou diferença de resposta entre idosos e jovens, mas os estudos tiveram poucos idosos (bula EUA).
 
 ### Gestação
 

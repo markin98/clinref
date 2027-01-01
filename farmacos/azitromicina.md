@@ -59,10 +59,6 @@ atualizado: 2027-01-01
 
 ## Ajustes
 
-### Idoso
-
-- Mesma dose do adulto; mais suscetível a torsades de pointes (bula BR).
-
 ### Renal
 
 - TFG 10–80: sem ajuste. TFG < 10: usar com cautela (bula BR).
@@ -70,6 +66,10 @@ atualizado: 2027-01-01
 ### Hepático
 
 - Leve a moderada: mesma dose (bula BR).
+
+### Idoso
+
+- Mesma dose do adulto; mais suscetível a torsades de pointes (bula BR).
 
 ### Gestação
 

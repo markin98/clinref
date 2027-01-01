@@ -25,7 +25,7 @@ atualizado: 2026-12-31
 
 - Associado a sofosbuvir, por especialista; o PCDT estende para 24 semanas (PCDT).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido **100/40 mg**, caixa com 84; **com alimento**; contém lactose (bula).
 - A bula localizada é de 2019: conferir a vigente.

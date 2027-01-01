@@ -93,7 +93,7 @@ atualizado: 2026-12-30
 
 - Frequência cardíaca, pressão e glicemia no diabético (bula EUA).
 
-### Superdose
+### Superdose e reversão
 
 - Bradicardia, hipotensão, IC, hipoglicemia, broncoespasmo e bloqueio (bula EUA). Manejo: [toxíndromes e antídotos](#tema-toxindromes-antidotos).
 

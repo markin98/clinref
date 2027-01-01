@@ -26,7 +26,7 @@ atualizado: 2026-12-31
 - Alternativa: 16 mg/kg 1×/dia (bula EUA).
 - Comprimido de 300 mg: 14 a < 20 kg, ½ cp 12/12 h; 20 a < 25 kg, ½ + 1 cp; ≥ 25 kg, 1 cp 12/12 h (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido sulcado de 300 mg e solução oral 20 mg/mL (bula EUA). No SUS não há dose fixa com lamivudina: são 2 comprimidos de cada por dia (MS).
 

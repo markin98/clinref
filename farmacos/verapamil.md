@@ -47,22 +47,22 @@ atualizado: 2026-12-30
 
 ## Ajustes
 
+### Renal
+
+- Cautela e acompanhamento (bula BR).
+
 ### Hepático
 
 - Iniciar com dose reduzida (bula BR).
 - Disfunção grave: dar cerca de **30%** da dose e vigiar o PR (bula EUA).
 
-### Lactação
-
-- Só se essencial; dose relativa baixa, 0,1–1% (bula BR). A americana manda interromper a amamentação (bula EUA).
-
-### Renal
-
-- Cautela e acompanhamento (bula BR).
-
 ### Gestação
 
 - Categoria C (bula BR).
+
+### Lactação
+
+- Só se essencial; dose relativa baixa, 0,1–1% (bula BR). A americana manda interromper a amamentação (bula EUA).
 
 ## Segurança
 

@@ -44,6 +44,10 @@ atualizado: 2027-01-01
 
 - **Contraindicada** (bula americana).
 
+### Idoso
+
+- Farmacocinética não estudada formalmente (bula americana).
+
 ### Gestação
 
 - Sem dados adequados; em ratos, mais natimortos e morte pós-natal: pode causar dano fetal (bula americana).
@@ -51,10 +55,6 @@ atualizado: 2027-01-01
 ### Lactação
 
 - Sem dados (bula americana).
-
-### Idoso
-
-- Farmacocinética não estudada formalmente (bula americana).
 
 ## Segurança
 

@@ -45,7 +45,7 @@ atualizado: 2026-12-31
 - Pneumonia pneumocócica leve e otite: 400.000–500.000 U 6/6 h até pelo menos 2 dias sem febre (bula).
 - Pele por germe sensível e gengivite de Vincent: 400.000–500.000 U a cada 6–8 h (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 500.000 U (bula).
 - Pó para solução oral: 400.000 U em 5 mL (80.000 U/mL), frasco de 60 mL (bula).

@@ -20,7 +20,7 @@ atualizado: 2026-12-31
 - Risco especial: imunodeprimido; gestante; menor de 9 meses em contato hospitalar; RN de mãe com início da varicela de 5 dias antes até 48 h depois do parto; prematuro de 28 semanas ou mais de mãe que nunca teve varicela; prematuro abaixo de 28 semanas ou de 1.000 g, seja qual for a história da mãe (CRIE).
 - Conduta nos contatos: [Exantemas na infância](#tema-exantemas-infancia).
 
-### Apresentações e preparo
+### Apresentações
 
 - Em geral 125 UI por frasco, de 1,25 a 2,5 mL: conferir o lote (CRIE).
 - **IM**; guardar de 2 a 8 °C (CRIE).

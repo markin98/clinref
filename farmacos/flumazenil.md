@@ -56,7 +56,7 @@ atualizado: 2026-12-30
 - Infusão na re-sedação: 0,01–0,02 mg/kg/h (CIUSSS).
 - Intoxicação em criança: uso sem ensaio controlado (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco de 5 mL = 0,5 mg (0,1 mg/mL) (bula EUA; RENAME).
 - Em veia calibrosa com soro correndo, pela dor no local (bula EUA).

@@ -32,7 +32,7 @@ atualizado: 2026-12-31
 - No xarope 0,5 mg/mL: 2 mL, 2,5 mL e 5 mL (bula-desloratadina-organon).
 - Abaixo de 6 meses: não estabelecido (bula-desloratadina-organon).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido revestido de 5 mg: não partir nem mastigar (bula-desloratadina-organon).
 - Xarope 0,5 mg/mL, 60 ou 100 mL, com seringa dosadora (bula-desloratadina-organon).

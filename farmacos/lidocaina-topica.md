@@ -51,7 +51,7 @@ atualizado: 2026-12-31
 
 - Algodão com vasoconstritor e anestésico: ver [Epistaxe](#tema-epistaxe).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Geleia 2% (20 mg/g):** bisnaga de 30 g e seringa de 10 g; via uretral (bula).
 - **Pomada 5% (50 mg/g):** bisnaga de 25 g (bula).

@@ -35,7 +35,7 @@ atualizado: 2026-12-31
 - Referência: 0,5 mg/kg 3×/dia: {peso:0.5:mg:1:30} por dose (bula-mucosolvan).
 - Menor de 2 anos só com prescrição (bula-mucosolvan).
 
-### Apresentações e preparo
+### Apresentações
 
 - Xarope adulto 30 mg/5 mL e pediátrico 15 mg/5 mL, 120 mL; gotas 7,5 mg/mL, 50 mL (oral ou inalação); cápsula de 75 mg (bula-mucosolvan).
 

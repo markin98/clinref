@@ -6,17 +6,22 @@ marcas: Nesina
 uso: Diabetes tipo 2.
 alertas: **Insuficiência cardíaca**: considerar suspender se surgir (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
 
 ### Diabetes tipo 2
 
-> [!dose] 25 mg 1×/dia (bula EUA)
+> [!dose] 25 mg (1 comprimido de 25 mg) 1×/dia (bula EUA)
 
 - Com ou sem comida; não partir (fda-alogliptina).
 - Conduta: [Diabetes tipo 2](#tema-diabetes-tipo-2).
+
+### Apresentações
+
+- Comprimidos revestidos de 12,5 e 25 mg (CMED).
+- Associações: com metformina (12,5/850 e 12,5/1.000 mg) e com pioglitazona (25/15 e 25/30 mg) (CMED).
 
 ## Ajustes
 
@@ -30,4 +35,4 @@ atualizado: 2026-12-31
 
 - Reação de hipersensibilidade grave prévia (fda-alogliptina).
 
-**Fontes:** fda-alogliptina, cmed-pmc-2026
+**Fontes:** fda-alogliptina, cmed-pmc-2026, anvisa-cmed

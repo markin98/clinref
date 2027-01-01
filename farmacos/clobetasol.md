@@ -6,7 +6,7 @@ marcas: Psorex
 uso: Psoríase, eczema recalcitrante, líquen plano, lúpus discoide e dermatoses que não respondem a corticoide mais fraco.
 alertas: **Não usar em rosácea, acne, dermatite perioral, prurido genital ou perianal, infecção não tratada nem em menor de 1 ano** (br-psorex). Máximo de 4 semanas.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -19,6 +19,14 @@ atualizado: 2026-12-31
 - Sem melhora em 2–4 semanas: rever tratamento e diagnóstico (br-psorex).
 - Criança: limitar a poucos dias e rever toda semana (br-psorex).
 - Conduta: [Dermatites e eczema](#tema-dermatite-eczema).
+
+### Apresentações
+
+- Creme e pomada 0,5 mg/g (0,05%) (CMED).
+- Gel 0,5 mg/g (CMED).
+- Solução capilar ou tópica e spray 0,5 mg/g; solução tópica 0,5 mg/mL (CMED).
+- Emulsão e xampu 0,5 mg/mL (CMED).
+- No SUS: creme e solução capilar 0,5 mg/g (RENAME).
 
 ## Segurança
 
@@ -38,4 +46,4 @@ atualizado: 2026-12-31
 
 - Ritonavir e itraconazol aumentam a exposição (br-psorex).
 
-**Fontes:** br-psorex
+**Fontes:** br-psorex, rename-2024, anvisa-cmed

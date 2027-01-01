@@ -44,7 +44,7 @@ atualizado: 2027-01-01
 
 - Segurança e eficácia VO não estabelecidas em crianças e adolescentes (bula ES).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco-ampola de 100 mg em pó, só EV (bula BR).
 - **Ampola de 100 mg/2 mL (50 mg/mL), só IM** pela bula brasileira; contém álcool benzílico (bula BR).

@@ -31,7 +31,7 @@ atualizado: 2026-12-31
 
 - Ajustar depois em incrementos de 1,5 ou 3 mg conforme resposta e tolerância; máximo 6 mg/dia (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Uma vez ao dia, com ou sem alimento. Mudanças de dose não se refletem plenamente no plasma por várias semanas (bula).
 

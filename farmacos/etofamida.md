@@ -25,7 +25,7 @@ atualizado: 2027-01-01
 - Primeiro metronidazol, [tinidazol](#farmaco-tinidazol) ou [secnidazol](#farmaco-secnidazol); depois etofamida ou teclosan (SBP 2020).
 - Conduta: [Parasitoses e micoses](#tema-parasitoses-micoses).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 500 mg e suspensão em frasco de 100 mL (CMED).
 - Suspensão e dose pediátrica: não conferidas em bula aberta.

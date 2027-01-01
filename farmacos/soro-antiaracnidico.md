@@ -23,7 +23,7 @@ atualizado: 2026-12-31
 
 - Também na dúvida entre escorpião e armadeira; mesmas quantidades do [antiescorpiônico](#farmaco-soro-antiescorpionico) (PCDT).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cada mL neutraliza pelo menos 1,5 DMM de *Tityus*, 1,5 DMM de *Phoneutria* e 15 doses necrosantes de *Loxosceles* (PCDT).
 - **EV**, diluído 1:2 a 1:5 em SF 0,9% ou SG 5%, em **20 a 60 min** (PCDT, no escorpionismo).

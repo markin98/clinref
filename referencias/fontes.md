@@ -2626,3 +2626,15 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | 4at | MacLullich A et al. — 4AT, teste rápido de delirium: guia de uso e pontuação | consultada em 2027-01 | vigente | https://www.the4at.com/4atguide |
 | jeyakanthan-delirium-2026 | Jeyakanthan J et al. — Delirium in Hospitalized Older Adults: A Narrative Review, Cureus 2026 | 2026 | vigente | https://doi.org/10.7759/cureus.109991 |
 | nichroinin-delirium-fratura-2022 | Ní Chróinín D, Chuan A — Post-operative delirium in the patient with hip fracture: the journey from hospital arrival to discharge, Front Med 2022 | 2022 | vigente | https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2022.1080253/full |
+
+## Fichas de fármaco — apresentações, 2027-01-01
+
+| Chave | Fonte | Edição/ano | Situação | Link |
+|---|---|---|---|---|
+| br-somazina-cp | Somazina (citicolina) comprimidos — bula (Bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/somazina-comprimidos |
+| br-somazina-inj | Somazina (citicolina) injetável — bula (Bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/index.php/original/somazina-injetavel |
+| br-splendil | Splendil (felodipino), AstraZeneca — bula (cópia em Saúde Direta) | consultada em 2027-01 | vigente | https://www.saudedireta.com.br/catinc/drugs/bulas/splendil.pdf |
+| br-lovastatina-sandoz | Lovastatina Sandoz — bula (Bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/lovastatina-sandoz |
+| br-loniten | Loniten (minoxidil oral), Pfizer — bula (Bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/loniten |
+| br-visken | Visken (pindolol) — bula (Bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/visken |
+| br-minipress | Minipress SR (prazosina) — bula (Bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/minipress-sr |

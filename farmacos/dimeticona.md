@@ -22,7 +22,7 @@ atualizado: 2026-12-31
 - Outra opção: [permetrina 1%](#farmaco-permetrina). Conduta: [Parasitoses e micoses](#tema-parasitoses-micoses).
 - Não é a [simeticona](#farmaco-simeticona), usada para gases.
 
-### Apresentações e preparo
+### Apresentações
 
 - Loção 4% (sbp-ectoparasitoses-2025).
 

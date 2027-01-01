@@ -6,7 +6,7 @@ marcas: Onglyza
 uso: Diabetes tipo 2.
 alertas: **Insuficiência cardíaca**: vigiar sinais (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,6 +18,10 @@ atualizado: 2026-12-31
 - Não partir nem mastigar (fda-saxagliptina).
 - Inibidor forte de CYP3A4: limitar a 2,5 mg (fda-saxagliptina).
 - Conduta: [Diabetes tipo 2](#tema-diabetes-tipo-2).
+
+### Apresentações
+
+- Comprimidos revestidos de 2,5 e 5 mg (CMED).
 
 ## Ajustes
 
@@ -31,4 +35,4 @@ atualizado: 2026-12-31
 
 - Reação de hipersensibilidade grave prévia (fda-saxagliptina).
 
-**Fontes:** fda-saxagliptina, cmed-pmc-2026
+**Fontes:** fda-saxagliptina, cmed-pmc-2026, anvisa-cmed

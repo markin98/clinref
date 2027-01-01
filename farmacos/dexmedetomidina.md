@@ -33,7 +33,11 @@ atualizado: 2026-12-30
 
 - A bula americana limita a 24 h; a europeia não tem experiência acima de 14 dias (bula EUA; bula europeia).
 
-### Apresentações e preparo
+### Pediatria
+
+- Não recomendada (bula BR).
+
+### Apresentações
 
 - **Frasco-ampola de 2 mL = 200 mcg (100 mcg/mL)**: 2 mL + 48 mL de SF 0,9% = **4 mcg/mL**, em bomba (bula BR).
 - Usar logo; vale 24 h (bula BR). Incompatível com anfotericina B e diazepam; não correr com sangue ou plasma (bula BR).
@@ -41,13 +45,13 @@ atualizado: 2026-12-30
 
 ## Ajustes
 
-### Hepático
-
-- Pode precisar de dose menor (bula BR); a depuração cai com a gravidade da hepatopatia (bula europeia).
-
 ### Renal
 
 - Sem ajuste (bula BR).
+
+### Hepático
+
+- Pode precisar de dose menor (bula BR); a depuração cai com a gravidade da hepatopatia (bula europeia).
 
 ### Idoso
 
@@ -67,10 +71,6 @@ atualizado: 2026-12-30
 
 - **BAV de 2º ou 3º grau sem marcapasso**, **hipotensão não controlada** e **doença cerebrovascular aguda** (bula europeia).
 - A bula brasileira só lista alergia à dexmedetomidina ou a excipiente (bula BR).
-
-### Pediatria e menores de 18 anos
-
-- Não recomendada (bula BR).
 
 ### Alertas graves
 

@@ -32,7 +32,7 @@ atualizado: 2026-12-31
 
 - Segurança não estabelecida (bula espanhola).
 
-### Apresentações e preparo
+### Apresentações
 
 - Pó liofilizado 3 mg + diluente 1 mL (Stilamin; bula brasileira). Fora do Brasil há também 6 mg (CIMA).
 - Só EV, em infusão contínua. Reconstituir em SF e diluir: 3 mg correm em 12 h a 250 mcg/h (bula espanhola).

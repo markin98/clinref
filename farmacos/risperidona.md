@@ -90,7 +90,7 @@ atualizado: 2027-01-01
 
 - Trocar de antipsicótico: não há dados sistemáticos. A bula brasileira recomenda retirar o anterior aos poucos, e, se for adequado, começar a risperidona no lugar da próxima injeção de depósito; reavaliar o antiparkinsoniano de tempos em tempos (bula EUA; bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil, oral:** Risperdal, comprimidos revestidos de 0,5 mg (caixa com 10), 1, 2 e 3 mg (caixas com 20) e solução oral de 1 mg/mL em frasco de 30 mL com pipeta de 3 mL; Zargus (Aché, similar), comprimidos revestidos de 1, 2 e 3 mg, caixas com 7 e 30 (bula BR).
 - **Brasil, injetável:** Risperdal Consta, pó e diluente em frasco de 25, 37,5 ou 50 mg, com seringa de 2 mL e duas agulhas (glúteo e deltoide) (bula BR).

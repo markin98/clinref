@@ -29,7 +29,7 @@ atualizado: 2026-12-31
 
 - A partir de 12 anos, mesma dose do adulto; abaixo disso, contraindicado (bulas).
 
-### Apresentações e preparo
+### Apresentações
 
 - Gaviscon suspensão, frasco 150 mL e sachê 10 mL; por 10 mL: alginato 500 mg, bicarbonato de sódio 267 mg, carbonato de cálcio 160 mg (bula).
 - Gaviscon comprimido mastigável, caixas com 8 e 32: 250 mg + 133,5 mg + 80 mg (bula).

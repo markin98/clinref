@@ -30,7 +30,7 @@ atualizado: 2026-12-30
 
 - Fracionar a cada 8 h; manutenção de cerca de metade (CIMA). Abaixo de 3 anos, a bula europeia não recomenda (CIMA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 5 e 10 mg (bula BR), na RENAME (RENAME).
 - Pode ser triturado e dado por sonda (CIMA).

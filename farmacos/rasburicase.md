@@ -25,7 +25,7 @@ atualizado: 2026-12-31
 
 - Mesma dose por peso, a partir de 1 mês (bula americana). Menores de 2 anos respondem um pouco menos.
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco de 1,5 mg + diluente 1 mL (Fasturtec; bula brasileira).
 - Reconstituir só com o diluente próprio, girando sem agitar; completar a 50 mL com SF 0,9% (bula brasileira).

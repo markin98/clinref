@@ -19,7 +19,7 @@ atualizado: 2026-12-31
 - **O CDC deixou de recomendar** a resina, por haver opções mais seguras (cdc-verrugas-2021). Preferir [imiquimode](#farmaco-imiquimode), [podofilotoxina](#farmaco-podofilotoxina), ácido tricloroacético ou métodos físicos.
 - Conduta: [IST](#tema-ist).
 
-### Apresentações e preparo
+### Apresentações
 
 - Solução 10% a 25% (ms-pcdt-ist-2022).
 
@@ -35,13 +35,13 @@ atualizado: 2026-12-31
 
 - Gestação (ms-pcdt-ist-2022).
 
-### Efeitos adversos
-
-- Irritação local; dano ao tecido sadio em volta (ms-pcdt-ist-2022).
-
 ### Alertas graves
 
 - Toxicidade cardíaca, neurológica e renal por absorção: respeitar volume e área (ms-pcdt-ist-2022).
+
+### Efeitos adversos
+
+- Irritação local; dano ao tecido sadio em volta (ms-pcdt-ist-2022).
 
 ## Sobre
 

@@ -97,7 +97,7 @@ atualizado: 2026-12-30
 - TGO, TGP e bilirrubina antes e periodicamente; suspender se transaminase acima de 3× o normal (bula EUA).
 - Creatinina, sobretudo no idoso e na doença renal (bula EUA).
 
-### Superdose
+### Superdose e reversão
 
 - Sem antídoto; suporte. Hemodiálise não remove (bula EUA).
 

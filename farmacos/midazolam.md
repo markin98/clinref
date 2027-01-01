@@ -73,10 +73,6 @@ atualizado: 2027-01-01
 
 ## Ajustes
 
-### Idoso
-
-- Doses menores e mais lentas; o pico pode demorar mais (bula BR).
-
 ### Renal
 
 - Insuficiência renal grave: sedação mais intensa e longa, com depressão respiratória e cardiovascular; titular (bula BR).
@@ -84,6 +80,10 @@ atualizado: 2027-01-01
 ### Hepático
 
 - Efeito mais intenso e longo: considerar dose menor (bula BR).
+
+### Idoso
+
+- Doses menores e mais lentas; o pico pode demorar mais (bula BR).
 
 ### Gestação
 

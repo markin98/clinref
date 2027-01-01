@@ -21,7 +21,7 @@ atualizado: 2026-12-31
 
 > [!dose] 30 mg/dia com inibidor potente do CYP3A4; 90 mg/dia com indutor moderado (bula)
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de **60 mg** (frasco com 28) e **30 mg** (bula; PCDT). Com ou sem alimento (bula).
 - Depois de aberto, o frasco vale 30 dias; contém lactose (bula).

@@ -40,7 +40,7 @@ atualizado: 2026-12-30
 - Doses para a falta adquirida, repetidas se necessário (bula).
 - Na criança < 12 anos, a recuperação é menor e a meia-vida mais curta: pode precisar de dose maior (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco de pó com diluente: **1 g + 50 mL** ou **2 g + 100 mL** de água estéril (cerca de 20 mg/mL); a potência real vem no rótulo (bula). No SUS: 1 g (RENAME).
 - Aquecer pó e diluente à temperatura ambiente (banho-maria até 37 °C, sem molhar a tampa); reconstituir com o dispositivo de transferência e **girar sem agitar** (5–10 min) (bula).

@@ -34,7 +34,7 @@ atualizado: 2027-01-01
 
 - A bula lida não informa a duração.
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido revestido de 1,5 MUI (CMED; bula); o manual do MS conta comprimidos de 500 mg (MS).
 - Não partir nem mastigar (bula).

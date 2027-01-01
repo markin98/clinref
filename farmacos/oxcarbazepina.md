@@ -33,7 +33,7 @@ atualizado: 2027-01-01
 - Monoterapia, 4–16 anos: subir 5 mg/kg/dia a cada 3 dias; manutenção conforme o peso, máx. 2.100 mg/dia na tabela (até 70 kg) (bula EUA).
 - Idade: suspensão a partir de 1 mês (bula). Nos EUA, a partir de 2 anos associada e 4 anos em monoterapia (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Suspensão 60 mg/mL, frasco de 100 mL com 2 seringas: agitar; vale 7 semanas depois de aberta (bula).
 - Comprimidos revestidos de 150, 300 e 600 mg (rótulo americano; conferir os do mercado brasileiro).

@@ -35,7 +35,7 @@ atualizado: 2026-12-31
 - **Contraindicado a menores de 18 anos no Brasil** (bula BR). Nos EUA, não aprovado para nenhuma indicação em crianças (bula EUA).
 - Reações de pele graves, incluindo Stevens-Johnson, ocorreram em crianças; em estudo de TDAH em 6 a 17 anos houve 3 casos de rash grave entre 933 expostos, e o modafinil não é aprovado para TDAH (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** Stavigile, comprimidos de 100 mg e de 200 mg, caixa com 30; o de 200 mg tem sulco (bula BR).
 - **EUA:** Provigil, comprimidos de 100 e 200 mg (bula EUA).

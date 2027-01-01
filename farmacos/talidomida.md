@@ -41,7 +41,7 @@ atualizado: 2026-12-31
 
 - Seguir o protocolo da hematologia: o texto da bula é contraditório sobre o escalonamento; teto de 400 mg/dia (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de **100 mg**, sulcado, com lactose (bula).
 - Com água, pelo menos 1 h depois de comer, **ao deitar** (bula).

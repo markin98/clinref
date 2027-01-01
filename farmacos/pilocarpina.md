@@ -35,7 +35,7 @@ atualizado: 2026-12-31
 
 - Segurança não estabelecida (bulas).
 
-### Apresentações e preparo
+### Apresentações
 
 - Colírio 1%, 2% e 4% (10, 20 e 40 mg/mL), frasco de 10 mL; 90 dias após aberto (bula brasileira).
 - Comprimido de 5 mg (Salagen): bulas americana e espanhola; disponibilidade no Brasil não conferida.

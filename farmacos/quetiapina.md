@@ -88,7 +88,7 @@ atualizado: 2026-12-31
 - Na farmacocinética em 10–17 anos, a AUC e a Cmax da quetiapina, ajustadas por dose e peso, foram 41% e 39% menores que no adulto (bula EUA).
 - Dados de segurança por mais de 26 semanas, incluindo crescimento e desenvolvimento, não existem para 10–17 anos (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **EUA:** Seroquel em comprimidos de 25, 50, 100, 200, 300 e 400 mg; Seroquel XR de 50, 150, 200, 300 e 400 mg (bula EUA; bula EUA, XR).
 - **Brasil:** Seroquel em comprimidos revestidos de 25 mg (14 unidades), 100 mg e 200 mg (28 unidades cada) (bula BR). Seroquel XRO: 50, 200 e 300 mg, caixas com 30 (cópia de terceiros da bula BR).

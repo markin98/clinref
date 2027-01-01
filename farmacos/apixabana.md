@@ -50,7 +50,7 @@ atualizado: 2026-12-30
 
 - TEV na criança: dose por faixa de peso da bula (cápsula de 0,15 mg e comprimido de 0,5 mg para suspensão), dobrada nos dias 1–7, depois de ≥ 5 dias de outro anticoagulante. A partir de 35 kg, a dose do adulto (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de **2,5 mg e 5 mg** (bula).
 - **Triturar:** em água, SG 5% ou suco de maçã, ou misturado a purê de maçã, e dar logo (bula).
@@ -63,11 +63,6 @@ atualizado: 2026-12-30
 - **TVP, TEP e profilaxia: sem ajuste**, inclusive em diálise (dose baseada em farmacocinética; ClCr < 15 e diálise não entraram nos estudos) (bula).
 - **FA:** reduzir para 2,5 mg 2 vezes ao dia só pelo critério dos 2 de 3 (acima). Na hemodiálise, a dose habitual dá nível parecido ao dos estudos, sem dado de desfecho (bula).
 
-### Peso extremo
-
-- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
-- Na FA, peso ≤ 60 kg entra no critério de redução (bula).
-
 ### Hepático
 
 - Child-Pugh A: sem ajuste. **Child-Pugh B:** sem recomendação de dose (pouca experiência, coagulopatia própria). **Child-Pugh C: não recomendada** (bula).
@@ -75,6 +70,11 @@ atualizado: 2026-12-30
 ### Idoso
 
 - Sem diferença de segurança ou eficácia por idade nos estudos (bula). Na FA, a idade ≥ 80 anos entra no critério de redução (acima).
+
+### Peso extremo
+
+- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
+- Na FA, peso ≤ 60 kg entra no critério de redução (bula).
 
 ### Gestação
 

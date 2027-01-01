@@ -83,7 +83,7 @@ atualizado: 2026-12-30
 
 - Pressão, creatinina e potássio (bula EUA).
 
-### Superdose
+### Superdose e reversão
 
 - Hipotensão e taquicardia (ou bradicardia vagal); suporte (bula EUA).
 

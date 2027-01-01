@@ -37,7 +37,7 @@ atualizado: 2026-12-31
 
 - **De outro antipsicótico para lurasidona** (esquizofrenia, adulto): começar com 40 mg por dia e, no paciente sintomático, fazer redução cruzada gradual do anterior (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Brasil:** Latuda, comprimido revestido de 20 mg e de 40 mg (caixas com 7, 14, 30 e 60) e de 80 mg (caixas com 7, 14 e 30) (bula BR).
 - **EUA:** Latuda, comprimido de 20, 40, 60, 80 e 120 mg (bula EUA).

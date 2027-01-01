@@ -28,7 +28,7 @@ atualizado: 2027-01-01
 
 - A partir de 2 anos e 10 kg, dose por peso com solução oral; acima de 30 kg, 0,5 mg/dia (1 mg se já usou lamivudina) (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 0,5 e 1 mg; solução oral 0,05 mg/mL (CMED).
 - No SUS: comprimido de 0,5 mg (PCDT 2023).

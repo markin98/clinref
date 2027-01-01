@@ -30,7 +30,7 @@ atualizado: 2026-12-31
 
 - Mesmo esquema de 3 dias, com primaquina: 14 dias na recorrência, 7 na mista (MS).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de **20 mg de arteméter + 120 mg de lumefantrina** (MS).
 - **Com alimento**; pode triturar (bula EUA).

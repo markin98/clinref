@@ -6,7 +6,7 @@ marcas: Betacortazol e genéricos
 uso: Dermatose com inflamação, bactéria e fungo sensíveis juntos (dermatite de contato, atópica, seborreica, intertrigo, disidrose).
 alertas: **Não passar de 2 semanas. Não usar em herpes, varicela, zóster, tuberculose ou sífilis cutânea. Categoria D na gravidez** (br-betacortazol).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,11 @@ atualizado: 2026-12-31
 > [!dose] Camada fina 1×/dia; grave: 2×/dia; máx 2 semanas (br-betacortazol)
 
 - Conduta: [Dermatites e eczema](#tema-dermatite-eczema).
+
+### Apresentações
+
+- Creme dermatológico: cetoconazol 20 mg + betametasona 0,64 mg + neomicina 2,5 mg por grama (CMED).
+- Pomada dermatológica na mesma concentração (CMED).
 
 ## Ajustes
 
@@ -38,4 +43,4 @@ atualizado: 2026-12-31
 - Neomicina por tempo prolongado sensibiliza a pele (br-betacortazol).
 - Uso excessivo de corticoide: insuficiência adrenal secundária (br-betacortazol).
 
-**Fontes:** br-betacortazol
+**Fontes:** br-betacortazol, anvisa-cmed

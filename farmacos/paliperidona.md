@@ -121,7 +121,7 @@ atualizado: 2026-12-30
 - Não é preciso trocar direto de outro antipsicótico para o trimestral ou semestral; antes é preciso estabilizar no mensal (CIMA).
 - **Com risperidona ou paliperidona oral ao mesmo tempo:** cautela por tempo prolongado, porque a paliperidona é o principal metabólito ativo da risperidona e as exposições se somam (bula EUA; bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **EUA:** Invega, comprimido de liberação prolongada de 3, 6 e 9 mg; Invega Sustenna 39, 78, 117, 156 e 234 mg; Invega Trinza 273, 410, 546 e 819 mg; Invega Hafyera 1.092 e 1.560 mg (bula EUA).
 - **Brasil:** Invega, comprimido revestido de liberação prolongada de 3, 6 e 9 mg, caixa com 28 (bula BR).

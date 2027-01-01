@@ -6,7 +6,7 @@ marcas: Ablok Plus, Tenoretic
 uso: Hipertensão.
 alertas: **Não suspender de repente**, sobretudo no coronariopata (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,11 @@ atualizado: 2026-12-31
 > [!dose] 50/25 mg 1×/dia · máx. 100/25 mg/dia (bula EUA)
 
 - Componentes: [atenolol](#farmaco-atenolol) e [clortalidona](#farmaco-clortalidona). Conduta: [Hipertensão no ambulatório](#tema-hipertensao-ambulatorio).
+
+### Apresentações
+
+- Comprimidos de 25/12,5, 50/12,5 e 100/25 mg (atenolol/clortalidona) (CMED).
+- Não há 50/25 mg na lista: a dose da bula dos EUA equivale a 2 comprimidos de 25/12,5 mg (CMED).
 
 ## Ajustes
 

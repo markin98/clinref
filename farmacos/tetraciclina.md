@@ -32,7 +32,7 @@ atualizado: 2026-12-31
 
 - A escolha atual está em [Sífilis](#tema-sifilis).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsula de **500 mg** (a bula consultada: caixa com 100) (bula). Não abrir nem mastigar.
 - Com água; **sem leite ou laticínio** 1–2 h antes e depois (bula).

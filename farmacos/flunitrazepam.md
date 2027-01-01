@@ -42,22 +42,22 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- **0,5 mg** e, em circunstâncias especiais, até 1 mg (bula BR).
-- A cinética não muda com a idade; as reações paradoxais e o risco de queda e fratura são maiores (bula BR).
+- A cinética é semelhante à de pessoas sadias na insuficiência renal; sem ajuste (bula BR).
 
 ### Hepático
 
 - Dose reduzida na disfunção hepática; **contraindicado na grave** (bula BR). A cinética do flunitrazepam e do N-desmetil-flunitrazepam na insuficiência hepática foi semelhante à de pessoas sadias (bula BR).
 
-### Renal
-
-- A cinética é semelhante à de pessoas sadias na insuficiência renal; sem ajuste (bula BR).
-
 ### Respiratório
 
 - Insuficiência respiratória crônica: doses menores, pelo risco de depressão respiratória (bula BR).
+
+### Idoso
+
+- **0,5 mg** e, em circunstâncias especiais, até 1 mg (bula BR).
+- A cinética não muda com a idade; as reações paradoxais e o risco de queda e fratura são maiores (bula BR).
 
 ### Gestação
 

@@ -37,7 +37,7 @@ atualizado: 2026-12-31
 - Por dose: {peso:7.5:mg:0:500}, ou 0,375 mL/kg da suspensão: {peso:0.375:mL:1:25} (bula-annita).
 - Comprimido só a partir de 12 anos (bula-annita).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 500 mg; pó para suspensão 20 mg/mL (45 ou 100 mL) (bula-annita).
 - Reconstituir com água filtrada ou fervida; agitar antes; validade de 7 dias (bula-annita).

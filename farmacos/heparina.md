@@ -79,10 +79,6 @@ A faixa de 46–70 s é a do estudo; cada laboratório tem a sua, conforme o rea
 
 - Sem ajuste de dose renal; guiar pelo coagulograma (bula BR). Na TVP ou TEP com **ClCr < 15 mL/min**, heparina não fracionada (ou HBPM) é uma das opções; com ClCr 15–50, pode ir junto com varfarina até o INR ≥ 2 em 2 medidas (NICE).
 
-### Peso extremo
-
-- Peso < 50 kg ou > 120 kg: anticoagular com monitoração regular do nível terapêutico (NICE).
-
 ### Hepático
 
 - Guiar pelo coagulograma (bula BR).
@@ -90,6 +86,10 @@ A faixa de 46–70 s é a do estudo; cada laboratório tem a sua, conforme o rea
 ### Idoso
 
 - Acima de 60 anos, o TTPa sobe mais com a mesma dose e há mais sangramento, sobretudo em mulheres: doses menores podem bastar (bula BR).
+
+### Peso extremo
+
+- Peso < 50 kg ou > 120 kg: anticoagular com monitoração regular do nível terapêutico (NICE).
 
 ### Gestação
 

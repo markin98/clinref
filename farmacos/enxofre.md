@@ -20,7 +20,7 @@ atualizado: 2026-12-31
 - Reavaliar em 2 semanas (sbp-ectoparasitoses-2025).
 - Conduta: [Parasitoses e micoses](#tema-parasitoses-micoses).
 
-### Apresentações e preparo
+### Apresentações
 
 - Creme ou loção 5–10% (sbp-ectoparasitoses-2025); pomada 5–10% em petrolato, manipulada nos EUA (cdc-escabiose).
 

@@ -32,7 +32,7 @@ atualizado: 2026-12-31
 
 - Falha da ASMQ em até 28 dias: usar [arteméter + lumefantrina](#farmaco-artemeter-lumefantrina) (MS). Parasitemia no dia 5: notificar (MS).
 
-### Apresentações e preparo
+### Apresentações
 
 - Artesunato/mefloquina **25/50 mg** (infantil) e **100/200 mg** (bula).
 - Pode dissolver em água; não partir nem mastigar. Vômito até 30 min: repetir tudo; de 30 a 60 min: metade (bula).

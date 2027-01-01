@@ -38,15 +38,15 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
-### Idoso
-
-- **Começar com 0,125 mg**, subir a 0,25 mg só se não houver resposta; **máximo de 0,25 mg/dia** (bula EUA).
-- Em 62–83 anos, a sedação e o prejuízo psicomotor foram maiores com a mesma dose, em grande parte por nível plasmático mais alto (bula EUA).
-
 ### Hepático e renal
 
 - A bula americana não traz ajuste numérico na doença hepática nem na renal (bula EUA).
 - Respiração comprometida: houve depressão respiratória e apneia; vigiar de perto e considerar suspender (bula EUA).
+
+### Idoso
+
+- **Começar com 0,125 mg**, subir a 0,25 mg só se não houver resposta; **máximo de 0,25 mg/dia** (bula EUA).
+- Em 62–83 anos, a sedação e o prejuízo psicomotor foram maiores com a mesma dose, em grande parte por nível plasmático mais alto (bula EUA).
 
 ### Gestação
 

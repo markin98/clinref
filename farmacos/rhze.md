@@ -6,7 +6,7 @@ marcas:
 uso: Tuberculose sensível, casos novos e retratamento (rifampicina, isoniazida, pirazinamida e etambutol).
 alertas: **Hepatotoxicidade:** suspender se icterícia, transaminases 3× com sintomas ou 5× sem (MS). **Rifampicina derruba** anticoncepcional, anticoagulante e outros (MS).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -23,7 +23,6 @@ atualizado: 2026-12-30
 | > 70 kg | 5 cp | 5 cp |
 
 - Faixas de peso iguais na bula do RHZE (Farmanguinhos).
-- O RH também existe em 300/150 mg (metade do número de comprimidos) (MS).
 
 ### Meningoencefálica e osteoarticular — ≥ 10 anos
 
@@ -42,6 +41,12 @@ atualizado: 2026-12-30
 - Náusea e epigastralgia: tomar 2 h depois do café (MS).
 - Urina e suor alaranjados são esperados: avisar (MS).
 - Piridoxina (vitamina B6) 50 mg/dia na gestante, no diabético e na pessoa com HIV (MS).
+
+### Apresentações
+
+- RHZE: comprimido de 150/75/400/275 mg (rifampicina/isoniazida/pirazinamida/etambutol) (RENAME).
+- RH: comprimidos de 150/75 e 300/150 mg; o de 300/150 vale por 2 de 150/75 (MS).
+- RHZ 75/50/150 mg e RH 75/50 mg, comprimidos dispersíveis (RENAME).
 
 ## Ajustes
 
@@ -86,4 +91,4 @@ atualizado: 2026-12-30
 - Transaminases, função renal e glicemia no início, se disponíveis; obrigatórias com comorbidade (MS).
 - Oferecer teste de HIV (MS).
 
-**Fontes:** bula-rhze-farmanguinhos, ms-tuberculose-2019
+**Fontes:** bula-rhze-farmanguinhos, ms-tuberculose-2019, rename-2024

@@ -57,7 +57,7 @@ atualizado: 2026-12-30
 - A bula brasileira é de uso adulto (bula BR); segurança e eficácia não estabelecidas na criança (bula EUA).
 - Frasco multidose (com álcool benzílico): **não usar em neonato nem lactente** — "síndrome de gasping", fatal (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **100 mg/mL** (10 mg = 0,1 mL): seringas de 20, 40, 60 e 80 mg (bula BR); a americana tem também 30 e 100 mg e frasco multidose de 300 mg/3 mL, com álcool benzílico (bula EUA). Exemplo: 70 kg × 1 mg/kg = 70 mg = 0,7 mL.
 - **150 mg/mL:** seringas de 120 e 150 mg — conferir a concentração antes de calcular o volume (bula EUA).
@@ -78,16 +78,16 @@ atualizado: 2026-12-30
 - Na insuficiência renal, pode causar **hipercalemia** (bula BR).
 - Na TVP ou TEP com ClCr < 15 mL/min, a HBPM (ou a heparina não fracionada) é uma das opções do NICE (NICE).
 
+### Idoso
+
+- A idade não muda a dose fora do IAM com supra, se o rim estiver normal (bula BR). Na dose de tratamento, sangra mais que o jovem; na de profilaxia, não. Vigiar intervalo das doses e antiagregantes associados; com peso < 45 kg ou rim limítrofe, monitorar (bula EUA).
+- IAM com supra a partir de 75 anos: dose própria (acima).
+
 ### Peso extremo
 
 - **Baixo peso** (mulher < 45 kg, homem < 57 kg): a dose fixa de profilaxia expõe mais; vigiar sangramento (bula BR).
 - **Obeso** (IMC > 30): dose de profilaxia sem consenso; vigiar trombose (bula BR).
 - Tratamento com peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
-
-### Idoso
-
-- A idade não muda a dose fora do IAM com supra, se o rim estiver normal (bula BR). Na dose de tratamento, sangra mais que o jovem; na de profilaxia, não. Vigiar intervalo das doses e antiagregantes associados; com peso < 45 kg ou rim limítrofe, monitorar (bula EUA).
-- IAM com supra a partir de 75 anos: dose própria (acima).
 
 ### Gestação
 

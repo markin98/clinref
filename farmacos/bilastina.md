@@ -33,7 +33,7 @@ atualizado: 2026-12-31
 - Não usar abaixo de 6 anos ou de 20 kg (bula-alektos-ped).
 - Comprimido de 20 mg só a partir de 12 anos (bula-alektos).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 20 mg; o sulco serve para facilitar a deglutição (bula-alektos).
 - Solução oral 2,5 mg/mL, 120 mL, com copo dosador (bula-alektos-ped).

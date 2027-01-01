@@ -44,15 +44,15 @@ atualizado: 2027-01-01
 
 ## Ajustes
 
-### Hepático
-
-- **Comprometimento leve ou moderado:** 5 mg por dia (CR: 6,25 mg); no Brasil, se a resposta de um adulto com menos de 65 anos for inadequada e o remédio bem tolerado, pode-se subir a 10 mg (bula BR; bula EUA).
-- **Insuficiência grave: contraindicado** no Brasil e a evitar nos EUA, porque pode contribuir para encefalopatia (bula BR; bula EUA). A biodisponibilidade aumenta, a depuração cai e a meia-vida chega a cerca de 10 h (bula BR).
-
 ### Renal
 
 - Stilnox CR: sem ajuste de dose na insuficiência renal (bula BR).
 - Zolpidem não é dialisável (bula EUA).
+
+### Hepático
+
+- **Comprometimento leve ou moderado:** 5 mg por dia (CR: 6,25 mg); no Brasil, se a resposta de um adulto com menos de 65 anos for inadequada e o remédio bem tolerado, pode-se subir a 10 mg (bula BR; bula EUA).
+- **Insuficiência grave: contraindicado** no Brasil e a evitar nos EUA, porque pode contribuir para encefalopatia (bula BR; bula EUA). A biodisponibilidade aumenta, a depuração cai e a meia-vida chega a cerca de 10 h (bula BR).
 
 ### Idoso
 

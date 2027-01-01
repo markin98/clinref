@@ -22,7 +22,7 @@ atualizado: 2026-12-31
 - Sem sumir após 4 ciclos: reavaliar (bula).
 - Alternativa domiciliar: [imiquimode](#farmaco-imiquimode). Conduta: [IST](#tema-ist).
 
-### Apresentações e preparo
+### Apresentações
 
 - Creme 1,5 mg/g (0,15%), bisnaga de 5 g com espelho (bula).
 

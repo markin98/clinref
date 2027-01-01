@@ -29,7 +29,7 @@ atualizado: 2026-12-31
 - Tinha do corpo, virilha, mão e pé, candidíase cutânea e pitiríase versicolor. Em geral 2–3 semanas; no pé, até 6 (bula do creme).
 - A partir de 12 anos (bula do creme).
 
-### Apresentações e preparo
+### Apresentações
 
 - Esmalte 50 mg/mL, frasco de 2,5 mL com lixas e compressas; vale 3 meses depois de aberto (bula).
 - Creme 2,5 mg/g, bisnaga de 10 g e 20 g (bula do creme).

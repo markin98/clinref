@@ -25,7 +25,7 @@ atualizado: 2026-12-31
 - Não usar na recorrência, no ovale nem na infecção mista (MS). Ver [Síndromes febris](#tema-sindromes-febris).
 - G6PD menor: [primaquina](#farmaco-primaquina).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido revestido de 150 mg e comprimido para suspensão de 50 mg (MS).
 - Com alimento; o de 150 mg engolido inteiro. Vômito em até 1 h: repetir uma vez (bula EUA).

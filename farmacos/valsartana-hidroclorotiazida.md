@@ -18,7 +18,7 @@ atualizado: 2026-12-31
 - Efeito máximo em 2–4 semanas (bula-diovan-hct).
 - Componentes: [valsartana](#farmaco-valsartana) e [hidroclorotiazida](#farmaco-hidroclorotiazida).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 80/12,5, 160/12,5, 160/25, 320/12,5 e 320/25 mg (bula-diovan-hct).
 

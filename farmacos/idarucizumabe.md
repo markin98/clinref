@@ -35,7 +35,7 @@ atualizado: 2027-01-01
 
 - Segurança e eficácia não estabelecidas (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Solução de 50 mg/mL, 2 frascos de 50 mL (2,5 g cada) (bula).
 - Duas infusões seguidas ou os dois frascos em bolus com seringa; lavar o acesso com SF antes e depois, sem outra infusão em paralelo (bula).

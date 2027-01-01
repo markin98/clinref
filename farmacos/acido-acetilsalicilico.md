@@ -45,7 +45,7 @@ atualizado: 2026-12-30
 
 - **Não dar a menor de 16 anos com febre, gripe ou varicela** — síndrome de Reye (ficha técnica).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de **100 mg** e de **500 mg** (RENAME); há versão gastrorresistente.
 - Gastrorresistente na prevenção: inteiro, com água, em jejum, ≥ 1 h antes de comer; **não partir nem mastigar** — exceto no infarto (ficha técnica).

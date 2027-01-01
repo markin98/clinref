@@ -95,7 +95,7 @@ atualizado: 2026-12-30
 
 - Sódio, potássio, ácido úrico, glicemia e função renal; potássio já na 1ª semana (bula EUA; CIMA).
 
-### Superdose
+### Superdose e reversão
 
 - Náusea, vômito, fraqueza, distúrbio eletrolítico, hipotensão e depressão respiratória; suporte, sem antídoto (bula EUA).
 

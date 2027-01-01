@@ -43,23 +43,19 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- **5 mg**; doses acima de 10 mg não são recomendadas no idoso e no debilitado (bula EUA).
-- A cinética no idoso, mesmo acima dos 75 anos, não difere da do jovem; a dose menor vale por maior sensibilidade e risco de queda (bula EUA).
+- Insuficiência leve ou moderada: sem ajuste; menos de 1% sai inalterado. Grave: não estudado (bula EUA).
 
 ### Hepático
 
 - Insuficiência leve ou moderada: **5 mg**, porque a depuração oral caiu 70% (compensada) e 87% (descompensada), com Cmax e AUC até 4 e 7 vezes maiores (bula EUA).
 - **Grave: não recomendado** (bula EUA).
 
-### Renal
+### Idoso
 
-- Insuficiência leve ou moderada: sem ajuste; menos de 1% sai inalterado. Grave: não estudado (bula EUA).
-
-### Cimetidina
-
-- Quem usa cimetidina começa com **5 mg**: ela aumentou em 85% a Cmax e a AUC (bula EUA).
+- **5 mg**; doses acima de 10 mg não são recomendadas no idoso e no debilitado (bula EUA).
+- A cinética no idoso, mesmo acima dos 75 anos, não difere da do jovem; a dose menor vale por maior sensibilidade e risco de queda (bula EUA).
 
 ### Gestação
 
@@ -102,6 +98,7 @@ atualizado: 2026-12-31
 - Prometazina: Cmax −15%, sem mudar a AUC; cautela (bula EUA).
 - Sem interação com paroxetina e venlafaxina; efeito mínimo sobre a cinética de varfarina, digoxina, ibuprofeno, difenidramina (bula EUA).
 - A [melatonina](#farmaco-melatonina) pode somar sedação com a zaleplona (ficha da melatonina).
+- Quem usa cimetidina começa com **5 mg**: ela aumentou em 85% a Cmax e a AUC (bula EUA).
 
 ### Monitorização
 

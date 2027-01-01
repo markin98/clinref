@@ -49,7 +49,7 @@ atualizado: 2027-01-01
 
 - Não recomendado abaixo de 18 anos (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsulas de 1,5, 3, 4,5 e 6 mg, caixa com 28; não partir, abrir nem mastigar (bula).
 - Solução oral 2 mg/mL, frasco de 120 mL com seringa; dar direto da seringa (bula).

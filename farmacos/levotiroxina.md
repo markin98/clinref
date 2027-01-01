@@ -59,7 +59,7 @@ atualizado: 2027-01-01
 - Bula dos EUA, por idade, mcg/kg/dia: 0–3 meses 10–15; 3–6 meses 8–10; 6–12 meses 6–8; 1–5 anos 5–6; 6–12 anos 4–5; acima de 12 anos com puberdade incompleta 2–3; puberdade completa 1,6 (bula FDA).
 - Comprimido pode ser triturado em 5–10 mL de água e dado na hora; não em fórmula de soja (bula FDA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 25, 38, 50, 75, 88, 100, 112, 125, 150, 175 e 200 mcg; só via oral (bula).
 - Injetável (dos EUA): frasco de 100, 200 ou 500 mcg em 5 mL (bula FDA).

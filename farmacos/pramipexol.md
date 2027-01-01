@@ -40,7 +40,7 @@ atualizado: 2026-12-31
 
 - Parkinson: reduzir 0,75 mg/dia por dia até 0,75 mg/dia; depois 0,375 mg/dia por dia (bula). Parada abrupta: síndrome parecida com a neuroléptica maligna (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Sifrol: comprimidos de 0,125, 0,25 e 1 mg, com ou sem comida (bula).
 - Sifrol ER: 0,375, 0,75, 1,5 e 3 mg; engolir inteiro, sem partir (bula).

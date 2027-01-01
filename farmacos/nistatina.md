@@ -36,7 +36,7 @@ atualizado: 2026-12-30
 
 - Ver [IST](#tema-ist).
 
-### Apresentações e preparo
+### Apresentações
 
 - Suspensão oral 100.000 UI/mL: agitar antes (bula AEMPS).
 

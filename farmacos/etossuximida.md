@@ -27,7 +27,7 @@ atualizado: 2026-12-31
 
 - Faixa de 40–100 µg/mL (bula FDA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsula de 250 mg e xarope de 50 mg/mL, frasco de 120 mL (CMED).
 

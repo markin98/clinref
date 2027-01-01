@@ -20,7 +20,7 @@ atualizado: 2026-12-31
 - Risco de depleção de volume: começar com 5 mg de dapagliflozina, com os remédios separados (bula-xigduo).
 - Componentes: [dapagliflozina](#farmaco-dapagliflozina) e [metformina](#farmaco-metformina).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de liberação prolongada de 5/1.000, 10/500 e 10/1.000 mg (bula-xigduo).
 

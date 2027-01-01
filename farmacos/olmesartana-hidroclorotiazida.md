@@ -19,7 +19,7 @@ atualizado: 2026-12-31
 - Degraus: 20/12,5 → 40/12,5 → 40/25 mg; não passar de 1 comprimido ao dia (bula-benicar-hct).
 - Componentes: [olmesartana](#farmaco-olmesartana) e [hidroclorotiazida](#farmaco-hidroclorotiazida).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 20/12,5, 40/12,5 e 40/25 mg; não partir nem mastigar (bula-benicar-hct).
 

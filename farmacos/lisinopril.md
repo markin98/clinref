@@ -6,7 +6,7 @@ marcas: Zestril, Prinivil
 uso: Hipertensão; insuficiência cardíaca; infarto agudo.
 alertas: **Toxicidade fetal** e **angioedema** (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -33,6 +33,11 @@ atualizado: 2026-12-31
 ### Pediatria
 
 - A partir de 6 anos, com TFG > 30: {peso:0.07:mg:2:5} 1×/dia (fda-lisinopril).
+
+### Apresentações
+
+- Comprimidos de 5, 10 e 20 mg (CMED).
+- 40 mg = 2 comprimidos de 20 mg (CMED).
 
 ## Ajustes
 

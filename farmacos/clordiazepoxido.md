@@ -55,18 +55,18 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- **Começar com 10 mg ou menos por dia**, subindo aos poucos, para evitar ataxia e sedação excessiva (bula EUA).
+- Cuidado habitual na insuficiência renal; sem ajuste numérico na bula (bula EUA). Só 1–2% sai inalterado e 3–6% como conjugado na urina (bula EUA).
 
 ### Hepático
 
 - Doença hepática: cuidado habitual; a bula americana não dá ajuste numérico (bula EUA).
 - Icterícia e disfunção hepática ocorreram de vez em quando; no uso prolongado, hemograma e provas de função hepática periódicos (bula EUA).
 
-### Renal
+### Idoso
 
-- Cuidado habitual na insuficiência renal; sem ajuste numérico na bula (bula EUA). Só 1–2% sai inalterado e 3–6% como conjugado na urina (bula EUA).
+- **Começar com 10 mg ou menos por dia**, subindo aos poucos, para evitar ataxia e sedação excessiva (bula EUA).
 
 ### Gestação
 

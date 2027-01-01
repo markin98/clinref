@@ -19,7 +19,7 @@ atualizado: 2026-12-31
 - Com ou sem comida. **Não iniciar com depleção de volume** (bula-hyzaar).
 - Componentes: [losartana](#farmaco-losartana) e [hidroclorotiazida](#farmaco-hidroclorotiazida).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de 50/12,5 e 100/25 mg, caixas com 30 (bula-hyzaar).
 

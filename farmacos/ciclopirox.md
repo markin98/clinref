@@ -32,7 +32,7 @@ atualizado: 2026-12-31
 - Creme: abaixo de 6 anos, só se estritamente indicado. Loção: uso a partir de 6 anos; antes, só em indicação absoluta (bula).
 - Esmalte: não indicado em crianças (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Esmalte 80 mg/g, frasco de 3 g e 6 g com lixas (bula).
 - Creme de ciclopirox olamina 10 mg/g, bisnaga de 20 g (bula).

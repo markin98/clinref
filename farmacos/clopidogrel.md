@@ -28,7 +28,7 @@ atualizado: 2026-12-30
 
 - Segurança e eficácia não estabelecidas; num estudo em lactentes com cardiopatia e shunt, não houve benefício (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de **75 mg** e de **300 mg** (bula).
 - Com ou sem comida (bula).

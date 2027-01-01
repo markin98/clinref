@@ -51,7 +51,7 @@ atualizado: 2027-01-01
 - Não usar em neonato (bula FDA). VO, segurança não estabelecida < 2 anos (bula ES).
 - Criança pequena pode ter excitação; superdose causa alucinação e convulsão (bula FDA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 50 mg (bula ES).
 - Dramin B6 DL: ampola de 10 mL com 30 mg de dimenidrinato, com piridoxina e glicose; só EV (bula BR).

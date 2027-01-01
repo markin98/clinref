@@ -52,7 +52,7 @@ atualizado: 2026-12-30
 
 - TEV na criança: dose da bula por idade e peso; evitar com TFG < 50 mL/min/1,73 m² (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsulas de **75, 110 e 150 mg** (bula).
 - **Engolir a cápsula inteira**, com um copo cheio de água. **Não abrir, mastigar nem partir** — sem a cápsula, a absorção sobe 75% (bula).
@@ -72,10 +72,6 @@ atualizado: 2026-12-30
 
 - Avaliar a função renal antes de começar e periodicamente. **Lesão renal aguda: suspender** e trocar de anticoagulante (bula).
 
-### Peso extremo
-
-- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
-
 ### Hepático
 
 - Child-Pugh B: grande variação entre pacientes, sem mudança consistente na exposição (bula).
@@ -83,6 +79,10 @@ atualizado: 2026-12-30
 ### Idoso
 
 - Risco de AVC e de sangramento sobe com a idade, mas o balanço é favorável em todas as faixas (bula).
+
+### Peso extremo
+
+- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
 
 ### Gestação
 

@@ -49,7 +49,7 @@ atualizado: 2026-12-31
 - Manutenção: 75 mg/kg/dia em 2 tomadas (bula). Com pirimetamina e ácido folínico.
 - Menor de 2 meses: contraindicada, salvo na toxoplasmose congênita com pirimetamina (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 500 mg (bula); **sem forma líquida**: para o bebê, manipular (SES-SP).
 - De preferência com o estômago vazio (bula).

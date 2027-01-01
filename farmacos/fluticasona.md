@@ -26,7 +26,7 @@ atualizado: 2026-12-31
 - Sem resposta: 2 jatos por narina; controlado, voltar a 1 (bula-avamys).
 - Usar a menor dose que controle; menor de 2 anos: sem dados (bula-avamys).
 
-### Apresentações e preparo
+### Apresentações
 
 - Spray de 27,5 mcg por jato, 120 jatos (bula-avamys).
 - Agitar sempre; preparar no primeiro uso (cerca de 6 acionamentos); não mirar no septo (bula-avamys).

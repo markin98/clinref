@@ -30,7 +30,7 @@ atualizado: 2026-12-31
 
 - Comprimido de 400 mg 12/12 h a partir de 25 kg, se engole (bula EUA). Abaixo disso, mastigável ou granulado, por peso: conferir na bula.
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido revestido de 400 mg e granulado de 100 mg (MS). Há 600 mg (só dose diária de adulto, 1.200 mg) e mastigável de 25 e 100 mg (bula EUA).
 

@@ -24,10 +24,10 @@ Aprofundar), como títulos `##`, nesta ordem; cada seção é um `###`, com uma 
 
 | Aba | Seções (`###`), na ordem, só as que tiverem fonte |
 |---|---|
-| `## Dose` | uma seção **por indicação** (dose adulto, via, duração e link para a conduta); ajuste por exame (ex.: nomograma, alvo de INR); Dose esquecida; Troca (de e para outro fármaco); Pediatria; Apresentações e preparo (forma, concentração, diluição, velocidade, sonda) |
-| `## Ajustes` | Renal (faixas de ClCr, diálise); Hepático; Idoso; Peso extremo; Gestação; Lactação |
+| `## Dose` | uma seção **por indicação** (dose adulto, via, duração e link para a conduta); ajuste por exame (ex.: nomograma, alvo de INR); Dose esquecida; Troca (de e para outro fármaco); Pediatria; Apresentações (forma, concentração, sonda) |
+| `## Ajustes` | Renal (faixas de ClCr, diálise); Hepático (ou "Hepático e renal", quando a fonte trata junto); Respiratório; Idoso; Peso extremo; Gestação; Lactação |
 | `## Segurança` | Contraindicações; Alertas graves; Efeitos adversos; Interações; Monitorização; Superdose e reversão; Perioperatório |
-| `## Sobre` | Mecanismo; Farmacocinética (início, pico, meia-vida, eliminação); Nomes comerciais |
+| `## Sobre` | Mecanismo; Espectro (antimicrobianos); Farmacocinética (início, pico, meia-vida, eliminação); Nomes comerciais |
 | `## Aprofundar` (opcional; nas psiquiátricas) | Alvos (afinidades, Ki como ordem de grandeza); Do bloqueio ao efeito (o que a bula não explica: autorreceptor, plasticidade). Circuitos (tabela Via | O que o fármaco faz | Na prática: rafe, hipocampo, amígdala, estriado, CSTC, vias periféricas dos efeitos adversos). Só fonte aberta (revisão no PMC, ChEMBL); o que já está em Sobre não se repete. Exemplo: `fluoxetina.md` |
 
 - Cabeçalho da ficha completa: `farmaco`, `classe_app`, `subclasse`, `marcas`, `uso` (uma linha: para que

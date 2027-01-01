@@ -6,7 +6,7 @@ marcas: Apidra
 uso: Insulina da refeição no diabetes, somada a uma basal.
 alertas: **Hipoglicemia** pode matar (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,10 +17,15 @@ atualizado: 2026-12-31
 - Dose individual, em geral com insulina basal (fda-glulisina).
 - Titulação: ver [insulinas de ação rápida](#farmaco-insulina-rapida). Conduta: [Diabetes tipo 2](#tema-diabetes-tipo-2).
 
+### Apresentações
+
+- 100 U/mL: frasco-ampola de 10 mL (CMED).
+- 100 U/mL: carpule de 3 mL com sistema de aplicação (CMED).
+
 ## Segurança
 
 ### Contraindicações
 
 - Hipoglicemia; hipersensibilidade (fda-glulisina).
 
-**Fontes:** fda-glulisina
+**Fontes:** fda-glulisina, anvisa-cmed

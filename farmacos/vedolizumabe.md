@@ -28,7 +28,11 @@ atualizado: 2027-01-01
 - Cuidado: não adicionar outro medicamento; lavar o acesso no fim; usar logo, ou em até 24 h, com no máximo 12 h a 20–25 °C (bula BR).
 - **Divergência:** a bula americana também aceita Ringer lactato na diluição; a brasileira cita só SF 0,9%.
 
-### Apresentações e preparo
+### Pediatria
+
+- O PCDT não usa abaixo de 18 anos.
+
+### Apresentações
 
 - Pó para solução injetável, frasco de 300 mg (CMED).
 
@@ -41,10 +45,6 @@ atualizado: 2027-01-01
 ### Lactação
 
 - Pouco passa para o leite (bula FDA).
-
-### Pediatria
-
-- O PCDT não usa abaixo de 18 anos.
 
 ## Segurança
 
@@ -61,13 +61,13 @@ atualizado: 2027-01-01
 - Lesão hepática: suspender se icterícia ou lesão relevante (bula FDA).
 - Vacinas em dia antes; evitar vacina viva (bula FDA; PCDT).
 
-### Monitorização
-
-- Transaminases antes das doses; suspender se > 5× o limite (PCDT).
-
 ### Interações
 
 - Não associar a natalizumabe nem a anti-TNF (bula FDA).
+
+### Monitorização
+
+- Transaminases antes das doses; suspender se > 5× o limite (PCDT).
 
 ## Sobre
 

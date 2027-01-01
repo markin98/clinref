@@ -26,7 +26,7 @@ atualizado: 2026-12-31
 
 - Há indicação pediátrica nos EUA com outra formulação; fora desta ficha.
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de liberação prolongada 25 e 50 mg; não partir nem mastigar (bula americana).
 

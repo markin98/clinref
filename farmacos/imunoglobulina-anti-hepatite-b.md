@@ -27,7 +27,7 @@ atualizado: 2026-12-31
 
 - De preferência nas primeiras 12 a 24 h; no máximo até 7 dias (CRIE).
 
-### Apresentações e preparo
+### Apresentações
 
 - **IM**, pode ser no glúteo, exceto em menor de 2 anos (CRIE).
 - Guardar de 2 a 8 °C, não congelar (CRIE).

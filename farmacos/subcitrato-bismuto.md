@@ -24,7 +24,7 @@ atualizado: 2026-12-31
 
 - É outro sal: o consenso brasileiro indica o **subcitrato** (FBG).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Subcitrato:** costuma ser manipulado no Brasil; há cápsula única com metronidazol e tetraciclina em outros países (FBG).
 - **Salicilato monobásico:** suspensão de 262 mg/15 mL, frasco de 120 mL (bula).

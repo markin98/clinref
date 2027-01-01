@@ -41,7 +41,7 @@ atualizado: 2026-12-30
 - Iniciar em até 48 h do contato; em surto na comunidade, até 6 semanas (imunossuprimido: até 12) (bula).
 - Criança de 1 a 12 anos: a dose por peso da tabela, **1×/dia**, por 10 dias (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Brasil: cápsulas de 30, 45 e 75 mg (bula BR). Pó para suspensão de 6 mg/mL só nos EUA (bula EUA).
 - Pode tomar com ou sem comida; com comida tolera melhor (bula).

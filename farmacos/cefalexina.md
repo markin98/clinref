@@ -27,7 +27,7 @@ atualizado: 2026-12-30
 - **Otite média:** 75–100 mg/kg/dia, de 6/6 h (bula).
 - **Estreptococo beta-hemolítico:** pelo menos 10 dias (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsulas de 250 mg e outras concentrações conforme o fabricante; pode tomar com ou sem alimento (bula americana).
 

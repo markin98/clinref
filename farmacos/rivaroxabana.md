@@ -61,7 +61,7 @@ atualizado: 2026-12-30
 
 - TEV na criança: suspensão de 1 mg/mL, dose por faixa de peso da bula, com alimento, depois de ≥ 5 dias de anticoagulante parenteral (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimidos de **2,5, 10, 15 e 20 mg**; suspensão oral de 1 mg/mL (bula).
 - **15 e 20 mg: sempre com comida** — em jejum, a absorção do de 20 mg cai para ~66% (bula).
@@ -79,10 +79,6 @@ atualizado: 2026-12-30
 
 - Lesão renal aguda durante o uso: suspender na TEV; ajustar ou suspender na FA (bula).
 
-### Peso extremo
-
-- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
-
 ### Hepático
 
 - **Child-Pugh B ou C**, ou hepatopatia com coagulopatia: **evitar** (no Child B, a exposição mais que dobra) (bula).
@@ -91,6 +87,10 @@ atualizado: 2026-12-30
 
 - Mesma eficácia; mais trombose e mais sangramento que no jovem (bula).
 - Meia-vida de 11–13 h no idoso (bula).
+
+### Peso extremo
+
+- Peso < 50 kg ou > 120 kg: monitorar o nível terapêutico (NICE).
 
 ### Gestação
 

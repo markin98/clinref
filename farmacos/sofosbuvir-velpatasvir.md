@@ -28,7 +28,7 @@ atualizado: 2026-12-31
 
 - Menores de 3 anos não são tratados (PCDT).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido **400/100 mg**; granulado em sachê **200/50 mg** (PCDT). Com ou sem alimento; não partir nem mastigar (bula).
 - Vômito até 3 h depois: tomar outro. Dose esquecida: tomar se até 18 h; depois disso, pular (bula).

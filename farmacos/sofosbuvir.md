@@ -18,7 +18,7 @@ atualizado: 2026-12-31
 - Sempre com [daclatasvir](#farmaco-daclatasvir); nunca sozinho ([Hepatites virais](#tema-hepatites-virais)).
 - APRI ≥ 1 ou cirrose: [sofosbuvir/velpatasvir](#farmaco-sofosbuvir-velpatasvir) (PCDT).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de **400 mg**, frasco com 28 (bula). Com ou sem alimento (bula).
 - Os esquemas da bula com ribavirina e peginterferona não são mais usados no SUS (PCDT).

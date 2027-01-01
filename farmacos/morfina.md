@@ -43,6 +43,10 @@ atualizado: 2027-01-01
 
 - Em quem pode ter dependência física, vigiar abstinência; se surgir, voltar à dose anterior e reduzir mais devagar; nunca suspender de vez (bula EUA).
 
+### Pediatria
+
+- **Injetável contraindicado em menor de 18 anos** (bula BR).
+
 ### Apresentações
 
 - **Injetável: 1 mg/mL (ampola de 2 mL) e 10 mg/mL (ampola de 1 mL)**, EV, IM, peridural e intratecal; 0,1 e 0,2 mg/mL (1 mL) para EV, peridural e intratecal (bula BR).
@@ -50,10 +54,6 @@ atualizado: 2027-01-01
 - Solução incolor a levemente amarelada; não congelar (bula BR). Não usar se escura ou com precipitado (bula EUA).
 
 ## Ajustes
-
-### Idoso
-
-- Idoso e debilitado: cautela, dose baixa e pelo menor tempo (bula BR).
 
 ### Renal
 
@@ -63,13 +63,13 @@ atualizado: 2027-01-01
 
 - Na cirrose a farmacocinética muda: **começar com dose menor e titular devagar** (bula EUA).
 
+### Idoso
+
+- Idoso e debilitado: cautela, dose baixa e pelo menor tempo (bula BR).
+
 ### Gestação
 
 - Categoria C (bula BR). Uso prolongado causa abstinência neonatal (bula EUA).
-
-### Pediatria
-
-- **Injetável contraindicado em menor de 18 anos** (bula BR).
 
 ## Segurança
 

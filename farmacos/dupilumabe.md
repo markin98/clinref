@@ -45,7 +45,7 @@ atualizado: 2027-01-01
 
 - Dermatite e urticária têm dose por peso e idade (dermatite a partir de 6 meses; urticária, de 2 anos): conferir a tabela da bula (fda-dupilumabe).
 
-### Apresentações e preparo
+### Apresentações
 
 - Brasil: seringa preenchida de 300 mg/2 mL (cmed-pmc-2026). Nos EUA há também 200 mg/1,14 mL e caneta (fda-dupilumabe).
 - Tirar da geladeira antes: 45 min (300 mg) (fda-dupilumabe).

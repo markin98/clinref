@@ -42,7 +42,7 @@ atualizado: 2027-01-01
 
 - Reduzir 5–10 mg/dia por semana (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Urbanil e Frisium, comprimidos de 10 e 20 mg, com ou sem comida (bulas).
 

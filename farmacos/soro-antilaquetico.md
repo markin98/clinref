@@ -20,7 +20,7 @@ atualizado: 2026-12-31
 
 - Na falta do [antibotrópico pentavalente](#farmaco-soro-antibotropico) ou na dúvida entre botrópico e laquético, na dose do acidente botrópico (PCDT).
 
-### Apresentações e preparo
+### Apresentações
 
 - Imunoglobulina contra *Bothrops* (5 mg/mL) e *Lachesis muta* (3 mg/mL) (PCDT).
 - **EV**, diluído em SF 0,9% ou SG 5%, **8 a 12 mL/min** (PCDT).

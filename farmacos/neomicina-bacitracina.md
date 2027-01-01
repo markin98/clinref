@@ -18,7 +18,7 @@ atualizado: 2026-12-31
 - Lavar e secar antes; manter por 2–3 dias após sumirem os sintomas (bula-nebacetin).
 - Em grandes áreas ou queimaduras, no máximo 8–10 dias (bula-nebacetin).
 
-### Apresentações e preparo
+### Apresentações
 
 - Pomada com neomicina 5 mg (3,5 mg de base) + bacitracina zíncica 250 UI por grama, bisnagas de 15 e 50 g (bula-nebacetin).
 

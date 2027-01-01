@@ -47,7 +47,7 @@ atualizado: 2027-01-01
 - Teto por dose no cálculo: 40 mg, a dose alta do adulto.
 - Comprimido: não indicado abaixo de 6 anos; de 6 a 12, só sob supervisão médica (bula ES, VO).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 1 mL = 20 mg (bula BR); comprimido de 10 mg (bula ES).
 - Engolir o comprimido sem mastigar (bula ES, VO).

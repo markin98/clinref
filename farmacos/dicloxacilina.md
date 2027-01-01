@@ -24,7 +24,7 @@ atualizado: 2027-01-01
 
 > [!dose] 12,5 mg/kg/dia; grave, 25 mg/kg/dia; em 4 doses (bula EUA)
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsulas (bula EUA). Sem produto no Brasil (CMED).
 - Em jejum (1 h antes ou 2 h depois da comida), com pelo menos 120 mL de água, **sem deitar em seguida** (bula EUA).

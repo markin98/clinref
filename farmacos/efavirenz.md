@@ -33,7 +33,7 @@ atualizado: 2026-12-31
 | 32,5 a < 40 kg | 400 mg |
 | ≥ 40 kg | 600 mg |
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 600 mg (MS; bula EUA). Cápsulas de 50 e 200 mg para criança, que podem ser abertas no alimento; o comprimido não se tritura (bula EUA). O SUS lista também 200 mg (MS).
 

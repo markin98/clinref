@@ -39,7 +39,7 @@ atualizado: 2026-12-30
 - Dose teste: 200 mg/kg (ou 6 g/m²) em 5 min (bula).
 - Dose ideal para PIC e olho não definida; abaixo de 2 anos, maior risco de distúrbio hidroeletrolítico (bula FDA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco de 250 mL a 20% (50 g), 1.098 mOsm/L (bula). Há 10% nos EUA (bula FDA).
 - **Cristaliza no frio:** inspecionar; reaquecer até dissolver e esfriar antes de usar (bula FDA).

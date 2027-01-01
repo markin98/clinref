@@ -6,7 +6,7 @@ marcas: Vitanol-A, Vitacid, Retin-A
 uso: Acne com comedões, pápulas e pústulas; fotoenvelhecimento.
 alertas: **Não usar na gravidez.** Não aplicar em eczema, queimadura ou pele lesada (br-vitanol-a, sbp-acne-2025).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -24,6 +24,12 @@ atualizado: 2026-12-31
 ### Fotoenvelhecimento
 
 - Mesmo modo de usar; resultado em 24 semanas (br-vitanol-a).
+
+### Apresentações
+
+- Creme 0,25, 0,5 e 1 mg/g (0,025%, 0,05% e 0,1%) (CMED).
+- Gel 0,25 mg/g (0,025%) (CMED).
+- Cápsula de 10 mg: classe antineoplásica, não é para acne (CMED).
 
 ## Ajustes
 
@@ -49,4 +55,4 @@ atualizado: 2026-12-31
 
 - Evitar outros tópicos irritantes: peróxido de benzoíla, ácido salicílico, resorcinol (br-vitanol-a).
 
-**Fontes:** br-vitanol-a, sbp-acne-2025
+**Fontes:** br-vitanol-a, sbp-acne-2025, anvisa-cmed

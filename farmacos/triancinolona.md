@@ -25,7 +25,7 @@ atualizado: 2026-12-31
 
 - Bula brasileira: uso intra-articular, adulto (br-triancil).
 
-### Apresentações e preparo
+### Apresentações
 
 - Suspensão 20 mg/mL, frasco-ampola de 1 ou 5 mL; agitar antes (br-triancil).
 - Diluir em soro fisiológico ou lidocaína sem parabenos; conservantes floculam o corticoide (sbd-areata-2025).

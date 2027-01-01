@@ -18,7 +18,7 @@ atualizado: 2026-12-31
 - Com [darunavir](#farmaco-darunavir): 1×/dia ou 12/12 h, conforme a dose dele, que está na ficha dele (MS). Ver [HIV](#tema-hiv) e [PEP](#tema-acidente-perfurocortante).
 - Tomar com a refeição (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido revestido de **100 mg** (MS). Há pó oral em sachê de 100 mg (bula EUA).
 - Comprimido inteiro, sem partir, mastigar ou triturar (bula EUA).

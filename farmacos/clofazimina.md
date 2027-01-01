@@ -33,7 +33,7 @@ atualizado: 2026-12-31
 
 - 3×/dia no 1º mês, 2×/dia no 2º e 1×/dia no 3º, com alimento (MS).
 
-### Apresentações e preparo
+### Apresentações
 
 - Cápsulas de **50 e 100 mg**; no SUS vem na cartela da PQT-U (MS). Não há bula brasileira localizada: só o PCDT sustenta esta ficha.
 - Com alimento (aumenta a absorção) (MS).

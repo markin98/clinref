@@ -46,7 +46,7 @@ atualizado: 2026-12-31
 - Criança absorve mais: menor dose eficaz, risco de supressão adrenal e de afetar o crescimento (pcdt-dermatite-atopica-2025).
 - Conduta: [Dermatites e eczema](#tema-dermatite-eczema).
 
-### Apresentações e preparo
+### Apresentações
 
 - Spray 50 mcg por jato, 60 ou 120 jatos (bula-nasonex).
 - Primeiro uso: acionar até sair uniforme (cerca de 10 vezes); parado 14 dias: 2 vezes (bula-nasonex).

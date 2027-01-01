@@ -29,7 +29,7 @@ atualizado: 2027-01-01
 
 - Segurança e eficácia não estabelecidas abaixo de 18 anos (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco de 25 mg/10 mL (2,5 mg/mL), **sempre diluir** (bula EUA). Sem produto no Brasil (CMED).
 - 25 mg + 240 mL = 250 mL a 0,1 mg/mL (5 mg/h = 50 mL/h); estável 24 h (bula EUA).

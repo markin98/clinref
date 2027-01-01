@@ -51,7 +51,7 @@ atualizado: 2026-12-30
 - Do recém-nascido ao adolescente, intubação e manutenção como no adulto (bula BR).
 - **Não recomendado para sequência rápida na criança** (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **10 mg/mL**: frasco de 5 mL = 50 mg (bula BR). {peso:0.12:mL:1} = 1,2 mg/kg.
 - **Geladeira (2–8 °C)**; entre 8 e 30 °C, até 4 semanas, sem voltar à geladeira (bula BR).
@@ -60,18 +60,18 @@ atualizado: 2026-12-30
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- Mais risco de paralisia residual (bula BR); 1,2 mg/kg durou em mediana 94 min (bula EUA).
-- Sequência rápida: considerar 0,6 mg/kg se o bloqueio longo for um problema (bula BR).
+- Cautela: o efeito pode se prolongar; na sequência rápida, considerar 0,6 mg/kg (bula BR).
 
 ### Hepático
 
 - Cautela: sai pela bile e pela urina, e o efeito se prolonga (bula BR).
 
-### Renal
+### Idoso
 
-- Cautela: o efeito pode se prolongar; na sequência rápida, considerar 0,6 mg/kg (bula BR).
+- Mais risco de paralisia residual (bula BR); 1,2 mg/kg durou em mediana 94 min (bula EUA).
+- Sequência rápida: considerar 0,6 mg/kg se o bloqueio longo for um problema (bula BR).
 
 ### Peso extremo
 

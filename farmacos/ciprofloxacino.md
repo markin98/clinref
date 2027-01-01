@@ -151,14 +151,14 @@ EV (bula BR):
 
 ## Sobre
 
+### Mecanismo
+
+- Inibe a DNA girase e a topoisomerase IV; bactericida (bula EUA).
+
 ### Espectro
 
 - Enterobactérias, *Pseudomonas*, *H. influenzae*; estafilococo só o sensível à meticilina (bula EUA).
 - Não é primeira escolha para pneumococo (bula EUA).
-
-### Mecanismo
-
-- Inibe a DNA girase e a topoisomerase IV; bactericida (bula EUA).
 
 ### Farmacocinética
 

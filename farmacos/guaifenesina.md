@@ -24,7 +24,7 @@ atualizado: 2026-12-31
 
 - Máximo diário: 1.200 mg de 6 a 12 anos; 600 mg de 2 a 6 (bula-xarope-vick).
 
-### Apresentações e preparo
+### Apresentações
 
 - Xarope em frasco de 120 mL (bula-xarope-vick).
 - **Conferir a concentração no rótulo:** a bula declara 200 mg/15 mL, mas manda dar 200 mg em 12,5 mL (bula-xarope-vick).

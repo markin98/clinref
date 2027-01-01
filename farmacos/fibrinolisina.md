@@ -6,7 +6,7 @@ marcas: Fibrinase com cloranfenicol
 uso: Lesões infectadas que precisam de desbridamento: queimaduras, úlceras e feridas.
 alertas: **Contém cloranfenicol:** há relato de anemia aplásica e morte após uso na pele (br-fibrinase).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,6 +18,10 @@ atualizado: 2026-12-31
 - Retirar antes a escara seca e compacta; remover os restos necróticos periodicamente (br-fibrinase).
 - Infecção que não seja superficial pede antibiótico sistêmico junto (br-fibrinase).
 - Não usar nos olhos nem perto deles (br-fibrinase).
+
+### Apresentações
+
+- Pomada em bisnaga de 10 e 30 g: fibrinolisina 1 U + desoxirribonuclease 666 U + cloranfenicol 10 mg por grama (br-fibrinase).
 
 ## Ajustes
 
@@ -43,4 +47,4 @@ atualizado: 2026-12-31
 
 - Hiperemia local; discrasias sanguíneas ligadas ao cloranfenicol (br-fibrinase).
 
-**Fontes:** br-fibrinase
+**Fontes:** br-fibrinase, anvisa-cmed

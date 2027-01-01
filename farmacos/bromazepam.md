@@ -40,24 +40,24 @@ atualizado: 2026-12-31
 
 ## Ajustes
 
-### Idoso
+### Renal
 
-- Dose menor que a habitual (CIMA).
-- No estado de equilíbrio, a concentração chega a quase o dobro da do jovem, pela menor depuração e pela meia-vida mais longa (CIMA).
+- Não há estudo nem dados de cinética na insuficiência renal (CIMA).
 
 ### Hepático
 
 - **Não usar na insuficiência hepática grave**: pode precipitar encefalopatia (CIMA).
 - Leve a moderada: a menor dose possível e cuidado especial (CIMA).
 
-### Renal
-
-- Não há estudo nem dados de cinética na insuficiência renal (CIMA).
-
 ### Respiratório
 
 - Dose menor na insuficiência respiratória crônica, pelo risco de depressão respiratória (CIMA).
 - Contraindicado na insuficiência respiratória grave e na apneia do sono (CIMA).
+
+### Idoso
+
+- Dose menor que a habitual (CIMA).
+- No estado de equilíbrio, a concentração chega a quase o dobro da do jovem, pela menor depuração e pela meia-vida mais longa (CIMA).
 
 ### Gestação
 

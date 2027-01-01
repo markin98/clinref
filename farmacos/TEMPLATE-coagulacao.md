@@ -33,7 +33,7 @@ atualizado: AAAA-MM-DD
 
 - Condições, limites e link para a conduta (fonte).
 
-### Apresentações e preparo
+### Apresentações
 
 - Condições, limites e link para a conduta (fonte).
 
@@ -43,15 +43,15 @@ atualizado: AAAA-MM-DD
 
 - Faixa de ClCr e diálise (fonte).
 
-### Peso extremo
-
-- Ajuste (fonte).
-
 ### Hepático
 
 - Ajuste (fonte).
 
 ### Idoso
+
+- Ajuste (fonte).
+
+### Peso extremo
 
 - Ajuste (fonte).
 
