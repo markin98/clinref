@@ -55,3 +55,10 @@ Já avisado no próprio texto, é forma ou é conteúdo novo.
 ## 3. Só o dono faz
 
 - [ ] Testar no celular o que foi publicado em 31/12 (peso, cards fechados, áreas novas).
+
+## "Aprofundar" escrito em 2027-01-01, sem segunda conferência
+
+- Novos: donepezila, rivastigmina, galantamina, memantina, oxcarbazepina, fenobarbital, fenitoína, levetiracetam, clobazam, propranolol, prometazina, liotironina, tiamina, midazolam.
+- Completados: haloperidol, risperidona, valbenazina, zolpidem.
+- Nove destas fichas seguem `revisado` (fenobarbital, fenitoína, propranolol, prometazina, tiamina, midazolam, haloperidol, risperidona, zolpidem): o selo de rascunho não aparece, mas o "Aprofundar" novo não passou por conferência.
+- Liotironina: Hsu 2026 (metanálise) não achou resposta maior que placebo com T3; a dose segue CANMAT e STAR*D. Decidir na revisão.

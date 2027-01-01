@@ -8,7 +8,7 @@ receituario: controle especial (C1)
 uso: Demência da doença de Alzheimer (leve a grave).
 alertas: **Bradicardia, bloqueio sinoatrial ou AV e síncope** (bula). **Exagera o bloqueio da succinilcolina** na anestesia (bula).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -106,4 +106,26 @@ atualizado: 2026-12-30
 
 - Eranz (Pfizer).
 
-**Fontes:** bula-eranz, fda-donepezila, rename-2024, anvisa-rdc-985-2025
+## Aprofundar
+
+### Alvos
+
+- Acetilcolinesterase: Ki ~20 nM (ChEMBL).
+- Muito seletiva para a acetilcolinesterase sobre a butirilcolinesterase (Sharma 2019).
+- Sigma-1: Ki ~15 nM, poucos ensaios (ChEMBL); o peso clínico disso não foi conferido.
+
+### Do bloqueio ao efeito
+
+- A inibição reversível da enzima deixa mais acetilcolina na sinapse; não há evidência de que mude o curso da demência (bula EUA).
+- Depende de neurônios colinérgicos que ainda funcionem: o efeito pode diminuir com o avanço da doença (bula EUA dos inibidores da colinesterase).
+
+### Circuitos
+
+| Via | O que a donepezila faz | Na prática |
+|---|---|---|
+| **Córtex e hipocampo** | Aumenta a acetilcolina disponível (bula EUA) | Efeito sobre cognição, sintomático e modesto (bula) |
+| **Coração (nó sinusal e AV)** | Efeito colinérgico sobre o ritmo (bula) | Bradicardia e bloqueio; internação por bradicardia mais provável logo após o início do inibidor, OR 2,13 (Park-Wyllie 2009) |
+| **Trato gastrointestinal** | Excesso de atividade colinérgica (bula) | Náusea, diarreia e vômito (bula) |
+| **Músculo e anestesia** | Soma ao bloqueio da succinilcolina (bula) | Avisar o anestesista antes de cirurgia (bula) |
+
+**Fontes:** bula-eranz, fda-donepezila, rename-2024, anvisa-rdc-985-2025, chembl, sharma-2019-ache, park-wyllie-2009

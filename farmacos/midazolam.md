@@ -8,7 +8,7 @@ alta_vigilancia: sim
 uso: Sedação para procedimento, sedação contínua na UTI, indução da anestesia; agitação grave (IM).
 alertas: **Depressão respiratória, obstrução da via aérea e parada** com dose alta ou injeção rápida — só com oximetria e material de reanimação à mão (bula BR). **Com opioide: sedação profunda, coma e morte** (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -116,4 +116,26 @@ atualizado: 2026-12-30
 
 - Dormonid, Dormire; genéricos.
 
-**Fontes:** cristalia-dormire, fda-midazolam, rename-2024, ismp-alta-vigilancia, sati-sedacao-2021
+## Aprofundar
+
+### Alvos
+
+- Sítio benzodiazepínico do receptor GABA-A (Engin 2022).
+- É 3 a 4 vezes mais potente por mg que o diazepam (bula EUA).
+
+### Do bloqueio ao efeito
+
+- Potencializa o GABA: ansiólise, sedação, sono, amnésia, ação anticonvulsivante e relaxamento muscular (Engin 2022).
+- Por subunidade, α1 se liga à sedação e α2 à ansiólise, em dados pré-clínicos (Engin 2022).
+- A dependência e o reforço envolvem o α1 em áreas de recompensa (Engin 2022).
+
+### Circuitos
+
+| Via | O que o midazolam faz | Na prática |
+|---|---|---|
+| **Córtex** | Reforça a inibição (Engin 2022) | Sedação em cerca de 15 min por via IM, com pico em 30–60 min (bula EUA) |
+| **Memória (hipocampo e vias associadas)** | Amnésia anterógrada (bula EUA) | Boa parte não lembra do que ocorreu após a dose: reorientar e registrar (bula EUA) |
+| **Tronco encefálico** | Deprime o impulso respiratório (bula EUA) | Apneia, maior com opioide, álcool ou antipsicótico e no idoso (bula EUA) |
+| **Medula e cerebelo** | Relaxamento muscular (Engin 2022) | Risco de queda depois da sedação (Engin 2022) |
+
+**Fontes:** cristalia-dormire, fda-midazolam, rename-2024, ismp-alta-vigilancia, sati-sedacao-2021, engin-2022

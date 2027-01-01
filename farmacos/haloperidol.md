@@ -9,7 +9,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Psicose e esquizofrenia, agitação psicomotora, mania, delirium, tiques e Tourette, náusea e vômito refratários; decanoato para manutenção.
 alertas: **Idosos com demência: aumento do risco de morte** (bula EUA; bula BR). **QT longo, torsades e morte súbita, mais com dose alta e via parenteral, sobretudo EV (via não aprovada nos EUA): ECG e eletrólitos** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -289,6 +289,12 @@ atualizado: 2026-12-30
 
 ## Aprofundar
 
+### Alvos
+
+- D2: Ki ~1,5 nM; D3 e D4: ~5–6 nM (ChEMBL).
+- Sigma-1: Ki ~2,5 nM (ChEMBL).
+- Alfa-1: Ki ~12 nM; 5-HT2: ~20 nM, poucos ensaios (ChEMBL).
+
 ### Do bloqueio ao efeito
 
 - Em metanálise dose-resposta de estudos de dose fixa em esquizofrenia aguda, os sintomas extrapiramidais aumentaram com a dose de quase todos os antipsicóticos; o maior OR foi com o haloperidol, 7,56 (IC 95% 3,16–18,08) a 30 mg/dia (Siafis 2023).
@@ -306,4 +312,4 @@ atualizado: 2026-12-30
 | **Zona de gatilho quimiorreceptora (área postrema)** | Bloqueia a dopamina na zona de gatilho | Efeito antiemético (bula BR) |
 | **Canais cardíacos hERG** | Bloqueia o canal em estudos in vitro; em animais, cerca de 0,3 mg/kg EV prolongou o QTc, com Cmáx 4–8 vezes a máxima terapêutica | Prolongamento de QTc e risco de torsades, maior com dose alta e via EV (bula BR; bula EUA) |
 
-**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023
+**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023, chembl

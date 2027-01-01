@@ -7,7 +7,7 @@ marcas: Fenergan
 uso: Alergia, náusea e vômito e sedação (na agitação, junto com haloperidol).
 alertas: **Lesão tecidual grave, até gangrena,** por via parenteral; nunca intra-arterial, subcutânea ou EV acima de 1 mg/mL (bula EUA). **Depressão respiratória fatal em < 2 anos:** contraindicada (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -119,4 +119,26 @@ atualizado: 2026-12-30
 
 - Fenergan; genéricos.
 
-**Fontes:** cristalia-pamergan, anvisa-fenergan-inj, fda-prometazina, fda-prometazina-oral, rename-2024
+## Aprofundar
+
+### Alvos
+
+- H1: Ki ~0,3 nM; muscarínico M1: ~3 nM; 5-HT2C: ~6 nM; 5-HT2A: ~20 nM (ChEMBL, em geral um ensaio por alvo).
+- É fenotiazina, mas com antagonismo dopaminérgico fraco, cerca de 1/10 do da clorpromazina (bula EUA).
+
+### Do bloqueio ao efeito
+
+- Os neurônios histaminérgicos do núcleo tuberomamilar mantêm a vigília; bloquear o H1 dá sono (Yoshikawa 2019; bula EUA).
+- Pouco D2 não é zero: sintomas extrapiramidais estão descritos (bula EUA).
+
+### Circuitos
+
+| Via | O que a prometazina faz | Na prática |
+|---|---|---|
+| **Hipotálamo (tuberomamilar) → córtex** | Bloqueia o H1, que sustenta a vigília (Yoshikawa 2019) | Sedação e sonolência; soma com outros depressores (bula EUA) |
+| **Muscarínicos centrais e periféricos** | Ação anticolinérgica (ChEMBL; bula EUA) | Confusão no idoso, boca seca e retenção (bula EUA) |
+| **Vômito** | Efeito antiemético (bula EUA) | Alívio de náusea (bula) |
+| **Estriado** | Antagonismo D2 fraco (bula EUA) | Sintomas extrapiramidais, incomuns (bula EUA) |
+| **Centro respiratório** | Depressão respiratória (bula EUA) | Evitar em DPOC e apneia do sono (bula EUA) |
+
+**Fontes:** cristalia-pamergan, anvisa-fenergan-inj, fda-prometazina, fda-prometazina-oral, rename-2024, chembl, yoshikawa-2019

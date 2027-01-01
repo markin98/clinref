@@ -6,7 +6,7 @@ marcas: Etira
 uso: Epilepsia (crises focais, mioclônicas e tônico-clônicas); segunda linha no estado de mal.
 alertas: **Ideação suicida, agressividade e psicose** (bula; bula FDA). **Não suspender de repente:** crise de retirada (bula).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -109,4 +109,24 @@ atualizado: 2026-12-30
 
 - Etira, Aché (bula).
 
-**Fontes:** bula-etira, bula-etira-inj, fda-levetiracetam, fda-levetiracetam-inj
+## Aprofundar
+
+### Alvos
+
+- Proteína SV2A da vesícula sináptica; não se liga a SV2B nem SV2C (Czapińska 2024).
+- O brivaracetam tem afinidade cerca de 20 vezes maior pelo mesmo sítio (Czapińska 2024).
+
+### Do bloqueio ao efeito
+
+- Hipótese: ligado à SV2A, reduz o estoque de vesículas prontas para liberar e a transmissão, sobretudo na descarga de alta frequência (Czapińska 2024).
+- O mecanismo exato não é conhecido (bula FDA).
+
+### Circuitos
+
+| Via | O que o levetiracetam faz | Na prática |
+|---|---|---|
+| **Sinapses excitatórias (córtex e hipocampo)** | Entra pela reciclagem da vesícula e reduz a liberação de glutamato (hipótese; Czapińska 2024) | Controle de crise focal, mioclônica e generalizada (bula) |
+| **Humor e comportamento** | Mecanismo em aberto (Hansen 2018) | Irritabilidade, agressividade, depressão e ideação suicida: perguntar no retorno (Hansen 2018; bula FDA) |
+| **Vigília** | Mecanismo não conferido | Sonolência, astenia e tontura (bula FDA) |
+
+**Fontes:** bula-etira, bula-etira-inj, fda-levetiracetam, fda-levetiracetam-inj, czapinska-2024, hansen-2018

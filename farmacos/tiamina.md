@@ -8,7 +8,7 @@ marcas: Benerva; genéricos
 uso: Encefalopatia de Wernicke suspeita ou confirmada; prevenção no etilista, desnutrido ou com vômito prolongado; antes da glicose em quem tem risco de deficiência; beribéri.
 alertas: **Dar antes de qualquer glicose ou carboidrato** em quem tem risco de deficiência (EFNS; MSD).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -92,4 +92,25 @@ atualizado: 2026-12-30
 
 - Absorção IM rápida e completa; excesso eliminado na urina (bula EUA).
 
-**Fontes:** fda-tiamina, msd-wernicke, aus-alcool-2021, efns-wernicke, sa-neml-tiamina, aes-estado-de-mal, rename-2024, hipolabor-hipovit, casula-acesyl, asam-alcool-abstinencia-2020
+## Aprofundar
+
+### Alvos
+
+- Vira pirofosfato de tiamina, cofator de três enzimas: transcetolase, piruvato desidrogenase e alfa-cetoglutarato desidrogenase (Martin 2003).
+
+### Do bloqueio ao efeito
+
+- Sem o cofator, o neurônio não aproveita a glicose e acumula dano oxidativo; coração e sistema nervoso são os mais atingidos (Martin 2003).
+- O álcool reduz a ingestão, a absorção intestinal e a utilização pela célula (Martin 2003).
+- Os estoques se esgotam em cerca de 3 semanas sem ingestão (bula EUA).
+
+### Circuitos
+
+| Via | O que a falta de tiamina faz | Na prática |
+|---|---|---|
+| **Corpos mamilares e tálamo** | Lesão por falha das enzimas (Martin 2003) | Wernicke: confusão; Korsakoff: amnésia (Martin 2003) |
+| **Tronco encefálico e hipotálamo** | Lesão (Martin 2003) | Alteração ocular e de consciência (Martin 2003) |
+| **Cerebelo** | Degeneração (Martin 2003) | Ataxia da marcha (Martin 2003) |
+| **Nervo periférico** | Neuropatia (Martin 2003) | Perda sensitiva e fraqueza (Martin 2003) |
+
+**Fontes:** fda-tiamina, msd-wernicke, aus-alcool-2021, efns-wernicke, sa-neml-tiamina, aes-estado-de-mal, rename-2024, hipolabor-hipovit, casula-acesyl, asam-alcool-abstinencia-2020, martin-2003

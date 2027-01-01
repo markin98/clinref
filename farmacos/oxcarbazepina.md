@@ -6,7 +6,7 @@ marcas: Trileptal
 uso: Crises focais (com ou sem generalização) e tônico-clônicas, em monoterapia ou associada.
 alertas: **Hiponatremia** (Na < 125), sobretudo nos 3 primeiros meses. **SSJ/NET e DRESS**; 25–30% de quem reagiu à carbamazepina reagem.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -100,4 +100,25 @@ atualizado: 2026-12-31
 
 - Trileptal (bula).
 
-**Fontes:** bula-trileptal-susp, fda-trileptal-2026
+## Aprofundar
+
+### Alvos
+
+- Quem age é o metabólito mono-hidroxilado (MHD) (bula EUA).
+- Canais de sódio dependentes de voltagem; podem contribuir o aumento da condutância de potássio e a modulação de canais de cálcio de alta voltagem (bula EUA).
+- Sem interação significativa com receptores de neurotransmissores (bula EUA).
+
+### Do bloqueio ao efeito
+
+- O bloqueio do sódio estabiliza a membrana hiperexcitada, inibe disparos repetidos e reduz a propagação (bula EUA).
+- Hiponatremia: hipóteses são ação direta no túbulo coletor ou maior resposta à vasopressina (Čiauškaitė 2022).
+
+### Circuitos
+
+| Via | O que a oxcarbazepina faz | Na prática |
+|---|---|---|
+| **Córtex (foco epiléptico)** | Bloqueia canais de sódio e freia o disparo repetitivo (bula EUA) | Controle de crise focal (bula) |
+| **Cerebelo, tronco e vigília** | Depressão neurológica dose-dependente (bula) | Sonolência, tontura e diplopia (bula) |
+| **Rim (túbulo coletor)** | Retenção de água, por mecanismo ainda em hipótese (Čiauškaitė 2022) | Hiponatremia: dosar sódio, mais com diurético (bula EUA) |
+
+**Fontes:** bula-trileptal-susp, fda-trileptal-2026, ciauskaite-2022

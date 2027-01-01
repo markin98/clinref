@@ -8,7 +8,7 @@ marcas: Hidantal; genéricos
 uso: Segunda fase do estado de mal epiléptico, depois do benzodiazepínico; manutenção EV quando a via oral não dá. **Não trata convulsão da abstinência alcoólica.**
 alertas: **Monitor de ECG e PA durante e depois da infusão:** acima de 50 mg/min (e às vezes abaixo) causa hipotensão grave, bradicardia, BAV, TV/FV e assistolia (bula EUA). **Contraindicada** em bradicardia sinusal, bloqueio sinoatrial, BAV de 2º ou 3º grau e Adams-Stokes (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -137,5 +137,25 @@ atualizado: 2026-12-30
 ### Nomes comerciais
 
 - Hidantal; genéricos.
+
+## Aprofundar
+
+### Alvos
+
+- Canais de sódio dependentes de voltagem (bula EUA).
+
+### Do bloqueio ao efeito
+
+- O bloqueio reduz a descarga sustentada de alta frequência; o mecanismo exato não está estabelecido (bula EUA).
+- Eliminação saturável: pequeno aumento de dose pode subir muito o nível (bula EUA).
+
+### Circuitos
+
+| Via | O que a fenitoína faz | Na prática |
+|---|---|---|
+| **Córtex (foco epiléptico)** | Freia o disparo repetitivo (bula EUA) | Controle de crise focal e tônico-clônica (bula) |
+| **Cerebelo e vias vestibulares** | Toxicidade dependente do nível (bula EUA) | Nistagmo, ataxia e fala arrastada; atrofia cerebelar no uso crônico (bula EUA) |
+| **Sistema de condução cardíaco** | Bloqueio de sódio também no coração (bula EUA) | Bradicardia, bloqueios e hipotensão, sobretudo na infusão rápida (bula EUA) |
+| **Gengiva, pelos e nervo periférico** | Mecanismo não conferido | Hiperplasia gengival, hirsutismo e neuropatia no uso crônico (bula EUA) |
 
 **Fontes:** fda-fenitoina, aes-estado-de-mal, rename-2024, cristalia-fenital, arq-neuro-estado-de-mal

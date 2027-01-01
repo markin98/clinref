@@ -9,7 +9,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Esquizofrenia; mania do bipolar I; irritabilidade no autismo (criança e adolescente); no Brasil, também agitação, agressividade e sintomas psicóticos na demência de Alzheimer por até 12 semanas; injetável de ação prolongada para manutenção.
 alertas: **Idoso com demência: mais mortes e mais AVC; não aprovado para psicose da demência nos EUA** (bula EUA). **Síndrome neuroléptica maligna: febre, rigidez, alteração da consciência e instabilidade autonômica; suspender na hora** (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -260,6 +260,8 @@ atualizado: 2026-12-30
 - A risperidona nasceu da modificação química da ritanserina, bloqueador do 5-HT2A, e saiu um antagonista D2 e 5-HT2A com efeito maior sobre o 5-HT2A que sobre o D2 (Stojković 2022).
 - Bloqueia também a família D1 (D1 e D5) e a família D2 (D2, D3 e D4), e tem atividade em α1, α2, H1 e outros receptores de serotonina (Stojković 2022; bula EUA).
 
+- Ordem de grandeza: 5-HT2A Ki ~0,5 nM; alfa-1 ~1 nM; 5-HT7 e alfa-2 ~3 nM; D2 ~4 nM (ChEMBL).
+
 ### Do bloqueio ao efeito
 
 - A prolactina é inibida pela dopamina que chega à hipófise pelos vasos porta e atua nos receptores D2 dos lactotrofos; o bloqueio D2 tira esse freio (Stojković 2022).
@@ -275,5 +277,8 @@ atualizado: 2026-12-30
 |---|---|---|
 | **Mesolímbica e límbica do córtex pré-frontal** | Bloqueia receptores D2 e D1 (Stojković 2022) | Redução dos sintomas positivos (bula BR) |
 | **Tuberoinfundibular** (hipotálamo → hipófise) | O bloqueio D2 nos lactotrofos tira a inibição dopaminérgica da prolactina (Stojković 2022) | Hiperprolactinemia, com galactorreia, amenorreia, queda da libido e fertilidade (Stojković 2022; bula EUA) |
+| **Nigroestriatal** | Bloqueio D2 no estriado, mais com dose alta (bula BR) | Sintomas extrapiramidais; acima de 10 mg/dia mais efeito sem mais eficácia (bula BR) |
+| **Vasos (alfa-1)** | Bloqueio alfa-1 de alta afinidade (ChEMBL) | Hipotensão ortostática, sobretudo no idoso e na titulação (bula) |
+| **Vigília (H1 e alfa-1)** | Ação sedativa (Stojković 2022; ChEMBL) | Sonolência: dar à noite ou dividir (bula) |
 
-**Fontes:** fda-risperdal, fda-risperdal-consta, anvisa-risperdal, anvisa-risperdal-consta, anvisa-zargus, rename-2024, anvisa-rdc-985-2025, stojkovic-2022, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, btocs-toc-2023
+**Fontes:** fda-risperdal, fda-risperdal-consta, anvisa-risperdal, anvisa-risperdal-consta, anvisa-zargus, rename-2024, anvisa-rdc-985-2025, stojkovic-2022, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, btocs-toc-2023, chembl

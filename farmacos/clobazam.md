@@ -6,7 +6,7 @@ marcas: Urbanil, Frisium
 uso: Associado na epilepsia não controlada com um antiepiléptico; ansiedade por curto prazo.
 alertas: **Com opioide ou álcool, depressão respiratória e morte.** Dependência; retirada brusca dá crise.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -109,4 +109,25 @@ atualizado: 2026-12-31
 
 - Urbanil, Frisium (bulas).
 
-**Fontes:** bula-urbanil, bula-frisium, fda-onfi, cima-noiafren
+## Aprofundar
+
+### Alvos
+
+- Sítio benzodiazepínico do receptor GABA-A; é um 1,5-benzodiazepínico (bula EUA).
+- O clobazam e o metabólito ativo N-desmetilclobazam têm mais afinidade por receptores com α2 que com α1 (Jensen 2014).
+
+### Do bloqueio ao efeito
+
+- A subunidade α1 se liga mais à sedação e a α2, à ansiólise; a preferência por α2 é o argumento para sedar menos, em dados pré-clínicos (Jensen 2014; Engin 2022).
+- Continua sendo benzodiazepínico: há tolerância, dependência e abstinência (bula EUA).
+
+### Circuitos
+
+| Via | O que o clobazam faz | Na prática |
+|---|---|---|
+| **Córtex** | Reforça a inibição GABAérgica (bula EUA) | Efeito anticonvulsivante (bula) |
+| **Circuitos límbicos** | Modula receptores com α2 (Jensen 2014; Engin 2022) | Efeito ansiolítico (bula) |
+| **Vigília e cerebelo** | Depressão dose-dependente (bula) | Sonolência, sedação, fraqueza e ataxia (bula) |
+| **Recompensa** | Benzodiazepínicos são reforçadores (Engin 2022) | Risco de abuso e dependência (bula EUA) |
+
+**Fontes:** bula-urbanil, bula-frisium, fda-onfi, cima-noiafren, jensen-2014, engin-2022

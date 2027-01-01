@@ -8,7 +8,7 @@ receituario: controle especial (C1)
 uso: Demência de Alzheimer leve a moderada, inclusive com doença vascular cerebral relevante.
 alertas: **Bradicardia, bloqueio AV e síncope** (bula). **Reação cutânea grave** (Stevens-Johnson, pustulose): parar na primeira erupção (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -113,4 +113,24 @@ atualizado: 2026-12-31
 
 - Reminyl ER; Regressa (Aché).
 
-**Fontes:** bula-regressa, pcdt-alzheimer-2025, abn-demencia-tratamento-2022, rename-2024, anvisa-rdc-985-2025
+## Aprofundar
+
+### Alvos
+
+- Acetilcolinesterase, inibição competitiva e reversível: Ki ~280 nM (ChEMBL; bula EUA).
+- Liga-se também ao receptor nicotínico, como modulador alostérico (bula; Sharma 2019).
+
+### Do bloqueio ao efeito
+
+- Mais acetilcolina na sinapse; a contribuição clínica da modulação nicotínica não foi conferida.
+- Não há evidência de que mude o curso da demência, e o efeito pode diminuir com o avanço da doença (bula EUA).
+
+### Circuitos
+
+| Via | O que a galantamina faz | Na prática |
+|---|---|---|
+| **Córtex e hipocampo** | Aumenta a acetilcolina e modula o receptor nicotínico (bula) | Efeito sintomático sobre a cognição (bula) |
+| **Coração (nó sinusal e AV)** | Efeito colinérgico sobre o ritmo (bula) | Bradicardia, bloqueio AV e síncope, mais com digoxina ou betabloqueador (bula) |
+| **Trato gastrointestinal** | Excesso colinérgico na titulação (bula) | Náusea, vômito, diarreia e perda de peso (bula) |
+
+**Fontes:** bula-regressa, pcdt-alzheimer-2025, abn-demencia-tratamento-2022, rename-2024, anvisa-rdc-985-2025, chembl, sharma-2019-ache, fda-galantamina
