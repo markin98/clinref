@@ -17,9 +17,9 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
 // [ferramenta, campos preenchidos, resultado em destaque, trechos que a explicação precisa ter]
 const CASOS = [
   // homem < 65 a, 70 kg: água corporal 42 L; Δ por litro de NaCl 3% = (513 − 120) / 43 = 9,14
-  ['sodio', { peso: 70, sexo: 'm', idade: 'a', na: 120 }, '0,9 mEq/L', ['água corporal 42 L', '150 mL de NaCl 3%: +1,4', 'SF 0,9%: +0,8']],
+  ['sodio', { peso: 70, sexo: 'm', idade: 'a', na: 120 }, '0,9 mEq/L', ['Água corporal: 42 L', '150 mL de NaCl 3%: +1,4', 'SF 0,9%: +0,8']],
   // mulher ≥ 65 a, 60 kg: água corporal 27 L; (513 − 118) / 28 = 14,11
-  ['sodio', { peso: 60, sexo: 'f', idade: 'i', na: 118 }, '1,4 mEq/L', ['água corporal 27 L', '+2,1']],
+  ['sodio', { peso: 60, sexo: 'f', idade: 'i', na: 118 }, '1,4 mEq/L', ['Água corporal: 27 L', '+2,1']],
   // hipernatremia: 42 × (160/140 − 1) = 6 L; 6000/72 = 83, 6000/48 = 125; SG 5%: −160/43 = −3,7
   ['sodio', { peso: 70, sexo: 'm', idade: 'a', na: 160 }, '6 L', ['83–125 mL/h', 'SG 5%: -3,7']],
   ['sodio', { peso: 70, sexo: 'm', idade: 'a', na: 140 }, 'Normal', ['135 e 145']],
