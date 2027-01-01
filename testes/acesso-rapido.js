@@ -81,6 +81,35 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     a = await atalhos();
     ok(a[0] === '#farmaco-haloperidol' && a[1] === '#tema-sincope' && a.length === 6, 'voltar: mais abertos de novo', a);
     ok(await page.evaluate(() => JSON.parse(localStorage.getItem('cr-quick'))) === null, 'voltar: apaga a escolha salva');
+
+    // acessos nomeados: os três prontos, trocar, criar, renomear e excluir
+    const trocar = async nome => { await page.click('#swap-quick'); await page.locator('#sets-list .qset', { hasText: nome }).click(); await page.waitForTimeout(150); };
+    await page.click('#swap-quick');
+    const nomes = await page.locator('#sets-list .qset span').allTextContents();
+    ok(JSON.stringify(nomes.slice(1)) === JSON.stringify(['CERSAM AD', 'Ambulatório', 'São Francisco']), 'três acessos prontos', nomes);
+    await page.keyboard.press('Escape');
+    for (const n of ['CERSAM AD', 'Ambulatório', 'São Francisco']) {
+      await trocar(n);
+      a = await atalhos();
+      ok(a.length === 6, `${n}: os 6 atalhos existem no app`, a);
+    }
+    await page.reload();
+    ok((await page.textContent('#quick-name')).includes('São Francisco'), 'o acesso em uso continua depois de reabrir');
+    await page.click('#swap-quick'); await page.click('#set-new');
+    await page.click('#quick-cancel'); await page.waitForTimeout(150);
+    ok((await page.textContent('#quick-name')).includes('São Francisco'), 'cancelar um novo volta ao anterior');
+    await page.click('#swap-quick'); await page.click('#set-new');
+    await page.fill('#quick-name-input', 'Sala vermelha');
+    await page.fill('#quick-search', 'ciwa');
+    await page.locator('#quick-options input[value="ferramenta-ciwa"]').check();
+    await page.click('#quick-save'); await page.waitForTimeout(150);
+    ok((await page.textContent('#quick-name')).includes('Sala vermelha'), 'novo acesso com nome próprio');
+    ok(JSON.stringify(await atalhos()) === '["#ferramenta-ciwa"]', 'novo acesso mostra o que foi escolhido');
+    await page.click('#edit-quick'); await page.click('#quick-del'); await page.click('#quick-del'); await page.waitForTimeout(150);
+    ok((await page.textContent('#quick-name')) === 'Acesso rápido', 'excluir volta ao acesso de sempre');
+    await page.click('#swap-quick');
+    ok(await page.locator('#sets-list .qset').count() === 4, 'o excluído sai da lista');
+    await page.keyboard.press('Escape');
   } catch (e) {
     console.log('ERRO ' + e.message); falhas++;
   } finally {
