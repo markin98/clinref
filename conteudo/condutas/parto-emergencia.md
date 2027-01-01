@@ -1,6 +1,7 @@
 ---
 titulo: Parto de urgência fora da maternidade
 area: emerg
+grupo: Outras situações
 ordem: 33
 tags: parto iminente expulsivo rua carro casa UBS CERSAM SAMU nascimento bebê nascendo períneo circular de cordão placenta dequitação hemorragia pós-parto HPP ocitocina distocia de ombro pélvico prolapso de cordão obstetrícia
 fontes: samu-sbv-2016, samu-sav-2016, oms-pcpnc-2015, ms-parto-normal-2017, oms-hpp-2025, oms-hpp-consolidada-2025, figo-hpp-2022, hcuftm-ombro-2025, hcuftm-pelvico-2026

@@ -1,6 +1,7 @@
 ---
 titulo: Choque elétrico
 area: emerg
+grupo: Trauma e ambiente
 ordem: 31
 tags: choque elétrico eletrocussão alta voltagem queimadura elétrica arritmia mioglobinúria fio
 fontes: msd-lesoes-eletricas-2024

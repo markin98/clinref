@@ -1,6 +1,7 @@
 ---
 titulo: Afogamento
 area: emerg
+grupo: Trauma e ambiente
 ordem: 30
 tags: afogado submersão Szpilman resgate grau espuma edema pulmonar PCR água
 fontes: sobrasa-manual-2023

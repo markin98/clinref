@@ -1,6 +1,7 @@
 ---
 titulo: Rabdomiólise
 area: renal
+grupo: Eletrólitos, ácido-base e rim
 ordem: 10
 tags: rabdomiólise CPK CK lesão renal hidratação bicarbonato manitol esmagamento
 fontes: east-rabdomiolise, dasaim-rabdomiolise

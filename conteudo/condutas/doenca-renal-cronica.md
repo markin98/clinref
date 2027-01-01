@@ -1,6 +1,7 @@
 ---
 titulo: Doença renal crônica
 area: renal
+grupo: Eletrólitos, ácido-base e rim
 ordem: 16
 tags: DRC rim creatinina TFG albuminúria relação albumina creatinina nefrologista dapagliflozina IECA BRA
 fontes: ms-pcdt-drc-2026-cp

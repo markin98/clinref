@@ -1,6 +1,7 @@
 ---
 titulo: Tireoide — hipo, hiper e nódulo
 area: renal
+grupo: Diabetes e endócrino
 ordem: 14
 tags: tireoide hipotireoidismo subclínico TSH T4 levotiroxina hipertireoidismo Graves metimazol propiltiouracil nódulo PAAF Bethesda
 fontes: sbem-hipotireoidismo-subclinico-2013, sbem-hipertireoidismo-2013, sbem-nodulo-2013, ata-hipotireoidismo

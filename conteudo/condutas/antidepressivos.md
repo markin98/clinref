@@ -1,6 +1,7 @@
 ---
 titulo: Antidepressivos
 area: psiq
+grupo: Psicofármacos
 ordem: 1
 tags: escolha por perfil · troca · desmame · descontinuação · washout · ISRS · IRSN · tricíclico · IMAO
 fontes: canmat-depressao-2023, nice-depressao, keks-2016, canmat-bipolar-2018, jalal-2023, sansone-2014, fda-sertralina, fda-escitalopram, cima-escitalopram, fda-citalopram, fda-fluoxetina, fda-paroxetina, fda-fluvoxamina, fda-venlafaxina, fda-desvenlafaxina, fda-duloxetina, fda-mirtazapina, fda-bupropiona, fda-trazodona, cuomo-2026, fda-vortioxetina, cima-agomelatina, cima-amitriptilina, fda-nortriptilina, cima-clomipramina, fda-imipramina, fda-tranilcipromina, cima-moclobemida

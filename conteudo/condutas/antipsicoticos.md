@@ -1,6 +1,7 @@
 ---
 titulo: Antipsicóticos
 area: psiq
+grupo: Psicofármacos
 ordem: 2
 tags: metabólico · EPS · prolactina · QT · troca · desmame · depot · clozapina
 fontes: nice-cg178, huhn-2019, pillinger-2020, keks-2019, horowitz-2021, fda-clozaril, fda-haloperidol-inj, fda-zyprexa, fda-risperdal, fda-abilify, fda-seroquel, fda-lurasidona, anvisa-neozine, fda-clorpromazina, fda-trifluoperazina, anvisa-clopixol-cp, fda-geodon, fda-saphris, fda-vraylar, br-neuleptil

@@ -1,6 +1,7 @@
 ---
 titulo: Distúrbios do potássio
 area: renal
+grupo: Eletrólitos, ácido-base e rim
 ordem: 1
 tags: hiperpotassemia hipopotassemia hipercalemia hipocalemia eletrólitos KCl
 fontes: ukka-hipercalemia, rmrp-hidroeletrolitico-2003, samtec-kcl, fda-kcl, slowk-bula-br, ionclor-bula-br, rename-2024

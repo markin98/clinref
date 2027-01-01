@@ -1,6 +1,7 @@
 ---
 titulo: Idoso internado
 area: neuro
+grupo: Cognição, movimento e nervo
 ordem: 12
 tags: idoso geriatria delirium queda desprescrição medicamentos potencialmente inapropriados Beers
 fontes: cbmpi-2016, cerveira-delirium-2017, ms-quedas-2013

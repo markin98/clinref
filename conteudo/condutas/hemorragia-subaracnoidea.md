@@ -1,6 +1,7 @@
 ---
 titulo: Hemorragia subaracnóidea
 area: neuro
+grupo: Vascular
 ordem: 4
 tags: HSA aneurisma cefaleia em trovoada thunderclap pior dor de cabeça xantocromia punção lombar nimodipina vasoespasmo Hunt-Hess WFNS Fisher
 fontes: nice-hsa, fda-nimodipino, marcolini-hsa-2019, patel-hsa-2021, busl-hsa-2025, ncs-hsa-crises-2026, zhou-hsa-2022, nguyen-wfns-2023, fda-acido-tranexamico

@@ -1,6 +1,7 @@
 ---
 titulo: Cefaleia aguda
 area: neuro
+grupo: Crises, dor e cabeça
 ordem: 9
 tags: cefaleia enxaqueca tensional salvas sumatriptano SNNOOP10 dipirona status migranoso
 fontes: nice-cefaleia, snnoop10, ichd-3, ahs-enxaqueca-2025, ahs-enxaqueca-2016, friedman-dexametasona-2007, colman-dexametasona-2008, bigal-dipirona-2002, cima-sumatriptano, fda-sumatriptano, cima-paracetamol, cima-amitriptilina, sbce-profilaxia-2022, predch-2021, abn-cefaleia-urgencia-2018, ema-dipirona-2024, ema-metoclopramida-2013, bula-naramig, bula-dorflex, bula-stugeron

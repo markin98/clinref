@@ -1,6 +1,7 @@
 ---
 titulo: Diabetes tipo 2 no ambulatório
 area: renal
+grupo: Diabetes e endócrino
 ordem: 13
 tags: DM2 pré-diabetes HbA1c glicemia metformina gliclazida glibenclamida sitagliptina iDPP4 iSGLT2 dapagliflozina empagliflozina GLP-1 semaglutida insulina NPH glargina hipoglicemia rim retinopatia pé diabético SUS
 fontes: sbd-dm2-2026, sbd-drd-2026, sbd-dm2-sus-2026, sbd-diagnostico-2026, sbd-idoso-2026

@@ -1,6 +1,7 @@
 ---
 titulo: Engasgo e corpo estranho (adulto e criança)
 area: emerg
+grupo: Via aérea e ventilação
 ordem: 32
 tags: engasgo OVACE obstrução via aérea corpo estranho Heimlich lactente aspiração broncoscopia sufocação adulto gestante obeso idoso
 fontes: sbp-ovace-2025, rcuk-engasgo-2025, msd-vias-aereas, medlineplus-engasgo

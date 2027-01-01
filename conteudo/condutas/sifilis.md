@@ -1,6 +1,7 @@
 ---
 titulo: Sífilis — testes, tratamento e seguimento
 area: infecto
+grupo: IST, HIV e exposição
 ordem: 5
 tags: sífilis lues VDRL RPR treponêmico teste rápido penicilina benzatina neurossífilis penicilina cristalina ceftriaxona doxiciclina Jarisch-Herxheimer gestante dessensibilização cicatriz sorológica
 fontes: ms-pcdt-ist-2022, ms-nt14-sifilis-2023, ms-pcdt-pep-2024

@@ -1,6 +1,7 @@
 ---
 titulo: TCE leve
 area: emerg
+grupo: Trauma e ambiente
 ordem: 42
 tags: traumatismo cranioencefálico trauma de crânio batida na cabeça concussão Glasgow tomografia criança PECARN anticoagulado idoso alta observação
 fontes: msd-tce, es-hinsg-tce-2026, iff-tce-leve-2026

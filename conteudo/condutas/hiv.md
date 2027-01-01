@@ -1,6 +1,7 @@
 ---
 titulo: HIV — TARV e infecções oportunistas
 area: infecto
+grupo: IST, HIV e exposição
 ordem: 7
 tags: HIV AIDS TARV antirretroviral TDF 3TC DTG EFV tenofovir lamivudina dolutegravir efavirenz PrEP PEP transmissão vertical gestante recém-nascido pneumocistose tuberculose histoplasmose criptococo neurotoxoplasmose linfoma odinofagia CMV herpes candidíase esofágica profilaxia CD4
 fontes: ms-hiv-tarv-2024, ms-hiv-oportunistas-2024, ms-ptv-hiv, ms-nt167-2024, ms-hiv-crianca-exposta-2023, ms-prep-2025, ms-pep-2024, moliya-hiv-gi-2025, sbc-valvopatias-2026

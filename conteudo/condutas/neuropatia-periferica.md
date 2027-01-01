@@ -1,6 +1,7 @@
 ---
 titulo: Neuropatia periférica — investigação
 area: neuro
+grupo: Cognição, movimento e nervo
 ordem: 14
 tags: polineuropatia mononeuropatia mononeurite múltipla formigamento dormência fraqueza monofilamento diapasão eletroneuromiografia ENMG Guillain-Barré diabetes álcool B12 hanseníase HIV
 fontes: sbd-neuropatia-2026, aafp-neuropatia-2020, msd-nervos-perifericos, msd-sgb, ms-pcdt-hanseniase-2022, pcdt-dor-cronica-2024

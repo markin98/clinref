@@ -1,6 +1,7 @@
 ---
 titulo: Transtorno obsessivo-compulsivo (TOC)
 area: psiq
+grupo: Transtornos
 ordem: 17
 tags: TOC obsessão compulsão ritual ISRS clomipramina
 fontes: btocs-toc-2023

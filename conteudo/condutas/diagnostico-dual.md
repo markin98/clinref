@@ -1,6 +1,7 @@
 ---
 titulo: Diagnóstico dual
 area: psiq
+grupo: Situações e decisão
 ordem: 13
 tags: induzido por substância critério temporal comorbidade tempo de observação abstinência
 fontes: beckmann-2020-psicose-substancia, mchugh-2019-alcool-depressao, dakwar-2011-depressao, nice-cg178

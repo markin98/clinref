@@ -1,6 +1,7 @@
 ---
 titulo: AVE — complicações da trombólise e primeiras 48 h
 area: neuro
+grupo: Vascular
 ordem: 2
 tags: AVC acidente vascular encefálico pós-trombólise sangramento angioedema disfagia deglutição glicemia antiagregação AAS clopidogrel profilaxia TEV transformação hemorrágica edema maligno craniectomia
 fontes: nice-avc, aemps-actilyse, eso-pa-2021, eso-dapt-2021, eso-glicemia-2018, eso-tev-2016, eso-prevencao-2022, eso-infarto-expansivo-2021, qi-angioedema-2022, wrotek-febre-2011, sookdeo-mimicos-2024, murphy-avc-2020, bula-artag

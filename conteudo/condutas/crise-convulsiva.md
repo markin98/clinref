@@ -1,6 +1,7 @@
 ---
 titulo: Crise convulsiva e estado de mal epiléptico
 area: neuro
+grupo: Crises, dor e cabeça
 ordem: 6
 tags: convulsão estado de mal epiléptico fenitoína levetiracetam valproato midazolam refratário
 fontes: aes-estado-de-mal, arq-neuro-estado-de-mal, nice-epilepsia, esett, aes-mal-refratario, fda-fenitoina, fda-fenobarbital, cima-diazepam-inj, ms-epilepsia-urgencia-2018, hc-ufmg-mal-2025, stanford-eme-ped

@@ -1,6 +1,7 @@
 ---
 titulo: TEPT e reação aguda ao estresse
 area: psiq
+grupo: Transtornos
 ordem: 18
 tags: trauma estresse pós-traumático violência acidente debriefing
 fontes: vadod-tept-2023, cochrane-debriefing, guina-bzd-tept-2015

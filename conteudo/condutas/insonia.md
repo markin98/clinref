@@ -1,6 +1,7 @@
 ---
 titulo: Insônia
 area: psiq
+grupo: Transtornos
 ordem: 16
 tags: insônia sono higiene TCC-I zolpidem zopiclona eszopiclona lemborexante trazodona melatonina hipnótico
 fontes: abs-insonia-2023, aasm-sprl-2025

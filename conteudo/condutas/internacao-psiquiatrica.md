@@ -1,6 +1,7 @@
 ---
 titulo: Internação psiquiátrica — voluntária, involuntária e compulsória
 area: psiq
+grupo: Urgência
 ordem: 24
 tags: Lei 10.216 Lei 13.840 internação involuntária compulsória Ministério Público 72 horas laudo alta dependência química drogas CERSAM
 fontes: br-lei-10216-2001, br-lei-11343-2006

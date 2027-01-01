@@ -1,6 +1,7 @@
 ---
 titulo: Pré-eclâmpsia grave e eclâmpsia
 area: neuro
+grupo: Crises, dor e cabeça
 ordem: 7
 tags: gestação puerpério convulsão sulfato de magnésio hipertensão hidralazina nifedipino HELLP
 fontes: ms-gestacao-alto-risco · nice-ng133 · phipps-pre-eclampsia · fda-magnesio · anvisa-hypomagne · sbc-has-2025 · cristalia-nitroprus · bula-celestone

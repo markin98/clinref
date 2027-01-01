@@ -1,6 +1,7 @@
 ---
 titulo: AVE isquêmico — reconhecimento e reperfusão
 area: neuro
+grupo: Vascular
 ordem: 1
 tags: AVC acidente vascular encefálico cerebral déficit focal trombólise trombolítico alteplase rt-PA tenecteplase TNK trombectomia oclusão de grande vaso janela porta-agulha hipertensão permissiva pressão arterial
 fontes: nice-avc, eso-trombolise-2021, eso-tenecteplase-2023, aemps-actilyse, eso-pa-2021, eso-pa-2025, eso-trombectomia-2019, eso-esmint-ponte-2022, eso-basilar-2024, aha-ave-2026-resumo, coverdell-porta-agulha-2018, murphy-avc-2020, ictus-citicolina-2012

@@ -1,6 +1,7 @@
 ---
 titulo: Anafilaxia e alergias
 area: emerg
+grupo: Reanimação e choque
 ordem: 9
 tags: anafilaxia choque anafilático alergia adrenalina urticária angioedema edema de glote reação alérgica glucagon refratária
 fontes: rcuk-anafilaxia-2021, sbp-anafilaxia-2016, sbd-urticaria-2019, bula-difenidrin

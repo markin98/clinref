@@ -1,6 +1,7 @@
 ---
 titulo: Pele e partes moles
 area: infecto
+grupo: Infecções por local
 ordem: 13
 tags: celulite erisipela impetigo ectima abscesso furúnculo carbúnculo mordedura cão gato humana raiva tétano pé diabético infectado fasciite necrosante MRSA cefalexina amoxicilina clavulanato clindamicina sulfametoxazol trimetoprima doxiciclina cefazolina oxacilina vancomicina
 fontes: idsa-pele-2014, oms-aware-2022, nice-mordedura, iwgdf-idsa-pe-2023, ms-raiva, ms-nt8-2022-raiva, ms-nt35-2026-raiva, fda-cefadroxila, bula-bactroban, br-verutex

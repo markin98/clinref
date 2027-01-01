@@ -1,6 +1,7 @@
 ---
 titulo: Tremor e doença de Parkinson
 area: neuro
+grupo: Cognição, movimento e nervo
 ordem: 12
 tags: Parkinson parkinsonismo tremor essencial bradicinesia rigidez levodopa pramipexol
 fontes: pcdt-parkinson-2025, bula-parkidopa, anvisa-propranolol

@@ -1,6 +1,7 @@
 [
  {
   "id": "emerg",
+  "grupos": ["Reanimação e choque", "Via aérea e ventilação", "Trauma e ambiente", "Outras situações"],
   "nome": "Emergência e reanimação",
   "icone": "heart",
   "pendentes": []
@@ -19,12 +20,14 @@
  },
  {
   "id": "neuro",
+  "grupos": ["Vascular", "Crises, dor e cabeça", "Cognição, movimento e nervo"],
   "nome": "Neurologia",
   "icone": "brain",
   "pendentes": []
  },
  {
   "id": "psiq",
+  "grupos": ["Urgência", "Psicofármacos", "Transtornos", "Situações e decisão"],
   "nome": "Psiquiatria",
   "icone": "brain",
   "pendentes": []
@@ -43,6 +46,7 @@
  },
  {
   "id": "infecto",
+  "grupos": ["Antimicrobianos", "Infecções por local", "Febre e sistêmicas", "IST, HIV e exposição", "Saúde pública"],
   "nome": "Infectologia",
   "icone": "bug",
   "pendentes": []
@@ -61,6 +65,7 @@
  },
  {
   "id": "renal",
+  "grupos": ["Eletrólitos, ácido-base e rim", "Diabetes e endócrino", "Nutrição e rastreio"],
   "nome": "Renal, metabólico e endócrino",
   "icone": "drop",
   "pendentes": []

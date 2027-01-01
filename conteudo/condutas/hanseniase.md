@@ -1,6 +1,7 @@
 ---
 titulo: Hanseníase
 area: infecto
+grupo: Saúde pública
 ordem: 18
 tags: lepra mancha dormente sensibilidade nervo paucibacilar multibacilar PQT-U rifampicina clofazimina dapsona reação hansênica eritema nodoso talidomida prednisona contatos BCG
 fontes: ms-pcdt-hanseniase-2022, sbc-valvopatias-2026

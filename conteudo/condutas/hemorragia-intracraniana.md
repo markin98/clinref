@@ -1,6 +1,7 @@
 ---
 titulo: Hemorragia intracraniana (AVE hemorrágico)
 area: neuro
+grupo: Vascular
 ordem: 3
 tags: HIC AVC hemorrágico hematoma intraparenquimatoso pressão arterial reversão de anticoagulação plaquetas ICH Score neurocirurgia cerebelar hidrocefalia
 fontes: eso-eans-hic-2025, nice-avc, kim-bae-hic-2016, ncs-edema-cerebral, br-lixiana-dd, ema-ondexxya

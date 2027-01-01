@@ -1,6 +1,7 @@
 ---
 titulo: Infecção do trato urinário
 area: infecto
+grupo: Infecções por local
 ordem: 3
 tags: ITU cistite pielonefrite disúria polaciúria Giordano bacteriúria assintomática gestante homem fosfomicina nitrofurantoína cefuroxima amoxicilina clavulanato cefalexina ciprofloxacino levofloxacino ceftriaxona fenazopiridina profilaxia recorrente urocultura sonda
 fontes: anvisa-macrodantina, sbi-itu-2020, idsa-itu-complicada-2025, nice-itu-baixa, nice-pielonefrite, nice-itu-recorrente, idsa-bacteriuria-2019, fda-levofloxacino, flores-mireles-itu-2015, br-cefuroxima-abl, fda-cefadroxila, bula-norxacin

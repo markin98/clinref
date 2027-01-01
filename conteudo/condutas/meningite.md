@@ -1,6 +1,7 @@
 ---
 titulo: Meningite
 area: neuro
+grupo: Crises, dor e cabeça
 ordem: 11
 tags: meningite meningococo pneumococo Listeria ceftriaxona ampicilina vancomicina dexametasona quimioprofilaxia líquor
 fontes: nice-meningite, ms-guia-vigilancia, dgn-meningite, brouwer-meningite, aemps-dexametasona, fda-aciclovir, cdc-hib, br-ceftriaxona-blau, vancomicina-2020

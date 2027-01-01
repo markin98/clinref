@@ -1,6 +1,7 @@
 ---
 titulo: Esquizofrenia e outras psicoses
 area: psiq
+grupo: Transtornos
 ordem: 17
 tags: primeiro episódio psicótico delírio alucinação esquizoafetivo resistente refratária clozapina CERSAM CAPS RAPS surto
 fontes: pcdt-esquizofrenia-2013, portaria-3088-2011

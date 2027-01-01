@@ -1,6 +1,7 @@
 ---
 titulo: Gestação e lactação
 area: psiq
+grupo: Situações e decisão
 ordem: 11
 tags: risco por classe · grávida · puérpera · amamentação · valproato · lítio · ISRS
 fontes: nice-cg192, mhra-valproato, fda-valproato, fda-carbamazepina, fda-litio, fda-lamictal, patorno-2017, molenaar-2018, kittel-schneider-2022, fda-sertralina, fda-escitalopram, fda-citalopram, fda-fluoxetina, fda-paroxetina, fda-venlafaxina, fda-duloxetina, fda-bupropiona, cima-bupropiona, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, fda-seroquel, anvisa-seroquel, fda-zyprexa, anvisa-zyprexa, fda-risperdal, anvisa-risperdal, fda-clozaril, anvisa-leponex, fda-diazepam, fda-lorazepam

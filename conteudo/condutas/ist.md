@@ -1,6 +1,7 @@
 ---
 titulo: IST — abordagem sindrômica e tratamento
 area: infecto
+grupo: IST, HIV e exposição
 ordem: 4
 tags: IST DST uretrite gonorreia gonococo clamídia corrimento uretral vaginal cervicite vaginose candidíase tricomoníase DIP doença inflamatória pélvica epididimite úlcera genital herpes genital condiloma HPV cancroide cancro mole LGV donovanose violência sexual ceftriaxona doxiciclina azitromicina metronidazol fluconazol miconazol aciclovir
 fontes: ms-pcdt-ist-2022, ms-pcdt-pep-2024, ms-nt14-sifilis-2023, cdc-ist-2021, cdc-verrugas-2021, br-wartec, bula-pletil, fda-valtrex, bula-canesten-creme, br-flogo-rosa

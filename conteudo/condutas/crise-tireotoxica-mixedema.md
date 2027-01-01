@@ -1,6 +1,7 @@
 ---
 titulo: Crise tireotóxica e coma mixedematoso
 area: renal
+grupo: Diabetes e endócrino
 ordem: 8
 tags: tireotoxicose tempestade tireoidiana hipotireoidismo mixedema emergência endócrina
 fontes: eta-crise-tireotoxica, ata-hipotireoidismo

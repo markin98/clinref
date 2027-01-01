@@ -1,6 +1,7 @@
 ---
 titulo: Associações de psicofármacos
 area: psiq
+grupo: Psicofármacos
 ordem: 14
 tags: sinergia combinação potencialização adjuvante add-on olanzapina fluoxetina lítio depressão resistente bipolar mania psicótica TOC ansiedade insônia sintomas negativos TEPT TDAH dependência
 fontes: canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, btocs-toc-2023, abs-insonia-2023, epa-negativos-2021, trivedi-2006, fda-zyprexa, fda-lurasidona, fda-litio, nice-ng222-depressao, fda-abilify, fda-seroquel-xr, fda-seroquel, cima-bupropiona

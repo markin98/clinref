@@ -1,6 +1,7 @@
 ---
 titulo: Tuberculose e infecção latente
 area: infecto
+grupo: Saúde pública
 ordem: 17
 tags: TB sintomático respiratório tosse escarro TRM-TB baciloscopia RHZE RH ILTB prova tuberculínica PPD IGRA isoniazida rifampicina rifapentina 3HP contatos
 fontes: ms-tuberculose-2019, ms-iltb-3hp-2023

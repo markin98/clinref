@@ -158,6 +158,8 @@ details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
 .mt tbody th{font-weight:600}
 .mt tr:last-child>*{border-bottom:0}
 .top.sub h1{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rows h3.grupo{font-size:13px;font-weight:600;color:var(--mut);margin:14px 4px 2px}
+.rasc{font-size:13px;line-height:1.35;margin:0 0 12px;padding:8px 12px;border:1px dashed var(--mut);border-radius:12px;color:var(--mut)}
 .doc h3{font-size:15px;font-weight:600;margin:20px 2px 8px}
 </style>
 <main id="main">
@@ -387,7 +389,7 @@ const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 /* ---------- DADOS (gerados por scripts/build.py) ---------- */
 const CR=window.CR||{areas:[],T:{},D:[]};
 const T=CR.T,D=CR.D,R=CR.R||{};
-const AREAS=CR.areas.map(a=>[a.id,a.nome,I[a.icone]||I.list,Object.keys(T).filter(k=>T[k].a===a.id).sort((x,y)=>T[x].o-T[y].o||T[x].t.localeCompare(T[y].t,'pt')),a.pendentes||[]]);
+const AREAS=CR.areas.map(a=>[a.id,a.nome,I[a.icone]||I.list,Object.keys(T).filter(k=>T[k].a===a.id).sort((x,y)=>T[x].o-T[y].o||T[x].t.localeCompare(T[y].t,'pt')),a.pendentes||[],a.grupos||[]]);
 /* Mapeamento das seções antigas para as categorias novas. IDs futuros usam hash estável. */
 const AREA_TONE={emerg:0,cardio:1,resp:2,neuro:3,psiq:5,dep:9,tox:4,infecto:6,gi:7,renal:10,pal:8,cir:4,hemato:0,div:2,uro:7,gine:1,oftalmo:6,derm:3,ped:5,reumato:9};
 function paletteForArea(id){if(AREA_TONE[id]!==undefined)return AREA_TONE[id];let hash=0;for(const c of String(id))hash=(hash*31+c.charCodeAt(0))>>>0;return hash%11}
@@ -548,9 +550,10 @@ function inicio(){
 }
 function condutas(){
  const open=LS.get('areas',['psiq','dep']);
- $('areas').innerHTML=AREAS.map(([id,n,ic,ts,pd])=>{
+ $('areas').innerHTML=AREAS.map(([id,n,ic,ts,pd,gs])=>{
+  const link=t=>row('tema-'+t,{t:T[t].t,ic:''}),lista=gs.length?gs.map(g=>`<h3 class="grupo">${esc(g)}</h3>${ts.filter(t=>T[t].gr===g).map(link).join('')}`).join(''):ts.map(link).join('');
   const live=ts.length;
-  return `<details class="ar" data-a="${id}" data-tone="${paletteForArea(id)}"${open.includes(id)?' open':''}><summary><span class="area-icon" aria-hidden="true">${ic}</span><span class="area-name">${esc(n)}</span><span class="n">${live?live+(live>1?' condutas':' conduta'):'guia anterior'}</span>${I.down}</summary><div class="rows">${ts.map(t=>row('tema-'+t,{t:T[t].t,ic:''})).join('')}${pd.map(([t,h])=>`<a class="row off" href="${esc(h)}"><span class="tx">${esc(t)}</span><span class="tag">guia anterior</span>${I.chev}</a>`).join('')}</div></details>`}).join('');
+  return `<details class="ar" data-a="${id}" data-tone="${paletteForArea(id)}"${open.includes(id)?' open':''}><summary><span class="area-icon" aria-hidden="true">${ic}</span><span class="area-name">${esc(n)}</span><span class="n">${live?live+(live>1?' condutas':' conduta'):'guia anterior'}</span>${I.down}</summary><div class="rows">${lista}${pd.map(([t,h])=>`<a class="row off" href="${esc(h)}"><span class="tx">${esc(t)}</span><span class="tag">guia anterior</span>${I.chev}</a>`).join('')}</div></details>`}).join('');
  $('areas').querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>LS.set('areas',[...$('areas').querySelectorAll('details[open]')].map(x=>x.dataset.a))));
 }
 function farmacos(){
@@ -599,7 +602,8 @@ function condutaBlocks(b){
   return div+card(s.title,s.blocks,false);
  }).join('')
 }
-function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,tone:paletteForArea(t.a),html:`<div class="tema-head"><div class="meta"><span class="tag">${esc(areaName(t.a))}</span></div>${temPeso?pesoCampo():''}</div>${condutaBlocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
+const selo=st=>st==='revisado'?'':'<p class="rasc">Rascunho · ainda não conferido contra a fonte uma segunda vez</p>';
+function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,tone:paletteForArea(t.a),html:`<div class="tema-head"><div class="meta"><span class="tag">${esc(areaName(t.a))}</span></div>${temPeso?pesoCampo():''}</div>${selo(t.st)}${condutaBlocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
 /* ---------- REFERÊNCIAS (registro central: referencias/fontes.md) ---------- */
 function fontes(f,src,up){f=(f||[]).filter(k=>R[k]);const p=[];
  if(src)p.push(esc(src));else if(!f.length)p.push('Fontes ainda não registradas.');
@@ -627,7 +631,7 @@ function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
  const em=(x.em||[]).length?`<h3>Usado nas condutas</h3><div class="rows">${x.em.map(k=>row('tema-'+k,{t:T[k].t,s:areaName(T[k].a),ic:I.list},'',paletteForArea(T[k].a))).join('')}</div>`:'';
  const meta=`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span>${sel}</div>`;
  const sobre=`<p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:14px">${esc(x.b)}</p>`;
- const campo=JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():'',head=meta+(x.abas?'':sobre+campo);
+ const campo=JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():'',head=meta+selo(x.st)+(x.abas?'':sobre+campo);
  if(x.abas){const n=x.abas.length;
   /* Ficha com abas: para que serve e nomes comerciais descem para "Sobre", para a dose aparecer primeiro. */
   const is=Math.max(x.abas.findIndex(a=>a.t==='Sobre'),0),temNomes=x.abas[is].b.some(z=>z.t==='h3'&&z.x==='Nomes comerciais');
@@ -1010,13 +1014,22 @@ const IDX=[...Object.entries(T).map(([id,t])=>({h:'tema-'+id,t:t.t,s:areaName(t.
  ...Object.entries(R).map(([k,r])=>({h:'referencia-'+k,t:r.n,s:r.v&&r.v!=='—'?r.v:r.g,g:'Referências',x:norm([k,r.n,r.v,r.g].join(' '))}))];
 function openS(){$('srch').classList.add('on');document.body.style.overflow='hidden';$('sq').focus();search()}
 function closeS(silent){if(!$('srch').classList.contains('on'))return;$('srch').classList.remove('on');document.body.style.overflow='';if(!silent&&location.hash==='#busca')history.back()}
+const TXT={};
+function textoDe(h){if(TXT[h])return TXT[h];const i=h.indexOf('-'),k=h.slice(0,i),id=h.slice(i+1),o=k==='tema'?T[id]?.b:k==='farmaco'?D.find(d=>d.id===id):null,p=[];
+ const pega=(v,c)=>{if(typeof v==='string'){if(!['t','to','id','k','st','up','f','em'].includes(c))p.push(v)}else if(v&&typeof v==='object')for(const[n,x]of Object.entries(v))if(!['f','em','sel'].includes(n))pega(x,n)};pega(o);
+ return TXT[h]=p.join(' · ').replace(/\[([^\]]*)\]\([^)]*\)/g,'$1').replace(/\{peso:[^}]*\}/g,'…').replace(/\*\*|\[![a-z]+\]/g,'').replace(/\s+/g,' ').normalize('NFC')}
+// Termo que não está no título: mostra onde ele aparece no texto.
+function trecho(o,q,ini){const t=norm(o.t),w=q.find(w=>!t.includes(w));if(!w)return'';const s=textoDe(o.h),n=norm(s);if(n.length!==s.length)return'';
+ let i=n.indexOf(w);while(i>0&&/[a-z0-9]/.test(n[i-1]))i=n.indexOf(w,i+1);if(i<0)i=n.indexOf(w);if(i<0)return'';
+ let a=Math.max(0,i-30),b=Math.min(s.length,i+60);if(a)a=s.indexOf(' ',a)+1||a;if(b<s.length)b=s.lastIndexOf(' ',b)>i?s.lastIndexOf(' ',b):b;
+ return(a?'…':'')+s.slice(a,b)+(b<s.length?'…':'')}
 function search(){const q=norm($('sq').value).trim().split(/\s+/).filter(Boolean);
  if(!q.length){$('sr').innerHTML='<h3>Sugestões</h3><div class="rows">'+['tema-agitacao','ferramenta-ciwa','tema-fissura','farmaco-haloperidol'].map(h=>{const o=ref(h);return o?row(h,o):''}).join('')+'</div>';return}
  const ini=(x,w)=>{for(let i=x.indexOf(w);i>=0;i=x.indexOf(w,i+1))if(!i||!/[a-z0-9]/.test(x[i-1]))return true;return false};
  const nota=(o,t=norm(o.t))=>q.every(w=>ini(t,w))?4:q.every(w=>ini(o.x,w))?(q.every(w=>t.includes(w))?3:2):1;
  const r=IDX.map(o=>({o,s:q.every(w=>o.x.includes(w))?nota(o):0})).filter(z=>z.s).sort((a,b)=>b.s-a.s);
  const G={};r.forEach(({o})=>(G[o.g]=G[o.g]||[]).push(o));
- $('sr').innerHTML=Object.keys(G).length?Object.entries(G).map(([g,l])=>`<h3>${g}</h3><div class="rows">${l.slice(0,12).map(o=>row(o.h,{t:o.t,s:o.s,ic:''})).join('')}</div>`).join(''):'<p class="empty">Nada encontrado. Tente o nome genérico, a marca ou um sintoma.</p>'}
+ $('sr').innerHTML=Object.keys(G).length?Object.entries(G).map(([g,l])=>`<h3>${g}</h3><div class="rows">${l.slice(0,12).map(o=>{const tr=trecho(o,q);return row(o.h,{t:o.t,s:tr?[o.g==='Condutas'?o.s:'',tr].filter(Boolean).join(' · '):o.s,ic:''})}).join('')}</div>`).join(''):'<p class="empty">Nada encontrado. Tente o nome genérico, a marca ou um sintoma.</p>'}
 $('sq').addEventListener('input',search);
 $('sx').addEventListener('click',()=>closeS());
 $('sr').addEventListener('click',e=>{if(e.target.closest('a.row')){$('srch').classList.remove('on');document.body.style.overflow=''}});

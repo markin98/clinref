@@ -1,6 +1,7 @@
 ---
 titulo: Vertigem aguda
 area: neuro
+grupo: Crises, dor e cabeça
 ordem: 10
 tags: vertigem tontura VPPB HINTS Dix-Hallpike Epley neurite vestibular dimenidrinato meclizina Menière
 fontes: edlow-titrate-2018, grace-3, nice-neuro, aao-vppb-2017, cochrane-epley-2014, vppb-manejo-2019, cochrane-neurite-2011, neurite-manejo-2023, aao-meniere-2020, bemed-2016, cima-dimenidrinato, fda-dimenidrinato, fda-meclizina, cima-betaistina, cima-domperidona, cosmed-dramin-dl, bula-vertix, cima-flurpax, bula-stugeron

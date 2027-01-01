@@ -1,6 +1,7 @@
 ---
 titulo: Choque cardiogênico
 area: emerg
+grupo: Reanimação e choque
 ordem: 3
 tags: SCAI SHOCK IAM revascularização noradrenalina dobutamina inotrópico balão intra-aórtico ECMO bomba microaxial Impella suporte circulatório mecânico
 fontes: scai-shock-2026, alkhunaizi-choque-2024, deluca-choque-iam-2023, shock-trial, soap2-dopamina, fda-dobutamina, ecls-shock, iabp-cochrane, danger-shock

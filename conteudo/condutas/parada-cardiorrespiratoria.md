@@ -1,6 +1,7 @@
 ---
 titulo: Parada cardiorrespiratória
 area: emerg
+grupo: Reanimação e choque
 ordem: 1
 tags: PCR · RCP · FV · TV sem pulso · AESP · assistolia · ACLS · adrenalina · amiodarona · lidocaína · desfibrilação
 fontes: aha-acls, rcuk-als-2025, rcuk-bls-2025, sandroni-pcabi-2021, littmann-aesp-2014, murasaka-2021, vanwijck-rcp-2024

@@ -1,6 +1,7 @@
 ---
 titulo: Ventilação mecânica inicial
 area: emerg
+grupo: Via aérea e ventilação
 ordem: 6
 tags: VM · ventilador · como configurar · pós-IOT · volume corrente · peso predito · PEEP · FiO2 · platô · driving pressure · autoPEEP · SDRA · asma · DPOC · prona · gasometria · DOPE · dessaturação
 fontes: amib-sbpt-vm-2024, ardsnet-2008, litfl-hipoxia-iot, sdra-global-2024, vm-coracao-pulmao-2024, desmame-revisao-2008

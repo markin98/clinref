@@ -1,6 +1,7 @@
 ---
 titulo: Ombro, joelho e tendinopatias
 area: emerg
+grupo: Trauma e ambiente
 ordem: 41
 tags: ortopedia dor no ombro manguito rotador Jobe queda do braço luxação joelho menisco ligamento cruzado patela pata de ganso epicondilite cotovelo tendinite tendinopatia bursite encaminhar
 fontes: es-ortopedia-2022, cbr-trauma-joelho, msd-fraturas

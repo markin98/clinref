@@ -1,6 +1,7 @@
 ---
 titulo: Autismo — comportamento agressivo
 area: psiq
+grupo: Transtornos
 ordem: 20
 tags: TEA autista agressividade irritabilidade risperidona deficiência intelectual
 fontes: pcdt-tea-agressivo-2022

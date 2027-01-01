@@ -1,6 +1,7 @@
 ---
 titulo: Avaliação inicial — XABCDE
 area: emerg
+grupo: Reanimação e choque
 ordem: 2
 tags: trauma · avaliação primária · paciente grave · ABCDE · ATLS · hemorragia · choque hemorrágico · torniquete · ácido tranexâmico · transfusão maciça · coluna cervical · pneumotórax
 fontes: eu-trauma-sangramento-2023, nice-trauma, nice-coluna, rcuk-abcde, trauma-preh-china-2026, diamante-letal-2026, efast-2025, lesao-medular-cardiaco-2009, levantamento-terciario-2014

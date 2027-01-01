@@ -1,6 +1,7 @@
 ---
 titulo: Choque — perfusão à beira-leito
 area: emerg
+grupo: Reanimação e choque
 ordem: 3
 tags: tempo de enchimento capilar TEC pressão de pulso diastólica moteamento lactato delta pCO2 SvcO2 POCUS RUSH ultrassom
 fontes: andromeda-protocolo, andromeda-shock, esicm-choque-2025, esicm-choque-2014, rush-pocus, lactato-andersen-2013, mottling-dumas-2019, trc-prognostico-2023

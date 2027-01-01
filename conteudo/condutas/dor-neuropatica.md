@@ -1,6 +1,7 @@
 ---
 titulo: Dor neuropática
 area: neuro
+grupo: Cognição, movimento e nervo
 ordem: 13
 tags: neuropatia periférica polineuropatia diabética queimação formigamento gabapentina pregabalina amitriptilina
 fontes: anvisa-neurontin, anvisa-lyrica, cima-amitriptilina

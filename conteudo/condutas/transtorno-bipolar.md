@@ -1,6 +1,7 @@
 ---
 titulo: Transtorno afetivo bipolar
 area: psiq
+grupo: Transtornos
 ordem: 18
 tags: TAB mania hipomania depressão bipolar manutenção lítio misto CERSAM
 fontes: pcdt-tab1-2016, canmat-bipolar-2018, portaria-3088-2011

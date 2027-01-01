@@ -1,6 +1,7 @@
 ---
 titulo: Emergências neuropsiquiátricas
 area: psiq
+grupo: Urgência
 ordem: 9
 tags: SNM síndrome neuroléptica maligna serotoninérgica catatonia distonia acatisia parkinsonismo discinesia tardia EPS Wernicke tiamina
 fontes: rogers-2023, rasmussen-2016, tse-snm-2015, scotton-serotonina-2019, zhao-serotonina-2026, vanegas-eps-2024, gerolymos-2024, aemps-biperideno, aemps-biperideno-cp, msd-wernicke, aus-alcool-2021, fda-tiamina, li-wernicke-2025, goldani-wernicke-2026, fda-clozaril, fda-trazodona, fda-lamotrigina, fda-carbamazepina, fda-oxcarbazepina, fda-litio
