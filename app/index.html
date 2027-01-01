@@ -56,6 +56,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .ib[hidden]{display:none}
 .ib[aria-pressed=true]{color:var(--acc)}
 .ib[aria-pressed=true] svg{fill:currentColor}
+.av[hidden]{display:none}
 .av{width:44px;height:44px;border-radius:50%;background:var(--acc-s);color:var(--acc);display:grid;place-items:center;font-weight:600;border:0;cursor:pointer}
 main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-bottom))}
 .sheet{background:var(--card);border-radius:28px 28px 0 0;min-height:70vh;padding:22px 16px 30px}
@@ -73,6 +74,10 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .hello{margin:0 4px 14px;font-size:14px;color:var(--mut)}
 .sbox{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 18px;border-radius:28px;border:1px solid var(--line);background:var(--card2);color:var(--mut);font-size:14px;cursor:pointer;text-align:left}
 .sh{font-size:16px;font-weight:600;margin:26px 4px 12px}
+.recentes{display:flex;gap:8px;overflow-x:auto;margin:10px 0 0;scrollbar-width:none}
+.recentes:empty{display:none}
+.recentes a{flex:none;display:block;max-width:200px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-height:44px;line-height:42px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--card);color:var(--ink);text-decoration:none}
+.sbox+.recentes+.quick-head{margin-top:18px}
 .quick-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .quick-head .ib{width:44px;height:44px;color:var(--mut)}
 .quick-head .ib:hover{color:var(--acc)}
@@ -134,13 +139,18 @@ details.est>summary{min-height:56px;display:flex;align-items:center;gap:10px;fon
 details.est>summary::-webkit-details-marker{display:none}
 details.est>summary .cv{margin-left:auto;transition:transform .2s}
 details.est[open]>summary .cv{transform:rotate(180deg)}
-details.conduta-section{margin:10px 0;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
+details.conduta-section{margin:10px 0;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:clip}
 details.conduta-section>summary{min-height:58px;padding:12px 14px;display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none}
 details.conduta-section>summary::-webkit-details-marker{display:none}
 details.conduta-section>summary h2{font-size:16px;line-height:1.3;margin:0;flex:1}
 details.conduta-section>summary .cv{margin-left:auto;color:var(--cat);transition:transform .2s}
 details.conduta-section[open]>summary .cv{transform:rotate(180deg)}
 details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
+details.conduta-section:not(.ficha,.fontes)[open]>summary{position:sticky;top:var(--topo,68px);z-index:2;background:var(--card);border-radius:17px 17px 0 0}
+details.conduta-section>summary{scroll-margin-top:var(--topo,68px)}
+.conduta-section-body h3,.conduta-section-body h4{scroll-margin-top:calc(var(--topo,68px) + 64px)}
+.atalhos{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 2px}
+.atalhos button{min-height:44px;min-width:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--card2);color:inherit;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .conduta-section-body{padding:4px 14px 14px}
 .conduta-section .selo{flex:none;width:32px;height:32px;border-radius:10px;background:var(--cat-s,var(--acc-s));color:var(--cat,var(--acc));display:grid;place-items:center;font-weight:700;font-size:14px}
 .conduta-section.passo>summary h2{border:0;padding-left:0}
@@ -166,7 +176,7 @@ details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
 .mt tr:last-child>*{border-bottom:0}
 .top.sub h1{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .rows h3.grupo{font-size:13px;font-weight:600;color:var(--mut);margin:14px 4px 2px}
-.rasc{font-size:13px;line-height:1.35;margin:0 0 12px;padding:8px 12px;border:1px dashed var(--mut);border-radius:12px;color:var(--mut)}
+.rasc{display:inline-block;font-size:13px;line-height:1.35;margin:0 0 12px;padding:3px 9px;border:1px dashed var(--mut);border-radius:999px;color:var(--mut)}
 .doc h3{font-size:15px;font-weight:600;margin:20px 2px 8px}
 </style>
 <main id="main">
@@ -174,12 +184,12 @@ details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
 <section class="view sheet" id="v-inicio" aria-label="Início">
   <p class="hello" id="hello"></p>
   <button class="sbox" data-go="busca"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar conduta, fármaco, escala…</button>
+  <h2 class="sr" id="recs-h">Vistos recentemente</h2>
+  <div class="recentes" id="recs" aria-labelledby="recs-h"></div>
   <h2 class="sh quick-head"><span class="qt" id="quick-name">Acesso rápido</span><button class="ib" id="swap-quick" type="button" aria-label="Trocar de acesso rápido" title="Trocar de acesso rápido"><svg class="i" viewBox="0 0 24 24"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg></button><button class="ib" id="edit-quick" type="button" aria-label="Editar acesso rápido" title="Editar acesso rápido"><svg class="i" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L8 18l-4 1 1-4z"/></svg></button></h2>
   <div class="grid" id="quick"></div>
-  <h2 class="sh">Favoritos</h2>
+  <h2 class="sh" id="favs-h">Favoritos</h2>
   <div class="rows" id="favs"></div>
-  <h2 class="sh">Vistos recentemente</h2>
-  <div class="rows" id="recs"></div>
 </section>
 
 <style>
@@ -206,6 +216,7 @@ details.ar .row:hover{border-left-color:var(--cat)}
 <section class="view sheet" id="v-condutas" aria-label="Condutas"><div id="areas"></div></section>
 
 <style>
+.mais{min-height:44px;width:100%;margin:4px 0 8px;border:1px solid var(--line);border-radius:22px;background:var(--card);color:inherit;font:inherit;font-size:14px;cursor:pointer}
 .fi{width:100%;min-height:52px;padding:0 18px;border-radius:26px;border:1px solid var(--line);background:var(--card2);font-size:15px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 6px;scrollbar-width:none}
 .chips button{flex:none;min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:var(--card);font-weight:500;cursor:pointer}
@@ -229,7 +240,6 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .doc[data-tone] .steps li::before{background:var(--cat-s);color:var(--cat)}
 .doc[data-tone] a:not(.go):not(.row){color:var(--cat)}
 .doc[data-tone] .item{border-color:var(--cat-s)}
-.doc[data-tone] .step button{border-color:var(--cat)}
 .doc[data-tone] .seg button[aria-pressed=true]{background:var(--cat);border-color:var(--cat);color:var(--bg)}
 .doc[data-tone] .chk input{accent-color:var(--cat)}
 .doc[data-tone] .res{border-left:5px solid var(--cat)}
@@ -245,6 +255,8 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .tc dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
 .tc dt{font-size:13px;color:var(--mut);font-weight:600;margin-top:6px}
 .tc dd{margin:0;font-size:14px}
+.tc dl>div{margin-top:4px;font-size:14px}.tc dl>div>dt,.tc dl>div>dd{display:inline}.tc dl>div>dt::after{content:":"}
+.tc .k a{display:inline-block;min-width:44px;padding:12px 0;margin:-12px 0}
 .steps{counter-reset:s;list-style:none;padding:0!important}
 .steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;margin:10px 0!important}
 .steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--acc-s);color:var(--acc);display:grid;place-items:center;font-weight:600;font-size:14px}
@@ -255,7 +267,8 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .dose{font-size:15px;font-weight:500;background:var(--acc-s);border-radius:18px;padding:14px 16px}
 .dose-pill{width:fit-content;max-width:100%;padding:8px 14px;margin:4px 0 10px;border:1px solid var(--acc);border-radius:18px;background:var(--acc-s);color:var(--acc);font-size:14px;font-weight:650;line-height:1.35}
 .tema-head{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.tema-head .meta{margin:0}
+.tema-head .meta{margin:0;flex:1;align-items:center}
+.meta .rasc{margin:0}
 .barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 10px;padding:2px 4px}
 .barra .abrir{margin-left:auto}
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -288,15 +301,13 @@ details.ar .row:hover{border-left-color:var(--cat)}
 <style>
 .item{border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin:10px 0;background:var(--card)}
 .item .q{font-weight:500;margin-bottom:8px}
-.step{display:flex;align-items:center;gap:10px}
-.step button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card2);font-size:22px;cursor:pointer}
-.step output{min-width:2.2em;text-align:center;font-size:22px;font-weight:600}
-.item .dica{margin:2px 0 6px;color:var(--mut);font-size:14px}
-.item .grau{margin:6px 0 0;font-size:14px;line-height:1.35}
-.step small{color:var(--mut);font-size:13px;margin-left:auto;text-align:right}
+.item .dica{margin:2px 0 8px;color:var(--mut);font-size:14px}
 .seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .seg button{min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card2);font-size:13px;line-height:1.2;padding:4px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--acc);color:var(--card);border-color:var(--acc)}
+.item{scroll-margin-top:var(--topo,68px)}
+.seg.v .entre{display:flex;align-items:center;gap:6px}.seg.v .entre button{flex:none;justify-content:center;min-width:56px}
+.seg.v .entre span{font-size:13px;color:var(--mut)}
 .chk{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer;font-size:14px}
 .chk input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--acc);flex:none}
 .res{position:sticky;bottom:calc(96px + env(safe-area-inset-bottom));z-index:3;margin:16px 0;border-radius:22px;padding:14px 18px;background:var(--ink);color:var(--bg);display:flex;align-items:center;gap:14px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
@@ -319,6 +330,10 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .nav a[aria-current=page]{background:var(--acc-s);color:var(--acc)}
 .fab{width:68px;height:68px;border-radius:50%;border:0;background:var(--fab);color:var(--fab-i);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer;flex:none}
 .fab svg{width:28px;height:28px}
+.nav .bar{transition:transform .18s ease,visibility .18s}
+.nav .fab{margin-left:auto}
+.nav.recolhida .bar{transform:translateY(calc(100% + 24px));visibility:hidden}
+.nav.recolhida .bar:focus-within{transform:none;visibility:visible}
 @media(max-width:360px){.nav a span{font-size:12px}.fab{width:60px;height:60px}}
 </style>
 </main>
@@ -424,8 +439,6 @@ const QUICK_ICON={'tema-agitacao':I.alert,'tema-abstinencia-alcool':I.bottle,'fe
 
 /* ---------- FERRAMENTAS ---------- */
 const CIWA=[['Náusea e vômitos',7,'Pergunte: sente enjoo? Vomitou? E observe.',{0:'sem náusea e sem vômitos',1:'náusea leve, sem vômitos',4:'náusea intermitente, com ânsia seca',7:'náusea constante, ânsia seca e vômitos frequentes'}],['Tremor',7,'Braços estendidos e dedos afastados. Observe.',{0:'sem tremor',1:'não visível, mas sentido de ponta de dedo a ponta de dedo',4:'moderado, com os braços estendidos',7:'grave, mesmo com os braços não estendidos'}],['Sudorese paroxística',7,'Observe.',{0:'sem suor visível',1:'suor mal perceptível, palmas úmidas',4:'gotas de suor evidentes na testa',7:'encharcado de suor'}],['Ansiedade',7,'Pergunte: está nervoso? E observe.',{0:'sem ansiedade, tranquilo',1:'levemente ansioso',4:'moderadamente ansioso, ou defensivo, de modo que a ansiedade é inferida',7:'equivalente a pânico agudo, como no delirium grave ou na reação esquizofrênica aguda'}],['Agitação',7,'Observe.',{0:'atividade normal',1:'um pouco mais ativo que o normal',4:'moderadamente irrequieto e inquieto',7:'anda de um lado para o outro quase toda a entrevista, ou se debate o tempo todo'}],['Distúrbios táteis',7,'Pergunte: sente coceira, formigamento, ardor, dormência ou bichos andando sobre ou sob a pele? E observe.',{0:'nenhum',1:'coceira, formigamento, ardor ou dormência muito leves',2:'coceira, formigamento, ardor ou dormência leves',3:'coceira, formigamento, ardor ou dormência moderados',4:'alucinações moderadamente graves',5:'alucinações graves',6:'alucinações extremamente graves',7:'alucinações contínuas'}],['Distúrbios auditivos',7,'Pergunte: está mais sensível aos sons? Parecem ásperos ou assustam? Ouve algo que perturba, ou coisas que sabe que não existem? E observe.',{0:'ausente',1:'sons ásperos ou assustadores, muito leve',2:'sons ásperos ou assustadores, leve',3:'sons ásperos ou assustadores, moderado',4:'alucinações moderadamente graves',5:'alucinações graves',6:'alucinações extremamente graves',7:'alucinações contínuas'}],['Distúrbios visuais',7,'Pergunte: a luz parece forte demais ou de outra cor? Incomoda os olhos? Vê algo que perturba, ou coisas que sabe que não existem? E observe.',{0:'ausente',1:'sensibilidade muito leve',2:'sensibilidade leve',3:'sensibilidade moderada',4:'alucinações moderadamente graves',5:'alucinações graves',6:'alucinações extremamente graves',7:'alucinações contínuas'}],['Cefaleia, cabeça pesada',7,'Pergunte: a cabeça está diferente? Parece uma faixa apertando? Não pontue tontura nem sensação de desmaio.',{0:'ausente',1:'muito leve',2:'leve',3:'moderada',4:'moderadamente grave',5:'grave',6:'muito grave',7:'extremamente grave'}],['Orientação e sensório',4,'Pergunte: que dia é hoje? Onde você está? Quem sou eu?',{0:'orientado e faz adições seriadas',1:'não faz adições seriadas ou está incerto sobre a data',2:'erra a data por até 2 dias',3:'erra a data por mais de 2 dias',4:'desorientado quanto ao lugar ou à pessoa'}]];
-/* Texto do degrau v do item i: o do formulário ou, se o degrau não tem descrição, entre os vizinhos descritos. */
-const ciwaGrau=(i,v)=>{const a=CIWA[i][3];if(a[v]!==undefined)return`${v}: ${a[v]}`;const k=Object.keys(a).map(Number),lo=Math.max(...k.filter(x=>x<v)),hi=Math.min(...k.filter(x=>x>v));return`${v}: entre ${lo} (${a[lo]}) e ${hi} (${a[hi]})`};
 const PHQ=['Pouco interesse ou prazer em fazer as coisas','Sentir-se para baixo, deprimido ou sem esperança','Dificuldade para dormir, ou dormir demais','Cansaço ou pouca energia','Pouco apetite ou comer demais','Sentir-se mal consigo mesmo, um fracasso','Dificuldade de concentração','Lentidão ou agitação percebida por outros','Pensamentos de que seria melhor estar morto ou de se ferir'];
 const TUS=['Usa mais ou por mais tempo do que pretendia','Quer ou tenta reduzir, sem conseguir','Gasta muito tempo para obter, usar ou se recuperar','Fissura ou forte desejo de usar','Deixa de cumprir obrigações (trabalho, escola, casa)','Continua apesar de problemas sociais ou interpessoais','Abandonou atividades importantes','Usa em situações de risco físico','Continua apesar de problema físico ou psicológico causado pelo uso','Tolerância','Abstinência (ou usa para aliviá-la)'];
 const BZD=[['Diazepam',10,10],['Alprazolam',.5,.5],['Bromazepam',5,6],['Clonazepam',.5,.5],['Clordiazepóxido',25,25],['Flunitrazepam',1,1],['Lorazepam',1,1],['Zolpidem',20,20]];
@@ -567,10 +580,10 @@ function renderQuick(){
 function inicio(){
  const h=new Date().getHours();$('hello').textContent=(h<12?'Bom dia':h<18?'Boa tarde':'Boa noite')+', Markim';
  renderQuick();
- const lst=(a,msg)=>a.map(h=>{const o=ref(h);return o?row(h,o,'',toneForTarget(h)):''}).join('')||`<p class="empty">${msg}</p>`;
  const quickSet=new Set(quickSelection),otherFavs=favs.filter(h=>!quickSet.has(h));
- $('favs').innerHTML=lst(otherFavs,favs.length?'Seus favoritos já aparecem no Acesso rápido.':'Toque na estrela de uma conduta, fármaco ou ferramenta para fixá-la aqui.');
- $('recs').innerHTML=lst(recs.slice(0,5),'Nada aberto ainda.');
+ $('favs').innerHTML=otherFavs.map(h=>{const o=ref(h);return o?row(h,o,'',toneForTarget(h)):''}).join('');
+ $('favs-h').hidden=!$('favs').innerHTML;
+ $('recs').innerHTML=recs.slice(0,5).map(h=>{const o=ref(h);return o?`<a href="#${esc(h)}">${esc(o.t)}</a>`:''}).join('');
 }
 function condutas(){
  const open=LS.get('areas',['psiq','dep']);
@@ -606,15 +619,18 @@ function blocks(b){return b.map(x=>{
  if(x.t==='warn'||x.t==='info'||x.t==='cl'||x.t==='ok')return`<div class="cl ${x.t}">${md(x.x)}</div>`;
  if(x.t==='go')return`<a class="go" href="#${x.to}">${esc(x.x)}${I.chev}</a>`;
  if(x.t==='tbl'&&(x.h.length===2||x.h.length===3&&x.r.every(r=>r.every(c=>c.length<=42))))return`<div class="mt${x.h.length===2&&x.r.some(r=>r.some(c=>c.length>42))?' sa':''}"><table><thead><tr>${x.h.map(h=>`<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${x.r.map(r=>`<tr>${r.map((c,i)=>i?`<td>${md(c)}</td>`:`<th scope="row">${md(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
- if(x.t==='tbl')return x.r.map(r=>`<div class="tc"><div class="k">${md(r[0])}</div><dl>${r.slice(1).map((c,i)=>`<dt>${esc(x.h[i+1])}</dt><dd>${md(c)}</dd>`).join('')}</dl></div>`).join('');
+ if(x.t==='tbl')return x.r.map(r=>`<div class="tc"><div class="k">${md(r[0])}</div><dl>${r.slice(1).map((c,i)=>`<div><dt>${esc(x.h[i+1])}</dt> <dd>${md(c)}</dd></div>`).join('')}</dl></div>`).join('');
  return''}).join('')}
+// Seção com duas ou mais subdivisões (VO, IM...): botões no alto levam a cada uma.
+function atalhos(b){const h=b.filter(x=>x.t==='h3'||x.t==='h4');
+ return h.length<2?'':`<div class="atalhos">${h.map((x,i)=>`<button type="button" data-i="${i}">${md(x.x.replace(/^Via /,'').replace(/^\p{Ll}/u,c=>c.toLocaleUpperCase('pt-BR')))}</button>`).join('')}</div>`}
 const ABORDAGEM=['Definição','Fisiopatologia','Quadro clínico','Diagnóstico','Diagnóstico diferencial','Complicações e prognóstico'];
 function condutaBlocks(b){
  const before=[],sections=[];let current=null;
  for(const x of b){if(x.t==='h'){current={title:x.x,blocks:[]};sections.push(current)}else if(current)current.blocks.push(x);else before.push(x)}
  const ab=sections.findIndex(s=>ABORDAGEM.includes(s.title));
  // "1. Título" ou "X — Título" viram selo + título.
- const card=(titulo,corpo,aberto,passo)=>{let res=corpo[0]?.t==='resumo'?corpo[0].x:'';if(res){corpo=corpo.slice(1);res=res.replace(/^([*\[(]*)(\p{Ll})(?!\p{Lu})/u,(_,a,l)=>a+l.toLocaleUpperCase('pt-BR'))}const m=passo&&titulo.match(/^(?:(\d{1,2})\.|([A-Z])\s+—)\s+(.*)$/);return`<details class="conduta-section${passo?' passo':''}"${aberto?' open':''}><summary>${m?`<span class="selo">${m[1]||m[2]}</span>`:''}<span class="tit"><h2>${md(m?m[3]:titulo)}</h2>${res?`<small class="resumo">${md(res)}</small>`:''}</span><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`};
+ const card=(titulo,corpo,aberto,passo)=>{let res=corpo[0]?.t==='resumo'?corpo[0].x:'';if(res){corpo=corpo.slice(1);res=res.replace(/^([*\[(]*)(\p{Ll})(?!\p{Lu})/u,(_,a,l)=>a+l.toLocaleUpperCase('pt-BR'))}const m=passo&&titulo.match(/^(?:(\d{1,2})\.|([A-Z])\s+—)\s+(.*)$/);return`<details class="conduta-section${passo?' passo':''}"${aberto?' open':''}><summary>${m?`<span class="selo">${m[1]||m[2]}</span>`:''}<span class="tit"><h2>${md(m?m[3]:titulo)}</h2>${res?`<small class="resumo">${md(res)}</small>`:''}</span><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${atalhos(corpo)}${blocks(corpo)}</div></details>`};
  return blocks(before)+sections.map((s,i)=>{
   const div=i===ab?'<p class="divisa">Abordagem completa</p>':'';
   // Conduta em passos (###): um card por passo, o primeiro aberto.
@@ -626,8 +642,8 @@ function condutaBlocks(b){
   return div+card(s.title,s.blocks,false);
  }).join('')
 }
-const selo=st=>st==='revisado'?'':'<p class="rasc">Rascunho · ainda não conferido contra a fonte uma segunda vez</p>';
-function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,tone:paletteForArea(t.a),html:`<div class="tema-head"><div class="meta"><span class="tag">${esc(areaName(t.a))}</span></div>${temPeso?pesoCampo():''}</div>${selo(t.st)}${condutaBlocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
+const selo=st=>st==='revisado'?'':'<span class="rasc">Rascunho · sem 2ª conferência</span>';
+function tema(id){const t=T[id],temPeso=JSON.stringify(t.b).includes('{peso:');return{title:t.t,tone:paletteForArea(t.a),html:`<div class="tema-head"><div class="meta"><span class="tag">${esc(areaName(t.a))}</span>${selo(t.st)}</div>${temPeso?pesoCampo():''}</div>${condutaBlocks(t.b)}${fontes(t.f,t.src,t.up)}`}}
 /* ---------- REFERÊNCIAS (registro central: referencias/fontes.md) ---------- */
 function fontes(f,src,up){f=(f||[]).filter(k=>R[k]);const p=[];
  if(src)p.push(esc(src));else if(!f.length)p.push('Fontes ainda não registradas.');
@@ -653,9 +669,9 @@ function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
  const r=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:'';
  const sel=(x.sel||[]).map(([n,v])=>`<span class="tag sel">${esc(n)}${v?': '+esc(v):''}</span>`).join('');
  const em=(x.em||[]).length?`<h3>Usado nas condutas</h3><div class="rows">${x.em.map(k=>row('tema-'+k,{t:T[k].t,s:areaName(T[k].a),ic:I.list},'',paletteForArea(T[k].a))).join('')}</div>`:'';
- const meta=`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span>${sel}</div>`;
+ const meta=`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span>${sel}${selo(x.st)}</div>`;
  const sobre=`<p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:14px">${esc(x.b)}</p>`;
- const campo=JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():'',head=meta+selo(x.st)+(x.abas?'':sobre+campo);
+ const campo=JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():'',head=meta+(x.abas?'':sobre+campo);
  if(x.abas){const n=x.abas.length;
   /* Ficha com abas: para que serve e nomes comerciais descem para "Sobre", para a dose aparecer primeiro. */
   const is=Math.max(x.abas.findIndex(a=>a.t==='Sobre'),0),temNomes=x.abas[is].b.some(z=>z.t==='h3'&&z.x==='Nomes comerciais');
@@ -680,7 +696,7 @@ function dominios(o){return{t:o.t,
   const falta=o.d.filter((_,i)=>s[i]===null).map(x=>x[0].toLowerCase());
   if(falta.length){el.querySelector('#sc').textContent='—';const f=falta.join(', ');el.querySelector('#lv').innerHTML=`<b>Incompleta</b><br>${f.length<=60?'Falta: '+esc(f):`Faltam ${falta.length} de ${o.d.length} itens`}`;return}
   const p=o.d.map((x,i)=>x[2][s[i]][0]),t=p.reduce((a,b)=>a+b,0),[n,d]=o.faixa(t,p);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=`<b>${n}</b><br>${d}${o.d.length>8?'':`<br>${o.d.map((x,i)=>x[1]+p[i]).join(o.sep||'')} = ${t}`}`};
-  el.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b){s[+b.dataset.q]=+b.dataset.o;up()}});up()}}}
+  el.onclick=e=>{const b=e.target.closest('button[data-q]');if(b){s[+b.dataset.q]=+b.dataset.o;up();if(o.avanca)proximoItem(b)}};up()}}}
 /* NEWS2 (RCP 2017). A escala 2 de SpO₂ é só para insuficiência respiratória hipercápnica confirmada por gasometria. */
 function NEWS2(e){const sat=e===1?['SpO₂ — escala 1','SpO₂ ',[[3,'≤ 91%'],[2,'92–93%'],[1,'94–95%'],[0,'≥ 96%']]]
   :['SpO₂ — escala 2','SpO₂ ',[[3,'≤ 83%'],[2,'84–85%'],[1,'86–87%'],[0,'88–92%, ou ≥ 93% em ar ambiente'],[1,'93–94% com O₂'],[2,'95–96% com O₂'],[3,'≥ 97% com O₂']]];
@@ -711,7 +727,13 @@ const ATLS=[['Classe I','&lt; 15% (&lt; 750 mL)','Normal','Normal','14–20','&g
  ['Classe III','31–40% (1.500–2.000 mL)','↑↑ (120–140)','↓','30–40','5–15 mL/h','Confuso','<b>Cristaloide + sangue</b>'],
  ['Classe IV','&gt; 40% (&gt; 2.000 mL)','↑↑↑ (&gt; 140)','↓↓','&gt; 35','Desprezível','Confuso ou letárgico','<b>Sangue + hemostasia urgente</b>']];
 
-function stepper(i,n,max,v,dica,grau){return`<div class="item"><div class="q">${esc(n)}</div>${dica?`<p class="dica">${esc(dica)}</p>`:''}<div class="step"><button type="button" data-d="-1" data-i="${i}" aria-label="Diminuir ${esc(n)}">−</button><output id="o${i}" aria-live="polite">${v}</output><button type="button" data-d="1" data-i="${i}" aria-label="Aumentar ${esc(n)}">+</button><small>0 a ${max}</small></div>${grau===undefined?'':`<p class="grau" id="a${i}" aria-live="polite">${esc(grau)}</p>`}</div>`}
+/* CIWA: um botão por degrau, cada um com o texto do formulário; degraus sem texto ficam juntos, entre os vizinhos descritos. */
+function ciwaItem(i,v){const[n,m,dica,a]=CIWA[i],k=Object.keys(a).map(Number),b=(p,txt,extra='')=>`<button type="button" data-i="${i}" data-v="${p}" aria-pressed="${p===v}"${extra}><b>${p}</b>${txt?`<span>${esc(txt)}</span>`:''}</button>`;
+ let h='';for(let p=0;p<=m;p++){if(a[p]!==undefined){h+=b(p,a[p]);continue}
+  const lo=p-1,hi=Math.min(...k.filter(x=>x>p));let meio='';for(;p<hi;p++)meio+=b(p,'',` aria-label="${p}: entre ${lo} e ${hi}"`);p--;h+=`<div class="entre">${meio}<span>entre ${lo} e ${hi}</span></div>`}
+ return`<div class="item"><div class="q" id="cq${i}">${esc(n)}</div><p class="dica">${esc(dica)}</p><div class="seg v" role="group" aria-labelledby="cq${i}">${h}</div></div>`}
+// Depois de responder, o próximo item sobe sozinho para debaixo do cabeçalho.
+const proximoItem=b=>{const p=b.closest('.item').nextElementSibling;if(p&&p.classList.contains('item'))p.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 /* PREVENT, modelo base, DCVA em 10 anos (Khan et al., 2024). Ordem: idade, não-HDL, HDL, PAS < 110, PAS ≥ 110, DM,
    tabagismo, IMC < 30, IMC ≥ 30, TFG < 60, TFG ≥ 60, anti-hipertensivo, estatina, PAS tratada, não-HDL tratado,
    idade × (não-HDL, HDL, PAS, DM, tabagismo, IMC, TFG < 60), constante. O IMC não entra na DCVA (zeros omitidos). */
@@ -723,9 +745,9 @@ function prevent(v){const a=(v.idade-55)/10,n=(v.ct-v.hdl)*.02586-3.5,h=(v.hdl*.
  const x=[a,n,h,sb,sa,d,f,tb,ta,t,e,t*sa,e*n,a*n,a*h,a*sa,a*d,a*f,a*tb,1],z=x.reduce((s,xi,i)=>s+xi*PREVENT[v.sexo][i],0);return 100/(1+Math.exp(-z))}
 const SIMNAO=[['0','Não'],['1','Sim']];
 const TOOL={
-ciwa:{t:'CIWA-Ar',render(){const s=LS.get('ciwa',CIWA.map(()=>0));return`<p>Pontue cada item conforme a observação. Meta: manter abaixo de 10.</p>${CIWA.map(([n,m,q],i)=>stepper(i,n,m,s[i],q,ciwaGrau(i,s[i]))).join('')}<div class="res" aria-live="polite"><span class="sc" id="sc"></span><span class="lv" id="lv"></span></div><button class="sbox" type="button" id="zero" style="justify-content:center">Zerar</button><p class="src">Fonte: ${lnk('Sullivan et al., 1989 — formulário da CIWA-Ar (VA)','https://www.ci2i.research.va.gov/paws/pdfs/CIWA-Ar.pdf')}. Escore máximo 67. Abaixo de 10, em geral não precisa de medicação adicional.</p>`},
- bind(el){const s=LS.get('ciwa',CIWA.map(()=>0));const up=()=>{CIWA.forEach((_,i)=>{el.querySelector('#o'+i).textContent=s[i];el.querySelector('#a'+i).textContent=ciwaGrau(i,s[i])});const t=s.reduce((a,b)=>a+b,0);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=t<10?'<b>Leve</b><br>Suporte e observação':t<=18?'<b>Moderada</b><br>Diazepam 10 mg a cada 1–2 h enquanto ≥ 10':'<b>Grave</b><br>BZD agressivo, vigiar DT, considerar internação';LS.set('ciwa',s)};
-  el.addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(b){const i=+b.dataset.i;s[i]=Math.max(0,Math.min(CIWA[i][1],s[i]+ +b.dataset.d));up()}if(e.target.closest('#zero')){s.fill(0);up()}});up()}},
+ciwa:{t:'CIWA-Ar',render(){const s=LS.get('ciwa',CIWA.map(()=>0));return`<p>Pontue cada item conforme a observação. Meta: manter abaixo de 10.</p>${CIWA.map((_,i)=>ciwaItem(i,s[i])).join('')}<div class="res" aria-live="polite"><span class="sc" id="sc"></span><span class="lv" id="lv"></span></div><button class="sbox" type="button" id="zero" style="justify-content:center">Zerar</button><p class="src">Fonte: ${lnk('Sullivan et al., 1989 — formulário da CIWA-Ar (VA)','https://www.ci2i.research.va.gov/paws/pdfs/CIWA-Ar.pdf')}. Escore máximo 67. Abaixo de 10, em geral não precisa de medicação adicional.</p>`},
+ bind(el){const s=LS.get('ciwa',CIWA.map(()=>0));const up=()=>{el.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',s[+b.dataset.i]===+b.dataset.v));const t=s.reduce((a,b)=>a+b,0);el.querySelector('#sc').textContent=t;el.querySelector('#lv').innerHTML=t<10?'<b>Leve</b><br>Suporte e observação':t<=18?'<b>Moderada</b><br>Diazepam 10 mg a cada 1–2 h enquanto ≥ 10':'<b>Grave</b><br>BZD agressivo, vigiar DT, considerar internação';LS.set('ciwa',s)};
+  el.onclick=e=>{const b=e.target.closest('button[data-i][data-v]');if(b){s[+b.dataset.i]=+b.dataset.v;up();proximoItem(b)}if(e.target.closest('#zero')){s.fill(0);up();window.scrollTo(0,0)}};up()}},
 phq9:{t:'PHQ-9',render(){const O=['Nenhuma vez','Vários dias','Mais da metade','Quase todos'];return`<p>Nas últimas 2 semanas, com que frequência:</p>${PHQ.map((q,i)=>`<div class="item"><div class="q">${i+1}. ${esc(q)}</div><div class="seg" role="group" aria-label="${esc(q)}">${O.map((o,v)=>`<button type="button" data-q="${i}" data-v="${v}" aria-pressed="false">${o}</button>`).join('')}</div></div>`).join('')}<div class="res" aria-live="polite"><span class="sc" id="sc">0</span><span class="lv" id="lv"></span></div><p class="src">Fonte: Kroenke, Spitzer e Williams, 2001. Uso livre.</p>`},
  bind(el){const s=PHQ.map(()=>null);const up=()=>{el.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',s[+b.dataset.q]===+b.dataset.v));const t=s.reduce((a,b)=>a+(b||0),0),n=s.filter(v=>v!==null).length;el.querySelector('#sc').textContent=t;let l=t<5?'Mínima':t<10?'Leve':t<15?'Moderada':t<20?'Moderadamente grave':'Grave';el.querySelector('#lv').innerHTML=`<b>${l}</b><br>${n}/9 respondidos${s[8]>0?'<br><b>Item 9 positivo: avaliar risco suicida agora</b>':''}`};
   el.addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b){s[+b.dataset.q]=+b.dataset.v;up()}});up()}},
@@ -880,7 +902,7 @@ sofa:dominios({t:'SOFA',intro:'Disfunção orgânica na sepse: o pior valor de c
  faixa:t=>t>=2?['≥ 2 pontos','Aumento de 2 ou mais em relação ao basal, por infecção, define <b>sepse</b> (mortalidade em torno de 10%). Sem disfunção prévia conhecida, o basal é 0.']:['Abaixo de 2','Sem disfunção orgânica pelo critério de sepse, se o basal era 0.'],
  depois:`<a class="go" href="#tema-choque">Choque: ressuscitação e alvos${I.chev}</a>`,
  fonte:lnk('Sepsis-3 (Singer et al., JAMA 2016), tabela 1, adaptada de Vincent et al.','https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/')+'.'}),
-cows:dominios({t:'COWS',intro:'Escala clínica de abstinência de opioides (11 itens). Pontue só o que se deve à abstinência: taquicardia logo após esforço, por exemplo, não conta.',sep:' + ',
+cows:dominios({t:'COWS',avanca:true,intro:'Escala clínica de abstinência de opioides (11 itens). Pontue só o que se deve à abstinência: taquicardia logo após esforço, por exemplo, não conta.',sep:' + ',
  d:[['Pulso em repouso (bpm), após 1 min sentado ou deitado','FC ',[[0,'≤ 80'],[1,'81–100'],[2,'101–120'],[4,'> 120']]],
   ['Gastrintestinal (última meia hora)','GI ',[[0,'Sem sintomas'],[1,'Cólica abdominal'],[2,'Náusea ou fezes amolecidas'],[3,'Vômito ou diarreia'],[5,'Vários episódios de diarreia ou vômito']]],
   ['Sudorese (última meia hora, sem explicação pela temperatura ou atividade)','Sud ',[[0,'Sem calafrio ou rubor'],[1,'Relata calafrio ou rubor'],[2,'Rubor ou umidade visível no rosto'],[3,'Gotas de suor na testa ou no rosto'],[4,'Suor escorrendo pelo rosto']]],
@@ -1021,12 +1043,12 @@ function route(){
  const volta=!!history.state?.visto;if(!volta)history.replaceState({visto:1},'');
  const det=$('v-det');document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
  const top=$('top');let parent=null;
- if(TABS.includes(h)){last=h;$('v-'+h).classList.add('on');$('ttl').textContent=TT[h];top.classList.remove('sub');$('back').hidden=true;$('fav').hidden=true;({inicio,condutas,farmacos,ferramentas})[h]()}
+ if(TABS.includes(h)){last=h;$('v-'+h).classList.add('on');$('ttl').textContent=TT[h];top.classList.remove('sub');$('thm').hidden=false;$('back').hidden=true;$('fav').hidden=true;({inicio,condutas,farmacos,ferramentas})[h]()}
  else{const[k,...r]=h.split('-'),id=r.join('-');let v=null;
   if(k==='tema'&&T[id]){v=tema(id);parent='condutas'}else if(k==='farmaco'){v=farmaco(id);parent='farmacos'}else if(k==='ferramenta'&&TOOL[id]){v={title:TOOL[id].t,tone:paletteForArea(areaForTool(id)),html:TOOL[id].render()};parent='ferramentas'}
   else if(k==='referencia'){v=referencia(id);parent='ferramentas'}else if(h==='referencias'){v=referencias();parent='ferramentas'}
   if(!v){location.hash='inicio';return}
-  det.innerHTML=v.html;if(v.tone===undefined)delete det.dataset.tone;else det.dataset.tone=v.tone;det.classList.add('on');$('ttl').textContent=v.title;top.classList.add('sub');$('back').hidden=false;$('fav').hidden=false;
+  det.onclick=null;det.innerHTML=v.html;if(v.tone===undefined)delete det.dataset.tone;else det.dataset.tone=v.tone;det.classList.add('on');$('ttl').textContent=v.title;top.classList.add('sub');$('thm').hidden=true;$('back').hidden=false;$('fav').hidden=false;
   $('fav').setAttribute('aria-pressed',favs.includes(h));$('fav').setAttribute('aria-label',favs.includes(h)?'Remover dos favoritos':'Favoritar');
   if(k==='ferramenta')TOOL[id].bind(det);
   if(k==='tema'||k==='farmaco'){pesoLigar(det);rotuloAbrir(det)}
@@ -1036,6 +1058,11 @@ function route(){
  window.scrollTo(0,0);document.title=$('ttl').textContent+' · ClinRef';
  if(!TABS.includes(h)){telaAtual=h;if(volta&&vistas[h])voltarTela(vistas[h]);else if(/^(farmaco|tema)-/.test(h))abrirAchado(det,$('ttl').textContent)}
 }
+// Barra inferior: some ao rolar para baixo e volta ao subir; o botão de busca fica.
+{let antes=0;const nav=document.querySelector('.nav');
+ addEventListener('scroll',()=>{const y=window.scrollY;if(Math.abs(y-antes)<12&&y>80)return;
+  nav.classList.toggle('recolhida',y>80&&y>antes&&y+innerHeight<document.documentElement.scrollHeight-40);antes=y},{passive:true})}
+new ResizeObserver(()=>document.documentElement.style.setProperty('--topo',$('top').offsetHeight+'px')).observe($('top'));
 $('back').addEventListener('click',()=>{history.length>1?history.back():location.hash=last});
 $('fav').addEventListener('click',()=>{const h=location.hash.slice(1);favs=favs.includes(h)?favs.filter(x=>x!==h):[h,...favs];LS.set('favs',favs);route()});
 document.addEventListener('click',e=>{const ab=e.target.closest('[data-aba]');if(ab){const d=ab.closest('.doc')||document;d.querySelectorAll('[data-aba]').forEach(b=>b.setAttribute('aria-selected',b===ab));d.querySelectorAll('.aba').forEach((p,i)=>p.hidden=String(i)!==ab.dataset.aba);if(d.querySelector)rotuloAbrir(d);return}
@@ -1044,6 +1071,9 @@ document.addEventListener('click',e=>{const ab=e.target.closest('[data-aba]');if
  const c=e.target.closest('#fchips button');if(c){fcls=c.dataset.k;farmacos()}});
 document.addEventListener('keydown',e=>{const ab=e.target.closest('[data-aba]');if(!ab||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
  const bs=[...ab.parentElement.querySelectorAll('[data-aba]')],i=bs.indexOf(ab),n=bs.length,k={ArrowLeft:(i+n-1)%n,ArrowRight:(i+1)%n,Home:0,End:n-1}[e.key];e.preventDefault();bs[k].focus();bs[k].click()});
+document.addEventListener('click',e=>{const su=e.target.closest('details.conduta-section[open]>summary');if(!su)return;const d=su.parentElement;
+ if(d.getBoundingClientRect().top<$('top').offsetHeight-2)requestAnimationFrame(()=>su.scrollIntoView({block:'start'}))});
+document.addEventListener('click',e=>{const b=e.target.closest('.atalhos button');if(b)b.closest('.conduta-section-body').querySelectorAll(':scope>h3,:scope>h4')[+b.dataset.i].scrollIntoView({block:'start'})});
 $('fq').addEventListener('input',farmacos);
 document.addEventListener('toggle',e=>{if(e.target.classList?.contains('passo'))rotuloAbrir(e.target.closest('.doc'))},true);
 
@@ -1053,8 +1083,8 @@ function abrirAchado(d,titulo){const q=termoBusca;termoBusca='';const t=q.split(
  const c=[...d.querySelectorAll('.ficha,details.conduta-section:not(.fontes)')].find(x=>{const s=norm(x.textContent);return t.every(w=>s.includes(w))});if(!c)return;
  const aba=c.closest('.aba');if(aba)d.querySelector(`[aria-controls="${aba.id}"]`)?.click();c.open=true;c.scrollIntoView({block:'center'})}
 document.addEventListener('click',e=>{if(e.target.closest('#srch a'))termoBusca=norm($('sq').value).trim()},true);
-const IDX=[...Object.entries(T).map(([id,t])=>({h:'tema-'+id,t:t.t,s:areaName(t.a),g:'Condutas',x:norm(t.t+' '+t.tags+' '+JSON.stringify(t.b))})),
- ...D.map(d=>({h:'farmaco-'+d.id,t:d.n,s:[d.s,d.b].filter(Boolean).join(' · '),g:'Fármacos',x:norm([d.n,d.b,d.s,d.u,d.d,d.al,d.ix,d.g,d.w,d.a,d.p].join(' ')+' '+(d.est?JSON.stringify(d.est):''))})),
+const IDX=[...Object.entries(T).map(([id,t])=>({h:'tema-'+id,t:t.t,s:areaName(t.a),g:'Condutas',n:norm(t.t+' '+t.tags),sigla:norm(String(t.tags).split('·')[0]).trim(),x:norm(t.t+' '+t.tags+' '+JSON.stringify(t.b))})),
+ ...D.map(d=>({h:'farmaco-'+d.id,t:d.n,s:[d.s,d.b].filter(Boolean).join(' · '),g:'Fármacos',n:norm(d.n+' '+d.b),x:norm([d.n,d.b,d.s,d.u,d.d,d.al,d.ix,d.g,d.w,d.a,d.p].join(' ')+' '+(d.est?JSON.stringify(d.est):''))})),
  ...TOOLS.flatMap(([g,l])=>l.filter(x=>x[0]&&x[0][0]!=='@').map(([id,n,s])=>({h:'ferramenta-'+id,t:n,s,g:'Ferramentas',x:norm(n+' '+s)}))),
  ...Object.entries(R).map(([k,r])=>({h:'referencia-'+k,t:r.n,s:r.v&&r.v!=='—'?r.v:r.g,g:'Referências',x:norm([k,r.n,r.v,r.g].join(' '))}))];
 function openS(){$('srch').classList.add('on');document.body.style.overflow='hidden';$('sq').focus();search()}
@@ -1068,13 +1098,22 @@ function trecho(o,q,ini){const t=norm(o.t),w=q.find(w=>!t.includes(w));if(!w)ret
  let i=n.indexOf(w);while(i>0&&/[a-z0-9]/.test(n[i-1]))i=n.indexOf(w,i+1);if(i<0)i=n.indexOf(w);if(i<0)return'';
  let a=Math.max(0,i-30),b=Math.min(s.length,i+60);if(a)a=s.indexOf(' ',a)+1||a;if(b<s.length)b=s.lastIndexOf(' ',b)>i?s.lastIndexOf(' ',b):b;
  return(a?'…':'')+s.slice(a,b)+(b<s.length?'…':'')}
-function search(){const q=norm($('sq').value).trim().split(/\s+/).filter(Boolean);
- if(!q.length){$('sr').innerHTML='<h3>Sugestões</h3><div class="rows">'+['tema-agitacao','ferramenta-ciwa','tema-fissura','farmaco-haloperidol'].map(h=>{const o=ref(h);return o?row(h,o):''}).join('')+'</div>';return}
+const SUGESTOES=['tema-agitacao','ferramenta-ciwa','tema-fissura','farmaco-haloperidol'];
+const GRUPO_MAX=6,gruposAbertos=new Set();
+let ultimaBusca='';
+function search(){const termo=norm($('sq').value).trim(),q=termo.split(/\s+/).filter(Boolean);
+ if(termo!==ultimaBusca){ultimaBusca=termo;gruposAbertos.clear()}
+ if(!q.length){const usados=Object.keys(usos).sort((a,b)=>usos[b]-usos[a]);
+  $('sr').innerHTML='<h3>Sugestões</h3><div class="rows">'+[...new Set([...usados,...SUGESTOES])].map(h=>[h,ref(h)]).filter(x=>x[1]).slice(0,6).map(([h,o])=>row(h,o)).join('')+'</div>';return}
  const ini=(x,w)=>{for(let i=x.indexOf(w);i>=0;i=x.indexOf(w,i+1))if(!i||!/[a-z0-9]/.test(x[i-1]))return true;return false};
- const nota=(o,t=norm(o.t))=>q.every(w=>ini(t,w))?4:q.every(w=>ini(o.x,w))?(q.every(w=>t.includes(w))?3:2):1;
- const r=IDX.map(o=>({o,s:q.every(w=>o.x.includes(w))?nota(o):0})).filter(z=>z.s).sort((a,b)=>b.s-a.s);
+ // 6: todas no título · 5,5: a primeira sigla da conduta · 5: título, tags ou marca · 4,5/4: alguma no título/tags · 3/2: só no texto · 1: meio de palavra
+ const nota=o=>{const t=norm(o.t),n=o.n||t;if(q.every(w=>ini(t,w)))return 6;if(o.sigla===termo)return 5.5;if(q.every(w=>ini(n,w)))return 5;
+  if(q.some(w=>w.length>2&&ini(t,w)))return 4.5;if(q.some(w=>w.length>2&&ini(n,w)))return 4;if(q.every(w=>ini(o.x,w)))return q.every(w=>t.includes(w))?3:2;return 1};
+ const r=IDX.map(o=>({o,s:q.every(w=>o.x.includes(w))?nota(o):0})).filter(z=>z.s)
+  .sort((a,b)=>(a.o.g==='Referências')-(b.o.g==='Referências')||b.s-a.s||(usos[b.o.h]||0)-(usos[a.o.h]||0)||(a.s===5.5?a.o.t.length-b.o.t.length:0));
  const G={};r.forEach(({o})=>(G[o.g]=G[o.g]||[]).push(o));
- $('sr').innerHTML=Object.keys(G).length?Object.entries(G).map(([g,l])=>`<h3>${g}</h3><div class="rows">${l.slice(0,12).map(o=>{const tr=trecho(o,q);return row(o.h,{t:o.t,s:tr?[o.g==='Condutas'?o.s:'',tr].filter(Boolean).join(' · '):o.s,ic:''})}).join('')}</div>`).join(''):'<p class="empty">Nada encontrado. Tente o nome genérico, a marca ou um sintoma.</p>'}
+ $('sr').innerHTML=r.length?Object.entries(G).map(([g,l])=>{const max=gruposAbertos.has(g)?30:GRUPO_MAX;return`<h3>${g}</h3><div class="rows">${l.slice(0,max).map(o=>{const tr=trecho(o,q);return row(o.h,{t:o.t,s:tr?[o.g==='Condutas'?o.s:'',tr].filter(Boolean).join(' · '):o.s,ic:''})}).join('')}</div>${l.length>max?`<button type="button" class="mais" data-g="${g}">Mais ${Math.min(l.length,30)-max} em ${g}</button>`:''}`}).join(''):'<p class="empty">Nada encontrado. Tente o nome genérico, a marca ou um sintoma.</p>'}
+$('sr').addEventListener('click',e=>{const b=e.target.closest('.mais');if(b){gruposAbertos.add(b.dataset.g);search()}});
 $('sq').addEventListener('input',search);
 $('sx').addEventListener('click',()=>closeS());
 $('sr').addEventListener('click',e=>{if(e.target.closest('a.row')){$('srch').classList.remove('on');document.body.style.overflow=''}});
