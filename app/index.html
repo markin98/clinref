@@ -558,7 +558,7 @@ function farmacos(){
  const q=norm($('fq').value).trim();
  const r=D.filter(x=>(!fcls||x.k===fcls)&&(!q||norm(x.n+' '+x.b+' '+x.s+' '+x.u).includes(q))).sort((a,b)=>a.n.localeCompare(b.n,'pt'));
  let L='',o='';
- for(const x of r){const l=norm(x.n)[0].toUpperCase();if(l!==L){L=l;o+=`<p class="letter">${l}</p>`}o+=row('farmaco-'+x.id,{t:x.n,s:x.s+' · '+x.b,ic:''})}
+ for(const x of r){const l=norm(x.n)[0].toUpperCase();if(l!==L){L=l;o+=`<p class="letter">${l}</p>`}o+=row('farmaco-'+x.id,{t:x.n,s:[x.s,x.b].filter(Boolean).join(' · '),ic:''})}
  $('flist').innerHTML=`<div class="rows">${o||'<p class="empty">Nenhum fármaco com esse filtro.</p>'}</div>`;
 }
 function ferramentas(){
@@ -587,7 +587,7 @@ function condutaBlocks(b){
  for(const x of b){if(x.t==='h'){current={title:x.x,blocks:[]};sections.push(current)}else if(current)current.blocks.push(x);else before.push(x)}
  const ab=sections.findIndex(s=>ABORDAGEM.includes(s.title));
  // "1. Título" ou "X — Título" viram selo + título.
- const card=(titulo,corpo,aberto,passo)=>{const res=corpo[0]?.t==='resumo'?corpo[0].x:'';if(res)corpo=corpo.slice(1);const m=passo&&titulo.match(/^(?:(\d{1,2})\.|([A-Z])\s+—)\s+(.*)$/);return`<details class="conduta-section${passo?' passo':''}"${aberto?' open':''}><summary>${m?`<span class="selo">${m[1]||m[2]}</span>`:''}<span class="tit"><h2>${md(m?m[3]:titulo)}</h2>${res?`<small class="resumo">${md(res)}</small>`:''}</span><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`};
+ const card=(titulo,corpo,aberto,passo)=>{let res=corpo[0]?.t==='resumo'?corpo[0].x:'';if(res){corpo=corpo.slice(1);res=res.replace(/^([*\[(]*)(\p{Ll})(?!\p{Lu})/u,(_,a,l)=>a+l.toLocaleUpperCase('pt-BR'))}const m=passo&&titulo.match(/^(?:(\d{1,2})\.|([A-Z])\s+—)\s+(.*)$/);return`<details class="conduta-section${passo?' passo':''}"${aberto?' open':''}><summary>${m?`<span class="selo">${m[1]||m[2]}</span>`:''}<span class="tit"><h2>${md(m?m[3]:titulo)}</h2>${res?`<small class="resumo">${md(res)}</small>`:''}</span><span aria-hidden="true">${I.down}</span></summary><div class="conduta-section-body">${blocks(corpo)}</div></details>`};
  return blocks(before)+sections.map((s,i)=>{
   const div=i===ab?'<p class="divisa">Abordagem completa</p>':'';
   // Conduta em passos (###): um card por passo, o primeiro aberto.
@@ -1005,14 +1005,16 @@ function abrirAchado(d,titulo){const q=termoBusca;termoBusca='';const t=q.split(
  const aba=c.closest('.aba');if(aba)d.querySelector(`[aria-controls="${aba.id}"]`)?.click();c.open=true;c.scrollIntoView({block:'center'})}
 document.addEventListener('click',e=>{if(e.target.closest('#srch a'))termoBusca=norm($('sq').value).trim()},true);
 const IDX=[...Object.entries(T).map(([id,t])=>({h:'tema-'+id,t:t.t,s:areaName(t.a),g:'Condutas',x:norm(t.t+' '+t.tags+' '+JSON.stringify(t.b))})),
- ...D.map(d=>({h:'farmaco-'+d.id,t:d.n,s:d.s+' · '+d.b,g:'Fármacos',x:norm([d.n,d.b,d.s,d.u,d.d,d.al,d.ix,d.g,d.w,d.a,d.p].join(' ')+' '+(d.est?JSON.stringify(d.est):''))})),
+ ...D.map(d=>({h:'farmaco-'+d.id,t:d.n,s:[d.s,d.b].filter(Boolean).join(' · '),g:'Fármacos',x:norm([d.n,d.b,d.s,d.u,d.d,d.al,d.ix,d.g,d.w,d.a,d.p].join(' ')+' '+(d.est?JSON.stringify(d.est):''))})),
  ...TOOLS.flatMap(([g,l])=>l.filter(x=>x[0]&&x[0][0]!=='@').map(([id,n,s])=>({h:'ferramenta-'+id,t:n,s,g:'Ferramentas',x:norm(n+' '+s)}))),
  ...Object.entries(R).map(([k,r])=>({h:'referencia-'+k,t:r.n,s:r.v&&r.v!=='—'?r.v:r.g,g:'Referências',x:norm([k,r.n,r.v,r.g].join(' '))}))];
 function openS(){$('srch').classList.add('on');document.body.style.overflow='hidden';$('sq').focus();search()}
 function closeS(silent){if(!$('srch').classList.contains('on'))return;$('srch').classList.remove('on');document.body.style.overflow='';if(!silent&&location.hash==='#busca')history.back()}
 function search(){const q=norm($('sq').value).trim().split(/\s+/).filter(Boolean);
  if(!q.length){$('sr').innerHTML='<h3>Sugestões</h3><div class="rows">'+['tema-agitacao','ferramenta-ciwa','tema-fissura','farmaco-haloperidol'].map(h=>{const o=ref(h);return o?row(h,o):''}).join('')+'</div>';return}
- const r=IDX.map(o=>({o,s:q.every(w=>o.x.includes(w))?(q.every(w=>norm(o.t).includes(w))?2:1):0})).filter(z=>z.s).sort((a,b)=>b.s-a.s);
+ const ini=(x,w)=>{for(let i=x.indexOf(w);i>=0;i=x.indexOf(w,i+1))if(!i||!/[a-z0-9]/.test(x[i-1]))return true;return false};
+ const nota=(o,t=norm(o.t))=>q.every(w=>ini(t,w))?4:q.every(w=>ini(o.x,w))?(q.every(w=>t.includes(w))?3:2):1;
+ const r=IDX.map(o=>({o,s:q.every(w=>o.x.includes(w))?nota(o):0})).filter(z=>z.s).sort((a,b)=>b.s-a.s);
  const G={};r.forEach(({o})=>(G[o.g]=G[o.g]||[]).push(o));
  $('sr').innerHTML=Object.keys(G).length?Object.entries(G).map(([g,l])=>`<h3>${g}</h3><div class="rows">${l.slice(0,12).map(o=>row(o.h,{t:o.t,s:o.s,ic:''})).join('')}</div>`).join(''):'<p class="empty">Nada encontrado. Tente o nome genérico, a marca ou um sintoma.</p>'}
 $('sq').addEventListener('input',search);
