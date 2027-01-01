@@ -1,5 +1,7 @@
 # Guia de migração — ClinRef novo
 
+> **Concluída (2027-01-01):** os guias antigos (`arquivo/`) e o conversor foram removidos; ficam no histórico do git. O que segue é registro.
+
 Roteiro para terminar a migração dos três guias antigos para o app em `app/`, no Claude Code
 no PC. Cada etapa vira um branch e um PR. Escrito em 07/12/2026, junto com o PR #4.
 

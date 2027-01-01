@@ -180,9 +180,6 @@ details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
   <div class="rows" id="favs"></div>
   <h2 class="sh">Vistos recentemente</h2>
   <div class="rows" id="recs"></div>
-  <h2 class="sh">Guias anteriores</h2>
-  <p class="hello">Ficam no ar até o fim da migração.</p>
-  <div class="rows" id="old"></div>
 </section>
 
 <style>
@@ -422,7 +419,6 @@ const TOOLS_POR_AREA={
  infecto:'dengue'};
 function areaForTool(id){return Object.keys(TOOLS_POR_AREA).find(a=>TOOLS_POR_AREA[a].split(' ').includes(id))}
 const C={AD:'Antidepressivos',AN:'Ansiolíticos e hipnóticos',EH:'Estabilizadores',AP:'Antipsicóticos',TD:'TDAH',SV:'Sono e vigília',DQ:'Dependência',CV:'Cardiovasculares',SB:'Sedação, analgesia e bloqueio',TX:'Antídotos e reversores',AC:'Anticonvulsivantes',IN:'Diabetes e insulinas',CM:'Pressão, coração e lipídios',RE:'Respiratórios',OF:'Oftalmologia',DE:'Dermatologia',AH:'Anti-histamínicos',GI:'Gastrointestinais',HO:'Hormônios, tireoide e obstetrícia',RM:'Reumatologia, gota e osso',UR:'Urologia',NE:'Neurologia',EN:'Corticoides',AT:'Coagulação',AB:'Antimicrobianos',ED:'Reposição e eletrólitos',SX:'Sintomáticos: dor, febre e náusea'};
-const OLD=[['Paciente crítico','../arquivo/paciente_critico/guia_bolso_paciente_critico.html'],['Plantão','../arquivo/plantao/guia_bolso_plantao.html'],['Psiquiatria','../arquivo/psiquiatria/guia_bolso_psiquiatria.html']];
 const QUICK_DEFAULTS=['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-opioides','tema-desmame-bzd','tema-fissura'];
 const QUICK_ICON={'tema-agitacao':I.alert,'tema-abstinencia-alcool':I.bottle,'ferramenta-ciwa':I.calc,'tema-opioides':I.list,'tema-desmame-bzd':I.swap,'tema-fissura':I.bolt};
 
@@ -535,7 +531,6 @@ const ref=h=>{const[k,...r]=h.split('-');const id=r.join('-');
  if(h==='referencias')return{t:'Referências',s:'Todas as fontes do app',ic:I.book};
  return null};
 const areaName=a=>(AREAS.find(x=>x[0]===a)||[,''])[1];
-const oldrow=(href,t,s,tone=undefined)=>`<a class="row"${tone===undefined?'':` data-tone="${tone}"`} href="${esc(href)}"><span aria-hidden="true">${I.calc}</span><span class="tx"><span>${esc(t)}</span><small>${esc(s)}</small></span><span class="tag">guia anterior</span>${I.chev}</a>`;
 const row=(h,o,extra='',tone=undefined)=>`<a class="row"${tone===undefined?'':` data-tone="${tone}"`} href="#${h}"><span aria-hidden="true">${o.ic}</span><span class="tx"><span>${esc(o.t)}</span>${o.s?`<small>${esc(o.s)}</small>`:''}</span>${extra}${I.chev}</a>`;
 
 /* ---------- RENDER ---------- */
@@ -576,7 +571,6 @@ function inicio(){
  const quickSet=new Set(quickSelection),otherFavs=favs.filter(h=>!quickSet.has(h));
  $('favs').innerHTML=lst(otherFavs,favs.length?'Seus favoritos já aparecem no Acesso rápido.':'Toque na estrela de uma conduta, fármaco ou ferramenta para fixá-la aqui.');
  $('recs').innerHTML=lst(recs.slice(0,5),'Nada aberto ainda.');
- $('old').innerHTML=OLD.map(([t,h])=>`<a class="row" href="${h}"><span aria-hidden="true">${I.list}</span><span class="tx"><span>${t}</span></span>${I.chev}</a>`).join('');
 }
 function condutas(){
  const open=LS.get('areas',['psiq','dep']);

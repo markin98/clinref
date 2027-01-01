@@ -3,7 +3,7 @@
 ## App ClinRef — `app/`
 
 Um app único, organizado por assunto, com busca, favoritos, escalas que calculam e tema que segue
-o celular. Fica em `https://SEU-USUARIO.github.io/clinref/`. Os guias antigos estão preservados em `arquivo/`; links históricos ainda disponíveis no app apontam para lá.
+o celular. Fica em `https://SEU-USUARIO.github.io/clinref/`. Os três guias antigos saíram em 2027-01; estão no histórico do git.
 
 - **Conteúdo:** `conteudo/condutas/*.md` (uma conduta por arquivo) e `farmacos/*.md` (uma ficha por
   fármaco). Como escrever: `conteudo/README.md` e `farmacos/README.md`.
@@ -55,29 +55,13 @@ Netlify (com proteção por senha) ou manter os arquivos apenas no aparelho.
 
 ## Conteúdo desta pasta
 
-- `index.html` — página inicial ClinRef, com os guias disponíveis
+- `index.html` — página inicial, que leva ao app
 - `sw.js` — faz funcionar sem internet
 - `manifest-clinref.webmanifest` e `icones/` (raiz) — atalho da página inicial
-- `arquivo/` — um guia por especialidade ou cenário de atendimento, cada um com seu
-  próprio HTML, manifest e ícones (`arquivo/paciente_critico/`, `arquivo/plantao/`,
-  `arquivo/psiquiatria/`; diretório de consulta histórica, sem receber áreas novas.)
 - `farmacos/`, `procedimentos/`, `escalas/` — fichas estruturadas (fármaco, conduta/
-  procedimento, escala clínica), compartilhadas entre todos os guias — um item citado
-  em mais de um guia tem uma única ficha, nunca uma cópia por guia
+  procedimento, escala clínica), compartilhadas — cada item tem uma única ficha, nunca uma cópia por guia
 - `referencias/` — registro central das fontes usadas nas fichas (`fontes.md`), citadas
   por chave em vez de reescritas por extenso em cada arquivo
-
-## Se os ícones não aparecerem
-
-Significa que alguma pasta `icones/` não subiu junto — cada guia tem a sua, dentro
-de `arquivo/<nome-do-guia>/icones/`, além da da raiz. O upload pela web do GitHub
-às vezes ignora subpastas quando se arrasta o conteúdo solto. Duas saídas:
-
-- Arraste **cada pasta `icones/` inteira** numa operação de *Add file → Upload files*, ou
-- Descompacte o `clinref.zip` e arraste a **pasta toda** de uma vez, preservando a árvore.
-
-A página inicial funciona mesmo sem a pasta (os ícones dela estão embutidos no HTML),
-mas os atalhos na tela inicial precisam dos arquivos em `icones/` para ganhar o ícone certo.
 
 ## Atualizar depois
 
