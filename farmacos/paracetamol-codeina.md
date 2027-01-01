@@ -6,7 +6,7 @@ marcas: Tylex
 uso: Dor moderada a intensa (7,5 mg: dor leve).
 alertas: **Depressão respiratória; metabolizador ultrarrápido pode intoxicar com dose usual** (bula). **Somar outro paracetamol causa lesão hepática** (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -15,14 +15,15 @@ atualizado: 2026-12-31
 
 > [!dose] 1 comprimido (7,5 ou 30 mg) VO 4/4 h (bula)
 
-- Adulto com dor mais intensa: 2 comprimidos 6/6 h; **máximo de 8 comprimidos em 24 h** (bula-tylex).
-- Máximo do adulto por componente: codeína 240 mg e paracetamol 4 g por dia (bula-tylex).
-- Menor dose pelo menor tempo (bula-tylex).
+- Adulto com dor mais intensa: 2 comprimidos 6/6 h; **máximo de 8 comprimidos em 24 h** (bula).
+- 8 comprimidos de 500 + 30 mg = 240 mg de codeína e 4 g de paracetamol, o máximo do adulto (bula).
+- Menor dose pelo menor tempo (bula).
 - Componentes: [paracetamol](#farmaco-paracetamol) e [codeína](#farmaco-codeina).
 
-### Apresentações e preparo
+### Apresentações
 
-- Comprimidos de paracetamol 500 mg com codeína 7,5 ou 30 mg (bula-tylex).
+- Comprimido com paracetamol 500 mg + codeína 7,5 mg (Tylex) ou 30 mg (genéricos e similares) (bula, CMED).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -67,4 +68,4 @@ atualizado: 2026-12-31
 - Álcool, sedativos, hipnóticos e outros opioides: depressão somada (bula-tylex).
 - IMAO e tricíclicos: efeito aumentado; anticolinérgicos: íleo paralítico (bula-tylex).
 
-**Fontes:** bula-tylex
+**Fontes:** bula-tylex, cmed-pmc-2026, rename-2024
