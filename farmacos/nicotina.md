@@ -7,7 +7,7 @@ sus: RENAME
 uso: Parar de fumar — aliviar abstinência e fissura, na consulta ou na internação.
 alertas: **Infarto há menos de 15 dias, angina instável ou arritmia grave:** evitar ou só com avaliação médica (PCDT). **Criança pode morrer com pouca nicotina**, inclusive de adesivo usado (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,7 @@ atualizado: 2026-12-31
 > [!dose] 6–10 cigarros/dia: 7 mg · 11–19: 14 mg · ≥ 20: 21 mg · máx. 42 mg/dia (PCDT)
 
 - Regra: cerca de 1 mg de nicotina por cigarro (PCDT).
+- 7, 14 ou 21 mg = 1 adesivo; 42 mg = 2 adesivos de 21 mg (conta).
 - A partir de 21 mg: 21 mg por 4 semanas, 14 mg por 4 e 7 mg por 4 (PCDT).
 - **Começar no dia em que parar**, sem fumar junto (PCDT).
 - ≤ 5 cigarros/dia: não usar adesivo; só goma ou pastilha (PCDT).
@@ -55,6 +56,8 @@ atualizado: 2026-12-31
 
 ### Adesivo de 16 h
 
+> [!dose] 15 mg/16 h por 8 semanas → 10 mg/16 h por 4 (bula europeia)
+
 - Esquema europeu: 15 mg/16 h por 8 semanas, depois 10 mg/16 h por 4; colocar ao levantar e tirar ao deitar (bula europeia).
 
 ### Pediatria
@@ -64,7 +67,8 @@ atualizado: 2026-12-31
 ### Apresentações
 
 - SUS: adesivo de 7, 14 e 21 mg, goma de 2 mg e pastilha de 2 mg (PCDT).
-- Comércio: adesivos de 7, 14 e 21 mg (NiQuitin, Nicotinell); Nicorette adesivo de 8,3, 16,6 e 24,9 mg de nicotina por unidade; goma ou tablete de 2 e 4 mg; pastilha NiQuitin de 2 e 4 mg (CMED).
+- Comércio: adesivos de 7, 14 e 21 mg (NiQuitin, Nicotinell); goma de 2 e 4 mg (Nicorette, Fumagum); pastilha NiQuitin de 2 e 4 mg (CMED).
+- Adesivo de 16 h: não consta na CMED de 24/12/2026 (CMED).
 
 ## Ajustes
 

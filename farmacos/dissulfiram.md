@@ -7,7 +7,7 @@ uso: Manutenção da abstinência de álcool em paciente motivado, com apoio psi
 alertas: **Nunca dar a quem bebeu ou sem o paciente saber.** A reação com álcool pode matar; há **hepatite fulminante**.
 receituario: controle especial (C1)
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,6 +18,7 @@ atualizado: 2026-12-31
 
 - Só com pelo menos **24 h sem álcool** (bula BR); o protocolo da SES-DF e a bula dos EUA pedem 12 h.
 - Manutenção de 125–500 mg/dia, sem passar de 500 mg (bula EUA).
+- VO. 250 mg = 1 comprimido de 250 mg; 500 mg = 2 comprimidos; 125 mg = meio (conta).
 - De manhã; se der sono, à noite ou reduzir a dose (bula EUA).
 - Dura meses a anos, até haver autocontrole (bula EUA).
 - Dose supervisionada: na unidade onde o paciente é acompanhado (SES-DF).
@@ -37,7 +38,8 @@ atualizado: 2026-12-31
 
 ### Apresentações
 
-- Comprimido de 250 mg; há também pó oral (CMED).
+- Comprimido de 250 mg (bula).
+- **Disponibilidade não garantida:** Antietanol e Sarcoton estão com registro inativo na Anvisa (anvisa-registro-2026), e o dissulfiram não consta na CMED de 24/12/2026 (CMED).
 
 ## Ajustes
 
@@ -108,7 +110,7 @@ atualizado: 2026-12-31
 
 ### Nomes comerciais
 
-- Antietanol, Sarcoton (CMED).
+- Antietanol, Sarcoton: registros inativos na Anvisa (anvisa-registro-2026).
 
 ## Aprofundar
 
@@ -136,4 +138,4 @@ atualizado: 2026-12-31
 | **Córtex pré-frontal medial** (rato) | O inibidor seletivo de DBH nepicastate aumenta a dopamina liberada pelos terminais noradrenérgicos; autores atribuem o mesmo ao dissulfiram (Devoto 2015) | Dado pré-clínico |
 | **Resposta à cocaína** | Aumenta a ansiedade, a paranoia e o mal-estar com o estimulante; em camundongos, o uso crônico aumentou a sensibilidade à cocaína (Gaval-Cruz 2012) | O efeito na cocaína depende de dose e paciente, e os ensaios não são uniformes (Gaval-Cruz 2012) |
 
-**Fontes:** bula-antietanol, ses-df-dissulfiram, anvisa-cmed, fda-dissulfiram, anvisa-rdc-985-2025, lanz-2023, skinner-2014, brewer-2025, gaval-cruz-2012, devoto-2015
+**Fontes:** bula-antietanol, ses-df-dissulfiram, anvisa-cmed, fda-dissulfiram, anvisa-rdc-985-2025, lanz-2023, skinner-2014, brewer-2025, gaval-cruz-2012, devoto-2015, cmed-pmc-2026, anvisa-registro-2026

@@ -6,7 +6,7 @@ marcas: Tegretol, Tegretol CR, Tegretard
 uso: Epilepsia (focal e tônico-clônica), neuralgia do trigêmeo, mania do bipolar I (2ª linha) e abstinência alcoólica.
 alertas: **Stevens-Johnson e necrólise epidérmica tóxica:** testar HLA-B*1502 antes em ascendência asiática de risco (bula). **Anemia aplásica e agranulocitose:** hemograma basal (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 > [!dose] 100–200 mg 1–2×/dia · usual até 400 mg 2–3×/dia (bula)
 
 - Aumentar aos poucos até a resposta; alguns precisam de 1.600 ou mesmo 2.000 mg/dia (bula).
+- VO. 100 mg = 5 mL da suspensão 20 mg/mL; 200 mg = 1 comprimido de 200 mg; 400 mg = 1 comprimido de 400 mg; 2.000 mg/dia = 5 comprimidos de 400 mg (conta).
 - Não costuma funcionar em ausência e mioclonia e pode piorar a ausência (bula).
 
 ### Neuralgia do trigêmeo
@@ -23,6 +24,7 @@ atualizado: 2026-12-31
 > [!dose] 200–400 mg/dia → 200 mg 3–4×/dia · máx. 1.200 mg (bula)
 
 - Subir devagar até tirar a dor; depois reduzir à menor dose eficaz e tentar suspender (bula).
+- VO. 200 mg = 1 comprimido de 200 mg; máximo de 1.200 mg/dia = 3 comprimidos de 400 mg (conta).
 - Idoso: começar com 100 mg 2×/dia (bula).
 - Vale também para neuralgia glossofaríngea (bula).
 
@@ -31,6 +33,7 @@ atualizado: 2026-12-31
 > [!dose] Usual 400–600 mg/dia em 2–3 tomadas · máx. 1.600 mg/dia (bula)
 
 - Na mania aguda, subir mais rápido; na manutenção, em passos pequenos (bula).
+- VO. 400–600 mg/dia = 2–3 comprimidos de 200 mg; máximo de 1.600 mg/dia = 4 de 400 mg (conta).
 - Liberação prolongada: 200 mg 2×/dia, subindo 200 mg/dia (Equetro, bula EUA).
 - Papel no bipolar: [estabilizadores do humor](#tema-estabilizadores-humor).
 
@@ -39,11 +42,14 @@ atualizado: 2026-12-31
 > [!dose] 200 mg 3×/dia · grave: 400 mg 3×/dia nos primeiros dias (bula)
 
 - Na abstinência grave, iniciar junto com sedativo-hipnótico (bula): ver [abstinência alcoólica](#tema-abstinencia-alcool).
+- VO. 200 mg = 1 comprimido de 200 mg; 400 mg = 1 comprimido de 400 mg (conta).
 - Esquema alternativo no quadro leve a moderado: 600–800 mg no 1º dia, reduzindo até 200 mg em 5 dias (Mirijello 2015).
 
 ### Neuropatia diabética dolorosa
 
 > [!dose] 200 mg 2–4×/dia (bula)
+
+- VO. 200 mg = 1 comprimido de 200 mg; no máximo 800 mg/dia pela faixa (conta).
 
 ### Nível sérico
 
@@ -61,6 +67,9 @@ atualizado: 2026-12-31
 
 ### Pediatria
 
+> [!dose] Até 35 mg/kg/dia (< 6 anos), 1.000 mg/dia (6–15) ou 1.200 mg/dia (> 15) VO (bula)
+
+- 100 mg = 5 mL da suspensão 20 mg/mL (conta).
 - 4 semanas a 4 anos: 20–60 mg/dia, subir 20–60 mg a cada 2 dias (bula).
 - Acima de 4 anos: 100 mg/dia, subir 100 mg por semana (bula).
 - Manutenção: {peso:10-20:mg:0:1000}/dia em tomadas divididas (bula); o teto é o de 6 a 15 anos (acima de 15, 1.200).
@@ -69,6 +78,7 @@ atualizado: 2026-12-31
 ### Apresentações
 
 - Comprimido de 200 mg (bula) e de 400 mg; suspensão oral de 20 mg/mL (RENAME).
+- Liberação prolongada (Tegretol CR): comprimidos de 200 e 400 mg (CMED).
 - Comprimido convencional: não partir para tomar só metade da dose (bula).
 - Liberação prolongada (bula EUA): não partir nem mastigar.
 - Suspensão dá pico maior: começar com menos e dividir em mais tomadas (bula EUA).
@@ -188,4 +198,4 @@ atualizado: 2026-12-31
 | **Núcleo reticular do tálamo → tálamo → córtex** | Em camundongos, inibe o disparo tônico do núcleo reticular e enfraquece a inibição GABAérgica sobre o tálamo (Jang 2025) | Explica a piora das crises de ausência (Jang 2025) |
 | **Astrócitos** | Em cultura, o uso prolongado, via A2A, atenua a liberação de glutamato induzida por citocinas (Okada 2019) | Achado experimental, sem efeito clínico demonstrado |
 
-**Fontes:** cristalia-tegretard, fda-carbamazepina, fda-equetro, mirijello-2015, nice-cg192, nice-cg185, rename-2024, chembl, gambeta-2020, jang-2025, grunze-2021, okada-2019
+**Fontes:** cristalia-tegretard, fda-carbamazepina, fda-equetro, mirijello-2015, nice-cg192, nice-cg185, rename-2024, chembl, gambeta-2020, jang-2025, grunze-2021, okada-2019, cmed-pmc-2026

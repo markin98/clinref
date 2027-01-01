@@ -8,7 +8,7 @@ alertas: **Abstinência precipitada** se começar antes de haver abstinência cl
 receituario: A1 (amarela)
 alta_vigilancia: sim
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,6 +18,7 @@ atualizado: 2026-12-31
 > [!dose] COWS ≥ 11–12: 2–4 mg SL, depois +2–8 mg (ASAM 2020)
 
 - Repetir só se não houver piora em 60–90 min; reavaliar pela [COWS](#ferramenta-cows) (ASAM).
+- **O comprimido SL de 2 ou 8 mg não é vendido no Brasil** (CMED): ver Apresentações.
 - Heroína ou outro de curta ação: pelo menos 6–12 h desde o último uso; metadona ou outro de longa ação: 24–72 h (ASAM).
 - Uso de fentanil: há quem espere COWS ≥ 13; a evidência é pouca (ASAM).
 - Vindo de metadona, a precipitação é mais provável com dose acima de 30 mg/dia e intervalo curto (bula EUA).
@@ -50,8 +51,10 @@ atualizado: 2026-12-31
 
 ### Apresentações
 
-- No Brasil há comprimido SL de **0,2 mg** (Temgesic), injetável 0,3 mg e adesivos transdérmicos: não são as doses do tratamento da dependência (CMED).
-- Adesivo (Restiva 5, 10 e 20 mg) é indicado só para dor moderada a forte (bula Restiva).
+- Na CMED de 24/12/2026 há **só adesivo transdérmico**, que não serve para tratar a dependência (CMED).
+- Temgesic (SL 0,2 mg e injetável 0,3 mg): registro inativo na Anvisa (anvisa-registro-2026).
+- Adesivos: Restiva, Lusanda e genérico (5, 10 e 20) e Transtec (20, 30 e 40 mg por adesivo) (CMED).
+- O Restiva é indicado só para dor moderada a forte (bula Restiva).
 - SL de 2 e 8 mg, usado nas doses acima, não consta na lista brasileira (CMED; bula EUA).
 
 ## Ajustes
@@ -124,7 +127,7 @@ atualizado: 2026-12-31
 
 ### Nomes comerciais
 
-- Temgesic (SL 0,2 mg e injetável); Restiva e Transtec (adesivos) (CMED).
+- Restiva, Lusanda e Transtec (adesivos) (CMED); Temgesic com registro inativo (anvisa-registro-2026).
 
 ## Aprofundar
 
@@ -154,4 +157,4 @@ atualizado: 2026-12-31
 | **Sistema κ** (disforia, estresse) | Antagonismo (De Aquino 2021) | Hipótese de ganho no humor; efeito clínico não estabelecido |
 | **Medula espinhal** | Ação espinhal proeminente, com ajuda do ORL-1 (Gudin 2020, revisão sobre dor) | Analgesia sem teto demonstrado em humanos (Gudin 2020) |
 
-**Fontes:** anvisa-restiva, anvisa-cmed, fda-buprenorfina, asam-oud, anvisa-rdc-985-2025, ismp-alta-vigilancia, chembl, de-aquino-2021, gudin-2020, heidbreder-2023, moss-2022, kosten-baxter-2019
+**Fontes:** anvisa-restiva, anvisa-cmed, fda-buprenorfina, asam-oud, anvisa-rdc-985-2025, ismp-alta-vigilancia, chembl, de-aquino-2021, gudin-2020, heidbreder-2023, moss-2022, kosten-baxter-2019, cmed-pmc-2026, anvisa-registro-2026

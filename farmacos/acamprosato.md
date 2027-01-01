@@ -6,7 +6,7 @@ marcas: Campral
 uso: Manter a abstinência no transtorno por uso de álcool, junto com acompanhamento psicossocial.
 alertas: **Contraindicado na insuficiência renal grave** (ClCr ≤ 30) (FDA); a bula europeia já contraindica com creatinina > 120 µmol/L (≈ 1,36 mg/dL). **Vigiar depressão e ideação suicida** (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 > [!dose] ≥ 60 kg: 666 mg 3×/dia · < 60 kg: 1.332 mg/dia (666 + 333 + 333) (bula europeia)
 
 - Máximo 1.998 mg/dia (bula).
+- VO. 666 mg = 2 comprimidos de 333 mg; ≥ 60 kg: 2-2-2 (6 por dia, o máximo). < 60 kg: 4 por dia, 2-1-1 (conta).
 - Tratamento recomendado de 1 ano, com psicoterapia (bula europeia).
 - **Tomar antes das refeições:** a comida reduz a absorção (bula europeia).
 - Começar depois da abstinência; no ensaio de espectroscopia foi iniciado já na admissão para desintoxicação (Umhau 2010). Não trata a abstinência aguda (conduta).
@@ -27,7 +28,8 @@ atualizado: 2026-12-31
 
 ### Apresentações
 
-- Comprimido revestido gastrorresistente de **333 mg** (Campral) (CMED).
+- Comprimido revestido gastrorresistente de **333 mg** (Campral).
+- **Não há como comprar pelo mercado comum:** o registro do Campral na Anvisa está inativo (anvisa-registro-2026) e o acamprosato não consta na CMED de 24/12/2026 (CMED).
 
 ## Ajustes
 
@@ -95,7 +97,7 @@ atualizado: 2026-12-31
 
 ### Nomes comerciais
 
-- Campral (Merck) (CMED); disponibilidade na farmácia não conferida.
+- Campral (Merck): registro inativo na Anvisa (anvisa-registro-2026).
 
 ## Aprofundar
 
@@ -123,4 +125,4 @@ atualizado: 2026-12-31
 | **Núcleo accumbens** | Em ratos, sobe a dopamina via receptor de glicina; o efeito se soma entre a parte acetil-homotaurina e o cálcio (Ademar 2022) | Pode repor em parte a dopamina que o álcool dava (hipótese de Ademar 2022) |
 | **Intestino** | Pouco absorvido: ~89% não chega à circulação (FDA) | Diarreia, o efeito adverso típico (bula europeia) |
 
-**Fontes:** aus-alcool-acamprosato, cima-acamprosato, dailymed-acamprosato, cmed-pmc-2026, mason-2010, spanagel-2014, mann-2016-acamprosato, kufahl-2014, umhau-2010, frye-2016, ademar-2022, chembl-acamprosato
+**Fontes:** aus-alcool-acamprosato, cima-acamprosato, dailymed-acamprosato, cmed-pmc-2026, mason-2010, spanagel-2014, mann-2016-acamprosato, kufahl-2014, umhau-2010, frye-2016, ademar-2022, chembl-acamprosato, anvisa-registro-2026
