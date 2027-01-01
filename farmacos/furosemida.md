@@ -26,6 +26,8 @@ atualizado: 2026-12-30
 
 > [!dose] 40 mg EV; se preciso, mais 20–40 mg após 20 min (bula BR)
 
+- Ver [edema agudo de pulmão](#tema-edema-agudo-pulmao).
+
 ### Edema (IC, cirrose, rim)
 
 > [!dose] 20–40 mg EV ou IM (bula BR)

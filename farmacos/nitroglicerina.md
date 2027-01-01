@@ -23,7 +23,7 @@ atualizado: 2026-12-30
 - **Sem dose máxima fixa:** há quem responda a 5 mcg/min e quem precise de 10 a 100 vezes mais (bula EUA).
 - **Bomba de infusão** com PA e FC contínuas (bula EUA).
 - Ao trocar a concentração, desconectar e lavar o equipo com a solução nova (senão leva horas para chegar à dose) (bula EUA).
-- Condutas: [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda), [Insuficiência cardíaca descompensada](#tema-insuficiencia-cardiaca-descompensada) e [Crise hipertensiva](#tema-crise-hipertensiva).
+- Condutas: [Edema agudo de pulmão](#tema-edema-agudo-pulmao), [Síndrome coronariana aguda](#tema-sindrome-coronariana-aguda), [Insuficiência cardíaca descompensada](#tema-insuficiencia-cardiaca-descompensada) e [Crise hipertensiva](#tema-crise-hipertensiva).
 
 ### Pediatria
 
