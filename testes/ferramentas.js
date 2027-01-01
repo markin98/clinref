@@ -166,15 +166,28 @@ const DOMINIOS = {
     const marcadas = await page.$$eval('#v-det button[data-q="0"][aria-pressed="true"]', l => l.map(b => b.textContent.trim()));
     ok(JSON.stringify(marcadas) === JSON.stringify(['3≥ 25']), 'news2: ≥ 25 irpm marca só essa opção, não a de ≤ 8', marcadas);
 
-    // CIWA-Ar: cada degrau mostra o texto do formulário; degrau sem texto, os vizinhos
+    // CIWA-Ar: um botão por degrau com o texto do formulário; degrau sem texto fica entre os vizinhos
     await abrir('ciwa');
     await page.click('#zero');
-    ok((await page.textContent('#a0')).trim() === '0: sem náusea e sem vômitos', 'ciwa: degrau 0 descrito', await page.textContent('#a0'));
-    await page.click('#v-det button[data-d="1"][data-i="0"]');
-    ok((await page.textContent('#a0')).trim() === '1: náusea leve, sem vômitos', 'ciwa: degrau 1 descrito', await page.textContent('#a0'));
-    await page.click('#v-det button[data-d="1"][data-i="0"]');
-    ok((await page.textContent('#a0')).startsWith('2: entre 1 (náusea leve, sem vômitos) e 4 ('), 'ciwa: degrau 2 fica entre 1 e 4', await page.textContent('#a0'));
-    ok((await page.textContent('#a9')).trim() === '0: orientado e faz adições seriadas', 'ciwa: orientação descrita', await page.textContent('#a9'));
+    const item = i => page.locator('#v-det .item').nth(i);
+    const marcado = async i => (await item(i).locator('button[aria-pressed="true"]').textContent()).trim();
+    ok(await marcado(0) === '0sem náusea e sem vômitos', 'ciwa: degrau 0 descrito', await marcado(0));
+    ok((await item(0).locator('button[data-v="1"]').textContent()) === '1náusea leve, sem vômitos', 'ciwa: degrau 1 descrito');
+    ok((await item(0).locator('button[data-v="2"]').getAttribute('aria-label')) === '2: entre 1 e 4' && (await item(0).locator('.entre span').first().textContent()) === 'entre 1 e 4', 'ciwa: degrau 2 fica entre 1 e 4');
+    ok(await item(0).locator('button[data-v]').count() === 8 && await item(9).locator('button[data-v]').count() === 5, 'ciwa: 0 a 7 e orientação 0 a 4');
+    await item(0).locator('button[data-v="2"]').click();
+    await item(1).locator('button[data-v="4"]').click();
+    let r0 = await res();
+    ok(r0.sc === '6', 'ciwa: um toque por item soma', r0);
+    await page.waitForTimeout(700);
+    const topo = await item(2).evaluate(e => e.getBoundingClientRect().top);
+    ok(topo > 40 && topo < 130, 'ciwa: o próximo item sobe sozinho', topo);
+    // o clique da CIWA não pode agir na escala seguinte
+    await page.evaluate(() => { location.hash = 'ferramenta-phq9'; });
+    await page.click('#v-det button[data-q="0"][data-v="3"]');
+    r0 = await res();
+    ok(r0.sc === '3', 'phq9 depois da CIWA soma só o dele', r0);
+    await abrir('ciwa');
     await page.click('#zero');
 
     // ASSIST: soma das perguntas 2 a 7 (tabaco sem a 5); faixas do álcool diferem das outras substâncias
