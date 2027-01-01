@@ -1791,6 +1791,25 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | br-nujol | Nujol (óleo mineral) — bula (cópia em Saúde Direta) | s.d. | vigente | https://www.saudedireta.com.br/catinc/drugs/bulas/nujol.pdf |
 | br-omcilon-orabase | Bula do profissional (Brasil) — Omcilon-A Orabase (triancinolona); cópia em bula.gratis | aprovada 01/08/2022 | vigente | https://www.bula.gratis/pdfs/bula_1698073259297.pdf |
 | br-proctyl | Bula do profissional (Brasil) — Proctyl (policresuleno + cinchocaína), Takeda | aprovada 14/03/2025 | vigente | https://assets-dam.takeda.com/image/upload/v1742391932/LOC/pt-br/Products/Proctyl/Proctyl_profissional.pdf |
+| bula-lioresal | Lioresal (baclofeno) — bula profissional (cópia em bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/lioresal |
+| bula-celebra | Celebra (celecoxibe) — bula do paciente (cópia em bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/celebra |
+| bula-miosan | Miosan (ciclobenzaprina) — bula (cópia em bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/miosan |
+| bula-codein | Codein (fosfato de codeína) comprimidos 30 e 60 mg, Cristália — bula do profissional | consultada em 2027-01 | vigente | https://cristalia.com.br/produto/73/bula-profissional |
+| bula-codein-solucao | Codein (fosfato de codeína) solução oral 3 mg/mL, Cristália — bula (cópia em bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/codein-solucao-oral |
+| bula-voltaren-comp | Voltaren (diclofenaco sódico) comprimido revestido 50 mg — bula do profissional, Novartis (VPS18) | consultada em 2027-01 | vigente | https://www.pro.novartis.com/br-pt/sites/pro_novartis_com_br/files/2025-11/Bula-VOLTAREN-Comprimido-Revestido-Medico.pdf |
+| bula-cataflam-suspensao | Cataflam (diclofenaco) suspensão oral — bula do profissional, Novartis, atualizada em 02/02/2021 (cópia em BulasMed; registro histórico) | consultada em 2027-01 | vigente | https://www.bulas.med.br/bula/cataflam-suspensao-oral-profissional |
+| br-diclofenaco-resinato | Diclofenaco resinato 15 mg/mL gotas, Cimed — bula do profissional (cópia em bula.gratis) | consultada em 2027-01 | vigente | https://bula.gratis/pdfs/bula_1697727257881.pdf |
+| bula-dorflex-gotas | Dorflex comprimido e solução oral (gotas) — bula, Sanofi (cópia em Saúde Direta; antiga) | consultada em 2027-01 | vigente | https://www.saudedireta.com.br/catinc/drugs/bulas/dorflex.pdf |
+| bula-proinflac | Proinflac (ibuprofeno para infusão EV 4 e 6 mg/mL) — bula (cópia em bula.com.br, atualizada em 08/09/2026) | consultada em 2027-01 | vigente | https://bula.com.br/proinflac |
+| br-ibuprofeno-gotas50 | Ibuprofeno suspensão gotas 50 mg/mL — bula (cópia em bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/ibuprofeno-gotas-50-mgml |
+| br-ibuprofeno-gotas100 | Ibuprofeno suspensão gotas 100 mg/mL — bula (cópia em bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/ibuprofeno-gotas-100-mgml |
+| br-indocid | Indocid (indometacina) — bula (cópia em bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/indocid |
+| br-flogoral | Flogoral (benzidamina) colutório, spray, pastilha e creme dental — bula (cópia em bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/flogoral |
+| br-melocox-inj | Melocox (meloxicam) injetável, Eurofarma — bula do paciente (cópia em BulasMed) | consultada em 2027-01 | vigente | https://www.bulas.med.br/bula/melocox-solucao-injetavel |
+| br-naproxeno | Naproxeno sódico 550 mg, Neo Química — bula (cópia em Saúde Direta; antiga) | consultada em 2027-01 | vigente | https://www.saudedireta.com.br/catinc/drugs/bulas/naproxenosodiconeoquimica.pdf |
+| br-flanax | Flanax (naproxeno sódico) — bula do paciente (cópia em bula.com.br) | consultada em 2027-01 | vigente | https://bula.com.br/original/flanax |
+| br-nisulid-gotas | Nisulid (nimesulida) gotas 50 mg/mL, Aché — bula do paciente | consultada em 2027-01 | vigente | https://www.ache.com.br/wp-content/uploads/application/pdf/Nisulid-gotas_VP-01.CNPJ_.pdf |
+| br-nimesulida | Nimesulida comprimido — bula (cópia em bula.com.br, atualizada em 08/10/2026) | consultada em 2027-01 | vigente | https://bula.com.br/original/nimesulida |
 | br-promestrieno-creme | Bula do promestrieno creme vaginal 10 mg/g (Brasil); cópia no Bulas.med.br | consultada em 2026-12 | vigente | https://www.bulas.med.br/bula/promestrieno-creme-vaginal-10-mg-g |
 | br-psorex | Bula do profissional (Brasil) — Psorex creme (propionato de clobetasol), GSK | aprovada 06/11/2026 | vigente | https://br.gsk.com/media/on5otauc/psorex-creme.pdf |
 | br-pyridium | Pyridium (cloridrato de fenazopiridina) — bula do paciente (Drogasil) | 2018 | vigente | https://img.drogasil.com.br/raiadrogasil_bula/PYRIDIUM.pdf |

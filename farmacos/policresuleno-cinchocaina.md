@@ -6,7 +6,7 @@ marcas: Proctyl
 uso: Hemorroida (sobretudo inflamada e sangrante), fissura, prurido e eczema anal; curativo após cirurgia proctológica.
 alertas: Uso só anorretal; **não é para criança**. Sintomas por mais de 7 dias: reavaliar (br-proctyl).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -22,6 +22,7 @@ atualizado: 2026-12-31
 
 - Pomada: policresuleno 50 mg/g + cinchocaína 10 mg/g, 30 g ou bisnagas de 3 g com aplicador (br-proctyl).
 - Supositório: 100 mg + 27 mg (br-proctyl).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -47,4 +48,4 @@ atualizado: 2026-12-31
 
 - Evitar outros tópicos no mesmo local (br-proctyl).
 
-**Fontes:** br-proctyl
+**Fontes:** br-proctyl, rename-2024

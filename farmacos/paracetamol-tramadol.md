@@ -6,7 +6,7 @@ marcas: Ultracet
 uso: Dor moderada a intensa, aguda ou crônica.
 alertas: **Depressão respiratória, sobretudo com benzodiazepínico ou álcool; convulsão e síndrome serotoninérgica** (bula). **IMAO nos últimos 14 dias contraindica** (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -15,22 +15,24 @@ atualizado: 2026-12-31
 
 > [!dose] 1–2 comprimidos VO a cada 4–6 h · máx. 8/dia (bula)
 
-- Menor dose pelo menor tempo; com ou sem comida (bula-ultracet).
+- Cada comprimido = tramadol 37,5 mg + paracetamol 325 mg; 8 = 300 mg e 2,6 g (conta).
+- Menor dose pelo menor tempo; com ou sem comida (bula).
 - Componentes: [paracetamol](#farmaco-paracetamol) e [tramadol](#farmaco-tramadol).
 
 ### Dor crônica
 
 > [!dose] Início 1/dia · +1 a cada 3 dias até 4/dia (bula)
 
-- Depois, 1–2 comprimidos a cada 4–6 h, máximo de 8 por dia (bula-ultracet).
+- Depois, 1–2 comprimidos a cada 4–6 h, máximo de 8 por dia (bula).
 
 ### Suspensão
 
-- Não parar de repente: reduzir aos poucos (bula-ultracet).
+- Não parar de repente: reduzir aos poucos (bula).
 
-### Apresentações e preparo
+### Apresentações
 
-- Comprimido revestido de tramadol 37,5 mg + paracetamol 325 mg, caixas com 10, 20 ou 30 (bula-ultracet).
+- Só comprimido revestido de 37,5 + 325 mg (bula, CMED).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -75,4 +77,4 @@ atualizado: 2026-12-31
 - Serotoninérgicos: síndrome serotoninérgica (bula-ultracet).
 - Benzodiazepínico, álcool e outros depressores: sedação profunda, coma e morte (bula-ultracet).
 
-**Fontes:** bula-ultracet
+**Fontes:** bula-ultracet, cmed-pmc-2026, rename-2024

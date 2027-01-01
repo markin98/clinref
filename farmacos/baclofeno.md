@@ -6,7 +6,7 @@ marcas: Lioresal, Baclon
 uso: Espasticidade (esclerose múltipla, lesão medular, doença cerebral); não serve para espasmo de origem reumática.
 alertas: **Não parar de uma vez:** alucinação, convulsão, hipertermia e rabdomiólise; reduzir em 1–2 semanas (bula). **Insuficiência renal:** encefalopatia e coma mesmo em dose baixa (bula).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -15,11 +15,12 @@ atualizado: 2026-12-30
 
 > [!dose] 5 mg 3×/dia · subir a cada 3 dias · máx. 80 mg/dia (bula)
 
-- Aumentos de 15 mg/dia a cada 3 dias; dose usual de 30–80 mg/dia em 2–4 tomadas (bula espanhola).
-- Sensíveis: começar com 5 ou 10 mg/dia e subir mais devagar (bula espanhola).
-- A bula espanhola admite 100–120 mg/dia **só internado** (bula espanhola).
-- Sem benefício 6–8 semanas depois da dose máxima: decidir se continua (bula espanhola).
-- Tomar com comida (bula espanhola).
+- 5 mg = meio comprimido de 10 mg; 10 mg = 1 comprimido; 80 mg/dia = 8 comprimidos (conta). A bula diz que o comprimido não deve ser partido, mas prevê 5 mg/dia (bula).
+- Aumentos de 15 mg/dia a cada 3 dias; dose usual de 30–80 mg/dia em 2–4 tomadas (bula).
+- Sensíveis: começar com 5 ou 10 mg/dia e subir mais devagar (bula).
+- **100–120 mg/dia só internado** (bula).
+- Sem benefício 6–8 semanas depois da dose máxima: decidir se continua (bula).
+- Tomar às refeições, com um pouco de líquido (bula).
 
 ### Álcool: prevenção de recaída
 
@@ -27,26 +28,28 @@ atualizado: 2026-12-30
 
 ### Suspensão
 
-- Reduzir ao longo de 1–2 semanas, salvo superdose ou efeito adverso grave (bula espanhola).
+- Reduzir ao longo de 1–2 semanas, salvo superdose ou efeito adverso grave (bula).
 
 ### Pediatria
 
-> [!dose] Início ~0,3 mg/kg/dia · manutenção 0,75–2 mg/kg/dia (bula)
+> [!dose] Início ~0,3 mg/kg/dia · manutenção 0,75–2 mg/kg/dia (bula espanhola)
 
 - Espasticidade, 0–18 anos; subir com intervalos de 1 semana (bula espanhola).
 - Máximo de 40 mg/dia abaixo de 8 anos e 60 mg/dia acima (bula espanhola).
 - O comprimido de 10 mg não serve abaixo de 33 kg nem de 6 anos (bula espanhola). A bula americana não estabelece uso abaixo de 12 anos.
+- O texto da bula brasileira consultado não traz posologia para criança.
 
-### Apresentações e preparo
+### Apresentações
 
-- Comprimido de 10 mg (CMED).
+- Comprimido de 10 mg (Lioresal, Baclon e genérico) (CMED).
 - Há solução intratecal (hospitalar, com bomba) na Espanha (CIMA); não tratada aqui.
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
 ### Renal
 
-> [!dose] Insuficiência renal ou diálise: 5 mg/dia (bula)
+> [!dose] Insuficiência renal ou diálise: 5 mg/dia (bula FDA)
 
 - Doença renal terminal: só se o benefício superar o risco, vigiando sonolência e letargia (bula espanhola).
 - Intoxicação: a hemodiálise remove bem o fármaco (bula espanhola).
@@ -62,7 +65,7 @@ atualizado: 2026-12-30
 ### Gestação
 
 - Atravessa a placenta; só se o benefício superar o risco (bula espanhola).
-- **Abstinência no recém-nascido** (hipertonia, tremor, convulsão): se possível, reduzir e parar antes do parto (bula).
+- **Abstinência no recém-nascido** (hipertonia, tremor, convulsão): se possível, reduzir e parar antes do parto (bula FDA).
 
 ### Lactação
 
@@ -72,7 +75,7 @@ atualizado: 2026-12-30
 
 ### Contraindicações
 
-- Hipersensibilidade (bula).
+- Hipersensibilidade (bula FDA).
 
 ### Alertas graves
 
@@ -85,7 +88,7 @@ atualizado: 2026-12-30
 
 ### Efeitos adversos
 
-- Sonolência e sedação (muito comuns), náusea, tontura, fraqueza, confusão e hipotensão (bula).
+- Sonolência e sedação (muito comuns), náusea, tontura, fraqueza, confusão e hipotensão (bula FDA).
 
 ### Interações
 
@@ -114,4 +117,4 @@ atualizado: 2026-12-30
 
 - Lioresal e Baclon (CMED).
 
-**Fontes:** fda-baclofeno, cima-baclofeno, cmed-pmc-2026
+**Fontes:** bula-lioresal, fda-baclofeno, cima-baclofeno, cmed-pmc-2026, rename-2024

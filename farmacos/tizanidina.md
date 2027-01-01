@@ -6,7 +6,7 @@ marcas: Sirdalud
 uso: Espasmo muscular doloroso e espasticidade neurológica.
 alertas: **Contraindicada com ciprofloxacino ou fluvoxamina** (hipotensão grave) e na disfunção hepática grave (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -15,27 +15,30 @@ atualizado: 2026-12-31
 
 > [!dose] 2–4 mg 3×/dia (bula)
 
-- Grave: dose extra de 2–4 mg à noite (bula-sirdalud).
-- Começar com 2 mg 3×/dia; com ou sem comida (bula-sirdalud).
+- 2 mg = 1 comprimido; 4 mg = 2 comprimidos (conta).
+- Grave: dose extra de 2–4 mg à noite (bula).
+- Começar com 2 mg 3×/dia; com ou sem comida (bula).
 - Conduta: [lombalgia](#tema-lombalgia).
 
 ### Espasticidade — adulto
 
 > [!dose] Início até 6 mg/dia; usual 12–24 mg/dia; máx. 36 mg (bula)
 
-- Em 3–4 tomadas; subir 2–4 mg a cada 3–7 dias (bula-sirdalud).
+- 6 mg/dia = 1 comprimido 3×/dia; 36 mg = 18 comprimidos (conta).
+- Em 3–4 tomadas; subir 2–4 mg a cada 3–7 dias (bula).
 
 ### Suspensão
 
-- Reduzir aos poucos: parar de repente causa hipertensão e taquicardia de rebote, com risco de AVC (bula-sirdalud).
+- Reduzir aos poucos: parar de repente causa hipertensão e taquicardia de rebote, com risco de AVC (bula).
 
 ### Pediatria
 
-- Não recomendada abaixo de 18 anos (bula-sirdalud).
+- Não recomendada abaixo de 18 anos (bula).
 
 ### Apresentações
 
-- Comprimido sulcado de 2 mg (bula-sirdalud).
+- Comprimido sulcado de 2 mg (bula, CMED).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -83,4 +86,4 @@ atualizado: 2026-12-31
 
 - Sirdalud (Novartis) (bula-sirdalud).
 
-**Fontes:** bula-sirdalud
+**Fontes:** bula-sirdalud, cmed-pmc-2026, rename-2024
