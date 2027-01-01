@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Anafilaxia (IM, primeira droga); parada cardiorrespiratória; choque séptico com hipotensão; bradicardia instável que não respondeu à atropina.
 alertas: **Arritmia e isquemia miocárdica**, sobretudo no coronariopata ou na cardiomiopatia (bula EUA). **Extravasamento causa necrose:** infiltrar fentolamina 5–10 mg em 10–15 mL de SF 0,9%, em até 12 h (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -20,14 +20,13 @@ atualizado: 2026-12-30
 > [!dose] 0,5 mg IM na coxa · repetir após 5 min se não melhorar (RCUK)
 - **Adulto e > 12 anos:** 0,5 mL da ampola de 1 mg/mL, sem diluir; 0,3 mg se criança pequena ou pré-púbere (RCUK).
 - Sem resposta após 2 doses IM: anafilaxia refratária, adrenalina EV em infusão (RCUK).
-- **Infusão:** 1 mg (1 mL de 1 mg/mL) em 100 mL de SF 0,9% (10 mcg/mL), em bomba e via própria; começar com {peso:0.5-1:mL/h:0} (0,5–1 mL/kg/h, adulto e criança) e titular; pode ser em veia periférica, com ECG, oximetria e PA a cada 5 min (RCUK); sem máx. definido; titular pela resposta.
 - **Bolus EV não é recomendado fora da PCR**; só quem tem prática com vasopressor, enquanto prepara a infusão (RCUK).
 - Bulas: 0,3–0,5 mg; uma das brasileiras espaça 15–20 min (bula BR; bula EUA).
 - Ao repetir, vigiar a gravidade da reação e o efeito cardíaco (bula EUA).
 - Coxa (vasto lateral), com agulha de pelo menos 1/2 polegada para chegar ao músculo; pode ser através da roupa (bula EUA).
 - **Não aplicar no deltoide, na nádega, nos dedos, nas mãos nem nos pés**; não repetir no mesmo ponto (necrose) (bula EUA).
 - Também pode ser SC (bula BR).
-- A bula brasileira admite 0,5 mg EV diluída a 1:10.000, a 1 mL/min ou menos (bula BR).
+- A bula brasileira admite 0,5 mg EV (criança 0,01 mg/kg) diluída a 1:10.000, a 1 mL/min ou menos (bula BR).
 - Conduta: [Anafilaxia e alergias](#tema-anafilaxia-alergia).
 
 ### Parada cardiorrespiratória
@@ -45,7 +44,6 @@ atualizado: 2026-12-30
 
 - Ajustar a cada 10–15 min, em passos de 0,05–0,2 mcg/kg/min (bula EUA).
 - Desmame: reduzir aos poucos, por exemplo a cada 10 min, vendo se o paciente tolera (bula EUA).
-- Infundir em veia calibrosa; evitar veias da perna no idoso e na doença vascular oclusiva; não usar técnica de cateter amarrado (bula EUA).
 - Conduta: [Choque](#tema-choque).
 
 ### Bradicardia instável
@@ -55,6 +53,38 @@ atualizado: 2026-12-30
 - Droga de 2ª linha; refratária às drogas, marca-passo (RCUK).
 - Conduta: [Arritmias e ECG](#tema-arritmias-ecg).
 
+### Preparo EV: parada cardiorrespiratória
+
+- Diluir: 1 mL (1 mg) + 9 mL de SF 0,9% = 10 mL a 0,1 mg/mL (1:10.000) (bula BR; o volume de diluente é conta).
+- Correr: em bolus, 1 mg a cada 3–5 min (bula BR: Efrinalin).
+- Cuidado: não misturar com solução alcalina nem oxidante (bula BR).
+
+### Preparo EV: infusão na anafilaxia refratária
+
+> [!dose] Começar com {peso:0.5-1:mL/h:0} da solução de 10 mcg/mL e titular (RCUK) — sem máx. definido
+
+- Diluir: 1 mg (1 mL de 1 mg/mL) em 100 mL de SF 0,9% = 10 mcg/mL (RCUK).
+- Correr: 0,5–1 mL/kg/h, adulto e criança, em bomba (RCUK).
+- Cuidado: via própria; pode ser veia periférica; ECG, oximetria e PA a cada 5 min (RCUK).
+
+### Preparo EV: infusão no choque
+
+- Diluir: em SG 5% ou SF 0,9% (bula BR); concentrações do serviço (4 e 16 mcg/mL) e mL/h em [Aminas vasoativas](#tema-aminas-vasoativas). **Conferir qual solução está correndo:** a da anafilaxia é de 10 mcg/mL.
+- Correr: em bomba; a bula brasileira prefere bomba de seringa (bula BR).
+- Cuidado: estável 24 h em temperatura ambiente, protegida da luz (bula BR: Hyfren). Veia calibrosa; evitar veias da perna no idoso e na doença vascular oclusiva; não usar cateter amarrado (bula EUA). Não usar se colorida, turva ou com partículas (bula EUA).
+- **Divergência:** a bula americana não recomenda SF 0,9% puro como diluente (bula EUA); outra bula brasileira (Efrinalin) dá 14 h em geladeira para a diluição em SG 5% (bula BR).
+
+### Nebulização: estridor (anafilaxia e crupe)
+
+> [!dose] Anafilaxia: 5 mL (RCUK) · crupe: {peso:0.5:mL:1:5} (SBP), da ampola de 1 mg/mL
+
+- Colocar: anafilaxia com estridor por edema de laringe, 5 mL (5 ampolas) de 1 mg/mL, só **depois** da adrenalina IM ou EV, nunca no lugar dela (RCUK).
+- Colocar: crupe moderado ou grave, 0,5 mL/kg, máximo 5 mL (SBP).
+- Completar: não diluir (SBP).
+- Gás: O₂ se houver hipoxemia (SBP); as fontes abertas não dão o fluxo.
+- Duração: as fontes não dizem. O efeito no crupe dura cerca de 2 h: observar a volta do estridor (SBP).
+- A bula brasileira não traz a via inalatória na posologia (bula BR).
+
 ### Pediatria
 
 > [!dose] Anafilaxia IM: 6–12 anos 0,3 mg · 6 meses a 6 anos 0,15 mg · < 6 meses 0,1–0,15 mg (RCUK)
@@ -63,14 +93,12 @@ atualizado: 2026-12-30
 - Segurar firme a perna antes e durante a injeção, para não lesar (bula EUA).
 - No choque séptico pediátrico, segurança e eficácia não estabelecidas (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Ampola de 1 mL = 1 mg (1 mg/mL)** (bula BR). No SUS: 1 mg/mL (RENAME).
 - Vias: IM, SC ou EV; **diluir antes de EV** (bula BR).
-- **Infusão:** diluir em SG 5% ou SF 0,9%, estável por 24 h em temperatura ambiente, protegida da luz; preferir bomba de seringa (bula BR). A bula americana não recomenda SF 0,9% puro (bula EUA).
-- Diluição usada nas condutas: [Aminas vasoativas](#tema-aminas-vasoativas).
 - Sangue ou plasma, se indicados, em outra via (bula EUA).
-- Sensível à luz: proteger da luz e do congelamento; não usar se estiver colorida, turva ou com partículas (bula EUA).
+- Sensível à luz: proteger da luz e do congelamento (bula EUA).
 
 ## Ajustes
 
@@ -149,4 +177,4 @@ atualizado: 2026-12-30
 
 - Genéricos (epinefrina 1 mg/mL).
 
-**Fontes:** fda-adrenalina, aha-acls, rcuk-als-2025, ismp-alta-vigilancia, rename-2024, hypofarma-epinefrina, blau-efrinalin, rcuk-anafilaxia-2021
+**Fontes:** fda-adrenalina, aha-acls, rcuk-als-2025, ismp-alta-vigilancia, rename-2024, hypofarma-epinefrina, blau-efrinalin, rcuk-anafilaxia-2021, sbp-crupe-2017

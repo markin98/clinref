@@ -6,7 +6,7 @@ marcas:
 uso: Infecções estafilocócicas sensíveis (não MRSA), inclusive endocardite e osteomielite.
 alertas: **Anafilaxia**, às vezes fatal: contraindicada após anafilaxia a qualquer penicilina (bula BR).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -30,13 +30,22 @@ atualizado: 2026-12-30
 - **Prematuro e recém-nascido:** 25 mg/kg/dia (bula BR).
 - A eliminação renal é imatura: acompanhar nível e toxicidade (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: injeção lenta
+
+- Diluir: 500 mg em 5 mL de ABD ou SF (bula BR).
+- Correr: cerca de **10 min**; **rápido demais pode dar convulsão** (bula BR).
+
+### Preparo EV: infusão
+
+- Diluir: reconstituir como acima e passar para SF, SG 5% ou Ringer lactato (bula BR).
+- Concentração: **0,5–2 mg/mL** (1 g pede 500 mL ou mais, conta) (bula BR).
+- O tempo de infusão, a bula não diz: só que a dose entre antes de perder a estabilidade.
+- Cuidado: não misturar com aminoglicosídeo (bula BR). Vigiar flebite, sobretudo no idoso (bula BR).
+
+### Apresentações
 
 - Frasco de 500 mg (bula BR); há também de 1 e 2 g (bula EUA).
-- **EV direta:** 500 mg em 5 mL de água ou SF, correr em cerca de 10 min; **rápido demais pode dar convulsão** (bula BR).
-- **Infusão:** diluir a 0,5–2 mg/mL em SF, SG 5% ou Ringer lactato (bula BR).
-- **IM:** 500 mg em 2,7 mL de água, profunda no glúteo (bula BR).
-- Não misturar com aminoglicosídeo (bula BR).
+- **IM:** 500 mg em 2,7 mL de ABD, profunda no glúteo (bula BR).
 
 ## Ajustes
 

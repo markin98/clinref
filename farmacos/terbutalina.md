@@ -6,7 +6,7 @@ marcas: Terbutil; genérico (sulfato de terbutalina)
 uso: Broncoespasmo grave quando a via inalatória não é confiável; tocólise curta.
 alertas: **Não usar em tocólise prolongada** (mais de 48–72 h): arritmia, edema pulmonar, isquemia e morte materna. Hipocalemia.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,12 +18,16 @@ atualizado: 2026-12-31
 - A bula brasileira: 0,25–0,5 mg SC, até 4×/dia, sem passar de 0,5 mg em 4 h (bula).
 - Só no extremo. Conduta: [Crise de asma e DPOC](#tema-asma-dpoc-crise). A primeira linha é inalatória ([salbutamol](#farmaco-salbutamol)).
 
-### Infusão EV
+### Preparo EV: infusão contínua
 
-> [!dose] 5 mcg/mL a 20–30 gotas/min (bula)
+> [!dose] Solução de 5 mcg/mL (bula; MS 2022)
 
-- Preparo: 5 mg (10 ampolas) em 1.000 mL de SG 5% (bula). A 20 gotas/mL, dá cerca de 5 a 7,5 mcg/min (conta, não está na bula).
+- Diluir: 5 mg (10 ampolas) em 1.000 mL de SG 5% (bula), ou 2,5 mg (5 ampolas) em 500 mL (MS 2022) = 5 mcg/mL.
+- Correr na tocólise: velocidade da conduta de [trabalho de parto prematuro](#tema-trabalho-parto-prematuro) (MS 2022).
+- Correr no broncoespasmo: 20–30 gotas/min; a 20 gotas/mL, 60–90 mL/h ≈ 5–7,5 mcg/min (conta; bula).
 - A bula não fixa teto da infusão: os limites são FC, PA e contrações.
+- Cuidado: usar em até 12 h; não diluir em solução alcalina; **evitar SF** (mais risco de edema pulmonar) (bula).
+- Nos EUA, o injetável é só SC, **não** para infusão EV (bula EUA).
 
 ### Trabalho de parto prematuro
 
@@ -35,10 +39,9 @@ atualizado: 2026-12-31
 
 - A critério médico (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 1 mL com 0,5 mg/mL, SC ou infusão (bula).
-- Não diluir em solução alcalina; evitar SF (edema pulmonar); usar em até 12 h (bula).
 
 ## Ajustes
 
@@ -91,4 +94,4 @@ atualizado: 2026-12-31
 
 - Terbutil; genéricos (bula).
 
-**Fontes:** bula-terbutalina-fresenius, bula-terbutil, fda-terbutalina
+**Fontes:** bula-terbutalina-fresenius, bula-terbutil, fda-terbutalina, ms-gestacao-alto-risco

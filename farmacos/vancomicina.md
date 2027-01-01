@@ -7,7 +7,7 @@ marcas:
 uso: Infecções graves por gram-positivos resistentes (MRSA), alergia a betalactâmico; oral na colite por *C. difficile*.
 alertas: **Infundir em pelo menos 60 min**: rápido causa hipotensão, choque e raramente parada (bula EUA). **Nefrotóxica**: dosar nível (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -54,14 +54,16 @@ atualizado: 2026-12-30
 - Criança: {peso:40:mg:0:2000}/dia em 3–4 doses (bula EUA).
 - **A oral não trata infecção sistêmica, e a EV sozinha não trata a colite** (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: infusão intermitente
+
+- Diluir: 500 mg em 10 mL de ABD e passar para 100 mL; 1 g em 20 mL e passar para 200 mL de SF, SG 5% ou Ringer lactato (bula BR).
+- Concentração: **até 5 mg/mL** (10 mg/mL se restrição hídrica) (bula BR).
+- Correr: **nunca menos de 60 min** e até 10 mg/min; 500 mg em 1 h, 1 g em 2 h (bula BR).
+- Cuidado: **não fazer IM (necrose) nem EV direta**; não misturar com betalactâmico, heparina, omeprazol e outros: lavar a linha (bula BR). Diluída, 24 h em temperatura ambiente (bula BR). Rodar o local; flebite é menor até 5 mg/mL (bula BR).
+
+### Apresentações
 
 - Frascos de 500 mg e 1 g (bula BR); há de 5 e 10 g para a farmácia (bula EUA).
-- Reconstituir com 10 mL (500 mg) ou 20 mL (1 g) de água; diluir em 100 ou 200 mL de SF, SG 5% ou Ringer lactato (bula BR).
-- **Até 5 mg/mL** (10 mg/mL se restrição hídrica) e até 10 mg/min (bula BR).
-- **Nunca menos de 60 min**; a brasileira indica 2 h para 1 g (bula BR).
-- Não misturar com betalactâmico, heparina, omeprazol e outros: lavar a linha (bula BR).
-- Não fazer IM (necrose) nem EV direta (bula BR).
 
 ## Ajustes
 

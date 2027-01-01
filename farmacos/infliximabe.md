@@ -6,7 +6,7 @@ marcas: Remicade, Remsima
 uso: Artrite reumatoide, psoriásica e espondilite.
 alertas: **Infecção grave, inclusive tuberculose** (bula FDA).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -32,6 +32,12 @@ atualizado: 2026-12-31
 - Crohn: manutenção SC de 120 mg a cada 2 semanas a partir da semana 6 é opção (≥ 18 anos) (PCDT).
 - Pediatria: a partir de 6 anos (PCDT).
 - Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
+### Preparo EV: infusão em 2 h
+
+- Diluir: reconstituir cada frasco de 100 mg com 10 mL de ABD (10 mg/mL), girar sem agitar e deixar 5 min; completar o volume total da dose para 250 mL com SF 0,9%, só SF (bula BR).
+- Correr: no mínimo 2 h (bula BR): até 125 mL/h (calculado). Na artrite reumatoide selecionada, depois de 3 infusões de 2 h toleradas, mínimo 1 h (bula BR).
+- Cuidado: equipo com filtro interno (até 1,2 µm, baixa ligação a proteína); começar em até 3 h (ou 24 h a 2–8 °C se preparo asséptico); sem outro fármaco no mesmo equipo; observar por 1 h depois (bula BR).
 
 ### Apresentações
 
@@ -70,4 +76,4 @@ atualizado: 2026-12-31
 
 - Remicade, Remsima, entre outros (CMED).
 
-**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-espondilite-2018, fda-infliximabe, cmed-pmc-2026, pcdt-retocolite-2024, pcdt-crohn-2026
+**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-espondilite-2018, fda-infliximabe, cmed-pmc-2026, pcdt-retocolite-2024, pcdt-crohn-2026, bula-remicade

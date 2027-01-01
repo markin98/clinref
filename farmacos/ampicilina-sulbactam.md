@@ -6,7 +6,7 @@ marcas:
 uso: Infecções respiratórias, urinárias, de pele, intra-abdominais e ginecológicas por produtores de betalactamase.
 alertas: **Anafilaxia** e reações cutâneas graves: confirmar alergia a betalactâmicos (bula BR). Contraindicada se já houve icterícia colestática com o fármaco (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -36,13 +36,22 @@ atualizado: 2026-12-30
 - **Recém-nascido na 1ª semana:** {peso:75:mg:0:12000}/dia, a cada 12 h (bula BR).
 - **Divergência:** a americana usa 300 mg/kg/dia de 6/6 h em ≥ 1 ano, para pele, por até 14 dias EV (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: injeção direta
+
+- Diluir: 1,5 g em 3,2 mL ou 3 g em 6,4 mL de ABD (bula BR).
+- Correr: **pelo menos 3 min** (bula BR); a americana pede 10–15 min (bula EUA).
+
+### Preparo EV: infusão
+
+- Diluir: reconstituir como acima e diluir em SF 0,9%, Ringer lactato ou SG 5% (bula BR).
+- Concentração (soma dos dois): até 45 mg/mL em SF ou Ringer lactato; até 30 mg/mL em SG 5% (bula BR).
+- Correr: **15–30 min** (bula BR).
+- Cuidado: reconstituída, usar em até 1 h; diluída em SF, 8 h em temperatura ambiente; em glicose dura menos, cerca de 2 h a 30 mg/mL (bula BR). Não misturar com aminoglicosídeo: inativa o aminoglicosídeo (bula BR).
+
+### Apresentações
 
 - Frascos de 1,5 g e 3 g (bula BR).
-- **EV direta:** reconstituir com 3,2 mL (1,5 g) ou 6,4 mL (3 g) de água e injetar em **pelo menos 3 min** (bula BR); a americana pede 10–15 min (bula EUA).
-- **Infusão:** diluir e correr em 15–30 min; dura menos em glicose (bula BR).
-- **IM:** mesmos volumes, com água ou lidocaína 0,5%; usar em até 1 h (bula BR).
-- Não misturar com aminoglicosídeo: inativa o aminoglicosídeo (bula BR).
+- **IM:** 3,2 ou 6,4 mL de ABD ou lidocaína 0,5%; usar em até 1 h (bula BR).
 - Sódio: 115 mg (5 mmol) por 1,5 g (bula BR).
 
 ## Ajustes

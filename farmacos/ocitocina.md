@@ -7,7 +7,7 @@ alta_vigilancia: sim
 uso: Indução e condução do parto, abortamento incompleto ou retido, prevenção e tratamento da hemorragia pós-parto.
 alertas: **Na indução, só EV em bomba, nunca em bolus** (bula). Excesso causa sofrimento fetal e rotura uterina; **dose alta com muito líquido causa intoxicação hídrica** (CIMA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -24,10 +24,9 @@ atualizado: 2026-12-30
 
 > [!dose] 10 UI EV em 5–10 min · depois 10–20 UI em 4 h (OMS 2025)
 
-- Diluir em pouco volume de cristaloide; sem veia, 10 UI IM. Nunca em bólus rápido (oms-hpp-consolidada-2025).
+- Sem veia, 10 UI IM (oms-hpp-consolidada-2025).
 - Bula brasileira: 5 UI EV em 5 min ou 5–10 UI IM, mais infusão nos casos graves.
 
-- Casos graves: 5–20 UI em 500 mL de solução eletrolítica, no ritmo que controle a atonia (bula BR).
 - Associar [ácido tranexâmico](#farmaco-acido-tranexamico) assim que diagnosticar, até 3 h do parto (FIGO).
 - Sem resposta: outro uterotônico, como [misoprostol](#farmaco-misoprostol) sublingual (FIGO).
 
@@ -35,7 +34,6 @@ atualizado: 2026-12-30
 
 > [!dose] 1–4 mUI/min · +1–2 a cada ≥ 20 min · máx. 20 (bula BR)
 
-- Diluir 5 UI em 500 mL de SF 0,9% (ou SG 5%) = 10 mUI/mL: 6 mL/h = 1 mUI/min (bula BR).
 - No termo costuma bastar menos de 10 mUI/min; reduzir quando o trabalho de parto engrenar (bula BR).
 - **Hiperatividade uterina ou sofrimento fetal: parar a infusão** (bula BR). Monitorar contrações e FCF (bula BR).
 - Sem contrações regulares após 5 UI no total: suspender e repetir no dia seguinte (bula BR).
@@ -48,10 +46,27 @@ atualizado: 2026-12-30
 
 - Se preciso, depois 20–40 mUI/min em infusão (bula BR).
 
+### Preparo EV: indução e condução
+
+- Diluir: 5 UI (1 mL) em 500 mL de SF 0,9% (ou SG 5%) = 10 mUI/mL (bula BR). Para dose alta, mais concentrada, como 10 UI em 500 mL (bula BR).
+- Correr: de preferência em bomba; 1–4 mUI/min = 6–24 mL/h; máximo 20 mUI/min = 120 mL/h (calculado, na solução de 10 mUI/mL).
+- Cuidado: **nunca em bolus**; monitorar contrações e FCF; não misturar com outro medicamento; usar o diluído em até 24 h (bula BR).
+
+### Preparo EV: 5 UI (cesárea, prevenção e abortamento)
+
+- Diluir: 5 UI em solução eletrolítica; a bula não diz o volume (bula BR).
+- Correr: 5 min, de preferência em bomba (bula BR).
+
+### Preparo EV: tratamento da hemorragia pós-parto
+
+- Diluir: 10 UI em pouco volume de cristaloide (OMS 2025).
+- Correr: 5–10 min; depois 10–20 UI diluídas, em 4 h (OMS 2025). **Nunca em bolus rápido** (OMS 2025).
+- Casos graves, pela bula brasileira: 5–20 UI em 500 mL de solução eletrolítica, no ritmo que controle a atonia (bula BR).
+
 ### Apresentações e preparo
 
 - Ampola de **5 UI/mL** (bula BR). Há ampola de 10 UI/mL fora do Brasil (CIMA): conferir o rótulo.
-- Guardar entre 2 e 8 °C, ao abrigo da luz; usar o diluído em até 24 h (bula BR).
+- Guardar entre 2 e 8 °C, ao abrigo da luz (bula BR).
 
 ## Ajustes
 

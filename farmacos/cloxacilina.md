@@ -33,10 +33,14 @@ atualizado: 2027-01-01
 - Oral: 50–100 mg/kg/dia divididos; menor de 2 anos 125 mg e de 2 a 10 anos 250 mg a cada 6 h (bula ES).
 - Cautela no recém-nascido, sobretudo ictérico (bula ES).
 
-### Apresentações e preparo
+### Preparo EV: injeção lenta ou infusão
+
+- Diluir: 500 mg em 10 mL ou 1 g em 20 mL de ABD; para infusão, passar logo para 100 mL de SF ou SG 5% (bula ES).
+- Correr: direta em **3–4 min**; infusão em 60 min (bula ES).
+
+### Apresentações
 
 - Fora do Brasil: frasco de 500 mg e 1 g, cápsula de 500 mg e suspensão de 125 mg/5 mL (bula ES). Sem produto no Brasil (CMED).
-- EV direta lenta em 3–4 min ou infusão em 60 min (bula ES).
 - Oral: 1 h antes ou 2 h depois da comida (bula ES).
 
 ## Ajustes

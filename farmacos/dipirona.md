@@ -7,7 +7,7 @@ marcas: Novalgina
 uso: Dor e febre; enxaqueca, cólica nefrética e dor da doença falciforme como adjuvante.
 alertas: **Agranulocitose** a qualquer dose e momento: febre, dor de garganta ou ferida em mucosa pedem suspensão e hemograma na hora (EMA 2024). **Hipotensão e choque com EV rápida:** máx. 1 mL (500 mg)/min (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,7 +17,7 @@ atualizado: 2026-12-30
 > [!dose] 1 g EV lento ou IM, até 4×/dia · máx. 5 g/dia (bula BR)
 
 - Faixa de dose única: 2 a 5 mL (1–2,5 g); **acima de 1 g, pesar o risco de hipotensão** (bula BR). A europeia usa 0,5–1 g a cada 6–8 h nos > 53 kg (EMA 2018).
-- **EV muito lenta: até 1 mL (500 mg)/min**, com o paciente deitado. Efeito em 30–60 min, dura ~4 h (bula BR).
+- Efeito em 30–60 min, dura ~4 h (bula BR).
 - Parenteral só na dor intensa sem via enteral adequada; na febre, quando outras medidas e antitérmicos de 1ª escolha falham (CIMA).
 - Enxaqueca: ver [Cefaleia](#tema-cefaleia).
 
@@ -34,6 +34,13 @@ atualizado: 2026-12-30
 - **VO:** 4 g/dia (EMA 2018).
 - Uso de curto prazo (CIMA).
 
+### Preparo EV: injeção muito lenta
+
+- Diluir: pode ir sem diluir ou diluída em SG 5%, SF 0,9% ou Ringer lactato; a bula não diz o volume (bula BR).
+- Concentração da ampola: 500 mg/mL.
+- Correr: **no máximo 1 mL (500 mg)/min** (bula BR): 1 g em 2 min ou mais; 2,5 g em 5 min ou mais (calculado).
+- Cuidado: paciente deitado e sob supervisão, com PA vigiada; usar logo após diluir; não misturar com outro injetável (bula BR).
+
 ### Pediatria
 
 > [!dose] {peso:8-16:mg:0:1000} por dose, até 4×/dia (EMA 2018)
@@ -46,8 +53,6 @@ atualizado: 2026-12-30
 ### Apresentações e preparo
 
 - Ampola de 2 ou 5 mL a 500 mg/mL (bula BR) · comprimido de 500 mg · gotas 500 mg/mL, 1 mL = 20 gotas (RENAME).
-- Pode diluir em SG 5%, SF 0,9% ou Ringer lactato; usar logo após diluir (bula BR).
-- Não misturar com outro injetável (bula BR).
 - IM profunda. **Nunca intra-arterial** (necrose) (CIMA).
 
 ## Ajustes

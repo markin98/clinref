@@ -15,7 +15,7 @@ atualizado: 2027-01-01
 
 ### Estado de mal epiléptico (adulto)
 
-> [!dose] 20 mg/kg EV, no máximo 50 mg/min (revisão brasileira 2022)
+> [!dose] 20 mg/kg EV (revisão brasileira 2022)
 - Por peso: {peso:20:mg:0:1500}. A bula brasileira dá 10–15 mg/kg (bula BR).
 - AES 2016 usa 20 mg EF/kg na forma de **fosfenitoína** (máx. 1.500 mg EF) (AES).
 - Benzodiazepínico EV junto: a fenitoína é lenta para parar a crise sozinha (bula EUA).
@@ -32,9 +32,17 @@ atualizado: 2027-01-01
 
 ### Ataque fora da emergência
 
-> [!dose] 10–15 mg/kg EV lento, no máximo 50 mg/min (bula EUA)
+> [!dose] 10–15 mg/kg EV lento (bula EUA)
 
 - Correr mais devagar que na emergência; ECG, PA e respiração contínuos (bula EUA).
+
+### Preparo EV: ataque e manutenção
+
+- Diluir: pode ir direto (50 mg/mL). A bula não recomenda pôr em soro; se diluir, **só em SF 0,9%** — em glicosado precipita (bula BR).
+- Concentração diluída: **≥ 5 mg/mL**, ou seja, no máximo 200 mL de volume final para cada 1.000 mg (bula EUA; conta calculada).
+- Correr: **no máximo 50 mg/min** (1.000 mg em pelo menos 20 min) (bula BR; bula EUA). Criança: 1–3 mg/kg/min ou 50 mg/min, o que for mais lento (bula EUA). Idoso e cardiopata, mais devagar: [Crise convulsiva](#tema-crise-convulsiva).
+- **A bula brasileira imprime "1 a 3 mg/kg/dia"** como velocidade na criança, aparente erro.
+- Cuidado: **filtro de 0,22 µm** na infusão diluída e **flush de SF antes e depois** (bula BR); veia calibrosa, cateter grosso; ECG e PA. Começar logo e terminar em 1–4 h (bula EUA); a brasileira dá estabilidade de 6 h em SF. Não refrigerar a solução diluída (bula EUA).
 
 ### Titulação e alvo
 
@@ -47,16 +55,11 @@ atualizado: 2027-01-01
 > [!dose] Ataque {peso:20:mg:0:1500} EV (20 mg/kg) (AES 2016)
 - A AES dá a dose em equivalentes de fenitoína, na forma de fosfenitoína (AES 2016).
 - A bula brasileira dá 10–15 mg/kg (bula BR).
-- **No máximo 1–3 mg/kg/min ou 50 mg/min, o que for mais lento** (bula EUA). A bula brasileira imprime "1 a 3 mg/kg/dia" como velocidade, aparente erro.
 - IM não é recomendada em criança (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Ampola de 5 mL = 250 mg (50 mg/mL)**, EV ou IM (bula BR). No SUS: injetável 50 mg/mL, comprimido 100 mg e suspensão 20 mg/mL (RENAME).
-- **A bula não recomenda pôr em soro; se diluir, só em SF 0,9%** — em glicosado precipita (bula BR).
-- Concentração final **≥ 5 mg/mL**; começar logo após preparar e **terminar em 1–4 h**; não refrigerar a solução diluída (bula EUA).
-- Infusão curta, com **filtro de 0,22 µm** (bula BR).
-- **Flush de SF antes e depois** (bula BR); veia calibrosa, cateter grosso (bula EUA).
 
 ## Ajustes
 

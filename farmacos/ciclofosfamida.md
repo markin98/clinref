@@ -6,7 +6,7 @@ marcas: Genuxal
 uso: Nefrite lúpica, lúpus grave, vasculite ANCA; oncologia.
 alertas: **Cistite hemorrágica e mielotoxicidade** (bula FDA). Esterilidade e teratogênese (bula FDA).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -29,6 +29,13 @@ atualizado: 2026-12-31
 > [!dose] 600 mg/m² EV ao mês, 3–6 meses (PCDT)
 
 - Início e ajuste pelo especialista.
+
+### Preparo EV: pulso em infusão
+
+- Diluir: reconstituir 200 mg com 10 mL ou 1.000 mg com 50 mL = 20 mg/mL, agitando (bula BR). Para infusão, ABD; para bolus, só SF 0,9% (com água fica hipotônica) (bula BR).
+- Completar até 500 mL com SF, Ringer ou glicose (bula BR, paciente).
+- Correr: 30 min a 2 h, bem devagar (bula BR).
+- Cuidado: hidratar e esvaziar a bexiga (bula BR); solução reconstituída em até 24 h a 2–8 °C (bula BR, paciente). Preparo de citotóxico: **não por gestante** (bula BR).
 
 ### Apresentações
 
@@ -67,4 +74,4 @@ atualizado: 2026-12-31
 
 - Genuxal, entre outros (CMED).
 
-**Fontes:** pcdt-lupus-2022, sbr-nefrite-lupica-2024, pcdt-anca-2025, pcdt-ar-2026, fda-ciclofosfamida, cmed-pmc-2026
+**Fontes:** pcdt-lupus-2022, sbr-nefrite-lupica-2024, pcdt-anca-2025, pcdt-ar-2026, fda-ciclofosfamida, cmed-pmc-2026, bula-genuxal, bula-genuxal-paciente

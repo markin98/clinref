@@ -6,7 +6,7 @@ marcas:
 uso: Acidente por cascavel (Crotalus).
 alertas: **Risco de anafilaxia: aplicar sob vigilância médica, com adrenalina à mão** (PCDT). **Não fracionar a dose** (PCDT).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,12 +17,17 @@ atualizado: 2026-12-31
 - Mesma dose em adulto e criança (PCDT).
 - Na falta, soro antibotrópico (pentavalente) e anticrotálico, nas mesmas quantidades (PCDT).
 
-### Apresentações e preparo
+### Preparo EV: soro antiveneno
+
+- Diluir: em SF 0,9% ou SG 5% (PCDT); as fontes não dizem o volume.
+- Correr: **8 a 12 mL/min** (PCDT).
+- Cuidado: atenção à sobrecarga de volume; usar logo após abrir (PCDT). Vigiar reação durante a infusão.
+
+### Apresentações
 
 - Imunoglobulina contra *Crotalus durissus*: 1,5 mg/mL (PCDT).
 - Combinado com antibotrópico: frasco-ampola de 10 mL (bula).
-- **EV**, diluído em SF 0,9% ou SG 5%, **8 a 12 mL/min** (PCDT).
-- Guardar de 2 a 8 °C, não congelar; usar logo após abrir (PCDT).
+- Guardar de 2 a 8 °C, não congelar (PCDT).
 
 ## Ajustes
 

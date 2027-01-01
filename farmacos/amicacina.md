@@ -6,7 +6,7 @@ marcas:
 uso: Infecções graves por Gram-negativos, inclusive Pseudomonas, em curso curto.
 alertas: **Surdez (pode ser irreversível) e lesão renal**; o risco sobe com nível alto, curso longo e outro nefro ou ototóxico (bula EUA). **Bloqueio neuromuscular e parada respiratória**, sobretudo com anestésico, bloqueador neuromuscular ou transfusão maciça (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -39,11 +39,15 @@ atualizado: 2026-12-30
 
 - Prematuro: 7,5 mg/kg a cada 12 h (bula BR).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: a dose em 100–200 mL de SF, SG 5% ou Ringer lactato (bula BR). Na criança, volume suficiente para o tempo de infusão (bula BR).
+- Correr: **30–60 min**; lactente, **1–2 h** (bula BR).
+- Cuidado: não misturar com outro fármaco na mesma solução; estável 24 h em temperatura ambiente ou na geladeira (bula BR).
+
+### Apresentações
 
 - Ampolas de 2 mL com 100 mg (50 mg/mL) ou 500 mg (250 mg/mL) (bula BR).
-- **EV:** adulto, diluir em 100–200 mL de SF, SG 5% ou Ringer lactato e infundir em **30–60 min**; lactente, em 1–2 h (bula BR).
-- Não misturar com outros fármacos na mesma solução (bula BR).
 
 ## Ajustes
 

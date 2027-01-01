@@ -6,7 +6,7 @@ marcas: Tylenol; genéricos
 uso: Dor e febre, sozinho ou somado a outro analgésico.
 alertas: **Hepatotoxicidade:** somar todas as apresentações com paracetamol; no hepatopata, etilista ou desnutrido, o teto cai (ver Máximo diário). **Na EV pediátrica, conferir mg × mL:** erro já causou superdose e morte.
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -20,7 +20,7 @@ atualizado: 2026-12-30
 
 ### Dor ou febre — adulto, EV
 
-> [!dose] > 50 kg: 1 g em 15 min a cada 6 h; máx. 4 g/dia (bula BR)
+> [!dose] > 50 kg: 1 g a cada 6 h; máx. 4 g/dia (bula BR)
 
 - Intervalo mínimo de 4 h; no máximo 4 doses em 24 h (bula ES, EV).
 - Com risco de hepatotoxicidade: máximo 3 g/dia (bula BR).
@@ -34,6 +34,12 @@ atualizado: 2026-12-30
 - Etilista crônico, VO: **2 g/dia** (bula ES, VO).
 - EV com insuficiência hepatocelular, etilismo, desnutrição crônica ou desidratação: **3 g/dia** (bula ES, EV).
 
+### Preparo EV: infusão em 15 min
+
+- Diluir: a solução de 10 mg/mL já vem pronta (bula BR). Até 10 kg: 1 parte em 9 de SF 0,9% ou glicose 5% = 1 mg/mL (bula ES; concentração calculada).
+- Correr: 15 min (bula BR); 1 g (100 mL) em 15 min = 400 mL/h (calculado).
+- Cuidado: não adicionar outro medicamento e descartar a sobra; vigiar o fim da infusão, sobretudo em acesso central, pelo risco de embolia; prescrever em mg **e** em mL (bula BR; bula ES).
+
 ### Pediatria
 
 > [!dose] VO: {peso:15:mg:0:480} a cada 6 h; máx. ~60 mg/kg/dia (bula ES)
@@ -44,15 +50,14 @@ atualizado: 2026-12-30
 - A bula pediátrica VO cobre de 3 a 32 kg (480 mg por dose aos 32 kg) (bula ES, pediátrica).
 - EV até 10 kg: 7,5 mg/kg por dose; máximo 30 mg/kg/dia (bula ES, EV).
 - EV > 10 a 33 kg: 15 mg/kg por dose; máximo 60 mg/kg/dia, sem passar de 2 g (bula ES, EV).
-- EV: intervalo mínimo de 4 h (6 h se ClCr ≤ 30); prescrever em mg **e** em mL (bula ES, EV).
+- EV: intervalo mínimo de 4 h (6 h se ClCr ≤ 30) (bula ES, EV).
 
 ### Apresentações e preparo
 
 - Comprimidos de 500 mg, 650 mg e 1 g (bula ES).
 - Solução oral pediátrica de 100 mg/mL: 15 mg/kg = 0,15 mL/kg (bula ES, pediátrica).
-- Solução EV de 10 mg/mL (frasco de 100 mL = 1 g): infundir em 15 min (bula ES, EV).
-- Até 10 kg: diluir 1 parte em 9 de SF 0,9% ou glicose 5% (bula ES, EV).
-- No Brasil há bolsa de 100 mL a 10 mg/mL, para adultos e maiores de 12 anos; não adicionar outros medicamentos (bula BR, Kabipamol).
+- Solução EV de 10 mg/mL (frasco de 100 mL = 1 g) (bula ES, EV).
+- No Brasil há bolsa de 100 mL a 10 mg/mL, para adultos e maiores de 12 anos (bula BR, Kabipamol).
 
 ## Ajustes
 

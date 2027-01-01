@@ -9,7 +9,7 @@ alta_vigilancia: sim
 uso: Redução imediata da PA na crise hipertensiva, com PA monitorizada continuamente; IC congestiva aguda; hipotensão controlada na cirurgia.
 alertas: **Queda da PA pode ser ilimitada:** só em bomba, com PA contínua (de preferência invasiva) (bula EUA). **Cianeto:** acima de 2 mcg/kg/min gera cianeto mais rápido do que o corpo elimina; **acidose metabólica e sangue venoso vermelho-vivo** são sinais (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -25,19 +25,24 @@ atualizado: 2026-12-30
 - Associar logo um anti-hipertensivo de ação longa, para encurtar o uso (bula EUA).
 - Conduta: [Crise hipertensiva](#tema-crise-hipertensiva).
 
+### Preparo EV: infusão contínua
+
+> [!dose] 50 mg em 250 mL de SG 5% (200 mcg/mL): {peso:0.075:mL/h:1} = 0,25 mcg/kg/min (conta)
+
+- Diluir: reconstituir os 50 mg com os 2 mL de SG 5% que acompanham e diluir em 250, 500 ou 1.000 mL de **SG 5%** = 200, 100 ou 50 mcg/mL (bula BR).
+- Correr: **só em bomba ou microgotas, nunca direto** (bula BR). Na de 200 mcg/mL, 10 mcg/kg/min = {peso:3:mL/h:0} (conta). Tabela em [Aminas vasoativas](#tema-aminas-vasoativas).
+- Cuidado: **proteger da luz** o frasco e o equipo com o envelope que acompanha; levemente marrom é normal, **descartar se mudar de cor** (bula BR).
+- Cuidado: usar logo; reconstituída dura 4 h ao abrigo da luz e diluída até 24 h no envelope (bula BR).
+- Cuidado: nenhum outro fármaco na mesma solução (bula EUA); incompatível com atracúrio e levofloxacino (bula BR). Evitar extravasamento (bula BR).
+
 ### IC congestiva aguda
 
 - Titular com monitorização hemodinâmica invasiva e diurese, até o débito parar de subir, a PA não poder cair sem hipoperfusão, ou o máximo (bula EUA).
 - Conduta: [Insuficiência cardíaca descompensada](#tema-insuficiencia-cardiaca-descompensada).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Frasco-ampola com 50 mg de pó + diluente de 2 mL de glicose 5%** (25 mg/mL) (bula BR).
-- **Diluir em 250, 500 ou 1.000 mL de SG 5%** = 200, 100 ou 50 mcg/mL (bula BR).
-- **Nunca injetar direto:** só em infusão, com microrregulador ou bomba (bula BR).
-- **Proteger da luz** o frasco e o equipo com o envelope que acompanha (bula BR).
-- Usar logo depois de diluir; a cor normal é levemente marrom: **descartar se mudar de cor** (bula BR).
-- Nenhum outro fármaco na mesma solução (bula EUA).
 
 ## Ajustes
 

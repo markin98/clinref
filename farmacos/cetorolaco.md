@@ -6,7 +6,7 @@ marcas: Toragesic, Toradol; genéricos, Acular LS (colírio)
 uso: Dor aguda moderada a intensa, inclusive cólica nefrética.
 alertas: **No máximo 2 dias injetável e 7 dias no total.** **Contraindicado** com úlcera ou sangramento digestivo prévio, coagulopatia, insuficiência renal moderada ou grave e como analgésico antes ou durante cirurgia.
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -43,6 +43,18 @@ atualizado: 2026-12-30
 - Insuficiência renal: **45 mg** (bula BR); a bula espanhola permite 60 mg na leve (bula ES).
 - Só VO: **40 mg** (bula ES, VO).
 
+### Preparo EV: bolus
+
+- Diluir: a bula não manda diluir; ampola de 30 mg/mL (bula BR).
+- Correr: no mínimo 15 s (bula BR).
+- Cuidado: **não misturar na mesma seringa com morfina, petidina, prometazina ou hidroxizina:** precipita (bula BR). Corrigir a hipovolemia antes (bula BR).
+
+### Preparo EV: infusão contínua
+
+- Diluir: 30 mg (1 ampola) em 50 mL de SF 0,9%, SG 5%, Ringer, Ringer lactato ou Plasma-Lyte = 0,6 mg/mL (bula BR).
+- Correr: depois dos 30 mg em bolus, até 3,75 mg/h = 6,25 mL/h (calculado), por no máximo 24 h (bula BR).
+- Cuidado: usar a solução em até 24 h; não indicada no idoso nem no renal (bula BR).
+
 ### Pediatria
 
 - Só acima de 16 anos (bula BR).
@@ -51,9 +63,7 @@ atualizado: 2026-12-30
 ### Apresentações e preparo
 
 - Ampola de 30 mg/1 mL; comprimido de 10 mg (bula ES).
-- EV em bolus em no mínimo 15 s; IM lenta e profunda (bula BR).
-- Infusão: 30 mg em 50 mL de SF 0,9%, SG 5% ou Ringer; usar em até 24 h (bula BR).
-- Não misturar na mesma seringa com morfina, petidina, prometazina ou hidroxizina: precipita (bula BR).
+- IM lenta e profunda (bula BR).
 
 ### Colírio 0,4% — alergia e pós-cirurgia refrativa
 

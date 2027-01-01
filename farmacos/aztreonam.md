@@ -6,7 +6,7 @@ marcas: Azactam, Azanem; genéricos
 uso: Infecções por gram-negativos aeróbios, sobretudo no alérgico a betalactâmico; base do tratamento de produtor de NDM, com avibactam.
 alertas: **Não cobre gram-positivo nem anaeróbio**: no esquema empírico, associar. Na disfunção renal, reduzir a manutenção (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -43,13 +43,22 @@ atualizado: 2026-12-31
 - Infecção leve a moderada: a cada 8 h; moderada a grave: a cada 6 ou 8 h (bula EUA).
 - **Divergência:** bulas brasileiras aceitam a partir de 1 semana de vida (30 mg/kg 6–8 h) e, na grave acima de 2 anos, 50 mg/kg, sem passar da dose de adulto (br-aztreonam).
 
-### Apresentações e preparo
+### Preparo EV: injeção direta
+
+- Diluir: 1 g em 6–10 mL de ABD (br-aztreonam).
+- Correr: lento, em **3–5 min** (br-aztreonam).
+
+### Preparo EV: infusão
+
+- Diluir: cada grama em 3 mL de ABD e depois em SF, SG 5% ou Ringer lactato (br-aztreonam).
+- Concentração: **no máximo 2%** (1 g em 50 mL ou mais) (br-aztreonam).
+- Correr: **20–60 min** (br-aztreonam).
+- Cuidado: **incompatível com [metronidazol](#farmaco-metronidazol)** e nafcilina: lavar a linha (br-aztreonam; bula EUA). Até 2%, estável 24 h em temperatura ambiente ou 3 dias na geladeira (br-aztreonam).
+
+### Apresentações
 
 - Frasco-ampola de 1 g com 780 mg de L-arginina (br-aztreonam); há de 2 g nos EUA (bula EUA).
-- EV direta: 6–10 mL de água, em 3–5 min (br-aztreonam).
-- Infusão: reconstituir cada grama em 3 mL de água e diluir até no máximo 2% (1 g em 50 mL ou mais), SF ou SG 5%, em 20–60 min (br-aztreonam; bula EUA).
 - IM profunda: pelo menos 3 mL de diluente por grama (br-aztreonam).
-- **Incompatível com [metronidazol](#farmaco-metronidazol)** e nafcilina: lavar a linha (br-aztreonam; bula EUA).
 
 ## Ajustes
 

@@ -8,7 +8,7 @@ alta_vigilancia: sim
 uso: Insulina da refeição e de correção no diabetes, somada a uma basal.
 alertas: **Hipoglicemia** pode matar: comer logo após aplicar. **Hipocalemia**, sobretudo EV (bula).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -26,10 +26,11 @@ atualizado: 2026-12-30
 - **Lispro:** até 15 min antes ou logo depois (bula).
 - SC no abdome, coxa, braço ou glúteo, com rodízio (bula).
 
-### Infusão EV
+### Preparo EV: infusão
 
-- Só sob supervisão, com glicemia e potássio; para crise hiperglicêmica ver [insulina regular](#farmaco-insulina-regular) e [cetoacidose](#tema-cetoacidose-hipoglicemia-diabetes).
-- Asparte: 0,05–1 U/mL em SF 0,9% (bolsa de polipropileno). Lispro U-100: 0,1–1 U/mL em SF 0,9% (bula). **Lispro U-200 nunca EV nem em bomba** (bula).
+- Diluir: **asparte** a 0,05–1 U/mL em SF 0,9%, em bolsa de polipropileno; **lispro U-100** a 0,1–1 U/mL em SF 0,9% (bulas EUA).
+- Correr: em bomba, pela glicemia; para crise hiperglicêmica ver [insulina regular](#farmaco-insulina-regular) e [cetoacidose](#tema-cetoacidose-hipoglicemia-diabetes).
+- Cuidado: só sob supervisão, com glicemia e potássio. **Lispro U-200 nunca EV nem em bomba** (bula). A bolsa de lispro vale 48 h na geladeira e depois 48 h em temperatura ambiente (bula EUA).
 
 ### Pediatria
 

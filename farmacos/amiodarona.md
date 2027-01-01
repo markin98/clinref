@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: FV ou TV sem pulso que não reverte com o choque; FV ou TV instável recorrente; TV com pulso; controle agudo da frequência na FA instável com fração de ejeção muito baixa.
 alertas: **Hipotensão, que depende da velocidade:** bolus nunca em menos de 3 min e sem repetir antes de 15 min (bula BR). **Bradicardia e BAV:** reduzir ou parar; marca-passo à mão em quem tem predisposição (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -40,11 +40,9 @@ atualizado: 2026-12-30
 
 > [!dose] 150 mg em 10 min → 1 mg/min por 6 h → 0,5 mg/min por 18 h (bula EUA)
 
-- **150 mg em 10 min (15 mg/min):** 3 mL em 100 mL de SG 5% (1,5 mg/mL), correr os 100 mL em 10 min (bula EUA).
-- **Depois 360 mg em 6 h (1 mg/min):** 18 mL (900 mg) em 500 mL de SG 5% (1,8 mg/mL), a 33,3 mL/h (bula EUA).
-- **Depois 540 mg nas 18 h seguintes (0,5 mg/min)**, a 16,7 mL/h (bula EUA).
+- **360 mg nas primeiras 6 h e 540 mg nas 18 h seguintes** (bula EUA).
 - Após 24 h: manter 0,5 mg/min (720 mg/dia) com 1–6 mg/mL; pode subir para suprimir a arritmia (bula EUA).
-- **Recorrência de FV ou TV instável: novo bolus de 150 mg em 100 mL de SG 5% em 10 min** (bula EUA).
+- **Recorrência de FV ou TV instável: novo bolus de 150 mg em 10 min** (bula EUA).
 - **Não passar de 30 mg/min no início**; média acima de 2.100 mg/dia teve mais hipotensão (bula EUA).
 - A manutenção de até 0,5 mg/min pode seguir por 2–3 semanas, sem ajuste por idade, rim ou função do VE; em geral bastam 48–96 h (bula EUA).
 
@@ -53,7 +51,37 @@ atualizado: 2026-12-30
 - Amiodarona ou digoxina para controle agudo da frequência (RCUK).
 - Dose e cardioversão: [Arritmias e ECG](#tema-arritmias-ecg).
 
-- A bula brasileira dosa por peso: ataque de 5 mg/kg ({peso:5:mg:0:1200}) em SG 5% em 20 min a 2 h; manutenção de 10–20 mg/kg/dia, até 1.200 mg em 24 h; o ataque pode ser repetido 2–3 vezes em 24 h (bula BR). Não há máximo para o ataque na bula: o cálculo acima para em 1.200 mg, o teto diário da manutenção.
+### Esquema da bula brasileira (por peso)
+
+- A bula brasileira dosa por peso: ataque de 5 mg/kg ({peso:5:mg:0:1200}) em 20 min a 2 h; manutenção de 10–20 mg/kg/dia, até 1.200 mg em 24 h; o ataque pode ser repetido 2–3 vezes em 24 h (bula BR). Não há máximo para o ataque na bula: o cálculo acima para em 1.200 mg, o teto diário da manutenção.
+
+### Preparo EV: parada (bolus)
+
+- Diluir: 300 mg (2 ampolas = 6 mL), ou 5 mg/kg, em 20 mL de SG 5% (bula BR).
+- Correr: em bolus (bula BR).
+- A 2ª dose é de 150 mg (1 ampola); a bula não diz o volume dela (bula BR).
+
+### Preparo EV: ataque e bolus com pulso
+
+- Diluir: 150 mg (3 mL) em 100 mL de SG 5% = 1,5 mg/mL (bula EUA).
+- Correr: os 100 mL em 10 min = 15 mg/min (bula EUA).
+- Ataque por peso da bula brasileira: 5 mg/kg em 250 mL de SG 5%, em 20 min a 2 h; pode repetir 2–3 vezes em 24 h (bula BR).
+- **Nunca em menos de 3 min**, e não misturar com nada na seringa (bula BR).
+- A TV instável em que a cardioversão falhou usa 300 mg em 10–20 min (RCUK); a fonte não diz o volume.
+
+### Preparo EV: manutenção
+
+> [!dose] 900 mg em 500 mL de SG 5%: 33,3 mL/h por 6 h → 16,7 mL/h (bula EUA)
+
+- Diluir: 900 mg (18 mL = 6 ampolas) em 500 mL de SG 5% = 1,8 mg/mL (bula EUA).
+- Correr: 1 mg/min = 33,3 mL/h por 6 h; depois 0,5 mg/min = 16,7 mL/h por 18 h (bula EUA).
+- Após 24 h: manter 0,5 mg/min, com 1–6 mg/mL (bula EUA).
+- Pela bula brasileira: 10–20 mg/kg/dia (até 1.200 mg) em 250 mL de SG 5% (bula BR). **Com 900–1.200 mg em 250 mL a concentração passa de 2 mg/mL: veia central** (conta).
+- Cuidado: **só SG 5%**, nunca abaixo de 0,6 mg/mL; usar em 24 h, ao abrigo da luz; preferir equipo sem DEHP (bula BR).
+- Cuidado: **sempre que possível, veia central** (bula BR); em veia periférica por mais de 1 h, **no máximo 2 mg/mL**; acima de 3 mg/mL, muita flebite (bula EUA).
+- Cuidado: **bomba volumétrica** (equipo de gotas subdoseia até 30%) e **filtro em linha**; infusão de mais de 2 h em frasco de vidro ou poliolefina, sem vidro a vácuo (bula EUA).
+- Cuidado: via separada; **precipita no Y** com heparina, furosemida, bicarbonato, sulfato de magnésio, digoxina, nitroprussiato, cefazolina, ceftazidima, piperacilina-tazobactam e outros (bula EUA).
+- Monitorizar ECG e PA continuamente (bula BR).
 
 ### Troca para via oral
 
@@ -67,18 +95,9 @@ atualizado: 2026-12-30
 
 - **Contraindicada em crianças** (contém álcool benzílico: síndrome de "gasping" fatal no recém-nascido); segurança e eficácia não estabelecidas (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Ampola de 3 mL = 150 mg (50 mg/mL)**, só EV (bula BR). No SUS: 50 mg/mL injetável (RENAME).
-- **Diluir só em SG 5%**; não diluir abaixo de 600 mg/L (0,6 mg/mL); usar em 24 h, ao abrigo da luz (bula BR).
-- Não misturar na mesma seringa nem injetar outro fármaco na mesma linha (bula BR).
-- Preferir equipo sem DEHP (bula BR).
-- **Veia periférica: acima de 1 h de infusão, no máximo 2 mg/mL**; acima disso, cateter central (acima de 3 mg/mL, muita flebite) (bula EUA).
-- **Sempre que possível, veia central** (bula BR).
-- **Bomba volumétrica:** equipo de gotas subdoseia até 30% (bula EUA).
-- **Filtro em linha** (bula EUA).
-- Infusão de mais de 2 h: frasco de vidro ou poliolefina com SG 5%; não usar frasco de vidro a vácuo (bula EUA).
-- **Precipita no Y** com heparina, furosemida, bicarbonato, sulfato de magnésio, digoxina, nitroprussiato, cefazolina, ceftazidima, piperacilina-tazobactam e outros: via separada (bula EUA).
 
 ## Ajustes
 

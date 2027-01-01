@@ -6,7 +6,7 @@ marcas:
 uso: Doença por citomegalovírus no imunossuprimido (retina, tubo digestivo, sistema nervoso) e prevenção no transplantado.
 alertas: **Mielotoxicidade** (neutropenia, anemia, plaquetopenia): hemograma frequente. **Teratogênico e carcinogênico**: contracepção e luvas no preparo (bula EUA).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -49,14 +49,16 @@ atualizado: 2026-12-31
 
 - Segurança e eficácia não estabelecidas; neutropenia e plaquetopenia foram os efeitos mais comuns nas crianças tratadas (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: infusão em 1 hora
+
+- Diluir: reconstituir os 500 mg com 10 mL de ABD **sem parabeno** (50 mg/mL) e passar a dose, em geral, para 100 mL de SF, SG 5% ou Ringer (bula EUA).
+- Concentração: **até 10 mg/mL** (bula EUA).
+- Correr: **1 h**, velocidade constante; nunca em bolus, IM ou SC (bula EUA).
+- Cuidado: reconstituído, 12 h em temperatura ambiente, sem refrigerar; diluído, refrigerar e usar em 24 h (bula EUA). Solução alcalina (pH 11): luvas, evitar contato; descarte como antineoplásico (bula EUA). Manter hidratado (bula EUA).
+
+### Apresentações
 
 - Pó de 500 mg para infusão (bula EUA); gel oftálmico 0,15% (bula EUA).
-- Reconstituir com 10 mL de água **sem parabeno** (50 mg/mL); estável 12 h em temperatura ambiente, sem refrigerar (bula EUA).
-- Diluir em geral em 100 mL de SF, SG 5% ou Ringer, **até 10 mg/mL**; refrigerar e usar em 24 h (bula EUA).
-- **Correr em 1 h**, em velocidade constante; nunca em bolus, IM ou SC (bula EUA).
-- Solução alcalina (pH 11): luvas, evitar contato; descarte como antineoplásico (bula EUA).
-- Manter o paciente hidratado (bula EUA).
 
 ## Ajustes
 

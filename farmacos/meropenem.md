@@ -6,7 +6,7 @@ marcas:
 uso: Infecções graves ou por germes resistentes (intra-abdominal, pneumonia hospitalar, meningite, neutropenia febril).
 alertas: **Derruba o nível de ácido valproico** e pode provocar crise convulsiva (bula EUA). **Anafilaxia**; contraindicado após reação anafilática a betalactâmico (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -39,13 +39,20 @@ atualizado: 2026-12-30
 - **Neutropenia febril:** 20 mg/kg de 8/8 h (bula BR). **Pneumonia grave e ITU:** 10–20 mg/kg (CIMA).
 - Acima de 50 kg, dose de adulto (bula BR).
 
-### Apresentações e preparo
+### Preparo EV: injeção direta
+
+- Diluir: 10 mL de ABD (500 mg) ou 20 mL (1 g) (bula BR).
+- Correr: cerca de **5 min**; poucos dados para 2 g ou 40 mg/kg em bolus (bula BR).
+
+### Preparo EV: infusão
+
+- Diluir: reconstituir e passar para 100 mL de SF ou SG 5% (bula BR).
+- Correr: **15–30 min** (bula BR).
+- Cuidado: diluído em SF, 4 h em temperatura ambiente ou 24 h na geladeira; **em glicose, usar na hora** (bula BR).
+
+### Apresentações
 
 - Frascos de 500 mg e 1 g (bula BR).
-- **EV direta:** 10 mL de água (500 mg) ou 20 mL (1 g), em cerca de 5 min (bula BR).
-- **Infusão:** diluir em 100 mL de SF ou SG 5% e correr em 15–30 min (bula BR).
-- Poucos dados para 2 g ou 40 mg/kg em bolus (bula BR).
-- Diluído: 4 h em SF à temperatura ambiente; em glicose, usar na hora (bula BR).
 
 ## Ajustes
 

@@ -6,7 +6,7 @@ marcas:
 uso: Hipocalcemia aguda sintomática; hipercalemia, intoxicação por magnésio ou por bloqueador de canal de cálcio, sobretudo na parada ou pré-parada.
 alertas: **EV lento; veia central ou profunda** (extravasamento causa necrose). Tem cerca de **3 vezes mais cálcio** que o gluconato a 10%. Evitar com digoxina. **Não misturar com ceftriaxona** (contraindicado no recém-nascido).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -37,6 +37,13 @@ atualizado: 2026-12-31
 
 - Manter o cálcio ionizado normal: [avaliação inicial](#tema-avaliacao-inicial-xabcde).
 
+### Preparo EV: injeção ou infusão lenta
+
+- Diluir: a ampola vem a 10% (100 mg/mL); as bulas não dizem volume nem diluente (bula BR; bula EUA).
+- Correr: **não passar de 1 mL/min** (100 mg/min) (bula EUA); a bula BR dá 0,7–1,8 mEq/min (cerca de 0,5 a 1,3 mL/min, conta).
+- Cuidado: **veia central ou profunda**; não misturar com outros fármacos (bula EUA). Incompatível com bicarbonato, carbonatos, fosfatos, sulfatos, emulsão lipídica, anfotericina B, dobutamina, sulfato de magnésio, pantoprazol e propofol (bula BR). Nunca IM nem SC (bula BR; bula EUA).
+- **Divergência:** a bula americana manda não dar em bólus; os esquemas de parada e de intoxicação acima são mais rápidos, e a conduta de [potássio](#tema-disturbi-potasio) usa 10 mL em 5 min (2 mL/min).
+
 ### Pediatria
 
 > [!dose] {peso:2.7-5:mg:0:1000} EV lento (bula EUA)
@@ -44,12 +51,9 @@ atualizado: 2026-12-31
 - Doses menores que 200 mg pedem apresentação que permita medir (bula EUA).
 - Na intoxicação por bloqueador de cálcio: {peso:10-20:mg:0} (0,1–0,2 mL/kg), a cada 10 min, até 4 doses (CIUSSS 2026).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 5 ou 10 mL a 100 mg/mL = 1,36 mEq de Ca²⁺ por mL (bula BR); 27 mg de cálcio elementar por mL (bula EUA).
-- Velocidade: não passar de 0,7–1,8 mEq/min (bula BR), ou 1 mL/min (bula EUA). Na parada, o esquema de ressuscitação é mais rápido.
-- Não misturar com outros fármacos (bula EUA).
-- Nunca IM nem SC (bula BR; bula EUA).
 
 ## Ajustes
 

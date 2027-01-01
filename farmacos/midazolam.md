@@ -17,11 +17,10 @@ atualizado: 2027-01-01
 
 > [!dose] < 60 anos: 2–2,5 mg lento · ≥ 60 anos ou debilitado: 0,5–1 mg (bula BR)
 
-- Injetar a ~1 mg a cada 30 s, 5–10 min antes; sem bolus rápido. Efeito começa em ~2 min e é máximo em 5–10 min (bula BR).
+- Dar 5–10 min antes do procedimento. Efeito começa em ~2 min e é máximo em 5–10 min (bula BR).
 - **Adulto < 60 anos:** reforços de 1 mg; total acima de 5 mg raramente é preciso (bula BR).
 - **≥ 60 anos, debilitado ou doente crônico:** reforços de 0,5–1 mg, muito devagar; total acima de 3,5 mg raramente é preciso (bula BR).
 - Com opioide ou outro depressor: ~30% menos no jovem e pelo menos 50% menos no idoso (bula EUA).
-- Preferir a ampola de 1 mg/mL, que facilita injetar devagar (bula EUA).
 - Criança: 6 meses–5 anos, 0,05–0,1 mg/kg (total até 0,6 mg/kg, máx. 6 mg); 6–12 anos, 0,025–0,05 mg/kg (total até 0,4 mg/kg, máx. 10 mg) (bula BR).
 
 ### Sedação contínua na UTI
@@ -31,7 +30,6 @@ atualizado: 2027-01-01
 - A bula brasileira é mais alta: ataque de 0,03–0,3 mg/kg e manutenção de 0,03–0,2 mg/kg/h (bula BR).
 - Hipovolemia, vasoconstrição ou hipotermia: reduzir ou omitir o ataque e reduzir a manutenção (bula BR).
 - Ajustar ~25% conforme a avaliação regular da sedação (bula BR).
-- Exemplo de diluição: 0,5 mg/mL em SF 0,9% ou SG 5% (bula EUA).
 
 ### Indução da intubação
 
@@ -39,6 +37,19 @@ atualizado: 2027-01-01
 
 - Adulto < 60 anos: 0,2 mg/kg; sem pré-medicação, 0,3–0,35 mg/kg. Com pré-medicação no idoso ou grave, 0,05–0,15 mg/kg (bula BR).
 - Esperar 2 min para avaliar (bula BR). Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
+
+### Preparo EV: bolus (procedimento e indução)
+
+- Diluir: para injetar devagar, preferir 1 mg/mL (bula EUA): 1 mL da ampola de 5 mg/mL + 4 mL de SF 0,9% (calculado). Abaixo de 15 kg, não passar de 1 mg/mL (bula BR).
+- Correr: sedação no adulto, ~1 mg a cada 30 s; indução, cada incremento de até 5 mg em 20–30 s, com 2 min entre eles (bula BR). **Nunca em bolus rápido na sedação.**
+- Cuidado: oximetria e material de reanimação à mão (bula BR). Na mesma seringa pode ir morfina, atropina ou escopolamina (bula EUA).
+
+### Preparo EV: infusão contínua (UTI)
+
+- Diluir em SF 0,9% ou SG 5%; a 0,5 mg/mL: 10 mL da ampola de 5 mg/mL (50 mg) + 90 mL (bula EUA; volumes calculados).
+- Correr (0,5 mg/mL): 0,02–0,1 mg/kg/h = {peso:0.04-0.2:mL/h:1} (calculado) — sem máx. definido; titular pela resposta. Ataque, se preciso: 1–2,5 mg por vez, em 20–30 s, com 2 min entre eles (bula BR).
+- **Divergência:** a bula brasileira dá diluição de 15 mg em 100–1.000 mL (0,015–0,15 mg/mL); a americana usa 0,5 mg/mL e a conduta de [sedoanalgesia](#tema-sedoanalgesia-pos-iot), 1 mg/mL.
+- Cuidado: estável por 24 h entre 15 e 30 °C (bula BR); no Ringer lactato, só 4 h (bula EUA). **Não misturar com solução alcalina** (precipita com bicarbonato) nem com dextrana (bula BR).
 
 ### Pré-medicação (IM)
 
@@ -58,9 +69,6 @@ atualizado: 2027-01-01
 ### Apresentações
 
 - Ampolas de **1 mg/mL (5 mL)** e **5 mg/mL (3 e 10 mL)** (bula BR); conferir o rótulo antes de aspirar. No SUS: solução oral de 2 mg/mL (RENAME).
-- Diluível em SF 0,9%, SG 5% ou 10%, Ringer e Ringer lactato (15 mg em 100–1.000 mL); estável por 24 h em temperatura ambiente (bula BR). A americana dá só 4 h no Ringer lactato (bula EUA).
-- **Não misturar com solução alcalina** (precipita com bicarbonato) (bula BR).
-- Pode ir na mesma seringa com morfina, atropina ou escopolamina (bula EUA).
 - EV, IM ou retal (bula BR); evitar injeção intra-arterial e extravasamento (bula EUA).
 
 ## Ajustes

@@ -7,7 +7,7 @@ marcas:
 uso: Infecções bacterianas graves, meningite, gonorreia e profilaxia cirúrgica.
 alertas: **Nunca junto de solução com cálcio** (Ringer) no mesmo frasco ou linha: precipita (bula BR). **Contraindicada no prematuro e no recém-nascido com hiperbilirrubinemia** (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -54,15 +54,22 @@ atualizado: 2026-12-30
 
 > [!dose] {peso:50:mg:0:1000} IM, dose única (bula EUA)
 
-### Apresentações e preparo
+### Preparo EV: injeção direta
+
+- Diluir: 1 g em 10 mL de ABD (bula BR).
+- Correr: **2–4 min** (bula BR).
+
+### Preparo EV: infusão
+
+- Diluir: 2 g em 40 mL de SF ou SG 5% (50 mg/mL) (bula BR).
+- Correr: **pelo menos 30 min**, inclusive na criança com 50 mg/kg ou mais; **recém-nascido: 60 min** (bula BR).
+- Cuidado: **não reconstituir nem diluir com Ringer ou Hartmann**; não misturar com aminoglicosídeo, vancomicina ou fluconazol (bula BR). Fora do período neonatal, cálcio e ceftriaxona podem correr um depois do outro, lavando bem a linha (bula BR).
+- Cuidado: reconstituída, 6 h em temperatura ambiente ou 24 h na geladeira (bula BR).
+
+### Apresentações
 
 - Frascos de 1 g IV (diluente água) e IM (diluente lidocaína 1%) (bula BR).
-- **EV direta:** 1 g em 10 mL de água, em 2–4 min (bula BR).
-- **Infusão:** 2 g em 40 mL de SF ou SG 5%, em pelo menos 30 min; **recém-nascido: 60 min**; criança com ≥ 50 mg/kg: pelo menos 30 min (bula BR).
 - **IM:** 1 g em 3,5 mL de lidocaína 1%; não mais que 1 g por sítio. **Essa solução nunca na veia** (bula BR).
-- **Não reconstituir nem diluir com Ringer ou Hartmann** (bula BR).
-- Não misturar com aminoglicosídeo, vancomicina ou fluconazol (bula BR).
-- Fora do período neonatal, cálcio e ceftriaxona podem correr um depois do outro, lavando bem a linha (bula BR).
 
 ## Ajustes
 

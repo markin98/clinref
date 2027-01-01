@@ -6,7 +6,7 @@ marcas:
 uso: Infecções respiratórias, otite, ITU e outras por bactérias produtoras de betalactamase.
 alertas: **Contraindicada após reação grave a betalactâmico ou icterícia/disfunção hepática com o próprio remédio** (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -60,13 +60,24 @@ atualizado: 2026-12-30
 - De 3 meses a 12 anos (bula BR).
 - **0 a 3 meses:** de 12/12 h no período perinatal, depois 8/8 h (bula BR). A europeia mantém 12/12 h abaixo de 3 meses ou 4 kg (CIMA).
 
-### Apresentações e preparo
+### Preparo EV: injeção direta
+
+- Diluir: o frasco de 1.000 + 200 mg em 20 mL de ABD (bula BR).
+- Correr: lento, em **3–4 min** (bula BR).
+- Cuidado: usar em até 20 min (bula BR).
+
+### Preparo EV: infusão
+
+- Diluir: reconstituir em 20 mL de ABD e completar 100 mL com SF 0,9% ou Ringer (bula BR).
+- Correr: **30–40 min** (bula BR).
+- Cuidado: **evitar glicose, dextrana e bicarbonato**; não misturar com aminoglicosídeo, sangue ou lipídio (bula BR). Em SF, estável 2 h; em Ringer, 1,5 h (bula BR).
+
+### Apresentações
 
 - Comprimidos com 250, 500 ou 875 mg de amoxicilina e suspensões de 125, 200, 250, 400 e 600 mg/5 mL; tomar no começo da refeição (bula americana).
 - **Dois comprimidos de 250/125 mg não substituem um de 500/125 mg** (bula EUA). O de 250/125 mg só a partir de 40 kg.
 - **Suspensão:** após preparo, geladeira e descartar em 10 dias (bula EUA).
-- **EV:** frasco de 1.000 + 200 mg em 20 mL de água; injeção em 3–4 min (usar em até 20 min) ou diluir em 100 mL e infundir em 30–40 min; não fazer IM (bula BR).
-- Evitar diluir em glicose, dextrana ou bicarbonato; não misturar com aminoglicosídeo (bula BR).
+- EV: frasco de 1.000 + 200 mg (bula BR); não fazer IM (bula BR).
 
 ## Ajustes
 

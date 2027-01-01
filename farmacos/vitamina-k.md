@@ -8,7 +8,7 @@ marcas: Kanakion; genéricos (fitomenadiona)
 uso: Reverte o excesso de varfarina e trata a falta de vitamina K (má absorção, antibiótico, colestase); profilaxia no recém-nascido.
 alertas: **A via depende do produto: Kanakion MM 10 mg é EV e não pode ser IM; há genéricos só IM/SC, que não vão na veia.** Conferir o rótulo. Anafilaxia, inclusive fatal, com injetável: EV diluída, **no máximo 1 mg/min** (bula). **Não age na hora:** o INR melhora em 1–8 h; no sangramento grave, associar hemoderivado ou complexo protrombínico (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -30,6 +30,18 @@ atualizado: 2026-12-30
 - Antibiótico, salicilato, má absorção ou falta de síntese (icterícia obstrutiva, fístula biliar, doença celíaca, colite, ressecção intestinal): pode chegar a 50 mg; reavaliar o INR em 6–8 h e repetir se continuar alargado (bula).
 - Doença do fígado: sem resposta à 1ª dose, doses altas repetidas não ajudam (bula).
 
+### Preparo EV: Kanakion MM (micelas)
+
+- Diluir: a bula britânica da mesma marca manda diluir em **55 mL de SG 5%**; a espanhola manda não diluir, podendo injetar na parte baixa do equipo com SF 0,9% ou SG 5% correndo. A bula profissional brasileira não foi conferida.
+- Correr: lento, em pelo menos 30 s (bulas europeias); **não passar de 1 mg/min** (bula dos EUA, de outro produto) é o mais seguro.
+- Cuidado: não misturar com outros injetáveis; preparar na hora e proteger da luz. Nunca IM.
+
+### Preparo EV: emulsão (bula dos EUA)
+
+- Diluir: em SF 0,9%, SG 5% ou SG 5% com SF (bula).
+- Correr: **no máximo 1 mg/min** (bula).
+- Cuidado: usar logo depois de diluir; proteger da luz o tempo todo; descartar a sobra (bula). Anafilaxia: ver Segurança.
+
 ### Pediatria
 
 > [!dose] RN, profilaxia: 0,5–1 mg na 1ª hora de vida (bula)
@@ -38,12 +50,10 @@ atualizado: 2026-12-30
 - **Sangramento por falta de vitamina K no recém-nascido: 1 mg SC ou IM**; mais se a mãe usava anticoagulante oral. Sem resposta em 2–4 h, pensar em outra causa (bula).
 - Preferir apresentação **sem álcool benzílico** no neonato e no lactente: "síndrome de gasping", fatal (bula).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampolas de **1 mg/0,5 mL** e **10 mg/mL**; comprimido de 5 mg (bula dos EUA).
 - **Brasil:** Kanakion MM 10 mg/mL, via intravenosa, **não fazer IM** (bula-kanakion-br). Há genéricos 10 mg/mL registrados só para IM/SC (cmed-precos-2026-12): não usar na veia.
-- EV: diluir em SF 0,9%, SG 5% ou SG 5% com SF e **infundir a ≤ 1 mg/min**, logo depois de diluir (bula).
-- **Proteger da luz** o tempo todo; descartar a sobra (bula).
 - Oral: não usar se a doença impedir a absorção; na falta de bile, dar sais biliares junto (bula).
 
 ## Ajustes
@@ -101,4 +111,4 @@ atualizado: 2026-12-30
 
 - Kanakion; genéricos (fitomenadiona).
 
-**Fontes:** fda-vitamina-k, fda-vitamina-k-cp, fda-complexo-protrombinico, bula-kanakion-br, cmed-precos-2026-12, thigpen-reversao-2013
+**Fontes:** fda-vitamina-k, fda-vitamina-k-cp, fda-complexo-protrombinico, bula-kanakion-br, cmed-precos-2026-12, thigpen-reversao-2013, emc-konakion-mm, cima-konakion

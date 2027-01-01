@@ -3,10 +3,10 @@ farmaco: N-acetilcisteína
 classe_app: TX
 subclasse: Antídoto do paracetamol; mucolítico
 marcas: Fluimucil
-uso: Intoxicação por paracetamol (via EV); mucolítico (via oral).
+uso: Intoxicação por paracetamol (via EV); mucolítico (via oral ou inalatória).
 alertas: **Anafilaxia, inclusive fatal**, sobretudo na primeira bolsa: parar, tratar e reiniciar mais devagar (bula). **Abaixo de 40 kg, ajustar o volume:** hiponatremia, convulsão e morte (bula).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -38,17 +38,35 @@ atualizado: 2026-12-30
 
 - 200 mg/kg em 4 h e depois 100 mg/kg em 16 h (bula FDA). Não está na bula brasileira.
 
+### Preparo EV: antídoto (3 bolsas)
+
+- Diluir: em SG 5%, NaCl 0,45% ou água para injetáveis (bula). A bula americana prefere NaCl 0,45% (bula FDA). SF 0,9% não está entre os diluentes do antídoto em nenhuma das duas.
+- Volumes da 1ª, 2ª e 3ª bolsas (bula):
+
+| Peso | 1ª (60 min) | 2ª (4 h) | 3ª (16 h) |
+|---|---|---|---|
+| ≥ 40 kg | 200 mL | 500 mL | 1.000 mL |
+| 20 a 40 kg | 100 mL | 250 mL | 500 mL |
+| < 20 kg | 3 mL/kg | 7 mL/kg | 14 mL/kg |
+
+- Volumes do SNAP e do esquema de duas bolsas: não conferidos aqui.
+- Cuidado: a solução é hiperosmolar (bula FDA). Reação anafilactoide: ver a aba Segurança.
+
+### Nebulização: mucolítico
+
+- Colocar: 1 ampola (3 mL = 300 mg) da solução injetável e inalatória (bula).
+- Completar: com igual volume de SF 0,9% (3 mL) (bula).
+- Gás: a bula não diz.
+- Duração: a bula não diz. Fazer 1 a 2 sessões por dia, por 5 a 10 dias, adulto e criança acima de 2 anos (bula).
+- Cuidado: **na asma, vigiar e parar se houver broncoespasmo**; associar broncodilatador. Nebulizador de vidro ou plástico (reage com borracha, ferro e cobre) e lavar depois; usar logo após abrir a ampola; pode ficar rosada (bula).
+
 ### Pediatria
 
 - Mesmas doses por kg; só muda o volume do diluente (bula).
 
-### Apresentações e preparo
+### Apresentações
 
-- Ampola de 3 mL com 100 mg/mL (300 mg): conferir a concentração, há frascos estrangeiros de 200 mg/mL (bula; bula FDA).
-- Diluir em soro glicosado 5% ou salina (bula).
-- **≥ 40 kg:** 200 mL, depois 500 mL, depois 1.000 mL (bula).
-- **20 a 40 kg:** 100 mL, depois 250 mL, depois 500 mL (bula).
-- **< 20 kg:** 3 mL/kg, depois 7 mL/kg, depois 14 mL/kg (bula).
+- Ampola de 3 mL com 100 mg/mL (300 mg), de uso EV e inalatório: conferir a concentração, há frascos estrangeiros de 200 mg/mL (bula; bula FDA).
 
 ### Mucolítico — via oral
 

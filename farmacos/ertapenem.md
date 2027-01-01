@@ -6,7 +6,7 @@ marcas:
 uso: Infecções moderadas a graves (abdome, pele e pé diabético, pneumonia, urinária, pélvica), 1×/dia.
 alertas: **Derruba o nível de ácido valproico** e pode dar convulsão: evitar a associação (bula EUA). **Anafilaxia** em alérgico a betalactâmico (bula BR).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -28,13 +28,16 @@ atualizado: 2026-12-30
 
 > [!dose] 1 g EV, dose única, 1 h antes da incisão (bula BR)
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: o frasco de 1 g em 10 mL de ABD ou SF e passar para 50 mL de SF 0,9% (retirar antes 10 mL da bolsa) (bula BR). Criança: a dose em SF, até 20 mg/mL (bula BR).
+- Correr: **30 min ou mais** (bula BR).
+- Cuidado: **não usar glicose**; não misturar com outro fármaco (bula BR). Terminar em até 6 h após reconstituir (bula BR).
+
+### Apresentações
 
 - Frasco de 1 g, EV ou IM, a partir de 3 meses (bula BR).
-- **EV:** reconstituir com 10 mL de água ou SF, passar para 50 mL de SF e correr em 30 min; usar em até 6 h (bula BR).
-- Criança: diluir a dose em SF até no máximo 20 mg/mL (bula BR).
 - **IM:** reconstituir com 3,2 mL de lidocaína 1% ou 2% sem vasoconstritor; usar em até 1 h e **nunca injetar essa solução na veia** (bula BR).
-- **Não usar glicose** como diluente nem misturar com outro fármaco (bula BR).
 - Uso EV por até 14 dias; IM por até 7 (bula EUA).
 
 ## Ajustes

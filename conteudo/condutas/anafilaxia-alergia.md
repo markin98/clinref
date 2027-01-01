@@ -4,9 +4,9 @@ area: emerg
 grupo: Reanimação e choque
 ordem: 9
 tags: anafilaxia choque anafilático alergia adrenalina urticária angioedema edema de glote reação alérgica glucagon refratária
-fontes: rcuk-anafilaxia-2021, sbp-anafilaxia-2016, sbd-urticaria-2019, bula-difenidrin
+fontes: rcuk-anafilaxia-2021, sbp-anafilaxia-2016, sbd-urticaria-2019, bula-difenidrin, anvisa-fenergan-inj
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 Use diante de reação alérgica de início súbito, urticária ou angioedema.
@@ -69,7 +69,7 @@ Início súbito e piora rápida com **qualquer** problema abaixo (pele ou mucosa
 | Fármaco | Lugar |
 |---|---|
 | Anti-histamínico oral não sedativo ([cetirizina](#farmaco-cetirizina)) | Urticária ou angioedema que persistem, **depois** de estabilizar |
-| [Prometazina](#farmaco-prometazina) ou [difenidramina](#farmaco-difenidramina) | Se não der para usar via oral; EV rápido pode baixar a PA. **Difenidramina é contraindicada na asma aguda e na insuficiência hepática** (bula) |
+| [Prometazina](#farmaco-prometazina) ou [difenidramina](#farmaco-difenidramina) | Se não der para usar via oral. **Prometazina só IM** (a bula brasileira não recomenda EV); difenidramina EV rápida pode baixar a PA. **Difenidramina é contraindicada na asma aguda e na insuficiência hepática** (bula) |
 | [Hidrocortisona](#farmaco-hidrocortisona) ou [metilprednisolona](#farmaco-metilprednisolona) | **Não usar de rotina**: não evita reação bifásica com segurança |
 
 - Anti-histamínico não trata via aérea, respiração nem circulação; anti-H2 não tem evidência.

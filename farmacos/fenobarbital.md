@@ -18,7 +18,6 @@ atualizado: 2027-01-01
 > [!dose] 15 mg/kg EV em dose única (AES 2016)
 
 - Por peso: {peso:15:mg:0}; sem máx. definido na fonte.
-- **No máximo 60 mg/min** (bula BR).
 - A bula brasileira dá 200–320 mg EV no adulto, repetidos a cada 6 h se preciso (bula BR).
 - O pico no cérebro leva ≥ 15 min: **esperar o efeito antes de repetir** — injetar até a crise parar leva a depressão grave (bula EUA).
 - Conduta: [Crise convulsiva](#tema-crise-convulsiva).
@@ -27,7 +26,7 @@ atualizado: 2027-01-01
 
 > [!dose] 30–120 mg IM ou EV, repetir se preciso · máx. 400 mg/24 h (bula BR)
 
-- EV só quando outra via não serve; lento, menos de 60 mg/min (bula BR).
+- EV só quando outra via não serve (bula BR).
 
 ### Sedação
 
@@ -37,22 +36,27 @@ atualizado: 2027-01-01
 - Sedação paliativa refratária: [Sedação paliativa](#tema-sedacao-paliativa-fim-de-vida).
 - Delirium tremens refratário a benzodiazepínico: [Abstinência de álcool](#tema-abstinencia-alcool).
 
+### Preparo EV: ataque e doses intermitentes
+
+- Diluir: a bula não diz diluente nem concentração.
+- Correr: **no máximo 60 mg/min** (bula BR); 1.000 mg em pelo menos 17 min (calculado). Criança no estado de mal: em 10–15 min (bula BR), sem passar de 60 mg/min.
+- Cuidado: PA, respiração e coração monitorados, com material de ventilação à mão (bula BR). Solução muito alcalina: evitar extravasamento e injeção intra-arterial (bula BR). Veia calibrosa, **nunca no dorso da mão ou no punho**; evitar veia varicosa (bula EUA).
+
 ### Titulação e alvo
 
 - Nível anticonvulsivante 10–25 mcg/mL (bula EUA).
 
 ### Pediatria
 
-> [!dose] Estado de mal: 15–20 mg/kg EV em 10–15 min (bula BR)
+> [!dose] Estado de mal: 15–20 mg/kg EV (bula BR)
 
 - Por peso: {peso:15-20:mg:0:1000} — **máx. 1 g por dose** na criança (CHOC 2026, que usa 20 mg/kg; a bula brasileira não traz teto).
 - **Recém-nascido:** a formulação com álcool benzílico (caso da americana) não é recomendada, pelo risco de "gasping" fatal (bula EUA).
 - Outras crises agudas: 3–5 mg/kg/dia IM ou EV (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Ampola de 2 mL = 200 mg (100 mg/mL)**, IM ou EV (bula BR). No SUS: injetável 100 mg/mL, comprimido 100 mg e solução 40 mg/mL (RENAME).
-- EV em veia calibrosa, **nunca no dorso da mão ou no punho**; evitar veia varicosa (bula EUA).
 - IM profunda em músculo grande, menos de 5 mL por local (bula BR).
 
 ## Ajustes

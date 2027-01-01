@@ -9,7 +9,7 @@ alta_vigilancia: sim
 uso: Indução da anestesia e da intubação; sedação contínua do paciente intubado em ventilação mecânica.
 alertas: **Hipotensão e depressão cardiovascular, que podem ser intensas** — respondem a parar a infusão, volume ou vasopressor (bula BR). **Contraindicado em quem teve anafilaxia a ovo ou soja** (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -19,7 +19,7 @@ atualizado: 2026-12-30
 > [!dose] Grave ou idoso: {peso:1-1.5:mg:0} EV, titulando (bula EUA) — sem máx. definido na fonte
 
 - A dose menor vale no **grave, idoso, debilitado ou ASA III–IV**; titular pela resposta (bula EUA).
-- Bula brasileira: adulto < 55 anos costuma precisar de **{peso:1.5-2.5:mg:0}**, ~40 mg a cada 10 s; acima disso e em ASA III–IV, menos e mais devagar (~20 mg a cada 10 s) (bula BR); sem máx. definido na fonte.
+- Bula brasileira: adulto < 55 anos costuma precisar de **{peso:1.5-2.5:mg:0}**; acima disso e em ASA III–IV, menos e mais devagar (bula BR); sem máx. definido na fonte.
 - Bolus rápido aumenta hipotensão, apneia e queda de saturação; opioide e benzodiazepínico antes reduzem a dose (bula EUA).
 - Na intubação, a hipotensão pede dose cuidadosa; uma dose pode não manter a anestesia se a intubação demorar (DAS 2025).
 - Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
@@ -42,18 +42,26 @@ atualizado: 2026-12-30
 - Se precisar aprofundar rápido: bolus de 10–20 mg (bula BR).
 - No idoso, debilitado ou ASA III–IV: **sem bolus rápido** (bula EUA).
 
+### Preparo EV: bolus (indução)
+
+- Diluir: não precisa; agitar e usar a emulsão de 10 mg/mL (bula BR). Para doer menos, até 1 parte de lidocaína 0,5–1% sem conservante para 20 partes de propofol, na hora (bula BR).
+- Correr: adulto saudável, ~40 mg a cada 10 s; ASA III–IV, ~20 mg a cada 10 s (bula BR). **No idoso e no grave, sem bolus rápido** (bula EUA).
+- Cuidado: hipotensão e apneia; não usar se a emulsão separou (bula BR).
+
+### Preparo EV: infusão contínua
+
+- Diluir: pode ir sem diluir. Se diluir, **só em SG 5%**, no máximo 1:5 (2 mg/mL) (bula BR).
+- Correr (10 mg/mL): 5–50 mcg/kg/min = {peso:0.03-0.3:mL/h:1} (calculado) — sem máx. definido; titular pela resposta. Em bomba (ou, se diluído, ao menos bureta ou contador de gotas) (bula BR).
+- Cuidado: técnica asséptica, sem filtro microbiológico; **trocar frasco e equipo a cada 12 h sem diluir e 6 h se diluído**. Em Y perto da veia, aceita SG 5%, SF 0,9% e glicofisiológico; não passar atracúrio ou mivacúrio na mesma via sem antes lavar (bula BR). Não passar no mesmo cateter com sangue ou plasma (bula EUA).
+
 ### Pediatria
 
 - **Não usar abaixo de 3 anos**; indução ~2,5 mg/kg acima de 8 anos, às vezes mais entre 3 e 8 (bula BR).
 - **Não recomendado para sedação na UTI pediátrica nem sedação consciente** (bula BR); num estudo, mortalidade de 9% contra 4% com outros sedativos (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Propofol 1% = 10 mg/mL**: ampola de 10 mL, frascos-ampola de 20 e 50 mL (bula BR). {peso:0.1-0.15:mL:1} = 1–1,5 mg/kg.
-- Agitar antes de usar; não usar se a emulsão separou (bula BR).
-- Diluir só em SG 5%, no máximo 1:5 (2 mg/mL), estável por 6 h (bula BR).
-- Técnica asséptica, sem filtro microbiológico; **trocar frasco e equipo a cada 12 h** (6 h se diluído) (bula BR).
-- Não passar no mesmo cateter com sangue ou plasma (bula EUA).
 
 ## Ajustes
 

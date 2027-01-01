@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Anticoagulante de ação curta e reversível — TVP e TEP (sobretudo TEP instável e insuficiência renal grave), SCA, FA com cardioversão e profilaxia de TEV.
 alertas: **Erro de concentração mata** — há 5.000 e 10.000 UI/mL e a ampola SC de 5.000 UI/0,25 mL; conferir antes de aspirar (bula BR). **Plaquetopenia induzida por heparina (HIT):** contar plaquetas antes e durante (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -48,6 +48,19 @@ A faixa de 46–70 s é a do estudo; cada laboratório tem a sua, conforme o rea
 
 - Na cirurgia: a primeira 2 h antes, por 7–10 dias, sem exame de controle (bula BR).
 
+### Preparo EV: infusão em bomba
+
+- Diluir: em SG 5% ou 10% ou Ringer (bula BR), ou SF 0,9% (bula EUA); inverter a bolsa pelo menos 6 vezes (bula BR).
+- Concentração: por exemplo, 25.000 UI em 250 mL = 100 UI/mL.
+- Correr: nesse exemplo, 18 UI/kg/h = 0,18 mL/kg/h: {peso:0.18:mL/h:1} (conta).
+- Cuidado: TTPa como em Segurança; não misturar com outros medicamentos (bula BR).
+
+### Preparo EV: bólus
+
+- Diluir: pode ir direto (bula BR), de preferência do frasco de 5.000 UI/mL. **Conferir a concentração do frasco.**
+- Correr: a bula não diz o tempo.
+- Cuidado: não trocar o frasco de 5.000 UI/mL pelo de 10.000 UI/mL.
+
 ### Pediatria
 
 > [!dose] 75–100 UI/kg em 10 min · depois 18–30 UI/kg/h (bula EUA)
@@ -55,10 +68,9 @@ A faixa de 46–70 s é a do estudo; cada laboratório tem a sua, conforme o rea
 - Infusão: 25–30 UI/kg/h no lactente e 18–20 UI/kg/h acima de 1 ano, ajustando pelo TTPa (bula EUA).
 - Neonato e lactente: preferir apresentação **sem álcool benzílico** (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco-ampola de **5.000 UI/mL** (5 mL = 25.000 UI), para uso EV; ampola de **5.000 UI/0,25 mL** para SC (bula BR; RENAME). Há também 10.000 UI/mL (conferir o frasco).
-- Infusão: SG 5% ou 10% ou Ringer (bula BR), ou SF 0,9% (bula EUA); inverter a bolsa pelo menos 6 vezes (bula BR). Exemplo: 25.000 UI em 250 mL = 100 UI/mL, e então 18 UI/kg/h = 0,18 mL/kg/h.
 - SC profunda no abdome, abaixo do umbigo, numa prega, alternando o local; não dar IM (bula BR).
 
 ## Ajustes

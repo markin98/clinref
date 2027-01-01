@@ -6,7 +6,7 @@ marcas: Noripurum EV, Sucrofer
 uso: Ferropenia quando o ferro oral falha, não é tolerado ou não é absorvido; anemia da doença renal crônica.
 alertas: **Anafilaxia**, mesmo após doses anteriores sem reação: só onde há reanimação e observar 30 min. **Nunca IM.**
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -25,18 +25,27 @@ atualizado: 2026-12-31
 
 > [!dose] 200 mg por unidade de sangue perdida (400 mL), respeitando o máximo por dose (bula)
 
+### Preparo EV: infusão
+
+- Diluir: **só em SF 0,9%**, 1 mL (20 mg) para 20 mL: 100 mg em até 100 mL; 500 mg em até 500 mL, logo antes de usar (bula).
+- Correr, no mínimo (bula): 100 mg 15 min; 200 mg 30 min; 300 mg 1,5 h; 400 mg 2,5 h; 500 mg 3,5 h.
+- Cuidado: extravasamento; descartar a sobra (bula).
+
+### Preparo EV: injeção sem diluir
+
+- Diluir: não diluir (20 mg/mL).
+- Correr: lento, **máx. 1 mL/min**, e no máximo 10 mL (200 mg) por injeção (bula). Também na linha do dialisador.
+- Cuidado: estender o braço depois da aplicação (bula).
+
 ### Pediatria
 
 > [!dose] Máx. 3 mg/kg por dose, até 3×/semana (bula Noripurum)
 
 - Teto também o do adulto: 200 mg por injeção (bula). O Sucrofer é contraindicado em criança (bula Sucrofer).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 5 mL com 100 mg (20 mg/mL): Noripurum EV e Sucrofer (bulas).
-- Infusão só em SF 0,9%: 100 mg em até 100 mL, 500 mg em até 500 mL, logo antes de usar (bula).
-- Tempo mínimo: 100 mg 15 min; 200 mg 30 min; 300 mg 1,5 h; 400 mg 2,5 h; 500 mg 3,5 h (bula).
-- Injeção sem diluir: 1 mL/min, máx. 200 mg; também na linha do dialisador (bula).
 
 ## Ajustes
 

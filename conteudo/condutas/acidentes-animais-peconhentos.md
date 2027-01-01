@@ -3,9 +3,9 @@ titulo: Acidentes por animais peçonhentos
 area: tox
 ordem: 2
 tags: guia de plantão acidentes animais peconhentos cobra serpente jararaca cascavel coral surucucu escorpião aranha-marrom armadeira viúva-negra lagarta lonomia abelha soro antiveneno
-fontes: pcdt-ofidicos-2026, pcdt-escorpionico-2026, ms-gvs6-v3, ciatox
+fontes: pcdt-ofidicos-2026, pcdt-escorpionico-2026, ms-gvs6-v3, ciatox, cristalia-longactil-inj
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 Use diante de picada ou contato com animal peçonhento. **O soro é específico, indicado pela gravidade**, não pelo peso: criança recebe a mesma dose do adulto.
@@ -79,7 +79,7 @@ Use diante de picada ou contato com animal peçonhento. **O soro é específico,
 |---|---|---|---|
 | [Diazepam](#farmaco-diazepam) EV | 5–10 mg (criança 1–2 mg) a cada 4 h | Contraturas, se necessário | Vigiar a respiração. |
 | [Gluconato de cálcio](#farmaco-gluconato-calcio) 10% EV | 10–20 mL (criança 1 mg/kg) a cada 4 h | Se necessário | Infundir lentamente. |
-| [Clorpromazina](#farmaco-clorpromazina) | 25–50 mg (criança 0,55 mg/kg) EV a cada 8 h | Se necessário | Hipotensão e sedação. |
+| [Clorpromazina](#farmaco-clorpromazina) | 25–50 mg (criança 0,55 mg/kg) EV a cada 8 h | Se necessário | Hipotensão e sedação. EV pelo MS, fora da bula (a bula brasileira só aprova IM). |
 
 - Latrodectismo: observar por no mínimo 24 h.
 

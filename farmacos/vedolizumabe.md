@@ -6,7 +6,7 @@ marcas: Entyvio
 uso: Retocolite ulcerativa e doença de Crohn moderadas a graves.
 alertas: **Descartar tuberculose e infecção ativa antes** (PCDT). Risco teórico de leucoencefalopatia multifocal progressiva (bula FDA).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -20,10 +20,17 @@ atualizado: 2026-12-31
 - Reavaliar a cada 12 meses (PCDT).
 - Quando entra: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
 
+### Preparo EV: infusão em 30 min
+
+- Diluir: reconstituir o frasco de 300 mg com 4,8 mL de ABD (60 mg/mL), girando sem agitar (até 30 min para dissolver); passar 5 mL para 250 mL de SF 0,9% (bula BR).
+- Concentração: cerca de 1,2 mg/mL (calculada).
+- Correr: 30 min (bula BR) = cerca de 500 mL/h (calculado). **Nunca em bolus** (bula BR).
+- Cuidado: não adicionar outro medicamento; lavar o acesso no fim; usar logo, ou em até 24 h, com no máximo 12 h a 20–25 °C (bula BR).
+- **Divergência:** a bula americana também aceita Ringer lactato na diluição; a brasileira cita só SF 0,9%.
+
 ### Apresentações e preparo
 
 - Pó para solução injetável, frasco de 300 mg (CMED).
-- Reconstituir com 4,8 mL e diluir os 300 mg (5 mL) em 250 mL de SF ou Ringer lactato (bula FDA).
 
 ## Ajustes
 
@@ -72,4 +79,4 @@ atualizado: 2026-12-31
 
 - Entyvio, Takeda (CMED).
 
-**Fontes:** fda-vedolizumabe, pcdt-retocolite-2024, pcdt-crohn-2026, cmed-pmc-2026, bsg-retocolite-2025
+**Fontes:** fda-vedolizumabe, pcdt-retocolite-2024, pcdt-crohn-2026, cmed-pmc-2026, bsg-retocolite-2025, bula-entyvio

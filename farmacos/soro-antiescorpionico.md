@@ -6,7 +6,7 @@ marcas:
 uso: Escorpionismo (Tityus) moderado ou grave.
 alertas: **Moderado ou grave: dar de imediato, em qualquer idade** (PCDT). **Risco de anafilaxia** (PCDT).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,13 +18,17 @@ atualizado: 2026-12-31
 - Sintomas que persistem: reclassificar e complementar, sem passar do teto (PCDT).
 - O Guia de Vigilância de 2024 ainda traz 2–3 e 4–6 ampolas; vale o PCDT de 2026 (PCDT; MS).
 
-### Apresentações e preparo
+### Preparo EV: soro antiveneno
+
+- Diluir: 1:2 a 1:5 (aceita 1:1) em SF 0,9% ou SG 5% (PCDT).
+- Correr: em **10 a 15 min**, ou em bólus a 8–12 mL/min (PCDT). Sem veia, vai por via intraóssea.
+- Cuidado: volume na criança com IC ou edema pulmonar; usar logo após abrir (PCDT).
+
+### Apresentações
 
 - Neutraliza 1 mg de veneno-referência de *Tityus serrulatus* por mL (PCDT).
-- **EV** (intraósseo se não houver veia), diluído 1:2 a 1:5 (aceita 1:1) em SF 0,9% ou SG 5% (PCDT).
-- Em **10 a 15 min**, ou em bolus a 8–12 mL/min; cuidado com volume na criança com IC ou edema pulmonar (PCDT).
 - Na falta ou na dúvida com aranha armadeira: [soro antiaracnídico](#farmaco-soro-antiaracnidico) (PCDT).
-- Guardar de 2 a 8 °C, não congelar; usar logo após abrir (PCDT).
+- Guardar de 2 a 8 °C, não congelar (PCDT).
 
 ## Segurança
 

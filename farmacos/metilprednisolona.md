@@ -6,12 +6,10 @@ marcas: Solu-Medrol; genéricos (succinato sódico de metilprednisolona)
 uso: Corticoide EV de dose alta: pulsoterapia (esclerose múltipla, rejeição, autoimunes graves) e reação alérgica grave.
 alertas: **Dose alta EV rápida: arritmia, colapso circulatório e parada cardíaca** (bula ES/EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
-
-**Até 250 mg em 5 min ou mais; acima disso, em 30 min ou mais** (bula BR).
 
 ### Situação com risco de vida
 
@@ -40,6 +38,12 @@ atualizado: 2026-12-30
 - Antes de extubar: [Desmame e extubação](#tema-desmame-extubacao).
 - Pneumocistose sem via oral: [HIV](#tema-hiv).
 
+### Preparo EV: injeção ou infusão
+
+- Diluir: reconstituir **só com o diluente que vem junto**. Se quiser diluir, SG 5%, SF 0,9% ou SG 5% em NaCl 0,45% ou 0,9% (bula BR).
+- Correr: **até 250 mg em pelo menos 5 min; acima disso, em pelo menos 30 min** (bula BR).
+- Cuidado: usar logo após reconstituir; via separada (incompatível, entre outros, com gluconato de cálcio, propofol, diltiazem, rocurônio, vecurônio e cisatracúrio) (bula BR). O diluente tem álcool benzílico.
+
 ### Equivalência
 
 {{tabela:corticoides}}
@@ -64,13 +68,12 @@ atualizado: 2026-12-30
 - Na colite aguda grave, acima de 60 mg/dia não há ganho.
 - Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco-ampola de pó de 500 mg (RENAME).
 - Há também 40 mg, 125 mg e 1 g (bula ES/EUA); o de 125 mg e o de 500 mg têm diluente com álcool benzílico (bula BR).
-- EV ou IM; na emergência, EV. Pode diluir em SG 5% ou SF (bula BR).
+- EV ou IM; na emergência, EV (bula BR).
 - **O de 40 mg da Pfizer tem lactose de leite de vaca: contraindicado na alergia à proteína do leite** (bula ES/EUA).
-- Via própria, sem outros fármacos no mesmo acesso (bula ES/EUA).
 
 ## Ajustes
 

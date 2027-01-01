@@ -6,7 +6,7 @@ marcas: Narcan; genéricos
 uso: Depressão respiratória por opioide (overdose ou efeito de tratamento).
 alertas: **Re-sedação:** o opioide pode durar mais que a naloxona; vigiar, repetir ou infundir. **Reversão brusca:** abstinência aguda, convulsão, TV/FV, edema pulmonar e parada.
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -39,6 +39,19 @@ atualizado: 2026-12-30
 - Sinais de abstinência no dependente: parar a infusão e vigiar a volta da toxicidade (CIUSSS).
 - Parar quando não houver mais sinais e a fase tóxica tiver provavelmente acabado (CIUSSS).
 
+### Preparo EV: bólus
+
+- Diluir: pode ir pura (0,4 mg/mL). Para dose pequena e titulada: 0,4 mg (1 mL) + 9 mL de SF = 0,04 mg/mL (CIUSSS).
+- Correr: em bólus, repetindo conforme a resposta (bula BR; CIUSSS).
+- Cuidado: não misturar com bissulfito, metabissulfito ou solução alcalina (bula BR).
+
+### Preparo EV: infusão
+
+- Diluir: 2 mg em 500 mL de SF 0,9%, SG 5% ou água para injetáveis (bula BR).
+- Concentração: 0,004 mg/mL (4 mcg/mL).
+- Correr: pela resposta; a velocidade inicial é a da dose acima. Conta (calculada): reverteu com 0,4 mg → 0,27 mg/h ≈ 67 mL/h.
+- Cuidado: proteger da luz e usar em até 24 h; não misturar com outros fármacos alcalinos ou com sulfitos (bula BR).
+
 ### Observação após reverter
 
 - Mínimo de 6 h após a última dose EV ou IM, ou após o fim da infusão (CIUSSS).
@@ -57,12 +70,9 @@ atualizado: 2026-12-30
 - Recém-nascido com depressão por opioide: **0,1 mg/kg** EV, IM ou SC, repetindo a cada 2–3 min (bula BR); a bula americana usa 0,01 mg/kg (bula EUA).
 - Vigiar por **pelo menos 24 h** (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Solução de 0,4 mg/mL: ampola de 1 mL ou frasco de 10 mL (CIUSSS; bula EUA).
-- Dose pequena: 0,4 mg (1 mL) + 9 mL de SF = 0,04 mg/mL (CIUSSS).
-- Infusão: 2 mg em 500 mL de SF 0,9%, SG 5% ou água (0,004 mg/mL), vazão pela resposta; proteger da luz e usar em 24 h (bula BR).
-- Não misturar com bissulfito, metabissulfito ou solução alcalina (bula BR).
 
 ## Ajustes
 

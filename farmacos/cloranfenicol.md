@@ -7,7 +7,7 @@ marcas:
 uso: Só infecção grave sem alternativa mais segura (meningite com anafilaxia a betalactâmico, febre tifoide, riquetsiose).
 alertas: **Anemia aplástica e outras discrasias fatais**, mesmo em curso curto (bula EUA). **Síndrome cinzenta** no prematuro e no recém-nascido (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -45,11 +45,15 @@ atualizado: 2026-12-30
 - Termo, depois de 2 semanas de vida: em geral até {peso:50:mg:0:4000}/dia (bula EUA).
 - Dosar nível sérico (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: injeção lenta
 
-- Frasco de 1 g (succinato): reconstituir com 5 mL de água e injetar **em pelo menos 1 min**; usar na hora (bula BR).
-- A americana reconstitui em 10 mL (100 mg/mL) (bula EUA).
-- Só EV (bula BR). Cerca de 52 mg de sódio por grama (bula EUA).
+- Diluir: o frasco de 1 g com 5 mL de ABD, agitando bem (bula BR). A americana usa 10 mL (100 mg/mL) (bula EUA).
+- Correr: **em pelo menos 1 min** (bula BR).
+- Cuidado: usar na hora (bula BR). A bula brasileira não descreve infusão.
+
+### Apresentações
+
+- Frasco de 1 g (succinato), só EV (bula BR). Cerca de 52 mg de sódio por grama (bula EUA).
 
 ## Ajustes
 

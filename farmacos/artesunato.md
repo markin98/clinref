@@ -6,7 +6,7 @@ marcas:
 uso: Malária grave ou complicada, de qualquer espécie, inclusive na gestação.
 alertas: **Hemólise tardia:** acompanhar a hemoglobina por 4 semanas (OMS). EV em bolus, **nunca em gotejamento** (OMS).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -23,14 +23,17 @@ atualizado: 2026-12-31
 
 > [!dose] {peso:3:mg:0} por dose, nos mesmos horários (MS; OMS)
 
-### Apresentações e preparo
+### Preparo EV: bolus
 
-Frasco de 60 mg com bicarbonato de sódio 5% (1 mL) e cloreto de sódio 0,9% (5 mL) (OMS):
+- Diluir: injetar 1 mL do bicarbonato de sódio 5% no pó e agitar até clarear; somar **5 mL de SF 0,9%** = 6 mL (OMS).
+- Concentração: **10 mg/mL** (OMS).
+- Correr: bolus lento em **1–2 min**; nunca em gotejamento (OMS).
+- Cuidado: **usar em até 1 h**; não usar água para injeção (OMS).
 
-1. Injetar 1 mL de bicarbonato no pó e agitar até clarear.
-2. **EV:** somar 5 mL de SF → 6 mL a **10 mg/mL**. Bolus em 1–2 min.
-3. **IM:** somar 2 mL de SF → 3 mL a **20 mg/mL**. Face anterolateral da coxa; dividir se o volume for grande.
-4. Usar em até 1 h. Não usar água para injeção.
+### Apresentações
+
+- Frasco de 60 mg com bicarbonato de sódio 5% (1 mL) e cloreto de sódio 0,9% (5 mL) (OMS).
+- IM: 1 mL de bicarbonato no pó, depois 2 mL de SF → 3 mL a **20 mg/mL**; face anterolateral da coxa, dividindo se o volume for grande (OMS).
 
 ## Ajustes
 

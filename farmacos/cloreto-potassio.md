@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Hipocalemia; manutenção em soro e nutrição parenteral.
 alertas: **Nunca EV sem diluir:** injeção direta da solução concentrada pode matar na hora (arritmia, parada) (bula EUA). **Contraindicado:** hipercalemia, insuficiência renal, retenção de potássio (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -34,21 +34,22 @@ atualizado: 2026-12-30
 
 - Xarope e drágea na hipocalemia leve: [Distúrbios do potássio](#tema-disturbi-potasio).
 
+### Preparo EV: reposição em soro
+
+- Diluir: **sempre** (bula BR), em SF 0,9% de preferência (soro glicosado pode baixar o K); misturar bem, sobretudo em bolsa (bula EUA).
+- Concentração: até **40 mEq/L** (bula EUA); a bula brasileira não diz o máximo. Conta: 40 mEq = cerca de 30 mL de KCl 10% ou 15,6 mL de KCl 19,1% em 1 L.
+- Correr: na velocidade da dose acima, em bomba ou gotejamento controlado.
+- Cuidado: **nunca injetar direto**; K seriado e ECG, e monitor contínuo na urgência (bula BR; bula EUA). Concentração maior por veia central: não conferida aqui.
+
 ### Cálculo do déficit
 
 - Converter mEq em volume de cada apresentação: [calculadora de potássio](#ferramenta-potassio).
 - O K sérico não reflete bem o potássio dos tecidos; guiar também pelo ECG (bula EUA).
 
-### Diluição e acesso
+### Apresentações
 
-- **Sempre diluir** (bula BR) e misturar bem, sobretudo em bolsa (bula EUA).
-- **Preferir SF 0,9%** nas situações críticas: soro glicosado pode baixar o K (bula EUA).
-- Ampola de 10 mL a **19,1%** = 25,6 mEq (2,56 mEq/mL) (RENAME); a **10%** = 13,4 mEq (1,34 mEq/mL). Conferir o rótulo.
+- Ampola de 10 mL a **19,1%** = 25,6 mEq (2,56 mEq/mL) (RENAME); a **15%** cerca de 2 mEq/mL; a **10%** = 13,4 mEq (1,34 mEq/mL) (bula BR). **Conferir o rótulo.**
 - Xarope 6% ≈ 0,8 mEq/mL; drágea de 600 mg = 8 mEq (74,55 mg = 1 mEq).
-
-### Velocidade máxima
-
-- **10–15 mEq/h** com K > 2,5; **40 mEq/h** só na urgência com monitor (bula BR). A bula americana fixa 10 mEq/h no habitual (bula EUA).
 
 ### Quando redosar o exame
 

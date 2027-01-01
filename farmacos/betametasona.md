@@ -6,7 +6,7 @@ marcas: Celestone, Diprospan, BetaTrinta
 uso: Doenças inflamatórias e alérgicas; maturação pulmonar fetal.
 alertas: **Infecção não controlada ou fúngica sistêmica contraindicam.** A solução injetável contém bissulfito, que pode causar reação alérgica (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -42,6 +42,12 @@ atualizado: 2026-12-31
 - **Não usar EV nem subcutâneo**; contraindicada abaixo de 15 anos e, por via IM, na púrpura trombocitopênica idiopática (bula-diprospan, bula-betatrinta).
 - A solução de fosfato, que vai na veia, é outra apresentação.
 
+### Preparo EV: solução de fosfato
+
+- Diluir: pode ir em SF ou soro glicosado para gotejamento, misturando na hora (bula-celestone); a bula não diz o volume.
+- Correr: a bula não diz o tempo.
+- Cuidado: diluída, geladeira e usar em 24 h (bula-celestone). **Só a solução de fosfato: a suspensão de depósito nunca vai na veia.**
+
 ### Equivalência
 
 {{tabela:corticoides}}
@@ -56,10 +62,10 @@ atualizado: 2026-12-31
 
 - Criança de 20 kg: máximo oral de 5 mg/dia (bula-celestone).
 
-### Apresentações e preparo
+### Apresentações
 
 - Comprimido de 0,5 e 2 mg (bula-celestone).
-- Solução injetável de fosfato dissódico, 4 mg/mL de betametasona: IV, IM, intra-articular ou intralesional; pode diluir em SF ou glicose e usar em 24 h (bula-celestone).
+- Solução injetável de fosfato dissódico, 4 mg/mL de betametasona: IV, IM, intra-articular ou intralesional (bula-celestone).
 
 ## Ajustes
 

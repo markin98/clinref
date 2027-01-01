@@ -9,7 +9,7 @@ sus: RENAME
 uso: Bradicardia com sinais de gravidade; intoxicação por organofosforado ou cogumelo muscarínico; efeito antivagal e antissialagogo.
 alertas: **No BAV de alto grau com QRS largo e no transplantado cardíaco, não funciona e pode piorar** — marca-passo (RCUK). **Coronariopata: total de 2–3 mg** (taquicardia aumenta o consumo de O₂) (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -21,7 +21,7 @@ atualizado: 2026-12-30
 - A RCUK dá 0,5 mg a cada 3–5 min, até 3 mg (RCUK).
 - Sem resposta: adrenalina em infusão e marca-passo (RCUK) — ver [Adrenalina](#farmaco-adrenalina).
 - **Não dar no BAV de alto grau com QRS largo** (não funciona e pode piorar o bloqueio) nem no **transplantado cardíaco** (BAV de alto grau ou parada sinusal; usar aminofilina) (RCUK).
-- Titular por frequência, PR, PA e sintomas (bula EUA). A bula brasileira manda injetar EV lentamente (bula BR).
+- Titular por frequência, PR, PA e sintomas (bula EUA).
 - Conduta: [Arritmias e ECG](#tema-arritmias-ecg).
 - A bula brasileira dá 0,5 mg EV ou IM a cada 3–5 min, máximo 3 mg (bula BR).
 
@@ -43,6 +43,16 @@ atualizado: 2026-12-30
 
 > [!dose] Total máximo: 2–3 mg (0,03–0,04 mg/kg) (bula EUA)
 
+### Preparo EV: bolus
+
+- Diluir: não é obrigatório. Ampola de 0,25 mg/mL: 1 mg = 4 mL; de 0,5 mg/mL: 1 mg = 2 mL. **Conferir o rótulo** (conta).
+- Se diluir em água para injeção ou SF 0,9%, usar em até 20 min (bula BR).
+- Correr: **divergência:** a bula brasileira manda injetar lentamente (bula BR); na bradicardia, a AHA usa bolus.
+
+### Preparo EV: infusão no organofosforado
+
+- Dose de manutenção na seção da intoxicação; a bula não diz diluente nem volume da solução.
+
 ### Pediatria
 
 > [!dose] Bradicardia: {peso:0.02:mg:2:0.5} EV ou IO a cada 5 min (bula BR)
@@ -51,9 +61,9 @@ atualizado: 2026-12-30
 - Organofosforado: 0,02–0,06 mg/kg ({peso:0.02-0.06:mg:2}), dobrando até a resposta, sem máximo (bula BR).
 - Antissialagogo: 0,02 mg/kg 30–60 min antes (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
-- **Ampola de 1 mL = 0,25 mg ou 0,5 mg** (bula BR). No SUS: 0,25 mg/mL — 1 mg = 4 mL (RENAME). **Conferir o rótulo.**
+- **Ampola de 1 mL = 0,25 mg ou 0,5 mg** (bula BR). No SUS: 0,25 mg/mL (RENAME).
 - Vias: EV, IM, SC, intraóssea e endotraqueal (bula BR).
 - Usar só límpida; dose única, descartar a sobra (bula EUA).
 

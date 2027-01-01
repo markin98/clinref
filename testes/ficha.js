@@ -45,6 +45,7 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     const alvo = await page.$eval('[role=tab]', b => b.getBoundingClientRect().height);
     ok(alvo >= 44, 'aba com alvo de toque ≥ 44 px', alvo);
 
+    await page.goto(BASE + '/app/#farmaco-salbutamol'); await page.waitForTimeout(400);
     ok(await page.locator('#pi').count() === 0, 'ficha sem {peso}: sem campo de peso');
 
     // ficha completa com {peso}: campo de peso no topo, doses recalculadas em todas as abas

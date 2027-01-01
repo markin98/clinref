@@ -6,7 +6,7 @@ marcas:
 uso: Infecções respiratórias, de pele e IST por bactérias suscetíveis, inclusive germes atípicos.
 alertas: **Prolonga o QT e pode causar torsades de pointes**, às vezes fatal (bula EUA). **Hepatotoxicidade grave**: suspender diante de sinais de hepatite (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -46,13 +46,16 @@ atualizado: 2026-12-30
 - **Sinusite:** 10 mg/kg/dia por 3 dias (bula EUA).
 - **Faringite (a partir de 2 anos):** 12 mg/kg/dia por 5 dias (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: infusão (só adulto)
+
+- Diluir: reconstituir o frasco de 500 mg com 4,8 mL de ABD (100 mg/mL) e passar para 500 mL (1 mg/mL) ou 250 mL (2 mg/mL) de SF, SG 5% ou Ringer lactato (bula BR).
+- Correr: **1 mg/mL em 3 h ou 2 mg/mL em 1 h**; 500 mg nunca em menos de 1 h. **Não fazer em bolus nem IM** (bula BR).
+- Cuidado: não correr outro fármaco junto na mesma linha (bula BR). Diluída, 24 h em temperatura ambiente ou 7 dias na geladeira (bula BR).
+
+### Apresentações
 
 - Comprimidos de 250 e 500 mg e suspensão oral de 100 mg/5 mL e 200 mg/5 mL, com ou sem alimento (bula americana).
-- **EV (só adulto):** frasco de 500 mg, reconstituir com 4,8 mL de água para injeção (100 mg/mL) (bula BR).
-- Diluir em 500 mL (1 mg/mL) ou 250 mL (2 mg/mL) de SF ou SG 5% (bula BR).
-- **Infundir a 1 mg/mL em 3 h ou 2 mg/mL em 1 h. Não fazer em bólus nem IM** (bula BR).
-- Não correr outro fármaco junto na mesma linha (bula BR).
+- Frasco de 500 mg para infusão (bula BR).
 
 ## Ajustes
 

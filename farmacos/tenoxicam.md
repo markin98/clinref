@@ -6,7 +6,7 @@ marcas: Tilatil
 uso: Dor e inflamação musculoesquelética, pós-operatório, gota aguda e dismenorreia.
 alertas: **Sangramento e perfuração gastrointestinal**; risco renal e cardiovascular. Meia-vida de cerca de 3 dias.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -31,6 +31,12 @@ atualizado: 2026-12-31
 
 > [!dose] 20 mg/dia; 40 mg/dia se dor intensa (bula Tilatil)
 
+### Preparo EV: injeção direta
+
+- Diluir: o frasco-ampola com os 2 mL de ABD que acompanham (bula Cristália): 10 mg/mL no de 20 mg, 20 mg/mL no de 40 mg (calculado).
+- Correr: a bula não diz em quanto tempo. **Não infundir** (bula Cristália).
+- Cuidado: usar imediatamente após reconstituir (bula Cristália).
+
 ### Pediatria
 
 - **Contraindicado em menores de 18 anos** (bula Tilatil).
@@ -38,7 +44,7 @@ atualizado: 2026-12-31
 ### Apresentações e preparo
 
 - Comprimido revestido 20 mg (Tilatil): com ou logo após refeição; não partir.
-- Pó liofilizado 20 mg + diluente 2 mL (Cristália): reconstituir e usar na hora, IM ou EV. **Não infundir** (bula).
+- Pó liofilizado de 20 ou 40 mg com diluente de 2 mL, IM ou EV (bula Cristália).
 
 ## Ajustes
 

@@ -6,7 +6,7 @@ marcas: Buscopan; genéricos
 uso: Cólica e espasmo abdominal; secreção de fim de vida.
 alertas: **Contraindicada** em glaucoma de ângulo estreito não tratado, retenção urinária ou hiperplasia prostática, íleo, obstrução mecânica, megacólon, taquicardia e miastenia. **IM é contraindicada no anticoagulado.**
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -15,7 +15,7 @@ atualizado: 2026-12-30
 
 > [!dose] 20–40 mg, repetindo no dia; máx. 100 mg/dia (bula BR)
 
-- Administrar lentamente por via EV, IM ou SC (bula BR).
+- Por via EV, IM ou SC (bula BR).
 - Ver [Sintomas gastrointestinais](#tema-sintomas-gastrointestinais) para o preparo com dipirona.
 
 ### Cólica — adulto e > 12 anos, VO
@@ -31,6 +31,13 @@ atualizado: 2026-12-30
 ### Máximo diário
 
 - Adulto: **100 mg**. Criança: **1,5 mg/kg** (bula BR).
+
+### Preparo EV: injeção lenta
+
+- Diluir: a bula não diz diluente nem volume (bula BR).
+- Concentração da ampola: 20 mg/mL.
+- Correr: lento (bula BR); a bula não diz em quantos minutos.
+- Cuidado: observar anafilaxia e choque; monitorizar o cardiopata (bula ES).
 
 ### Pediatria
 

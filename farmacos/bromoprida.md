@@ -6,7 +6,7 @@ marcas: Digesan
 uso: Náusea, vômito e dismotilidade gastrintestinal.
 alertas: **Contraindicada em obstrução, perfuração ou sangramento digestivo, epilepsia e feocromocitoma.** Sintomas extrapiramidais, mais em criança e adulto jovem (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -22,7 +22,14 @@ atualizado: 2026-12-31
 
 > [!dose] 10–20 mg/dia IM ou EV (bula)
 
-- EV lenta; IM profunda; pode ir em SF ou soro glicosado (bula-digesan).
+- IM profunda (bula-digesan). EV: ver o bloco de preparo.
+
+### Preparo EV: injeção lenta
+
+- Diluir: a ampola (10 mg/2 mL) em SF 0,9% ou glicose 5% antes da veia; a bula não diz o volume (bula-digesan).
+- Correr: lento, em mais de 3 min (bula-digesan).
+- Cuidado: rápido causa agitação, ansiedade, sonolência e hipotensão (bula-digesan).
+- **Divergência:** a conduta de [sintomas gastrointestinais](#tema-sintomas-gastrointestinais) usa 10 mg 3×/dia (30 mg/dia), acima dos 10–20 mg/dia da bula para o injetável.
 
 ### Pediatria
 

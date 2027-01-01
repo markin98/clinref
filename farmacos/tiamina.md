@@ -17,7 +17,7 @@ atualizado: 2027-01-01
 
 > [!dose] 500 mg EV 8/8 h por 2 dias → 250 mg/dia por 5 dias (MSD)
 
-- Cada dose em 30 min; os 250 mg, EV ou IM (MSD).
+- Os 250 mg podem ser EV ou IM (MSD).
 - Diretriz australiana: ≥ 500 mg/dia por 3–5 dias. EFNS: 200 mg 3x/dia. São doses de consenso, sem ensaio clínico.
 - Bulas, com dose bem menor: 100 mg EV e depois 50–100 mg IM por dia (bula BR, do paciente; bula EUA).
 - Outra bula brasileira: 100–200 mg EV ou IM, em pelo menos 10 min (bula BR, do paciente).
@@ -42,15 +42,21 @@ atualizado: 2027-01-01
 - Beribéri úmido com insuficiência cardíaca: emergência, EV lento (bula EUA).
 - Bula brasileira: carência ou beribéri, 50 mg IM por dia até a dieta voltar ao normal; hipovitaminose grave, 100 a 200 mg/dia (bula BR, do paciente).
 
-### Diluição e acesso
+### Preparo EV: Wernicke (dose alta)
 
-- Ampola de 1 mL = **100 mg**; EV lenta ou IM (bula BR, do paciente). Na dose alta, diluir em SF 0,9% e correr em 30 min (Austrália).
-- Proteger da luz; destruída em meio neutro ou alcalino (bula EUA).
-- **IM não no paciente com coagulopatia** (Austrália).
+- Diluir: em SF 0,9% (Austrália); a fonte não diz o volume.
+- Correr: em 30 min (MSD; Austrália).
+- Cuidado: pode dar anafilaxia. Proteger da luz; não misturar em meio alcalino ou neutro (bula EUA).
 
-### Velocidade máxima
+### Preparo EV: injeção lenta (100–200 mg)
 
-- Sempre EV lenta (bula EUA); dose alta em 30 min (MSD).
+- Diluir: a bula não diz.
+- Correr: lento, em não menos de 10 min (bula BR, do paciente).
+- Cuidado: os mesmos. **IM não no paciente com coagulopatia** (Austrália).
+
+### Apresentações
+
+- Ampola de 1 mL = **100 mg**, EV ou IM (bula BR, do paciente).
 
 ## Ajustes
 

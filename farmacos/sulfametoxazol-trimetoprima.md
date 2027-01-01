@@ -6,7 +6,7 @@ marcas: Bactrim
 uso: Pneumocistose, infecção urinária sensível, shigelose e outras infecções por germes sensíveis.
 alertas: **Reações fatais**: SSJ/NET, DRESS, necrose hepática, agranulocitose; suspender ao primeiro exantema (bula EUA). **Hipercalemia** com dose alta, lesão renal ou outro fármaco que sobe o potássio (bula EUA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -48,13 +48,16 @@ atualizado: 2026-12-30
 - Com 40 mg/kg/dia de sulfametoxazol; 10 dias (shigelose, 5) (bula EUA).
 - **EV (6 semanas a 12 anos):** 6 mg/kg/dia de trimetoprima + 30 de sulfametoxazol, em 2 doses (bula BR).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: **sempre diluída**: 1 ampola (5 mL) em 125 mL; 2 em 250 mL; 3 em 500 mL de SG 5% ou SF 0,9% (25–30 mL de soro por mL de ampola) (bula BR).
+- Restrição hídrica: 1 ampola em 75 mL, usar em até 2 h (bula BR).
+- Correr: **30–60 min**, no máximo 90 (bula BR); a americana pede 60–90 min (bula EUA).
+- Cuidado: **nunca direto na veia**; não misturar com outros fármacos; não diluir em Hartmann (Ringer lactato) nem bicarbonato (bula BR). Usar em até 6 h; descartar se turvar ou cristalizar (bula BR).
+
+### Apresentações
 
 - Ampola de 5 mL: 80 mg/mL de sulfametoxazol e 16 mg/mL de trimetoprima (400/80 mg) (bula BR). Comprimidos de 400/80 e 800/160 mg (bula EUA).
-- **EV sempre diluída:** cada ampola em 125 mL de SG 5% ou SF (2 em 250; 3 em 500) (bula BR).
-- Restrição hídrica: 1 ampola em 75 mL, usar em até 2 h (bula BR).
-- Correr em 30–60 min, no máximo 90; usar em até 6 h (bula BR). A americana pede 60–90 min (bula EUA).
-- **Nunca direto na veia**; não misturar com outros fármacos; não diluir em Hartmann nem bicarbonato (bula BR).
 
 ## Ajustes
 

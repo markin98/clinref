@@ -6,7 +6,7 @@ marcas: Anforicin B (desoxicolato), Abelcet (complexo lipídico), AmBisome (lipo
 uso: Micoses sistêmicas graves (criptococose, histoplasmose, mucormicose, *Candida*, *Aspergillus*) e leishmaniose visceral.
 alertas: **As três formulações não são intercambiáveis**: a dose muda de 1 para 3 a 5 mg/kg. **Desoxicolato acima de 1,5 mg/kg/dia pode causar parada cardíaca** (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -77,7 +77,6 @@ atualizado: 2026-12-31
 
 > [!dose] Começar com 0,25 mg/kg/dia e subir 5–10 mg/dia até 0,5–1 mg/kg/dia (bula) — máx. 1,5 mg/kg/dia
 
-- Pode-se testar antes 1 mg em 20 mL de SG 5% em 20–30 min, com sinais vitais por 2–4 h (bula).
 - Infecção grave e rapidamente progressiva, com teste tolerado: começar com 0,3 mg/kg (bula).
 - *Candida* disseminada: 0,4–0,6 mg/kg/dia por 4 semanas ou mais; *Aspergillus*: 0,5–1 mg/kg/dia; mucormicose rinocerebral: 0,7–1,5 mg/kg/dia (bula).
 - Interrompido por mais de 7 dias: recomeçar em 0,25 mg/kg (bula).
@@ -88,20 +87,32 @@ atualizado: 2026-12-31
 - Desoxicolato: 0,5–1 mg/kg 1×/dia, na menor dose eficaz, máx. 1,5 mg/kg/dia (bula).
 - Complexo lipídico: dados limitados; a experiência usa a dose do adulto (CIMA).
 
-### Apresentações e preparo
+### Preparo EV: desoxicolato (convencional)
 
-| | Desoxicolato | Complexo lipídico | Lipossomal |
-|---|---|---|---|
-| Apresentação | Pó, 50 mg (bula) | Suspensão 5 mg/mL (MS) | Pó, 50 mg (bula EUA) |
-| Reconstituir | 10 mL de água (5 mg/mL) (bula) | Já é suspensão (CIMA) | 12 mL de água (4 mg/mL) (bula EUA) |
-| Diluir em **SG 5%** | 0,1 mg/mL (500 mL para 50 mg) (bula) | 1 mg/mL; 2 mg/mL em criança ou cardiopata (CIMA) | 1–2 mg/mL; 0,2–0,5 na criança pequena (bula EUA) |
-| Correr em | 2–6 h; nunca menos de 1 h (bula) | 2,5 mg/kg/h (CIMA) | Cerca de 120 min; 60 se tolerar (bula EUA). O MS usa 30–60 min |
-| Filtro | Se usar em linha, poro ≥ 1 µm (bula) | Agulha com filtro de 5 µm no preparo (CIMA) | Filtro de 5 µm no preparo (bula EUA) |
+- Diluir: reconstituir os 50 mg em 10 mL da ABD que acompanha (5 mg/mL) e depois **SG 5%** (bula).
+- Concentração: **0,1 mg/mL** (50 mg em 500 mL; para outra dose, 10 mL por mg, conta) (bula).
+- Correr: **2–6 h** (bula); nunca menos de 1 h (bula).
+- Dose-teste (opcional): 1 mg em 20 mL de SG 5% em 20–30 min, com sinais vitais por 2–4 h (bula).
+- Cuidado: **soro fisiológico precipita**: lavar a linha com SG 5% antes e depois (bula). Usar logo após diluir e proteger da luz durante a infusão (bula). Filtro em linha, se usado, com poro de 1 µm ou mais (bula).
 
-- **Soro fisiológico precipita**: lavar a linha com SG 5% antes e depois (bula).
-- Desoxicolato: usar logo após diluir, protegido da luz (bula).
-- Lipossomal: iniciar a infusão até 6 h depois de diluída (bula EUA).
-- Complexo lipídico: dose de teste de 1 mg em 15 min e observar 30 min antes da primeira infusão (CIMA).
+### Preparo EV: complexo lipídico
+
+- Diluir: a suspensão de 5 mg/mL, aspirada com a agulha com filtro de 5 µm, em **SG 5%** (CIMA).
+- Concentração: 1 mg/mL; 2 mg/mL em criança ou cardiopata (CIMA).
+- Correr: **2,5 mg/kg/h** (5 mg/kg em 2 h, conta), de preferência em bomba (CIMA).
+- Dose-teste antes da primeira infusão: 1 mg em 15 min e observar 30 min (CIMA).
+- Cuidado: **não usar soro fisiológico nem misturar com eletrólito ou fármaco**; lavar a linha com SG 5% (CIMA). Agitar se a bolsa tiver ficado guardada (CIMA).
+
+### Preparo EV: lipossomal
+
+- Diluir: reconstituir os 50 mg em 12 mL de ABD (4 mg/mL), agitar com força por 30 s, filtrar (5 µm) e passar para **SG 5%** (bula EUA).
+- Concentração: 1–2 mg/mL; 0,2–0,5 mg/mL na criança pequena (bula EUA).
+- Correr: cerca de **120 min**; 60 min se tolerar (bula EUA). O MS usa 30–60 min.
+- Cuidado: **nunca com soro fisiológico**; lavar a linha com SG 5% ou usar via separada (bula EUA). Começar a infusão até 6 h depois de diluída (bula EUA). Filtro em linha, se usado, com poro de 1 µm ou mais (bula EUA).
+
+### Apresentações
+
+- Desoxicolato: pó, 50 mg (bula). Complexo lipídico: suspensão de 5 mg/mL (MS). Lipossomal: pó, 50 mg (bula EUA).
 
 ## Ajustes
 

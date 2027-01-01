@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Hiponatremia com sintomas graves ou moderadamente graves; hipertensão intracraniana; aditivo de soro.
 alertas: **Desmielinização osmótica** se a hiponatremia crônica for corrigida rápido demais (ESE). **Concentrado sem diluir por engano:** hipernatremia súbita, choque, hemólise (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -40,19 +40,27 @@ atualizado: 2026-12-30
 
 - Bolus de NaCl 3% ou 20% (**20% só em veia central**): doses em [Hipertensão intracraniana](#tema-hipertensao-intracraniana).
 
+### Preparo EV: NaCl 3%
+
+- Diluir: 75 mL de NaCl 20% + 425 mL de água destilada = 500 mL (conta).
+- Concentração: 3% ≈ 0,51 mEq/mL.
+- Correr: 150 mL em 20 min (cerca de 450 mL/h, conta) (ESE). Na hiponatremia o limite é quanto o Na sobe: respeitar o teto abaixo.
+- Cuidado: Na a cada 20 min na fase de salina. A bula brasileira não diz velocidade nem tipo de acesso.
+
+### Preparo EV: NaCl 20% (bólus na hipertensão intracraniana)
+
+- Diluir: vai puro no esquema da conduta de [hipertensão intracraniana](#tema-hipertensao-intracraniana).
+- Correr: em 10–20 min (esquema da conduta); a bula brasileira não diz.
+- Cuidado: **só em veia central**. A bula americana do concentrado (23,4%) manda sempre diluir antes: o uso puro é de protocolo, não de bula.
+
 ### Cálculo do déficit
 
 - Fórmulas e Adrogué–Madias: [Distúrbios do sódio](#tema-disturbi-sodio) e [calculadora de sódio](#ferramenta-sodio).
 
-### Diluição e acesso
+### Apresentações
 
-- **NaCl 3%** (≈ 0,51 mEq/mL): 75 mL de NaCl 20% + 425 mL de água destilada = 500 mL.
 - Ampola de 10 mL de NaCl **20%** = 34 mEq de Na⁺ (3,4 mEq/mL) (RENAME). SF 0,9% = 0,154 mEq/mL.
 - Ampolas de 10 e 20 mL a 20% e de 10 mL a 10% (1,71 mEq/mL); só EV, dose individualizada (bula BR).
-
-### Velocidade máxima
-
-- Na hiponatremia, o limite é quanto o Na sobe: respeitar o teto acima (ESE).
 
 ### Quando redosar o exame
 

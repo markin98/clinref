@@ -6,7 +6,7 @@ marcas:
 uso: Infecções respiratórias e de pele, micobactérias e erradicação do *H. pylori*.
 alertas: **Inibidor forte do CYP3A: contraindicada com sinvastatina, lovastatina, ergotamina, lurasidona, cisaprida e pimozida** (bula EUA). **Prolonga o QT, com casos fatais** (bula BR).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -46,12 +46,17 @@ atualizado: 2026-12-30
 
 - São 15 mg/kg/dia, sem passar da dose do adulto (bula EUA).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: reconstituir os 500 mg em 10 mL de **ABD (só ela)** e passar para **pelo menos 250 mL** de SF, SG 5% ou Ringer lactato (bula BR).
+- Concentração: até 2 mg/mL (conta).
+- Correr: **pelo menos 60 min**; **nunca em bolus nem IM** (bula BR).
+- Cuidado: não adicionar outro fármaco à solução; diluída, 6 h em temperatura ambiente ou 48 h na geladeira (bula BR).
+
+### Apresentações
 
 - Comprimidos de 250 e 500 mg, com ou sem alimento (bula EUA).
-- **EV:** frasco-ampola de 500 mg; reconstituir em 10 mL de **água para injetáveis** (só ela) e diluir em pelo menos 250 mL de SF, SG 5% ou Ringer lactato (bula BR).
-- **Infundir em pelo menos 60 min. Nunca em bólus nem IM** (bula BR).
-- Diluída: 6 h em temperatura ambiente, 48 h na geladeira (bula BR).
+- Frasco-ampola de 500 mg (bula BR).
 
 ## Ajustes
 

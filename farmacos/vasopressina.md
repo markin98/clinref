@@ -6,7 +6,7 @@ marcas: Encrise
 uso: Choque vasodilatador (séptico e pós-cardiotomia) que segue hipotenso com volume e catecolamina.
 alertas: **Isquemia** coronariana, mesentérica, digital e de pele, mais com dose alta. **Coronariopata:** só com extrema cautela (bula BR). Ao suspender, pode surgir **diabetes insípido** transitório (poliúria e hipernatremia).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -26,6 +26,15 @@ atualizado: 2026-12-31
 
 - Mesmo desmame do choque séptico (bula EUA).
 
+### Preparo EV: infusão contínua no choque
+
+> [!dose] Solução de 0,1 U/mL: 0,01 U/min = 6 mL/h (conta)
+
+- Diluir: 50 U (2,5 mL) em 500 mL de SF 0,9% ou SG 5% = 0,1 U/mL; com restrição de volume, 100 U (5 mL) em 100 mL = 1 U/mL (bula EUA). Soluções do serviço: [Aminas vasoativas](#tema-aminas-vasoativas).
+- Correr em bomba: na de 0,1 U/mL, 0,03 U/min = 18 mL/h; na de 1 U/mL, 0,01 U/min = 0,6 mL/h (conta).
+- Cuidado: descartar a solução após 18 h em temperatura ambiente ou 24 h refrigerada (bula EUA).
+- Cuidado: **preferir veia central**: extravasamento causa necrose (bula BR).
+
 ### Parada cardíaca
 
 - Não faz parte do esquema atual: [parada cardiorrespiratória](#tema-parada-cardiorrespiratoria). A bula brasileira ainda cita 40 U EV em dose única (bula BR).
@@ -41,13 +50,9 @@ atualizado: 2026-12-31
 
 - Criança: 2,5–5 U a cada 6–8 h; infusão de 0,001–0,003 U/kg/h no pós-operatório (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 20 U/1 mL (bula BR: Encrise).
-- Diluir em SF 0,9% ou SG 5% para 0,1 U/mL (50 U em 500 mL) ou, com restrição de volume, 1 U/mL (100 U em 100 mL) (bula EUA).
-- Solução diluída: descartar após 18 h em temperatura ambiente ou 24 h refrigerada (bula EUA).
-- Diluições do serviço e vazão na bomba: [aminas vasoativas](#tema-aminas-vasoativas).
-- Preferir veia central: extravasamento causa necrose (bula BR).
 
 ## Ajustes
 

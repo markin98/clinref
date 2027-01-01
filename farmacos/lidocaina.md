@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: FV ou TV sem pulso que não reverte com o choque, como alternativa à amiodarona; arritmia ventricular com risco de vida.
 alertas: **Monitor contínuo: parar se o PR ou o QRS alargarem ou a arritmia piorar** (bula EUA). **Acumula na infusão longa:** reduzir à metade depois de 24 h; menos na insuficiência hepática e na renal grave (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -29,8 +29,21 @@ atualizado: 2026-12-30
 - Se a arritmia volta e não dá para usar VO: **infusão de 1–4 mg/min** (0,02–0,05 mg/kg/min) (bula EUA).
 - **Depois de 24 h de infusão, reduzir a velocidade à metade** (a depuração cai) (bula EUA).
 - Parar assim que o ritmo estabilizar ou ao primeiro sinal de toxicidade; raramente precisa passar de 24 h (bula EUA).
-- Bomba de infusão calibrada (bula EUA).
 - Conduta: [Arritmias e ECG](#tema-arritmias-ecg).
+
+### Preparo EV: bolus
+
+- Diluir: não precisa. Na de 2% (20 mg/mL), 1–1,5 mg/kg = {peso:0.05-0.075:mL:1:5}; na de 1%, o dobro do volume (conta). **Sem vasoconstritor.**
+- Correr: com pulso, 25–50 mg/min (bula EUA); na parada, em bolus.
+
+### Preparo EV: infusão contínua
+
+- Diluir: 1 g (50 mL da de 2%) em SG 5% até 1.000 mL = 1 mg/mL; 2 g até 1.000 mL = 2 mg/mL (bula EUA; o volume em mL é conta).
+- Correr: 1–4 mg/min = 60–240 mL/h na de 1 mg/mL; 30–120 mL/h na de 2 mg/mL (conta).
+- Pré-mistura americana em SG 5%: 4 mg/mL (15–60 mL/h = 1–4 mg/min) e 8 mg/mL (7,5–30 mL/h) (bula EUA).
+- Cuidado: bomba de infusão; diluir na hora; estável 24 h em SG 5% (bula EUA).
+- Cuidado: ECG contínuo; não acrescentar a equipo de sangue (pseudoaglutinação ou hemólise) (bula EUA).
+- A bula brasileira é de anestésico: não traz preparo antiarrítmico (bula BR).
 
 ### Pediatria
 
@@ -38,13 +51,11 @@ atualizado: 2026-12-30
 
 - Sem estudos; repetir o bolus se a infusão não começar em 15 min (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Frasco-ampola de 20 mL a 1% (10 mg/mL) = 200 mg ou a 2% (20 mg/mL) = 400 mg**, sem vasoconstritor (bula BR). No SUS: 10 e 20 mg/mL (RENAME).
 - A bula brasileira é de **anestésico** (local e regional): não traz uso antiarrítmico nem dose para arritmia; as doses acima vêm de diretriz e da bula americana (bula BR).
 - O frasco-ampola tem metilparabeno (bula BR).
-- Bula americana: pré-mistura em SG 5% a 4 mg/mL (15–60 mL/h = 1–4 mg/min) e 8 mg/mL (7,5–30 mL/h) (bula EUA).
-- Não acrescentar a equipo de sangue (pseudoaglutinação ou hemólise) (bula EUA).
 
 ## Ajustes
 

@@ -3,9 +3,9 @@ titulo: Sedação paliativa e últimos dias de vida
 area: pal
 ordem: 22
 tags: cuidados paliativos sedação paliativa sintoma refratário fim de vida terminalidade midazolam clorpromazina fenobarbital
-fontes: ms-cp-2023
+fontes: ms-cp-2023, cristalia-longactil-inj
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 Use no paciente em fim de vida: para ajustar a prescrição e, diante de sintoma refratário, para conduzir a sedação paliativa.
@@ -37,7 +37,7 @@ Use no paciente em fim de vida: para ajustar a prescrição e, diante de sintoma
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Midazolam](#farmaco-midazolam) | Bolus 2–5 mg; infusão 1 mg/h (solução 1 mg/mL). Desconforto: repetir o bolus e subir 1 mg/h, de hora em hora; máx. 20 mg/h | 1ª escolha | Menos no idoso, renal e caquético; mais em usuário de benzodiazepínico ou álcool. |
-| [Clorpromazina](#farmaco-clorpromazina) | 12,5 mg, reavaliar em 4 h; manter 12,5 mg 8/8 h e escalonar 25 → 50 mg 8/8 h se preciso | Sem [midazolam](#farmaco-midazolam) ou bomba; ou somada no máximo do midazolam | Preferir EV. **SC só sem EV** (a ficha registra bula que proíbe SC): diluir em 100 mL, correr em 1 h, vigiar o local. |
+| [Clorpromazina](#farmaco-clorpromazina) | 12,5 mg, reavaliar em 4 h; manter 12,5 mg 8/8 h e escalonar 25 → 50 mg 8/8 h se preciso | Sem [midazolam](#farmaco-midazolam) ou bomba; ou somada no máximo do midazolam | Preferir EV (MS; fora da bula, que só aprova IM). **SC só sem EV** (a ficha registra bula que proíbe SC): diluir em 100 mL, correr em 1 h, vigiar o local. |
 | [Fenobarbital](#farmaco-fenobarbital) | 12,5–25 mg 6/6 h, titular até 3 mg/kg/dia; EV lento ou hipodermóclise | 3ª escolha; suspender os anteriores | Acesso exclusivo. A bula dos EUA alerta para necrose na via SC. |
 
 > [!aviso] **Opioide não é sedativo**: manter para dor e dispneia; rebaixamento por opioide é intoxicação.

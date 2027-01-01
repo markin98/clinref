@@ -8,7 +8,7 @@ marcas: Genéricos
 uso: Hipocalcemia aguda; hipercalemia com alteração no ECG (estabiliza a membrana, não baixa o K); intoxicação por magnésio; adjuvante na intoxicação por bloqueador de canal de cálcio.
 alertas: **Contraindicado:** hipercalcemia; recém-nascido (≤ 28 dias) recebendo ceftriaxona (bula EUA). **Injeção rápida:** hipotensão, bradicardia, arritmia e parada; correr com monitor (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -37,19 +37,25 @@ atualizado: 2026-12-30
 
 - Dose: [Toxíndromes e antídotos](#tema-toxindromes-antidotos).
 
+### Preparo EV: bólus
+
+- Diluir: em SG 5% ou SF 0,9%, a 10–50 mg/mL (1 g em 20 a 100 mL) (bula EUA).
+- Correr: **no máximo 200 mg/min** no adulto e 100 mg/min na criança (bula EUA). Exceção é o esquema da UKKA na hipercalemia.
+- Cuidado: monitor com ECG; **não misturar com ceftriaxona, bicarbonato, fosfato nem minociclina** (bula EUA). Incompatível com anfotericina B, cefalotina, cefamandol, novobiocina, dobutamina e tetraciclina (bula BR). Acesso venoso seguro.
+
+### Preparo EV: infusão contínua
+
+- Diluir: em SG 5% ou SF 0,9%, a 5,8–10 mg/mL (bula EUA).
+- Correr: em mg/h, como na dose acima, em bomba.
+- Cuidado: usar logo depois de diluir (bula EUA); se houver cristais na ampola, redissolver em água morna (bula BR).
+
 ### Cálculo do déficit
 
 - Cálcio corrigido pela albumina: [calculadora](#ferramenta-calcio-corrigido).
 
-### Diluição e acesso
+### Apresentações
 
 - Ampola de 10 mL = 1 g (100 mg/mL) = 93 mg de cálcio elementar = **4,65 mEq** de Ca²⁺ (bula EUA).
-- **Diluir em SG 5% ou SF 0,9%:** bolus a 10–50 mg/mL (1 g em 20–100 mL); infusão contínua a 5,8–10 mg/mL (bula EUA).
-- Acesso venoso seguro (bula EUA).
-
-### Velocidade máxima
-
-- **Bolus: no máximo 200 mg/min** no adulto (bula EUA). Exceção é o esquema da UKKA na hipercalemia.
 
 ### Quando redosar o exame
 

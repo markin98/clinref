@@ -6,7 +6,7 @@ marcas: Decadron; genéricos (fosfato dissódico de dexametasona), Maxidex (col�
 uso: Meningite bacteriana (adjuvante), edema cerebral por tumor, crise grave de asma, COVID-19 com oxigênio, náusea e vômito.
 alertas: **Não repõe mineralocorticoide:** na crise adrenal, usar hidrocortisona. **Imunossupressão:** infecção grave e mascarada (bula ES/EUA).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -76,6 +76,12 @@ Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de ba
 - Não usar em tuberculose de pele, varicela, fungo ou herpes simples (pcdt-dermatite-atopica-2025).
 - Conduta: [Dermatites e eczema](#tema-dermatite-eczema).
 
+### Preparo EV: injeção ou gotejamento
+
+- Diluir: vai direto da ampola, ou em SF 0,9% ou soro glicosado (bula BR); a europeia cita 250 ou 500 mL (bula ES).
+- Correr: injeção em **2–3 min** (bula ES). Dose muito alta: infusão em 30 min (bula ES).
+- Cuidado: rápido dá formigamento. Diluída, usar em 24 h (bula BR). Não misturar com outros medicamentos (bula ES). No recém-nascido, diluente sem conservante (bula BR).
+
 ### Equivalência
 
 {{tabela:corticoides}}
@@ -93,13 +99,12 @@ Doses injetáveis em **fosfato** de dexametasona (1,2 mg de fosfato = 1 mg de ba
 - Uso no crescimento só com indicação estrita: suprime a adrenal e atrasa o crescimento (bula ES/EUA).
 - Prematuro: risco de dano neurológico e miocardiopatia hipertrófica (bula ES/EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de 4 mg/mL: 2,5 mL = 10 mg (RENAME).
 - Ampolas de 2 mg/mL (1 mL) e 4 mg/mL (2,5 mL): EV, IM, intra-articular ou intralesional; no choque, só EV (bula BR).
 - Comprimido de 4 mg e elixir de 0,1 mg/mL (RENAME).
 - Creme 0,1%, colírio e pomada oftálmica 0,1% (RENAME).
-- **EV em 2–3 min** (rápido dá formigamento); pode ser IM ou diluída em SF ou SG (bula ES/EUA).
 
 ### Colírio e pomada 0,1% — inflamação ocular
 

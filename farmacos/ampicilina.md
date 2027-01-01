@@ -7,7 +7,7 @@ marcas:
 uso: Infecções por germes sensíveis, com destaque para *Listeria* e enterococo (meningite e endocardite).
 alertas: **Anafilaxia**, às vezes fatal: perguntar por alergia a penicilina e cefalosporina antes da 1ª dose (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -55,13 +55,22 @@ atualizado: 2026-12-30
 - Estreptococo beta-hemolítico: no mínimo 10 dias. Pneumonia: 10–14 dias. Endocardite: 4–6 semanas (CIMA).
 - Nas demais, manter pelo menos 48–72 h depois de sumirem os sintomas ou negativarem as culturas (bula BR).
 
-### Apresentações e preparo
+### Preparo EV: injeção direta
+
+- Diluir: frasco de 500 mg ou 1 g em 3 mL de ABD (bula BR).
+- Correr: **500 mg em 3–5 min; 1 g em 10–15 min**; mais rápido pode dar convulsão (bula BR).
+- Cuidado: usar logo após o preparo; não misturar com aminoglicosídeo na mesma seringa (bula BR).
+
+### Preparo EV: infusão (frasco de 2 g)
+
+- Diluir: reconstituir em 10 mL de ABD e diluir em SF até 30 mg/mL (2 g em pelo menos 70 mL, conta) (CIMA).
+- Correr: **20–30 min** (CIMA).
+- A bula brasileira não descreve infusão.
+
+### Apresentações
 
 - Frascos de 500 mg e 1 g (bula BR); de 2 g na ficha europeia (CIMA).
-- **EV direta:** reconstituir com 3 mL de água; 500 mg em 3–5 min, **1 g em 10–15 min**; mais rápido pode dar convulsão (bula BR).
-- **IM:** 3 mL de água, no quadrante superior externo do glúteo (bula BR).
-- Frasco de 2 g: 10 mL de água; infusão em 20–30 min, em SF até 30 mg/mL (CIMA).
-- Usar logo após o preparo; não misturar com aminoglicosídeo na mesma seringa (bula BR).
+- **IM:** 3 mL de ABD, no quadrante superior externo do glúteo (bula BR).
 
 ## Ajustes
 

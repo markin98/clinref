@@ -4,9 +4,9 @@ classe_app: TX
 subclasse: Relaxante muscular de ação direta (antídoto da hipertermia maligna)
 marcas: Dantrolen
 uso: Crise de hipertermia maligna (e profilaxia no suscetível); uso fora de bula na síndrome neuroléptica maligna grave.
-alertas: **Hipertermia maligna: dar já**, junto com parar o agente desencadeante. **Não associar a verapamil** (ou diltiazem): hipercalemia e colapso. Reconstituir **só com água** (60 mL por frasco de 20 mg).
+alertas: **Hipertermia maligna: dar já**, junto com parar o agente desencadeante. **Não associar a verapamil** (ou diltiazem): hipercalemia e colapso. Reconstituir **só com água** para injetáveis.
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -40,15 +40,25 @@ atualizado: 2026-12-31
 - Quando considerar: [emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas); junto, [bromocriptina](#farmaco-bromocriptina).
 - Na hipertermia por calor ou exertional, não serve: [emergências de temperatura](#tema-emergencias-temperatura).
 
-### Apresentações e preparo
+### Preparo EV: crise (bólus)
 
-- Frasco-ampola de 20 mg de pó + diluente de 60 mL (bula BR: Dantrolen); 0,33 mg/mL depois de reconstituído.
-- Agitar até ficar límpido; **não** usar SG 5%, SF 0,9% nem solução ácida (bula BR).
-- 70 kg a 2,5 mg/kg = 175 mg = **9 frascos**: chamar gente só para diluir.
-- Proteger da luz; usar em até 6 h (bula BR).
-- Infusão rápida em bólus contínuo na crise (bula EUA). pH alto: evitar extravasamento (bula BR).
+- Diluir: cada frasco de 20 mg em **60 mL de água para injetáveis** sem conservante; agitar até ficar límpido (bula BR). **Não usar SF 0,9%, SG 5% nem solução ácida.**
+- Concentração: 0,33 mg/mL (bula BR).
+- Quantos frascos (conta): 70 kg a 2,5 mg/kg = 175 mg = **9 frascos** (540 mL). Chamar gente só para diluir.
+- Correr: rápido, em bólus repetidos até os sinais cederem (bula EUA; EMHG 2024).
+- Cuidado: pH alto, evitar extravasamento. Proteger da luz, manter de 15 a 30 °C e usar em até 6 h (bula BR).
+
+### Preparo EV: profilaxia
+
+- Diluir: como na crise e passar os frascos reconstituídos para uma **bolsa plástica** estéril; em frasco de vidro grande pode precipitar (bula BR).
+- Correr: em cerca de 1 h (bula BR).
+- Cuidado: os mesmos da crise.
+
+### Apresentações
+
+- Frasco-ampola de 20 mg de pó + diluente de 60 mL (bula BR: Dantrolen).
 - Existe nos EUA a suspensão de 250 mg reconstituída com 5 mL (Ryanodex, bula EUA).
-- O grupo europeu recomenda 36 frascos de imediato e mais 24 em até 1 h onde há anestesia desencadeante (citado na diretriz japonesa de 2025).
+- Estoque: o grupo europeu recomenda 36 frascos de imediato e mais 24 em até 1 h onde há anestesia desencadeante (citado na diretriz japonesa de 2025).
 
 ## Ajustes
 

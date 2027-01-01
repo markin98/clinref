@@ -6,7 +6,7 @@ marcas:
 uso: Infecções por anaeróbios, estreptococo e estafilococo sensível; opção na alergia a penicilina.
 alertas: **Colite por *C. difficile***, que pode ser fatal: diarreia durante ou depois do uso pede investigar (bula EUA). **Não trata meningite**: quase não chega ao liquor (bula EUA).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -54,12 +54,19 @@ atualizado: 2026-12-31
 - Para acne leve a moderada localizada, **sempre com peróxido de benzoíla** (ou retinoide); sozinha, gera resistência (sbp-acne-2025).
 - Conduta: [Acne](#tema-acne).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: **sempre diluída**; 300 ou 600 mg em 50 mL; 900 mg em 50–100 mL; 1.200 mg em 100 mL (bula BR).
+- Concentração: **no máximo 18 mg/mL** (bula BR).
+- Correr: **no máximo 30 mg/min**: 300 mg em 10 min; 600 mg em 20 min; 900 mg em 30 min; 1.200 mg em 40 min (bula BR).
+- Diluente: SG 5%, SF 0,9% ou Ringer lactato (bula EUA; a brasileira não diz qual).
+- Cuidado: não passar de 1.200 mg numa infusão de 1 h; usar logo após diluir (bula BR).
+- Cuidado: **incompatível** com ampicilina, fenitoína, barbitúricos, aminofilina, gluconato de cálcio e sulfato de magnésio (bula EUA).
+
+### Apresentações
 
 - Ampolas de 150 mg/mL (2, 4 e 6 mL) (bula BR); cápsulas de 150 e 300 mg (bula EUA).
 - **IM:** sem diluir; não passar de 600 mg por injeção (bula BR).
-- **EV:** sempre diluída, até 18 mg/mL e no máximo 30 mg/min (bula BR).
-- 300 mg em 50 mL em 10 min; 600 mg em 50 mL em 20 min; 900 mg em 50–100 mL em 30 min; 1.200 mg em 100 mL em 40 min (bula BR).
 
 ## Ajustes
 

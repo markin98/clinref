@@ -6,7 +6,7 @@ marcas: Solu-Cortef; genéricos
 uso: Crise adrenal e insuficiência adrenal, choque séptico, crise tireotóxica e coma mixedematoso; adjuvante em anafilaxia e asma.
 alertas: **Crise adrenal não espera exame:** dar na hora (Endocrine Society). **Nunca por via intratecal** (bula EUA).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -39,7 +39,7 @@ atualizado: 2026-12-31
 
 > [!dose] 100–500 mg EV ou IM, repetir 2/2, 4/4 ou 6/6 h (bula BR)
 
-- EV de preferência; 100 mg em 30 s; 500 mg ou mais em 10 min (bula BR).
+- EV de preferência (bula BR).
 - Manutenção, se necessária, não menor que 25 mg/dia (bula BR).
 - Dose alta só até estabilizar, em geral não além de 48–72 h (bula EUA).
 
@@ -50,6 +50,18 @@ atualizado: 2026-12-31
 - Acetato de hidrocortisona creme 10 mg/g, baixa potência, no SUS (pcdt-dermatite-atopica-2025).
 - Não usar em lesão tuberculosa, sifilítica ou viral, rosácea, dermatite perioral nem em reação vacinal (pcdt-dermatite-atopica-2025).
 - Conduta: [Dermatites e eczema](#tema-dermatite-eczema).
+
+### Preparo EV: injeção
+
+- Diluir: reconstituir com água para injetáveis, 100 mg em 2 mL e 500 mg em 4 mL (bula BR).
+- Correr: 100 mg em 30 s; 500 mg ou mais em 10 min (bula BR).
+- Cuidado: não misturar com outros fármacos (bula EUA). Reconstituída, vale 24 h em temperatura ambiente ou 3 dias na geladeira (bula BR).
+
+### Preparo EV: infusão
+
+- Diluir: depois de reconstituir, 100 mg em 100 a 1.000 mL e 500 mg em 500 a 1.000 mL de SG 5% ou SF 0,9% (bula BR).
+- Correr: na crise adrenal, a dose das 24 h contínua, como acima (Endocrine Society).
+- Cuidado: diluída, 24 h em temperatura ambiente (bula BR).
 
 ### Equivalência
 
@@ -75,13 +87,10 @@ atualizado: 2026-12-31
 - Até 7–10 dias; decidir resgate no 3º dia.
 - Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
 
-### Apresentações e preparo
+### Apresentações
 
 - Frasco-ampola de pó de 100 mg e de 500 mg (RENAME).
 - Creme de acetato de hidrocortisona 1% (RENAME).
-- Reconstituir em água para injetáveis: 100 mg em 2 mL, 500 mg em 4 mL; usar em 24 h (bula BR).
-- Infusão: depois de reconstituir, diluir em 100–1.000 mL de SG 5% ou SF (bula BR).
-- Não misturar com outros fármacos (bula EUA).
 
 ## Ajustes
 

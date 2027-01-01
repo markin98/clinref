@@ -51,12 +51,23 @@ atualizado: 2027-01-01
 - Bula dos EUA: máximo de 20 mcg (bula EUA); a brasileira não cita teto.
 - Conduta: [Reversão de anticoagulação](#tema-reversao-anticoagulacao).
 
-### Apresentações e preparo
+### Preparo EV: hemostasia
+
+- Diluir: em SF 0,9%, 50 mL acima de 10 kg e 10 mL até 10 kg (bula BR; bula EUA).
+- Correr: em 15–30 min (bula BR).
+- Cuidado: usar logo após diluir; vigiar pressão e pulso durante a infusão (bula BR; bula EUA).
+
+### Preparo EV: injeção direta (sódio, diabetes insípido)
+
+- Diluir: vai sem diluir no diabetes insípido (bula EUA); na correção do sódio, a fonte não diz.
+- Correr: a fonte não diz o tempo.
+- Cuidado: não guardar a ampola aberta (bula BR).
+
+### Apresentações
 
 - Comprimido de 0,1 e 0,2 mg (CMED).
 - Spray nasal 0,1 mg/mL (10 mcg por jato) e solução nasal com túbulo graduado (0,05 mL = 5 mcg) (bula).
 - Ampola de 4 mcg/mL (EV, IM, SC) e de 15 mcg/mL (EV ou SC, hemostasia) (bula).
-- Infusão: diluir em SF, 50 mL acima de 10 kg e 10 mL até 10 kg (ampola de 4 mcg/mL) (bula).
 - Comida reduz em 40% a absorção oral (bula).
 - Geladeira: ampolas e solução nasal; comprimido e spray em temperatura ambiente; frasco nasal vale 2 meses depois de aberto (bula).
 

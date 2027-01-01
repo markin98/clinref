@@ -6,7 +6,7 @@ marcas: Instituto Butantan
 uso: Profilaxia do tétano em ferimento de risco e tratamento do tétano.
 alertas: **Contraindicado na alergia a soro heterólogo ou a equídeos: usar imunoglobulina** (CRIE). **Risco de anafilaxia** (MS).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -26,11 +26,16 @@ atualizado: 2026-12-31
 - Na alergia, imunodepressão ou no lugar do soro: [imunoglobulina antitetânica](#farmaco-imunoglobulina-antitetanica) (MS).
 - Não neutraliza a toxina já fixada no sistema nervoso nem elimina o bacilo: tratar a ferida e dar antibiótico (bula).
 
-### Apresentações e preparo
+### Preparo EV: tratamento do tétano
+
+- Diluir: todos os frascos em 250 ou 500 mL de SF 0,9% ou SG 5% (MS).
+- Correr: gotejamento lento, **15 a 20 gotas/min** (MS); em macrogotas, cerca de 45 a 60 mL/h (conta).
+- Cuidado: observar por cerca de 2 h (MS). Reação: ver Segurança.
+
+### Apresentações
 
 - Butantan: frasco-ampola de 5 mL com 5.000 UI (bula). O MS cita também 2 mL (5.000 UI) e 10 mL (10.000 ou 20.000 UI) (MS).
-- **IM** (em duas massas musculares) ou **EV**, diluído em SF 0,9% ou SG 5% (MS).
-- EV: todos os frascos em 250 ou 500 mL, gotejamento lento (15 a 20 gotas/min) (MS).
+- Vias: **IM** (em duas massas musculares) ou **EV** diluído (MS).
 - Guardar de 2 a 8 °C, não congelar; usar logo após abrir (bula).
 
 ## Ajustes

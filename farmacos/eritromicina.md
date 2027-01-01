@@ -6,7 +6,7 @@ marcas:
 uso: Alternativa na alergia a penicilina; pró-cinético antes da endoscopia na hemorragia digestiva; pomada oftálmica.
 alertas: **Alonga o QT: torsades, com mortes** (bula EUA). **Inibidor forte de interações (CYP3A)**: não usar com sinvastatina, lovastatina, pimozida ou ergotamínicos (bula EUA).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -60,12 +60,17 @@ atualizado: 2026-12-31
 - Infecção superficial de conjuntiva e córnea; também profilaxia da oftalmia neonatal (bula EUA).
 - Ver [Blefarite, hordéolo e calázio](#tema-blefarite-hordeolo-calazio).
 
-### Apresentações e preparo
+### Preparo EV: infusão
+
+- Diluir: lactobionato 500 mg (bula dos EUA; apresentação brasileira não conferida) em 10 mL de **ABD, sem conservante nem sal** (50 mg/mL) e depois diluir (bula EUA).
+- Concentração: intermitente 1–5 mg/mL, em pelo menos 100 mL; contínua 1 mg/mL (bula EUA).
+- Correr: intermitente em **20–60 min**, ou contínua; **nunca em bolus** (bula EUA).
+- Cuidado: reconstituída, 24 h em temperatura ambiente ou 2 semanas na geladeira; veia pode irritar (bula EUA).
+
+### Apresentações
 
 - Estolato: comprimido de 500 mg; suspensão de 25 e 50 mg/mL (bula; MS).
 - De preferência em jejum para os comprimidos de base (bula EUA).
-- EV (lactobionato 500 mg; bula dos EUA, apresentação brasileira não conferida): reconstituir com 10 mL de água para injeção; diluir a 1–5 mg/mL em pelo menos 100 mL.
-- **Nunca em bolus**: correr em 20–60 min ou contínua (bula EUA).
 
 ## Ajustes
 

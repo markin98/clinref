@@ -9,7 +9,7 @@ alta_vigilancia: sim
 uso: Indução da intubação e da anestesia, sobretudo quando se quer preservar a PA; não tem efeito analgésico.
 alertas: **Suprime cortisol e aldosterona por 6–8 h, sem resposta ao ACTH: só dose única, nunca em infusão** (bula BR). Mioclonias são frequentes (bula BR).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -24,15 +24,19 @@ atualizado: 2026-12-30
 - Contra os outros indutores, mortalidade e hipotensão foram iguais (SCCM). Não dar corticoide para compensar a supressão adrenal (SCCM); a bula brasileira manda considerar cortisol em estresse grave, sobretudo com disfunção adrenal (bula BR).
 - Conduta: [Intubação em sequência rápida](#tema-intubacao-sequencia-rapida).
 
+### Preparo EV: bolus (indução)
+
+- Diluir: não precisa; a ampola de 2 mg/mL vem pronta (bula BR).
+- Correr: injeção lenta; no debilitado, 10 mL em 1 min. A bula não dá outro tempo (bula BR).
+- Cuidado: só EV; **não misturar com outros produtos**. Deitado e com acesso garantido; dói mais em veia fina (bula BR).
+
 ### Pediatria
 
 - Menor de 15 anos: pode precisar de até 30% a mais que o adulto (bula BR). A bula americana não recomenda abaixo de 10 anos (bula EUA).
 
-### Apresentações e preparo
+### Apresentações
 
 - Ampola de **20 mg/10 mL (2 mg/mL)**, pronta para uso (bula BR). {peso:0.15:mL:1:30} = 0,3 mg/kg.
-- Só EV; não misturar com outros produtos (bula BR).
-- Dói mais em veia fina (bula BR). No debilitado, injetar lento (10 mL em 1 min), deitado e com acesso garantido (bula BR).
 
 ## Ajustes
 

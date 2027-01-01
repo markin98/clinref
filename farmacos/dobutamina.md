@@ -10,7 +10,7 @@ alta_vigilancia: sim
 uso: Suporte inotrópico de curto prazo na descompensação cardíaca por contratilidade reduzida; no choque, quando a hipoperfusão persiste com volume e PA já corrigidos, em geral associada à noradrenalina.
 alertas: **Corrigir a hipovolemia antes** (bula EUA). **Pode subir muito a frequência e a PA sistólica** e acelerar a resposta ventricular na FA (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -24,7 +24,16 @@ atualizado: 2026-12-30
 - Titular por frequência, ectopia, PA, diurese e, se possível, pressões de enchimento e débito (bula EUA).
 - **FA com resposta rápida: digitalizar antes de começar** (bula EUA).
 - Retirar aos poucos: parar de repente pode causar hipotensão (bula BR).
-- Conduta: [Choque](#tema-choque) e [Choque cardiogênico](#tema-choque-cardiogenico); preparo em [Aminas vasoativas](#tema-aminas-vasoativas).
+- Conduta: [Choque](#tema-choque) e [Choque cardiogênico](#tema-choque-cardiogenico).
+
+### Preparo EV: infusão contínua
+
+- Diluir: 1 ampola (250 mg) até 1.000 mL = 250 mcg/mL; até 500 mL = 500 mcg/mL; até 250 mL = 1.000 mcg/mL (bula BR).
+- Diluente: SG 5% ou 10%, SF 0,9%, SG 5% em SF ou Ringer lactato (bula BR).
+- **Não passar de 5.000 mcg/mL** (250 mg em 50 mL) (bula BR).
+- Correr: em bomba (bula BR); soluções do serviço e mL/h em [Aminas vasoativas](#tema-aminas-vasoativas).
+- Cuidado: veia calibrosa ou central; usar em até 24 h; cor rósea indica oxidação leve, sem perda de potência (bula BR).
+- Cuidado: **não misturar com bicarbonato nem solução alcalina**, heparina, hidrocortisona, cefazolina ou penicilina (bula BR).
 
 ### Pediatria
 
@@ -32,13 +41,9 @@ atualizado: 2026-12-30
 
 - Guiar pela resposta clínica (bula BR).
 
-### Apresentações e preparo
+### Apresentações
 
 - **Ampola de 20 mL = 250 mg (12,5 mg/mL)**, só em infusão (bula BR). No SUS: 12,5 mg/mL (RENAME).
-- **Diluente:** SG 5% ou 10%, SF 0,9%, SG 5% em SF ou Ringer lactato (bula BR).
-- 250 mg em 1.000 mL = 250 mcg/mL; em 500 mL = 500; em 250 mL = 1.000 mcg/mL. **Não passar de 5.000 mcg/mL** (250 mg em 50 mL) (bula BR).
-- Usar em até 24 h; cor rósea indica oxidação leve, sem perda de potência; bomba de infusão, em veia calibrosa ou central (bula BR).
-- **Não misturar com bicarbonato nem solução alcalina**, heparina, hidrocortisona, cefazolina ou penicilina (bula BR).
 
 ## Ajustes
 
