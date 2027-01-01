@@ -320,6 +320,8 @@ details.ar .row:hover{border-left-color:var(--cat)}
 .res{position:sticky;bottom:calc(96px + env(safe-area-inset-bottom));z-index:3;margin:16px 0;border-radius:22px;padding:14px 18px;background:var(--ink);color:var(--bg);display:flex;align-items:center;gap:14px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
 .res .sc{font-size:34px;font-weight:700;line-height:1}
 .res .lv{font-size:14px;line-height:1.35}
+/* Detalhe em várias linhas: vai para baixo do número, na largura toda. */
+.res:has(.lv br){flex-direction:column;align-items:flex-start;gap:6px}
 .fld{display:flex;flex-direction:column;gap:6px;margin:12px 0}
 .fld label{font-size:13px;font-weight:600;color:var(--mut)}
 .fld select,.fld input{min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--card2);padding:0 14px;font-size:16px}
@@ -828,8 +830,8 @@ atls:consulta('Classes de choque hemorrágico',`<p>Perda de sangue estimada no t
 sodio:calcular({t:'Sódio — hipo e hipernatremia',intro:'Quanto cada solução muda o sódio (fórmula de Adrogué–Madias) e o déficit de água livre.',
  campos:[['peso','Peso (kg)',{peso:true}],['sexo','Sexo',SEXO],['idade','Idade',IDADE],['na','Na⁺ atual (mEq/L)']],
  conta(v){if(v.peso==null||v.na==null)return null;const a=ACT(v),d=s=>(s-v.na)/(a+1),f=n=>nf(n,1);
-  if(v.na<135)return[f(d(513)/10)+' mEq/L',`a cada <b>100 mL de NaCl 3%</b> · água corporal ${f(a)} L<br>150 mL de NaCl 3%: +${f(d(513)*.15)} · 1 L de SF 0,9%: ${d(154)>=0?'+':''}${f(d(154))} mEq/L`];
-  if(v.na>145){const def=a*(v.na/140-1);return[f(def)+' L',`de déficit de água livre · repor em 48–72 h (${nf(def*1000/72,0)}–${nf(def*1000/48,0)} mL/h, mais as perdas)<br>1 L de SG 5%: ${f(d(0))} mEq/L`]}
+  if(v.na<135)return[f(d(513)/10)+' mEq/L',`a cada <b>100 mL de NaCl 3%</b><br><br>150 mL de NaCl 3%: <b>+${f(d(513)*.15)} mEq/L</b><br>1 L de SF 0,9%: <b>${d(154)>=0?'+':''}${f(d(154))} mEq/L</b><br><br>Água corporal: ${f(a)} L`];
+  if(v.na>145){const def=a*(v.na/140-1);return[f(def)+' L',`de déficit de água livre<br>Repor em 48–72 h: ${nf(def*1000/72,0)}–${nf(def*1000/48,0)} mL/h, mais as perdas<br><br>1 L de SG 5%: <b>${f(d(0))} mEq/L</b>`]}
   return['Normal','Na⁺ entre 135 e 145 mEq/L']},
  depois:`<div class="cl warn"><b>Hiponatremia — limite de correção:</b> até 10 mEq/L nas primeiras 24 h e 8 mEq/L a cada 24 h depois; passou do limite, baixar de novo o sódio. Máximo de <b>8 mEq/L em 24 h</b> se Na &lt; 105, etilismo, desnutrição, hepatopatia ou hipocalemia. O aumento real pode superar o calculado: dosar o sódio com frequência.</div><div class="cl info"><b>Sintoma grave</b> (vômitos, convulsão, Glasgow ≤ 8): NaCl 3% 150 mL em 20 min, dosar o sódio e repetir até 2 vezes, ou até subir 5 mEq/L.</div><div class="cl warn"><b>Hipernatremia:</b> baixar no máximo 10 mEq/L em 24 h (até 0,5 mEq/L por hora). Hipovolemia ou choque: cristaloide isotônico antes de repor água livre.</div><a class="go" href="#tema-disturbi-sodio">Distúrbios do sódio${I.chev}</a>`,
  fonte:lnk('Diretriz europeia de hiponatremia, 2014','https://doi.org/10.1530/EJE-13-1020')+' · '+lnk('StatPearls — Hypernatremia','https://www.ncbi.nlm.nih.gov/books/NBK441960/')+'. Água corporal: 0,6 (homem), 0,5 (mulher), 0,5 e 0,45 a partir dos 65 anos.'}),
