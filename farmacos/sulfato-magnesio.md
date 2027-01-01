@@ -63,7 +63,7 @@ atualizado: 2027-01-01
 - Diluir: 2 g (4 mL a 50%) até pelo menos 10 mL, para não passar de 20% (bula BR).
 - Correr: em 10 min: [conduta](#tema-arritmias-ecg).
 
-### Diluição e acesso
+### Apresentações
 
 - Ampola de 10 mL a **50%** = 5 g (4,05 mEq/mL de Mg²⁺) e a **10%** (0,81 mEq/mL) (RENAME).
 - **EV: diluir a ≤ 20%** em SG 5% ou SF 0,9% (bula BR).
