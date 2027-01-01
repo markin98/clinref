@@ -259,7 +259,9 @@ nunca um arquivo novo.
 - **Doses em mg/dia**, salvo indicação explícita em contrário.
 - **Negrito** reservado ao que muda conduta (dose-alvo, contraindicação, interação maior).
 - Uma afirmação clínica por linha nas tabelas; evitar parágrafo dentro de célula.
-- Nomes comerciais só quando ajudam o reconhecimento no Brasil.
+- Nomes comerciais só quando ajudam o reconhecimento no Brasil. A lista completa do país não se escreve à mão:
+  `python3 scripts/marcas_cmed.py` baixa os dados da Anvisa e grava `_marcas-cmed.json`; em `marcas:` ficam as
+  principais, que aparecem primeiro no card.
 - Títulos em nível `##` e `###` apenas — mantém os âncoras estáveis para links cruzados.
 - Links entre fichas sempre relativos (`x.md`, mesma pasta), para funcionar no GitHub e em build estático.
 

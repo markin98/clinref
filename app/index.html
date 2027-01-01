@@ -551,8 +551,12 @@ const ref=h=>{const[k,...r]=h.split('-');const id=r.join('-');
  return null};
 const areaName=a=>(AREAS.find(x=>x[0]===a)||[,''])[1];
 /* Marcas no card: no máximo 3 e "+N"; a que foi digitada vem primeiro. A lista completa fica na ficha. */
-function marcasCard(d,q=[]){const l=d.b.split(/[,;](?![^()]*\))/).filter(m=>!/\(EUA\)/.test(m)).map(m=>m.replace(/\([^)]*\)/g,'').trim()).filter(m=>m&&!/^gen[ée]ric/i.test(m));
- const bate=m=>q.some(w=>norm(m).split(/[^a-z0-9]+/).some(p=>p.startsWith(w)));l.sort((a,b)=>bate(b)-bate(a));
+/* Todas as marcas conhecidas: as do Brasil (Anvisa) e as escritas na ficha. */
+const marcasFicha=d=>d.b.split(/[,;](?![^()]*\))/).filter(m=>!/\(EUA\)/.test(m)).map(m=>m.replace(/\([^)]*\)/g,'').trim()).filter(m=>m&&!/^gen[ée]ric/i.test(m));
+const todasMarcas=d=>[d.b,...(d.bc||[])].join(' ');
+function marcasCard(d,q=[]){const br=d.bc||marcasFicha(d),bate=m=>q.some(w=>norm(m).split(/[^a-z0-9]+/).some(p=>p.startsWith(w)));
+ /* Marca só da ficha (estrangeira) entra quando é a que foi digitada. */
+ const l=[...new Set([...br,...marcasFicha(d).filter(bate)])].sort((a,b)=>bate(b)-bate(a));
  return l.slice(0,3).join(' · ')+(l.length>3?` +${l.length-3}`:'')}
 function linhaFarmaco(d,q=[],tr=''){const m=marcasCard(d,q);
  return`<a class="row" data-tone="${paletteForArea(d.k)}" href="#farmaco-${d.id}"><span class="tx"><span class="nome"><span>${esc(d.n)}</span><span class="tag">${esc(C[d.k]||d.k)}</span></span>${m?`<span class="marcas">${esc(m)}</span>`:''}<small class="sub">${esc(d.s)}</small>${tr?`<small>${esc(tr)}</small>`:''}</span>${I.chev}</a>`}
@@ -608,7 +612,7 @@ function condutas(){
 function farmacos(){
  $('fchips').innerHTML=[['','Todos'],...Object.entries(C).filter(([k])=>D.some(x=>x.k===k))].map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k===fcls}">${v}</button>`).join('');
  const q=norm($('fq').value).trim();
- const r=D.filter(x=>(!fcls||x.k===fcls)&&(!q||norm(x.n+' '+x.b+' '+x.s+' '+x.u).includes(q))).sort((a,b)=>a.n.localeCompare(b.n,'pt'));
+ const r=D.filter(x=>(!fcls||x.k===fcls)&&(!q||norm(x.n+' '+todasMarcas(x)+' '+x.s+' '+x.u).includes(q))).sort((a,b)=>a.n.localeCompare(b.n,'pt'));
  let L='',o='';
  for(const x of r){const l=norm(x.n)[0].toUpperCase();if(l!==L){L=l;o+=`<p class="letter">${l}</p>`}o+=linhaFarmaco(x,q.split(/\s+/).filter(Boolean))}
  $('flist').innerHTML=`<div class="rows">${o||'<p class="empty">Nenhum fármaco com esse filtro.</p>'}</div>`;
@@ -682,12 +686,12 @@ function farmaco(id){const x=D.find(d=>d.id===id);if(!x)return null;
  const sel=(x.sel||[]).map(([n,v])=>`<span class="tag sel">${esc(n)}${v?': '+esc(v):''}</span>`).join('');
  const em=(x.em||[]).length?`<h3>Usado nas condutas</h3><div class="rows">${x.em.map(k=>row('tema-'+k,{t:T[k].t,s:areaName(T[k].a),ic:I.list},'',paletteForArea(T[k].a))).join('')}</div>`:'';
  const meta=`<div class="meta"><span class="tag">${esc(x.s)}</span><span class="tag">${esc(C[x.k])}</span>${sel}${selo(x.st)}</div>`;
- const sobre=`<p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:14px">${esc(x.b)}</p>`;
+ const sobre=`<p>${esc(x.u)}</p><p class="small" style="color:var(--mut);font-size:14px">${esc(x.bc?x.bc.join(', '):x.b)}</p>`;
  const campo=JSON.stringify(x.abas||'').includes('{peso:')?pesoCampo():'',head=meta+(x.abas?'':sobre+campo);
  if(x.abas){const n=x.abas.length;
   /* Ficha com abas: para que serve e nomes comerciais descem para "Sobre", para a dose aparecer primeiro. */
   const is=Math.max(x.abas.findIndex(a=>a.t==='Sobre'),0),temNomes=x.abas[is].b.some(z=>z.t==='h3'&&z.x==='Nomes comerciais');
-  const extra=`<h3>Para que serve</h3><p>${esc(x.u)}</p>${x.b&&!temNomes?`<h3>Nomes comerciais</h3><p>${esc(x.b)}</p>`:''}`;
+  const extra=`<h3>Para que serve</h3><p>${esc(x.u)}</p>${x.b&&!temNomes?`<h3>Nomes comerciais</h3><p>${esc(x.b)}</p>`:''}${x.bc?`<h3>No Brasil (Anvisa)</h3><p>${esc(x.bc.join(', '))}</p><p class="small"><a href="#referencia-anvisa-cmed">Lista da CMED</a> e cadastro de registros; inclui marcas fora de linha.</p>`:''}`;
   return{title:x.n,html:`${head}${alertaFicha(x.al)}<div class="abas" role="tablist" aria-label="Seções da ficha" style="grid-template-columns:repeat(${n},minmax(min-content,1fr))">${x.abas.map((a,i)=>`<button type="button" role="tab" id="ab-${i}" aria-controls="ap-${i}" aria-selected="${i===0}" data-aba="${i}">${esc(a.t)}</button>`).join('')}</div><div class="barra">${campo}<button type="button" class="abrir">Abrir tudo</button></div>${x.abas.map((a,i)=>`<section class="aba" role="tabpanel" id="ap-${i}" aria-labelledby="ab-${i}"${i?' hidden':''}>${i===is?extra:''}${fichaCards(a.b)}${i===0?em:''}</section>`).join('')}${fontes(x.f,x.src,x.up)}`}}
  return{title:x.n,html:`${head}<h2>Dose</h2><div class="dose">${esc(x.d)}</div><div class="cl warn">${esc(x.al)}</div><div class="tc"><dl>${r('Apresentações',x.a)}${r('Farmacocinética',x.p)}${r('Interações',x.ix)}${r('Gestação',x.g)}${r('Desmame',x.w)}</dl></div>${em}${x.est?`<details class="est"><summary>${I.brain} Aprofundar: alvos, mecanismo, circuitos${I.down}</summary>${blocks(x.est)}</details>`:''}${fontes(x.f,x.src,x.up)}`}}
 
@@ -1096,14 +1100,14 @@ function abrirAchado(d,titulo){const q=termoBusca;termoBusca='';const t=q.split(
  const aba=c.closest('.aba');if(aba)d.querySelector(`[aria-controls="${aba.id}"]`)?.click();c.open=true;c.scrollIntoView({block:'center'})}
 document.addEventListener('click',e=>{if(e.target.closest('#srch a'))termoBusca=norm($('sq').value).trim()},true);
 const IDX=[...Object.entries(T).map(([id,t])=>({h:'tema-'+id,t:t.t,s:areaName(t.a),g:'Condutas',n:norm(t.t+' '+t.tags),sigla:norm(String(t.tags).split('·')[0]).trim(),x:norm(t.t+' '+t.tags+' '+JSON.stringify(t.b))})),
- ...D.map(d=>({h:'farmaco-'+d.id,t:d.n,s:[d.s,d.b].filter(Boolean).join(' · '),g:'Fármacos',n:norm(d.n+' '+d.b),x:norm([d.n,d.b,d.s,d.u,d.d,d.al,d.ix,d.g,d.w,d.a,d.p].join(' ')+' '+(d.est?JSON.stringify(d.est):''))})),
+ ...D.map(d=>({h:'farmaco-'+d.id,t:d.n,s:[d.s,d.b].filter(Boolean).join(' · '),g:'Fármacos',n:norm(d.n+' '+todasMarcas(d)),x:norm([d.n,todasMarcas(d),d.s,d.u,d.d,d.al,d.ix,d.g,d.w,d.a,d.p].join(' ')+' '+(d.est?JSON.stringify(d.est):''))})),
  ...TOOLS.flatMap(([g,l])=>l.filter(x=>x[0]&&x[0][0]!=='@').map(([id,n,s])=>({h:'ferramenta-'+id,t:n,s,g:'Ferramentas',x:norm(n+' '+s)}))),
  ...Object.entries(R).map(([k,r])=>({h:'referencia-'+k,t:r.n,s:r.v&&r.v!=='—'?r.v:r.g,g:'Referências',x:norm([k,r.n,r.v,r.g].join(' '))}))];
 function openS(){$('srch').classList.add('on');document.body.style.overflow='hidden';$('sq').focus();search()}
 function closeS(silent){if(!$('srch').classList.contains('on'))return;$('srch').classList.remove('on');document.body.style.overflow='';if(!silent&&location.hash==='#busca')history.back()}
 const TXT={};
 function textoDe(h){if(TXT[h])return TXT[h];const i=h.indexOf('-'),k=h.slice(0,i),id=h.slice(i+1),o=k==='tema'?T[id]?.b:k==='farmaco'?D.find(d=>d.id===id):null,p=[];
- const pega=(v,c)=>{if(typeof v==='string'){if(v&&!['t','to','id','k','st','up','f','em'].includes(c))p.push(v)}else if(v&&typeof v==='object')for(const[n,x]of Object.entries(v))if(!['f','em','sel'].includes(n))pega(x,n)};pega(o);
+ const pega=(v,c)=>{if(typeof v==='string'){if(v&&!['t','to','id','k','st','up','f','em'].includes(c))p.push(v)}else if(v&&typeof v==='object')for(const[n,x]of Object.entries(v))if(!['f','em','sel','bc'].includes(n))pega(x,n)};pega(o);
  return TXT[h]=p.join(' · ').replace(/\[([^\]]*)\]\([^)]*\)/g,'$1').replace(/\{peso:[^}]*\}/g,'…').replace(/\*\*|\[![a-z]+\]/g,'').replace(/\s+/g,' ').normalize('NFC')}
 // Termo que não está no título: mostra onde ele aparece no texto.
 function trecho(o,q,ini){const t=norm(o.t),w=q.find(w=>!t.includes(w));if(!w)return'';const s=textoDe(o.h),n=norm(s);if(n.length!==s.length)return'';
@@ -1124,7 +1128,7 @@ function search(){const termo=norm($('sq').value).trim(),q=termo.split(/\s+/).fi
  const r=IDX.map(o=>({o,s:q.every(w=>o.x.includes(w))?nota(o):0})).filter(z=>z.s)
   .sort((a,b)=>(a.o.g==='Referências')-(b.o.g==='Referências')||b.s-a.s||(usos[b.o.h]||0)-(usos[a.o.h]||0)||(a.s===5.5?a.o.t.length-b.o.t.length:0));
  const G={};r.forEach(({o})=>(G[o.g]=G[o.g]||[]).push(o));
- $('sr').innerHTML=r.length?Object.entries(G).map(([g,l])=>{const max=gruposAbertos.has(g)?30:GRUPO_MAX;return`<h3>${g}</h3><div class="rows">${l.slice(0,max).map(o=>{if(g==='Fármacos'){const d=D.find(d=>'farmaco-'+d.id===o.h);return linhaFarmaco(d,q,trecho({h:o.h,t:[d.n,d.b,d.s,C[d.k]].join(' ')},q))}const tr=trecho(o,q);return row(o.h,{t:o.t,s:tr?[o.g==='Condutas'?o.s:'',tr].filter(Boolean).join(' · '):o.s,ic:''})}).join('')}</div>${l.length>max?`<button type="button" class="mais" data-g="${g}">Mais ${Math.min(l.length,30)-max} em ${g}</button>`:''}`}).join(''):'<p class="empty">Nada encontrado. Tente o nome genérico, a marca ou um sintoma.</p>'}
+ $('sr').innerHTML=r.length?Object.entries(G).map(([g,l])=>{const max=gruposAbertos.has(g)?30:GRUPO_MAX;return`<h3>${g}</h3><div class="rows">${l.slice(0,max).map(o=>{if(g==='Fármacos'){const d=D.find(d=>'farmaco-'+d.id===o.h);return linhaFarmaco(d,q,trecho({h:o.h,t:[d.n,todasMarcas(d),d.s,C[d.k]].join(' ')},q))}const tr=trecho(o,q);return row(o.h,{t:o.t,s:tr?[o.g==='Condutas'?o.s:'',tr].filter(Boolean).join(' · '):o.s,ic:''})}).join('')}</div>${l.length>max?`<button type="button" class="mais" data-g="${g}">Mais ${Math.min(l.length,30)-max} em ${g}</button>`:''}`}).join(''):'<p class="empty">Nada encontrado. Tente o nome genérico, a marca ou um sintoma.</p>'}
 $('sr').addEventListener('click',e=>{const b=e.target.closest('.mais');if(b){gruposAbertos.add(b.dataset.g);search()}});
 $('sq').addEventListener('input',search);
 $('sx').addEventListener('click',()=>closeS());

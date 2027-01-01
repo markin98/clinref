@@ -1,0 +1,3721 @@
+{
+ "baixado": "2027-01-01",
+ "marcas": {
+  "abacavir": [
+   "Ziagenavir"
+  ],
+  "abatacepte": [
+   "Orencia"
+  ],
+  "acamprosato": [
+   "Campral"
+  ],
+  "acarbose": [
+   "Glucobay",
+   "Aglucose"
+  ],
+  "acebrofilina": [
+   "Brondilat",
+   "Melysse",
+   "Lisomuc",
+   "Broncolex",
+   "Brontek",
+   "Filinar",
+   "Respiran",
+   "Broncomucol"
+  ],
+  "acetato-ciproterona": [
+   "Androcur"
+  ],
+  "acetazolamida": [
+   "Diamox"
+  ],
+  "aciclovir": [
+   "Zovirax",
+   "Hervirax",
+   "Hpmix",
+   "Antivirax",
+   "Ezopen",
+   "Uni-vir",
+   "Acivirax",
+   "Aciclor",
+   "Herpesil",
+   "Zynvir",
+   "Zorvy"
+  ],
+  "acido-acetilsalicilico": [
+   "Aspirina",
+   "AAS",
+   "ECASIL-81",
+   "Dormec",
+   "Aceticil",
+   "As-med",
+   "Salicetil",
+   "Melhoral",
+   "Saliprevi"
+  ],
+  "acido-azelaico": [
+   "Azelan",
+   "Zella"
+  ],
+  "acido-folico": [
+   "Acfol",
+   "Afolic",
+   "Endofolin",
+   "Folin",
+   "Folacin",
+   "Folifolin",
+   "Afopic",
+   "Folonin",
+   "Hipofol",
+   "Neo Fólico",
+   "Neutrofer Fólico",
+   "Pré-folic"
+  ],
+  "acido-fusidico-betametasona": [
+   "Verutex B"
+  ],
+  "acido-fusidico": [
+   "Verutex"
+  ],
+  "acido-tranexamico": [
+   "Transamin",
+   "Trexacont",
+   "Ryvka",
+   "Traneger"
+  ],
+  "acido-zoledronico": [
+   "Aclasta",
+   "Zometa",
+   "Densis",
+   "Azentex",
+   "Teoro",
+   "Zolibbs",
+   "Acezo"
+  ],
+  "adalimumabe": [
+   "Humira",
+   "Amgevita",
+   "Hyrimoz",
+   "Idacio",
+   "Xilbrilada",
+   "Hadlima",
+   "Yuflyma",
+   "Atenfe",
+   "Hulio"
+  ],
+  "adapaleno": [
+   "Differin",
+   "Adacne",
+   "Adapel",
+   "Deriva",
+   "Epiduo",
+   "Belpele"
+  ],
+  "adenosina": [
+   "Adenocard",
+   "Lowe"
+  ],
+  "adrenalina": [
+   "Adren",
+   "Efrinalin",
+   "Hyfren"
+  ],
+  "agomelatina": [
+   "Valdoxan",
+   "Elencos",
+   "Agoxom"
+  ],
+  "albendazol": [
+   "Albel",
+   "Benzol",
+   "Parasin",
+   "Albentel",
+   "Mebenix",
+   "Monozol",
+   "Elfi"
+  ],
+  "albumina": [
+   "Albumina Humana Hemobrás",
+   "Blaubimax",
+   "Uman Albumin",
+   "Alburex 20",
+   "Octalbin",
+   "Albumax",
+   "Albiomin",
+   "Albioplas",
+   "Beribumin"
+  ],
+  "alendronato": [
+   "Osteofar",
+   "Osteoform",
+   "Alendil",
+   "Endrostan"
+  ],
+  "alginato": [
+   "Gaviscon",
+   "LuftaGastro"
+  ],
+  "alirocumabe": [
+   "Praluent"
+  ],
+  "alogliptina": [
+   "Nesina"
+  ],
+  "alopurinol": [
+   "Zyloric"
+  ],
+  "alprazolam": [
+   "Frontal",
+   "Apraz",
+   "Tranquinal"
+  ],
+  "alteplase": [
+   "Actilyse"
+  ],
+  "ambroxol": [
+   "Mucosolvan",
+   "Bronxol",
+   "Ambrol",
+   "Bronqtrat",
+   "Expectuss",
+   "Ambroxmel",
+   "Fluibron",
+   "Fluisolvan",
+   "Neossolvan",
+   "Spectoflux",
+   "Sedavan",
+   "Especbac"
+  ],
+  "amilorida": [
+   "Moduretic",
+   "Amiretic",
+   "Diupress",
+   "Diurisa"
+  ],
+  "aminofilina": [
+   "Minoton"
+  ],
+  "amiodarona": [
+   "Atlansil",
+   "Ancoron",
+   "Amioron",
+   "Amiobal",
+   "Miodaron"
+  ],
+  "amissulprida": [
+   "Socian"
+  ],
+  "amitriptilina": [
+   "Tryptanol",
+   "Amytril",
+   "Mitrip"
+  ],
+  "amorolfina": [
+   "Loceryl",
+   "Onicoryl",
+   "Unha Sana"
+  ],
+  "amoxicilina-clavulanato": [
+   "Clavulin",
+   "Novamox",
+   "Sinot Clav",
+   "Atak Clav",
+   "Policlavumoxil",
+   "Claxam",
+   "Lânico",
+   "Sigma-clav BD",
+   "Doclaxin",
+   "Sigma Clav",
+   "Amclavu"
+  ],
+  "amoxicilina": [
+   "Amoxil",
+   "Novocilin",
+   "Ocylin",
+   "Sinot",
+   "Velamox",
+   "Amox-ems",
+   "Polimoxil",
+   "Apluc",
+   "Nemoxil"
+  ],
+  "ampicilina-sulbactam": [
+   "Ampctan",
+   "Ulctam"
+  ],
+  "ampicilina": [
+   "Cilinon",
+   "Ampicilab",
+   "Amplatil",
+   "Amplacilina"
+  ],
+  "anfotericina-b": [
+   "Anforicin B",
+   "Abelcet",
+   "AmBisome"
+  ],
+  "anlodipino": [
+   "Norvasc",
+   "Pressat",
+   "Cordarex",
+   "Amlodil",
+   "Besilapin",
+   "Koprexx",
+   "Amlovasc",
+   "Anlo",
+   "Roxflan",
+   "Tensaliv",
+   "Anlofec"
+  ],
+  "antiacido-aluminio-magnesio": [
+   "Pepsamar",
+   "Mylanta Plus"
+  ],
+  "antimoniato-meglumina": [
+   "Glucantime"
+  ],
+  "apixabana": [
+   "Eliquis",
+   "Picbam",
+   "Xakilis",
+   "Embo",
+   "Apixord",
+   "Ixobam",
+   "Eknus",
+   "Ixabi",
+   "Apics",
+   "Ativor",
+   "Banxa",
+   "Hallis",
+   "Harterya"
+  ],
+  "aripiprazol": [
+   "Abilify",
+   "Aristab",
+   "Arpejo",
+   "Harip",
+   "Toarip",
+   "Aipri",
+   "Biquiz",
+   "Kavium",
+   "Sensaz",
+   "Hedd",
+   "Aquarela",
+   "Optary",
+   "Arpio"
+  ],
+  "artemeter-lumefantrina": [
+   "Coartem"
+  ],
+  "asenapina": [
+   "Saphris"
+  ],
+  "atenolol-clortalidona": [
+   "Ablok Plus",
+   "Tenoretic",
+   "Angipress Cd",
+   "Atenoclor",
+   "Revert",
+   "Diublok",
+   "Atelidona"
+  ],
+  "atenolol": [
+   "Atenol",
+   "Ablok",
+   "Angipress",
+   "Telol",
+   "Atenopress",
+   "Atenolab",
+   "Tenolon"
+  ],
+  "atomoxetina": [
+   "Atentah",
+   "Flutuah"
+  ],
+  "atorvastatina": [
+   "Lipitor",
+   "Citalor",
+   "Lipistat",
+   "Ateroma",
+   "Vast",
+   "Atorless",
+   "Torvilip"
+  ],
+  "atosibana": [
+   "Tractocile"
+  ],
+  "atropina": [
+   "Atropion",
+   "Atrofarma",
+   "Santropina"
+  ],
+  "azatioprina": [
+   "Imuran",
+   "Imunen",
+   "Imussuprex"
+  ],
+  "azitromicina": [
+   "Zitromax",
+   "Azitrophar",
+   "Astro",
+   "Azi",
+   "Zirk",
+   "Zitroneo",
+   "Tromizir",
+   "Azicin",
+   "Azitromed",
+   "Zolprox",
+   "Elim",
+   "Azitrolab",
+   "Azinostil"
+  ],
+  "aztreonam": [
+   "Azactam",
+   "Azanem",
+   "Azeus"
+  ],
+  "baclofeno": [
+   "Lioresal",
+   "Baclon",
+   "Baclofen"
+  ],
+  "baricitinibe": [
+   "Olumiant"
+  ],
+  "beclometasona": [
+   "Clenil",
+   "Miflasona",
+   "Beclosol",
+   "Ailuk",
+   "Alerfin"
+  ],
+  "belimumabe": [
+   "Benlysta"
+  ],
+  "benazepril": [
+   "Lotensin",
+   "Bhena"
+  ],
+  "benzidamina": [
+   "Flogo-Rosa",
+   "Ciflogex",
+   "Flogoral",
+   "Angino Rub",
+   "Gargojuice",
+   "Pastilhas Cepacol",
+   "Tabs"
+  ],
+  "betaistina": [
+   "Labirin",
+   "Betaserc",
+   "Betadine",
+   "Betina",
+   "Debet",
+   "Vitalia"
+  ],
+  "betametasona-gentamicina": [
+   "Diprogenta e genéricos",
+   "Trok-g",
+   "Betogenta",
+   "Quadrineo"
+  ],
+  "betametasona": [
+   "Celestone",
+   "Diprospan",
+   "BetaTrinta",
+   "Diprosone",
+   "Betnovate",
+   "Daivobet",
+   "Dermovat",
+   "Koide",
+   "Cortifar"
+  ],
+  "bilastina": [
+   "Alektos",
+   "Hisbila",
+   "Tynna",
+   "Naire",
+   "Bilargos",
+   "Bixlyn",
+   "Allep"
+  ],
+  "bimatoprosta": [
+   "Lumigan",
+   "Latisse",
+   "Glamigan",
+   "Bimagan",
+   "Bimaprost",
+   "Glaucur",
+   "Ocubin",
+   "Visan"
+  ],
+  "biperideno": [
+   "Akineton",
+   "Cinetol",
+   "Propark"
+  ],
+  "bisacodil": [
+   "Ducodil",
+   "Dulcolax",
+   "Lacto Purga",
+   "Bisalax",
+   "Plesonax"
+  ],
+  "bisoprolol": [
+   "Concor",
+   "Concárdio",
+   "Iccor",
+   "Laio",
+   "Bizo"
+  ],
+  "brexpiprazol": [
+   "Rexulti"
+  ],
+  "brimonidina": [
+   "Alphagan",
+   "Alphagan P",
+   "Alphabrin",
+   "Glaub"
+  ],
+  "bromazepam": [
+   "Lexotan",
+   "Somalium",
+   "Fluxtar",
+   "Lexma"
+  ],
+  "bromoprida": [
+   "Digesan",
+   "Digestina",
+   "Digestil",
+   "Bromogex",
+   "Digesigma",
+   "Digevita",
+   "Fágico",
+   "Movinau",
+   "Balorti"
+  ],
+  "budesonida": [
+   "Busonid",
+   "Pulmicort",
+   "Corament",
+   "Miflonide Brizz",
+   "Noex",
+   "Inalajet",
+   "Inalide"
+  ],
+  "buprenorfina": [
+   "Temgesic",
+   "Restiva",
+   "Transtec",
+   "Lusanda"
+  ],
+  "bupropiona": [
+   "Wellbutrin XL",
+   "Bup XL",
+   "Zyban",
+   "Zetron",
+   "Eutymia XL",
+   "Alpes XL",
+   "Buene",
+   "Bupium",
+   "Seth",
+   "Deradop XL",
+   "Buprexis XL",
+   "Noradop"
+  ],
+  "buspirona": [
+   "Buspar",
+   "Ansitec",
+   "Stima",
+   "Tague"
+  ],
+  "calcipotriol": [
+   "Daivonex"
+  ],
+  "calcitonina": [
+   "Miacalcic"
+  ],
+  "canagliflozina": [
+   "Invokana"
+  ],
+  "candesartana-hidroclorotiazida": [
+   "Atacand HCT"
+  ],
+  "candesartana": [
+   "Atacand",
+   "Blopress"
+  ],
+  "captopril": [
+   "Capoten",
+   "Capox",
+   "Captocord",
+   "Captosen",
+   "Captomido",
+   "Captolab",
+   "Produto Teste 21.08"
+  ],
+  "carbamazepina": [
+   "Tegretol",
+   "Tegretol CR",
+   "Tegretard",
+   "Uni-carbamaz",
+   "Tegrezin"
+  ],
+  "carbonato-calcio": [
+   "Osteofix",
+   "Nesh Cálcio",
+   "Calciofar Plus"
+  ],
+  "carvedilol": [
+   "Coreg",
+   "Cardilol",
+   "Divelol",
+   "Cronocor",
+   "Carvegran",
+   "Cardbet",
+   "Nienza",
+   "Carvedilat"
+  ],
+  "cefadroxila": [
+   "Cedroxil"
+  ],
+  "cefalexina": [
+   "Keflex",
+   "Keforal",
+   "Lexin",
+   "Cef",
+   "Cefagel"
+  ],
+  "cefazolina": [
+   "Fazolon",
+   "Cezolin",
+   "Kefazol"
+  ],
+  "cefepima": [
+   "Clocef"
+  ],
+  "ceftriaxona": [
+   "Triaxin",
+   "Teucef"
+  ],
+  "cefuroxima": [
+   "Zinacef",
+   "Keroxime",
+   "Monocef"
+  ],
+  "celecoxibe": [
+   "Celebra",
+   "Parzo",
+   "Dicoxibe",
+   "Foxis",
+   "Coques",
+   "Movydia",
+   "Ducox",
+   "Cibex"
+  ],
+  "certolizumabe": [
+   "Cimzia"
+  ],
+  "cetamina": [
+   "Ketamin e Ketamin NP"
+  ],
+  "cetirizina": [
+   "Zyrtec",
+   "Reactine"
+  ],
+  "cetoconazol-betametasona-neomicina": [
+   "Betacortazol e genéricos",
+   "Novacort",
+   "Trok-n",
+   "Betricort",
+   "Cetobeta",
+   "Cetocort-n",
+   "Cimecort",
+   "Emscort",
+   "Knortex",
+   "Oncileg Cort",
+   "Tricortid",
+   "Cbequim",
+   "Cebetym"
+  ],
+  "cetoconazol": [
+   "Nizoral",
+   "Cetomicoss",
+   "Izonax",
+   "Lozan",
+   "Tricortid",
+   "Zolmicol",
+   "Cetonat",
+   "Cetop",
+   "Cleartop",
+   "Conazol",
+   "Fungonazol",
+   "Noriderm"
+  ],
+  "cetoprofeno": [
+   "Profenid",
+   "Axiflennid",
+   "Artrinid",
+   "Cetofenid",
+   "Flamador",
+   "Algie",
+   "Bicerto",
+   "Triploa",
+   "Ceftfenpro LP",
+   "Fenbip",
+   "Prodygo"
+  ],
+  "cetorolaco": [
+   "Toragesic",
+   "Toradol",
+   "Acular LS",
+   "Tormiv Odg",
+   "Tormiv SL",
+   "Symdulor SL",
+   "Cetrolac SL",
+   "Totti SL",
+   "Vóric",
+   "Teroquatro",
+   "Deocil",
+   "Optilar",
+   "Kethol",
+   "Mytro",
+   "Kelac",
+   "Ketto",
+   "Ultrox",
+   "Zoty",
+   "Legrace",
+   "Terolac",
+   "Teuzick"
+  ],
+  "cetotifeno-oftalmico": [
+   "Zaditen",
+   "Asmofen",
+   "Octifen"
+  ],
+  "ciclobenzaprina": [
+   "Miosan",
+   "Mirtax",
+   "Benziflex",
+   "Cizax",
+   "Mitrul",
+   "Miofibrax",
+   "Musculare",
+   "Muscusan",
+   "Miebra"
+  ],
+  "ciclofosfamida": [
+   "Genuxal"
+  ],
+  "ciclopentolato": [
+   "Cicloplégico",
+   "Ciclolato"
+  ],
+  "ciclopirox": [
+   "Micolamina",
+   "Loprox",
+   "Fungirox",
+   "Lakesiamedical"
+  ],
+  "ciclosporina": [
+   "Sandimmun",
+   "Sigmasporin",
+   "Restasis"
+  ],
+  "cilostazol": [
+   "Cebralat",
+   "Vasogard"
+  ],
+  "cinarizina": [
+   "Stugeron",
+   "Fluxon"
+  ],
+  "ciprofloxacino-otologico": [
+   "Ciloxan"
+  ],
+  "ciprofloxacino": [
+   "Ciloxan",
+   "Cipro",
+   "Hifloxan",
+   "Quinoflox",
+   "Ciprofar",
+   "Ciprobacter",
+   "Ciproflonax",
+   "Fresoflox",
+   "Hypoflox",
+   "Maxiflox",
+   "Proflox",
+   "Ciclatry",
+   "Foritus",
+   "Ciprix",
+   "Ciprobiot",
+   "Ciprofloxatrin",
+   "Cypcino",
+   "Kinof",
+   "Cilvib",
+   "Ciprocilin",
+   "Cifloxatil"
+  ],
+  "cisatracurio": [
+   "CIS",
+   "Nimbium",
+   "Cisauni",
+   "Nosint",
+   "Volcis"
+  ],
+  "citalopram": [
+   "Cipramil",
+   "Maxapran",
+   "Denyl",
+   "Procimax",
+   "Nypram",
+   "Alcytam",
+   "Città"
+  ],
+  "citicolina": [
+   "Somazina"
+  ],
+  "claritromicina": [
+   "Klaricid",
+   "Clabat",
+   "Clarilib",
+   "Clinbacter"
+  ],
+  "clindamicina": [
+   "Dalacin C",
+   "Hyclin",
+   "Clindamin-c",
+   "Clindarix"
+  ],
+  "clobazam": [
+   "Urbanil",
+   "Frisium"
+  ],
+  "clobetasol": [
+   "Psorex",
+   "Clob-x",
+   "Therapsor",
+   "Propiosol",
+   "Topirex"
+  ],
+  "clomipramina": [
+   "Anafranil",
+   "Clo"
+  ],
+  "clonazepam": [
+   "Rivotril",
+   "Clopam",
+   "Zilepam",
+   "Azenpi"
+  ],
+  "clonidina": [
+   "Atensina",
+   "Clonidin",
+   "Clize",
+   "Hosnil"
+  ],
+  "clopidogrel": [
+   "Plavix",
+   "Clopin",
+   "Plagrel",
+   "Plaq",
+   "Clopiplax",
+   "Cuore",
+   "Clopido-gran",
+   "Plaquevix",
+   "Plavineo"
+  ],
+  "clordiazepoxido": [
+   "Psicosedin",
+   "Menotensil",
+   "Limbitrol"
+  ],
+  "cloreto-potassio": [
+   "Slow-K",
+   "Ionclor",
+   "Solução De Ringer Com Lactato De Sódio"
+  ],
+  "cloroquina": [
+   "Quinacris"
+  ],
+  "clorpromazina": [
+   "Amplictil",
+   "Longactil",
+   "Clorpromaz"
+  ],
+  "clortalidona": [
+   "Higroton",
+   "Clordilon"
+  ],
+  "clotrimazol": [
+   "Canesten",
+   "Gino-canesten",
+   "Dermotrizol",
+   "Abc",
+   "Dermobene",
+   "Clomazol",
+   "Clotrigel",
+   "Clotrimix",
+   "Fungisten",
+   "Lomecan"
+  ],
+  "clozapina": [
+   "Leponex",
+   "Pinazan",
+   "Okótico"
+  ],
+  "codeina": [
+   "Codein",
+   "Tylex",
+   "Cod"
+  ],
+  "colagenase": [
+   "Kollagenase",
+   "Iruxol Mono",
+   "Dbriz Uno"
+  ],
+  "colchicina": [
+   "Colchis",
+   "Cocichimil",
+   "Cixin",
+   "Coxym"
+  ],
+  "complexo-protrombinico": [
+   "Beriplex"
+  ],
+  "dabigatrana": [
+   "Pradaxa"
+  ],
+  "dantrolene": [
+   "Dantrolen"
+  ],
+  "dapagliflozina": [
+   "Forxiga",
+   "Edistride",
+   "Dapazorg",
+   "Dapflow",
+   "Dapana",
+   "Dapliza",
+   "Daplys",
+   "Glif",
+   "Vasoglif",
+   "Vidap"
+  ],
+  "daptomicina": [
+   "Cubicin",
+   "Exfuno",
+   "Dopcym",
+   "Trisk",
+   "Gapobak",
+   "Reldaptos"
+  ],
+  "darunavir": [
+   "Prezista"
+  ],
+  "deflazacorte": [
+   "Calcort",
+   "Deflaimmun"
+  ],
+  "denosumabe": [
+   "Prolia",
+   "Xgeva",
+   "Bomyntra",
+   "Bosaya",
+   "Conexxence",
+   "D Mob",
+   "Denbonli",
+   "Dnoclast",
+   "Kevvy",
+   "Noclar",
+   "Osenvelt",
+   "Resyniv",
+   "Slot",
+   "Stoboclo",
+   "Vevzuo",
+   "Wyost",
+   "Xdeno"
+  ],
+  "deslanosideo": [
+   "Deslanol",
+   "Cedilanide"
+  ],
+  "desloratadina": [
+   "Desalex",
+   "Esalerg",
+   "Destadin",
+   "Leg",
+   "Hystalor",
+   "Lur",
+   "Deslorana",
+   "Aloff",
+   "Ikaros",
+   "Aleradina",
+   "Deconlerg",
+   "Respitrat",
+   "Aviant",
+   "Dezlorbe",
+   "Superhist"
+  ],
+  "desmopressina": [
+   "DDAVP",
+   "Octostim",
+   "Desmurin",
+   "D-Void",
+   "Dosyx"
+  ],
+  "desogestrel": [
+   "Cerazette",
+   "Nactali",
+   "Onua",
+   "Pérola",
+   "Rubia",
+   "Careli",
+   "Melik",
+   "Mamades",
+   "Mylus",
+   "Kelly",
+   "Maysa"
+  ],
+  "desonida": [
+   "Desonol e genéricos",
+   "Adinos",
+   "Desoskin"
+  ],
+  "desvenlafaxina": [
+   "Pristiq",
+   "Desduo",
+   "Deller",
+   "Andes",
+   "Aviv",
+   "Desve",
+   "Imense",
+   "Elifore",
+   "Vellana",
+   "Vendexla",
+   "Zodel",
+   "Rytmise",
+   "Afax",
+   "Desenvo",
+   "Desdiff",
+   "Desventag",
+   "Vyxara",
+   "Destyc"
+  ],
+  "deutetrabenazina": [
+   "Austedo"
+  ],
+  "dexametasona": [
+   "Decadron",
+   "Maxidex",
+   "Ozurdex",
+   "Dexason",
+   "Dexagreen",
+   "Cortitop",
+   "Metadex",
+   "Bexeton",
+   "Cetadex",
+   "Cortidex",
+   "Dexaden",
+   "Dexadermil",
+   "Dexametrat",
+   "Dexamex"
+  ],
+  "dexclorfeniramina-betametasona": [
+   "Celestamine",
+   "Dextamine",
+   "Celergin",
+   "Celerg",
+   "Celestrat",
+   "Dextaflam",
+   "Alergidex",
+   "Celetil",
+   "Dexmine",
+   "Koide D",
+   "Lergidrin",
+   "Lestalgyn",
+   "Lofernim Beta"
+  ],
+  "dexclorfeniramina": [
+   "Polaramine",
+   "Polarax",
+   "Alergomine",
+   "Histamin",
+   "Hystin",
+   "Polaradex",
+   "Polaren",
+   "Fenirax",
+   "Hislor",
+   "Polapic",
+   "Polaratuss",
+   "Polaryn",
+   "Xô! Pós Picada",
+   "Lofernim",
+   "Dexpolarim",
+   "Hilergro"
+  ],
+  "dexmedetomidina": [
+   "Precedex",
+   "Dex",
+   "Extodin",
+   "Simbilex",
+   "Bdexbraun",
+   "Slipdex"
+  ],
+  "dexpantenol": [
+   "Bepantol",
+   "Bepantriz",
+   "Cicatenol",
+   "Depantex",
+   "Dexprotenol",
+   "Epitegel",
+   "Epithelize",
+   "Neopantol",
+   "Pantodex",
+   "Teupantol",
+   "Vit Pantenol"
+  ],
+  "dextrometorfano": [
+   "Bisoltussin"
+  ],
+  "diazepam": [
+   "Valium",
+   "Compaz",
+   "Santiazepam",
+   "Uni-diazepax",
+   "Relapax"
+  ],
+  "diclofenaco-carisoprodol-paracetamol-cafeina": [
+   "Torsilax",
+   "Infralax",
+   "Beserol",
+   "Flexalgin",
+   "Trimusk",
+   "Mioflex A",
+   "Tandene",
+   "Tanderalgin",
+   "Trilax",
+   "Torflay",
+   "Tandriflan"
+  ],
+  "diclofenaco": [
+   "Voltaren",
+   "Voltaren Emulgel",
+   "Cataflam",
+   "Bexai",
+   "Flodin Duo",
+   "Still",
+   "Poltax",
+   "Belfaren",
+   "Biofenac",
+   "Sodix",
+   "Benevran",
+   "Diclac",
+   "Diclofarma",
+   "Dorflan",
+   "Fenaflan",
+   "Maxilerg",
+   "Neotaren",
+   "Probenxil",
+   "Somaflex AP",
+   "Dnaren",
+   "Clofen K",
+   "Inlupe"
+  ],
+  "dienogeste": [
+   "Allurene",
+   "Alurax",
+   "Kalist",
+   "Pietra Ed",
+   "Diost",
+   "Alandre",
+   "Ludili Ed",
+   "Meluren"
+  ],
+  "difenidramina": [
+   "Difenidrin",
+   "Lenix"
+  ],
+  "diltiazem": [
+   "Balcor",
+   "Cardizem",
+   "Cordil"
+  ],
+  "dimenidrinato": [
+   "Dramin",
+   "Nausicalm Cápsula Mole"
+  ],
+  "diosmina": [
+   "Daflon",
+   "Biovarixon",
+   "Diosmin",
+   "Variflux",
+   "Venoxide",
+   "Waryz",
+   "Conduvaz",
+   "Dioplex Dh",
+   "Velunid",
+   "Venaflon",
+   "Vonflux",
+   "Dioeh",
+   "Flavenos",
+   "Disp H",
+   "Weno Dh"
+  ],
+  "dipirona-orfenadrina-cafeina": [
+   "Dorflex",
+   "Lisador Muscular",
+   "Doricin",
+   "Ana - Flex",
+   "Dortrirelax",
+   "Nevralgex",
+   "Fenaflex - Odc",
+   "Miorrelax",
+   "Neosaldina Muscular",
+   "Dipbe Flex",
+   "Dorciflexin",
+   "Flexmuscular",
+   "Sedalex"
+  ],
+  "dipirona": [
+   "Novalgina",
+   "Cafilisador",
+   "Anador",
+   "Maxalgina",
+   "Lisador Dip",
+   "Dipimed",
+   "Atroveran Dip",
+   "Dorflex Uno",
+   "Doralex",
+   "Neosaldina Dip",
+   "Diprin",
+   "Hynalgin",
+   "Magnopyrol",
+   "Difebril",
+   "Dipifarma",
+   "Dorfebril",
+   "Dorflex Dip",
+   "Dorilen Dip",
+   "Mirador",
+   "Nevralgex Dip",
+   "Termoprin",
+   "Duzor",
+   "Aberalgina",
+   "Aspdip",
+   "Belspan Dip",
+   "Multipiral",
+   "Dipbe",
+   "Dodoy",
+   "Dorageo",
+   "Dipidor",
+   "Santidor"
+  ],
+  "dissulfiram": [
+   "Antietanol",
+   "Sarcoton"
+  ],
+  "dobutamina": [
+   "Dobutrex",
+   "Dobutariston"
+  ],
+  "dolutegravir": [
+   "Tivicay"
+  ],
+  "domperidona": [
+   "Domped",
+   "Motilium",
+   "Peridal",
+   "Domperix",
+   "Dompliv",
+   "Motiridona",
+   "Dompgran",
+   "Molidon"
+  ],
+  "donepezila": [
+   "Eranz",
+   "Donila",
+   "Labrea",
+   "Epéz",
+   "Don",
+   "Senes",
+   "Comfect",
+   "Depzel",
+   "Danpezil"
+  ],
+  "dopamina": [
+   "Dopacris",
+   "Dopabane"
+  ],
+  "dorzolamida-timolol": [
+   "Cosopt",
+   "Drusolol Lc",
+   "Oz"
+  ],
+  "dorzolamida": [
+   "Trusopt",
+   "Andrum",
+   "Dorzal",
+   "Ocupress",
+   "Zonidra"
+  ],
+  "doxazosina": [
+   "Carduran",
+   "Unoprost",
+   "Doxaprost",
+   "Doxuran",
+   "Duomo",
+   "Lutics",
+   "Mesidox",
+   "Euprostatin",
+   "Prós",
+   "Cadvas",
+   "Doxativo",
+   "Doxprovir"
+  ],
+  "doxiciclina": [
+   "Vibramicina",
+   "Doxiclin"
+  ],
+  "dulaglutida": [
+   "Trulicity"
+  ],
+  "duloxetina": [
+   "Cymbalta",
+   "Velija",
+   "Dual",
+   "Cymbi",
+   "Abretia",
+   "Deprasil",
+   "Mydulo",
+   "Leduo",
+   "Dep",
+   "Duxxen",
+   "Sympta"
+  ],
+  "dupilumabe": [
+   "Dupixent"
+  ],
+  "dutasterida-tansulosina": [
+   "Combodart",
+   "Dutam",
+   "Tanduo",
+   "Dastene Duo"
+  ],
+  "dutasterida": [
+   "Avodart",
+   "Droalfa",
+   "Dastene"
+  ],
+  "ebastina": [
+   "Ebastel"
+  ],
+  "edoxabana": [
+   "Lixiana®"
+  ],
+  "efavirenz": [
+   "Evir"
+  ],
+  "empagliflozina": [
+   "Jardiance",
+   "Emp",
+   "Empatiq",
+   "Glempa",
+   "Emfloz",
+   "Empaflo",
+   "Emprelia",
+   "Epag"
+  ],
+  "enalapril": [
+   "Renitec",
+   "Vasopril",
+   "Enaplex",
+   "Pressomede",
+   "Renopril",
+   "Pressel",
+   "Sanvapress",
+   "Angiopril"
+  ],
+  "enoxaparina": [
+   "Clexane",
+   "Heparinox",
+   "Noxx",
+   "Heptris",
+   "Volare",
+   "Cutenox",
+   "Versa",
+   "Enoxalow",
+   "Ghemaxan",
+   "Enoksa",
+   "Hyblut",
+   "Endocris"
+  ],
+  "entecavir": [
+   "Baraclude"
+  ],
+  "eplerenona": [
+   "Inspra"
+  ],
+  "ertapenem": [
+   "Invanz"
+  ],
+  "escetamina": [
+   "Spravato",
+   "Ketamin",
+   "Ketah"
+  ],
+  "escitalopram": [
+   "Lexapro",
+   "Reconter",
+   "Exodus",
+   "Esc",
+   "Fusor",
+   "Escilex",
+   "Eudok",
+   "Escena",
+   "Deciprax",
+   "Espran",
+   "Eficentus",
+   "Mind",
+   "Sytoc",
+   "Unitram"
+  ],
+  "escopolamina-dipirona": [
+   "Buscopan Composto",
+   "Belspan",
+   "Buscoplex Composto",
+   "Escopen Composto",
+   "Espasmopan Composto",
+   "Neocopan Composto",
+   "Buscoveran Composto",
+   "Hypocina Composta",
+   "Lisador Cólica",
+   "Atrovex",
+   "Binospan Composto",
+   "Dorspan",
+   "Mirador Cólica",
+   "Dipbe Col"
+  ],
+  "escopolamina": [
+   "Buscopan",
+   "Espaslit Duo",
+   "Furp-hioscina",
+   "Hioariston"
+  ],
+  "esmolol": [
+   "Brevibloc"
+  ],
+  "esomeprazol": [
+   "Nexium",
+   "Ésio",
+   "Esol XR",
+   "Esomex",
+   "Esop",
+   "Esmog",
+   "Gaeso",
+   "Nexprazin",
+   "Mezp",
+   "Esogastro",
+   "Mezolium",
+   "Ezhyum"
+  ],
+  "espiramicina": [
+   "Rovamicina"
+  ],
+  "espironolactona": [
+   "Aldactone",
+   "Diacqua"
+  ],
+  "estradiol": [
+   "Primogyna",
+   "Oestrogel",
+   "Primogyna®",
+   "Sandrena",
+   "Lenzetto",
+   "Vagifem",
+   "Systen",
+   "Estreva",
+   "Natifa",
+   "Estradot",
+   "Yvi"
+  ],
+  "estriol": [
+   "Ovestrion",
+   "Estrionil",
+   "Stele"
+  ],
+  "eszopiclona": [
+   "Prysma",
+   "Ezonia",
+   "Hezo",
+   "Eczo",
+   "Soul",
+   "Torrem"
+  ],
+  "etanercepte": [
+   "Enbrel",
+   "Brenzys",
+   "Erelzi",
+   "Nepexto"
+  ],
+  "etinilestradiol-levonorgestrel": [
+   "Microvlar",
+   "Level",
+   "Neovlar",
+   "Nordette",
+   "Triquilar",
+   "Miranova",
+   "Ciclo 21",
+   "Gestrelan",
+   "Clic",
+   "Linofeme",
+   "Nociclin 21"
+  ],
+  "etofamida": [
+   "Kitnos"
+  ],
+  "etomidato": [
+   "Hypnomidate",
+   "Eptomydex"
+  ],
+  "etoricoxibe": [
+   "Arcoxia",
+   "Hetori",
+   "Terocoxi",
+   "Ecoxe",
+   "Xumer",
+   "Alivetore",
+   "Leraw",
+   "Coxeto",
+   "Sotto",
+   "Etcob",
+   "Etorben",
+   "Torxis"
+  ],
+  "etossuximida": [
+   "Etoxin"
+  ],
+  "evinacumabe": [
+   "Evkeeza"
+  ],
+  "evolocumabe": [
+   "Repatha"
+  ],
+  "ezetimiba": [
+   "Zetia",
+   "Ezetrol",
+   "Zeterina",
+   "Coledue",
+   "Posicor",
+   "Zimiex",
+   "Emibazet",
+   "Ezet"
+  ],
+  "famotidina": [
+   "Famox"
+  ],
+  "felodipino": [
+   "Splendil"
+  ],
+  "fenazopiridina": [
+   "Pyridium"
+  ],
+  "fenitoina": [
+   "Hidantal",
+   "Fenital",
+   "Dantalin"
+  ],
+  "fenobarbital": [
+   "Gardenal",
+   "Fenocris",
+   "Carbital"
+  ],
+  "fenofibrato": [
+   "Lipidil",
+   "Riduzi",
+   "Fenobraty"
+  ],
+  "fenoterol": [
+   "Berotec"
+  ],
+  "fentanil": [
+   "Fentanest"
+  ],
+  "ferro-carboximaltose": [
+   "Ferinject",
+   "Xydoflev",
+   "Injectafer",
+   "Ferrara"
+  ],
+  "ferro-sacarato": [
+   "Noripurum EV",
+   "Sucrofer",
+   "Sadol",
+   "Ferropurum",
+   "Sacfer"
+  ],
+  "fexofenadina-pseudoefedrina": [
+   "Allegra D",
+   "Allexofedrin D"
+  ],
+  "fexofenadina": [
+   "Allegra",
+   "Altiva",
+   "Fexx",
+   "Allexofedrin",
+   "Desrinite",
+   "Fexxolyv",
+   "Praalergia",
+   "Polarminpro",
+   "Aler",
+   "Afecso"
+  ],
+  "fezolinetante": [
+   "Veoza"
+  ],
+  "fibrinogenio": [
+   "Fibryga",
+   "Haemocomplettan"
+  ],
+  "fibrinolisina": [
+   "Fibrinase com cloranfenicol"
+  ],
+  "finasterida": [
+   "Proscar",
+   "Finalop",
+   "Finastil",
+   "Finarid"
+  ],
+  "fluconazol": [
+   "Zoltec",
+   "Fluconid",
+   "Triazol",
+   "Flucol",
+   "Pronazol",
+   "Flucanil",
+   "Flucolcid",
+   "Flucovil",
+   "Zelix",
+   "Fueblo",
+   "Flucazol",
+   "Fresolcan",
+   "Hiconazol"
+  ],
+  "flumazenil": [
+   "Lanexat",
+   "Flumazil",
+   "Lenazen"
+  ],
+  "flunarizina": [
+   "Vertix",
+   "Flunarin",
+   "Vertigium",
+   "Vertizan"
+  ],
+  "flunitrazepam": [
+   "Rohypnol",
+   "Rohydorm"
+  ],
+  "fluormetolona": [
+   "Florate",
+   "Flutinol"
+  ],
+  "fluoxetina": [
+   "Prozac",
+   "Daforin",
+   "Verotina",
+   "Fluxene",
+   "Fluoxetin",
+   "Prozen"
+  ],
+  "fluticasona": [
+   "Avamys",
+   "Flixotide",
+   "Flutivate",
+   "Plurair"
+  ],
+  "fluvoxamina": [
+   "Luvox",
+   "Revoc",
+   "Fluvique",
+   "Semtri",
+   "Afluv"
+  ],
+  "fondaparinux": [
+   "Arixtra"
+  ],
+  "formoterol-beclometasona": [
+   "Fostair",
+   "Fostair DPI"
+  ],
+  "formoterol-budesonida": [
+   "Symbicort",
+   "Vannair",
+   "Alenia",
+   "Foraseq",
+   "Bronx"
+  ],
+  "fosfomicina": [
+   "Monuril",
+   "Traturil",
+   "Fosmoryl",
+   "Cystoren",
+   "Myfos",
+   "Vizuria"
+  ],
+  "furosemida": [
+   "Lasix"
+  ],
+  "gabapentina": [
+   "Neurontin",
+   "Gamibetal",
+   "Gabaneurin",
+   "Gapem",
+   "Empak"
+  ],
+  "galantamina": [
+   "Reminyl ER",
+   "Regressa",
+   "Elatium",
+   "Coglive",
+   "Gaudy",
+   "Cogit",
+   "Alzynamin"
+  ],
+  "ganciclovir": [
+   "Cymevir",
+   "Ganciclotrat",
+   "Ganvirax"
+  ],
+  "gentamicina": [
+   "Gentamicin",
+   "Hytamicina",
+   "Gentamisan"
+  ],
+  "ginkgo": [
+   "Tebonin"
+  ],
+  "glecaprevir-pibrentasvir": [
+   "Maviret"
+  ],
+  "glibenclamida-metformina": [
+   "Glucovance"
+  ],
+  "glibenclamida": [
+   "Daonil",
+   "Glicamin",
+   "Gliconil",
+   "Glionil"
+  ],
+  "gliclazida": [
+   "Diamicron MR",
+   "Clazi XR",
+   "Azukon MR",
+   "Dicazid MR",
+   "Dagli",
+   "Diatarcom MR"
+  ],
+  "glimepirida-metformina": [
+   "Meritor",
+   "Amaryl Flex"
+  ],
+  "glimepirida": [
+   "Glimepil",
+   "Betes",
+   "Gliansor"
+  ],
+  "glucagon": [
+   "GlucaGen HypoKit"
+  ],
+  "golimumabe": [
+   "Simponi"
+  ],
+  "griseofulvina": [
+   "Fulcin",
+   "Sporostatin"
+  ],
+  "guaifenesina": [
+   "Xarope Vick",
+   "Transpulmin Xarope Infantil",
+   "Glyteol",
+   "Spectolab Balsamico",
+   "Expectoflui",
+   "Expectovic",
+   "Frenotosse",
+   "Transpulmin Xarope Adulto"
+  ],
+  "haloperidol": [
+   "Haldol",
+   "Haldol Decanoato",
+   "Halo",
+   "Uni Haloper",
+   "Decan Haloper",
+   "Hyporidrol"
+  ],
+  "heparina": [
+   "Hemofol",
+   "Liquemine",
+   "Hepamax-S"
+  ],
+  "heparinoide": [
+   "Hirudoid",
+   "Fledoid"
+  ],
+  "hidralazina": [
+   "Nepresol"
+  ],
+  "hidroclorotiazida": [
+   "Clorana",
+   "Hidroless",
+   "Diurix",
+   "Hidromed",
+   "Diurezin"
+  ],
+  "hidrocortisona": [
+   "Solu-Cortef",
+   "Cortigen",
+   "Cortisonal"
+  ],
+  "hidroquinona": [
+   "Hidropeek",
+   "Claquinona",
+   "Cleankinol",
+   "Lumiderm",
+   "Solaquin"
+  ],
+  "hidroxicloroquina": [
+   "Plaquinol",
+   "Reuquinol",
+   "Reuplaq",
+   "Papilup"
+  ],
+  "hidroxizina": [
+   "Hixizine",
+   "Drotizin",
+   "Droxy",
+   "Hixilerg",
+   "Hoxidrin",
+   "Pergo",
+   "Pruri-gran",
+   "Hidroalerg"
+  ],
+  "ibuprofeno": [
+   "Advil",
+   "Alivium",
+   "Buscofem",
+   "Proinflac",
+   "Capsfen",
+   "Ibuvix",
+   "Buprovil",
+   "Ibupril",
+   "Algy-flanderil",
+   "Ibufran",
+   "Buprolivium",
+   "Ibuliv",
+   "Ibuprotrat",
+   "Ibuflex",
+   "Atrofem",
+   "Parartrin",
+   "Pralívio",
+   "Aludor",
+   "Medmulher",
+   "Vantil",
+   "Atiovil",
+   "Ibuglobo",
+   "Ibruve",
+   "Novalfem",
+   "Adlyv",
+   "Aliz",
+   "Doraliv",
+   "Algy Gotas"
+  ],
+  "idarucizumabe": [
+   "Praxbind"
+  ],
+  "imipramina": [
+   "Tofranil",
+   "Imipra"
+  ],
+  "imiquimode": [
+   "Ixium",
+   "Modik"
+  ],
+  "imunoglobulina-anti-d": [
+   "Rhophylac",
+   "Gama Anti-d Grifols"
+  ],
+  "imunoglobulina-anti-hepatite-b": [
+   "Gama Anti-hepatite B Grifols",
+   "Hepatect"
+  ],
+  "imunoglobulina-humana": [
+   "Blauimuno"
+  ],
+  "inclisirana": [
+   "Sybrava"
+  ],
+  "indapamida": [
+   "Natrilix",
+   "Indapen SR",
+   "Flux SR",
+   "Indafix",
+   "Indatrat SR",
+   "Cirefa"
+  ],
+  "indometacina": [
+   "Indocid"
+  ],
+  "infliximabe": [
+   "Remicade",
+   "Remsima",
+   "Avsola",
+   "Xilfya",
+   "Renflexis"
+  ],
+  "insulina-degludeca": [
+   "Tresiba"
+  ],
+  "insulina-glargina": [
+   "Lantus",
+   "Basaglar",
+   "Glargilin",
+   "Toujeo",
+   "Glatus",
+   "Semglee"
+  ],
+  "insulina-glulisina": [
+   "Apidra"
+  ],
+  "insulina-nph": [
+   "Humulin N",
+   "Novolin N"
+  ],
+  "insulina-rapida": [
+   "NovoRapid",
+   "Humalog"
+  ],
+  "insulina-regular": [
+   "Humulin R",
+   "Novolin R"
+  ],
+  "ipratropio-fenoterol": [
+   "Duovent N"
+  ],
+  "ipratropio": [
+   "Atrovent",
+   "Alvent",
+   "Iprabon"
+  ],
+  "irbesartana": [
+   "Aprovel",
+   "Avapro"
+  ],
+  "isossorbida": [
+   "Monocordil",
+   "Isordil",
+   "Coronar",
+   "Cincordil"
+  ],
+  "isotretinoina": [
+   "Roacutan e genéricos",
+   "Acnova",
+   "Ison",
+   "Amalfi",
+   "Isoac"
+  ],
+  "itraconazol": [
+   "Sporanox",
+   "Traxonol",
+   "Itralex",
+   "Itraspor",
+   "Funok"
+  ],
+  "ivabradina": [
+   "Procoralan",
+   "Ivahart"
+  ],
+  "ivermectina": [
+   "Revectina",
+   "Soolantra",
+   "Iverneo",
+   "Leverctin",
+   "Ivecte",
+   "Iverliv"
+  ],
+  "lacidipino": [
+   "Lacipil"
+  ],
+  "lactulose": [
+   "Lactulona",
+   "Duphalac",
+   "Lactosan",
+   "Laquixan",
+   "Pentalac"
+  ],
+  "lagrima-artificial": [
+   "Ecofilm",
+   "Lacrilax",
+   "Plenigell",
+   "Dews",
+   "Acu Fresh",
+   "Neo Fresh",
+   "Tearfilm",
+   "Lacrifilm"
+  ],
+  "lamivudina": [
+   "Epivir",
+   "Lami"
+  ],
+  "lamotrigina": [
+   "Lamictal",
+   "Neural",
+   "Lamitor Cd",
+   "Forlut"
+  ],
+  "latanoprosta": [
+   "Xalatan",
+   "Monolatan",
+   "Volata",
+   "Arulatan",
+   "Drenatan",
+   "Xaloftal"
+  ],
+  "leflunomida": [
+   "Arava",
+   "Reumian",
+   "Leflun"
+  ],
+  "lemborexante": [
+   "Dayvigo"
+  ],
+  "lercanidipino": [
+   "Zanidip"
+  ],
+  "levanlodipino": [
+   "Novanlo",
+   "Cor-Select",
+   "Atelop",
+   "Lefor"
+  ],
+  "levetiracetam": [
+   "Etira",
+   "Keppra",
+   "Veepi",
+   "Iludral",
+   "Antara",
+   "Spark",
+   "Tam",
+   "Frontlev",
+   "Lecza XR"
+  ],
+  "levocetirizina": [
+   "Zyxem",
+   "Rizi",
+   "Vocety",
+   "Zina",
+   "Allexozyn",
+   "Zalerv"
+  ],
+  "levodopa-carbidopa": [
+   "Parkidopa",
+   "Carbidol"
+  ],
+  "levodropropizina": [
+   "Zyplo",
+   "Percof",
+   "Antux"
+  ],
+  "levofloxacino": [
+   "Levoxin",
+   "Tavaflox",
+   "Livepax",
+   "Alevo",
+   "Tamiram",
+   "Levaquin",
+   "Levotac",
+   "Tavagran"
+  ],
+  "levomepromazina": [
+   "Neozine",
+   "Levozine"
+  ],
+  "levonorgestrel": [
+   "Pozato Uni",
+   "Kyleena",
+   "Mirena",
+   "Emyo",
+   "Diad",
+   "Hora H",
+   "Neodia",
+   "Pilem",
+   "Poslov",
+   "Postinor Uno",
+   "Saya Control"
+  ],
+  "levotiroxina": [
+   "Levoid",
+   "Puran T4",
+   "Euthyrox",
+   "Synthroid"
+  ],
+  "lidocaina-topica": [
+   "Xylestesin geleia",
+   "Lidial",
+   "Xylocaína"
+  ],
+  "lidocaina": [
+   "Xylocaína sem vasoconstritor",
+   "Dermomax",
+   "Toperma",
+   "Xylestesin",
+   "Labcaína",
+   "Hypocaína",
+   "Lidogel",
+   "Lidojet",
+   "Lidial",
+   "Lidopass",
+   "Nopasure"
+  ],
+  "linagliptina-empagliflozina": [
+   "Glyxambi"
+  ],
+  "linagliptina-metformina": [
+   "Trayenta Duo",
+   "Linadib Duo",
+   "Glunac Duo",
+   "Glink Met"
+  ],
+  "linagliptina": [
+   "Trayenta",
+   "Linadib",
+   "Glinape",
+   "Glink",
+   "Glunac"
+  ],
+  "linezolida": [
+   "Zyvox",
+   "Lizbi®",
+   "Lynoz",
+   "Adiloz"
+  ],
+  "liraglutida": [
+   "Victoza",
+   "Saxenda",
+   "Lirux",
+   "Olire",
+   "Liraclick"
+  ],
+  "lisdexanfetamina": [
+   "Venvanse",
+   "Lyx",
+   "Juneve",
+   "Monitum",
+   "Vimade",
+   "Deksa",
+   "Lidexor",
+   "Lind",
+   "Lisdev",
+   "Lisvenx",
+   "Lyberdia",
+   "Lysdexa",
+   "Motiven"
+  ],
+  "lisinopril": [
+   "Zestril",
+   "Prinivil"
+  ],
+  "litio": [
+   "Carbolitium",
+   "Literata"
+  ],
+  "loperamida": [
+   "Imosec",
+   "Intestin",
+   "Kaosec",
+   "Magnostase",
+   "Diasec"
+  ],
+  "loratadina": [
+   "Claritin",
+   "Loritil",
+   "Loratamed",
+   "Alergaliv",
+   "Cloratadd",
+   "Histadin",
+   "Lorasliv",
+   "Neo Loratadin",
+   "Loradine",
+   "Reacbe"
+  ],
+  "lorazepam": [
+   "Lorax"
+  ],
+  "losartana-anlodipino": [
+   "Lotar",
+   "Branta"
+  ],
+  "losartana-hidroclorotiazida": [
+   "Hyzaar",
+   "Aradois H",
+   "Corus H",
+   "Zart H"
+  ],
+  "losartana": [
+   "Cozaar",
+   "Aradois",
+   "Corus",
+   "Arartan",
+   "Zart",
+   "Lorsacor"
+  ],
+  "lovastatina": [
+   "Mevacor"
+  ],
+  "lurasidona": [
+   "Latuda®",
+   "Lutab",
+   "Luratt",
+   "Lugari",
+   "Lubip",
+   "Lueq"
+  ],
+  "macrogol": [
+   "Muvinlax"
+  ],
+  "manidipino": [
+   "Manivasc"
+  ],
+  "mebendazol": [
+   "Belmirax",
+   "Helmilab"
+  ],
+  "mebeverina": [
+   "Duspatalin",
+   "Rubenti"
+  ],
+  "meclizina": [
+   "Meclin"
+  ],
+  "medroxiprogesterona": [
+   "Depo-Provera",
+   "Provera",
+   "Demedrox",
+   "Contracep"
+  ],
+  "meloxicam": [
+   "Melocox",
+   "Inicox",
+   "Loxam",
+   "Bioflac",
+   "Artritec",
+   "Melovac",
+   "Meloxigran",
+   "Hilam"
+  ],
+  "memantina": [
+   "Vie",
+   "Alois",
+   "Moriale ODT",
+   "Zider",
+   "Ebix",
+   "Maizher",
+   "Mealz",
+   "Heimer",
+   "Desirée",
+   "Kamppi",
+   "Alz"
+  ],
+  "meropenem": [
+   "Meronem",
+   "Meromax",
+   "Mepenox"
+  ],
+  "mesalazina": [
+   "Mesacol",
+   "Pentasa",
+   "Chron-asa 5",
+   "Zydcol MR"
+  ],
+  "metadona": [
+   "Mytedom"
+  ],
+  "metformina-dapagliflozina": [
+   "Xigduo XR",
+   "Glif Met"
+  ],
+  "metformina-empagliflozina": [
+   "Jardiance Duo"
+  ],
+  "metformina-sitagliptina": [
+   "Janumet",
+   "Sitareddys-m",
+   "Nimegon Met",
+   "Siteh Met",
+   "Sitglu Met"
+  ],
+  "metformina": [
+   "Glifage",
+   "Meglize",
+   "Formyn",
+   "Diglixx",
+   "Glicomet",
+   "Glicefor"
+  ],
+  "metildopa": [
+   "Aldomet"
+  ],
+  "metilfenidato": [
+   "Ritalina",
+   "Ritalina LA",
+   "Concerta",
+   "Consiv",
+   "Foq XR",
+   "Ragione",
+   "Attenze",
+   "Medato",
+   "Tedeaga"
+  ],
+  "metilprednisolona": [
+   "Solu-Medrol",
+   "Depo-medrol",
+   "Predi-medrol"
+  ],
+  "metimazol": [
+   "Tapazol"
+  ],
+  "metoclopramida": [
+   "Plasil",
+   "Aristopramida",
+   "Plabel",
+   "Metoclosantisa",
+   "Metrofarma",
+   "Noprosil",
+   "Novosil",
+   "Vomistop"
+  ],
+  "metoprolol": [
+   "Seloken",
+   "Betacris"
+  ],
+  "metotrexato": [
+   "MTX",
+   "Tecnomet",
+   "Hytas",
+   "Fauldmetro",
+   "Metrexato",
+   "Mexy"
+  ],
+  "metronidazol": [
+   "Flagyl",
+   "Rozex",
+   "Helmizol",
+   "Canderm",
+   "Metronack",
+   "Endonidazol",
+   "Flagimax",
+   "Metroniflex",
+   "Neometrodazol",
+   "Nidazofarma",
+   "Meflagin",
+   "Hidazol"
+  ],
+  "micofenolato": [
+   "CellCept",
+   "Mofecell",
+   "Gnimi"
+  ],
+  "miconazol": [
+   "Vodol",
+   "Daktarin Gel Oral",
+   "Gino Mizonol",
+   "Micozen",
+   "Mizonol"
+  ],
+  "midazolam": [
+   "Dormonid",
+   "Dormire",
+   "Prontomid",
+   "Dormium",
+   "Hypozam"
+  ],
+  "minoxidil-oral": [
+   "Loniten",
+   "Aloxidil",
+   "Pant",
+   "Eniagor",
+   "Pielus Mx",
+   "Capy",
+   "Dixil",
+   "Pilox",
+   "Allovita",
+   "Kedaxyl",
+   "Capitrat Men",
+   "Actfio",
+   "Folius",
+   "Revipel",
+   "Lopexx"
+  ],
+  "minoxidil": [
+   "Aloxidil",
+   "Pant",
+   "Pielus e genéricos",
+   "Eniagor",
+   "Capy",
+   "Dixil",
+   "Pilox",
+   "Allovita",
+   "Kedaxyl",
+   "Capitrat Men",
+   "Actfio",
+   "Folius",
+   "Revipel",
+   "Lopexx"
+  ],
+  "mirabegrona": [
+   "Myrbetric",
+   "Micpure",
+   "Mirab"
+  ],
+  "mirtazapina": [
+   "Remeron",
+   "Menelat",
+   "Razapina",
+   "Zapsy",
+   "Myrzen ODT",
+   "Catarse ODT"
+  ],
+  "misoprostol": [
+   "Prostokos"
+  ],
+  "modafinil": [
+   "Stavigile"
+  ],
+  "mometasona": [
+   "Nasonex",
+   "Oximax",
+   "Dermotil Fusid",
+   "Amome",
+   "Momate",
+   "Ventus",
+   "Monax",
+   "M-lix",
+   "Nites",
+   "Topison"
+  ],
+  "montelucaste": [
+   "Singulair",
+   "Viatine",
+   "Levolukast",
+   "Montelair",
+   "Piemonte",
+   "Oxcene",
+   "Uniair",
+   "Ária",
+   "Monecast"
+  ],
+  "morfina": [
+   "Dimorf"
+  ],
+  "moxifloxacino-oftalmico": [
+   "Vigamox",
+   "Avalox",
+   "Neumosin",
+   "Praiva",
+   "Oftalmox",
+   "Madun",
+   "Zanty"
+  ],
+  "mupirocina": [
+   "Bactroban",
+   "Bacrocin",
+   "Dermoban"
+  ],
+  "n-acetilcisteina": [
+   "Fluimucil"
+  ],
+  "nadolol": [
+   "Corgard"
+  ],
+  "nafazolina": [
+   "Claroft",
+   "AD Soro",
+   "Multisoro Adulto",
+   "Narix",
+   "Neosoro",
+   "Novosoro Nf",
+   "Sinustrat Vasoconstrictor",
+   "Sonarin",
+   "Sorinan",
+   "Sorine",
+   "Fluidsoro"
+  ],
+  "naloxona": [
+   "Narcan"
+  ],
+  "naltrexona": [
+   "Revia",
+   "Uninaltrex"
+  ],
+  "naproxeno": [
+   "Flanax",
+   "Naprosyn",
+   "Naprox",
+   "Naxotec",
+   "Nexflen",
+   "Napronax",
+   "Doriipro",
+   "Globonaxx",
+   "Nexoprax"
+  ],
+  "naratriptana": [
+   "Naramig",
+   "Naranety",
+   "Naratano",
+   "Naratrin",
+   "Narcef"
+  ],
+  "nebivolol": [
+   "Nebilet",
+   "Neblock",
+   "Bivolet",
+   "Nebic",
+   "Nebitah",
+   "Nyteb",
+   "Nebipre"
+  ],
+  "neomicina-bacitracina": [
+   "Nebacetin",
+   "Bactoderm",
+   "Nebacimed",
+   "Katrizan"
+  ],
+  "nepafenaco": [
+   "Nevanac",
+   "Nevanac Uno"
+  ],
+  "nicotina": [
+   "NiQuitin",
+   "Nicorette",
+   "Nicotinell"
+  ],
+  "nifedipino": [
+   "Adalat",
+   "Loncord",
+   "Neo Fedipina",
+   "Nifedipress"
+  ],
+  "nimesulida": [
+   "Nisulid",
+   "Scaflogin",
+   "Arflex",
+   "Nimelit",
+   "Cimelide",
+   "Inflalid",
+   "Nimesilam",
+   "Nisoflan",
+   "Neosulida",
+   "Nisufar",
+   "Optaflan",
+   "Scalid",
+   "Nisvo",
+   "Lide",
+   "Lidextrin",
+   "Nimsy"
+  ],
+  "nimodipina": [
+   "Miocardil"
+  ],
+  "nistatina": [
+   "Albistin",
+   "Micostalab",
+   "Canditrat",
+   "Neo Mistatin",
+   "Nistamax",
+   "Nistrazin"
+  ],
+  "nitazoxanida": [
+   "Annita",
+   "Rudite",
+   "Irosê",
+   "Azox",
+   "Epará",
+   "Mínti",
+   "Naxxagran",
+   "Zoxylab",
+   "Nydda"
+  ],
+  "nitrazepam": [
+   "Sonebon",
+   "Nitrapan",
+   "Nitrazepam"
+  ],
+  "nitrendipino": [
+   "Caltren",
+   "Nitrencord"
+  ],
+  "nitrofurantoina": [
+   "Macrodantina",
+   "Nitrofen"
+  ],
+  "nitroglicerina": [
+   "Tridil"
+  ],
+  "nitroprussiato": [
+   "Nitroprus",
+   "Nipride"
+  ],
+  "noradrenalina": [
+   "Hyponor",
+   "Epikabi",
+   "Noradrem",
+   "Unianora"
+  ],
+  "noretisterona": [
+   "Norestin",
+   "Primolut-Nor"
+  ],
+  "norfloxacino": [
+   "Norxacin",
+   "Floximed",
+   "Urotrobel",
+   "Floxamox",
+   "Norf"
+  ],
+  "nortriptilina": [
+   "Pamelor",
+   "Nortry"
+  ],
+  "ocitocina": [
+   "Oxiton",
+   "Syntocinon"
+  ],
+  "octreotida": [
+   "Sandostatin",
+   "Octride"
+  ],
+  "ofloxacino-oftalmico": [
+   "Oflox",
+   "Nostil"
+  ],
+  "olanzapina": [
+   "Zyprexa",
+   "Zyprexa Zydis",
+   "Axonium",
+   "Olanexyn",
+   "Crisapina",
+   "Onaz",
+   "Olanzys",
+   "Zap",
+   "Zopix"
+  ],
+  "oleo-mineral": [
+   "Nujol"
+  ],
+  "olmesartana-anlodipino": [
+   "BenicarAnlo",
+   "Benicar Anlo"
+  ],
+  "olmesartana-hidroclorotiazida": [
+   "Benicar HCT"
+  ],
+  "olmesartana": [
+   "Benicar"
+  ],
+  "olodaterol": [
+   "Striverdi Respimat"
+  ],
+  "olopatadina": [
+   "Patanol",
+   "Patanol S",
+   "Olop",
+   "Opti",
+   "Prurok"
+  ],
+  "omalizumabe": [
+   "Xolair",
+   "Omlyclo"
+  ],
+  "omeprazol": [
+   "Oprazon",
+   "Losec",
+   "Omoprel",
+   "Uniprazol",
+   "Elprazol",
+   "Lozeprel",
+   "Novoprazol",
+   "Eupept",
+   "Neoprazol",
+   "Omenax",
+   "Teutozol",
+   "Gastrium",
+   "Neprazol Gastro",
+   "Pratiprazol"
+  ],
+  "ondansetrona": [
+   "Zofran",
+   "Nausedron",
+   "Vonau",
+   "Ondif",
+   "Ono",
+   "Ondset Solução Oral",
+   "Kemyza",
+   "Enavo Gotas",
+   "Volig",
+   "Listo",
+   "Enavo ODT",
+   "Ansentron",
+   "Ondavon",
+   "Enjovix Flash",
+   "Jofix",
+   "Ondset ODT",
+   "Bienn Direct",
+   "Ondrau",
+   "Ontrax",
+   "Ondset Inj",
+   "Nautex",
+   "Luca",
+   "Naudan ODT",
+   "Onadyv",
+   "Ondaalive",
+   "Vonset"
+  ],
+  "orlistate": [
+   "Lipoxen",
+   "Lipiblock",
+   "Orlibe"
+  ],
+  "oseltamivir": [
+   "Tamiflu",
+   "Oselflu",
+   "Uniflu",
+   "Globoflu",
+   "Gripxia",
+   "Oselguard"
+  ],
+  "oxacilina": [
+   "Oxacilil",
+   "Oxanon"
+  ],
+  "oxcarbazepina": [
+   "Trileptal",
+   "Oleptal",
+   "Oxcarb"
+  ],
+  "oxibutinina": [
+   "Retemic",
+   "Dry",
+   "Nourin"
+  ],
+  "oxido-zinco": [
+   "Dermodex",
+   "Pratiderm",
+   "Alivbaby",
+   "Babymed Tratamento",
+   "Babyneo",
+   "Bebex N",
+   "Benzevit",
+   "Oxyderme",
+   "Pomaglós Tratamento",
+   "Dermonase"
+  ],
+  "oximetazolina": [
+   "Afrin",
+   "Aturgyl"
+  ],
+  "paliperidona": [
+   "Invega",
+   "Invega Sustenna",
+   "Invega Trinza"
+  ],
+  "pamidronato": [
+   "Pamidrom"
+  ],
+  "pantoprazol": [
+   "Ptzol",
+   "Tecta",
+   "Adipept",
+   "Inilok",
+   "Restitue",
+   "Dispetic",
+   "Pantasun",
+   "Tolza IV"
+  ],
+  "paracetamol-codeina": [
+   "Tylex",
+   "Paco",
+   "Algicod",
+   "Cod Par",
+   "Codex",
+   "Agud"
+  ],
+  "paracetamol-tramadol": [
+   "Ultracet",
+   "Paratram",
+   "Revange",
+   "Tilestal",
+   "Atrace",
+   "Daisan",
+   "Gésico Duo",
+   "Novotram Par",
+   "Trol Par",
+   "Combfix",
+   "Onzuk"
+  ],
+  "paracetamol": [
+   "Tylenol",
+   "Vick Pyrena",
+   "Halexminophen",
+   "Sonridor",
+   "Ameniflac",
+   "Kabipamol",
+   "Dorsanol",
+   "Gripalcê Uno",
+   "Benegrip Multi Febre E Dor",
+   "Cefalium One",
+   "Cimegripe 77C",
+   "Cyfenol Baby",
+   "Pratium",
+   "Resfenol Thermus",
+   "Tylaflex",
+   "Emsgrip",
+   "Paralgen",
+   "Stilgrip Chá"
+  ],
+  "paroxetina": [
+   "Aropax",
+   "Pondera",
+   "Paxil CR",
+   "Cebrilin",
+   "Sincro XR",
+   "Roxetin",
+   "Paxtrat",
+   "Depaxan",
+   "Moratus",
+   "Parox"
+  ],
+  "penicilina-benzatina": [
+   "Benzetacil",
+   "Bepeben"
+  ],
+  "penicilina-v": [
+   "Pen-Ve-Oral",
+   "Meracilina"
+  ],
+  "pentoxifilina": [
+   "Trental"
+  ],
+  "periciazina": [
+   "Neuleptil"
+  ],
+  "perindopril": [
+   "Coversyl",
+   "Acertil"
+  ],
+  "permetrina": [
+   "Permenati",
+   "Piolixina",
+   "Kaodine",
+   "Pioletal",
+   "Keltrina",
+   "Pediletan",
+   "Piosan",
+   "Piotraty"
+  ],
+  "peroxido-benzoila": [
+   "Benzac",
+   "Solugel",
+   "Acnase"
+  ],
+  "picossulfato": [
+   "Guttalax",
+   "Picoprep",
+   "Cronoplex",
+   "Rapilax"
+  ],
+  "pilocarpina": [
+   "Pilocarpina  colírio",
+   "Pilocan"
+  ],
+  "pinaverio": [
+   "Dicetel",
+   "Siilif"
+  ],
+  "pindolol": [
+   "Visken"
+  ],
+  "pioglitazona": [
+   "Stanglit",
+   "Piotaz",
+   "Piomi",
+   "Aglitil",
+   "Doble",
+   "Diaglits"
+  ],
+  "piperacilina-tazobactam": [
+   "Tazocin",
+   "Piperazam",
+   "Pype",
+   "Tazomaz",
+   "Pipta"
+  ],
+  "piridoxina": [
+   "Neuri - B6"
+  ],
+  "pitavastatina": [
+   "Livalo",
+   "Ebatz",
+   "Lester",
+   "Pivast"
+  ],
+  "podofilotoxina": [
+   "Wartec"
+  ],
+  "policresuleno-cinchocaina": [
+   "Proctyl"
+  ],
+  "polimixina-b": [
+   "Polixil B",
+   "Spox",
+   "Bedfordpoly - B",
+   "Polycid",
+   "Poly B"
+  ],
+  "pramipexol": [
+   "Sifrol",
+   "Sifrol ER",
+   "Stabil",
+   "Minérgi",
+   "Pisa",
+   "Quera",
+   "Rocky"
+  ],
+  "prasugrel": [
+   "Effient"
+  ],
+  "praziquantel": [
+   "Cestox"
+  ],
+  "prazosina": [
+   "Minipress"
+  ],
+  "prednisolona": [
+   "Pred Fort",
+   "Predsim",
+   "Prelone",
+   "Percoide",
+   "Preni",
+   "Zastat",
+   "Ster",
+   "Oftpred",
+   "Pred-gran",
+   "Predoptic",
+   "Elpre",
+   "Predsigma",
+   "Visiopred"
+  ],
+  "prednisona": [
+   "Meticorten",
+   "Ciclorten",
+   "Corticorten",
+   "Crispred",
+   "Flamape",
+   "Predcort",
+   "Predinis",
+   "Nisbal"
+  ],
+  "pregabalina": [
+   "Lyrica",
+   "Lyrica CR",
+   "Prebictal",
+   "Konduz",
+   "Insit®",
+   "Jolik",
+   "Insit",
+   "Glya",
+   "Mobale",
+   "Ápice",
+   "Limiar",
+   "Pregalpha",
+   "Zeropin",
+   "Dorene",
+   "Proleptol",
+   "Infoc",
+   "Lycerah",
+   "Prefiss"
+  ],
+  "progesterona": [
+   "Utrogestan",
+   "Junno",
+   "Evocanil",
+   "Crinone",
+   "Prolutex",
+   "Gynpro"
+  ],
+  "promestrieno": [
+   "Colpotrofine",
+   "Antrofi",
+   "Coltrieno",
+   "Promim"
+  ],
+  "prometazina": [
+   "Fenergan",
+   "Cremefenergan",
+   "Pamergan",
+   "Profergan",
+   "Prometazol",
+   "Promergan",
+   "Xômergan! Pós Picada"
+  ],
+  "propiltiouracil": [
+   "Propilracil"
+  ],
+  "propofol": [
+   "Diprivan",
+   "Propovan",
+   "Provive",
+   "Lipuro",
+   "Oponap®",
+   "Propotil",
+   "Hyfol",
+   "Profolen",
+   "Spiva Mct-lct"
+  ],
+  "propranolol": [
+   "Inderal LA",
+   "Amprax",
+   "Propalol",
+   "Sanpronol",
+   "Pranolal",
+   "Iquego - Propanolol",
+   "Polol",
+   "Propranolom"
+  ],
+  "protamina": [
+   "Protamina 1000"
+  ],
+  "proximetacaina": [
+   "Anestalcon"
+  ],
+  "psyllium": [
+   "Metamucil"
+  ],
+  "quetiapina": [
+   "Seroquel",
+   "Seroquel XRO",
+   "Quetros",
+   "Quepsia LP",
+   "Quetipin",
+   "Atip",
+   "Quet",
+   "Mensyva",
+   "Neotiapim",
+   "Queropax",
+   "Kitapen",
+   "Tracox"
+  ],
+  "racecadotrila": [
+   "Tiorfan",
+   "Avide"
+  ],
+  "raltegravir": [
+   "Isentress"
+  ],
+  "ramipril": [
+   "Triatec",
+   "Naprix"
+  ],
+  "ranolazina": [
+   "Riscard"
+  ],
+  "rasburicase": [
+   "Fasturtec"
+  ],
+  "remifentanil": [
+   "Remifas"
+  ],
+  "rifampicina": [
+   "Rifaldin"
+  ],
+  "risedronato": [
+   "Actonel",
+   "Risedross",
+   "Osteotrat",
+   "Fixenato",
+   "D’orto",
+   "Indosso",
+   "Risonato",
+   "Risedronel",
+   "Osteoblock"
+  ],
+  "risperidona": [
+   "Risperdal",
+   "Risperdal Consta",
+   "Zargus",
+   "Risperidon",
+   "Perlid",
+   "Riss",
+   "Viverdal",
+   "Risperac",
+   "Rispxan"
+  ],
+  "ritlecitinibe": [
+   "Litfulo"
+  ],
+  "ritonavir": [
+   "Norvir"
+  ],
+  "rituximabe": [
+   "MabThera",
+   "Truxima",
+   "Riximyo",
+   "Ruxience",
+   "Vivaxxia",
+   "Tuxyn"
+  ],
+  "rivaroxabana": [
+   "Xarelto",
+   "Xafac",
+   "Vynaxa",
+   "Rivaxa",
+   "Vabam",
+   "Acog",
+   "Klev",
+   "Rivacrist",
+   "Faxxa",
+   "Rivar",
+   "Dartrial",
+   "Dacxi",
+   "Rivneo",
+   "Xanev",
+   "Rixantil",
+   "Vazuli",
+   "Ryri",
+   "Xab",
+   "Nixe",
+   "Globoxarel"
+  ],
+  "rivastigmina": [
+   "Exelon",
+   "Exelon Patch",
+   "Vivencia Patch",
+   "Rivazich",
+   "Cogniva",
+   "Vastigma"
+  ],
+  "rocuronio": [
+   "Esmeron",
+   "Rocuron"
+  ],
+  "roflumilaste": [
+   "Daxas"
+  ],
+  "romosozumabe": [
+   "Evenity"
+  ],
+  "rosuvastatina-ezetimiba": [
+   "Trezete",
+   "Plenance Eze",
+   "Coledue R",
+   "Zinpass® Eze",
+   "Rosucor Eze",
+   "Runner Eze"
+  ],
+  "rosuvastatina": [
+   "Crestor",
+   "Trezor",
+   "Rosucor",
+   "Runner",
+   "Rusovas",
+   "Plenance",
+   "Zinpass",
+   "Creslip",
+   "Ruva",
+   "Rox",
+   "Ruvascor",
+   "Rosulib",
+   "Rosustatin",
+   "Elpenzo",
+   "Rosa®",
+   "Colemono",
+   "Rosuneo",
+   "Rosuvast"
+  ],
+  "saccharomyces": [
+   "Floratil",
+   "Repoflor",
+   "Floralon",
+   "Florent"
+  ],
+  "sacubitril-valsartana": [
+   "Entresto",
+   "Neparvis"
+  ],
+  "sais-reidratacao": [
+   "Hidraplex"
+  ],
+  "salbutamol": [
+   "Aerolin",
+   "Aerojet",
+   "Butalab",
+   "Aerogold",
+   "Aerodini",
+   "Aerofrin",
+   "Neutoss"
+  ],
+  "salmeterol-fluticasona": [
+   "Seretide"
+  ],
+  "saxagliptina": [
+   "Onglyza"
+  ],
+  "secnidazol": [
+   "Secnidal",
+   "Secfar",
+   "Decnazol",
+   "Secnihexal",
+   "Secnimax",
+   "Sectil",
+   "Secdazol",
+   "Unigyn"
+  ],
+  "secuquinumabe": [
+   "Cosentyx"
+  ],
+  "semaglutida": [
+   "Ozempic",
+   "Rybelsus",
+   "Wegovy",
+   "Ozivy",
+   "Orsema",
+   "Owozy",
+   "Seemasun",
+   "Semavy",
+   "Zempneo",
+   "Poviztra",
+   "Extensior",
+   "Semaclique"
+  ],
+  "sene": [
+   "Naturetti",
+   "Tamarine"
+  ],
+  "sertralina": [
+   "Zoloft",
+   "Assert",
+   "Tolrest",
+   "Serenata",
+   "Dieloft",
+   "Ralzin",
+   "Afetus"
+  ],
+  "sibutramina": [
+   "Síbus",
+   "Biomag",
+   "Vazy",
+   "Sigran"
+  ],
+  "sildenafila": [
+   "Viagra",
+   "Revatio",
+   "Videnfil",
+   "Sollevare",
+   "Virineo",
+   "Dejavú",
+   "Ah-zul",
+   "Vasifil"
+  ],
+  "simeticona": [
+   "Luftal",
+   "Mylicon"
+  ],
+  "sinvastatina-ezetimiba": [
+   "Vytorin",
+   "Zetsim",
+   "Posicor Sin",
+   "Sinvascor Eze"
+  ],
+  "sinvastatina": [
+   "Zocor",
+   "Vaslip",
+   "Sinvascor",
+   "Clinfar",
+   "Sinvalip",
+   "Sinvastacor",
+   "Unak",
+   "Sinvasmax",
+   "Menocol",
+   "Simlip",
+   "Lipistatina",
+   "Sinvatrox"
+  ],
+  "sitagliptina": [
+   "Januvia",
+   "Sitareddys",
+   "Nimegon",
+   "Sitar",
+   "Sitglu"
+  ],
+  "sofosbuvir-velpatasvir-voxilaprevir": [
+   "Vosevi"
+  ],
+  "sofosbuvir-velpatasvir": [
+   "Epclusa"
+  ],
+  "sofosbuvir": [
+   "Sovaldi"
+  ],
+  "somatostatina": [
+   "Stilamin"
+  ],
+  "soro-antibotropico": [
+   "Instituto Butantan"
+  ],
+  "soro-antitetanico": [
+   "Instituto Butantan"
+  ],
+  "subcitrato-bismuto": [
+   "Peptozil"
+  ],
+  "succinilcolina": [
+   "Succitrat"
+  ],
+  "sulfadiazina-prata": [
+   "Dermazine",
+   "Dermacerium",
+   "Sulph"
+  ],
+  "sulfadiazina": [
+   "Silglós"
+  ],
+  "sulfametoxazol-trimetoprima": [
+   "Bactrim",
+   "Bacfar",
+   "Benectrin",
+   "Bacteracin",
+   "Belfactrim",
+   "Subtrax",
+   "Bac-sulfitrin",
+   "Sipul"
+  ],
+  "sulfassalazina": [
+   "Azulfin",
+   "Salazoprin"
+  ],
+  "sulfato-ferroso": [
+   "Nesh Ferro"
+  ],
+  "sulpirida": [
+   "Equilid"
+  ],
+  "sumatriptano": [
+   "Sumax"
+  ],
+  "tacrolimo": [
+   "Protopic",
+   "Tarfic",
+   "Prograf",
+   "Atobach",
+   "Tacrofort",
+   "Tacroz",
+   "Tacrolil",
+   "Cropoc"
+  ],
+  "tadalafila": [
+   "Cialis",
+   "Tada",
+   "Zyad",
+   "Nesta",
+   "Dalí",
+   "Td Fila",
+   "Asap"
+  ],
+  "tafenoquina": [
+   "Kozenis"
+  ],
+  "tansulosina": [
+   "Secotex",
+   "Omnic Ocas",
+   "Tamsulon",
+   "Stub",
+   "Tansudart",
+   "Tasulil",
+   "Tanzurys",
+   "Usoleg",
+   "Hproz"
+  ],
+  "telmisartana": [
+   "Micardis",
+   "Bramicar"
+  ],
+  "tenecteplase": [
+   "Metalyse"
+  ],
+  "tenoxicam": [
+   "Tilatil",
+   "Teflan",
+   "Titenil",
+   "Reumotec",
+   "Tenoxil",
+   "Tilonax"
+  ],
+  "terazosina": [
+   "Hytrin"
+  ],
+  "terbinafina": [
+   "Lamisil",
+   "Funtyl",
+   "Zior",
+   "Lakesiapes"
+  ],
+  "terbutalina": [
+   "Terbutil"
+  ],
+  "terlipressina": [
+   "Glypressin",
+   "Tergly"
+  ],
+  "tetraciclina": [
+   "Tetramed",
+   "Cinatrex"
+  ],
+  "tiamina": [
+   "Benerva",
+   "Nervamin",
+   "Acesyl",
+   "Beneum",
+   "Neurivit",
+   "Vitamina B1 Neo Química",
+   "Vitaum",
+   "Naévia",
+   "Hipovit B"
+  ],
+  "ticagrelor": [
+   "Brilinta",
+   "Artag",
+   "Tiag",
+   "Coaly"
+  ],
+  "timolol": [
+   "Timoptol"
+  ],
+  "tinidazol": [
+   "Pletil"
+  ],
+  "tiotropio": [
+   "Spiriva"
+  ],
+  "tirzepatida": [
+   "Mounjaro"
+  ],
+  "tizanidina": [
+   "Sirdalud"
+  ],
+  "tobramicina-dexametasona": [
+   "Tobradex",
+   "Tobracort"
+  ],
+  "tobramicina": [
+   "Tobrex",
+   "Bramitob",
+   "Tobramina",
+   "Zoteon Pó",
+   "Tobracin",
+   "Tobracular",
+   "Tobrazol",
+   "Zobilar"
+  ],
+  "tocilizumabe": [
+   "Actemra",
+   "Tyenne",
+   "Avtozma"
+  ],
+  "tofacitinibe": [
+   "Xeljanz"
+  ],
+  "topiramato": [
+   "Topamax",
+   "Toduze",
+   "Vidmax",
+   "Amato",
+   "Égide",
+   "Têmpora",
+   "Arasid"
+  ],
+  "tramadol": [
+   "Tramal",
+   "Tramadon",
+   "Novotram",
+   "Gésico",
+   "Traum",
+   "Trol"
+  ],
+  "tranilcipromina": [
+   "Parnate"
+  ],
+  "travoprosta": [
+   "Travatan",
+   "Travamed",
+   "Travoptic"
+  ],
+  "trazodona": [
+   "Donaren",
+   "Donaren Retard",
+   "Inseris XR",
+   "Motraz",
+   "Sonic",
+   "Loredon",
+   "Lumbra",
+   "Donaren® LP",
+   "Azod",
+   "Tradep",
+   "Raz XR"
+  ],
+  "tretinoina": [
+   "Vitanol-A",
+   "Vitacid",
+   "Vesanoid",
+   "Lumivit",
+   "Suavicid One"
+  ],
+  "triancinolona": [
+   "Triancil"
+  ],
+  "trifluoperazina": [
+   "Stelazine"
+  ],
+  "trimebutina": [
+   "Digedrat",
+   "Irritratil",
+   "Trimeb",
+   "Modulatri",
+   "Trimexium"
+  ],
+  "trimetazidina": [
+   "Vastarel MR",
+   "Neovangy MR",
+   "Quicard",
+   "Soanza XR",
+   "Vazidin",
+   "Eskemico",
+   "Herzaten",
+   "Muskard",
+   "Vascor MR",
+   "Zisque"
+  ],
+  "tropicamida": [
+   "Mydriacyl",
+   "Ciclomidrin"
+  ],
+  "ulipristal": [
+   "Ulip"
+  ],
+  "upadacitinibe": [
+   "Rinvoq"
+  ],
+  "ustequinumabe": [
+   "Stelara",
+   "Wezenla",
+   "Yesintek",
+   "Epyztek",
+   "Otulfi",
+   "Qoyvolma",
+   "Uztok"
+  ],
+  "valaciclovir": [
+   "Valtrex",
+   "Denpryx",
+   "Herpstal",
+   "Valaski",
+   "Vanlure",
+   "Vilaxy"
+  ],
+  "valganciclovir": [
+   "Valcyte",
+   "Mafusa"
+  ],
+  "valproato-divalproato": [
+   "Depakote",
+   "Depakene",
+   "Divalcon ER",
+   "Torval CR",
+   "Epilenil",
+   "Lavie",
+   "Valpi",
+   "Duepoli Er",
+   "Leps Er",
+   "Zeugma XR",
+   "Gaba Er"
+  ],
+  "valsartana-anlodipino": [
+   "Diovan Amlo Fix",
+   "Bravan Duo",
+   "Brasart Bcc",
+   "Cosartan Alp"
+  ],
+  "valsartana-hidroclorotiazida": [
+   "Diovan HCT",
+   "Brasart HCT",
+   "Bravan HCT"
+  ],
+  "valsartana": [
+   "Diovan",
+   "Bravan",
+   "Vartaz",
+   "Brasart",
+   "Aval"
+  ],
+  "vancomicina": [
+   "Vancocina Cp",
+   "Novamicin",
+   "Vancotrat",
+   "Vancoson",
+   "Hicovan"
+  ],
+  "vareniclina": [
+   "Champix"
+  ],
+  "varfarina": [
+   "Marevan",
+   "Coumadin"
+  ],
+  "vasopressina": [
+   "Encrise"
+  ],
+  "vedolizumabe": [
+   "Entyvio"
+  ],
+  "venlafaxina": [
+   "Efexor XR",
+   "Venlift OD",
+   "Venlaxin XR",
+   "Vensate LP",
+   "Alenthus XR",
+   "Myletin",
+   "Venforin"
+  ],
+  "verapamil": [
+   "Dilacoron"
+  ],
+  "vigabatrina": [
+   "Sabril"
+  ],
+  "vilanterol-fluticasona": [
+   "Relvar Ellipta"
+  ],
+  "vilazodona": [
+   "Viibryd",
+   "Aymee"
+  ],
+  "vildagliptina-metformina": [
+   "Galvus Met",
+   "Viz Met"
+  ],
+  "vildagliptina": [
+   "Galvus",
+   "Mahan",
+   "Glytco",
+   "Luniera",
+   "Vilgli",
+   "Diavitality",
+   "Digluss"
+  ],
+  "vitamina-b12": [
+   "Dodibe",
+   "Amicored"
+  ],
+  "vitamina-d": [
+   "Sany D",
+   "Vitamina D3",
+   "Addera D3",
+   "Dprev",
+   "Doss",
+   "Dropy-d",
+   "Inpruv D",
+   "Font D",
+   "Tresdê",
+   "Degen",
+   "D3CAPS",
+   "Dvitta",
+   "Sof D",
+   "Defull",
+   "Ohde Caps",
+   "Koli D3",
+   "Cygnus D",
+   "Demi-d",
+   "PLEX-D3 Vitamin",
+   "Vitdera D3",
+   "Delumi",
+   "Dphar",
+   "Altad",
+   "Maisol",
+   "Mildê",
+   "Deforce",
+   "DVITERD3",
+   "Depura",
+   "Gran-d",
+   "Vitamina D",
+   "Tryndê",
+   "Invit D3",
+   "Vidyn D3",
+   "Tua D3"
+  ],
+  "vitamina-k": [
+   "Kanakion",
+   "Hyvit K",
+   "Kavit",
+   "Eskavit",
+   "Vikatron"
+  ],
+  "vortioxetina": [
+   "Brintellix",
+   "Vurtuoso",
+   "Voextor",
+   "Efusive",
+   "Vorsync",
+   "Evortia",
+   "Vod",
+   "Vorxe",
+   "Vognus",
+   "Vorpro"
+  ],
+  "zaleplona": [
+   "Sonata"
+  ],
+  "zidovudina": [
+   "Zidovir"
+  ],
+  "zinco": [
+   "Colírio Neo Brasil"
+  ],
+  "ziprasidona": [
+   "Geodon"
+  ],
+  "zolpidem": [
+   "Stilnox",
+   "Stilnox CR",
+   "Patz SL",
+   "Nuit Flash",
+   "Lune",
+   "Zolpaz",
+   "Noctiden",
+   "Isoy",
+   "Riposo SL",
+   "Turno",
+   "Zoup SL",
+   "Stilram SL",
+   "Zolrem SL",
+   "Zoaf",
+   "Nuit Long XR",
+   "Insonox",
+   "Zolfest",
+   "Zylinox SL"
+  ],
+  "zopiclona": [
+   "Imovane"
+  ],
+  "zuclopentixol": [
+   "Clopixol",
+   "Clopixol Acuphase",
+   "Clopixol Depot"
+  ]
+ }
+}
