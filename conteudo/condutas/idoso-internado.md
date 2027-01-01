@@ -4,9 +4,9 @@ area: neuro
 grupo: Cognição, movimento e nervo
 ordem: 12
 tags: idoso geriatria delirium queda desprescrição medicamentos potencialmente inapropriados Beers
-fontes: cbmpi-2016, cerveira-delirium-2017, ms-quedas-2013
+fontes: cbmpi-2016, ms-quedas-2013
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 Use na internação de pessoa idosa: revisar a prescrição, prevenir delirium e prevenir quedas.
@@ -36,12 +36,7 @@ Use na internação de pessoa idosa: revisar a prescrição, prevenir delirium e
 
 > [!resumo] procurar causa · medidas sem remédio · sem benzodiazepínico
 
-- **Fatores de risco:** demência (o principal), 5 ou mais remédios (o reversível mais comum), sedativos, analgésicos, anticolinérgicos, infecção, gravidade da doença, fratura, contenção física.
-- Remédios que podem induzir ou piorar: anticolinérgicos, benzodiazepínicos, [zolpidem](#farmaco-zolpidem), petidina, corticoide, antagonista H2.
-- **Prevenir:** manejo cognitivo e reorientação, higiene do sono, mobilização precoce, óculos e aparelho auditivo, hidratação (pacote HELP).
-- Remédio para prevenir delirium: sem evidência suficiente.
-- **Sem benzodiazepínico** fora da abstinência de álcool.
-- Se precisar de antipsicótico: [haloperidol](#farmaco-haloperidol) na menor dose pelo menor tempo.
+- Reconhecer, investigar e tratar: [delirium](#tema-delirium).
 
 ### 3. Quedas
 

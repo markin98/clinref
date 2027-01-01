@@ -81,19 +81,10 @@ Use diante de glicemia capilar alterada: hipoglicemia, cetoacidose (CAD), estado
 
 ### 6. Hiperglicemia no internado
 
-> [!resumo] Não usar só escala de correção · basal se persistir
+> [!resumo] Tem conduta própria · UTI: insulina EV
 
-| Situação | O que fazer (SBD 2025) |
-|---|---|
-| Alvo na enfermaria | 100–180 mg/dL |
-| Poucos picos (no máximo 1 glicemia > 180 por dia, nenhuma > 250, sem insulina em casa) | Só correção com insulina rápida ou regular |
-| Persistente, 180–250, ou usa insulina em casa | Basal mais correção |
-| > 250, diabetes tipo 1 ou pancreatectomia, ou > 0,6 U/kg/dia em casa | Basal-bolus |
-| Dose inicial | Total de 0,2–0,6 U/kg/dia; metade basal (0,1–0,3 U/kg/dia), metade dividida nas refeições |
-| Ajuste | 10–20% da dose total ao dia; aceitando pouca comida, suspender o bolus fixo |
-| Oral | Não usar sulfonilureia nem glinida internado |
-| Crítico (UTI) | Glicemia ≥ 180 em duas medidas: [insulina regular](#farmaco-insulina-regular) EV por protocolo, alvo **140–180**, glicemia a cada 1 h |
-
+- Enfermaria, jejum, corticoide e alta: [hiperglicemia no internado](#tema-hiperglicemia-internado).
+- **UTI (SBD 2025):** Glicemia ≥ 180 em duas medidas: [insulina regular](#farmaco-insulina-regular) EV por protocolo, alvo **140–180**, glicemia a cada 1 h.
 - Solução da bomba: 1 U/mL em SF 0,9% (ex.: 100 U em 100 mL); via exclusiva (SBD).
 
 ## Fisiopatologia
