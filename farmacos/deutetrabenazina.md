@@ -16,6 +16,7 @@ atualizado: 2027-01-01
 
 > [!dose] 6 mg 2×/dia · +6 mg/dia por semana · máx. 48 mg/dia (bula)
 
+- Na mão (VO): 6 mg = 1 comprimido de 6 mg; 12 mg/dia = 6 mg 2×/dia; 36 mg/dia = 2 comprimidos de 9 mg 2×/dia; 48 mg/dia = 2 comprimidos de 12 mg 2×/dia (conta).
 - Com alimento; engolir inteiro, sem mastigar nem partir; a partir de 12 mg/dia, em 2 tomadas (bula).
 - Titular pela resposta do movimento e pela tolerância (bula).
 - **Inibidor forte do CYP2D6** (fluoxetina, paroxetina, bupropiona, quinidina) ou metabolizador lento: máx. 36 mg/dia (bula americana).

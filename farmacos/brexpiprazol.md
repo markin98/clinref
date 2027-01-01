@@ -16,6 +16,7 @@ atualizado: 2027-01-01
 
 > [!dose] Início 0,5 ou 1 mg 1×/dia · alvo 2 mg · máx. 3 mg/dia (bula)
 
+- Na mão (VO): 0,5, 1, 2 e 3 mg = 1 comprimido da mesma dose (conta).
 - Subir 0,5–1 mg por semana, conforme resposta e tolerância (bula).
 - CANMAT 2023: na depressão difícil de tratar, adjuvante de **1ª linha**, junto com o [aripiprazol](#farmaco-aripiprazol), faixa 0,5–2 mg (CANMAT).
 - Reavaliar de tempos em tempos se ainda precisa (bula).
@@ -25,6 +26,7 @@ atualizado: 2027-01-01
 
 > [!dose] Adulto: 1 mg nos dias 1–4, 2 mg nos dias 5–7 · usual 2–4 mg · máx. 4 mg/dia (bula)
 
+- Na mão (VO): 2 mg = 1 comprimido de 2 mg; 4 mg = 2 comprimidos de 2 mg (conta).
 - No dia 8, pode ir a 4 mg conforme resposta e tolerância (bula).
 - Manutenção: 2–4 mg/dia (bula).
 - 13 a 17 anos: 0,5 mg nos dias 1–4, 1 mg nos dias 5–7, 2 mg no dia 8; depois, aumentos de 1 mg por semana; máx. 4 mg (bula americana).
@@ -48,7 +50,7 @@ atualizado: 2027-01-01
 
 - Comprimidos revestidos de 0,5, 1, 2 e 3 mg, caixas com 10 ou 30 (bula). Há 4 mg nos EUA (bula americana).
 - Com ou sem alimento; não partir nem mastigar (bula).
-- Não apareceu na lista de preços da CMED consultada (CMED): conferir se há na farmácia.
+- Na lista da CMED: Rexulti de 0,5, 1, 2 e 3 mg (CMED).
 
 ## Ajustes
 
@@ -164,4 +166,4 @@ Ki em receptores humanos, como ordem de grandeza (bula americana):
 | **Noradrenérgica** (α1, α2C) | Antagonismo (bula) | Hipotensão ortostática e síncope (bula) |
 | **Histaminérgica** (H1) | Afinidade menor que pelo D2 (bula) | Sedação esperada baixa; ainda assim há sonolência na depressão (bula; bula americana) |
 
-**Fontes:** anvisa-rexulti, fda-rexulti, canmat-depressao-2023, shaukat-brexpiprazol-2025, anvisa-port344, anvisa-cmed
+**Fontes:** anvisa-rexulti, fda-rexulti, canmat-depressao-2023, shaukat-brexpiprazol-2025, anvisa-port344, anvisa-cmed, cmed-pmc-2026

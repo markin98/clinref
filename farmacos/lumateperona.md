@@ -17,6 +17,7 @@ atualizado: 2027-01-01
 
 > [!dose] 42 mg 1×/dia, sem titulação (bula americana)
 
+- Na mão (VO): 42 mg = 1 cápsula de 42 mg (conta).
 - Com ou sem alimento (bula).
 - Ver [esquizofrenia](#tema-esquizofrenia-psicoses) e [antipsicóticos](#tema-antipsicoticos).
 
@@ -24,6 +25,7 @@ atualizado: 2027-01-01
 
 > [!dose] 42 mg 1×/dia (bula)
 
+- Na mão (VO): 42 mg = 1 cápsula de 42 mg (conta).
 - Sozinha ou somada a [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato) (bula).
 - Ver [transtorno bipolar](#tema-transtorno-bipolar).
 
@@ -31,6 +33,7 @@ atualizado: 2027-01-01
 
 > [!dose] 42 mg 1×/dia (bula)
 
+- Na mão (VO): 42 mg = 1 cápsula de 42 mg (conta).
 - Ver [depressão grave](#tema-depressao-grave).
 
 ### Pediatria

@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Esquizofrenia e depressão do transtorno bipolar I; tomar com refeição de pelo menos 350 kcal.
 alertas: **Idoso com psicose da demência: risco maior de morte** (caixa preta, bula EUA). **Inibidor ou indutor forte de CYP3A4 (cetoconazol, rifampicina, carbamazepina, fenitoína, erva-de-são-joão): contraindicado** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 
 > [!dose] Adulto 40 mg 1×/dia · máx. 160 mg/dia (bula)
 
+- Na mão (VO): 40 mg = 1 comprimido de 40 mg; 80 mg = 1 de 80 mg; 160 mg = 2 de 80 mg (conta).
 - **Adulto:** sem titulação inicial; faixa eficaz de 40 a 160 mg por dia (bula EUA; bula BR).
 - **Adolescente:** 40 mg uma vez ao dia, sem titulação; faixa de 40 a 80 mg, máximo de 80 mg (bula EUA; bula BR).
 - **Divergência de idade:** a bula americana indica a esquizofrenia de 13 a 17 anos; a brasileira indica e doseia a partir dos 15 anos (bula EUA; bula BR).
@@ -26,6 +27,7 @@ atualizado: 2026-12-31
 
 > [!dose] Adulto 20 mg 1×/dia · máx. 120 mg/dia (bula)
 
+- Na mão (VO): 20 mg = 1 comprimido de 20 mg; 60 mg = 40 mg + 20 mg; 120 mg = 80 mg + 40 mg (conta).
 - **Adulto, monoterapia ou adjuvante a lítio ou valproato:** sem titulação inicial; faixa a partir de 20 mg (bula EUA; bula BR).
 - **Na monoterapia, 80 a 120 mg não deram eficácia adicional, em média, em relação a 20 a 60 mg** (bula EUA).
 - **Pediátrico, só monoterapia:** 20 mg uma vez ao dia; faixa de 20 a 80 mg, máximo de 80 mg (bula EUA; bula BR).
@@ -37,6 +39,11 @@ atualizado: 2026-12-31
 
 - **De outro antipsicótico para lurasidona** (esquizofrenia, adulto): começar com 40 mg por dia e, no paciente sintomático, fazer redução cruzada gradual do anterior (bula BR).
 
+### Associações
+
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): depressão bipolar, 20 mg 1×/dia, máx. 120 mg (CANMAT 1ª linha).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ### Apresentações
 
 - **Brasil:** Latuda, comprimido revestido de 20 mg e de 40 mg (caixas com 7, 14, 30 e 60) e de 80 mg (caixas com 7, 14 e 30) (bula BR).
@@ -47,11 +54,6 @@ atualizado: 2026-12-31
 - Com alimento, a AUC dobra e a Cmax triplica em relação ao jejum; a exposição não mudou ao passar a refeição de 350 para 1.000 kcal nem com o teor de gordura (bula EUA; bula BR).
 - Não partir, abrir nem mastigar o comprimido (bula BR).
 - Evitar toranja e seu suco, que podem inibir a CYP3A4 (bula EUA; bula BR).
-
-### Associações
-
-- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): depressão bipolar, 20 mg 1×/dia, máx. 120 mg (CANMAT 1ª linha).
-- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
 
 ## Ajustes
 
@@ -216,4 +218,4 @@ Ki, como ordem de grandeza; os valores da bula estão em Mecanismo:
 | **Hipocampo e córtex pré-frontal** | Bloqueio 5-HT7 e agonismo parcial 5-HT1A; mais BDNF em modelos (Tarazi 2013) | Hipótese para a ação na depressão bipolar |
 | **Histaminérgica** | Quase sem ação em H1 (Ishibashi 2010) | Pouco ganho de peso por essa via; a sonolência, ainda assim, é comum (ver Segurança) |
 
-**Fontes:** fda-lurasidona, anvisa-latuda, rename-2024, anvisa-rdc-985-2025, revisao-lurasidona-2023, canmat-bipolar-2018, chembl, ishibashi-2010, wong-2013, potkin-2014, tarazi-2013, luoni-2014, siafis-2023
+**Fontes:** fda-lurasidona, anvisa-latuda, rename-2024, anvisa-rdc-985-2025, revisao-lurasidona-2023, canmat-bipolar-2018, chembl, ishibashi-2010, wong-2013, potkin-2014, tarazi-2013, luoni-2014, siafis-2023, cmed-pmc-2026

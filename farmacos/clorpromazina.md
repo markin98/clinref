@@ -18,6 +18,7 @@ atualizado: 2027-01-01
 
 > [!dose] 25–100 mg VO 3–4×/dia · máx. 1 g/dia (PCDT); bula: 2 g
 
+- Na mão (VO): 25 mg = 1 comprimido de 25 mg ou 25 gotas (40 mg/mL); 100 mg = 1 comprimido de 100 mg; 1 g/dia = 10 comprimidos de 100 mg (conta).
 - **PCDT (MS):** começar com 50–100 mg 2–3×/dia; média de 400–800 mg/dia; **máximo de 1 g/dia**.
 - **Brasil:** a dose varia de 25 a 1.600 mg/dia; subir até a dose útil em alguns dias; a maioria responde a 0,5–1 g/dia (bula BR).
 - **EUA, ambulatorial:** 10 mg 3 a 4 vezes ao dia ou 25 mg 2 a 3 vezes ao dia; nos casos mais graves, 25 mg 3 vezes ao dia, com aumento de 20–50 mg duas vezes por semana até o paciente ficar calmo e cooperativo (bula EUA).
@@ -31,6 +32,7 @@ atualizado: 2027-01-01
 
 > [!dose] 25 mg IM; se preciso, 25–50 mg após 1 h (bula EUA)
 
+- Na mão (IM): 25 mg = 1 ampola de 5 mL (5 mg/mL); 50 mg = 2 ampolas = 10 mL; 100 mg = 4 ampolas = 20 mL (conta).
 - **EUA, esquizofrenia ou mania aguda:** depois da repetição, aumentar aos poucos ao longo de dias, até 400 mg a cada 4–6 h em casos excepcionalmente graves; o paciente costuma ficar calmo e cooperativo em 24–48 h, quando se passa à via oral (bula EUA).
 - **EUA, controle rápido de sintomas graves:** 25 mg IM, repetir em 1 h se necessário; as doses seguintes são orais, 25–50 mg 3 vezes ao dia (bula EUA).
 - **Brasil:** em paciente internado, dose inicial de 25–100 mg IM, repetida em 1 a 4 h se necessário; no idoso ou debilitado, 1/2 a 1/3 da dose do adulto; passar à via oral assim que controlar (bula BR, injetável, versão antiga).
@@ -41,6 +43,7 @@ atualizado: 2027-01-01
 
 > [!dose] 10–25 mg VO 4/4–6/6 h ou 25 mg IM (bula EUA)
 
+- Na mão: 10 mg VO = 10 gotas (40 mg/mL); 25 mg = 1 comprimido de 25 mg (VO) ou 1 ampola de 5 mL (IM) (conta).
 - **EUA, VO:** conforme necessário, aumentando se preciso (bula EUA).
 - **EUA, IM:** depois da primeira dose, se não houver hipotensão, 25–50 mg a cada 3–4 h, se necessário, até cessar o vômito; depois passar à via oral (bula EUA).
 - A bula brasileira indica o uso em náuseas e vômitos, sem dose específica para essa indicação (bula BR).
@@ -49,12 +52,14 @@ atualizado: 2027-01-01
 
 > [!dose] 25–50 mg VO 3–4×/dia (bula EUA)
 
+- Na mão: 25 mg = 1 comprimido de 25 mg ou 25 gotas; 50 mg = 2 comprimidos; IM, 25 mg = 1 ampola de 5 mL (conta).
 - Se persistir por 2–3 dias, via parenteral: 25–50 mg IM; se ainda persistir, EV (bloco de preparo abaixo) (bula EUA).
 
 ### Porfiria aguda intermitente
 
 > [!dose] 25–50 mg VO 3–4×/dia (bula EUA)
 
+- Na mão: 25 mg = 1 comprimido de 25 mg ou 25 gotas; 50 mg = 2 comprimidos; IM, 25 mg = 1 ampola de 5 mL (conta).
 - **EUA:** em geral suspensa depois de algumas semanas, embora alguns precisem de manutenção (bula EUA).
 - IM: 25 mg 3 a 4 vezes ao dia até o paciente poder usar a via oral (bula EUA).
 
@@ -62,6 +67,7 @@ atualizado: 2027-01-01
 
 > [!dose] 25–50 mg IM 3–4×/dia (bula EUA)
 
+- Na mão (IM): 25 mg = 1 ampola de 5 mL; 50 mg = 2 ampolas = 10 mL (conta).
 - **EUA, IM:** em geral junto com barbitúricos; começar com dose baixa e subir conforme a resposta (bula EUA).
 - **EUA, EV:** 25–50 mg (preparo no bloco abaixo) (bula EUA).
 - A bula brasileira cita a associação aos barbitúricos no tétano, sem dose (bula BR).
@@ -70,23 +76,22 @@ atualizado: 2027-01-01
 
 > [!dose] Pré-op: 25–50 mg VO 2–3 h antes ou 12,5–25 mg IM 1–2 h (bula EUA)
 
+- Na mão: 25 mg = 1 comprimido de 25 mg ou 25 gotas; 50 mg = 2 comprimidos; IM, 12,5 mg = 2,5 mL e 25 mg = 5 mL da ampola (conta).
 - **EUA, durante a cirurgia:** 12,5 mg IM, repetindo em 30 min se necessário e sem hipotensão; ou EV (bloco de preparo abaixo) (bula EUA).
 
 ### Preparo EV: tétano, soluço e cirurgia (só bula EUA)
 
-- **Fora da bula brasileira, que só aprova IM.** O MS indica EV no latrodectismo e na sedação paliativa (GVS 2024; Manual de Cuidados Paliativos 2023).
-
-- **A bula brasileira manda usar só IM** (bula BR, Longactil 2025): o que segue é da bula americana.
-- Diluir: com SF 0,9%, a **pelo menos 1 mg/mL**. Com a ampola brasileira (25 mg/5 mL): 5 mL + 20 mL de SF = 1 mg/mL (calculado). **Nunca sem diluir na veia** (bula EUA).
-- Tétano: 25–50 mg a **1 mg/min** (criança: 1 mg a cada 2 min) (bula EUA).
-- Soluço que não cede com VO nem IM: 25–50 mg em 500–1.000 mL de SF, infusão lenta (bula EUA).
-- Durante a cirurgia: 2 mg por vez a cada 2 min, sem passar de 25 mg (bula EUA).
-- Cuidado: paciente deitado, com a PA acompanhada de perto; não misturar na seringa; proteger a ampola da luz (bula EUA).
+- **Fora da bula brasileira, que manda usar só IM** (bula BR, Longactil 2025): o preparo abaixo é da bula americana. O MS indica EV no latrodectismo e na sedação paliativa (GVS 2024; Manual de Cuidados Paliativos 2023).
+- Diluir: com SF 0,9%. Com a ampola brasileira (25 mg/5 mL): 5 mL + 20 mL de SF (calculado). Soluço que não cede com VO nem IM: 25–50 mg em 500–1.000 mL de SF (bula EUA).
+- Concentração: **pelo menos 1 mg/mL** (a diluição acima dá 1 mg/mL) (bula EUA; calculado).
+- Correr: tétano, 25–50 mg a **1 mg/min** (criança: 1 mg a cada 2 min); soluço, infusão lenta; durante a cirurgia, 2 mg por vez a cada 2 min, sem passar de 25 mg (bula EUA).
+- Cuidado: **nunca sem diluir na veia**; paciente deitado, com a PA acompanhada de perto; não misturar na seringa; proteger a ampola da luz (bula EUA).
 
 ### Pediatria
 
 > [!dose] ≥ 2 anos: 1 mg/kg/dia VO em 2–3 tomadas (bula BR)
 
+- Na mão (VO): 1 gota = 1 mg (40 mg/mL), então 1 mg/kg/dia = 1 gota/kg/dia, repartida nas tomadas (bula BR; conta).
 - **Brasil, a partir de 2 anos:** com aumento gradual; no total, não mais que 40 mg/dia abaixo de 5 anos e 75 mg/dia em crianças maiores (bula BR).
 - **Brasil:** contraindicada abaixo de 1 ano; não recomendada abaixo de 2 anos; entre 2 e 6 anos, só em situações excepcionais e em ambiente especializado (bula BR).
 - **EUA, 6 meses a 12 anos:** não usar abaixo de 6 meses, salvo se potencialmente salvadora; VO ¼ mg por libra de peso a cada 4–6 h (por exemplo, 10 mg a cada 4–6 h em criança de 40 libras) (bula EUA).
@@ -305,4 +310,4 @@ atualizado: 2027-01-01
 | **Eixo hipotálamo-hipófise, receptores D2** | Bloqueia o D2, que normalmente inibe a liberação de prolactina | Hiperprolactinemia: irregularidade menstrual, ginecomastia, galactorreia, queda da libido e perda de massa óssea (Meyer 2025) |
 | **Célula β pancreática e células hipotalâmicas sensíveis à glicose, receptores D2** | Bloqueia o D2 | Pior controle glicêmico, com risco de síndrome metabólica e diabetes (Meyer 2025) |
 
-**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-clorpromazina, fda-clorpromazina-inj, fda-clorpromazina-conc, cima-clorpromazina, anvisa-amplictil, anvisa-amplictil-inj, rename-2024, anvisa-rdc-985-2025, meyer-2025, cristalia-longactil-inj, ms-gvs6-v3, ms-cp-2023
+**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-clorpromazina, fda-clorpromazina-inj, fda-clorpromazina-conc, cima-clorpromazina, anvisa-amplictil, anvisa-amplictil-inj, rename-2024, anvisa-rdc-985-2025, meyer-2025, cristalia-longactil-inj, ms-gvs6-v3, ms-cp-2023, cmed-pmc-2026

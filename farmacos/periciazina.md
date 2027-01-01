@@ -6,7 +6,7 @@ marcas: Neuleptil
 uso: Antipsicótico; distúrbios de comportamento.
 alertas: **Contraindicada** com risco de glaucoma de ângulo fechado, retenção urinária ou agranulocitose prévia (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -15,11 +15,13 @@ atualizado: 2026-12-31
 
 > [!dose] Início 5 mg/dia por 3 dias · média 20–25 mg/dia (bula)
 
+- Na mão (VO): 5 mg = ½ comprimido de 10 mg ou 5 gotas (40 mg/mL); 20 mg = 2 comprimidos ou 20 gotas (br-neuleptil; conta).
 - Em 2–3 tomadas, a maior à noite; 1 gota = 1 mg, diluir em água açucarada (br-neuleptil).
 
 ### Apresentações
 
 - Comprimido de 10 mg e gotas a 4% (br-neuleptil).
+- Na CMED: comprimido revestido de 10 mg, gotas de 40 mg/mL e solução oral pediátrica de 10 mg/mL (CMED). **Conferir a concentração do frasco.**
 
 ## Ajustes
 

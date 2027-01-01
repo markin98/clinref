@@ -16,6 +16,7 @@ atualizado: 2027-01-01
 
 > [!dose] 400–800 mg/dia · máx. 1.200 mg/dia (SmPC)
 
+- Na mão: 400 mg = 2 comprimidos de 200 mg; 800 mg = 4; 1.200 mg = 6 comprimidos de 200 mg (conta).
 - Não precisa de titulação (SmPC).
 - Até 400 mg pode ser 1×/dia; acima disso, em 2 tomadas (SmPC).
 - A bula brasileira antiga fala em 600–1.200 mg/dia nos quadros produtivos (bula).
@@ -25,12 +26,14 @@ atualizado: 2027-01-01
 
 > [!dose] 50–300 mg/dia (SmPC)
 
+- Na mão: 50 mg = 1 comprimido de 50 mg; 300 mg = 1 comprimido de 200 mg + 2 de 50 mg (conta).
 - Nessa faixa os sintomas extrapiramidais são muito pouco frequentes (SmPC).
 
 ### Distimia
 
 > [!dose] 50 mg 1×/dia, no café da manhã (bula)
 
+- Na mão: 50 mg = 1 comprimido de 50 mg (conta).
 - Indicação da bula brasileira; a britânica consultada só traz esquizofrenia (bula, SmPC).
 
 ### Associação à clozapina
