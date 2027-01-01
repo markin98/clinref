@@ -42,6 +42,13 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     await page.waitForTimeout(200);
     const subs = await page.locator('#sr a.row small').allTextContents();
     ok(subs.some(s => /fibrinog[eê]nio/i.test(s) && s.includes('…')), 'busca mostra o trecho encontrado', subs.slice(0, 3));
+
+    await page.fill('#sq', 'labirin');
+    await page.waitForTimeout(200);
+    const beta = await page.locator('#sr a[href="#farmaco-betaistina"]').innerText();
+    ok(beta.includes('Neurologia') && beta.includes('Labirin') && !beta.includes('…'), 'card do fármaco: classe e marca, sem trecho quando a marca bate', beta);
+    const vazios = await page.evaluate(() => CR.D.filter(d => textoDe('farmaco-' + d.id).includes('· ·')).length);
+    ok(vazios === 0, 'trecho da busca não repete separador por campo vazio', vazios);
   } catch (e) {
     console.log('ERRO ' + e.message); falhas++;
   } finally {
