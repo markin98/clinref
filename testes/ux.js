@@ -52,6 +52,11 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     const vila = await page.locator('#sr a[href="#farmaco-vilazodona"]').innerText();
     ok(vila.includes('Aymee'), 'busca por marca da CMED acha a ficha', vila);
 
+    await page.fill('#sq', 'ciwa');
+    await page.waitForTimeout(200);
+    const linhas = await page.locator('#sr a.row').count(), comSelo = await page.locator('#sr a.row .nome .tag').count();
+    ok(linhas > 1 && linhas === comSelo, 'todo resultado da busca tem o selo', [linhas, comSelo]);
+
     const vazios = await page.evaluate(() => CR.D.filter(d => textoDe('farmaco-' + d.id).includes('· ·')).length);
     ok(vazios === 0, 'trecho da busca não repete separador por campo vazio', vazios);
   } catch (e) {
