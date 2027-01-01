@@ -3,7 +3,7 @@ titulo: Insônia
 area: psiq
 ordem: 16
 tags: insônia sono higiene TCC-I zolpidem zopiclona eszopiclona lemborexante trazodona melatonina hipnótico
-fontes: abs-insonia-2023, aasm-sprl-2025
+fontes: abs-insonia-2023, aasm-sprl-2025, fda-quviviq
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -37,6 +37,7 @@ Use diante de dificuldade para iniciar ou manter o sono, ou despertar precoce, c
 | [Zopiclona](#farmaco-zopiclona) | 7,5 mg; idoso: 3,75 mg | Início e manutenção | Curto prazo, máx. 4 semanas com a retirada |
 | [Eszopiclona](#farmaco-eszopiclona) | Início 1 mg, máx. 3 mg; idoso: máx. 2 mg | Início e manutenção | Curto prazo ou se necessário |
 | [Lemborexante](#farmaco-lemborexante) | 5 mg, máx. 10 mg | Início e manutenção | Não usar na narcolepsia |
+| [Daridorexanto](#farmaco-daridorexanto) (sem registro no Brasil encontrado) | 25–50 mg (bula EUA) | Início e manutenção | Não usar na narcolepsia nem com inibidor forte do CYP3A4 |
 | [Trazodona](#farmaco-trazodona) | 25–150 mg ao deitar | Manutenção; com depressão ou ansiedade | Não na gestação, lactação, criança e adolescente |
 
 - **Não recomendados** pela diretriz: anti-histamínicos ([prometazina](#farmaco-prometazina), [hidroxizina](#farmaco-hidroxizina)), antipsicóticos ([quetiapina](#farmaco-quetiapina) só se houver transtorno que justifique), [gabapentina](#farmaco-gabapentina), [pregabalina](#farmaco-pregabalina), benzodiazepínicos, fitoterápicos, canabinoides e [melatonina](#farmaco-melatonina) de rotina (a indicação europeia é só a liberação prolongada de 2 mg, acima de 55 anos, por curto prazo).

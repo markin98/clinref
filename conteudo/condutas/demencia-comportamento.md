@@ -3,7 +3,7 @@ titulo: Demência — sintomas comportamentais
 area: neuro
 ordem: 11
 tags: SCPD BPSD agitação agressividade psicose delírio alucinação depressão insônia apatia idoso demência antipsicótico desprescrição
-fontes: abn-demencia-tratamento-2022, abn-demencia-grave-2022, abn-demencia-lewy-2022, abn-demencia-frontotemporal-2022, cochrane-sono-demencia-2020, deprescricao-antipsicoticos-2018, fda-risperdal, anvisa-risperdal, anvisa-seroquel
+fontes: abn-demencia-tratamento-2022, abn-demencia-grave-2022, abn-demencia-lewy-2022, abn-demencia-frontotemporal-2022, cochrane-sono-demencia-2020, deprescricao-antipsicoticos-2018, fda-risperdal, anvisa-risperdal, anvisa-seroquel, fda-rexulti, anvisa-rexulti
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -50,6 +50,8 @@ Use diante de agitação, agressividade, psicose, depressão ou insônia em quem
 | [Risperidona](#farmaco-risperidona) | 0,25–1 mg/dia; início e subida na ficha | Falha do antidepressivo ou risco | AVC, morte, extrapiramidal; bula: até 12 semanas |
 
 Faixas do consenso da ABN para demência de Alzheimer grave.
+
+- [Brexpiprazol](#farmaco-brexpiprazol): aprovado nos EUA para agitação na demência de Alzheimer; a bula brasileira consultada não traz a indicação. Vale o mesmo alerta de mortalidade.
 
 #### Psicose (delírio e alucinação que incomodam ou põem em risco)
 

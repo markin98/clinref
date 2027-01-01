@@ -3,7 +3,7 @@ titulo: Associações de psicofármacos
 area: psiq
 ordem: 14
 tags: sinergia combinação potencialização adjuvante add-on olanzapina fluoxetina lítio depressão resistente bipolar mania psicótica TOC ansiedade insônia sintomas negativos TEPT TDAH dependência
-fontes: canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, btocs-toc-2023, abs-insonia-2023, epa-negativos-2021, trivedi-2006, fda-zyprexa, fda-lurasidona, fda-litio, nice-ng222-depressao, fda-abilify, fda-seroquel-xr, fda-seroquel, cima-bupropiona
+fontes: canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, btocs-toc-2023, abs-insonia-2023, epa-negativos-2021, trivedi-2006, fda-zyprexa, fda-lurasidona, fda-litio, nice-ng222-depressao, fda-abilify, fda-seroquel-xr, fda-seroquel, cima-bupropiona, nierenberg-2006-t3, anvisa-rexulti, fda-rexulti
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -19,14 +19,14 @@ Use quando um fármaco só não bastou, ou quando o quadro já começa com dois.
 | Somar ao antidepressivo | Dose | Quando usar | Evidência e o que monitorar |
 |---|---|---|---|
 | [Aripiprazol](#farmaco-aripiprazol) | 2–15 mg/dia (bula dos EUA) | 1ª linha | CANMAT 1ª linha. Acatisia, peso |
-| Brexpiprazol (sem ficha) | Dose não conferida | 1ª linha | CANMAT 1ª linha. Acatisia, peso |
+| [Brexpiprazol](#farmaco-brexpiprazol) | Início 0,5–1 mg; alvo 2, máx. 3 mg/dia (bula) | 1ª linha | CANMAT 1ª linha. Acatisia, peso |
 | [Quetiapina](#farmaco-quetiapina) XR | 50 mg nos dias 1–2, 150 no 3; máx. 300 mg/dia | 2ª linha; insônia junto | CANMAT 2ª linha (sedação, metabólico). Peso, glicemia, lipídios |
 | [Olanzapina](#farmaco-olanzapina) + [fluoxetina](#farmaco-fluoxetina) | À noite: 5 + 20 mg; olanzapina 5–20, fluoxetina 20–50 mg | Falha de 2 antidepressivos | Bula dos EUA; CANMAT põe a olanzapina na 2ª linha. **Peso, glicemia, lipídios** |
 | [Risperidona](#farmaco-risperidona) | Dose baixa (sem dose conferida para depressão) | 2ª linha | CANMAT 2ª linha. Prolactina, efeitos extrapiramidais |
 | [Mirtazapina](#farmaco-mirtazapina) | 15 mg à noite; máx. 45 mg/dia | Insônia, inapetência | CANMAT 2ª linha; a melhor das combinações de antidepressivos. Sono, peso |
 | [Bupropiona](#farmaco-bupropiona) | XL 150 mg; após 4 dias, até 300 mg/dia | Fadiga, efeito sexual do ISRS | CANMAT 2ª linha, meta-análises inconclusivas. **Convulsão**; inibe o CYP2D6 |
 | [Lítio](#farmaco-litio) | 600–900 mg/dia → litemia 0,5–1,0 mEq/L | 4–6 semanas sem resposta completa | CANMAT 2ª linha; ensaios antigos, só com tricíclicos. **Litemia**, rim, tireoide |
-| T3 (sem ficha) | Dose não conferida | Alternativa ao [lítio](#farmaco-litio) | CANMAT 2ª linha, mesma ressalva. Função tireoidiana |
+| [T3 (liotironina)](#farmaco-liotironina) | Até 50 mcg/dia (STAR*D) | Alternativa ao [lítio](#farmaco-litio) | CANMAT 2ª linha, mesma ressalva. Função tireoidiana |
 | [Escetamina](#farmaco-escetamina) nasal | 56 ou 84 mg 2×/semana por 4 semanas | Falha de 2 antidepressivos; ideação suicida | CANMAT 2ª linha. **PA** e dissociação |
 | [Modafinil](#farmaco-modafinil) | Dose não conferida para depressão | Fadiga, cognição | CANMAT 2ª linha, efeito pequeno |
 | [Lamotrigina](#farmaco-lamotrigina) | Titular como na ficha | Após as anteriores | **Fraca:** CANMAT 3ª linha. Rash |
@@ -124,10 +124,10 @@ Use quando um fármaco só não bastou, ou quando o quadro já começa com dois.
 | [Olanzapina](#farmaco-olanzapina) | Refratário | CANMAT 2ª linha, nível 2 |
 | [Eszopiclona](#farmaco-eszopiclona) | Insônia e sintomas de TEPT | CANMAT 2ª linha, um ensaio |
 | [Quetiapina](#farmaco-quetiapina) ou [aripiprazol](#farmaco-aripiprazol) | Refratário | **Fraca:** 3ª linha |
-| [Prazosina](#farmaco-prazosina) (sem ficha) | Pesadelos | Nível 1 na diretriz de 2014; ensaios posteriores não conferidos. Pressão |
+| [Prazosina](#farmaco-prazosina) | Pesadelos | Nível 1 na diretriz de 2014; ensaios posteriores não conferidos. Pressão |
 
 - Dose para TEPT não conferida: começar baixo, pela ficha.
-- **Não somar:** [bupropiona](#farmaco-bupropiona), [topiramato](#farmaco-topiramato), guanfacina ou [zolpidem](#farmaco-zolpidem).
+- **Não somar:** [bupropiona](#farmaco-bupropiona), [topiramato](#farmaco-topiramato), [guanfacina](#farmaco-guanfacina) ou [zolpidem](#farmaco-zolpidem).
 
 ### 10. TDAH com comorbidade e dependências
 
