@@ -20,14 +20,14 @@ atualizado: 2027-01-01
 
 ### Preparo EV: infusão contínua
 
-> [!dose] 5 mcg/mL a 20–30 gotas/min (bula)
+> [!dose] Solução de 5 mcg/mL (bula; MS 2022)
 
-- Diluir: 5 mg (10 ampolas) em 1.000 mL de SG 5% = 5 mcg/mL (bula).
-- Correr: 20–30 gotas/min; a 20 gotas/mL, 60–90 mL/h ≈ 5–7,5 mcg/min (conta, não está na bula).
+- Diluir: 5 mg (10 ampolas) em 1.000 mL de SG 5% (bula), ou 2,5 mg (5 ampolas) em 500 mL (MS 2022) = 5 mcg/mL.
+- Correr na tocólise: velocidade da conduta de [trabalho de parto prematuro](#tema-trabalho-parto-prematuro) (MS 2022).
+- Correr no broncoespasmo: 20–30 gotas/min; a 20 gotas/mL, 60–90 mL/h ≈ 5–7,5 mcg/min (conta; bula).
 - A bula não fixa teto da infusão: os limites são FC, PA e contrações.
 - Cuidado: usar em até 12 h; não diluir em solução alcalina; **evitar SF** (mais risco de edema pulmonar) (bula).
-- **Divergência:** a bula americana diz que o frasco é só SC, **não** para infusão EV (bula EUA).
-- **Divergência:** na tocólise, a conduta de [trabalho de parto prematuro](#tema-trabalho-parto-prematuro) usa 2,5 mg em 500 mL, 10–20 gotas/min subindo até 40.
+- Nos EUA, o injetável é só SC, **não** para infusão EV (bula EUA).
 
 ### Trabalho de parto prematuro
 
@@ -94,4 +94,4 @@ atualizado: 2027-01-01
 
 - Terbutil; genéricos (bula).
 
-**Fontes:** bula-terbutalina-fresenius, bula-terbutil, fda-terbutalina
+**Fontes:** bula-terbutalina-fresenius, bula-terbutil, fda-terbutalina, ms-gestacao-alto-risco

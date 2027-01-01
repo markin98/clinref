@@ -41,9 +41,10 @@ atualizado: 2027-01-01
 
 ### Nebulização: contínua
 
+- **Crise grave com má resposta: 5–10 mg/h** (SIGN 158, 2024), em nebulizador próprio para uso contínuo. A bula traz 1–2 mg/h.
 - Diluir: 1–2 mL (5–10 mg) em SF 0,9% até 100 mL = 50–100 mcg/mL (bula).
-- Correr: 1–2 mg/h (bula).
-- **Divergência:** a conduta de [crise de asma](#tema-asma-dpoc-crise) usa 5–10 mg/h na crise grave, acima da bula.
+- Correr: a 100 mcg/mL, 5–10 mg/h = 50–100 mL/h (conta).
+- Conduta: [crise de asma](#tema-asma-dpoc-crise).
 
 ### Preparo EV: bolus lento
 
@@ -137,4 +138,4 @@ atualizado: 2027-01-01
 
 - Aerolin, Aerojet (MS 2009).
 
-**Fontes:** bula-aerolin-spray, bula-aerolin-nebulizacao, bula-aerolin-injetavel, medsafe-ventolin-iv, bts-oxigenio-2017, cima-salbutamol-mdi, cima-salbutamol-neb, cima-salbutamol-iv, ms-cab25-drc, sbpt-asma-2020, rename-2024
+**Fontes:** bula-aerolin-spray, bula-aerolin-nebulizacao, bula-aerolin-injetavel, medsafe-ventolin-iv, bts-oxigenio-2017, cima-salbutamol-mdi, cima-salbutamol-neb, cima-salbutamol-iv, ms-cab25-drc, sbpt-asma-2020, rename-2024, sign-158

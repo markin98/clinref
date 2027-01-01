@@ -39,7 +39,7 @@ atualizado: 2027-01-01
 - Passar para a via oral assim que possível: na Espanha, na proporção 1:1 (CIMA); nos EUA, a dose parenteral das 24 h anteriores serve de estimativa inicial, com a primeira dose oral 12–24 h após a última injeção (bula EUA).
 - **Brasil, injetável:** 2,5–5 mg IM, repetindo de hora em hora se preciso, embora 4–8 h costumem bastar (bula BR, Halo 2025).
 - **Via EV: fora da bula — a brasileira e a espanhola recomendam só IM, e a americana não aprova** (bula BR, Halo 2025; CIMA; bula EUA). Se usada, ECG contínuo. Nenhuma traz diluição nem velocidade.
-- **Divergência:** condutas de náusea e delirium citam haloperidol EV.
+- Nos cuidados paliativos, o MS usa EV ou SC para náusea, fora da bula: ver [Sintomas paliativos](#tema-sintomas-paliativos) (MS 2023). Na agitação, não fazer EV.
 - Conduta: [agitação aguda](#tema-agitacao).
 
 ### Delirium
@@ -90,7 +90,7 @@ atualizado: 2027-01-01
 
 - **Espanha, pós-operatório (IM):** na indução ou 30 min antes do fim da anestesia, para profilaxia em risco moderado a alto ou para tratamento, quando outros fármacos falharam (CIMA).
 - A bula brasileira indica o uso antiemético em náuseas e vômitos incoercíveis quando outros tratamentos não bastam, sem dose própria (bula BR). A bula norte-americana não traz essa indicação (bula EUA).
-- Nenhuma das três fontes traz dose para náusea por via subcutânea ou EV; o esquema de cuidados paliativos nas condutas não tem apoio nelas.
+- Nenhuma das bulas traz dose para náusea por via subcutânea ou EV; a dose de cuidados paliativos vem do manual do MS: [Sintomas paliativos](#tema-sintomas-paliativos) (MS 2023).
 
 ### Decanoato (manutenção, IM)
 
@@ -316,4 +316,4 @@ atualizado: 2027-01-01
 | **Zona de gatilho quimiorreceptora (área postrema)** | Bloqueia a dopamina na zona de gatilho | Efeito antiemético (bula BR) |
 | **Canais cardíacos hERG** | Bloqueia o canal em estudos in vitro; em animais, cerca de 0,3 mg/kg EV prolongou o QTc, com Cmáx 4–8 vezes a máxima terapêutica | Prolongamento de QTc e risco de torsades, maior com dose alta e via EV (bula BR; bula EUA) |
 
-**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023, chembl, abp-agitacao-2019, cristalia-halo
+**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023, chembl, abp-agitacao-2019, cristalia-halo, ms-cp-2023

@@ -74,6 +74,8 @@ atualizado: 2027-01-01
 
 ### Preparo EV: tétano, soluço e cirurgia (só bula EUA)
 
+- **Fora da bula brasileira, que só aprova IM.** O MS indica EV no latrodectismo e na sedação paliativa (GVS 2024; Manual de Cuidados Paliativos 2023).
+
 - **A bula brasileira manda usar só IM** (bula BR, Longactil 2025): o que segue é da bula americana.
 - Diluir: com SF 0,9%, a **pelo menos 1 mg/mL**. Com a ampola brasileira (25 mg/5 mL): 5 mL + 20 mL de SF = 1 mg/mL (calculado). **Nunca sem diluir na veia** (bula EUA).
 - Tétano: 25–50 mg a **1 mg/min** (criança: 1 mg a cada 2 min) (bula EUA).
@@ -303,4 +305,4 @@ atualizado: 2027-01-01
 | **Eixo hipotálamo-hipófise, receptores D2** | Bloqueia o D2, que normalmente inibe a liberação de prolactina | Hiperprolactinemia: irregularidade menstrual, ginecomastia, galactorreia, queda da libido e perda de massa óssea (Meyer 2025) |
 | **Célula β pancreática e células hipotalâmicas sensíveis à glicose, receptores D2** | Bloqueia o D2 | Pior controle glicêmico, com risco de síndrome metabólica e diabetes (Meyer 2025) |
 
-**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-clorpromazina, fda-clorpromazina-inj, fda-clorpromazina-conc, cima-clorpromazina, anvisa-amplictil, anvisa-amplictil-inj, rename-2024, anvisa-rdc-985-2025, meyer-2025, cristalia-longactil-inj
+**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-clorpromazina, fda-clorpromazina-inj, fda-clorpromazina-conc, cima-clorpromazina, anvisa-amplictil, anvisa-amplictil-inj, rename-2024, anvisa-rdc-985-2025, meyer-2025, cristalia-longactil-inj, ms-gvs6-v3, ms-cp-2023

@@ -3,9 +3,9 @@ titulo: Sintomas no paciente em cuidados paliativos
 area: pal
 ordem: 20
 tags: cuidados paliativos dispneia náusea vômito delirium agitação terminal sororoca secreção tosse broncorreia escopolamina octreotida haloperidol
-fontes: ms-cp-2023, esmo-delirium-2018
+fontes: ms-cp-2023, esmo-delirium-2018, cristalia-halo, cristalia-longactil-inj
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 Use para controlar dispneia, náusea, delirium e secreção em cuidados paliativos. Opioide e resgate: [Opioides na dor](#tema-opioides-dor-paliativa).
@@ -33,7 +33,7 @@ Use para controlar dispneia, náusea, delirium e secreção em cuidados paliativ
 | Situação | O que fazer |
 |---|---|
 | Por opioide | [Haloperidol](#farmaco-haloperidol) em dose baixa; [metoclopramida](#farmaco-metoclopramida) se gastroparesia; se persistir, rotacionar o opioide. |
-| Química (fármaco, metabólica) | [Haloperidol](#farmaco-haloperidol) 1–2 mg EV/SC 2–3×/dia; [metoclopramida](#farmaco-metoclopramida) 10 mg EV/VO 8/8 h; ou [ondansetrona](#farmaco-ondansetrona) 4–8 mg EV 8/8 h. |
+| Química (fármaco, metabólica) | [Haloperidol](#farmaco-haloperidol) 1–2 mg EV/SC 2–3×/dia (EV e SC fora da bula); [metoclopramida](#farmaco-metoclopramida) 10 mg EV/VO 8/8 h; ou [ondansetrona](#farmaco-ondansetrona) 4–8 mg EV 8/8 h. |
 | Estase gástrica | [Metoclopramida](#farmaco-metoclopramida) 10 mg 8/8 h ou [bromoprida](#farmaco-bromoprida) 10 mg 3×/dia. |
 | Obstrução intestinal maligna | [Haloperidol](#farmaco-haloperidol) 2–6 mg/dia; somar [ondansetrona](#farmaco-ondansetrona) (até 24 mg/dia) ou [dimenidrinato](#farmaco-dimenidrinato) (até 400 mg/dia); [octreotida](#farmaco-octreotida) 50–100 mcg SC a cada 8–12 h ou [escopolamina](#farmaco-escopolamina); corticoide; pouca hidratação, considerar sonda. |
 | Hipertensão intracraniana | Corticoide ([dexametasona](#farmaco-dexametasona)). |
@@ -48,11 +48,11 @@ Use para controlar dispneia, náusea, delirium e secreção em cuidados paliativ
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Haloperidol](#farmaco-haloperidol) | Idoso 0,5–1 mg; jovem 1–2 mg VO/SC/EV/IM; repetir em 45–60 min; depois a mesma dose 8/8 ou 12/12 h | Delirium hiperativo com risco | Extrapiramidal acima de 4,5 mg/dia; SC é uso fora da bula. |
+| [Haloperidol](#farmaco-haloperidol) | Idoso 0,5–1 mg; jovem 1–2 mg VO/SC/EV/IM; repetir em 45–60 min; depois a mesma dose 8/8 ou 12/12 h | Delirium hiperativo com risco | Extrapiramidal acima de 4,5 mg/dia; SC e EV são usos fora da bula (com EV, ECG). |
 | [Risperidona](#farmaco-risperidona) | 0,5–2 mg VO 12/12 h | Alternativa oral | Mais sonolência. |
 | [Quetiapina](#farmaco-quetiapina) | 12,5–100 mg VO até 8/8 h | Alternativa oral | Sonolência. |
 | [Levomepromazina](#farmaco-levomepromazina) | 5–12,5 mg VO/SC; se preciso a cada 2 h; fixa a cada 8–12 h. Idoso ou frágil: 2,5 mg (ESMO 2018) | Agitação que pede mais sedação | Sedação, hipotensão; SC pode irritar. Pouca evidência (ESMO). |
-| [Clorpromazina](#farmaco-clorpromazina) | 12,5–25 mg VO; fixa a cada 6–12 h. Também EV lento ou IM (ESMO 2018) | Agitação que pede mais sedação | Sedação, hipotensão. Cautela em rim e fígado. |
+| [Clorpromazina](#farmaco-clorpromazina) | 12,5–25 mg VO; fixa a cada 6–12 h. Também EV lento (fora da bula brasileira) ou IM (ESMO 2018) | Agitação que pede mais sedação | Sedação, hipotensão. Cautela em rim e fígado. |
 
 - Benzodiazepínico não trata delirium (exceto abstinência ou sedação paliativa).
 - Refratário: considerar sedação paliativa.

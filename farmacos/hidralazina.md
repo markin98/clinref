@@ -26,7 +26,7 @@ atualizado: 2027-01-01
 ### Pré-eclâmpsia grave
 
 - Dose e intervalo: [Pré-eclâmpsia e eclâmpsia](#tema-pre-eclampsia-eclampsia).
-- **Divergência:** a conduta dilui 1 ampola em 19 mL de água (1 mg/mL), com máximo de 30 mg; a bula dilui em 9 mL (2 mg/mL) e cita 40 mg (bula BR). Conferir a concentração antes de aspirar.
+- **Na gestante, preparar como na conduta: 1 mg/mL, máximo de 30 mg** (MS 2022). O preparo de 2 mg/mL abaixo é o da bula, para as demais situações.
 
 ### Preparo EV: bolus lento
 
@@ -122,4 +122,4 @@ atualizado: 2027-01-01
 
 - Nepresol; genéricos.
 
-**Fontes:** fda-hidralazina, rename-2024, cristalia-nepresol, sbc-has-2025
+**Fontes:** fda-hidralazina, rename-2024, cristalia-nepresol, sbc-has-2025, ms-gestacao-alto-risco
