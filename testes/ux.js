@@ -47,6 +47,11 @@ const ok = (c, msg, visto) => { console.log((c ? 'ok    ' : 'FALHA ') + msg + (c
     await page.waitForTimeout(200);
     const beta = await page.locator('#sr a[href="#farmaco-betaistina"]').innerText();
     ok(beta.includes('Neurologia') && beta.includes('Labirin') && !beta.includes('…'), 'card do fármaco: classe e marca, sem trecho quando a marca bate', beta);
+    await page.fill('#sq', 'aymee');
+    await page.waitForTimeout(200);
+    const vila = await page.locator('#sr a[href="#farmaco-vilazodona"]').innerText();
+    ok(vila.includes('Aymee'), 'busca por marca da CMED acha a ficha', vila);
+
     const vazios = await page.evaluate(() => CR.D.filter(d => textoDe('farmaco-' + d.id).includes('· ·')).length);
     ok(vazios === 0, 'trecho da busca não repete separador por campo vazio', vazios);
   } catch (e) {

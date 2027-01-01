@@ -214,6 +214,11 @@ def abas(corpo, arq):
 
 def farmacos(R):
     D = []
+    # Nomes comerciais no Brasil, gerados por scripts/marcas_cmed.py
+    arq = RAIZ / 'farmacos/_marcas-cmed.json'
+    cmed = json.loads(arq.read_text(encoding='utf-8'))['marcas'] if arq.exists() else {}
+    for i in cmed:
+        if not (RAIZ / f'farmacos/{i}.md').exists(): ERROS.append(f'farmacos/_marcas-cmed.json: "{i}" não é uma ficha — rode scripts/marcas_cmed.py')
     for f in sorted((RAIZ / 'farmacos').glob('*.md')):
         if f.name == 'README.md' or f.name.startswith('TEMPLATE'): continue
         texto = f.read_text(encoding='utf-8')
@@ -237,6 +242,7 @@ def farmacos(R):
         d = {'id': f.stem, 'n': meta.get('farmaco', f.stem), 'k': meta.get('classe_app', ''), 's': meta.get('subclasse', ''),
              'b': meta.get('marcas', ''), 'st': meta.get('status', ''), 'up': meta.get('atualizado', ''), 'f': chaves, 'src': livre}
         for k, v in USO: d[v] = meta.get(k, '')
+        if f.stem in cmed: d['bc'] = cmed[f.stem]
         selos = [[r, '' if meta[k].strip().lower() == 'sim' else meta[k].strip()] for k, r in SELOS if meta.get(k, '').strip()]
         if selos: d['sel'] = selos
         if completa: d['abas'] = abas(corpo, f'farmacos/{f.name}')
