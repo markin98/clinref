@@ -137,7 +137,7 @@ Perguntar sempre por medicamentos, hormônios e drogas que sobem a PA.
 | [Nifedipino](#farmaco-nifedipino) (liberação prolongada) | 10–60 mg/dia, em 1–3 tomadas | 1ª linha; gestante | Mesmos; a cápsula de ação rápida não é para baixar PA |
 | [Felodipino](#farmaco-felodipino), [lercanidipino](#farmaco-lercanidipino), [manidipino](#farmaco-manidipino), [nitrendipino](#farmaco-nitrendipino), [lacidipino](#farmaco-lacidipino) | ver a ficha | Outras di-hidropiridinas | Mesmos |
 
-Outros da classe, sem ficha: felodipino, nitrendipino, manidipino, lercanidipino, levanlodipino (os três últimos dão opção no edema).
+Outros da classe: [felodipino](#farmaco-felodipino), [nitrendipino](#farmaco-nitrendipino), [manidipino](#farmaco-manidipino), [lercanidipino](#farmaco-lercanidipino), levanlodipino (sem ficha) (os três últimos dão opção no edema).
 
 #### IECA
 
@@ -159,7 +159,7 @@ Outros da classe, sem ficha: felodipino, nitrendipino, manidipino, lercanidipino
 | [Candesartana](#farmaco-candesartana) | 8–32 mg 1×/dia | Idem | Mesmos |
 | [Irbesartana](#farmaco-irbesartana) | 150–300 mg 1×/dia | Idem | Mesmos |
 
-Também da classe, sem ficha: candesartana e irbesartana.
+Também da classe: [candesartana](#farmaco-candesartana) e [irbesartana](#farmaco-irbesartana).
 
 ### 8. Betabloqueador, 4ª droga e demais
 
@@ -179,7 +179,7 @@ IC, doença coronariana, fibrilação atrial e arritmias, hemodiálise, enxaquec
 | [Propranolol](#farmaco-propranolol) | 80–320 mg/dia, em 2–3 tomadas | Enxaqueca, tremor, tireotoxicose | Broncoespasmo |
 | [Pindolol](#farmaco-pindolol) | 10–60 mg/dia | Não cardiosseletivo | Asma; não suspender de repente |
 
-Também da classe, sem ficha: nadolol e pindolol.
+Também da classe: [pindolol](#farmaco-pindolol) e nadolol (sem ficha).
 
 #### 4ª droga e adicionais
 
@@ -195,7 +195,7 @@ Também da classe, sem ficha: nadolol e pindolol.
 | [Diltiazem](#farmaco-diltiazem) | 80–240 mg/dia, em 1–2 tomadas | Intolerância ao [anlodipino](#farmaco-anlodipino), casos escolhidos | Não na IC com FE reduzida; cuidado com betabloqueador |
 | [Verapamil](#farmaco-verapamil) | 120–360 mg/dia, em 1–2 tomadas | Idem | Idem; constipação |
 
-Sem ficha: eplerenona 25–100 mg/dia (se a espironolactona não é tolerada), amilorida (alternativa na resistente), prazosina, terazosina, minoxidil (resistente; não na gravidez).
+Outras opções: [eplerenona](#farmaco-eplerenona) 25–100 mg/dia (se a espironolactona não é tolerada), amilorida (alternativa na resistente; sem ficha), [prazosina](#farmaco-prazosina), terazosina (sem ficha), [minoxidil](#farmaco-minoxidil) (resistente; não na gravidez).
 
 ### 9. Situações especiais
 
