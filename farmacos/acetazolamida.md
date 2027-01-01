@@ -15,6 +15,7 @@ atualizado: 2026-12-31
 
 > [!dose] 500 mg de ataque, depois 125–250 mg a cada 4 h (bula)
 
+- Diretriz europeia: com PIO a partir de 40 mmHg, dar já, de preferência EV (10 mg/kg) se houver vômito ou pressa (egs-glaucoma-2025). No Brasil só há comprimido (cmed-precos-2026-12).
 - Os protocolos das condutas usam esquemas próprios: [glaucoma](#tema-glaucoma) e [olho vermelho](#tema-olho-vermelho).
 - Não usar por tempo prolongado no ângulo fechado crônico: mascara o fechamento (bula).
 
@@ -55,6 +56,7 @@ atualizado: 2026-12-31
 ### Apresentações e preparo
 
 - Comprimido de 250 mg (Diamox): não partir nem mastigar (bula brasileira).
+- A lista de preços da Anvisa só traz o comprimido, sem forma injetável (cmed-precos-2026-12).
 - Fora do Brasil há cápsula de liberação prolongada e pó injetável (DailyMed).
 
 ## Ajustes
@@ -120,4 +122,4 @@ atualizado: 2026-12-31
 
 - Início em 2 h, pico em 2–4 h, dura 8–12 h; meia-vida de 10–15 h; sai inalterada na urina (bula).
 
-**Fontes:** bula-diamox, dailymed-acetazolamida-chartwell, iih-acetazolamida-2025
+**Fontes:** bula-diamox, dailymed-acetazolamida-chartwell, iih-acetazolamida-2025, egs-glaucoma-2025, cmed-precos-2026-12

@@ -17,6 +17,7 @@ atualizado: 2026-12-31
 
 - Equivale a 2–2,5 mg/kg no ataque e 1,25–1,5 mg/kg 12/12 h, pelo peso real (consenso 2019).
 - O consenso pede para não passar dessas doses sem dosagem sérica (consenso 2019).
+- **Sem teto em unidades para o obeso** (consenso 2019), mas há pouca experiência acima de **2.000.000 U (200 mg) por infusão**, e as reações infusionais (dor torácica, parestesia, dispneia, hipoxemia) podem aumentar (consenso 2019).
 - **Não reduzir por função renal** (consenso 2019). A bula ainda manda reduzir: ver Renal.
 - Em *Pseudomonas* e enterobactéria resistente a carbapenêmico invasivas, associar um segundo agente (consenso 2019).
 - A bula brasileira traz menos e sem ataque: 15.000–25.000 U/kg/dia, máximo de 25.000 U/kg/dia (bula).

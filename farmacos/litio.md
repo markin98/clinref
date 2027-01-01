@@ -18,6 +18,7 @@ atualizado: 2026-12-31
 - Ajustar pela litemia e pela resposta; dose única não no início nem acima de 1.800 mg/dia (bula).
 - Começo mais brando: 300 mg 3×/dia, subindo a cada 3 dias (bula EUA).
 - Litemia 2×/semana na fase aguda, até estabilizar (bula).
+- **PCDT (MS):** 300–1.800 mg/dia, máximo de 1.800, com litemia de 0,6–1,2 em qualquer fase.
 
 ### Manutenção do bipolar
 
@@ -167,4 +168,4 @@ atualizado: 2026-12-31
 | **Controle de impulso** | Hipótese: reduz impulsividade e agressividade (Lewitzka 2015) | Reduz o risco de suicídio; o mecanismo não está esclarecido (Lewitzka 2015) |
 | **Relógio circadiano** | Modifica os ritmos e alonga o período em livre curso (Alda 2015) | No bipolar, privação de sono e mudança de fuso desestabilizam (Alda 2015) |
 
-**Fontes:** cristalia-literata, fda-litio, nice-cg185, nice-cg192, nice-ng222-depressao, rename-2024, canmat-depressao-2023, canmat-bipolar-2018, alda-2015, zanetti-2014, ching-2022, lewitzka-2015
+**Fontes:** pcdt-tab1-2016, cristalia-literata, fda-litio, nice-cg185, nice-cg192, nice-ng222-depressao, rename-2024, canmat-depressao-2023, canmat-bipolar-2018, alda-2015, zanetti-2014, ching-2022, lewitzka-2015

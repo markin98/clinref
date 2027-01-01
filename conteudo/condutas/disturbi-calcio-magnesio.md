@@ -3,7 +3,7 @@ titulo: Distúrbios de cálcio, magnésio e paratireoide
 area: renal
 ordem: 3
 tags: hipercalcemia hipocalcemia hipomagnesemia magnésio paratireoide PTH DRC
-fontes: rmrp-calcio-2003, halex-gluconato-calcio, fda-gluconato-calcio, pamidrom-bula-br, fda-magnesio, hcrp-hipomagnesemia, pcdt-dmo-drc-2022, conitec-dmo-drc-2022
+fontes: rmrp-calcio-2003, halex-gluconato-calcio, fda-gluconato-calcio, pamidrom-bula-br, rcp-hipercalcemia-2023, cmed-precos-2026-12, fda-magnesio, hcrp-hipomagnesemia, pcdt-dmo-drc-2022, conitec-dmo-drc-2022
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -16,7 +16,7 @@ Use diante de cálcio ou magnésio alterados, de tetania, ou de PTH alterado no 
 
 > [!resumo] cálcio iônico · corrigir pela albumina · ECG · Mg e PTH
 
-- **Preferir o cálcio iônico.** Só com o total: cálcio corrigido = Ca medido + 0,8 × (4 − albumina).
+- **Preferir o cálcio iônico.** Só com o total: cálcio corrigido = Ca medido + 0,8 × (4 − albumina) (rmrp-calcio-2003). A [calculadora](#ferramenta-calcio-corrigido) usa Payne (Ca + 4 − albumina), que dá um valor um pouco maior se a albumina está baixa.
 - ECG: QT curto na hipercalcemia, QT longo na hipocalcemia.
 - Colher PTH **antes** de tratar; fósforo, magnésio, creatinina, sódio e potássio.
 
@@ -40,8 +40,8 @@ Use diante de cálcio ou magnésio alterados, de tetania, ou de PTH alterado no 
 |---|---|---|---|
 | SF 0,9% | Repor o déficit (em geral 3–4 L) em 24–48 h | Primeiro passo | Cuidado na IC e no rim. Baixa só 1–3 mg/dL. |
 | [Furosemida](#farmaco-furosemida) | 10–20 mg EV | Só **depois** de hidratado | Não passar de 80–100 mg/dia; vigiar K. **Tiazídico não.** |
-| [Pamidronato](#farmaco-pamidronato) | 60–90 mg EV em 4 h (em 500 mL na hipercalcemia de tumor) | Base do tratamento | Máx. 90 mg por tratamento; no rim, até 20 mg/h. Cai em 24–48 h. Não misturar com soro com cálcio. |
-| [Calcitonina](#farmaco-calcitonina) | 4–8 UI/kg SC ou IM a cada 6–8 h | Para baixar mais rápido, junto do bisfosfonato | Efeito perde força em 24 h. |
+| [Pamidronato](#farmaco-pamidronato) | 60–90 mg EV em 4 h (em 500 mL na hipercalcemia de tumor) | Base do tratamento | Máx. 90 mg por tratamento. ClCr 30–60: 60 mg em 4 h; **< 30: não usar** (RCP 2023; a bula não ajusta a dose e limita a 20 mg/h no rim). Cai em 24–48 h. Não misturar com soro com cálcio. |
+| [Calcitonina](#farmaco-calcitonina) | 4–8 UI/kg SC ou IM a cada 6–8 h | Para baixar mais rápido, junto do bisfosfonato | **Não passar de 48–72 h** (perde efeito). No Brasil, a lista da Anvisa só traz spray nasal, sem injetável (CMED 12/2026). |
 | [Hidrocortisona](#farmaco-hidrocortisona) | 200–300 mg EV, por 3–5 dias | Linfoma, doença granulomatosa, excesso de [vitamina D](#farmaco-vitamina-d) | — |
 
 - Refratária ou insuficiência renal: diálise.

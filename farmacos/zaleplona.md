@@ -125,7 +125,7 @@ atualizado: 2026-12-31
 - **Pico em cerca de 1 h; meia-vida de cerca de 1 h;** sem acúmulo com dose única diária; cinética proporcional à dose (bula EUA).
 - Biodisponibilidade absoluta de cerca de 30% por forte primeira passagem; ligação a proteínas de 60% (bula EUA).
 - Metabolizada sobretudo pela **aldeído oxidase** em 5-oxo-zaleplona e, menos, pelo CYP3A4 em desetilzaleplona; todos os metabólitos são inativos; menos de 1% sai inalterado na urina (bula EUA).
-- Na tabela da conduta (desmame de BZD), a meia-vida está como 2 h ([desmame de BZD](#tema-desmame-bzd)); a bula diz cerca de 1 h.
+- O manual de Ashton dá 2 h; equivalências e retirada: [desmame de BZD](#tema-desmame-bzd).
 
 ### Nomes comerciais
 

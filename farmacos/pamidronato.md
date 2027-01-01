@@ -45,7 +45,7 @@ atualizado: 2026-12-31
 
 ### Apresentações e preparo
 
-- Frasco de 60 mg pó + diluente 10 mL (Pamidrom). Fora do Brasil há 30, 60 e 90 mg em solução (bula americana).
+- Frasco de 60 mg e de 90 mg pó + diluente 10 mL (Pamidrom) (cmed-precos-2026-12). Fora do Brasil há 30, 60 e 90 mg em solução (bula americana).
 - Reconstituir com 10 mL de água; diluir em SF 0,9% ou SG 5%. **Nunca em solução com cálcio** (Ringer) (bula).
 - Máximo **60 mg/h** e 90 mg em 250 mL; na hipercalcemia e no mieloma, não mais que 90 mg em 500 mL em 4 h (bula brasileira).
 - Usar em até 24 h (bula).
@@ -115,4 +115,4 @@ atualizado: 2026-12-31
 
 - Não é metabolizado; sai pelo rim (cerca de 46% em 5 dias), o resto fica no osso. Meia-vida de eliminação de 28 h (bula americana).
 
-**Fontes:** pamidrom-bula-br, dailymed-pamidronato-hospira, rcp-hipercalcemia-2023
+**Fontes:** pamidrom-bula-br, dailymed-pamidronato-hospira, rcp-hipercalcemia-2023, cmed-precos-2026-12

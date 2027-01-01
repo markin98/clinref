@@ -68,7 +68,8 @@ atualizado: 2026-12-30
 - **Brasil, ansiedade:** aumento semanal; resposta usual com 80–160 mg/dia (bula BR).
 - **Brasil, taquicardia por ansiedade:** 10–40 mg, 3 ou 4 vezes ao dia; **máximo de 160 mg/dia** (bula BR).
 - A bula americana não traz indicação de ansiedade.
-- Uso em tremor por lítio e em acatisia: não há dose nas bulas lidas; não consta nesta ficha.
+- Acatisia: as bulas lidas não trazem dose; a faixa dos estudos está em [emergências neuropsiquiátricas](#tema-emergencias-neuropsiquiatricas).
+- Tremor por lítio: sem dose nas bulas lidas.
 
 ### Cardiomiopatia hipertrófica, tireotoxicose e feocromocitoma
 
@@ -76,6 +77,12 @@ atualizado: 2026-12-30
 
 - **EUA, estenose subaórtica hipertrófica:** 20–40 mg, 3 ou 4 vezes ao dia, antes das refeições e ao deitar (bula EUA).
 - **Feocromocitoma, só com bloqueio alfa efetivo:** 60 mg/dia por 3 dias antes da cirurgia; 30 mg/dia nos casos malignos inoperáveis, em doses divididas (bula BR; bula EUA).
+
+### Tempestade tireoidiana
+
+> [!dose] 60–80 mg VO 4/4 h (eta-crise-tireotoxica)
+
+- Bem acima do máximo de 160 mg/dia da bula para tireotoxicose. EV, cuidados e quando preferir [esmolol](#farmaco-esmolol): [crise tireotóxica](#tema-crise-tireotoxica-mixedema).
 
 ### Pediatria
 
@@ -130,6 +137,7 @@ atualizado: 2026-12-30
 
 - **Brasil:** a maioria dos betabloqueadores passa para o leite; a amamentação não é recomendada (bula BR).
 - **EUA:** excretado no leite humano; cautela (bula EUA).
+- A diretriz brasileira de hipertensão **permite** o uso na amamentação (sbc-has-2025).
 
 ## Segurança
 
@@ -219,4 +227,4 @@ atualizado: 2026-12-30
 
 - Brasil: genéricos de cloridrato de propranolol; EUA: Inderal LA.
 
-**Fontes:** anvisa-propranolol, fda-propranolol, fda-inderal-la
+**Fontes:** anvisa-propranolol, fda-propranolol, fda-inderal-la, eta-crise-tireotoxica, sbc-has-2025

@@ -38,10 +38,10 @@ Use diante de psicose e síndrome de humor (mania, depressão ou mista) marcante
 |---|---|---|---|
 | [Risperidona](#farmaco-risperidona) | 6 mg/dia (3 mg/dia se insuficiência renal ou hepática) | Sem preferência; pode na gestação se preciso | Extrapiramidais, prolactina |
 | [Olanzapina](#farmaco-olanzapina) | 20 mg/dia (5 mg/dia no debilitado ou emagrecido) | Sem preferência; pode na gestação se preciso | Peso, glicemia, lipídios |
-| [Quetiapina](#farmaco-quetiapina) | 800 mg/dia | Sem preferência; troca por extrapiramidais | Sedação, metabólico, hipotensão |
+| [Quetiapina](#farmaco-quetiapina) | 800 mg/dia (bula do comprimido comum: 750) | Sem preferência; troca por extrapiramidais | Sedação, metabólico, hipotensão |
 | [Ziprasidona](#farmaco-ziprasidona) | 160 mg/dia | Sem preferência; troca por extrapiramidais | QT; tomar com alimento |
 | [Haloperidol](#farmaco-haloperidol) | 15 mg/dia na fase aguda; 10 mg/dia na manutenção | Sem preferência; pode na gestação se preciso | Extrapiramidais |
-| [Clorpromazina](#farmaco-clorpromazina) | 1.000 mg/dia | Sem preferência | Hipotensão, anticolinérgico |
+| [Clorpromazina](#farmaco-clorpromazina) | 1.000 mg/dia (bula: 2 g) | Sem preferência | Hipotensão, anticolinérgico |
 
 - Na bula brasileira, a [paliperidona](#farmaco-paliperidona) tem indicação específica no esquizoafetivo (dose na ficha); não está na lista do PCDT.
 - Extrapiramidais: ajustar dose; [biperideno](#farmaco-biperideno), [propranolol](#farmaco-propranolol) ou [prometazina](#farmaco-prometazina); persistindo, trocar.

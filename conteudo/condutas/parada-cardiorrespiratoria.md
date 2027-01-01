@@ -50,7 +50,7 @@ Use diante de paciente sem resposta, sem respiração normal e sem pulso: começ
 |---|---|---|---|
 | **[Adrenalina](#farmaco-adrenalina)** | **1 mg EV ou IO a cada 3–5 min** | Não chocável: o quanto antes. Chocável: depois que os primeiros choques falharam (2º choque na AHA; após o 3º na RCUK) | Dose alta não é recomendada; [vasopressina](#farmaco-vasopressina) não acrescenta (AHA) |
 | **[Amiodarona](#farmaco-amiodarona)** | **300 mg EV ou IO em bolus**; 2ª dose **150 mg** | FV ou TV sem pulso que não responde ao choque (depois do 3º) | Ou [lidocaína](#farmaco-lidocaina); nenhuma das duas mostrou ganho de sobrevida até a alta (AHA) |
-| **[Lidocaína](#farmaco-lidocaina)** | **{peso:1-1.5:mg:0:100} EV ou IO**; 2ª dose {peso:0.5-0.75:mg:0:50} — máx. 100 mg e 50 mg (RCUK) | Alternativa à [amiodarona](#farmaco-amiodarona) | (AHA) |
+| **[Lidocaína](#farmaco-lidocaina)** | **{peso:1-1.5:mg:0:100} EV ou IO**; 2ª dose {peso:0.5-0.75:mg:0:50} — máx. 100 mg e 50 mg (doses fixas da RCUK) | Alternativa à [amiodarona](#farmaco-amiodarona) | (AHA) |
 
 > [!aviso] **Não usar de rotina na PCR:** cálcio, bicarbonato, magnésio (AHA) e corticoide (benefício incerto) (AHA). Em hipercalemia ou intoxicação, ver a conduta da causa.
 

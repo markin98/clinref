@@ -35,7 +35,9 @@ atualizado: 2026-12-31
 
 ### Profilaxia da febre reumática (alergia a penicilina)
 
-> [!dose] 1 g/dia VO (SBC 2026); até 30 kg, 500 mg/dia (bula EUA)
+> [!dose] Acima de 30 kg: 1 g/dia VO; até 30 kg: 500 mg/dia (bula EUA)
+
+- A SBC 2026 traz só 1 g/dia, sem corte por peso.
 
 - Serve para prevenir, **não para tratar** a faringite: não erradica o estreptococo (bula EUA).
 - Ver [Febre reumática](#tema-febre-reumatica).

@@ -25,6 +25,7 @@ atualizado: 2026-12-31
 - **Adolescente (13–17 anos), Seroquel:** 50, 100, 200, 300 e 400 mg/dia nos dias 1 a 5; depois, 400–800 mg/dia, com ajustes de no máximo 100 mg/dia (bula BR). A bula americana descreve o mesmo esquema, com 25 mg 2 vezes ao dia no dia 1 (bula EUA).
 - **Adolescente, Seroquel XR:** 50, 100, 200, 300 e 400 mg nos dias 1 a 5; faixa 400–800 mg/dia (bula EUA, XR).
 - **Manutenção:** 400–800 mg/dia; reavaliar periodicamente a necessidade e a dose (bula EUA). A eficácia da manutenção com o comprimido comum não foi avaliada sistematicamente em estudos controlados (bula EUA).
+- **PCDT (MS):** na esquizofrenia e no esquizoafetivo, máximo entre 750 e 800 mg/dia; no bipolar, 800 mg/dia.
 - Duas tomadas ao dia no comprimido comum; em criança e adolescente pode-se usar 3 tomadas (bula BR; bula EUA).
 - Conduta: [antipsicóticos](#tema-antipsicoticos).
 
@@ -288,4 +289,4 @@ atualizado: 2026-12-31
 | **Córtex pré-frontal** | NET, 5-HT2C, 5-HT2A e 5-HT1A da norquetiapina aumentam dopamina e noradrenalina ali (López-Muñoz 2013) | Explicação proposta para o efeito antidepressivo |
 | **H1 + 5-HT2C** | Bloqueio conjunto (López-Muñoz 2013) | Ganho de peso, possivelmente puxado pela norquetiapina (López-Muñoz 2013) |
 
-**Fontes:** fda-seroquel, fda-seroquel-xr, anvisa-seroquel, rename-2024, anvisa-rdc-985-2025, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, chembl, lopez-munoz-2013, kapur-2000-quetiapina, nord-2011, yatham-2018, gedge-2010
+**Fontes:** pcdt-esquizofrenia-2013, pcdt-tab1-2016, ms-pcdt-esquizoafetivo-2021, fda-seroquel, fda-seroquel-xr, anvisa-seroquel, rename-2024, anvisa-rdc-985-2025, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, chembl, lopez-munoz-2013, kapur-2000-quetiapina, nord-2011, yatham-2018, gedge-2010

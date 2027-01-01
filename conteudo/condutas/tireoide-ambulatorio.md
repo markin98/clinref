@@ -3,7 +3,7 @@ titulo: Tireoide — hipo, hiper e nódulo
 area: renal
 ordem: 14
 tags: tireoide hipotireoidismo subclínico TSH T4 levotiroxina hipertireoidismo Graves metimazol propiltiouracil nódulo PAAF Bethesda
-fontes: sbem-hipotireoidismo-subclinico-2013, sbem-hipertireoidismo-2013, sbem-nodulo-2013
+fontes: sbem-hipotireoidismo-subclinico-2013, sbem-hipertireoidismo-2013, sbem-nodulo-2013, ata-hipotireoidismo
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -18,7 +18,7 @@ Use diante de TSH alterado ou nódulo na tireoide. Urgência: [crise tireotóxic
 
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
-| **[Levotiroxina](#farmaco-levotiroxina)** | Adulto sadio não idoso: {peso:1.6:mcg:0:200}/dia. Idoso ou cardiopata: 12,5–25 mcg/dia e subir a cada 6–8 semanas | TSH alto com T4 livre baixo | Jejum; conferir TSH 6–8 semanas após cada ajuste |
+| **[Levotiroxina](#farmaco-levotiroxina)** | Adulto sadio não idoso: {peso:1.6:mcg:0:200}/dia. Idoso ou cardiopata: 12,5–25 mcg/dia e subir a cada 6–8 semanas | TSH alto com T4 livre baixo | Jejum; conferir TSH 4–6 semanas após cada ajuste (ATA 2014) |
 
 ### 2. Hipotireoidismo subclínico
 

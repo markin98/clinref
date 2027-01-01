@@ -60,6 +60,7 @@ atualizado: 2026-12-30
 - Só quando não houver ocitocina EV ou ela falhar (FIGO): [ocitocina](#farmaco-ocitocina) e [ácido tranexâmico](#farmaco-acido-tranexamico).
 - Prevenção sem ocitocina: 400–600 mcg VO (FIGO).
 - Sem evidência de segurança para os 800 mcg depois de 600 mcg profiláticos (FIGO).
+- A OMS 2025 mantém 800 mcg sublingual (oms-hpp-consolidada-2025). O produto brasileiro é comprimido vaginal: o uso sublingual é fora da bula (br-prostokos).
 
 ### Apresentações
 
@@ -108,4 +109,4 @@ atualizado: 2026-12-30
 
 - Vaginal: pico em 40–60 min; meia-vida de cerca de 30 min (bula BR).
 
-**Fontes:** br-prostokos, ms-abortamento-2011, cima-angusta, cima-misofar25, cima-misofar200, fda-cytotec, figo-hpp-2022, rename-2024, anvisa-rdc-985-2025
+**Fontes:** br-prostokos, ms-abortamento-2011, cima-angusta, cima-misofar25, cima-misofar200, fda-cytotec, figo-hpp-2022, oms-hpp-consolidada-2025, rename-2024, anvisa-rdc-985-2025

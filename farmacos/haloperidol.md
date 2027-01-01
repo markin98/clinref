@@ -18,6 +18,7 @@ atualizado: 2026-12-30
 
 > [!dose] 0,5–2 mg VO 2–3×/dia; manutenção 1–15 mg/dia (bula BR)
 
+- **PCDT (MS), esquizofrenia e esquizoafetivo: máximo de 15 mg/dia na fase aguda e 10 mg/dia na manutenção**; acima disso, sem ganho e mais efeitos adversos.
 - **Brasil:** aumentar conforme resposta e tolerabilidade; na manutenção, reduzir ao mínimo eficaz (bula BR).
 - **Brasil:** idosos em geral precisam de doses menores; há relato de resposta com mais de 100 mg/dia, mas a segurança dessas doses por tempo prolongado não está demonstrada (bula BR).
 - **EUA:** sintomas moderados, 0,5–2 mg 2–3 vezes ao dia; graves, crônicos ou resistentes, 3–5 mg 2–3 vezes ao dia (bula EUA).
@@ -100,6 +101,7 @@ atualizado: 2026-12-30
 - **EUA:** a primeira dose não passa de 100 mg; se o cálculo der mais, aplicar 100 mg no primeiro dia e o restante 3–7 dias depois (bula EUA, decanoato).
 - **EUA:** se os sintomas piorarem durante o ajuste, associar haloperidol oral de liberação imediata (bula EUA, decanoato).
 - A razão de conversão difere entre os países (cerca de 20 vezes no Brasil e 10–15 vezes nos EUA): conferir qual bula se está seguindo (bula BR, decanoato; bula EUA, decanoato).
+- **PCDT (MS):** 150–200 mg a cada 4 semanas na maioria; no início, até 400 mg/mês, inclusive em aplicações semanais; é mais alto que o das bulas.
 - Volume máximo por local de injeção: 3 mL; volumes maiores são desconfortáveis (bula EUA, decanoato; bula BR, decanoato).
 - Idoso e hepatopata: ver Ajustes.
 
@@ -304,4 +306,4 @@ atualizado: 2026-12-30
 | **Zona de gatilho quimiorreceptora (área postrema)** | Bloqueia a dopamina na zona de gatilho | Efeito antiemético (bula BR) |
 | **Canais cardíacos hERG** | Bloqueia o canal em estudos in vitro; em animais, cerca de 0,3 mg/kg EV prolongou o QTc, com Cmáx 4–8 vezes a máxima terapêutica | Prolongamento de QTc e risco de torsades, maior com dose alta e via EV (bula BR; bula EUA) |
 
-**Fontes:** fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023
+**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023

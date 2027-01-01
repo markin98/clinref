@@ -3,7 +3,7 @@ titulo: IVAS e faringoamigdalite
 area: infecto
 ordem: 2
 tags: IVAS amigdalite faringite dor de garganta Centor estreptococo penicilina benzatina amoxicilina cefalexina azitromicina alergia a penicilina escarlatina abscesso periamigdaliano
-fontes: cdc-faringite, nice-faringite, centor-2021, idsa-faringite-2025, bmj-corticoide-garganta, fda-ibuprofeno, fda-amoxicilina, sbc-valvopatias-2026, fda-cefadroxila, br-ciflogex
+fontes: cdc-faringite, nice-faringite, centor-2021, idsa-faringite-2025, bmj-corticoide-garganta, fda-ibuprofeno, fda-amoxicilina, sbc-valvopatias-2026, fda-cefadroxila, br-ciflogex, br-penveoral
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -47,7 +47,7 @@ A IDSA (2025) sugere usar um escore para escolher quem testar. O exame clínico 
 |---|---|---|---|
 | **[Penicilina G benzatina](#farmaco-penicilina-benzatina)** | **1.200.000 UI IM, dose única** (> 27 kg) | Primeira escolha; garante a adesão | **Só IM.** Criança menor: faixa de peso em [febre reumática](#tema-febre-reumatica) |
 | **[Amoxicilina](#farmaco-amoxicilina)** | 500 mg VO 12/12 h por 10 dias | Primeira escolha oral | **Evitar se suspeita de mononucleose** (exantema) |
-| [Penicilina V](#farmaco-penicilina-v) | 500 mg VO 12/12 h por 10 dias | Primeira escolha oral | — |
+| [Penicilina V](#farmaco-penicilina-v) | 500 mg (800.000 U) VO 12/12 h por 10 dias | Primeira escolha oral | O comprimido brasileiro é de 500.000 U: conferir a unidade |
 | [Cefalexina](#farmaco-cefalexina) | 500 mg VO 12/12 h por 10 dias | Alergia sem reação imediata | **Não usar se anafilaxia ou reação imediata à penicilina** |
 | [Azitromicina](#farmaco-azitromicina) | 500 mg no 1º dia, depois 250 mg/dia do 2º ao 5º | Alergia com reação imediata | Há resistência do estreptococo |
 | [Clindamicina](#farmaco-clindamicina) | 300 mg VO 8/8 h por 10 dias | Alergia com reação imediata | Há resistência |

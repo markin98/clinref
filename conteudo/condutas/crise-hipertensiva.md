@@ -3,7 +3,7 @@ titulo: Crise e emergência hipertensiva
 area: cardio
 ordem: 7
 tags: urgência hipertensiva emergência hipertensiva HAS pressão alta pseudocrise lesão de órgão-alvo encefalopatia maligna dissecção edema agudo captopril clonidina nitroprussiato Nipride nitroglicerina Tridil metoprolol esmolol
-fontes: sbc-has-2025, sbc-emergencias-has-2020, fda-esmolol, houston-clonidina-1986, obied-captopril-2020
+fontes: sbc-has-2025, sbc-emergencias-has-2020, fda-esmolol, cristalia-brevibloc, houston-clonidina-1986, obied-captopril-2020
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -81,7 +81,7 @@ Regra geral: **baixar até 25% na 1ª hora**; estável, 160/100 mmHg em 2–6 h;
 | [Nitroprussiato](#farmaco-nitroprussiato) | Preparo em [aminas vasoativas](#tema-aminas-vasoativas); início e teto na ficha | Maioria das emergências | Proteger da luz; cianeto; evitar na síndrome coronariana |
 | [Nitroglicerina](#farmaco-nitroglicerina) | Preparo em [aminas vasoativas](#tema-aminas-vasoativas); início na ficha | Síndrome coronariana, edema agudo de pulmão | **Não com [sildenafila](#farmaco-sildenafila) ou [tadalafila](#farmaco-tadalafila) nas últimas 48 h**, hipotensão ou infarto de VD |
 | [Metoprolol](#farmaco-metoprolol) | 5 mg EV; repetir a cada 10 min se preciso, até 20 mg | Síndrome coronariana, dissecção | Bradicardia, BAV, IC, broncoespasmo |
-| [Esmolol](#farmaco-esmolol) | Ataque {peso:0.5:mg:0} em 1 min; infusão {peso:50:mcg/min:0}, subindo a cada 10–20 min; máx. {peso:300:mcg/min:0} — sem máx. definido; titular pela resposta | Dissecção, síndrome coronariana, encefalopatia, pós-operatório | Frasco de 10 mg/mL; cuidados do [metoprolol](#farmaco-metoprolol); não associar a [verapamil](#farmaco-verapamil) EV |
+| [Esmolol](#farmaco-esmolol) | Ataque {peso:0.5:mg:0} em 1 min; infusão {peso:50:mcg/min:0}, subindo a cada 10–20 min; máx. {peso:300:mcg/min:0} (SBC 2020; bula brasileira) | Dissecção, síndrome coronariana, encefalopatia, pós-operatório | Frasco de 10 mg/mL; cuidados do [metoprolol](#farmaco-metoprolol); não associar a [verapamil](#farmaco-verapamil) EV |
 | [Furosemida](#farmaco-furosemida) | Na [IC descompensada](#tema-insuficiencia-cardiaca-descompensada) | Congestão, hipervolemia | Potássio |
 
 - [Hidralazina](#farmaco-hidralazina) EV fica para a eclâmpsia: taquicardia, piora da angina e do IAM, cuidado com a pressão intracraniana.

@@ -43,6 +43,7 @@ atualizado: 2026-12-30
 > [!dose] {peso:45:mg:0:1000} de 12/12 h por 10 dias, suspensão 600 mg/5 mL (bula EUA)
 
 - São 90 mg/kg/dia de amoxicilina, de 3 meses a 12 anos (bula EUA).
+- O teto de 1.000 mg por dose é o conservador (dose de adulto); o protocolo de Stanford, pela AAP, aceita até 1.800 mg por dose com a suspensão de 600 mg/5 mL (stanford-otite).
 - Para quem usou antibiótico por otite nos últimos 3 meses e tem até 2 anos ou frequenta creche (bula EUA).
 
 ### Pele e mordedura — criança, VO
@@ -125,4 +126,4 @@ EV, adulto (bula BR):
 - **Anticoncepcional oral:** pode perder eficácia (bula EUA).
 - **Probenecida:** não associar (bula EUA).
 
-**Fontes:** oms-aware-2022, br-amoxiclav-fresenius, fda-amoxicilina-clavulanato, fda-augmentin-es, cima-amoxiclav-ev
+**Fontes:** oms-aware-2022, br-amoxiclav-fresenius, fda-amoxicilina-clavulanato, fda-augmentin-es, cima-amoxiclav-ev, stanford-otite

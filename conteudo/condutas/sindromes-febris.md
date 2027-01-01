@@ -3,7 +3,7 @@ titulo: Síndromes febris — arboviroses, bacterianas e parasitárias
 area: infecto
 ordem: 8
 tags: febre dengue febre tifoide leptospirose Weil malária vivax falciparum cloroquina primaquina tafenoquina artesunato calazar leishmaniose visceral arbovirose G6PD
-fontes: ms-dengue, ms-gvs-leptospirose, ms-malaria-2026, ms-gvs-tifoide, ms-gvs-leishmaniose, bmj-febre-enterica
+fontes: ms-dengue, ms-gvs-leptospirose, ms-malaria-2026, ms-malaria-esquemas-2026, bula-primaquina-farmanguinhos, bula-asmq-farmanguinhos, ms-gvs-tifoide, ms-gvs-leishmaniose, bmj-febre-enterica
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -90,6 +90,7 @@ Tratar só com confirmação laboratorial (gota espessa ou teste rápido). Procu
 | [Primaquina](#farmaco-primaquina) semanal | {peso:0.75:mg/semana:1:90} por 8 semanas — máx. 90 mg por semana (MS) | G6PD ≤ 4,0 UI/gHb | De preferência sob supervisão |
 
 - Gestante: só cloroquina por 3 dias, depois cloroquina semanal profilática.
+- A bula brasileira da primaquina contraindica em qualquer deficiência de G6PD (bula-primaquina-farmanguinhos); o MS usa o esquema semanal vigiado.
 - Urina escura, icterícia, tontura ou dispneia: suspender a [primaquina](#farmaco-primaquina) e voltar (hemólise).
 
 #### Falciparum não complicada
@@ -99,6 +100,13 @@ Tratar só com confirmação laboratorial (gota espessa ou teste rápido). Procu
 | [Artesunato + mefloquina](#farmaco-artesunato-mefloquina) | Comprimidos por faixa de peso, 1×/dia por 3 dias | 1ª opção | Pode usar em toda a gestação |
 | [Arteméter + lumefantrina](#farmaco-artemeter-lumefantrina) | Comprimidos por faixa de peso, 12/12 h por 3 dias | 2ª opção | Pode usar em toda a gestação |
 | [Primaquina](#farmaco-primaquina) | {peso:0.5:mg:1:60} dose única no dia 1 — máx. 60 mg (MS) | Junto do ACT, sem precisar de G6PD | Não usar em gestante nem < 6 meses |
+
+- **Artesunato + mefloquina, MS × bula:** o MS aceita no 1º trimestre e abaixo de 6 meses; a bula contraindica em menor de 6 meses ou 5 kg, não recomenda no 1º trimestre e desaconselha na amamentação (bula-asmq-farmanguinhos).
+
+#### P. malariae
+
+- [Cloroquina](#farmaco-cloroquina) por 3 dias, na mesma dose do vivax, **sem [primaquina](#farmaco-primaquina)** (guia MS 2026). Gestante: derivado de artemisinina ([artesunato + mefloquina](#farmaco-artesunato-mefloquina) ou [arteméter + lumefantrina](#farmaco-artemeter-lumefantrina)).
+- O folheto de esquemas do MS também traz, em outro item, uma dose de primaquina ao fim (ms-malaria-esquemas-2026).
 
 ### 5. Febre tifoide
 

@@ -38,7 +38,8 @@ atualizado: 2026-12-31
 
 ### Apresentações e preparo
 
-- Brasil, conforme a bula antiga: seringa de 100 UI/mL e spray nasal de 200 UI por jato.
+- **Hoje a lista de preços da Anvisa só traz spray nasal** de calcitonina sintética de salmão, 200 UI por dose; sem injetável (cmed-precos-2026-12). As doses injetáveis desta ficha dependem de produto disponível no serviço.
+- A bula brasileira antiga descrevia seringa de 100 UI/mL e spray nasal de 200 UI por jato.
 - EUA: frasco de 200 UI/mL, 2 mL. Volume acima de 2 mL: preferir IM, em vários locais (bula americana).
 - Geladeira (2–8 °C); spray aberto vale 1 mês (bula brasileira antiga).
 
@@ -87,4 +88,4 @@ atualizado: 2026-12-31
 
 - SC: biodisponibilidade de cerca de 70%, meia-vida de 1–1,5 h. Nasal: 3–5% (bula brasileira antiga).
 
-**Fontes:** dailymed-miacalcin-inj, dailymed-calcitonina-spray, bula-miacalcic-2006, rcp-hipercalcemia-2023
+**Fontes:** dailymed-miacalcin-inj, dailymed-calcitonina-spray, bula-miacalcic-2006, rcp-hipercalcemia-2023, cmed-precos-2026-12

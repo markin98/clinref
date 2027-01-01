@@ -45,6 +45,7 @@ Use para interpretar TP/INR, TTPa e plaquetas alterados e decidir se a [vitamina
 | Excesso de [varfarina](#farmaco-varfarina) sem sangramento | **2,5–10 mg** VO ou injetável, a menor eficaz | Dose alta: resistência à varfarina por dias e risco de trombose |
 | Sangramento grave | [Reversão de anticoagulação](#tema-reversao-anticoagulacao) | **[Complexo protrombínico](#farmaco-complexo-protrombinico) ou plasma**; a [vitamina K](#farmaco-vitamina-k) só age em horas |
 
+- **Conferir o rótulo:** Kanakion MM 10 mg não vai IM; há genéricos só IM/SC, que não vão na veia ([ficha](#farmaco-vitamina-k)).
 - **EV:** diluir em SF 0,9% ou SG 5% e infundir **a no máximo 1 mg/min**, logo após diluir, protegida da luz. Risco de anafilaxia.
 - **Conferir a ampola:** Kanakion MM 10 mg/1 mL (adulto) é para **via intravenosa, não IM**; o pediátrico (2 mg/0,2 mL) aceita EV, IM ou oral. Outras apresentações: seguir a própria bula.
 

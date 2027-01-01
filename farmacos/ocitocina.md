@@ -22,7 +22,10 @@ atualizado: 2026-12-30
 
 ### Tratamento da hemorragia pós-parto
 
-> [!dose] 5 UI EV em 5 min ou 5–10 UI IM + infusão (bula BR)
+> [!dose] 10 UI EV em 5–10 min · depois 10–20 UI em 4 h (OMS 2025)
+
+- Diluir em pouco volume de cristaloide; sem veia, 10 UI IM. Nunca em bólus rápido (oms-hpp-consolidada-2025).
+- Bula brasileira: 5 UI EV em 5 min ou 5–10 UI IM, mais infusão nos casos graves.
 
 - Casos graves: 5–20 UI em 500 mL de solução eletrolítica, no ritmo que controle a atonia (bula BR).
 - Associar [ácido tranexâmico](#farmaco-acido-tranexamico) assim que diagnosticar, até 3 h do parto (FIGO).
@@ -99,4 +102,4 @@ atualizado: 2026-12-30
 
 - Age em menos de 1 min EV e 2–4 min IM; meia-vida de 3–20 min (CIMA).
 
-**Fontes:** br-oxiton, figo-hpp-2022, cima-syntocinon
+**Fontes:** br-oxiton, oms-hpp-consolidada-2025, figo-hpp-2022, cima-syntocinon

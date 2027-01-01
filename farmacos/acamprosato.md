@@ -42,7 +42,7 @@ atualizado: 2026-12-31
 
 ### Hepático
 
-- A farmacocinética não muda com a doença hepática (bula europeia); Child-Pugh C: sem estudo de segurança (bula europeia).
+- A farmacocinética não muda com a doença hepática (bula europeia); **Child-Pugh C: contraindicado** (diretriz australiana); a bula europeia só diz segurança não estabelecida.
 
 ### Idoso
 
@@ -60,7 +60,7 @@ atualizado: 2026-12-31
 
 ### Contraindicações
 
-- Insuficiência renal (limite conforme a bula, acima); lactação (bula europeia); hipersensibilidade.
+- Insuficiência renal (limite conforme a bula, acima); cirrose Child-Pugh C (diretriz australiana); lactação (bula europeia); hipersensibilidade.
 
 ### Alertas graves
 
@@ -123,4 +123,4 @@ atualizado: 2026-12-31
 | **Núcleo accumbens** | Em ratos, sobe a dopamina via receptor de glicina; o efeito se soma entre a parte acetil-homotaurina e o cálcio (Ademar 2022) | Pode repor em parte a dopamina que o álcool dava (hipótese de Ademar 2022) |
 | **Intestino** | Pouco absorvido: ~89% não chega à circulação (FDA) | Diarreia, o efeito adverso típico (bula europeia) |
 
-**Fontes:** cima-acamprosato, dailymed-acamprosato, cmed-pmc-2026, mason-2010, spanagel-2014, mann-2016-acamprosato, kufahl-2014, umhau-2010, frye-2016, ademar-2022, chembl-acamprosato
+**Fontes:** aus-alcool-acamprosato, cima-acamprosato, dailymed-acamprosato, cmed-pmc-2026, mason-2010, spanagel-2014, mann-2016-acamprosato, kufahl-2014, umhau-2010, frye-2016, ademar-2022, chembl-acamprosato

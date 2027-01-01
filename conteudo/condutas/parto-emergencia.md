@@ -3,7 +3,7 @@ titulo: Parto de urgência fora da maternidade
 area: emerg
 ordem: 33
 tags: parto iminente expulsivo rua carro casa UBS CERSAM SAMU nascimento bebê nascendo períneo circular de cordão placenta dequitação hemorragia pós-parto HPP ocitocina distocia de ombro pélvico prolapso de cordão obstetrícia
-fontes: samu-sbv-2016, samu-sav-2016, oms-pcpnc-2015, ms-parto-normal-2017, oms-hpp-2025, figo-hpp-2022, hcuftm-ombro-2025, hcuftm-pelvico-2026
+fontes: samu-sbv-2016, samu-sav-2016, oms-pcpnc-2015, ms-parto-normal-2017, oms-hpp-2025, oms-hpp-consolidada-2025, figo-hpp-2022, hcuftm-ombro-2025, hcuftm-pelvico-2026
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -78,9 +78,9 @@ Use quando o bebê vai nascer onde não há maternidade. **Ligue 192 já**, peç
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
-| [Ocitocina](#farmaco-ocitocina) EV | **20 UI em 500 mL** de SF ou Ringer em 10 min; depois 20 UI em 500 mL em 2 h | Todas com veia | Sem veia: 10 UI IM |
-| [Ácido tranexâmico](#farmaco-acido-tranexamico) | **1 g EV em 10 min** (4 ampolas de 250 mg); repetir 1 g uma vez | Todas, o quanto antes e **até 3 h do parto** | Repetir se sangrar após 30 min ou voltar em 24 h |
-| [Misoprostol](#farmaco-misoprostol) | **800 mcg sublingual** | Sem [ocitocina](#farmaco-ocitocina) ou sem resposta a ela | Uma dose |
+| [Ocitocina](#farmaco-ocitocina) EV | **10 UI** em pouco volume de SF, em 5–10 min; depois 10–20 UI diluídas em 4 h, ajustando ao tônus (OMS 2025) | Todas com veia, mesmo quem já recebeu a profilática | Sem veia: 10 UI IM. **Nunca bólus rápido** (hipotensão). O SAMU (2016) usa mais: 20 UI em 500 mL em 10 min e outras 20 em 2 h |
+| [Ácido tranexâmico](#farmaco-acido-tranexamico) | **1 g EV em 10 min** (4 ampolas de 250 mg); repetir 1 g uma vez | Todas, o quanto antes e **até 3 h do parto** | Repetir se sangrar após 30 min ou voltar em 24 h. A bula brasileira pede no máx. 50 mg/min (1 g em 20 min) |
+| [Misoprostol](#farmaco-misoprostol) | **800 mcg sublingual** | Sem [ocitocina](#farmaco-ocitocina) ou sem resposta a ela | Uma dose. No Brasil o comprimido é vaginal: uso sublingual fora da bula |
 
 ### 7. Distocia de ombro
 

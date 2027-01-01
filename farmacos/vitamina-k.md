@@ -6,7 +6,7 @@ classe_app: AT
 subclasse: Vitamina K1 — antídoto da varfarina
 marcas: Kanakion; genéricos (fitomenadiona)
 uso: Reverte o excesso de varfarina e trata a falta de vitamina K (má absorção, antibiótico, colestase); profilaxia no recém-nascido.
-alertas: **Anafilaxia fatal com EV e IM**, mesmo diluída e na 1ª dose — preferir SC; EV só se inevitável, **no máximo 1 mg/min** (bula). **Não age na hora:** o INR melhora em 1–8 h; no sangramento grave, associar hemoderivado ou complexo protrombínico (bula).
+alertas: **A via depende do produto: Kanakion MM 10 mg é EV e não pode ser IM; há genéricos só IM/SC, que não vão na veia.** Conferir o rótulo. Anafilaxia, inclusive fatal, com injetável: EV diluída, **no máximo 1 mg/min** (bula). **Não age na hora:** o INR melhora em 1–8 h; no sangramento grave, associar hemoderivado ou complexo protrombínico (bula).
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -17,7 +17,8 @@ atualizado: 2026-12-30
 
 > [!dose] 2,5–10 mg VO ou injetável (bula)
 
-- **Injetável:** SC, IM ou EV; até 25–50 mg em dose única (bula).
+- **Via (diretriz):** sem sangramento, VO; no sangramento maior, EV lenta; **SC não é recomendada**, pela absorção errática (thigpen-reversao-2013).
+- **Injetável, bula dos EUA:** SC, IM ou EV; até 25–50 mg em dose única; a bula prefere SC pelo risco de anafilaxia.
 - **Oral:** até 25 mg no início (às vezes 50 mg); se o TP não encurtar em 12–48 h, repetir (bula).
 - **Usar a menor dose eficaz** e acompanhar o INR: dose alta demais restaura o risco de trombose que levou à anticoagulação e pode causar resistência temporária à varfarina (bula).
 - Sangramento maior: dar junto com o [Complexo protrombínico](#farmaco-complexo-protrombinico), que age na hora; a vitamina K mantém os fatores depois que ele passa (bula do complexo). Conduta: [Reversão de anticoagulação](#tema-reversao-anticoagulacao).
@@ -39,7 +40,8 @@ atualizado: 2026-12-30
 
 ### Apresentações e preparo
 
-- Ampolas de **1 mg/0,5 mL** e **10 mg/mL**; comprimido de 5 mg (bula).
+- Ampolas de **1 mg/0,5 mL** e **10 mg/mL**; comprimido de 5 mg (bula dos EUA).
+- **Brasil:** Kanakion MM 10 mg/mL, via intravenosa, **não fazer IM** (bula-kanakion-br). Há genéricos 10 mg/mL registrados só para IM/SC (cmed-precos-2026-12): não usar na veia.
 - EV: diluir em SF 0,9%, SG 5% ou SG 5% com SF e **infundir a ≤ 1 mg/min**, logo depois de diluir (bula).
 - **Proteger da luz** o tempo todo; descartar a sobra (bula).
 - Oral: não usar se a doença impedir a absorção; na falta de bile, dar sais biliares junto (bula).
@@ -66,7 +68,7 @@ atualizado: 2026-12-30
 
 ### Alertas graves
 
-- **Anafilaxia fatal** com EV e IM, mesmo diluída e na 1ª dose: choque, parada cardiorrespiratória, rubor, dor torácica, cianose, dispneia. **SC sempre que possível**; EV ou IM só se a SC não der e o risco se justificar (bula).
+- **Anafilaxia fatal** com EV e IM, mesmo diluída e na 1ª dose: choque, parada cardiorrespiratória, rubor, dor torácica, cianose, dispneia. A bula dos EUA manda usar EV ou IM só quando a SC não for viável; a diretriz prefere VO ou EV lenta à SC (thigpen-reversao-2013).
 - Álcool benzílico (9 mg/mL na apresentação americana): "síndrome de gasping" no neonato (bula).
 - Reação de pele (eczema, placas tipo esclerodermia, urticária) de 1 dia a 1 ano depois: suspender (bula).
 - Contém alumínio: acumula em uso parenteral prolongado com rim ruim (bula).
@@ -99,4 +101,4 @@ atualizado: 2026-12-30
 
 - Kanakion; genéricos (fitomenadiona).
 
-**Fontes:** fda-vitamina-k, fda-vitamina-k-cp, fda-complexo-protrombinico
+**Fontes:** fda-vitamina-k, fda-vitamina-k-cp, fda-complexo-protrombinico, bula-kanakion-br, cmed-precos-2026-12, thigpen-reversao-2013

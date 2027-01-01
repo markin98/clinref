@@ -3,7 +3,7 @@ titulo: Parasitoses, escabiose, piolho e micoses
 area: infecto
 ordem: 15
 tags: verminose parasitose oxiúro lombriga áscaris ancilostomíase estrongiloidíase giardíase amebíase teníase larva migrans bicho geográfico escabiose sarna pediculose piolho micose tinha dermatofitose onicomicose pitiríase versicolor candidíase albendazol mebendazol ivermectina nitazoxanida secnidazol permetrina terbinafina itraconazol fluconazol
-fontes: ms-geohelmintiases-2018, sbp-parasitoses-2020, sbp-ectoparasitoses-2025, sbp-micoses-2020, fda-albendazol, aemps-mebendazol, fda-mebendazol, fda-ivermectina, cima-ivermectina, bula-annita, bula-secnidal, fda-permetrina-creme, fda-permetrina-locao, bula-lamisil, bula-sporanox, aemps-miconazol-creme, bula-cestox, bula-pletil, bula-canesten-creme, br-cetoconazol-creme
+fontes: ms-geohelmintiases-2018, sbp-parasitoses-2020, sbp-ectoparasitoses-2025, sbp-micoses-2020, fda-albendazol, aemps-mebendazol, fda-mebendazol, fda-ivermectina, cima-ivermectina, bula-annita, bula-secnidal, fda-permetrina-creme, fda-permetrina-locao, bula-lamisil, bula-sporanox, aemps-miconazol-creme, bula-cestox, bula-pletil, bula-canesten-creme, br-cetoconazol-creme, br-loceryl-esmalte, br-micolamina
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -137,7 +137,7 @@ Use diante de verme ou protozoário intestinal, coceira com suspeita de sarna, p
 | **[Terbinafina](#farmaco-terbinafina)** | 250 mg/dia | 1ª escolha na unha | 6 semanas (mão) a 3 meses ou mais (pé); fígado |
 | [Itraconazol](#farmaco-itraconazol) | Pulso: 200 mg 12/12 h por 1 semana ao mês | Alternativa | 2 pulsos (mão), 3 (pé) |
 | [Fluconazol](#farmaco-fluconazol) | 150 mg por semana | Menos eficaz | Mão 12–16 semanas; pé 18–26 |
-| [Amorolfina](#farmaco-amorolfina) ou [ciclopirox](#farmaco-ciclopirox) esmalte | Semanal (amorolfina) ou diário (ciclopirox) | Sem matriz, contraindicação ao oral | 6–12 meses |
+| [Amorolfina](#farmaco-amorolfina) ou [ciclopirox](#farmaco-ciclopirox) esmalte | Semanal (amorolfina) ou diário (ciclopirox) | Sem matriz, contraindicação ao oral | 6–12 meses (SBP); a bula do ciclopirox limita a 6 meses. **Amorolfina: contraindicada em menor de 18 anos e na amamentação** (bula); ciclopirox esmalte não é indicado em criança (bula) |
 
 - **Versicolor:** xampu de sulfeto de selênio 2,5% ou [cetoconazol](#farmaco-cetoconazol) 2% por 10 min, diário por 15 dias, depois 2×/semana; creme antifúngico 1×/dia por 30 dias. Extensa ou recorrente: [fluconazol](#farmaco-fluconazol) 300 mg e repetir em 14 dias, ou [itraconazol](#farmaco-itraconazol) 200 mg/dia por 7 dias. Terbinafina oral não funciona. Mancha clara demora meses.
 

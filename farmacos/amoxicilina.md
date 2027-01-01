@@ -38,11 +38,18 @@ atualizado: 2026-12-30
 
 - Indicação e dose na conduta [Endocardite](#tema-endocardite).
 
+### Faringite estreptocócica — criança
+
+> [!dose] {peso:50:mg:0:1000} 1×/dia por 10 dias (CDC) — máx. 1.000 mg/dia
+
+- Ou 25 mg/kg 12/12 h, máx. 500 mg por dose (CDC). A bula traz 25 mg/kg/dia no leve a moderado de garganta.
+
 ### Criança ≥ 3 meses e < 40 kg — leve a moderada
 
 > [!dose] {peso:25:mg:0:1750}/dia 12/12 h ou {peso:20:mg:0:1500}/dia 8/8 h (bula)
 
 - Ouvido, nariz, garganta, pele e urinário (bula).
+- Os tetos das contas são a dose do adulto (875 mg 12/12 h ou 500 mg 8/8 h): a bula manda usar dose de adulto a partir de 40 kg e não fixa teto próprio (bula).
 
 ### Criança ≥ 3 meses e < 40 kg — grave ou respiratório inferior
 
@@ -130,4 +137,4 @@ atualizado: 2026-12-30
 
 - Pico em 1–2 h; meia-vida de cerca de 1 h; eliminação renal (bula).
 
-**Fontes:** fda-amoxicilina
+**Fontes:** fda-amoxicilina, cdc-faringite

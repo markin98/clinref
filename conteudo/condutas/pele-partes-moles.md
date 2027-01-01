@@ -3,7 +3,7 @@ titulo: Pele e partes moles
 area: infecto
 ordem: 13
 tags: celulite erisipela impetigo ectima abscesso furúnculo carbúnculo mordedura cão gato humana raiva tétano pé diabético infectado fasciite necrosante MRSA cefalexina amoxicilina clavulanato clindamicina sulfametoxazol trimetoprima doxiciclina cefazolina oxacilina vancomicina
-fontes: idsa-pele-2014, oms-aware-2022, nice-mordedura, iwgdf-idsa-pe-2023, ms-raiva, fda-cefadroxila, bula-bactroban, br-verutex
+fontes: idsa-pele-2014, oms-aware-2022, nice-mordedura, iwgdf-idsa-pe-2023, ms-raiva, ms-nt8-2022-raiva, ms-nt35-2026-raiva, fda-cefadroxila, bula-bactroban, br-verutex
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -79,8 +79,22 @@ SIRS: temperatura > 38 ou < 36 °C, FC > 90, FR > 24 ou leucócitos > 12.000 ou 
 1. **Lavar muito** com água e sabão (cerca de 15 min) e desbridar.
 2. **Não suturar** (exceto face, com irrigação e antibiótico); se preciso, só aproximar.
 3. **Tétano:** vacina e soro pela tabela de [acidentes e tétano](#tema-acidente-perfurocortante).
-4. **Raiva:** avaliar sempre, pelo protocolo vigente do Ministério da Saúde; fichas do [soro antirrábico](#farmaco-soro-antirrabico) e da [imunoglobulina antirrábica](#farmaco-imunoglobulina-antirrabica). **Grave:** cabeça, face, pescoço, mão, polpa digital ou planta do pé; ferida profunda, múltipla ou extensa; lambedura de mucosa. Cão ou gato sadio: observar 10 dias. Animal silvestre é sempre grave.
+4. **Raiva:** avaliar sempre, pelo protocolo vigente do Ministério da Saúde; fichas do [soro antirrábico](#farmaco-soro-antirrabico) e da [imunoglobulina antirrábica](#farmaco-imunoglobulina-antirrabica). **Grave:** cabeça, face, pescoço, mãos, pés ou genitais; ferida profunda, múltipla ou extensa; lambedura de mucosa. Cão ou gato sadio: observar 10 dias. Animal silvestre é sempre grave.
 5. Exposição humana com sangue: avaliar [PEP](#tema-acidente-perfurocortante).
+
+#### Raiva — vacina e soro
+
+| Situação | O que fazer |
+|---|---|
+| Nunca vacinado, precisa de profilaxia | **Vacina nos dias 0, 3, 7 e 14**, IM (frasco inteiro) ou ID (0,2 mL: 0,1 mL em 2 locais) |
+| Exposição grave, ou morcego e outros silvestres | Somar soro ou imunoglobulina no dia 0 (até o 7º dia da 1ª dose de vacina); dose nas fichas |
+| Já fez pré-exposição completa | Vacina nos dias 0 e 3; sem soro |
+| Já fez pós-exposição há até 90 dias | Completa: nada a fazer. Incompleta: dar as doses que faltam. Sem soro |
+| Já fez pós-exposição há mais de 90 dias (2 doses ou mais) | Vacina nos dias 0 e 3; sem soro |
+| Só 1 dose antes | Desconsiderar e fazer o esquema inteiro |
+
+- IM no deltoide (menor de 2 anos: vasto lateral da coxa), nunca no glúteo. Faltou: continuar de onde parou, sem reiniciar (NT 8/2022 do MS).
+- Imunodeprimido: avaliar caso a caso; recebe soro e vacina mesmo se já vacinado (NT 35/2026 do MS).
 
 #### Quem recebe antibiótico
 

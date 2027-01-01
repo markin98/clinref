@@ -3,7 +3,7 @@ titulo: Álcool: prevenção de recaída
 area: dep
 ordem: 2
 tags: naltrexona acamprosato dissulfiram topiramato gabapentina baclofeno manutenção TUA
-fontes: aus-alcool-2021, anvisa-revia, bula-antietanol, anvisa-cmed
+fontes: aus-alcool-2021, aus-alcool-acamprosato, cima-acamprosato, anvisa-revia, bula-antietanol, anvisa-cmed
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -28,7 +28,7 @@ Use diante de dependência ou uso problemático de álcool, depois de tratada a 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
 | [Naltrexona](#farmaco-naltrexona) | Álcool, na ficha | Reduzir o beber pesado ou manter abstinência; começar 3–7 dias após o último gole | **Contraindicada com opioide**, hepatite aguda e insuficiência hepática. |
-| [Acamprosato](#farmaco-acamprosato) | 666 mg 3×/dia (< 60 kg: 1.332 mg/dia) | Manter abstinência; pode em hepatopatia leve a moderada | Contraindicado na insuficiência renal e na cirrose Child C; consta na CMED (Campral), disponibilidade não conferida. |
+| [Acamprosato](#farmaco-acamprosato) | 666 mg 3×/dia (< 60 kg: 1.332 mg/dia) | Manter abstinência; pode em hepatopatia leve a moderada | Contraindicado na insuficiência renal e na cirrose Child C (diretriz australiana; a bula europeia só diz segurança não estabelecida); consta na CMED (Campral), disponibilidade não conferida. |
 | [Dissulfiram](#farmaco-dissulfiram) | Ficha | Motivado, que quer abstinência, de preferência com tomada supervisionada | **Nunca sem consentimento**; contraindicado em cardiopatia grave, psicose, hepatopatia e gestação; a bula brasileira contraindica quem bebeu nas últimas 24 h. |
 
 ### 3. Segunda linha (fora de bula)

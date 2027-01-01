@@ -13,10 +13,10 @@ atualizado: 2026-12-31
 
 ### FA, flutter e taquicardia sinusal não compensatória
 
-> [!dose] {peso:500:mcg:0} em 1 min, depois {peso:50:mcg/min:0} por 4 min · manutenção usual {peso:50-200:mcg/min:0} · máx. 200 mcg/kg/min (bula BR)
+> [!dose] {peso:500:mcg:0} em 1 min, depois {peso:50:mcg/min:0} por 4 min · manutenção usual {peso:50-200:mcg/min:0} · máx. {peso:300:mcg/min:0} (EHRA 2025)
 
 - Sem resposta: repetir o ataque e subir a infusão em 50 mcg/kg/min a cada 4 min (100, 150, 200) (bula BR).
-- Acima de 200 mcg/kg/min o ganho na frequência é pequeno e há mais efeito adverso; há resposta já com 25 (bula BR).
+- **A bula brasileira não recomenda passar de 200 mcg/kg/min na taquicardia:** o ganho é pequeno e há mais efeito adverso; há resposta já com 25 (bula BR).
 - Sem ataque, o equilíbrio leva cerca de 30 min (bula BR).
 - A infusão foi documentada até 48 h (bula BR).
 - Conduta: [arritmias e ECG](#tema-arritmias-ecg).
@@ -132,4 +132,4 @@ atualizado: 2026-12-31
 
 - Brevibloc (Cristália) (bula BR).
 
-**Fontes:** cristalia-brevibloc, ehra-antiarritmicos-2025, surviving-sepsis
+**Fontes:** cristalia-brevibloc, ehra-antiarritmicos-2025, surviving-sepsis, sbc-emergencias-has-2020

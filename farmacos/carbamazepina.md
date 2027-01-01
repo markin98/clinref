@@ -63,7 +63,7 @@ atualizado: 2026-12-31
 
 - 4 semanas a 4 anos: 20–60 mg/dia, subir 20–60 mg a cada 2 dias (bula).
 - Acima de 4 anos: 100 mg/dia, subir 100 mg por semana (bula).
-- Manutenção: {peso:10-20:mg:0:1200}/dia em tomadas divididas (bula).
+- Manutenção: {peso:10-20:mg:0:1000}/dia em tomadas divididas (bula); o teto é o de 6 a 15 anos (acima de 15, 1.200).
 - Máximo: 35 mg/kg/dia até 6 anos; 1.000 mg/dia dos 6 aos 15; 1.200 mg/dia acima de 15 (bula).
 
 ### Apresentações

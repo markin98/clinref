@@ -3,7 +3,7 @@ titulo: Otite, faringite e sinusite na criança
 area: ped
 ordem: 4
 tags: otite média aguda OMA amigdalite faringoamigdalite estreptococo rinossinusite resfriado amoxicilina penicilina benzatina mastoidite
-fontes: sbp-otite-pagina, sbp-rinossinusite-pagina, ms-aidpi-2017
+fontes: sbp-otite-pagina, sbp-rinossinusite-pagina, ms-aidpi-2017, cdc-faringite
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -47,7 +47,7 @@ Use na criança com dor de ouvido, dor de garganta ou coriza prolongada. Doses d
 | Fármaco | Dose | Quando usar | Duração e cuidados |
 |---|---|---|---|
 | **[Penicilina benzatina](#farmaco-penicilina-benzatina)** | ≤ 27 kg: 600.000 UI IM; > 27 kg: 1.200.000 UI | 1ª escolha; garante a adesão | Dose única, só IM |
-| [Amoxicilina](#farmaco-amoxicilina) | {peso:25:mg:0:1750}/dia, 12/12 h | Via oral | **10 dias**; evitar se suspeita de mononucleose |
+| [Amoxicilina](#farmaco-amoxicilina) | {peso:50:mg:0:1000}/dia, em 1 tomada ou dividida 12/12 h (CDC) | Via oral | **10 dias**; evitar se suspeita de mononucleose |
 
 - Alergia: opções em [IVAS e faringoamigdalite](#tema-faringoamigdalite), com dose pediátrica na ficha de cada fármaco. Prevenção em [Febre reumática](#tema-febre-reumatica).
 

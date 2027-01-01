@@ -48,7 +48,7 @@ Use diante de crise convulsiva em curso ou crises repetidas. **Crise convulsiva 
 | [Levetiracetam](#farmaco-levetiracetam) | {peso:60:mg:0:4500} EV em 15 min | Preparo e infusão mais rápidos | Costuma ter menos efeitos adversos (NICE). |
 | [Fenitoína](#farmaco-fenitoina) | {peso:20:mg:0:1500} EV (revisão brasileira 2022; bula BR: 10–15 mg/kg) | Disponível em quase todo serviço | **Máx. 50 mg/min (20 mg/min no idoso e cardiopata)**; só em SF 0,9%; ECG e PA. Não trata abstinência alcoólica. |
 | [Valproato](#farmaco-valproato-divalproato) | {peso:40:mg:0:3000} EV | Alternativa | Evitar em gestante e hepatopata; carbapenêmico derruba o nível. |
-| [Fenobarbital](#farmaco-fenobarbital) | {peso:15:mg:0} EV, dose única, máx. 60 mg/min — sem máx. definido na fonte | Faltando os três acima | Depressão respiratória e hipotensão: via aérea pronta. |
+| [Fenobarbital](#farmaco-fenobarbital) | {peso:15:mg:0} EV, dose única, máx. 60 mg/min — adulto: sem máx. definido na fonte; criança: máx. 1 g ([ficha](#farmaco-fenobarbital)) | Faltando os três acima | Depressão respiratória e hipotensão: via aérea pronta. |
 
 - Falhou a segunda linha: passar ao passo 4 sem demora. Se não der para anestesiar já, tentar outro fármaco de segunda linha.
 

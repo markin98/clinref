@@ -16,7 +16,7 @@ atualizado: 2026-12-31
 
 > [!dose] 250–500 mg/dia por 2 semanas; depois 250 mg/dia (SES-DF)
 
-- Só com pelo menos **12 h sem álcool** (SES-DF; bula EUA).
+- Só com pelo menos **24 h sem álcool** (bula BR); o protocolo da SES-DF e a bula dos EUA pedem 12 h.
 - Manutenção de 125–500 mg/dia, sem passar de 500 mg (bula EUA).
 - De manhã; se der sono, à noite ou reduzir a dose (bula EUA).
 - Dura meses a anos, até haver autocontrole (bula EUA).
@@ -47,7 +47,7 @@ atualizado: 2026-12-31
 
 ### Hepático
 
-- Cirrose ou insuficiência hepática: extrema cautela (bula EUA).
+- **Cirrose ou insuficiência hepática: não usar** (bula BR); a bula dos EUA pede extrema cautela.
 
 ### Idoso
 
@@ -55,17 +55,18 @@ atualizado: 2026-12-31
 
 ### Gestação
 
-- Segurança não estabelecida: só se o benefício superar o risco (bula EUA).
+- **Contraindicado** (bula BR); a bula dos EUA admite se o benefício superar o risco.
 
 ### Lactação
 
-- A bula orienta não usar (bula EUA).
+- **Contraindicado** (bula BR; bula EUA orienta não usar).
 
 ## Segurança
 
 ### Contraindicações
 
-- Álcool recente ou produto com álcool (xaropes, tônicos); **metronidazol** ou paraldeído, em uso ou recente (bula EUA).
+- **Álcool nas últimas 24 h** ou produto com álcool (xaropes, tônicos); **metronidazol** ou paraldeído (bula BR).
+- A bula brasileira também manda não usar em diabetes, epilepsia, tireotoxicose, nefrite, cirrose ou insuficiência hepática, doença coronariana e insuficiência cardíaca (bula BR).
 - Doença miocárdica grave ou coronariana oclusiva; psicose (bula EUA).
 - Hipersensibilidade ao dissulfiram ou a tiurâmicos (borracha, pesticidas) (bula EUA).
 
@@ -135,4 +136,4 @@ atualizado: 2026-12-31
 | **Córtex pré-frontal medial** (rato) | O inibidor seletivo de DBH nepicastate aumenta a dopamina liberada pelos terminais noradrenérgicos; autores atribuem o mesmo ao dissulfiram (Devoto 2015) | Dado pré-clínico |
 | **Resposta à cocaína** | Aumenta a ansiedade, a paranoia e o mal-estar com o estimulante; em camundongos, o uso crônico aumentou a sensibilidade à cocaína (Gaval-Cruz 2012) | O efeito na cocaína depende de dose e paciente, e os ensaios não são uniformes (Gaval-Cruz 2012) |
 
-**Fontes:** ses-df-dissulfiram, anvisa-cmed, fda-dissulfiram, anvisa-rdc-985-2025, lanz-2023, skinner-2014, brewer-2025, gaval-cruz-2012, devoto-2015
+**Fontes:** bula-antietanol, ses-df-dissulfiram, anvisa-cmed, fda-dissulfiram, anvisa-rdc-985-2025, lanz-2023, skinner-2014, brewer-2025, gaval-cruz-2012, devoto-2015

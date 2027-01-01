@@ -12,7 +12,7 @@ atualizado: 2026-12-31
 
 ## Dose
 
-- **Disponibilidade:** a Aspen comunicou à Anvisa o fim da comercialização do Arixtra 2,5 e 7,5 mg (nota do InCor, fevereiro de 2023). A CMED ainda lista a marca: conferir no hospital antes de prescrever (InCor, CMED).
+- **Disponibilidade:** a Aspen comunicou à Anvisa em 12/02/2021 o fim da comercialização do Arixtra 2,5 e 7,5 mg, por decisão da empresa (Aspen; InCor). A CMED ainda lista a marca: conferir no hospital antes de prescrever (CMED).
 
 ### Síndrome coronariana sem supra de ST
 
@@ -154,4 +154,4 @@ atualizado: 2026-12-31
 
 - Arixtra (CMED).
 
-**Fontes:** cima-arixtra-25, cima-arixtra-75, dailymed-fondaparinux, incor-fondaparinux, cmed-pmc-2026
+**Fontes:** cima-arixtra-25, cima-arixtra-75, dailymed-fondaparinux, incor-fondaparinux, cmed-pmc-2026, aspen-arixtra-descontinuacao-2022

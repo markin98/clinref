@@ -3,7 +3,7 @@ titulo: IST — abordagem sindrômica e tratamento
 area: infecto
 ordem: 4
 tags: IST DST uretrite gonorreia gonococo clamídia corrimento uretral vaginal cervicite vaginose candidíase tricomoníase DIP doença inflamatória pélvica epididimite úlcera genital herpes genital condiloma HPV cancroide cancro mole LGV donovanose violência sexual ceftriaxona doxiciclina azitromicina metronidazol fluconazol miconazol aciclovir
-fontes: ms-pcdt-ist-2022, ms-pcdt-pep-2024, ms-nt14-sifilis-2023, cdc-ist-2021, bula-pletil, fda-valtrex, bula-canesten-creme, br-flogo-rosa
+fontes: ms-pcdt-ist-2022, ms-pcdt-pep-2024, ms-nt14-sifilis-2023, cdc-ist-2021, cdc-verrugas-2021, br-wartec, bula-pletil, fda-valtrex, bula-canesten-creme, br-flogo-rosa
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -117,8 +117,8 @@ Gestante com lesão herpética ativa no parto: cesariana. Bubão flutuante: aspi
 |---|---|---|---|
 | Ácido tricloroacético 80–90% | Aplicação semanal no serviço | Ambulatorial; pode na gestação | Poupar pele sã |
 | [Imiquimode](#farmaco-imiquimode) 50 mg/g | 3×/semana em dias alternados, lavar após 6–10 h, até 16 semanas | Domiciliar | Não usar em mucosa interna nem na gestação |
-| [Podofilotoxina](#farmaco-podofilotoxina) | 2×/dia por 3 dias, 4 dias sem; até 4 ciclos | Domiciliar | Irritação local; lavar a pele sã atingida |
-| [Podofilina](#farmaco-podofilina) 10–25% | Semanal, máx. 0,5 mL e 10 cm² por sessão | Ambulatorial | **Contraindicada na gestação** (toxicidade sistêmica) |
+| [Podofilotoxina](#farmaco-podofilotoxina) | 2×/dia por 3 dias, 4 dias sem; até 4 ciclos | Domiciliar | **Contraindicada na gestação** (bula). Irritação local; lavar a pele sã atingida |
+| [Podofilina](#farmaco-podofilina) 10–25% | Semanal, máx. 0,5 mL e 10 cm² por sessão | Ambulatorial; o CDC 2021 não recomenda mais (há opções mais seguras) | **Contraindicada na gestação** (toxicidade sistêmica) |
 
 - Também: crioterapia (pode na gestação), eletrocauterização ou exérese.
 - Trocar de método se não melhorar em 3 sessões ou não sumir em 6. Examinar parcerias.

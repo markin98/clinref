@@ -15,7 +15,8 @@ atualizado: 2026-12-31
 
 > [!dose] {peso:15:mg:0} EV em 30 min; depois {peso:10:mg:0} 12/12 h por 4 doses; depois {peso:15:mg:0} 12/12 h (SES-RJ, do fluxograma do MS; bula EUA)
 
-- Manter até o álcool tóxico ficar < 20 mg/dL, com paciente assintomático e pH normal (bula EUA). O fluxograma do MS usa < 25 mg/dL (SES-RJ).
+- **Suspensão no metanol (MS, NT 127/2025):** pH ≥ 7,35 sem bicarbonato há mais de 12 h, ou metanol indetectável, ou metanol < 20 mg/L com acidose e toxicidade resolvidas.
+- A bula dos EUA mantém até o álcool tóxico ficar < 20 **mg/dL**, com paciente assintomático e pH normal (vale também para o etilenoglicol).
 - A dose sobe após 48 h porque o fármaco induz o próprio metabolismo (McMartin 2016).
 - Quando tratar: metanol ≥ 32 mg/dL ou etilenoglicol ≥ 62 mg/dL; ou história com gap osmolar > 25; ou história mais 2 de: pH < 7,3, bicarbonato < 20, gap osmolar > 25, cristais de oxalato ou alteração visual (McMartin 2016).
 - Conduta, bicarbonato e ácido folínico: [toxíndromes e antídotos](#tema-toxindromes-antidotos).
@@ -91,4 +92,4 @@ atualizado: 2026-12-31
 
 - Distribui na água corporal e é eliminado por metabolismo, com cinética saturável (McMartin 2016).
 
-**Fontes:** fda-fomepizol, mcmartin-alcoois-toxicos-2016, ses-rj-fomepizol-2025, ms-metanol-nt376-2025
+**Fontes:** fda-fomepizol, mcmartin-alcoois-toxicos-2016, ses-rj-fomepizol-2025, ms-metanol-nt376-2025, ms-fomepizol-nt127-2025

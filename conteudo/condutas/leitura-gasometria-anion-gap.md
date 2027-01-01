@@ -3,7 +3,7 @@ titulo: Gasometria arterial e ânion gap
 area: renal
 ordem: 6
 tags: gasometria equilíbrio ácido-base ânion gap acidose alcalose Winter delta osmolar
-fontes: rmrp-acido-base-2012
+fontes: rmrp-acido-base-2012, msd-acido-base
 status: revisado
 atualizado: 2026-12-31
 ---
@@ -25,6 +25,7 @@ Normais: pH 7,40 ± 0,02 · pCO₂ 40 ± 2 mmHg · HCO₃⁻ 25 mEq/L.
 | pH alto com HCO₃⁻ alto | Alcalose metabólica |
 | pH alto com pCO₂ baixo | Alcalose respiratória |
 
+- Na faixa usual de laboratório, acidemia é pH < 7,35 e alcalemia, > 7,45 (MSD).
 - **pH normal não exclui distúrbio:** pCO₂ e HCO₃⁻ ambos altos ou ambos baixos, ou ânion gap alto, indicam distúrbio misto.
 
 ### 2. Compensação esperada

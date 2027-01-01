@@ -52,7 +52,7 @@ atualizado: 2026-12-31
 ### Pediatria
 
 - Maiores de 2 anos, epilepsia associada: 25 mg (1–3 mg/kg) à noite, subir 1–3 mg/kg/dia a cada 1–2 semanas (bula).
-- Alvo associado: {peso:5-9:mg:0:1600}/dia em 2 tomadas (bula).
+- Alvo associado: {peso:5-9:mg:0:1600}/dia em 2 tomadas (bula); sem teto pediátrico na bula — 1.600 é o do adulto.
 - Monoterapia: 0,5–1 mg/kg à noite; alvo {peso:3-6:mg:0:500}/dia (bula).
 
 ### Apresentações

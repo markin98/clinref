@@ -3,7 +3,7 @@ titulo: Climatério e menopausa
 area: gine
 ordem: 11
 tags: menopausa fogacho calorão sintomas vasomotores terapia hormonal TRH estradiol progesterona estriol atrofia vaginal síndrome geniturinária paroxetina venlafaxina gabapentina fezolinetante
-fontes: ms-nt72-menopausa-2026, sbc-sobrac-climaterio-2024, bula-primogyna, bula-oestrogel
+fontes: ms-nt72-menopausa-2026, sbc-sobrac-climaterio-2024, bula-primogyna, bula-oestrogel, br-veoza, cmed-precos-2026-12
 status: rascunho
 atualizado: 2026-12-31
 ---
@@ -73,7 +73,7 @@ Use diante de mulher de 40 anos ou mais com ciclo irregular, fogachos, secura va
 | [Citalopram](#farmaco-citalopram) | 10 a 20 mg/dia; máx. 20 mg nesta indicação | Fogachos | QT |
 | [Escitalopram](#farmaco-escitalopram) | até 20 mg/dia | Fogachos | QT |
 | [Gabapentina](#farmaco-gabapentina) | 900 a 2.400 mg/dia em 3 tomadas; máx. 2.400 mg/dia | Fogacho noturno, insônia | Sonolência; ajustar na doença renal |
-| [Fezolinetante](#farmaco-fezolinetante) | 45 mg 1×/dia; máx. 45 mg/dia | Onde disponível | Conferir a bula antes |
+| [Fezolinetante](#farmaco-fezolinetante) | 45 mg 1×/dia; máx. 45 mg/dia | Se disponível (registrado na Anvisa em 2026) | **Lesão hepática:** transaminases e bilirrubina antes e todo mês por 3 meses. Contraindicado na gravidez e com inibidor moderado ou forte do CYP1A2 (ex.: [fluvoxamina](#farmaco-fluvoxamina), etinilestradiol). Não recomendado com TFG < 30 ou Child B/C |
 
 - Base do cuidado para todas: atividade física, sono, menos álcool, parar de fumar.
 

@@ -15,7 +15,7 @@ atualizado: 2026-12-31
 
 > [!dose] {peso:5:mg:0} EV 12/12 h por 14–21 dias (MS; bula EUA) — sem máx. definido na fonte
 
-- Manutenção ou profilaxia secundária: 5 mg/kg 1×/dia (bula EUA) ou 5×/semana (MS), ou valganciclovir 900 mg 1×/dia VO (MS).
+- Manutenção ou profilaxia secundária: 5 mg/kg 1×/dia (bula EUA) ou 5×/semana (MS), ou [valganciclovir](#farmaco-valganciclovir) 900 mg 1×/dia VO (MS).
 - No HIV, manter até CD4 > 100 e carga viral indetectável por mais de 3 meses (MS).
 - Pela bula, a manutenção também pode ser 6 mg/kg 1×/dia, 5 dias por semana (bula EUA).
 - Ver [HIV](#tema-hiv).
@@ -24,7 +24,7 @@ atualizado: 2026-12-31
 
 > [!dose] {peso:5:mg:0} EV 12/12 h por 3–6 semanas, até resolver (MS) — sem máx. definido na fonte
 
-- Doença moderada com via oral disponível: valganciclovir 900 mg 12/12 h (MS).
+- Doença moderada com via oral disponível: [valganciclovir](#farmaco-valganciclovir) 900 mg 12/12 h (MS).
 
 ### CMV do sistema nervoso (HIV)
 
