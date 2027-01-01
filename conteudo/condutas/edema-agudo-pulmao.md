@@ -51,7 +51,7 @@ Use diante de dispneia de instalação rápida com ortopneia, estertores e hipox
 - Hipertensão grave ou sem resposta: [nitroprussiato](#farmaco-nitroprussiato), com PA contínua. **O NICE contraindica na IC aguda.**
 - Não passar de PAS < 90 nem causar hipoperfusão.
 
-> [!aviso] **Morfina não é de rotina** (associada a piores desfechos). Só para dor intensa ou ansiedade refratária, em paciente selecionado.
+> [!aviso] **[Morfina](#farmaco-morfina) não é de rotina** (associada a piores desfechos). Só para dor intensa ou ansiedade refratária, em paciente selecionado.
 
 ### 5. Procurar a causa
 

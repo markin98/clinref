@@ -4,9 +4,9 @@ area: psiq
 grupo: Psicofármacos
 ordem: 1
 tags: escolha por perfil · troca · desmame · descontinuação · washout · ISRS · IRSN · tricíclico · IMAO
-fontes: canmat-depressao-2023, nice-depressao, keks-2016, canmat-bipolar-2018, jalal-2023, sansone-2014, fda-sertralina, fda-escitalopram, cima-escitalopram, fda-citalopram, fda-fluoxetina, fda-paroxetina, fda-fluvoxamina, fda-venlafaxina, fda-desvenlafaxina, fda-duloxetina, fda-mirtazapina, fda-bupropiona, fda-trazodona, cuomo-2026, fda-vortioxetina, cima-agomelatina, cima-amitriptilina, fda-nortriptilina, cima-clomipramina, fda-imipramina, fda-tranilcipromina, cima-moclobemida, anvisa-viibryd
+fontes: canmat-depressao-2023, nice-depressao, keks-2016, canmat-bipolar-2018, jalal-2023, sansone-2014, fda-sertralina, fda-escitalopram, cima-escitalopram, fda-citalopram, fda-fluoxetina, fda-paroxetina, fda-fluvoxamina, fda-venlafaxina, fda-desvenlafaxina, fda-duloxetina, fda-mirtazapina, fda-bupropiona, fda-trazodona, cuomo-2026, fda-vortioxetina, cima-agomelatina, cima-amitriptilina, fda-nortriptilina, cima-clomipramina, fda-imipramina, fda-tranilcipromina, cima-moclobemida, anvisa-viibryd, fda-vilazodona, fda-escetamina, fda-amitriptilina, cima-imipramina, stahl-2004, rename-2024, pcdt-tabagismo-2020
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 Use para escolher, trocar ou retirar antidepressivo. **Escolha por perfil**: a diferença de eficácia entre eles é pequena; pesam sintoma dominante, efeito adverso, comorbidade e interação. Doses nas fichas.
@@ -30,52 +30,58 @@ Use para escolher, trocar ou retirar antidepressivo. **Escolha por perfil**: a d
 
 Primeira linha em depressão e nos transtornos de ansiedade e TOC (a indicação de bula varia: ver a ficha).
 
-| Fármaco | Quando lembrar | Cuidados |
-|---|---|---|
-| [Sertralina](#farmaco-sertralina) | Escolha comum na dúvida | Diarreia, náusea |
-| [Escitalopram](#farmaco-escitalopram) | Poucas interações | **QT**, dose-dependente |
-| [Fluoxetina](#farmaco-fluoxetina) | Meia-vida longa: quase não dá descontinuação | Inibe CYP2D6; interage por semanas depois de parar |
-| [Paroxetina](#farmaco-paroxetina) | Só com motivo claro | **Muita descontinuação**; inibe forte o CYP2D6; evitar no 1º trimestre |
-| [Citalopram](#farmaco-citalopram) | Alternativa ao [escitalopram](#farmaco-escitalopram) | **QT**: teto de dose menor acima de 60 anos (ficha) |
-| [Fluvoxamina](#farmaco-fluvoxamina) | TOC | Inibidor forte do CYP1A2: sobe [clozapina](#farmaco-clozapina) e teofilina; contraindicada com [tizanidina](#farmaco-tizanidina) |
+| Fármaco | Indicações | Quando lembrar | Cuidados |
+|---|---|---|---|
+| [Sertralina](#farmaco-sertralina) | Depressão, TOC (6 anos ou mais), pânico, TEPT, ansiedade social, disfórico pré-menstrual | Escolha comum na dúvida; polifarmácia; lactação; sem ajuste renal | Diarreia, náusea |
+| [Escitalopram](#farmaco-escitalopram) | Depressão (12 anos ou mais), TAG (7 ou mais); pânico, ansiedade social e TOC (bula europeia) | Poucas interações; TAG, inclusive na criança | **QT**, dose-dependente |
+| [Fluoxetina](#farmaco-fluoxetina) | Depressão (8 anos ou mais), TOC (7 ou mais), bulimia, pânico; com [olanzapina](#farmaco-olanzapina), depressão bipolar I e resistente (bula dos EUA) | Bulimia; criança; adesão irregular (meia-vida longa, quase sem descontinuação); está no SUS | Inibe CYP2D6; interage por semanas depois de parar |
+| [Paroxetina](#farmaco-paroxetina) | Depressão, TOC, pânico, ansiedade social, TAG, TEPT (só adulto) | Só com motivo claro | **Muita descontinuação**; inibe forte o CYP2D6; evitar no 1º trimestre |
+| [Citalopram](#farmaco-citalopram) | Depressão no adulto | Alternativa ao [escitalopram](#farmaco-escitalopram) | **QT**: teto de dose menor acima de 60 anos (ficha) |
+| [Fluvoxamina](#farmaco-fluvoxamina) | TOC (8 anos ou mais) | TOC, em quem usa poucos outros remédios | Inibidor forte do CYP1A2: sobe [clozapina](#farmaco-clozapina) e teofilina; contraindicada com [tizanidina](#farmaco-tizanidina) |
 
 ## IRSN
 
 Serotonina e noradrenalina. Na venlafaxina e na duloxetina, o efeito noradrenérgico cresce com a dose.
 
-| Fármaco | Quando lembrar | Cuidados |
-|---|---|---|
-| [Venlafaxina](#farmaco-venlafaxina) | Depressão e ansiedade | **Sobe a PA** conforme a dose; muita descontinuação |
-| [Desvenlafaxina](#farmaco-desvenlafaxina) | Dose inicial já é a terapêutica | Sobe a PA |
-| [Duloxetina](#farmaco-duloxetina) | **Depressão com dor**, neuropatia diabética, fibromialgia | **Evitar em hepatopatia e uso pesado de álcool** |
+| Fármaco | Indicações | Quando lembrar | Cuidados |
+|---|---|---|---|
+| [Venlafaxina](#farmaco-venlafaxina) | Depressão, TAG, ansiedade social, pânico (adulto) | Depressão com ansiedade; fadiga, falta de energia | **Sobe a PA** conforme a dose; muita descontinuação |
+| [Desvenlafaxina](#farmaco-desvenlafaxina) | Depressão no adulto | Sem titulação (a dose inicial já é a terapêutica); queixa sexual | Sobe a PA |
+| [Duloxetina](#farmaco-duloxetina) | Depressão, TAG (7 anos ou mais), dor da neuropatia diabética, fibromialgia, dor musculoesquelética crônica | **Depressão ou ansiedade com dor** | **Evitar em hepatopatia e uso pesado de álcool** |
 
 ## Outros mecanismos
 
-| Fármaco | Quando lembrar | Cuidados |
-|---|---|---|
-| [Mirtazapina](#farmaco-mirtazapina) | Insônia, inapetência; sem efeito sexual | Sonolência, ganho de peso; agranulocitose (rara) |
-| [Bupropiona](#farmaco-bupropiona) | Tabagismo, disfunção sexual | **Contraindicada em epilepsia, bulimia ou anorexia e retirada brusca de álcool ou benzodiazepínico** |
-| [Trazodona](#farmaco-trazodona) | Insônia (fora da bula, dose baixa) | Sonolência, hipotensão ortostática, QT; **priapismo é emergência** |
-| [Vortioxetina](#farmaco-vortioxetina) | Cognição, função sexual | Metade da dose com inibidor forte do CYP2D6 |
-| [Vilazodona](#farmaco-vilazodona) | 1ª linha (CANMAT); menos efeito sexual e sem ganho de peso | Tomar com alimento; diarreia e náusea; ajustar com inibidor ou indutor forte do CYP3A4 |
-| [Agomelatina](#farmaco-agomelatina) | Sono; sem disfunção sexual nos estudos | **TGO/TGP antes e durante**; contraindicada na insuficiência hepática e com [fluvoxamina](#farmaco-fluvoxamina) ou [ciprofloxacino](#farmaco-ciprofloxacino) |
+| Fármaco | Indicações | Quando lembrar | Cuidados |
+|---|---|---|---|
+| [Mirtazapina](#farmaco-mirtazapina) | Depressão no adulto; somada a ISRS ou IRSN na resistente (2ª linha) | Insônia, inapetência, perda de peso; queixa sexual | Sonolência, ganho de peso; agranulocitose (rara) |
+| [Bupropiona](#farmaco-bupropiona) | Depressão, depressão sazonal, tabagismo; TDAH (fora da bula) | Tabagismo, disfunção sexual, queixa cognitiva; somar ao ISRS ou IRSN; está no SUS (componente estratégico) | **Contraindicada em epilepsia, bulimia ou anorexia e retirada brusca de álcool ou benzodiazepínico** |
+| [Trazodona](#farmaco-trazodona) | Depressão no adulto; insônia em dose baixa (fora da bula) | Insônia que acompanha a depressão | Sonolência, hipotensão ortostática, QT; **priapismo é emergência** |
+| [Vortioxetina](#farmaco-vortioxetina) | Depressão no adulto | Queixa cognitiva ou sexual | Metade da dose com inibidor forte do CYP2D6 |
+| [Vilazodona](#farmaco-vilazodona) | Depressão no adulto (1ª linha, CANMAT) | Queixa sexual ou de peso | Tomar com alimento; diarreia e náusea; ajustar com inibidor ou indutor forte do CYP3A4 |
+| [Agomelatina](#farmaco-agomelatina) | Depressão no adulto | Sono desregulado; queixa sexual | **TGO/TGP antes e durante**; contraindicada na insuficiência hepática e com [fluvoxamina](#farmaco-fluvoxamina) ou [ciprofloxacino](#farmaco-ciprofloxacino) |
+| [Escetamina (nasal)](#farmaco-escetamina) | Depressão resistente (com antidepressivo oral, 2ª linha); ideação suicida aguda, com antidepressivo oral | Resistência; crise suicida, **sem dispensar internação** | **Só sob supervisão, 2 h de observação**; PA sobe; contraindicada em aneurisma ou hemorragia cerebral prévia |
 
 ## Tricíclicos
 
 Segunda escolha: depressão resistente, dor (amitriptilina) e TOC (clomipramina).
 
-| Fármaco | Quando lembrar | Cuidados |
-|---|---|---|
-| [Amitriptilina](#farmaco-amitriptilina) | Dor neuropática, profilaxia de enxaqueca | Sedação, anticolinérgico |
-| [Nortriptilina](#farmaco-nortriptilina) | Depressão, com dosagem de nível sérico | Arritmia e confusão no idoso |
-| [Clomipramina](#farmaco-clomipramina) | TOC | Convulsão conforme a dose |
-| [Imipramina](#farmaco-imipramina) | Pânico, dor crônica, enurese | Nível sobe com inibidor do CYP2D6 |
+| Fármaco | Indicações | Quando lembrar | Cuidados |
+|---|---|---|---|
+| [Amitriptilina](#farmaco-amitriptilina) | Depressão, dor neuropática, profilaxia de enxaqueca e cefaleia tensional, enurese (6 anos ou mais) | Depressão com dor crônica ou cefaleia; está no SUS | Sedação, anticolinérgico |
+| [Nortriptilina](#farmaco-nortriptilina) | Depressão | Quando se quer dosar o nível sérico; está no SUS | Arritmia e confusão no idoso |
+| [Clomipramina](#farmaco-clomipramina) | TOC (10 anos ou mais), depressão, fobias e pânico, cataplexia, enurese | TOC que não respondeu a ISRS; está no SUS | Convulsão conforme a dose |
+| [Imipramina](#farmaco-imipramina) | Depressão, pânico, dor crônica, enurese na criança (auxiliar) | Pânico, dor crônica ou enurese (tricíclico é 2ª escolha) | Nível sobe com inibidor do CYP2D6 |
 
 > [!aviso] **Superdose é cardiotóxica e pode matar.** Com risco suicida, evitar e, se usar, dar pouco comprimido por vez. Não usar no pós-IAM recente.
 
 ## IMAO
 
-[Tranilcipromina](#farmaco-tranilcipromina) (irreversível) e [moclobemida](#farmaco-moclobemida) (reversível). Tranilcipromina é para quem não respondeu a outros.
+[Tranilcipromina](#farmaco-tranilcipromina) é irreversível; [moclobemida](#farmaco-moclobemida), reversível.
+
+| Fármaco | Indicações | Quando lembrar | Cuidados |
+|---|---|---|---|
+| [Tranilcipromina](#farmaco-tranilcipromina) | Depressão no adulto que não respondeu a outros | Resistência, com paciente capaz de seguir a dieta | **Crise hipertensiva** (tiramina, simpaticomiméticos); não é para começar tratamento |
+| [Moclobemida](#farmaco-moclobemida) | Depressão | IMAO reversível | Contraindicada com [bupropiona](#farmaco-bupropiona), triptanos, [tramadol](#farmaco-tramadol), meperidina, [dextrometorfano](#farmaco-dextrometorfano) e [linezolida](#farmaco-linezolida) |
 
 - **Dieta sem tiramina** com a tranilcipromina, até 2 semanas depois de parar (lista na ficha): risco de crise hipertensiva
 - **Não associar** com serotoninérgicos (ISRS, IRSN, tricíclicos, triptanos, meperidina, [linezolida](#farmaco-linezolida)): [síndrome serotoninérgica](#tema-emergencias-neuropsiquiatricas)

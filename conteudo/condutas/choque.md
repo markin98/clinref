@@ -67,20 +67,10 @@ Sem tipo claro ou sem resposta: ecocardiograma e [ultrassom à beira-leito](#tem
 
 ### 5. Choque séptico
 
-> [!resumo] antimicrobiano cedo · fluido · PAM · corticoide
+> [!resumo] Tem conduta própria
 
-| Item | O que fazer |
-|---|---|
-| Rastreio | [NEWS2](#ferramenta-news2), MEWS ou [SIRS](#ferramenta-sirs); **não** usar [qSOFA](#ferramenta-qsofa) sozinho |
-| Antimicrobiano | **Imediato, em até 1 h**; hemoculturas antes, sem atrasar a droga |
-| Foco | Procurar o que exige drenagem, cirurgia ou retirada de dispositivo, de preferência em até 6 h |
-| Volume inicial | Sugerido pelo menos {peso:30:mL:0} de cristaloide (IMC > 30: peso ajustado ou ideal), reavaliando sempre — sem máx. definido; titular pela resposta |
-| Fluido | **Balanceado** (Ringer lactato, Plasma-Lyte). **TCE: SF 0,9%** |
-| Alvo | **PAM 65 mmHg**; a partir de 65 anos, 60–65 mmHg de início |
-| Perfusão | Lactato seriado e TEC |
-| Corticoide | [Hidrocortisona](#farmaco-hidrocortisona) 200 mg/dia EV no choque séptico |
-| Não usar | Betabloqueador como tratamento do choque, levosimendana, antipirético só para melhorar desfecho |
-| UTI | Em até 6 h quando indicada |
+- Ver [sepse e choque séptico](#tema-sepse).
+- Não usar [qSOFA](#ferramenta-qsofa) sozinho no rastreio.
 
 ### 6. Não respondeu
 
