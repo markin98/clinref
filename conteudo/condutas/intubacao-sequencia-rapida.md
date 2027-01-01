@@ -1,6 +1,7 @@
 ---
 titulo: Intubação em sequência rápida
 area: emerg
+grupo: Via aérea e ventilação
 ordem: 4
 tags: IOT · intubação orotraqueal · sequência rápida · via aérea difícil · MACOCHA · pré-oxigenação · videolaringoscópio · bougie · capnografia · etomidato · cetamina · rocurônio · succinilcolina · cricotireoidostomia
 fontes: das-2025, das-uti-2018, sccm-sri-2023, preoxi-2024, device-2023, prepare-2-2022, rsi-cetamina-etomidato-2026, fda-etomidato, fda-cetamina, fda-propofol, fda-midazolam, fda-fentanil, fda-rocuronio, fda-succinilcolina, fda-sugamadex, puma-esofago-2022, via-aerea-fisiologica-2015, rsi-alto-risco-2026, intube-2021, cristalia-etomidato, cristalia-dormire, cristalia-ketamin

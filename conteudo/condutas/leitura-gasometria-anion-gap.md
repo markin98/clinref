@@ -1,6 +1,7 @@
 ---
 titulo: Gasometria arterial e ânion gap
 area: renal
+grupo: Eletrólitos, ácido-base e rim
 ordem: 6
 tags: gasometria equilíbrio ácido-base ânion gap acidose alcalose Winter delta osmolar
 fontes: rmrp-acido-base-2012, msd-acido-base

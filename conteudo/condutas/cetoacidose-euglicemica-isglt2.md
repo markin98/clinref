@@ -1,6 +1,7 @@
 ---
 titulo: Cetoacidose euglicêmica por iSGLT2
 area: renal
+grupo: Diabetes e endócrino
 ordem: 9
 tags: diabetes cetoacidose euglicêmica iSGLT2 dapagliflozina empagliflozina
 fontes: sbd-cade-2023, ada-crises-hiperglicemicas, sbd-hh-naocritico-2025

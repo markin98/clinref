@@ -1,6 +1,7 @@
 ---
 titulo: Parada cardiorrespiratória — cuidados pós-RCE
 area: emerg
+grupo: Reanimação e choque
 ordem: 1
 tags: PCR · RCP · retorno da circulação espontânea · pós-parada · controle de temperatura · febre · neuroprognóstico · NSE · coronariografia · mioclonia
 fontes: rcuk-pos-rce-2025, sandroni-pcabi-2021, kang-pcas-2019

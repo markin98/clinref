@@ -1,6 +1,7 @@
 ---
 titulo: Rastreamentos no adulto
 area: renal
+grupo: Nutrição e rastreio
 ordem: 20
 tags: rastreio check-up câncer colo do útero HPV mama mamografia colorretal FIT intestino diabetes dislipidemia hipertensão
 fontes: inca-colo-deteccao, inca-colo-2025, inca-mama-2025, ms-mama-acesso-2026, inca-colorretal-2026, sbd-diagnostico-2026

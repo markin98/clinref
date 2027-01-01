@@ -1,6 +1,7 @@
 ---
 titulo: Apresentações — o que vem em 1 ampola
 area: emerg
+grupo: Outras situações
 ordem: 7
 tags: apresentação ampola frasco concentração mg/mL diluição converter dose em volume rótulo
 fontes: cristalia-portfolio, hypofarma-portfolio, hipolabor-catalogo, farmace-produtos, samtec-catalogo, rename-2024, blau-atropina, blau-suxametonio, halex-gluconato-calcio, fda-gluconato-calcio, incor-norepinefrina, cristalia-tridil, cristalia-nitroprus, cristalia-dopacris, bula-cedilanide, incor-deslanosideo-2021

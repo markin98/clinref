@@ -1,6 +1,7 @@
 ---
 titulo: Obesidade
 area: renal
+grupo: Nutrição e rastreio
 ordem: 15
 tags: obesidade sobrepeso IMC emagrecimento orlistate liraglutida semaglutida tirzepatida sibutramina bariátrica
 fontes: sbc-obesidade-2025

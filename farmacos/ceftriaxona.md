@@ -23,7 +23,9 @@ atualizado: 2026-12-30
 
 ### Meningite
 
-- Adulto: esquema na conduta [Meningite](#tema-meningite).
+> [!dose] Adulto: 2 g EV 12/12 h
+
+- Esquema completo na conduta [Meningite](#tema-meningite).
 
 > [!dose] Criança: {peso:100:mg:0:4000}/dia, em 1×/dia ou 12/12 h (bula BR; bula EUA)
 
@@ -108,4 +110,4 @@ atualizado: 2026-12-30
 
 - Sem ação contra *Chlamydia trachomatis*: cobrir à parte quando suspeita (bula EUA).
 
-**Fontes:** br-ceftriaxona-blau, fda-ceftriaxona
+**Fontes:** br-ceftriaxona-blau, fda-ceftriaxona, nice-meningite

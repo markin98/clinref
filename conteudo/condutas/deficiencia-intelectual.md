@@ -1,6 +1,7 @@
 ---
 titulo: Deficiência intelectual
 area: psiq
+grupo: Transtornos
 ordem: 22
 tags: DI retardo mental atraso do desenvolvimento neuropsicomotor agitação agressividade comportamento Down X frágil APAE CERSAM
 fontes: ms-pcdt-di-2020, wpa-di-psicotropicos-2009, start-di-prescricao-2021, pcdt-tea-agressivo-2022, portaria-3088-2011

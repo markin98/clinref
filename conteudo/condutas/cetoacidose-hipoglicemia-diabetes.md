@@ -1,6 +1,7 @@
 ---
 titulo: Cetoacidose, hipoglicemia e controle glicêmico
 area: renal
+grupo: Diabetes e endócrino
 ordem: 4
 tags: diabetes cetoacidose CAD estado hiperosmolar EHH hipoglicemia insulina glicemia hospitalar
 fontes: ada-crises-hiperglicemicas, sbd-cad-2023, sbd-shh-2025, sbd-hh-naocritico-2025, sbd-hh-critico-2025

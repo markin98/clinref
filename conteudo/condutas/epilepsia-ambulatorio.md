@@ -1,6 +1,7 @@
 ---
 titulo: Epilepsia no ambulatório
 area: neuro
+grupo: Crises, dor e cabeça
 ordem: 15
 tags: primeira crise · anticrise · ausência · mioclonia · gestação · retirada · SUDEP
 fontes: nice-ng217-2026, pcdt-epilepsia-2018, mhra-valproato, mhra-anticrise-gestacao, vossler-gestacao-2019, ilae-classificacao-2025, aan-primeira-crise-2015, aan-retirada-2021, fda-etossuximida, fda-vigabatrina, bula-sabril, bula-etoxin

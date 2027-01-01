@@ -1,6 +1,7 @@
 ---
 titulo: Transtornos de personalidade
 area: psiq
+grupo: Transtornos
 ordem: 16
 tags: borderline limítrofe antissocial TPB autolesão crise CERSAM
 fontes: tpb-aps-2022, cochrane-tpas-psico-2020, cochrane-tpas-farmaco-2020

@@ -1,6 +1,7 @@
 ---
 titulo: Vacinação (calendário do PNI)
 area: infecto
+grupo: Saúde pública
 ordem: 20
 tags: vacina calendário PNI caderneta criança adolescente adulto idoso gestante HPV dengue dT dTpa influenza pneumo VSR
 fontes: ms-pni-2026

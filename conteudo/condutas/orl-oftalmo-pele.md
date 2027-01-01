@@ -1,6 +1,7 @@
 ---
 titulo: Otite, sinusite, conjuntivite e herpes
 area: infecto
+grupo: Infecções por local
 ordem: 11
 tags: ORL otite média otite externa sinusite rinossinusite conjuntivite colírio herpes zoster cobreiro herpes simples labial aciclovir valaciclovir amoxicilina clavulanato claritromicina doxiciclina ciprofloxacino ofloxacino tobramicina
 fontes: nice-otite-media, fda-amoxicilina, fda-amoxicilina-clavulanato, aao-hns-otite-externa, fda-cipro-hc, fda-ofloxacino-otico, nice-sinusite, aao-hns-sinusite, azari-conjuntivite-2013, fda-tobramicina-oftalmica, fda-tobradex, fda-aciclovir-oral, fda-valaciclovir, bula-ciloxan-oto, bula-oflox, bula-tobrex

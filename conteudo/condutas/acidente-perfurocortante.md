@@ -1,6 +1,7 @@
 ---
 titulo: Acidente perfurocortante e PEP
 area: infecto
+grupo: IST, HIV e exposição
 ordem: 6
 tags: acidente perfurocortante material biológico exposição ocupacional sexual violência agulha PEP profilaxia pós-exposição HIV TDF 3TC DTG tenofovir lamivudina dolutegravir hepatite B C imunoglobulina vacina tétano antitetânico SAT IGHAT ferimento
 fontes: ms-pep-2024, ms-guia-vigilancia

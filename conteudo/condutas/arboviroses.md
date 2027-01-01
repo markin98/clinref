@@ -1,6 +1,7 @@
 ---
 titulo: Dengue, chikungunya e Zika
 area: infecto
+grupo: Febre e sistêmicas
 ordem: 16
 tags: arbovirose febre exantema artralgia hidratação grupo A B C D sinais de alarme choque gestante poliartralgia artrite Guillain-Barré prednisona hidroxicloroquina metotrexato
 fontes: ms-dengue, ms-chikungunya-2024, ms-gvs-arboviroses, ms-ni-arbo-gestante-2024

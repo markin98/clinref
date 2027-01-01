@@ -1,6 +1,7 @@
 ---
 titulo: Monitorização e interações
 area: psiq
+grupo: Psicofármacos
 ordem: 12
 tags: exames · interações · litemia · metabólico · QT
 fontes: nice-cg178, nice-cg185, fda-litio, fda-lamictal, fda-carbamazepina, fda-geodon, fda-citalopram, fda-escitalopram, fda-haloperidol-inj, fda-venlafaxina, fda-clozaril, fda-zyprexa, fda-sertralina, fda-fluoxetina, fda-paroxetina, fda-diazepam, ferhi-2026

@@ -1,6 +1,7 @@
 ---
 titulo: Desmame e extubação
 area: emerg
+grupo: Via aérea e ventilação
 ordem: 8
 tags: desmame · extubação · TRE · teste de respiração espontânea · tubo T · PSV · cuff leak · vazamento do balonete · estridor · reintubação · VNI · cateter de alto fluxo · VM
 fontes: amib-sbpt-vm-2024, desmame-abc-2010, estridor-pluijms-2015, desmame-revisao-2008, vm-coracao-pulmao-2024

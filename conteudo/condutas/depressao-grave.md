@@ -1,6 +1,7 @@
 ---
 titulo: Depressão grave ou sem resposta
 area: psiq
+grupo: Transtornos
 ordem: 19
 tags: depressão resistente refratária psicótica ECT eletroconvulsoterapia suicídio CERSAM
 fontes: canmat-depressao-2023, portaria-3088-2011, fda-caplyta

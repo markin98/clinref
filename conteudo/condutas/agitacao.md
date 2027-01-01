@@ -1,6 +1,7 @@
 ---
 titulo: Agitação aguda
 area: psiq
+grupo: Urgência
 ordem: 6
 tags: agitação psicomotora contenção química tranquilização rápida HF haldol fenergan midazolam olanzapina risperidona contenção mecânica desescalada
 fontes: abp-agitacao-2019, abp-agitacao-nao-farm-2019, beta-psicofarmaco-2012, beta-avaliacao-2012, beta-desescalada-2012, nice-ng10, trec-hf-2007, fda-haloperidol-inj, cima-haloperidol-inj, anvisa-fenergan-inj, fda-prometazina, fda-zyprexa, fda-flumazenil

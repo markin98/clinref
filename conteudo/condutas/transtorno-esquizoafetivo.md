@@ -1,6 +1,7 @@
 ---
 titulo: Transtorno esquizoafetivo
 area: psiq
+grupo: Transtornos
 ordem: 23
 tags: esquizoafetivo psicose humor mania depressão F25 antipsicótico clozapina paliperidona haloperidol decanoato CERSAM
 fontes: ms-pcdt-esquizoafetivo-2021, portaria-3088-2011

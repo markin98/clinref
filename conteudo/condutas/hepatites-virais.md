@@ -1,6 +1,7 @@
 ---
 titulo: Hepatites virais
 area: infecto
+grupo: Saúde pública
 ordem: 19
 tags: hepatite A B C D HBsAg anti-HBs anti-HBc HBV-DNA anti-HCV HCV-RNA APRI sofosbuvir daclatasvir velpatasvir icterícia vacina
 fontes: ms-guia-hepatites-2025, conitec-pcdt-hepc-2026, bula-maviret, fda-vosevi

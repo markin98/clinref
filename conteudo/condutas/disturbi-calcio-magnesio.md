@@ -1,6 +1,7 @@
 ---
 titulo: Distúrbios de cálcio, magnésio e paratireoide
 area: renal
+grupo: Eletrólitos, ácido-base e rim
 ordem: 3
 tags: hipercalcemia hipocalcemia hipomagnesemia magnésio paratireoide PTH DRC
 fontes: rmrp-calcio-2003, halex-gluconato-calcio, fda-gluconato-calcio, pamidrom-bula-br, rcp-hipercalcemia-2023, cmed-precos-2026-12, fda-magnesio, hcrp-hipomagnesemia, pcdt-dmo-drc-2022, conitec-dmo-drc-2022

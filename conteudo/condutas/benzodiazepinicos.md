@@ -1,6 +1,7 @@
 ---
 titulo: Benzodiazepínicos e drogas Z
 area: psiq
+grupo: Psicofármacos
 ordem: 4
 tags: meia-vida · dependência · abstinência · zolpidem zopiclona flumazenil
 fontes: asam-bzd-tapering, ashton-manual, nhs-equivalencia-bzd, engin-2022, fda-diazepam, cima-diazepam, fda-lorazepam, cima-lorazepam, fda-clonazepam, cima-clonazepam, fda-alprazolam, cima-alprazolam, cima-bromazepam, fda-midazolam, fda-ambien, anvisa-stilnox, anvisa-imovane, fda-lunesta, fda-flumazenil

@@ -1,6 +1,7 @@
 ---
 titulo: Antibiótico na comunidade — por síndrome
 area: infecto
+grupo: Antimicrobianos
 ordem: 20
 tags: antimicrobiano escolha empírica primeira escolha dose duração amigdalite sinusite otite pneumonia cistite pielonefrite celulite impetigo mordedura diverticulite disenteria ambulatorial
 fontes: sbpt-pac-2018, ats-pac-2025, sbi-itu-2020, nice-pielonefrite, idsa-pele-2014, oms-aware-2022, nice-mordedura, cdc-faringite, nice-sinusite, aao-hns-sinusite, nice-otite-media, ms-manejo-diarreia, wses-diverticulite-2020

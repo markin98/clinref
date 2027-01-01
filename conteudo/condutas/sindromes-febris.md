@@ -1,6 +1,7 @@
 ---
 titulo: Síndromes febris — arboviroses, bacterianas e parasitárias
 area: infecto
+grupo: Febre e sistêmicas
 ordem: 8
 tags: febre dengue febre tifoide leptospirose Weil malária vivax falciparum cloroquina primaquina tafenoquina artesunato calazar leishmaniose visceral arbovirose G6PD
 fontes: ms-dengue, ms-gvs-leptospirose, ms-malaria-2026, ms-malaria-esquemas-2026, bula-primaquina-farmanguinhos, bula-asmq-farmanguinhos, ms-gvs-tifoide, ms-gvs-leishmaniose, bmj-febre-enterica

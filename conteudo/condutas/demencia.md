@@ -1,6 +1,7 @@
 ---
 titulo: Declínio cognitivo e demência
 area: neuro
+grupo: Cognição, movimento e nervo
 ordem: 11
 tags: demência Alzheimer vascular corpos de Lewy Parkinson frontotemporal memória esquecimento MEEM MoCA comprometimento cognitivo leve donepezila galantamina rivastigmina memantina
 fontes: abn-demencia-2022, abn-demencia-tratamento-2022, abn-demencia-vascular-2022, abn-demencia-lewy-2022, abn-demencia-frontotemporal-2022, abn-demencia-grave-2022, pcdt-alzheimer-2025, bula-eranz, bula-regressa, bula-exelon, bula-exelon-patch, cochrane-ginkgo-2009, br-tebonin, bula-vie

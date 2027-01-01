@@ -1,6 +1,7 @@
 ---
 titulo: Influenza e síndrome respiratória aguda grave
 area: infecto
+grupo: Febre e sistêmicas
 ordem: 9
 tags: influenza gripe síndrome gripal SRAG oseltamivir Tamiflu swab notificação precaução gotículas quimioprofilaxia
 fontes: anvisa-tamiflu, ms-influenza-2023, ms-nt27-2026, idsa-influenza-2018

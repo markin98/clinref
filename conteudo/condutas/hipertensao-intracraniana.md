@@ -1,6 +1,7 @@
 ---
 titulo: Hipertensão intracraniana
 area: neuro
+grupo: Vascular
 ordem: 8
 tags: HIC PIC hipertensão intracraniana manitol NaCl 20% salina hipertônica tríade de Cushing herniação
 fontes: ncs-edema-cerebral, sibicc-2019, tripathy-pic-2019, olaru-pic-2024, fda-manitol

@@ -1,6 +1,7 @@
 ---
 titulo: Parasitoses, escabiose, piolho e micoses
 area: infecto
+grupo: Febre e sistêmicas
 ordem: 15
 tags: verminose parasitose oxiúro lombriga áscaris ancilostomíase estrongiloidíase giardíase amebíase teníase larva migrans bicho geográfico escabiose sarna pediculose piolho micose tinha dermatofitose onicomicose pitiríase versicolor candidíase albendazol mebendazol ivermectina nitazoxanida secnidazol permetrina terbinafina itraconazol fluconazol
 fontes: ms-geohelmintiases-2018, sbp-parasitoses-2020, sbp-ectoparasitoses-2025, sbp-micoses-2020, fda-albendazol, aemps-mebendazol, fda-mebendazol, fda-ivermectina, cima-ivermectina, bula-annita, bula-secnidal, fda-permetrina-creme, fda-permetrina-locao, bula-lamisil, bula-sporanox, aemps-miconazol-creme, bula-cestox, bula-pletil, bula-canesten-creme, br-cetoconazol-creme, br-loceryl-esmalte, br-micolamina

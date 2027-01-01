@@ -1,6 +1,7 @@
 ---
 titulo: Dor de dente e infecção odontológica
 area: infecto
+grupo: Infecções por local
 ordem: 21
 tags: odontalgia dor de dente abscesso dentário pulpite pericoronarite siso alveolite trauma dental avulsão dente arrancado angina de Ludwig celulite cervicofacial trismo dentista
 fontes: sms-sp-urgencias-odonto-2026, ada-antibiotico-dental-2019, ada-dor-dental-2024, sdcep-odonto-infeccao, sdcep-alveolite, nhs-pericoronarite-forth, iadt-avulsao-2020, msd-infeccao-submandibular

@@ -1,6 +1,7 @@
 ---
 titulo: Acidose metabólica, IRA e diálise
 area: renal
+grupo: Eletrólitos, ácido-base e rim
 ordem: 5
 tags: acidose bicarbonato insuficiência lesão renal aguda IRA LRA KDIGO diálise oligúria Cushing cortisol dexametasona
 fontes: kdigo-lra-2012, surviving-sepsis, fresenius-bicarbonato, rmrp-hidroeletrolitico-2003, rmrp-acido-base-2012, rollin-cushing-2003, halex-bicarbonato

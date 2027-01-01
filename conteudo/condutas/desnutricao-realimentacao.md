@@ -1,6 +1,7 @@
 ---
 titulo: Desnutrição grave e síndrome de realimentação
 area: renal
+grupo: Nutrição e rastreio
 ordem: 7
 tags: desnutrição realimentação hipofosfatemia tiamina dieta enteral
 fontes: braspen-realimentacao-2019

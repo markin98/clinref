@@ -1,6 +1,7 @@
 ---
 titulo: Transtornos alimentares
 area: psiq
+grupo: Transtornos
 ordem: 21
 tags: anorexia nervosa bulimia compulsão alimentar TCA purgação vômito laxante baixo peso IMC internação realimentação MEED CERSAM
 fontes: abp-transtornos-alimentares-2026, meed-2022, sbp-transtornos-alimentares-2021, aed-guia-medico-2016, braspen-realimentacao-2019, lei-10216-2001

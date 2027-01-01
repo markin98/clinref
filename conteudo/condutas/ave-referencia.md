@@ -1,6 +1,7 @@
 ---
 titulo: AVE — NIHSS, territórios vasculares e mimics
 area: neuro
+grupo: Vascular
 ordem: 5
 tags: AVC NIHSS escala de AVE oclusão de grande vaso território vascular ACM ACA ACP basilar cerebelar lacunar mimics imitadores diagnóstico diferencial Todd enxaqueca HINTS
 fontes: chen-nihss-faixas-2023, nice-avc, aemps-actilyse, eso-dapt-2021, eso-basilar-2024, murphy-avc-2020, sookdeo-mimicos-2024

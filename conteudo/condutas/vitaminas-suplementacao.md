@@ -1,6 +1,7 @@
 ---
 titulo: Vitaminas e suplementação
 area: renal
+grupo: Nutrição e rastreio
 ordem: 12
 tags: vitaminas reposição tiamina B12 ácido fólico vitamina D ferro sulfato ferroso sacarato Noripurum anemia ferropriva
 fontes: ms-pcdt-ferro-2014, hu-ufgd-noripurum-2025, cima-cianocobalamina, anvisa-bedoze, efns-wernicke

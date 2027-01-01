@@ -1,6 +1,7 @@
 ---
 titulo: Farmacodermia grave — SSJ/NET e DRESS
 area: emerg
+grupo: Outras situações
 ordem: 11
 tags: guia de plantão farmacodermia grave Stevens-Johnson necrólise epidérmica DRESS rash exantema
 fontes: ramb-ssj-net-2016, abd-dress-2025, sbc-valvopatias-2026

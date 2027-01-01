@@ -1,6 +1,7 @@
 ---
 titulo: IVAS e faringoamigdalite
 area: infecto
+grupo: Infecções por local
 ordem: 2
 tags: IVAS amigdalite faringite dor de garganta Centor estreptococo penicilina benzatina amoxicilina cefalexina azitromicina alergia a penicilina escarlatina abscesso periamigdaliano
 fontes: cdc-faringite, nice-faringite, centor-2021, idsa-faringite-2025, bmj-corticoide-garganta, fda-ibuprofeno, fda-amoxicilina, sbc-valvopatias-2026, fda-cefadroxila, br-ciflogex, br-penveoral

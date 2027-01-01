@@ -1,6 +1,7 @@
 ---
 titulo: Risco suicida e crises
 area: psiq
+grupo: Urgência
 ordem: 8
 tags: suicídio autolesão tentativa psicose personalidade borderline CVV notificação
 fontes: nice-ng225-autolesao, who-suicidio, dazzi-2014-perguntar, chung-2017-alta, nice-ng222-depressao, nice-cg78-borderline, nice-cg178, mckee-2016-mimicos, howes-2021-dup, fda-risperdal, fda-zyprexa, cem-2019, lei-13819-2019, sesa-pr-notificacao, cvv-188

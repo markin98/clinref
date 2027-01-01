@@ -1,6 +1,7 @@
 ---
 titulo: Violência sexual — atendimento e aborto legal
 area: emerg
+grupo: Outras situações
 ordem: 44
 tags: estupro abuso sexual PEP profilaxia gravidez aborto legal interrupção da gestação corpo de delito vestígios boletim de ocorrência notificação 24 horas objeção de consciência
 fontes: br-lei-12845-2013, br-lei-10778-2003, br-cp-1940, br-lei-8069-1990, ms-vestigios-2015, ms-violencia-sexual-2012, ms-prc5-2017, ms-prc4-2017, stf-adpf1141-2024

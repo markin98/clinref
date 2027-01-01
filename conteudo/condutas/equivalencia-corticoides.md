@@ -1,6 +1,7 @@
 ---
 titulo: Equivalência de corticoides
 area: renal
+grupo: Diabetes e endócrino
 ordem: 11
 tags: corticoide equivalência potência hidrocortisona prednisona metilprednisolona dexametasona betametasona
 fontes: liu-corticoides-2013, ese-es-gc-2024, br-calcort

@@ -1,6 +1,7 @@
 ---
 titulo: Distúrbios do sódio
 area: renal
+grupo: Eletrólitos, ácido-base e rim
 ordem: 2
 tags: hiponatremia hipernatremia SIADH desmielinização eletrólitos
 fontes: ese-hiponatremia, rmrp-hidroeletrolitico-2003

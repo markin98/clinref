@@ -1,6 +1,7 @@
 ---
 titulo: Estabilizadores de humor
 area: psiq
+grupo: Psicofármacos
 ordem: 3
 tags: polaridade · litemia · bipolar · lítio · valproato · lamotrigina · titulação · intoxicação por lítio
 fontes: canmat-bipolar-2018, nice-bipolar, fda-litio, fda-lamotrigina, fda-valproato, fda-carbamazepina, fda-olanzapina, fda-lurasidona

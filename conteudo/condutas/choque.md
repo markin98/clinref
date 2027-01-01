@@ -1,6 +1,7 @@
 ---
 titulo: Choque
 area: emerg
+grupo: Reanimação e choque
 ordem: 3
 tags: hipoperfusão hipotensão sepse choque séptico aminas vasoativas vasopressor inotrópico noradrenalina vasopressina adrenalina dobutamina hidrocortisona volume cristaloide fluidorresponsividade refratário anafilaxia
 fontes: surviving-sepsis, esicm-choque-2025, esicm-choque-2014, monnet-plr-2015, monnet-fluidos-2016, cima-noradrenalina-sun, fda-vasopressina, fda-adrenalina, fda-dobutamina, soap2-dopamina, sepsis-3, choque-refratario-2025, lactato-andersen-2013, blau-dobutamina

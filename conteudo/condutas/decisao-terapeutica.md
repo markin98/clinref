@@ -1,6 +1,7 @@
 ---
 titulo: Decisão terapêutica: troca e duração
 area: psiq
+grupo: Situações e decisão
 ordem: 10
 tags: esperar trocar manter washout desmame duração
 fontes: nice-ng222-depressao, canmat-depressao-2023, nice-cg31-toc, nice-cg113-tag, nice-cg178, nice-cg185, keks-2019, fda-clozaril, asam-bzd-tapering

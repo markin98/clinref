@@ -1,6 +1,7 @@
 ---
 titulo: Desmame de BZD e drogas Z
 area: psiq
+grupo: Psicofármacos
 ordem: 5
 tags: clonazepam diazepam alprazolam zolpidem equivalência conversão redução gradual retirada abstinência
 fontes: asam-bzd-tapering, ashton-manual, nhs-equivalencia-bzd, fda-ambien, anvisa-stilnox, fda-zaleplon

@@ -182,7 +182,7 @@ def condutas(R):
             if i == 0 or bs[i-1]['t'] != 'h3': ERROS.append(f'condutas/{f.name}: [!resumo] só logo abaixo de um passo (###): {b["x"][:40]}')
             if len(b['x']) > 70: ERROS.append(f'condutas/{f.name}: [!resumo] com mais de 70 caracteres: {b["x"][:40]}')
         T[f.stem] = {'t': meta.get('titulo', f.stem), 'a': meta.get('area', ''), 'o': int(meta.get('ordem', 99) or 99),
-                     'tags': meta.get('tags', ''), 'f': chaves, 'src': livre, 'st': meta.get('status', ''),
+                     'tags': meta.get('tags', ''), 'gr': meta.get('grupo', ''), 'f': chaves, 'src': livre, 'st': meta.get('status', ''),
                      'up': meta.get('atualizado', ''), 'b': bs}
     return T
 
@@ -260,6 +260,8 @@ def main():
     ids_area = {a['id'] for a in areas}
     for k, t in T.items():
         if t['a'] not in ids_area: ERROS.append(f'condutas/{k}.md: área "{t["a"]}" não existe em areas.json')
+        grupos = next((a.get('grupos', []) for a in areas if a['id'] == t['a']), [])
+        if t['gr'] and t['gr'] not in grupos: ERROS.append(f'condutas/{k}.md: grupo "{t["gr"]}" não existe em areas.json — use um de: {", ".join(grupos)}')
     alvos = {'tema-' + k for k in T} | {'farmaco-' + d['id'] for d in D} | \
             {'ferramenta-' + x for x in FERRAMENTAS}
     def links(bs, onde):

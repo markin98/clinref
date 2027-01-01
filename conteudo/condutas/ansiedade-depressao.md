@@ -1,6 +1,7 @@
 ---
 titulo: Ansiedade e depressão no ambulatório
 area: psiq
+grupo: Transtornos
 ordem: 15
 tags: depressão maior transtorno de ansiedade generalizada TAG pânico fobia social PHQ-9 sertralina escitalopram fluoxetina venlafaxina psicoterapia atenção primária
 fontes: canmat-depressao-2023, canmat-ansiedade-2014, nice-ng222-depressao

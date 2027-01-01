@@ -1,6 +1,7 @@
 ---
 titulo: TDAH na criança e no adulto
 area: psiq
+grupo: Transtornos
 ordem: 19
 tags: TDAH déficit de atenção hiperatividade metilfenidato lisdexanfetamina atomoxetina
 fontes: pcdt-tdah-2022, nice-ng87, fda-guanfacina, cmed-pmc-2026

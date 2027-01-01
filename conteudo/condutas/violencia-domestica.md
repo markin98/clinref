@@ -1,6 +1,7 @@
 ---
 titulo: Violência contra mulher, criança e idoso
 area: emerg
+grupo: Outras situações
 ordem: 45
 tags: violência doméstica maus-tratos abuso negligência Maria da Penha Conselho Tutelar notificação compulsória Sinan delegacia Disque 100 Ligue 180 sigilo
 fontes: br-lei-10778-2003, br-lei-8069-1990, br-lei-10741-2003, br-cp-1940, br-lei-12845-2013, ms-prc4-2017, cem-2019, mdhc-disque100

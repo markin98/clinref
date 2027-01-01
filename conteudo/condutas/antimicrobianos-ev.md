@@ -1,6 +1,7 @@
 ---
 titulo: Antimicrobianos EV — doses gerais
 area: infecto
+grupo: Antimicrobianos
 ordem: 1
 tags: antibiótico ATB antimicrobiano endovenoso meropenem vancomicina piperacilina tazobactam polimixina cefepime cefepima ampicilina ceftriaxona ciprofloxacino levofloxacino amoxicilina clavulanato ajuste renal ataque sepse
 fontes: cima-meropenem, fda-meropenem, fda-piptazo, fda-cefepima-2025, fda-ceftriaxona, cima-ampicilina, cima-amoxiclav-ev, fda-vancomicina, vancomicina-2020, polimixinas-2019, fda-ciprofloxacino, fda-levofloxacino, idsa-itu-complicada-2025, br-amicacina-blau, br-cefuroxima-abl

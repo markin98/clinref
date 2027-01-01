@@ -1,6 +1,7 @@
 ---
 titulo: Ferimentos e sutura
 area: emerg
+grupo: Trauma e ambiente
 ordem: 43
 tags: corte laceração sutura pontos retirada de pontos lidocaína anestesia local fio nylon couro cabeludo lábio pálpebra tétano mordedura mordida
 fontes: ms-cab30-procedimentos, msd-infiltracao-ferida, fda-lidocaina-anestesica, fda-lidocaina-epinefrina, bula-nebacetin

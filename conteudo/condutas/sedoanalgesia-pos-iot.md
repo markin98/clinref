@@ -1,6 +1,7 @@
 ---
 titulo: Sedoanalgesia pós-intubação
 area: emerg
+grupo: Via aérea e ventilação
 ordem: 5
 tags: IOT ventilação mecânica analgesia sedação RASS BPS CPOT fentanil midazolam propofol bloqueio neuromuscular curare SDRA delirium
 fontes: padis-2018, padis-2025, sati-sedacao-2021, amib-sbpt-vm-2024, rass-tabela, sccm-bnm-2016, esicm-sdra-2023, fda-propofol, fda-midazolam, fda-dexmedetomidina, ema-dexmedetomidina, fda-cisatracurio, fda-rocuronio, chevrolet-agitacao-2007, choi-delirium-uti-2013, chanques-dor-2014, krajcova-pris-2015

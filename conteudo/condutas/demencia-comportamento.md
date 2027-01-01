@@ -1,6 +1,7 @@
 ---
 titulo: Demência — sintomas comportamentais
 area: neuro
+grupo: Cognição, movimento e nervo
 ordem: 11
 tags: SCPD BPSD agitação agressividade psicose delírio alucinação depressão insônia apatia idoso demência antipsicótico desprescrição
 fontes: abn-demencia-tratamento-2022, abn-demencia-grave-2022, abn-demencia-lewy-2022, abn-demencia-frontotemporal-2022, cochrane-sono-demencia-2020, deprescricao-antipsicoticos-2018, fda-risperdal, anvisa-risperdal, anvisa-seroquel, fda-rexulti, anvisa-rexulti

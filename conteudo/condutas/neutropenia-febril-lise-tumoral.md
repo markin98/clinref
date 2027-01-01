@@ -1,6 +1,7 @@
 ---
 titulo: Neutropenia febril e síndrome de lise tumoral
 area: infecto
+grupo: Febre e sistêmicas
 ordem: 10
 tags: neutropenia febril oncologia quimioterapia cefepima cefepime piperacilina tazobactam meropenem vancomicina MASCC CISNE lise tumoral Cairo-Bishop hipercalemia hiperfosfatemia hipocalcemia hiperuricemia alopurinol rasburicase G6PD diálise
 fontes: seom-neutropenia-febril, keck-neutropenia-2022, fda-cefepima, dailymed-aztreonam, cjem-lise-tumoral, cheson-lise-tumoral, fda-rasburicase, fda-alopurinol, tomblyn-hct-2009

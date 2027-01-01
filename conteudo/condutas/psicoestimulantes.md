@@ -1,6 +1,7 @@
 ---
 titulo: Psicoestimulantes
 area: psiq
+grupo: Psicofármacos
 ordem: 7
 tags: conversão · troca · suspensão · metilfenidato · Ritalina · Concerta · Venvanse
 fontes: fda-ritalin, fda-concerta, fda-lisdexanfetamina, anvisa-ritalina, anvisa-concerta, anvisa-venvanse, cima-concerta, cima-medikinet, cima-elvanse, anvisa-rdc-985-2025

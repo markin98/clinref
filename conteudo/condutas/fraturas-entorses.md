@@ -1,6 +1,7 @@
 ---
 titulo: Entorses, contusões e fraturas
 area: emerg
+grupo: Trauma e ambiente
 ordem: 40
 tags: ortopedia trauma entorse torção tornozelo pé joelho Ottawa contusão fratura exposta tala gesso imobilização PRICE síndrome compartimental fasciotomia escafoide encaminhar ortopedista
 fontes: msd-fraturas, msd-entorse-tornozelo, ramb-entorse-2009, cbr-trauma-joelho, msd-compartimental, bvs-fratura-exposta
