@@ -131,12 +131,13 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .row:last-child{border-bottom:0}
 .row .tx{flex:1;display:flex;flex-direction:column}
 .row .tx small{color:var(--mut);font-size:13px}
-/* Linha de fármaco: nome e classe; marcas em destaque; subclasse em uma linha. */
+/* Resultado de busca e lista de fármacos: nome e selo (classe ou área); marcas em destaque; detalhe embaixo. */
 .row .tx{min-width:0}
 .row .nome{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}
 .row .nome .tag{font-size:13px;white-space:normal;background:var(--cat-s);color:var(--cat)}
 .row .marcas{font-size:14px;font-weight:600}
 .row .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .det{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .row .ch{color:var(--mut)}
 .empty{color:var(--mut);font-size:14px;padding:6px 4px}
 .doc a:not(.go):not(.row){color:var(--acc);font-weight:500}
@@ -560,6 +561,11 @@ function marcasCard(d,q=[]){const br=d.bc||marcasFicha(d),bate=m=>q.some(w=>norm
  return l.slice(0,3).join(' · ')+(l.length>3?` +${l.length-3}`:'')}
 function linhaFarmaco(d,q=[],tr=''){const m=marcasCard(d,q);
  return`<a class="row" data-tone="${paletteForArea(d.k)}" href="#farmaco-${d.id}"><span class="tx"><span class="nome"><span>${esc(d.n)}</span><span class="tag">${esc(C[d.k]||d.k)}</span></span>${m?`<span class="marcas">${esc(m)}</span>`:''}<small class="sub">${esc(d.s)}</small>${tr?`<small>${esc(tr)}</small>`:''}</span>${I.chev}</a>`}
+/* Conduta, ferramenta e referência na busca, no mesmo desenho do fármaco. */
+function linhaBusca(h,o,q=[],tr=''){if(h.startsWith('farmaco-'))return linhaFarmaco(D.find(d=>'farmaco-'+d.id===h),q,tr);
+ const i=h.indexOf('-'),k=i<0?h:h.slice(0,i),id=h.slice(i+1),area=k==='tema'?T[id]?.a:k==='ferramenta'?areaForTool(id):undefined;
+ const selo=area!==undefined?areaName(area):k==='ferramenta'?'Ferramenta':k==='tema'?'Conduta':'Referência',det=tr||(k==='tema'?'':o.s);
+ return`<a class="row" data-tone="${area!==undefined?paletteForArea(area):8}" href="#${h}"><span class="tx"><span class="nome"><span>${esc(o.t)}</span><span class="tag">${esc(selo)}</span></span>${det?`<small class="det">${esc(det)}</small>`:''}</span>${I.chev}</a>`}
 const row=(h,o,extra='',tone=undefined)=>h.startsWith('farmaco-')?linhaFarmaco(D.find(d=>'farmaco-'+d.id===h)):`<a class="row"${tone===undefined?'':` data-tone="${tone}"`} href="#${h}"><span aria-hidden="true">${o.ic}</span><span class="tx"><span>${esc(o.t)}</span>${o.s?`<small>${esc(o.s)}</small>`:''}</span>${extra}${I.chev}</a>`;
 
 /* ---------- RENDER ---------- */
@@ -1120,7 +1126,7 @@ let ultimaBusca='';
 function search(){const termo=norm($('sq').value).trim(),q=termo.split(/\s+/).filter(Boolean);
  if(termo!==ultimaBusca){ultimaBusca=termo;gruposAbertos.clear()}
  if(!q.length){const usados=Object.keys(usos).sort((a,b)=>usos[b]-usos[a]);
-  $('sr').innerHTML='<h3>Sugestões</h3><div class="rows">'+[...new Set([...usados,...SUGESTOES])].map(h=>[h,ref(h)]).filter(x=>x[1]).slice(0,6).map(([h,o])=>row(h,o)).join('')+'</div>';return}
+  $('sr').innerHTML='<h3>Sugestões</h3><div class="rows">'+[...new Set([...usados,...SUGESTOES])].map(h=>[h,ref(h)]).filter(x=>x[1]).slice(0,6).map(([h,o])=>linhaBusca(h,o)).join('')+'</div>';return}
  const ini=(x,w)=>{for(let i=x.indexOf(w);i>=0;i=x.indexOf(w,i+1))if(!i||!/[a-z0-9]/.test(x[i-1]))return true;return false};
  // 6: todas no título · 5,5: a primeira sigla da conduta · 5: título, tags ou marca · 4,5/4: alguma no título/tags · 3/2: só no texto · 1: meio de palavra
  const nota=o=>{const t=norm(o.t),n=o.n||t;if(q.every(w=>ini(t,w)))return 6;if(o.sigla===termo)return 5.5;if(q.every(w=>ini(n,w)))return 5;
@@ -1128,7 +1134,7 @@ function search(){const termo=norm($('sq').value).trim(),q=termo.split(/\s+/).fi
  const r=IDX.map(o=>({o,s:q.every(w=>o.x.includes(w))?nota(o):0})).filter(z=>z.s)
   .sort((a,b)=>(a.o.g==='Referências')-(b.o.g==='Referências')||b.s-a.s||(usos[b.o.h]||0)-(usos[a.o.h]||0)||(a.s===5.5?a.o.t.length-b.o.t.length:0));
  const G={};r.forEach(({o})=>(G[o.g]=G[o.g]||[]).push(o));
- $('sr').innerHTML=r.length?Object.entries(G).map(([g,l])=>{const max=gruposAbertos.has(g)?30:GRUPO_MAX;return`<h3>${g}</h3><div class="rows">${l.slice(0,max).map(o=>{if(g==='Fármacos'){const d=D.find(d=>'farmaco-'+d.id===o.h);return linhaFarmaco(d,q,trecho({h:o.h,t:[d.n,todasMarcas(d),d.s,C[d.k]].join(' ')},q))}const tr=trecho(o,q);return row(o.h,{t:o.t,s:tr?[o.g==='Condutas'?o.s:'',tr].filter(Boolean).join(' · '):o.s,ic:''})}).join('')}</div>${l.length>max?`<button type="button" class="mais" data-g="${g}">Mais ${Math.min(l.length,30)-max} em ${g}</button>`:''}`}).join(''):'<p class="empty">Nada encontrado. Tente o nome genérico, a marca ou um sintoma.</p>'}
+ $('sr').innerHTML=r.length?Object.entries(G).map(([g,l])=>{const max=gruposAbertos.has(g)?30:GRUPO_MAX;return`<h3>${g}</h3><div class="rows">${l.slice(0,max).map(o=>{const d=g==='Fármacos'&&D.find(d=>'farmaco-'+d.id===o.h);return linhaBusca(o.h,o,q,trecho(d?{h:o.h,t:[d.n,todasMarcas(d),d.s,C[d.k]].join(' ')}:o,q))}).join('')}</div>${l.length>max?`<button type="button" class="mais" data-g="${g}">Mais ${Math.min(l.length,30)-max} em ${g}</button>`:''}`}).join(''):'<p class="empty">Nada encontrado. Tente o nome genérico, a marca ou um sintoma.</p>'}
 $('sr').addEventListener('click',e=>{const b=e.target.closest('.mais');if(b){gruposAbertos.add(b.dataset.g);search()}});
 $('sq').addEventListener('input',search);
 $('sx').addEventListener('click',()=>closeS());
