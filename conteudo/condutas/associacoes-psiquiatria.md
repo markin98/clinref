@@ -19,7 +19,7 @@ Use quando um fármaco só não bastou, ou quando o quadro já começa com dois.
 | Somar ao antidepressivo | Dose | Quando usar | Evidência e o que monitorar |
 |---|---|---|---|
 | [Aripiprazol](#farmaco-aripiprazol) | 2–15 mg/dia (bula dos EUA) | 1ª linha | CANMAT 1ª linha. Acatisia, peso |
-| Brexpiprazol (sem ficha) | Dose não conferida | 1ª linha | CANMAT 1ª linha. Acatisia, peso |
+| [Brexpiprazol](#farmaco-brexpiprazol) (sem ficha) | Dose não conferida | 1ª linha | CANMAT 1ª linha. Acatisia, peso |
 | [Quetiapina](#farmaco-quetiapina) XR | 50 mg nos dias 1–2, 150 no 3; máx. 300 mg/dia | 2ª linha; insônia junto | CANMAT 2ª linha (sedação, metabólico). Peso, glicemia, lipídios |
 | [Olanzapina](#farmaco-olanzapina) + [fluoxetina](#farmaco-fluoxetina) | À noite: 5 + 20 mg; olanzapina 5–20, fluoxetina 20–50 mg | Falha de 2 antidepressivos | Bula dos EUA; CANMAT põe a olanzapina na 2ª linha. **Peso, glicemia, lipídios** |
 | [Risperidona](#farmaco-risperidona) | Dose baixa (sem dose conferida para depressão) | 2ª linha | CANMAT 2ª linha. Prolactina, efeitos extrapiramidais |
@@ -127,7 +127,7 @@ Use quando um fármaco só não bastou, ou quando o quadro já começa com dois.
 | [Prazosina](#farmaco-prazosina) (sem ficha) | Pesadelos | Nível 1 na diretriz de 2014; ensaios posteriores não conferidos. Pressão |
 
 - Dose para TEPT não conferida: começar baixo, pela ficha.
-- **Não somar:** [bupropiona](#farmaco-bupropiona), [topiramato](#farmaco-topiramato), guanfacina ou [zolpidem](#farmaco-zolpidem).
+- **Não somar:** [bupropiona](#farmaco-bupropiona), [topiramato](#farmaco-topiramato), [guanfacina](#farmaco-guanfacina) ou [zolpidem](#farmaco-zolpidem).
 
 ### 10. TDAH com comorbidade e dependências
 

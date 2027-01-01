@@ -3,7 +3,7 @@ titulo: Antidepressivos
 area: psiq
 ordem: 1
 tags: escolha por perfil · troca · desmame · descontinuação · washout · ISRS · IRSN · tricíclico · IMAO
-fontes: canmat-depressao-2023, nice-depressao, keks-2016, canmat-bipolar-2018, jalal-2023, sansone-2014, fda-sertralina, fda-escitalopram, cima-escitalopram, fda-citalopram, fda-fluoxetina, fda-paroxetina, fda-fluvoxamina, fda-venlafaxina, fda-desvenlafaxina, fda-duloxetina, fda-mirtazapina, fda-bupropiona, fda-trazodona, cuomo-2026, fda-vortioxetina, cima-agomelatina, cima-amitriptilina, fda-nortriptilina, cima-clomipramina, fda-imipramina, fda-tranilcipromina, cima-moclobemida
+fontes: canmat-depressao-2023, nice-depressao, keks-2016, canmat-bipolar-2018, jalal-2023, sansone-2014, fda-sertralina, fda-escitalopram, cima-escitalopram, fda-citalopram, fda-fluoxetina, fda-paroxetina, fda-fluvoxamina, fda-venlafaxina, fda-desvenlafaxina, fda-duloxetina, fda-mirtazapina, fda-bupropiona, fda-trazodona, cuomo-2026, fda-vortioxetina, cima-agomelatina, cima-amitriptilina, fda-nortriptilina, cima-clomipramina, fda-imipramina, fda-tranilcipromina, cima-moclobemida, anvisa-viibryd
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -18,7 +18,7 @@ Use para escolher, trocar ou retirar antidepressivo. **Escolha por perfil**: a d
 | Dor crônica | [Duloxetina](#farmaco-duloxetina) ou outro IRSN; [amitriptilina](#farmaco-amitriptilina) |
 | Fadiga, falta de energia | IRSN |
 | Queixa cognitiva | [Vortioxetina](#farmaco-vortioxetina), [bupropiona](#farmaco-bupropiona) ou IRSN |
-| Disfunção sexual limitante | [Bupropiona](#farmaco-bupropiona), [mirtazapina](#farmaco-mirtazapina), [vortioxetina](#farmaco-vortioxetina), [agomelatina](#farmaco-agomelatina) ou [desvenlafaxina](#farmaco-desvenlafaxina) |
+| Disfunção sexual limitante | [Bupropiona](#farmaco-bupropiona), [mirtazapina](#farmaco-mirtazapina), [vortioxetina](#farmaco-vortioxetina), [agomelatina](#farmaco-agomelatina), [desvenlafaxina](#farmaco-desvenlafaxina) ou [vilazodona](#farmaco-vilazodona) |
 | Tabagismo | [Bupropiona](#farmaco-bupropiona) |
 | Polifarmácia | [Sertralina](#farmaco-sertralina) ou [escitalopram](#farmaco-escitalopram); [fluoxetina](#farmaco-fluoxetina), [paroxetina](#farmaco-paroxetina) e [fluvoxamina](#farmaco-fluvoxamina) interagem muito |
 | QT longo ou risco | **Não usar [citalopram](#farmaco-citalopram) nem [escitalopram](#farmaco-escitalopram) se QT longo**; olhar o QT também em [trazodona](#farmaco-trazodona) e tricíclicos |
@@ -56,6 +56,7 @@ Serotonina e noradrenalina. Na venlafaxina e na duloxetina, o efeito noradrenér
 | [Bupropiona](#farmaco-bupropiona) | Tabagismo, disfunção sexual | **Contraindicada em epilepsia, bulimia ou anorexia e retirada brusca de álcool ou benzodiazepínico** |
 | [Trazodona](#farmaco-trazodona) | Insônia (fora da bula, dose baixa) | Sonolência, hipotensão ortostática, QT; **priapismo é emergência** |
 | [Vortioxetina](#farmaco-vortioxetina) | Cognição, função sexual | Metade da dose com inibidor forte do CYP2D6 |
+| [Vilazodona](#farmaco-vilazodona) | 1ª linha (CANMAT); menos efeito sexual e sem ganho de peso | Tomar com alimento; diarreia e náusea; ajustar com inibidor ou indutor forte do CYP3A4 |
 | [Agomelatina](#farmaco-agomelatina) | Sono; sem disfunção sexual nos estudos | **TGO/TGP antes e durante**; contraindicada na insuficiência hepática e com [fluvoxamina](#farmaco-fluvoxamina) ou [ciprofloxacino](#farmaco-ciprofloxacino) |
 
 ## Tricíclicos

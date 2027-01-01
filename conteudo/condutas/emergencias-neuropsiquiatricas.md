@@ -3,7 +3,7 @@ titulo: Emergências neuropsiquiátricas
 area: psiq
 ordem: 9
 tags: SNM síndrome neuroléptica maligna serotoninérgica catatonia distonia acatisia parkinsonismo discinesia tardia EPS Wernicke tiamina
-fontes: rogers-2023, rasmussen-2016, tse-snm-2015, scotton-serotonina-2019, zhao-serotonina-2026, vanegas-eps-2024, gerolymos-2024, aemps-biperideno, aemps-biperideno-cp, msd-wernicke, aus-alcool-2021, fda-tiamina, li-wernicke-2025, goldani-wernicke-2026, fda-clozaril, fda-trazodona, fda-lamotrigina, fda-carbamazepina, fda-oxcarbazepina, fda-litio
+fontes: rogers-2023, rasmussen-2016, tse-snm-2015, scotton-serotonina-2019, zhao-serotonina-2026, vanegas-eps-2024, gerolymos-2024, aemps-biperideno, aemps-biperideno-cp, msd-wernicke, aus-alcool-2021, fda-tiamina, li-wernicke-2025, goldani-wernicke-2026, fda-clozaril, fda-trazodona, fda-lamotrigina, fda-carbamazepina, fda-oxcarbazepina, fda-litio, fda-valbenazina, fda-deutetrabenazina, fda-tetrabenazina, bula-austedo, patel-2025, cmed-pmc-2026
 status: revisado
 atualizado: 2026-12-30
 ---
@@ -96,7 +96,7 @@ Três ou mais sinais fazem o diagnóstico. Paciente "negativista", "sem colabora
 | **Distonia aguda** (horas): torcicolo, crise oculógira, trismo, protrusão da língua | [Biperideno](#farmaco-biperideno); **distonia de laringe é emergência** |
 | **Acatisia** (horas a semanas): aflição interna, não consegue parar | Reduzir, trocar ou suspender o antipsicótico |
 | **Parkinsonismo** (dias a semanas): bradicinesia, rigidez, tremor | Reduzir ou trocar; anticolinérgico ou amantadina |
-| **Discinesia tardia** (≥ 3 meses): movimentos orofaciais | Trocar ou rever o antipsicótico ([clozapina](#farmaco-clozapina)); valbenazina ou deutetrabenazina. **Não usar anticolinérgico** |
+| **Discinesia tardia** (≥ 3 meses): movimentos orofaciais | Trocar ou rever o antipsicótico ([clozapina](#farmaco-clozapina)); [valbenazina](#farmaco-valbenazina) (sem registro de preço na CMED) ou [deutetrabenazina](#farmaco-deutetrabenazina); [tetrabenazina](#farmaco-tetrabenazina) só fora de bula. **Não usar anticolinérgico** |
 
 | Fármaco | Dose | Quando usar | Cuidados |
 |---|---|---|---|
