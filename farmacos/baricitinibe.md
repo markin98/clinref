@@ -3,7 +3,7 @@ farmaco: Baricitinibe
 classe_app: RM
 subclasse: Inibidor de JAK
 marcas: Olumiant
-uso: Artrite reumatoide.
+uso: Artrite reumatoide e alopecia areata grave.
 alertas: **Infecção grave, trombose, evento cardiovascular, câncer e morte** (bula FDA).
 status: rascunho
 atualizado: 2026-12-31
@@ -16,6 +16,13 @@ atualizado: 2026-12-31
 > [!dose] 4 mg VO 1×/dia (PCDT)
 
 - **2 mg/dia**: mais de 75 anos, insuficiência renal ou redução após controle prolongado (PCDT).
+
+### Alopecia areata grave — adulto
+
+> [!dose] 4 mg VO 1×/dia (SBD 2025)
+
+- A partir de 18 anos; tende a recair se parar (sbd-areata-2025).
+- Conduta: [Queda de cabelo](#tema-alopecia).
 
 ### Apresentações
 
@@ -56,4 +63,4 @@ atualizado: 2026-12-31
 
 - Olumiant, entre outros (CMED).
 
-**Fontes:** pcdt-ar-2026, fda-baricitinibe, cmed-pmc-2026
+**Fontes:** sbd-areata-2025, pcdt-ar-2026, fda-baricitinibe, cmed-pmc-2026

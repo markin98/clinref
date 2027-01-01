@@ -96,3 +96,4 @@ FC < 60 apesar de 60 s de massagem e VPP por cânula com O2 a 100%. Acesso: **ca
 - [→ Recém-nascido no plantão: sinais de perigo](#tema-rn-sinais-de-perigo)
 - [→ Icterícia neonatal](#tema-ictericia-neonatal)
 - [→ PCR na criança](#tema-pcr-crianca)
+- [→ Teste do olhinho](#tema-catarata)

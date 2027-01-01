@@ -30,6 +30,14 @@ atualizado: 2026-12-31
 
 - Aumentos de 0,5 mg/kg ao mês (PCDT).
 
+### Doença inflamatória intestinal
+
+> [!dose] 2–2,5 mg/kg/dia (começar com 50 mg) (PCDT)
+
+- Efeito demorado, cerca de 17 semanas no Crohn (PCDT).
+- Dosar TPMT antes (NICE).
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Comprimido de 50 mg (CMED).
@@ -67,4 +75,4 @@ atualizado: 2026-12-31
 
 - Imuran, Imunen, entre outros (CMED).
 
-**Fontes:** pcdt-ar-2026, pcdt-lupus-2022, sbr-nefrite-lupica-2024, fda-azatioprina, cmed-pmc-2026
+**Fontes:** pcdt-ar-2026, pcdt-lupus-2022, sbr-nefrite-lupica-2024, fda-azatioprina, cmed-pmc-2026, pcdt-retocolite-2024, pcdt-crohn-2026, nice-ng129

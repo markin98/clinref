@@ -57,6 +57,13 @@ atualizado: 2026-12-30
 - Oral: {peso:10-20:mg:0:750} a cada 12 h (bula EUA).
 - **Não é primeira escolha na criança**: mais efeitos articulares (bula EUA).
 
+### Fístula perianal na doença de Crohn
+
+> [!dose] 250–500 mg VO 12/12 h (PCDT)
+
+- Com metronidazol, ou com anti-TNF na fístula complexa.
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações e preparo
 
 - Frasco ou bolsa de 200 mg/100 mL e 400 mg/200 mL (2 mg/mL), pronta para uso (bula BR). Comprimido de 250, 500 e 750 mg (bula EUA).
@@ -153,4 +160,4 @@ EV (bula BR):
 
 - Biodisponibilidade oral de 70–80%; meia-vida de 5–6 h; 50–70% sai inalterado na urina (bula EUA).
 
-**Fontes:** br-ciprofloxacino-fresenius, fda-ciprofloxacino, fda-ciprofloxacino-oral, bula-ciloxan-colirio
+**Fontes:** br-ciprofloxacino-fresenius, fda-ciprofloxacino, fda-ciprofloxacino-oral, bula-ciloxan-colirio, pcdt-crohn-2026

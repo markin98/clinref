@@ -57,6 +57,13 @@ atualizado: 2026-12-30
 - Nunca menos de 0,5 mg/kg/dia (bula BR).
 - Frasco com álcool benzílico: contraindicado no prematuro (bula ES/EUA).
 
+### Doença de Crohn grave — adulto
+
+> [!dose] 1 mg/kg/dia EV, dividida de 6/6 h (PCDT)
+
+- Na colite aguda grave, acima de 60 mg/dia não há ganho.
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações e preparo
 
 - Frasco-ampola de pó de 500 mg (RENAME).
@@ -138,4 +145,4 @@ atualizado: 2026-12-30
 
 - Meia-vida de 1,8–5,2 h; metabolismo pelo CYP3A4 (bula ES/EUA).
 
-**Fontes:** aemps-metilprednisolona, fda-metilprednisolona, rename-2024, liu-corticoides-2013, blau-metilprednisolona
+**Fontes:** aemps-metilprednisolona, fda-metilprednisolona, rename-2024, liu-corticoides-2013, blau-metilprednisolona, pcdt-crohn-2026, asuc-revisao-2024

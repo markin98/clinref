@@ -112,6 +112,8 @@ Use diante de crise convulsiva em curso ou crises repetidas. **Crise convulsiva 
 
 ## Em outras condutas
 
+[→ Epilepsia no ambulatório](#tema-epilepsia-ambulatorio)
+
 [→ Meningite](#tema-meningite)
 
 [→ Eclâmpsia](#tema-pre-eclampsia-eclampsia)

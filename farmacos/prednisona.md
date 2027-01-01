@@ -63,6 +63,14 @@ Dose única pela manhã é possível em muitos casos; tomar depois de comer (bul
 
 - No crescimento, preferir dias alternados ou uso intermitente no tratamento longo (bula).
 
+### Doença inflamatória intestinal — adulto
+
+> [!dose] 40–60 mg/dia (0,75–1 mg/kg), máx. 60 mg (PCDT)
+
+- Reduzir 5–10 mg/semana até 20 mg, depois mais devagar (PCDT).
+- Na retocolite, tratar estrongiloides antes (PCDT). Não usar para manter.
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações e preparo
 
 - Comprimido de 5 mg e de 20 mg (RENAME).
@@ -139,4 +147,4 @@ Dose única pela manhã é possível em muitos casos; tomar depois de comer (bul
 
 - Pico em 1–3 h; meia-vida no plasma de 3 h, efeito biológico de 12–36 h (bula).
 
-**Fontes:** aemps-prednisona, gina-2024, rename-2024, ese-es-gc-2024, liu-corticoides-2013
+**Fontes:** aemps-prednisona, gina-2024, rename-2024, ese-es-gc-2024, liu-corticoides-2013, pcdt-retocolite-2024, pcdt-crohn-2026

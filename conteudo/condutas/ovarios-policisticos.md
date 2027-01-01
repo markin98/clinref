@@ -69,3 +69,5 @@ Dois dos três, depois de excluir outras causas:
 [→ Contracepção e sangramento uterino](#tema-contracepcao-sua)
 
 [→ Obesidade](#tema-obesidade)
+
+[→ Queda de cabelo](#tema-alopecia)

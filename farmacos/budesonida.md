@@ -52,6 +52,15 @@ atualizado: 2026-12-30
 - Abaixo de 6 anos o pó é difícil (fluxo baixo); o médico decide: cerca de 100–400 mcg 12/12 h, máximo 500 mcg 12/12 h (bula).
 - Criança usa o inalador com supervisão de adulto (bula).
 
+### Doença de Crohn leve a moderada — cápsula entérica de 3 mg (via oral)
+
+> [!dose] 9 mg 1×/dia de manhã, até 8 semanas (bula; CIMA)
+
+- Íleo e cólon ascendente; desmamar antes de parar (bula).
+- Não usar para manter (NICE), apesar de a bula citar 6 mg/dia.
+- Cetoconazol e suco de toranja aumentam o nível (bula).
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Cápsula com pó inalatório de 200 e 400 mcg (bula).
@@ -100,4 +109,4 @@ atualizado: 2026-12-30
 
 - Busonid (bula); Pulmicort (CIMA).
 
-**Fontes:** bula-busonid-caps, cima-pulmicort-nebulizador, rename-2024
+**Fontes:** bula-busonid-caps, cima-pulmicort-nebulizador, rename-2024, bula-entocort, cima-entocord, nice-ng129

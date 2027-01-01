@@ -18,6 +18,13 @@ atualizado: 2026-12-31
 - Início e ajuste pelo especialista.
 - Ver [Artrite reumatoide](#tema-artrite-reumatoide) e [Espondiloartrites](#tema-espondiloartrites).
 
+### Doença de Crohn
+
+> [!dose] ≥ 40 kg: 160 mg, 80 mg em 2 semanas, depois 40 mg a cada 2 semanas (PCDT)
+
+- Perda de resposta: 40 mg por semana. Menores de 40 kg: 80, 40 e depois 10–20 mg a cada 2 semanas (PCDT).
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Injetável de 40 e 80 mg (CMED).
@@ -55,4 +62,4 @@ atualizado: 2026-12-31
 
 - Humira, Amgevita, Hyrimoz, entre outros (CMED).
 
-**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-espondilite-2018, fda-adalimumabe, cmed-pmc-2026
+**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-espondilite-2018, fda-adalimumabe, cmed-pmc-2026, pcdt-crohn-2026

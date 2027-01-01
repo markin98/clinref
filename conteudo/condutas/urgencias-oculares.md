@@ -95,3 +95,5 @@ Dor, fotofobia, mancha branca ou opacidade que cora, às vezes hipópio. Fatores
 [→ Olho vermelho](#tema-olho-vermelho)
 
 [→ Glaucoma](#tema-glaucoma)
+
+[→ Catarata](#tema-catarata)

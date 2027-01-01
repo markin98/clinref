@@ -66,4 +66,6 @@ Use na diarreia aguda (até 14 dias): hidratar pelo grau de desidratação; anti
 
 ## Em outras condutas
 
+[→ Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal)
+
 [→ Cólera](#tema-colera)

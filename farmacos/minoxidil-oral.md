@@ -17,6 +17,7 @@ atualizado: 2026-12-31
 
 - Reservar para falha de diurético mais 2 anti-hipertensivos em dose máxima; associar betabloqueador e diurético (em geral de alça) (fda-minoxidil).
 - Conduta: [Hipertensão no ambulatório](#tema-hipertensao-ambulatorio).
+- Alopecia androgenética: dose baixa, fora de bula, em [Queda de cabelo](#tema-alopecia).
 
 ### Pediatria
 

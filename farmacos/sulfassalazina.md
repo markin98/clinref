@@ -23,6 +23,14 @@ atualizado: 2026-12-31
 
 - Não trata a coluna (PCDT).
 
+### Retocolite e Crohn colônico — adulto
+
+> [!dose] Retocolite 2–4 g/dia · Crohn só no cólon 1–2 g 8/8 h (PCDT)
+
+- Começar com 1 g/dia na retocolite; manutenção 1 g 12/12 h (PCDT).
+- Associar ácido fólico (PCDT).
+- Quando usar: [Doença inflamatória intestinal](#tema-doenca-inflamatoria-intestinal).
+
 ### Apresentações
 
 - Comprimido revestido de liberação retardada de 500 mg (CMED).
@@ -60,4 +68,4 @@ atualizado: 2026-12-31
 
 - Azulfin, entre outros (CMED).
 
-**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-espondilite-2018, fda-sulfassalazina, cmed-pmc-2026
+**Fontes:** pcdt-ar-2026, pcdt-psoriasica-2026, pcdt-espondilite-2018, fda-sulfassalazina, cmed-pmc-2026, pcdt-retocolite-2024, pcdt-crohn-2026
