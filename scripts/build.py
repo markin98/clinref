@@ -261,7 +261,7 @@ def main():
     for k, t in T.items():
         if t['a'] not in ids_area: ERROS.append(f'condutas/{k}.md: área "{t["a"]}" não existe em areas.json')
         grupos = next((a.get('grupos', []) for a in areas if a['id'] == t['a']), [])
-        if grupos and t['gr'] not in grupos: ERROS.append(f'condutas/{k}.md: grupo "{t["gr"]}" — a área pede um de: {", ".join(grupos)}')
+        if t['gr'] and t['gr'] not in grupos: ERROS.append(f'condutas/{k}.md: grupo "{t["gr"]}" não existe em areas.json — use um de: {", ".join(grupos)}')
     alvos = {'tema-' + k for k in T} | {'farmaco-' + d['id'] for d in D} | \
             {'ferramenta-' + x for x in FERRAMENTAS}
     def links(bs, onde):

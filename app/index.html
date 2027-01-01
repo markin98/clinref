@@ -551,7 +551,7 @@ function inicio(){
 function condutas(){
  const open=LS.get('areas',['psiq','dep']);
  $('areas').innerHTML=AREAS.map(([id,n,ic,ts,pd,gs])=>{
-  const link=t=>row('tema-'+t,{t:T[t].t,ic:''}),lista=gs.length?gs.map(g=>`<h3 class="grupo">${esc(g)}</h3>${ts.filter(t=>T[t].gr===g).map(link).join('')}`).join(''):ts.map(link).join('');
+  const link=t=>row('tema-'+t,{t:T[t].t,ic:''}),lista=gs.length?[...gs,''].map(g=>{const l=ts.filter(t=>(T[t].gr||'')===g);return l.length?`<h3 class="grupo">${esc(g||'Outras')}</h3>${l.map(link).join('')}`:''}).join(''):ts.map(link).join('');
   const live=ts.length;
   return `<details class="ar" data-a="${id}" data-tone="${paletteForArea(id)}"${open.includes(id)?' open':''}><summary><span class="area-icon" aria-hidden="true">${ic}</span><span class="area-name">${esc(n)}</span><span class="n">${live?live+(live>1?' condutas':' conduta'):'guia anterior'}</span>${I.down}</summary><div class="rows">${lista}${pd.map(([t,h])=>`<a class="row off" href="${esc(h)}"><span class="tx">${esc(t)}</span><span class="tag">guia anterior</span>${I.chev}</a>`).join('')}</div></details>`}).join('');
  $('areas').querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>LS.set('areas',[...$('areas').querySelectorAll('details[open]')].map(x=>x.dataset.a))));
