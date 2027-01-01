@@ -9,7 +9,7 @@ guias_relacionados: [psiquiatria]
 uso: Esquizofrenia, mania e depressão bipolar, manutenção do transtorno bipolar; no XR (EUA e Seroquel XRO no Brasil), também adjuvante na depressão maior. Insônia não é indicação de bula.
 alertas: **Aumenta a mortalidade em idoso com psicose da demência** (bula EUA, alerta em destaque). **Pode aumentar pensamento e comportamento suicida em jovem até 24 anos** (bula EUA, alerta em destaque).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,6 +18,7 @@ atualizado: 2026-12-31
 
 > [!dose] Adulto: titular até 300–400 mg no dia 4 · máx. 750 mg/dia (bula)
 
+- Na mão (VO): 25 mg = 1 comprimido de 25 mg; 300 mg = 1 de 300 mg; 750 mg = 3 de 200 mg + 1 de 100 mg + 2 de 25 mg (conta).
 - **EUA, Seroquel (adulto):** dia 1, 25 mg 2 vezes ao dia; subir 25–50 mg, em 2 ou 3 tomadas, nos dias 2 e 3, até 300–400 mg no dia 4; depois, ajustes de 25–50 mg 2 vezes ao dia, com intervalo de pelo menos 2 dias; faixa 150–750 mg/dia, máximo 750 mg/dia (bula EUA).
 - **Brasil, Seroquel (adulto):** dose diária total de 50 mg (dia 1), 100 mg (dia 2), 200 mg (dia 3) e 300 mg (dia 4); depois, faixa eficaz de 300–450 mg/dia, ajustável entre 150 e 750 mg/dia (bula BR).
 - A bula brasileira dá o esquema por dose diária total; a americana começa com 25 mg 2 vezes ao dia (bula BR; bula EUA).
@@ -33,6 +34,7 @@ atualizado: 2026-12-31
 
 > [!dose] Adulto: 100 → 400 mg nos dias 1–4; faixa 400–800 mg/dia (bula)
 
+- Na mão (VO): 100 mg = 1 comprimido de 100 mg; 400 mg = 2 de 200 mg; 800 mg = 4 de 200 mg (conta).
 - **Adulto, Seroquel (EUA):** 100 mg/dia no dia 1, 200 no dia 2, 300 no dia 3 e 400 no dia 4, em 2 tomadas; depois, aumentos de no máximo 200 mg/dia até 800 mg/dia no dia 6; faixa 400–800 mg/dia, máximo 800 mg/dia, em monoterapia ou com lítio ou divalproato (bula EUA). A bula brasileira traz o mesmo esquema e a faixa usual de 400–800 mg/dia (bula BR).
 - **Adulto, Seroquel XR (EUA):** 300 mg no dia 1, 600 mg no dia 2 e, no dia 3, entre 400 e 800 mg; faixa 400–800 mg/dia, para episódio maníaco ou misto (bula EUA, XR).
 - **Criança e adolescente (10–17 anos), monoterapia:** 50, 100, 200, 300 e 400 mg/dia nos dias 1 a 5; faixa 400–600 mg/dia, com aumentos de no máximo 100 mg/dia (bula BR; bula EUA, XR). A bula americana do comprimido comum começa com 25 mg 2 vezes ao dia (bula EUA).
@@ -43,6 +45,7 @@ atualizado: 2026-12-31
 
 > [!dose] À noite: 50, 100, 200 e 300 mg nos dias 1 a 4 (bula)
 
+- Na mão (VO): 50 mg = 2 comprimidos de 25 mg; 100, 200 e 300 mg = 1 comprimido da mesma dose (conta).
 - **Adulto:** dose única (bula EUA; bula BR). Vale para o Seroquel e para o XR (bula EUA, XR).
 - **EUA:** dose recomendada e máxima de **300 mg/dia** (bula EUA).
 - **Brasil:** pode-se titular até 400 mg no dia 5 e até 600 mg no dia 8; a eficácia foi demonstrada com 300 e 600 mg, sem benefício adicional com 600 mg no curto prazo (bula BR).
@@ -53,6 +56,7 @@ atualizado: 2026-12-31
 
 > [!dose] Com lítio ou valproato: 400–800 mg/dia (bula)
 
+- Na mão (VO): 400 mg = 2 comprimidos de 200 mg; 800 mg = 4 (conta).
 - **Associada a lítio ou valproato:** quem respondeu na fase aguda continua com a mesma dose; em 2 tomadas no comprimido comum (bula BR; bula EUA).
 - **Monoterapia, Brasil:** continuar a dose da fase aguda, ajustável entre 300 e 800 mg/dia (bula BR). A bula americana diz que a monoterapia de manutenção não foi avaliada de forma sistemática em estudos controlados (bula EUA).
 
@@ -60,6 +64,7 @@ atualizado: 2026-12-31
 
 > [!dose] XR: 50 mg nos dias 1–2, 150 no 3; máx. 300 mg/dia (bula EUA)
 
+- Na mão (VO, XR): 50 mg = 1 comprimido XR de 50 mg; 150 mg = 3 de 50 mg; 300 mg = 1 de 300 mg (conta).
 - Adjuvante de antidepressivo no adulto: faixa 150–300 mg/dia (bula EUA, XR).
 - A eficácia foi estabelecida em dois estudos de 6 semanas em adultos com resposta inadequada ao antidepressivo (bula EUA, XR).
 - **Brasil:** a bula do Seroquel XRO indica a depressão maior em terapia adjuvante com antidepressivo, à noite: 50 mg nos dias 1 e 2 e 150 mg nos dias 3 e 4; efeito observado com 150 e 300 mg/dia. A bula do Seroquel de comprimidos comuns não traz essa indicação (bula BR). No XRO brasileiro, esquizofrenia: 300 mg no dia 1, 600 mg no dia 2 e até 800 mg depois; faixa eficaz de 400 a 800 mg/dia (bula BR).
@@ -88,6 +93,13 @@ atualizado: 2026-12-31
 - Na farmacocinética em 10–17 anos, a AUC e a Cmax da quetiapina, ajustadas por dose e peso, foram 41% e 39% menores que no adulto (bula EUA).
 - Dados de segurança por mais de 26 semanas, incluindo crescimento e desenvolvimento, não existem para 10–17 anos (bula BR).
 
+### Associações
+
+- XR com antidepressivo: depressão resistente, 150–300 mg/dia (CANMAT 2ª linha).
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania e manutenção, 400–800 mg/dia (CANMAT 1ª linha).
+- Somada ao antidepressivo: TEPT refratário (evidência fraca).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ### Apresentações
 
 - **EUA:** Seroquel em comprimidos de 25, 50, 100, 200, 300 e 400 mg; Seroquel XR de 50, 150, 200, 300 e 400 mg (bula EUA; bula EUA, XR).
@@ -98,13 +110,7 @@ atualizado: 2026-12-31
 - **Seroquel:** com ou sem alimento (bula EUA; bula BR). Não partir nem mastigar (bula BR).
 - **Seroquel XR:** engolir inteiro, sem partir, mastigar ou esmagar; **uma vez ao dia, de preferência à noite**; em jejum ou com refeição leve (cerca de 300 kcal) (bula EUA, XR).
 - Depressão bipolar com o comprimido comum: tomar à noite, em dose única (bula BR).
-
-### Associações
-
-- XR com antidepressivo: depressão resistente, 150–300 mg/dia (CANMAT 2ª linha).
-- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania e manutenção, 400–800 mg/dia (CANMAT 1ª linha).
-- Somada ao antidepressivo: TEPT refratário (evidência fraca).
-- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+- Na CMED há também comprimido de 300 mg, XR de 50, 200 e 300 mg e pó para suspensão oral de 12,5 e 25 mg/mL (CMED).
 
 ## Ajustes
 
@@ -289,4 +295,4 @@ atualizado: 2026-12-31
 | **Córtex pré-frontal** | NET, 5-HT2C, 5-HT2A e 5-HT1A da norquetiapina aumentam dopamina e noradrenalina ali (López-Muñoz 2013) | Explicação proposta para o efeito antidepressivo |
 | **H1 + 5-HT2C** | Bloqueio conjunto (López-Muñoz 2013) | Ganho de peso, possivelmente puxado pela norquetiapina (López-Muñoz 2013) |
 
-**Fontes:** pcdt-esquizofrenia-2013, pcdt-tab1-2016, ms-pcdt-esquizoafetivo-2021, fda-seroquel, fda-seroquel-xr, anvisa-seroquel, rename-2024, anvisa-rdc-985-2025, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, chembl, lopez-munoz-2013, kapur-2000-quetiapina, nord-2011, yatham-2018, gedge-2010
+**Fontes:** pcdt-esquizofrenia-2013, pcdt-tab1-2016, ms-pcdt-esquizoafetivo-2021, fda-seroquel, fda-seroquel-xr, anvisa-seroquel, rename-2024, anvisa-rdc-985-2025, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, chembl, lopez-munoz-2013, kapur-2000-quetiapina, nord-2011, yatham-2018, gedge-2010, cmed-pmc-2026

@@ -8,7 +8,7 @@ marcas: Vraylar (EUA); disponibilidade brasileira não conferida
 uso: Esquizofrenia e episódios maníacos ou depressivos do transtorno bipolar I.
 alertas: **Acatisia e outras reações podem aparecer ou piorar semanas depois** de iniciar ou aumentar a dose devido à meia-vida longa dos metabólitos (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,23 +17,28 @@ atualizado: 2026-12-31
 
 > [!dose] 1,5 mg VO 1×/dia; 3 mg no dia 2 · máx. 6 mg/dia (bula)
 
+- Na mão (VO): 1,5, 3 e 6 mg = 1 cápsula da mesma dose (bula EUA; conta).
+- **Não aparece na lista da CMED consultada:** conferir se há na farmácia (CMED).
 - A faixa recomendada é 1,5–6 mg/dia. Ajustes posteriores são de 1,5 ou 3 mg conforme resposta e tolerância (bula).
 
 ### Depressão bipolar I — adulto
 
 > [!dose] 1,5 mg VO 1×/dia; pode subir para 3 mg no dia 15 (bula)
 
+- Na mão (VO): 1,5 e 3 mg = 1 cápsula da mesma dose (bula EUA; conta).
 - Reavaliar resposta e tolerância antes do aumento; máximo recomendado de 3 mg/dia (bula).
 
 ### Mania bipolar I — adulto
 
 > [!dose] 1,5 mg VO 1×/dia; 3 mg no dia 2; usual 3–6 mg/dia (bula)
 
+- Na mão (VO): 1,5, 3 e 6 mg = 1 cápsula da mesma dose (bula EUA; conta).
 - Ajustar depois em incrementos de 1,5 ou 3 mg conforme resposta e tolerância; máximo 6 mg/dia (bula).
 
 ### Apresentações
 
 - Uma vez ao dia, com ou sem alimento. Mudanças de dose não se refletem plenamente no plasma por várias semanas (bula).
+- Cápsulas de 1,5, 3, 4,5 e 6 mg (bula EUA). Não aparece na lista da CMED consultada (CMED).
 
 ## Ajustes
 
@@ -102,4 +107,4 @@ Ki em receptores humanos, como ordem de grandeza (bula; Kiss 2010; ChEMBL):
 | **Nigroestriatal** | Ocupa D2 com agonismo parcial (Girgis 2016) | Risco extrapiramidal cresce com a dose, até médio em 9 mg/dia, com evidência muito baixa (Siafis 2023) |
 | **Tempo** | Metabólito de meia-vida muito longa (ver Sobre) | Efeito adverso pode surgir semanas depois de subir a dose |
 
-**Fontes:** fda-vraylar, galanopoulos-cariprazina-2021, kiss-2010, chembl, girgis-2016, seneca-2011, duric-2017, nemeth-2017, siafis-2023
+**Fontes:** fda-vraylar, galanopoulos-cariprazina-2021, kiss-2010, chembl, girgis-2016, seneca-2011, duric-2017, nemeth-2017, siafis-2023, cmed-pmc-2026

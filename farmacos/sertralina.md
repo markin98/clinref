@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão, TOC (também a partir dos 6 anos), pânico, TEPT, ansiedade social e transtorno disfórico pré-menstrual.
 alertas: **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV: contraindicada junto e até 14 dias depois, nos dois sentidos (bula). **Pensamento e comportamento suicida em criança, adolescente e adulto jovem:** vigiar no início e a cada mudança de dose (bula).
 status: revisado
-atualizado: 2026-12-11
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-11
 
 > [!dose] Início 50 mg 1×/dia · máx. 200 mg/dia (bula)
 
+- 50 mg = 1 comprimido de 50 mg; 200 mg = 2 de 100 mg (conta).
 - Sem resposta: subir 25–50 mg por vez, com pelo menos 1 semana entre mudanças (meia-vida de 24 h), até 200 mg/dia (bula).
 - Antes de começar, rastrear bipolaridade, mania ou hipomania, pessoal e familiar (bula).
 - Escolha e troca entre antidepressivos: [antidepressivos](#tema-antidepressivos).
@@ -24,16 +25,20 @@ atualizado: 2026-12-11
 
 > [!dose] Adulto: início 50 mg/dia · máx. 200 mg/dia (bula)
 
+- 25 mg = 1 comprimido de 25 mg; 50 mg = 1 de 50 mg; 200 mg = 2 de 100 mg (conta).
 - 6–12 anos: começar com 25 mg; 13–17 anos: com 50 mg; faixa 50–200 mg/dia (bula).
 
 ### Pânico, TEPT e ansiedade social
 
 > [!dose] Início 25 mg/dia · faixa 50–200 mg/dia (bula)
 
+- 25 mg = 1 comprimido de 25 mg; 50 mg = 1 de 50 mg; 200 mg = 2 de 100 mg (conta).
+
 ### Transtorno disfórico pré-menstrual
 
 > [!dose] 50 mg/dia, contínuo ou só na fase lútea (bula)
 
+- 50 mg = 1 comprimido de 50 mg; 100 mg = 1 de 100 mg; 150 mg = 100 mg + 50 mg (conta).
 - Fase lútea: dos 14 dias antes da menstruação prevista até o início dela (bula).
 - Todo dia, sem resposta: subir 50 mg por ciclo, até 150 mg/dia (bula).
 - Fase lútea, sem resposta: até 100 mg/dia no ciclo seguinte, com 50 mg nos 3 primeiros dias e 100 mg depois (bula).
@@ -54,8 +59,8 @@ atualizado: 2026-12-11
 
 ### Apresentações
 
-- Comprimidos de 25, 50 e 100 mg (bula americana; as apresentações brasileiras não foram conferidas).
-- Solução oral de 20 mg/mL com 12% de álcool (bula americana): diluir em água ou suco antes de tomar (bula).
+- Comprimidos revestidos de 25, 50, 75 e 100 mg (CMED).
+- A solução oral de 20 mg/mL (12% de álcool; diluir em água ou suco) é da bula americana e não consta na CMED (bula; CMED).
 - Não está na RENAME (RENAME).
 
 ## Ajustes
@@ -175,4 +180,4 @@ atualizado: 2026-12-11
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea está entre os efeitos mais comuns (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** fda-sertralina, rename-2024, anvisa-rdc-985-2025, chembl, sanchez-2014, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020
+**Fontes:** fda-sertralina, rename-2024, anvisa-rdc-985-2025, chembl, sanchez-2014, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020, cmed-pmc-2026

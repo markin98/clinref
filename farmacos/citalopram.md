@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão maior no adulto.
 alertas: **QT longo dose-dependente, com torsades e morte súbita: nunca acima de 40 mg/dia; 20 mg acima de 60 anos, no hepatopata, no metabolizador lento do CYP2C19 e com inibidor do CYP2C19** (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV: 14 dias de intervalo nos dois sentidos (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,8 @@ atualizado: 2026-12-30
 
 > [!dose] 20 mg 1×/dia · máx. 40 mg/dia (bula)
 
+- 20 mg = 1 comprimido de 20 mg; 40 mg = 1 comprimido de 40 mg ou 2 de 20 mg (conta).
+- 10 mg = meio comprimido de 20 mg; não há de 10 mg à venda (CMED); o Cipramil 20 mg é sulcado (anvisa-cipramil).
 - **Máximo de 20 mg/dia:** idoso (> 65 anos), insuficiência hepática leve a moderada e metabolizador lento do CYP2C19 (nestes dois, começar com 10 mg por 2 semanas) (bula BR).
 - A bula americana usa o mesmo teto de 20 mg acima de 60 anos e com inibidor do CYP2C19 (bula EUA).
 - Com ou sem comida (bula).
@@ -37,8 +39,8 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimidos de 10, 20 e 40 mg (bula americana).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Comprimidos revestidos de 20 e 40 mg (CMED).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -144,4 +146,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea está entre os efeitos mais comuns (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** anvisa-cipramil, fda-citalopram, fda-escitalopram, rename-2024, anvisa-rdc-985-2025, chembl, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020
+**Fontes:** anvisa-cipramil, fda-citalopram, fda-escitalopram, rename-2024, anvisa-rdc-985-2025, chembl, yohn-2017, liu-2017, carhart-harris-2017, ravinder-2011, mccabe-2010, jalal-2023, del-casale-2019, browning-2015, atmaca-2020, cmed-pmc-2026

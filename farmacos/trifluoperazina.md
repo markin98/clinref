@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria]
 uso: Esquizofrenia e outras manifestações psicóticas (antipsicótico típico, fenotiazina de alta potência); nos EUA, também ansiedade não psicótica por curto prazo.
 alertas: **Idosos com psicose relacionada à demência: maior risco de morte** (bula EUA). **Síndrome neuroléptica maligna: suspender o antipsicótico na hora** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,7 @@ atualizado: 2026-12-31
 
 > [!dose] 2–5 mg VO 2×/dia; a maioria responde a 15–20 mg/dia (bula)
 
+- Na mão (VO): 2 mg = 1 comprimido de 2 mg; 5 mg = 1 de 5 mg; 20 mg/dia = 4 comprimidos de 5 mg; 40 mg/dia = 8 (conta).
 - Via oral, adulto: começar pela dose menor em paciente pequeno ou emagrecido (bula EUA).
 - Alguns precisam de 40 mg/dia ou mais. A dose ótima deve ser atingida em 2–3 semanas (bula EUA; bula BR).
 - A bula brasileira descreve esse esquema para pacientes hospitalizados e sob supervisão cuidadosa (bula BR).
@@ -28,6 +29,7 @@ atualizado: 2026-12-31
 
 > [!dose] 1–2 mg 2×/dia · máx. 6 mg/dia, até 12 semanas (bula EUA)
 
+- Na mão (VO): 2 mg = 1 comprimido de 2 mg (conta).
 - O limite de dose e de tempo é pelo risco de discinesia tardia persistente e talvez irreversível (bula EUA).
 - Não é a primeira escolha, porque alguns riscos não existem nas alternativas, como os benzodiazepínicos (bula EUA).
 - A eficácia foi mostrada em ensaio de 4 semanas em ambulatório, no transtorno de ansiedade generalizada (bula EUA).
@@ -37,6 +39,7 @@ atualizado: 2026-12-31
 
 > [!dose] 6–12 anos: 1 mg 1–2×/dia; em geral até 15 mg/dia (bula EUA)
 
+- Na mão (VO): 1 mg não tem comprimido no Brasil (o menor é de 2 mg) (bula BR).
 - EUA, esquizofrenia em crianças de 6 a 12 anos, internadas ou sob supervisão cuidadosa: aumentar aos poucos até controlar os sintomas ou surgirem efeitos adversos incômodos; crianças maiores e graves podem precisar de mais que o usual (bula EUA).
 - Ajustar a dose ao peso da criança e à gravidade (bula EUA).
 - A bula brasileira é de uso adulto e não traz dose pediátrica (bula BR).
@@ -57,6 +60,7 @@ atualizado: 2026-12-31
 - Proteger da luz e da umidade (bula BR).
 - **Não consta na RENAME 2024** (RENAME).
 - As apresentações de genéricos brasileiros não foram conferidas.
+- Não apareceu na lista da CMED consultada: conferir se há na farmácia (CMED).
 
 ## Ajustes
 
@@ -199,4 +203,4 @@ atualizado: 2026-12-31
 | **Coração** (hERG) | Ki e IC50 de ~5–6 µM no hERG (ChEMBL) | Alterações do ECG, em geral inespecíficas e reversíveis, e morte súbita relatada com fenotiazinas (bula EUA) |
 | **Calmodulina** | Kd de ~1 µM (ChEMBL) | Alvo não ligado a nenhum efeito clínico na ficha |
 
-**Fontes:** fda-trifluoperazina, consultaremedios-stelazine, rename-2024, anvisa-rdc-985-2025, kapur-2000, siafis-2023, chembl
+**Fontes:** fda-trifluoperazina, consultaremedios-stelazine, rename-2024, anvisa-rdc-985-2025, kapur-2000, siafis-2023, chembl, cmed-pmc-2026

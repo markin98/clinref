@@ -7,7 +7,7 @@ receituario: controle especial (B1)
 uso: Ansiedade; sintomas de abstinência alcoólica aguda; apreensão e ansiedade antes de cirurgia.
 alertas: **Com opioide: sedação profunda, depressão respiratória, coma e morte** (bula EUA). **Abuso, dependência e abstinência que pode matar (convulsão)**: retirar aos poucos (bula EUA). **Meia-vida de 24–48 h:** acumula no idoso e no debilitado (bula EUA).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -20,6 +20,7 @@ atualizado: 2026-12-31
 - A eficácia por mais de 4 meses não foi avaliada em estudos sistemáticos: reavaliar a utilidade de tempos em tempos (bula EUA).
 - Ansiedade ou tensão da vida cotidiana em geral não pede ansiolítico (bula EUA).
 - Escolha do benzodiazepínico e prazo de uso: [benzodiazepínicos e drogas Z](#tema-benzodiazepinicos).
+- 5 mg = meio comprimido de 10 mg; 10 mg = 1 comprimido de 10 mg; 20–25 mg = 2 de 10 mg ou 1 de 25 mg (conta). Ver em Apresentações o que há no Brasil.
 
 ### Abstinência alcoólica
 
@@ -28,6 +29,7 @@ atualizado: 2026-12-31
 - Na bula americana, o injetável é a via usual no início; a bula não detalha a dose parenteral (bula EUA).
 - Conduta, escalas e escolha do fármaco: [abstinência alcoólica](#tema-abstinencia-alcool).
 - Em hepatopata e idoso, a conduta de psiquiatria prefere lorazepam ou oxazepam; ver [oxazepam](#farmaco-oxazepam) e [lorazepam](#farmaco-lorazepam).
+- 50–100 mg = 2–4 comprimidos de 25 mg; 300 mg = 12 comprimidos de 25 mg (conta).
 
 ### Pré-operatório
 

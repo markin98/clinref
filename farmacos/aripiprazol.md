@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria]
 uso: Esquizofrenia e mania ou manutenção do transtorno bipolar I; nos EUA também adjuvante na depressão maior, irritabilidade no autismo e Tourette.
 alertas: **Idoso com psicose da demência: maior risco de morte; não é aprovado** (bula). **Febre, rigidez e rebaixamento de consciência: síndrome neuroléptica maligna, suspender** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,7 @@ atualizado: 2026-12-30
 
 > [!dose] Início e alvo 10–15 mg 1×/dia · máx. 30 mg/dia (bula)
 
+- Na mão (VO): 10 mg = 1 comprimido de 10 mg ou 10 mL da suspensão de 1 mg/mL; 15 mg = 1 comprimido de 15 mg; 30 mg = 1 comprimido de 30 mg (conta).
 - **Brasil:** com ou sem comida; a faixa eficaz é 10–30 mg e doses acima de 10–15 mg não foram mais eficazes. Aumentar não antes de 2 semanas, o tempo do estado de equilíbrio (bula BR).
 - **Espanha:** início com 10 ou 15 mg e manutenção de 15 mg; máximo de 30 mg, e alguns pacientes podem se beneficiar de doses acima de 15 mg (CIMA).
 - Manutenção: o estudo de recaída usou 15 mg/dia contra placebo por até 26 semanas; reavaliar periodicamente a necessidade de continuar (bula BR; bula EUA).
@@ -25,6 +26,7 @@ atualizado: 2026-12-30
 
 > [!dose] 15 mg 1×/dia · máx. 30 mg/dia (bula)
 
+- Na mão (VO): 15 mg = 1 comprimido de 15 mg ou 15 mL da suspensão de 1 mg/mL; 30 mg = 1 comprimido de 30 mg (conta).
 - **Brasil:** em monoterapia ou adjuvante ao lítio ou valproato; subir a 30 mg conforme a resposta. A segurança acima de 30 mg não foi avaliada (bula BR).
 - **EUA:** monoterapia começa em 15 mg; como adjuvante ao lítio ou valproato, começa em 10–15 mg e o alvo é 15 mg; máximo de 30 mg (bula EUA).
 - Manutenção do bipolar I: a eficácia foi mostrada em pacientes estáveis por pelo menos 6 semanas com 15 ou 30 mg, mantendo a mesma dose (bula BR). A ficha espanhola manda continuar a mesma dose e ajustar pelo quadro (CIMA).
@@ -33,6 +35,7 @@ atualizado: 2026-12-30
 
 > [!dose] Início 2–5 mg/dia · faixa 2–15 mg/dia (bula EUA)
 
+- Na mão (VO): 2 mg = 2 mL e 5 mg = 5 mL da suspensão de 1 mg/mL; não há comprimido de 2 ou 5 mg na CMED (conta, CMED).
 - Adulto já em antidepressivo: ajustar em até 5 mg/dia, com intervalo de pelo menos 1 semana (bula EUA).
 - A bula brasileira e a ficha espanhola não trazem essa indicação (bula BR; CIMA).
 
@@ -40,6 +43,7 @@ atualizado: 2026-12-30
 
 > [!dose] 6–17 anos: início 2 mg/dia · faixa 5–15 mg/dia (bula EUA)
 
+- Na mão (VO): 2 mg = 2 mL e 5 mg = 5 mL da suspensão de 1 mg/mL; 10 mg e 15 mg = 1 comprimido da mesma dose (conta).
 - Criança e adolescente de 6 a 17 anos: depois da dose inicial, 5 mg, e 10 ou 15 mg se preciso; ajustar a cada 1 semana ou mais (bula EUA).
 - Um estudo de manutenção de 16 semanas não estabeleceu a eficácia na manutenção (bula EUA).
 
@@ -47,6 +51,7 @@ atualizado: 2026-12-30
 
 > [!dose] Início 2 mg/dia · máx. 10 mg (< 50 kg) ou 20 mg (≥ 50 kg) (bula EUA)
 
+- Na mão (VO): 2 mg = 2 mL e 5 mg = 5 mL da suspensão de 1 mg/mL; 10 e 20 mg = 1 comprimido da mesma dose (conta).
 - 6 a 18 anos, **menos de 50 kg:** 2 mg/dia, 5 mg após 2 dias, até 10 mg se os tiques não ficarem controlados (bula EUA).
 - **50 kg ou mais:** 2 mg por 2 dias, 5 mg por 5 dias, 10 mg no dia 8, até 20 mg; aumentos de 5 mg com intervalo de pelo menos 1 semana (bula EUA).
 
@@ -54,6 +59,7 @@ atualizado: 2026-12-30
 
 > [!dose] EUA: esquizofrenia e mania do adolescente, alvo 10 mg/dia (bula EUA)
 
+- Na mão (VO): 2 mg = 2 mL e 5 mg = 5 mL da suspensão de 1 mg/mL; 10 mg = 1 comprimido de 10 mg ou 10 mL (conta).
 - **Brasil:** sem indicação pediátrica aprovada (bula BR).
 - **EUA, esquizofrenia de 13 a 17 anos:** 2 mg, 5 mg após 2 dias e 10 mg (alvo) após mais 2 dias; 30 mg não foi mais eficaz que 10 mg (bula EUA).
 - **EUA, mania de 10 a 17 anos:** mesmo esquema, em monoterapia ou adjuvante ao lítio ou valproato (bula EUA).
@@ -63,6 +69,7 @@ atualizado: 2026-12-30
 
 > [!dose] Maintena: 400 mg IM 1×/mês (bula EUA)
 
+- **Nenhum injetável de aripiprazol aparece na lista da CMED** (CMED).
 - **Abilify Maintena** (esquizofrenia e manutenção do bipolar I em adultos): não antes de 26 dias da injeção anterior; se houver reações, reduzir a 300 mg. Antes, provar a tolerância ao aripiprazol oral (bula EUA).
 - **Início do Maintena, dois esquemas:** (1) **1 dia:** duas injeções de 400 mg em músculos diferentes e 20 mg orais no mesmo dia; (2) **14 dias:** uma injeção de 400 mg e aripiprazol oral de 10 a 20 mg (ou o antipsicótico oral já em uso) por 14 dias seguidos (bula EUA).
 - **Abilify Asimtufii:** 960 mg no glúteo **a cada 2 meses** (56 dias); se houver reações, 720 mg. Quem usa Maintena 400 mg troca no lugar da injeção seguinte. Pode ser dada de 2 semanas antes a 2 semanas depois da data (bula EUA).
@@ -82,6 +89,13 @@ atualizado: 2026-12-30
 - **De outro antipsicótico para o aripiprazol:** não há dados sistemáticos. Suspender o anterior de uma vez pode servir a alguns; outros pedem retirada mais gradual. Em todos os casos, **reduzir ao mínimo a sobreposição** (bula BR; bula EUA).
 - **Ao entrar ou sair de inibidor ou indutor da CYP:** ver Segurança, Interações.
 
+### Associações
+
+- Com antidepressivo: depressão resistente, 2–15 mg/dia (CANMAT 1ª linha).
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania e manutenção, 15 mg/dia (CANMAT 1ª linha).
+- Com ISRS: TOC refratário, máx. 15 mg/dia (diretriz brasileira).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ### Apresentações
 
 - **Brasil:** Abilify, comprimidos de 10, 15 e 20 mg (embalagens de 10 ou 30) e de 30 mg (30) (bula BR). Aristab, comprimidos de 10 e 15 mg (10, 30 ou 60) e de 20 e 30 mg (30), e suspensão oral de 1 mg/mL em frasco de 100 ou 150 mL com seringa dosadora (bula BR). As bulas brasileiras não listam comprimidos de 2 e 5 mg.
@@ -89,13 +103,7 @@ atualizado: 2026-12-30
 - **EUA:** Abilify em comprimidos de 2, 5, 10, 15, 20 e 30 mg (bula EUA). Maintena 300 e 400 mg, pó liofilizado em seringa de duas câmaras ou frasco, reconstituído, para injeção intramuscular profunda no deltoide ou no glúteo por profissional de saúde. Aristada 441, 662, 882 e 1064 mg em seringa pronta; Aristada Initio 675 mg (bula EUA).
 - **Espanha:** comprimidos, comprimidos bucodispersíveis e solução oral de 1 mg/mL, que serve para quem não engole o comprimido (CIMA).
 - Não está na RENAME 2024 (não achei o nome no texto) (RENAME). As bulas brasileiras foram lidas em cópia de terceiros; não foi conferida a versão vigente no bulário da Anvisa.
-
-### Associações
-
-- Com antidepressivo: depressão resistente, 2–15 mg/dia (CANMAT 1ª linha).
-- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania e manutenção, 15 mg/dia (CANMAT 1ª linha).
-- Com ISRS: TOC refratário, máx. 15 mg/dia (diretriz brasileira).
-- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+- Na CMED há também comprimido orodispersível de 10, 15, 20 e 30 mg e suspensão oral em gotas de 20 mg/mL (CMED). Nenhum injetável listado (CMED).
 
 ## Ajustes
 
@@ -249,4 +257,4 @@ atualizado: 2026-12-30
 | **Córtex pré-frontal, 5-HT1A** | Em roedores, o aumento de dopamina no córtex pré-frontal medial com doses baixas foi revertido pelo antagonista WAY100635 | Sugere que o agonismo 5-HT1A participe da ação nos sintomas negativos e cognitivos (Tuplin 2017) |
 | **Estriado (nigroestriatal)** | O agonismo parcial de D2 explicaria a baixa chance de sintomas extrapiramidais | A revisão cita pouco efeito sobre prolactina e glicemia; em crianças, EPS agudo de 17% (Tuplin 2017) |
 
-**Fontes:** fda-abilify, fda-abilify-maintena, fda-abilify-asimtufii, fda-aristada, fda-aristada-initio, anvisa-aristab, anvisa-abilify, cima-abilify, rename-2024, anvisa-rdc-985-2025, tuplin-2017, canmat-depressao-2023, canmat-bipolar-2018, btocs-toc-2023
+**Fontes:** fda-abilify, fda-abilify-maintena, fda-abilify-asimtufii, fda-aristada, fda-aristada-initio, anvisa-aristab, anvisa-abilify, cima-abilify, rename-2024, anvisa-rdc-985-2025, tuplin-2017, canmat-depressao-2023, canmat-bipolar-2018, btocs-toc-2023, cmed-pmc-2026

@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Insônia em adultos (início e manutenção do sono).
 alertas: **Comportamentos complexos do sono (dormir andando, dirigir dormindo), por vezes fatais: parar na hora** (bula EUA). **Com álcool, opioide ou outro depressor do SNC: sedação aditiva e prejuízo no dia seguinte** (bula EUA; bula BR).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -24,21 +24,23 @@ atualizado: 2026-12-31
 - **Duração:** os estudos de eficácia duraram até 6 meses (bula EUA). Nenhuma das duas bulas lidas fixa um limite de dias; se a insônia não melhorar em 7–10 dias, pode haver doença psiquiátrica ou clínica de base (bula BR; bula EUA).
 - Refeição pesada e rica em gordura, durante ou logo antes da dose, atrasa a absorção (Cmax cai 21% e o Tmax aumenta cerca de 1 h) e deve reduzir o efeito sobre a latência do sono (bula EUA; bula BR).
 - Não partir nem mastigar o comprimido (bula BR).
+- 1, 2 ou 3 mg = 1 comprimido da mesma força (conta).
 
 ### Troca
 
 - A bula não traz orientação de dose esquecida, de troca de outro hipnótico nem de retirada gradual da eszopiclona; para a retirada de hipnóticos, ver [desmame de BZD](#tema-desmame-bzd).
 
-### Apresentações
-
-- **Brasil (Prysma, Eurofarma):** comprimido revestido de 1 mg (caixa com 30), 2 mg (caixa com 30) e 3 mg (caixas com 30 ou 60) (bula BR).
-- **EUA (Lunesta):** comprimidos de 1, 2 e 3 mg (bula EUA).
-- Não está na RENAME (RENAME). A bula brasileira foi lida em cópia de terceiros; a versão vigente no bulário da Anvisa não foi conferida.
-
 ### Associações
 
 - Com antidepressivo: insônia com depressão; TEPT com insônia (CANMAT 2ª linha).
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- **Brasil:** comprimidos revestidos de 1, 2 e 3 mg (Prysma, genéricos e outras marcas) (CMED).
+- Prysma: comprimido revestido de 1 mg (caixa com 30), 2 mg (caixa com 30) e 3 mg (caixas com 30 ou 60) (bula BR).
+- **EUA (Lunesta):** comprimidos de 1, 2 e 3 mg (bula EUA).
+- Não está na RENAME (RENAME). A bula brasileira foi lida em cópia de terceiros; a versão vigente no bulário da Anvisa não foi conferida.
 
 ## Ajustes
 
@@ -161,4 +163,4 @@ atualizado: 2026-12-31
 | **Área tegmentar ventral → núcleo accumbens** | Nos benzodiazepínicos, inibição dos interneurônios GABA pelo α1 libera dopamina (Engin 2022); não mostrado para a eszopiclona nas fontes lidas | Em usuários com abuso prévio de benzodiazepínico, 6 e 12 mg tiveram efeito eufórico como o do diazepam 20 mg (bula EUA) |
 | **Rotas de depuração (CYP3A4 e CYP2E1)** | Metabolismo extenso, com N-óxido e N-desmetil (bula EUA; Monti 2007) | Inibidor potente da CYP3A4: máximo de 2 mg (bula EUA; bula BR) |
 
-**Fontes:** fda-lunesta, anvisa-prysma, rename-2024, anvisa-rdc-985-2025, engin-2022, abs-insonia-2023, canmat-ansiedade-2014, chembl, hanson-2008, monti-2007, pinto-2016, horowitz-2026
+**Fontes:** fda-lunesta, anvisa-prysma, rename-2024, anvisa-rdc-985-2025, engin-2022, abs-insonia-2023, canmat-ansiedade-2014, chembl, hanson-2008, monti-2007, pinto-2016, horowitz-2026, cmed-pmc-2026

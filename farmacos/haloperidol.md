@@ -18,6 +18,7 @@ atualizado: 2027-01-01
 
 > [!dose] 0,5–2 mg VO 2–3×/dia; manutenção 1–15 mg/dia (bula BR)
 
+- Na mão (VO): 1 mg = 1 comprimido de 1 mg ou 10 gotas (2 mg/mL); 5 mg = 1 comprimido de 5 mg ou 50 gotas; 15 mg = 3 comprimidos de 5 mg (conta).
 - **PCDT (MS), esquizofrenia e esquizoafetivo: máximo de 15 mg/dia na fase aguda e 10 mg/dia na manutenção**; acima disso, sem ganho e mais efeitos adversos.
 - **Brasil:** aumentar conforme resposta e tolerabilidade; na manutenção, reduzir ao mínimo eficaz (bula BR).
 - **Brasil:** idosos em geral precisam de doses menores; há relato de resposta com mais de 100 mg/dia, mas a segurança dessas doses por tempo prolongado não está demonstrada (bula BR).
@@ -31,6 +32,7 @@ atualizado: 2027-01-01
 
 > [!dose] 5 mg IM, repetir em 30–60 min se preciso · máx. 20 mg/dia (ABP; CIMA)
 
+- Na mão: IM, 2,5 mg = 0,5 mL e 5 mg = 1 ampola de 1 mL (5 mg/mL); 20 mg/dia = 4 ampolas. VO, 5 mg = 1 comprimido de 5 mg ou 50 gotas (conta).
 - Intervalo: 30 min na ABP, que admite até 30 mg/dia; 1 h na ficha espanhola (CIMA).
 
 - **IM, EUA:** 2–5 mg para controle rápido da agitação; repetir até de hora em hora, embora intervalos de 4–8 h possam bastar; máximo de 20 mg/dia (bula EUA, injetável).
@@ -46,6 +48,7 @@ atualizado: 2027-01-01
 
 > [!dose] 1–10 mg/dia VO ou IM; IM máx. 10 mg/dia (CIMA)
 
+- Na mão: VO, 1 mg = 1 comprimido de 1 mg ou 10 gotas; IM, 1 mg = 0,2 mL e 10 mg = 2 ampolas de 5 mg/mL (conta).
 - **IM, Espanha:** começar pela menor dose possível e repetir a intervalos de 2–4 h se a agitação persistir (CIMA).
 - **VO, Espanha:** em 1–3 tomadas, com o mesmo cuidado de começar baixo (CIMA).
 - Indicado apenas quando as medidas não farmacológicas falharam (CIMA).
@@ -56,6 +59,7 @@ atualizado: 2027-01-01
 
 > [!dose] 2–10 mg/dia VO · máx. 15 mg/dia (CIMA)
 
+- Na mão (VO): 2 mg = 20 gotas ou 2 comprimidos de 1 mg; 10 mg = 2 comprimidos de 5 mg; 15 mg = 3 (conta).
 - **Espanha:** em uma ou duas tomadas; ajustar a cada 1–3 dias (CIMA).
 - A bula brasileira cita a mania entre as indicações antiagitação, sem dose própria (bula BR). A bula norte-americana não a indica (bula EUA).
 
@@ -63,6 +67,7 @@ atualizado: 2027-01-01
 
 > [!dose] 0,5–5 mg/dia VO (CIMA)
 
+- Na mão (VO): 0,5 mg = 5 gotas; 5 mg = 1 comprimido de 5 mg ou 50 gotas (conta).
 - **Espanha:** em uma ou duas tomadas, só quando medidas não farmacológicas falharam e há risco de dano; reavaliar a necessidade em até 6 semanas (CIMA).
 - **A bula norte-americana não aprova o uso na psicose relacionada à demência e traz aumento de mortalidade** (bula EUA).
 - Riscos: ver Segurança, Alertas graves.
@@ -71,6 +76,7 @@ atualizado: 2027-01-01
 
 > [!dose] Adulto < 65 anos: 0,5–5 mg/dia VO (CIMA)
 
+- Na mão (VO): 0,5 mg = 5 gotas; 5 mg = 1 comprimido de 5 mg ou 50 gotas (conta).
 - **EUA:** indicado para tiques e vocalizações do Tourette em crianças e adultos (bula EUA, comprimido).
 - **Espanha:** adultos menores de 65 anos gravemente afetados que não responderam a outros tratamentos; ajustar a cada 1–7 dias e reavaliar a necessidade a cada 6–12 meses (CIMA).
 - A bula brasileira indica os tiques e a síndrome de Tourette, sem dose própria (bula BR).
@@ -80,6 +86,7 @@ atualizado: 2027-01-01
 
 > [!dose] 2–10 mg/dia VO (CIMA)
 
+- Na mão: VO, 2 mg = 20 gotas; 10 mg = 2 comprimidos de 5 mg; IM, 2 mg = 0,4 mL e 5 mg = 1 mL (conta).
 - **VO, Espanha:** corea de Huntington leve ou moderada, em uma ou duas tomadas; ajustar a cada 1–3 dias (CIMA).
 - **IM, Espanha:** 2–5 mg, repetidos a cada hora até o controle, no máximo 10 mg/dia, quando a via oral não é adequada (CIMA).
 - A bula brasileira cita os movimentos coreiformes, sem dose própria (bula BR).
@@ -88,6 +95,7 @@ atualizado: 2027-01-01
 
 > [!dose] Pós-operatório: 1–2 mg IM (CIMA)
 
+- Na mão (IM): 1 mg = 0,2 mL; 2 mg = 0,4 mL da ampola de 5 mg/mL (conta).
 - **Espanha, pós-operatório (IM):** na indução ou 30 min antes do fim da anestesia, para profilaxia em risco moderado a alto ou para tratamento, quando outros fármacos falharam (CIMA).
 - A bula brasileira indica o uso antiemético em náuseas e vômitos incoercíveis quando outros tratamentos não bastam, sem dose própria (bula BR). A bula norte-americana não traz essa indicação (bula EUA).
 - Nenhuma das bulas traz dose para náusea por via subcutânea ou EV; a dose de cuidados paliativos vem do manual do MS: [Sintomas paliativos](#tema-sintomas-paliativos) (MS 2023).
@@ -96,6 +104,7 @@ atualizado: 2027-01-01
 
 > [!dose] IM 4/4 semanas: 20× a dose oral diária; EUA 10–15× (bulas)
 
+- Na mão (IM, ampola de 1 mL, 50 mg/mL): 50 mg = 1 ampola; 100 mg = 2; 150 mg = 3 ampolas (conta).
 - **Brasil:** injeção IM profunda no glúteo, **uma vez a cada 4 semanas**, só em adultos já estabilizados com antipsicótico oral; uso intravenoso não é permitido (bula BR, decanoato).
 - **Brasil:** dose a cada 4 semanas de cerca de **20 vezes a dose oral diária** de haloperidol, em mg; na prática, 50–150 mg (1–3 mL) bastam em quadros leves a moderados e os mais graves podem chegar a 300 mg (6 mL) (bula BR, decanoato).
 - **EUA, adulto com menos de 65 anos estabilizado com até 10 mg/dia por VO e função hepática normal:** primeira dose de **10–15 vezes** a dose oral diária; manutenção na mesma razão a cada 4 semanas (bula EUA, decanoato).
@@ -127,6 +136,11 @@ atualizado: 2027-01-01
 - Oral para decanoato e de volta: ver Decanoato e Agitação aguda acima.
 - Equivalência entre antipsicóticos e esquema de troca: ver [antipsicóticos](#tema-antipsicoticos).
 
+### Associações
+
+- Com ISRS: TOC refratário, sobretudo com tiques, 0,5–5 mg/dia (diretriz brasileira).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ### Apresentações
 
 - **Brasil:** Haldol, comprimido de 1 mg e de 5 mg (caixa com 20); solução oral (gotas) de 2 mg/mL, frasco de 30 mL, em que **1 gota = 0,1 mg** e 20 gotas = 2 mg (bula BR).
@@ -139,11 +153,6 @@ atualizado: 2027-01-01
 - Está na RENAME: comprimidos de 1 e 5 mg e soluções oral e injetável (RENAME). A tabela extraída está desalinhada; a concentração de cada forma e o decanoato por nome não foram conferidos.
 - **Brasil, injetável de lactato:** 5 mg/mL, ampola de 1 mL, **só IM** (bula BR, Halo 2025).
 - As bulas dos comprimidos, das gotas e do decanoato foram lidas em cópia de terceiros; a versão vigente no bulário da Anvisa não foi conferida.
-
-### Associações
-
-- Com ISRS: TOC refratário, sobretudo com tiques, 0,5–5 mg/dia (diretriz brasileira).
-- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
 
 ## Ajustes
 
@@ -316,4 +325,4 @@ atualizado: 2027-01-01
 | **Zona de gatilho quimiorreceptora (área postrema)** | Bloqueia a dopamina na zona de gatilho | Efeito antiemético (bula BR) |
 | **Canais cardíacos hERG** | Bloqueia o canal em estudos in vitro; em animais, cerca de 0,3 mg/kg EV prolongou o QTc, com Cmáx 4–8 vezes a máxima terapêutica | Prolongamento de QTc e risco de torsades, maior com dose alta e via EV (bula BR; bula EUA) |
 
-**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023, chembl, abp-agitacao-2019, cristalia-halo, ms-cp-2023
+**Fontes:** pcdt-esquizofrenia-2013, ms-pcdt-esquizoafetivo-2021, fda-haloperidol-comp, fda-haloperidol-inj, fda-haloperidol-decanoato, consultaremedios-haldol, consultaremedios-haldol-decanoato, cima-haloperidol-inj, cima-haloperidol-oral, rename-2024, anvisa-rdc-985-2025, siafis-2023, btocs-toc-2023, chembl, abp-agitacao-2019, cristalia-halo, ms-cp-2023, cmed-pmc-2026

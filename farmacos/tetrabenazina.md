@@ -16,6 +16,7 @@ atualizado: 2027-01-01
 
 > [!dose] 12,5 mg de manhã · +12,5 mg por semana · usual até 50 mg/dia · máx. 100 mg/dia (bula americana)
 
+- Na mão (VO): 12,5 mg = 1 comprimido de 12,5 mg ou ½ de 25 mg; 50 mg = 2 comprimidos de 25 mg (bula americana; conta).
 - 2ª semana: 12,5 mg 2×/dia; de 37,5 a 50 mg/dia, dividir em 3 tomadas, sem passar de 25 mg por tomada (bula americana).
 - Acima de 50 mg/dia: **genotipar o CYP2D6**; metabolizador extensivo ou intermediário, máx. 100 mg/dia (37,5 mg por tomada) (bula americana).
 - Metabolizador lento ou inibidor forte do CYP2D6 (fluoxetina, paroxetina, quinidina): **máx. 50 mg/dia e 25 mg por tomada** (bula americana).
@@ -37,6 +38,7 @@ atualizado: 2027-01-01
 ### Apresentações
 
 - Não aparece na lista de preços da CMED de dezembro de 2026; a dose aqui é da bula americana (CMED).
+- Comprimidos de 12,5 mg e de 25 mg (este sulcado) (bula americana).
 
 ## Ajustes
 

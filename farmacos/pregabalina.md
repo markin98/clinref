@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Transtorno de ansiedade generalizada (indicação no Brasil, não nos EUA), dor neuropática, fibromialgia e epilepsia parcial como terapia adjunta.
 alertas: **Com opioide ou outro depressor do SNC: depressão respiratória grave, às vezes fatal** (bula). **Não suspender de repente: convulsões e outros sintomas de retirada** (bula). **Angioedema: parar na hora** (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -20,6 +20,7 @@ atualizado: 2026-12-30
 - **Indicação da bula brasileira, em adultos**; a bula americana não traz o TAG (bula BR; bula EUA).
 - Reavaliar a necessidade do tratamento com regularidade (bula BR).
 - Início de **75 mg 2 vezes ao dia (150 mg/dia)**, com ou sem alimento; aumentar para 300 mg/dia após 1 semana e para 450 mg/dia após mais uma semana; o máximo de 600 mg/dia pode ser atingido após mais 1 semana, conforme resposta e tolerância (bula BR).
+- 75 mg = 1 cápsula de 75 mg ou 3 mL da solução de 25 mg/mL; 150 mg = 1 cápsula de 150 mg (6 mL); 600 mg/dia = 4 cápsulas de 150 mg (conta).
 
 ### Dor neuropática
 
@@ -30,6 +31,7 @@ atualizado: 2026-12-30
 - **EUA, neuralgia pós-herpética:** 150 a 300 mg/dia (75–150 mg 2 vezes ao dia ou 50–100 mg 3 vezes ao dia), com início de 150 mg/dia e aumento a 300 mg/dia em 1 semana. Se a dor persistir após 2 a 4 semanas de 300 mg/dia e houver boa tolerância, chega-se a 600 mg/dia (bula EUA).
 - **EUA, dor neuropática da lesão medular:** 150 a 600 mg/dia; início de 75 mg 2 vezes ao dia, subindo a 150 mg 2 vezes ao dia em 1 semana e, se não houver alívio após 2 a 3 semanas, até 300 mg 2 vezes ao dia (bula EUA).
 - Todas as faixas valem para ClCr de pelo menos 60 mL/min; abaixo disso, ver a aba Ajustes (bula EUA).
+- 75 mg = 1 cápsula de 75 mg (3 mL de 25 mg/mL); 150 mg = 1 cápsula de 150 mg (6 mL); 300 mg = 2 cápsulas de 150 mg (12 mL) (conta).
 
 ### Fibromialgia
 
@@ -37,6 +39,7 @@ atualizado: 2026-12-30
 
 - **Brasil:** em duas doses; início de 75 mg 2 vezes ao dia, subindo a 150 mg 2 vezes ao dia em 1 semana e, se preciso, a 225 mg 2 vezes ao dia. Alguns pacientes podem ter benefício adicional com 600 mg/dia (bula BR).
 - **EUA:** 300 a 450 mg/dia; **acima de 450 mg/dia não é recomendado**, porque 600 mg não trouxe benefício adicional e foi pior tolerado (bula EUA).
+- 225 mg = 1 cápsula de 150 mg + 1 de 75 mg (9 mL de 25 mg/mL) (conta).
 
 ### Epilepsia parcial (terapia adjunta)
 
@@ -46,6 +49,7 @@ atualizado: 2026-12-30
 - **EUA:** adultos com início de 150 mg/dia e máximo de 600 mg/dia, em 2 ou 3 doses; há dose por peso para crianças a partir de 1 mês de idade (bula EUA).
 - Não é preciso monitorar o nível plasmático (bula BR).
 - A bula brasileira não estabelece segurança e eficácia em adolescentes de 12 a 17 anos nem recomenda o uso em crianças (bula BR).
+- 75 mg = 1 cápsula de 75 mg; 300 mg = 2 cápsulas de 150 mg (conta).
 
 ### Dose esquecida
 
@@ -62,19 +66,20 @@ atualizado: 2026-12-30
 - O Lyrica CR é indicado só para neuropatia diabética e neuralgia pós-herpética (máximos de 330 e 660 mg/dia, respectivamente) (bula EUA, Lyrica CR).
 - A eficácia com gabapentina junto não foi avaliada em estudo controlado; não há recomendação de dose para a combinação (bula EUA).
 
+### Associações
+
+- Com ISRS: ansiedade generalizada sem resposta, 150–600 mg/dia (CANMAT 2ª linha).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ### Apresentações
 
-- **Brasil:** cápsula dura de 25 mg (14 cápsulas), 75 mg (14 ou 28) e 150 mg (28) (bula BR).
+- **Brasil:** cápsulas de 25, 35, 50, 75, 100, 150 e 300 mg; comprimidos de 75 e 150 mg; soluções orais de **20 e de 25 mg/mL** (conferir o frasco) (CMED).
+- Lyrica: cápsula dura de 25 mg (14 cápsulas), 75 mg (14 ou 28) e 150 mg (28) (bula BR).
 - **EUA:** cápsulas de 25, 50, 75, 100, 150, 200, 225 e 300 mg; solução oral de 20 mg/mL; Lyrica CR em comprimidos de 82,5, 165 e 330 mg (bula EUA).
 - Pode ser tomada com ou sem alimento; o alimento reduz a Cmax em cerca de 25–30% sem efeito clínico relevante na absorção total (bula BR; bula EUA).
 - A cápsula brasileira não pode ser partida, aberta ou mastigada, e contém lactose (bula BR).
 - Receituário: **venda sob prescrição médica, com retenção da receita** (bula BR). Na Portaria 344 (RDC 985/2025), a pregabalina está na lista C1 (RDC 985/2025).
 - Não está na RENAME (RENAME).
-
-### Associações
-
-- Com ISRS: ansiedade generalizada sem resposta, 150–600 mg/dia (CANMAT 2ª linha).
-- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
 
 ## Ajustes
 
@@ -214,4 +219,4 @@ atualizado: 2026-12-30
 | **Vias descendentes do tronco encefálico** | Pode atuar sobre vias noradrenérgicas e serotoninérgicas que modulam a dor na medula | Contribuição ao efeito analgésico (bula EUA) |
 | **Sistema mesolímbico, núcleo accumbens** | A revisão argumenta que gabapentinoides não mostraram elicitar dopamina no núcleo accumbens e que podem agir como antagonistas funcionais de NMDA, possivelmente pela trombospondina; é uma hipótese de uma revisão narrativa que defende baixo potencial aditivo | Não demonstra ausência de risco: a bula registra relatos de abuso e euforia (McAnally 2020; bula EUA) |
 
-**Fontes:** fda-lyrica, fda-lyrica-cr, anvisa-lyrica, mcanally-2020, rename-2024, anvisa-rdc-985-2025, canmat-ansiedade-2014
+**Fontes:** fda-lyrica, fda-lyrica-cr, anvisa-lyrica, mcanally-2020, rename-2024, anvisa-rdc-985-2025, canmat-ansiedade-2014, cmed-pmc-2026

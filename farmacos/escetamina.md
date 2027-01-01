@@ -7,7 +7,7 @@ receituario: B1 (azul)
 uso: Depressão resistente em adultos, sozinha ou com antidepressivo oral; sintomas depressivos com ideação ou comportamento suicida agudo, com antidepressivo oral.
 alertas: **Só sob supervisão, com observação de pelo menos 2 h e oximetria** a cada sessão: sedação, dissociação e depressão respiratória (bula). **Contraindicada em aneurisma, malformação arteriovenosa e hemorragia intracerebral prévia:** a PA sobe em toda dose, com pico em cerca de 40 min (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Indução: 56 ou 84 mg 2×/semana por 4 semanas (bula)
 
+- 56 mg = 2 dispositivos de 28 mg; 84 mg = 3 dispositivos (conta).
 - Semanas 5–8: 56 ou 84 mg 1×/semana (bula).
 - Da 9ª semana em diante: 56 ou 84 mg a cada 2 semanas ou 1×/semana, na menor frequência que mantenha a resposta (bula).
 - Ajustar pela eficácia e pela tolerância; avaliar o benefício ao fim da indução (bula).
@@ -25,6 +26,7 @@ atualizado: 2026-12-30
 
 > [!dose] 84 mg 2×/semana por 4 semanas, com antidepressivo oral (bula)
 
+- 84 mg = 3 dispositivos de 28 mg; 56 mg = 2 (conta).
 - Pode cair para 56 mg pela tolerância (bula).
 - Avaliar o benefício com 4 semanas; o uso por mais tempo não foi estudado (bula).
 - Não se demonstrou que previna suicídio nem que reduza a ideação suicida; não dispensa internação (bula).
@@ -34,20 +36,21 @@ atualizado: 2026-12-30
 - Sem piora da depressão: manter o esquema (bula).
 - Com piora durante a manutenção: considerar voltar à frequência anterior, como de semanal para 2×/semana (bula).
 
-### Apresentações
-
-- Spray nasal com 28 mg por dispositivo (bula americana).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
-- Cada dispositivo libera 28 mg em 2 jatos, um em cada narina; 56 mg = 2 dispositivos, 84 mg = 3, com 5 min de pausa entre eles (bula).
-- Não fazer o teste de jato antes do uso, para não perder dose (bula).
-- Sem comer nas 2 h antes e sem beber nos 30 min antes, por causa da náusea e do vômito (bula).
-- Corticoide ou descongestionante nasal: pelo menos 1 h antes (bula).
-- Não dirigir nem operar máquinas até o dia seguinte, depois de uma noite de sono; precisa de alguém para levar para casa (bula).
-
 ### Associações
 
 - Com antidepressivo oral: depressão resistente, 56 ou 84 mg 2×/semana na indução (CANMAT 2ª linha).
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- Spray nasal 140 mg/mL, dispositivo com 0,2 mL = 28 mg (CMED, bula).
+- Há escetamina injetável 50 mg/mL (IM/EV), outro produto: não é o desta ficha (CMED).
+- Não está na RENAME (RENAME).
+- Cada dispositivo libera 28 mg em 2 jatos, um em cada narina; com mais de um dispositivo, 5 min de pausa entre eles (bula).
+- Não fazer o teste de jato antes do uso, para não perder dose (bula).
+- Sem comer nas 2 h antes e sem beber nos 30 min antes, por causa da náusea e do vômito (bula).
+- Corticoide ou descongestionante nasal: pelo menos 1 h antes (bula).
+- Não dirigir nem operar máquinas até o dia seguinte, depois de uma noite de sono; precisa de alguém para levar para casa (bula).
 
 ## Ajustes
 
@@ -160,4 +163,4 @@ atualizado: 2026-12-30
 | **Pré-frontal medial e hipocampo** | BDNF, mTORC1 e formação de sinapses (van Hoogdalem 2026) | Efeito mantido no longo prazo, sem sinal de tolerância nos esquemas aprovados (van Hoogdalem 2026) |
 | **Córtex** | Antagonismo NMDA cortical (van Hoogdalem 2026) | Dissociação com pico em 40 min e fim em 1,5–2 h (van Hoogdalem 2026) |
 
-**Fontes:** fda-escetamina, rename-2024, anvisa-rdc-985-2025, van-hoogdalem-2026, canmat-depressao-2023
+**Fontes:** fda-escetamina, rename-2024, anvisa-rdc-985-2025, van-hoogdalem-2026, canmat-depressao-2023, cmed-pmc-2026

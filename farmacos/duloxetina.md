@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão, TAG (a partir dos 7 anos), dor da neuropatia diabética, fibromialgia (a partir dos 13) e dor musculoesquelética crônica.
 alertas: **Hepatotoxicidade:** evitar em hepatopatia crônica, cirrose e uso pesado de álcool (bula). **Fluvoxamina e ciprofloxacino** (inibidores do CYP1A2) sobem muito a duloxetina: evitar (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,8 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 40–60 mg/dia (bula)
 
+- 60 mg = 1 cápsula de 60 mg ou 2 de 30 mg; 120 mg = 2 cápsulas de 60 mg (conta).
+- **Não há cápsula de 20 mg à venda** (CMED): o esquema de 20 mg 2×/dia (40 mg/dia) não se faz; usar 30 mg 2×/dia ou 60 mg 1×/dia.
 - Adulto: 20 mg 2×/dia, 60 mg 1×/dia ou 30 mg 2×/dia (bula).
 - Para adaptar, pode começar com 30 mg 1×/dia por 1 semana (bula).
 - 120 mg/dia foi eficaz, mas **acima de 60 mg não houve benefício a mais** (bula).
@@ -25,6 +27,7 @@ atualizado: 2026-12-30
 
 > [!dose] Abaixo de 65 anos: 60 mg 1×/dia (bula)
 
+- 30 mg = 1 cápsula de 30 mg; 60 mg = 1 de 60 mg (conta).
 - Adulto: pode começar com 30 mg por 1 semana (bula).
 - Se subir além de 60 mg, de 30 em 30 mg; acima de 60 mg não houve benefício a mais (bula).
 - 7–17 anos: 30 mg 1×/dia por 2 semanas, depois 60 mg; faixa de 30–60 mg; estudado até 120 mg/dia (bula).
@@ -33,6 +36,7 @@ atualizado: 2026-12-30
 
 > [!dose] 60 mg 1×/dia (bula)
 
+- 60 mg = 1 cápsula de 60 mg (conta).
 - Doses maiores não trouxeram benefício e foram pior toleradas (bula).
 - Com doença renal, considerar começar mais baixo e subir devagar (bula).
 
@@ -40,6 +44,7 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 30 mg/dia por 1 semana, depois 60 mg (bula)
 
+- 30 mg = 1 cápsula de 30 mg; 60 mg = 1 de 60 mg (conta).
 - Adulto: acima de 60 mg não houve benefício, nem em quem não respondeu (bula).
 - 13–17 anos: 30 mg 1×/dia; até 60 mg conforme a resposta (bula).
 
@@ -47,6 +52,7 @@ atualizado: 2026-12-30
 
 > [!dose] 30 mg 1×/dia por 1 semana, depois 60 mg 1×/dia (bula)
 
+- 30 mg = 1 cápsula de 30 mg; 60 mg = 1 de 60 mg (conta).
 - Doses maiores não trouxeram benefício (bula).
 
 ### Dose esquecida
@@ -65,8 +71,8 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Cápsulas de liberação retardada de 20, 30 e 60 mg (bula americana).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Cápsulas de liberação retardada de 30 e 60 mg (CMED).
+- Não está na RENAME (RENAME).
 - Engolir a cápsula inteira, com ou sem comida (bula).
 - **Não abrir a cápsula** nem misturar o conteúdo com comida ou líquido: estraga o revestimento entérico (bula).
 
@@ -186,4 +192,4 @@ atualizado: 2026-12-30
 | **Intestino → vago** | A serotonina das células enterocromafins ativa receptores 5-HT3 nos aferentes vagais, via ligada a náusea e vômito (Browning 2015) | Náusea é o efeito mais comum (bula) |
 | **Vias da função sexual** | Antidepressivos inibem a dopamina pela rafe, sobem a prolactina e reduzem o óxido nítrico (Atmaca 2020) | Disfunção sexual (bula) |
 
-**Fontes:** fda-duloxetina, rename-2024, anvisa-rdc-985-2025, chembl, sansone-2014, yohn-2017, liu-2017, obata-2017, carhart-harris-2017, moron-2002, browning-2015, atmaca-2020
+**Fontes:** fda-duloxetina, rename-2024, anvisa-rdc-985-2025, chembl, sansone-2014, yohn-2017, liu-2017, obata-2017, carhart-harris-2017, moron-2002, browning-2015, atmaca-2020, cmed-pmc-2026

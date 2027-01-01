@@ -7,7 +7,7 @@ guias_relacionados: [psiquiatria]
 uso: Insônia primária de curto prazo em maiores de 55 anos (indicação da liberação prolongada de 2 mg na Espanha).
 alertas: **Evitar a associação com fluvoxamina: a AUC da melatonina sobe 17 vezes** (CIMA). Pode causar sonolência: cautela ao dirigir (CIMA).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -21,6 +21,7 @@ atualizado: 2026-12-31
 - Não há dose nem indicação para uso em crianças: segurança e eficácia não foram estabelecidas de 0 a 18 anos (CIMA).
 - Via oral, comprimido engolido inteiro para manter a liberação prolongada; não triturar nem mastigar (CIMA).
 - Tomar depois de comer: com alimento, o Tmax foi de 3,0 h contra 0,75 h em jejum (CIMA).
+- 2 mg = 1 comprimido de liberação prolongada de 2 mg (Circadin, Espanha); os suplementos brasileiros não chegam a essa dose (ver Apresentações).
 
 ### Apresentações
 

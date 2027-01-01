@@ -17,6 +17,7 @@ atualizado: 2027-01-01
 
 > [!dose] 50/20 mg 12/12 h por 2 dias ou mais → 100/20 mg por 5 dias ou mais → máx. 125/30 mg 12/12 h (bula)
 
+- Na mão (VO): cada dose é 1 cápsula da mesma concentração (bula).
 - Subir para 125/30 mg conforme tolerância e resposta (bula).
 - **Tomar em jejum:** 1 h antes ou 2 h depois da refeição; não abrir a cápsula (bula).
 - Antes de começar: TGO/TGP, bilirrubinas e frequência cardíaca (bula).

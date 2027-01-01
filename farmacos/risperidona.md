@@ -18,6 +18,7 @@ atualizado: 2027-01-01
 
 > [!dose] Início 2 mg/dia · usual 4–6 mg/dia (bula)
 
+- Na mão (VO): 2 mg = 1 comprimido de 2 mg ou 2 mL da solução de 1 mg/mL; 4 mg = 2 comprimidos de 2 mg; 6 mg = 2 de 3 mg (conta).
 - **EUA:** começar com **2 mg por dia**, em 1 ou 2 tomadas; subir 1 a 2 mg por dia a cada 24 h ou mais, até **4 a 8 mg por dia**. Eficaz de 4 a 16 mg, mas acima de 6 mg por dia (2 tomadas) não houve ganho de eficácia, e houve mais sintomas extrapiramidais (bula EUA).
 - **Brasil:** subir para 4 mg no segundo dia e manter. Acima de 10 mg por dia não foi superior e causa mais sintomas extrapiramidais; mais de 16 mg por dia não foi avaliado e não deve ser usado (bula BR).
 - Titulação mais lenta e dose inicial e de manutenção menores podem servir a alguns pacientes (bula EUA; bula BR).
@@ -30,6 +31,7 @@ atualizado: 2027-01-01
 
 > [!dose] Início 0,5 mg/dia · até 3 mg/dia (bula)
 
+- Na mão (VO): 0,5 mg = 1 comprimido de 0,5 mg ou 0,5 mL; 3 mg = 1 de 3 mg ou 3 mL (conta).
 - Dose única de manhã ou à noite; subir 0,5 ou 1 mg por dia a cada 24 h ou mais (bula EUA; bula BR).
 - Eficaz entre 1 e 6 mg por dia, sem ganho acima de 3 mg e com mais efeitos adversos; mais de 6 mg por dia não foi estudado (bula EUA; bula BR).
 - Com sonolência persistente, dividir a dose diária em duas tomadas (bula EUA; bula BR).
@@ -39,6 +41,7 @@ atualizado: 2027-01-01
 
 > [!dose] Início 2–3 mg/dia · faixa 1–6 mg/dia (bula)
 
+- Na mão (VO): 2 mg = 1 comprimido de 2 mg ou 2 mL da solução de 1 mg/mL; 6 mg = 2 de 3 mg (conta).
 - **EUA:** começar com **2 a 3 mg por dia**; subir 1 mg por dia a cada 24 h ou mais; faixa estudada **1 a 6 mg por dia**; doses acima de 6 mg não foram estudadas. Vale como monoterapia ou junto com lítio ou valproato (bula EUA).
 - **Brasil, em monoterapia:** 2 ou 3 mg por dia em dose única, ajuste de 1 mg por dia a cada 24 h ou mais, faixa de **2 a 6 mg por dia** (bula BR).
 - **Brasil, com estabilizador do humor:** começar com 2 mg por dia, subir até 2 mg por dia a cada 2 dias ou mais; a maioria usa 2 a 6 mg por dia (bula BR).
@@ -47,6 +50,7 @@ atualizado: 2027-01-01
 
 ### Irritabilidade no autismo (5 a 17 anos, por peso)
 
+- Na mão (VO, solução de 1 mg/mL): 0,25 mg = 0,25 mL; 0,5 mg = 0,5 mL; 1 mg = 1 mL (conta).
 - Individualizar pela resposta e pela tolerância; dose diária em 1 tomada ou dividida em 2 (bula EUA; bula BR).
 
 | Peso | Dias 1 a 3 | A partir do dia 4 | Aumento, se faltar resposta | Faixa (bula BR) |
@@ -66,6 +70,7 @@ atualizado: 2027-01-01
 
 > [!dose] 0,25 mg 2×/dia; alvo 0,5 mg 2×/dia, até 12 semanas (bula BR)
 
+- Na mão (VO): 0,25 mg = 0,25 mL e 0,5 mg = 0,5 mL da solução de 1 mg/mL (0,5 mg também é 1 comprimido) (conta).
 - **Brasil:** indicado por **até 12 semanas** na demência de Alzheimer moderada a grave; subir 0,25 mg duas vezes ao dia a cada 2 dias ou mais; alguns usam até 1 mg duas vezes ao dia. Atingida a dose ótima, pode-se passar a 1 tomada por dia; reavaliar a necessidade de tempos em tempos (bula BR).
 - **EUA:** **não aprovado** para psicose relacionada à demência, por causa do aumento de mortalidade (bula EUA).
 - Transtorno de conduta e agressividade fora do autismo e da demência: não há indicação nem dose nas bulas lidas (bula EUA; bula BR).
@@ -74,6 +79,7 @@ atualizado: 2027-01-01
 
 > [!dose] 25 mg IM a cada 2 semanas · máx. 50 mg (bula)
 
+- Na mão (IM): 25, 37,5 ou 50 mg = 1 frasco da mesma dose, com o diluente do kit (CMED, bula).
 - **Indicação:** esquizofrenia (EUA e Brasil) e manutenção do bipolar I, em monoterapia ou adjuvante a lítio ou valproato (bula EUA); na bula BR do Consta, adjuvante em quem tem recaídas frequentes, sem citar lítio ou valproato.
 - **Dose:** no glúteo ou no deltoide (as duas vias são bioequivalentes); alguns pacientes se beneficiam de 37,5 ou 50 mg, e acima de 50 mg não houve ganho nem estudo no bipolar (bula EUA; bula BR).
 - **Início:** a liberação principal só começa **3 semanas** depois da primeira injeção, é mantida da 4ª à 6ª semana e some por volta da 7ª (bula EUA; bula BR).
@@ -90,6 +96,13 @@ atualizado: 2027-01-01
 
 - Trocar de antipsicótico: não há dados sistemáticos. A bula brasileira recomenda retirar o anterior aos poucos, e, se for adequado, começar a risperidona no lugar da próxima injeção de depósito; reavaliar o antiparkinsoniano de tempos em tempos (bula EUA; bula BR).
 
+### Associações
+
+- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania, 2 mg/dia e subir (CANMAT 1ª linha).
+- Com ISRS: TOC refratário, até 2 mg/dia (diretriz brasileira).
+- Com antidepressivo: depressão resistente (2ª linha); TEPT (conflitante).
+- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
 ### Apresentações
 
 - **Brasil, oral:** Risperdal, comprimidos revestidos de 0,5 mg (caixa com 10), 1, 2 e 3 mg (caixas com 20) e solução oral de 1 mg/mL em frasco de 30 mL com pipeta de 3 mL; Zargus (Aché, similar), comprimidos revestidos de 1, 2 e 3 mg, caixas com 7 e 30 (bula BR).
@@ -101,13 +114,6 @@ atualizado: 2027-01-01
 - **Receita:** a bula brasileira diz venda com retenção da receita; a risperidona consta da lista C1 da RDC 985/2025 (bula BR; RDC 985/2025).
 - **RENAME 2024:** solução oral de 1 mg/mL e comprimidos de 1, 2 e 3 mg, no Componente Especializado (grupo 1B), com protocolos para esquizofrenia, transtorno afetivo bipolar do tipo I, transtorno esquizoafetivo e comportamento agressivo no autismo (RENAME). O injetável não foi procurado na RENAME.
 - Bula brasileira do Risperdal lida em cópia de terceiros (versão de 22/03/2021, do Consulta Remédios); a de 2025 só foi lida em sua versão do paciente. A do Zargus, sem data legível, e a do Consta (05/06/2020) também são cópias do Consulta Remédios. Não foi conferida a versão vigente no bulário da Anvisa.
-
-### Associações
-
-- Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania, 2 mg/dia e subir (CANMAT 1ª linha).
-- Com ISRS: TOC refratário, até 2 mg/dia (diretriz brasileira).
-- Com antidepressivo: depressão resistente (2ª linha); TEPT (conflitante).
-- Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
 
 ## Ajustes
 
@@ -281,4 +287,4 @@ atualizado: 2027-01-01
 | **Vasos (alfa-1)** | Bloqueio alfa-1 de alta afinidade (ChEMBL) | Hipotensão ortostática, sobretudo no idoso e na titulação (bula) |
 | **Vigília (H1 e alfa-1)** | Ação sedativa (Stojković 2022; ChEMBL) | Sonolência: dar à noite ou dividir (bula) |
 
-**Fontes:** fda-risperdal, fda-risperdal-consta, anvisa-risperdal, anvisa-risperdal-consta, anvisa-zargus, rename-2024, anvisa-rdc-985-2025, stojkovic-2022, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, btocs-toc-2023, chembl
+**Fontes:** fda-risperdal, fda-risperdal-consta, anvisa-risperdal, anvisa-risperdal-consta, anvisa-zargus, rename-2024, anvisa-rdc-985-2025, stojkovic-2022, canmat-depressao-2023, canmat-bipolar-2018, canmat-ansiedade-2014, btocs-toc-2023, chembl, cmed-pmc-2026

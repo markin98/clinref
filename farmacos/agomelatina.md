@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão maior em adultos.
 alertas: **Lesão hepática:** TGO e TGP antes e com 3, 6, 12 e 24 semanas; não começar, ou parar, se passarem de 3× o limite superior; contraindicada na insuficiência hepática (CIMA). **Contraindicada com inibidor forte do CYP1A2** (fluvoxamina, ciprofloxacino): com fluvoxamina, a exposição sobe 60× (CIMA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Adulto: 25 mg 1×/dia ao deitar · máx. 50 mg (CIMA)
 
+- 25 mg = 1 comprimido de 25 mg; 50 mg = 2 comprimidos (conta).
 - Com ou sem comida (CIMA).
 - Sem melhora em 2 semanas: **50 mg ao deitar** (2 comprimidos juntos), pesando o risco hepático, que é maior (CIMA).
 - Ao subir para 50 mg, refazer as provas hepáticas no mesmo calendário do início (CIMA).
@@ -33,8 +34,8 @@ atualizado: 2026-12-30
 
 ### Apresentações
 
-- Comprimido de 25 mg (CIMA).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
+- Comprimido revestido de 25 mg (CMED, CIMA).
+- Não está na RENAME (RENAME).
 
 ## Ajustes
 
@@ -148,4 +149,4 @@ atualizado: 2026-12-30
 | **Amígdala, BNST e hipocampo** | Bloqueia o 5-HT2C; em ratos, reduz a liberação de glutamato provocada pelo estresse (Millan 2022) | Sem piora da ansiedade no início, ao contrário dos ISRS, segundo o autor (Millan 2022) |
 | **Núcleo reticular do tálamo → córtex frontal** | Ativa o MT2, abundante nesse núcleo (Millan 2022) | Via proposta para o efeito no sono e na ansiedade (Millan 2022) |
 
-**Fontes:** cima-agomelatina, rename-2024, anvisa-rdc-985-2025, chembl, millan-2022
+**Fontes:** cima-agomelatina, rename-2024, anvisa-rdc-985-2025, chembl, millan-2022, cmed-pmc-2026

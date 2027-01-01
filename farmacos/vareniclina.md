@@ -6,7 +6,7 @@ marcas: Champix
 uso: Parar de fumar, em adultos, junto com aconselhamento.
 alertas: **Sintomas neuropsiquiátricos graves** (suicídio, psicose, agressividade): orientar e suspender se surgirem (bula). **ClCr < 30: máximo 1 mg/dia** (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 > [!dose] 0,5 mg 1×/dia (D1–3) · 0,5 mg 2×/dia (D4–7) · 1 mg 2×/dia · 12 semanas (bula)
 
 - **Começar 1–2 semanas antes da data de parar** (bula europeia).
+- VO. 0,5 mg = 1 comprimido de 0,5 mg; 1 mg = 1 comprimido de 1 mg; máximo de 2 mg/dia (conta).
 - Parou em 12 semanas: pode somar mais 12 semanas de 1 mg 2×/dia para manter (bula europeia).
 - Não consegue parar de uma vez: reduzir o cigarro nas primeiras 12 semanas, parar ao fim delas e seguir mais 12 (24 no total) (bula europeia).
 - Não tolera: 0,5 mg 2×/dia, temporária ou definitivamente (bula europeia).
@@ -34,7 +35,8 @@ atualizado: 2026-12-31
 
 ### Apresentações
 
-- Comprimidos revestidos de 0,5 mg e 1 mg, e embalagem de início com os dois (CMED).
+- Comprimidos revestidos de 0,5 mg e 1 mg, e embalagem de início com os dois (Champix) (CMED).
+- **Sem venda registrada em 2025** (CMED): conferir se há na farmácia.
 - Engolir inteiro, com ou sem comida (bula europeia).
 
 ## Ajustes

@@ -7,7 +7,7 @@ receituario: controle especial (C1)
 uso: Depressão em adultos; fora da bula, insônia em dose baixa.
 alertas: **Priapismo:** ereção por mais de 4 h é emergência; parar e procurar atendimento (bula). **QT longo e arritmia:** evitar em arritmia prévia, QT longo, bradicardia sintomática, hipocalemia ou hipomagnesemia e com outros fármacos que alongam o QT (bula). **Síndrome serotoninérgica com IMAO**, inclusive linezolida e azul de metileno EV (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-30
 
 > [!dose] Início 150 mg/dia divididos · ambulatório máx. 400 mg/dia (bula)
 
+- 150 mg/dia = 1 comprimido de 50 mg 3×/dia; 400 mg/dia = 4 de 100 mg; 600 mg/dia = 6 de 100 mg, sempre divididos (conta).
 - Adulto: começar baixo e subir aos poucos (bula).
 - Subir 50 mg/dia a cada 3–4 dias (bula).
 - No paciente internado, máximo de 600 mg/dia, sempre dividido (bula).
@@ -28,6 +29,7 @@ atualizado: 2026-12-30
 
 > [!dose] 25–150 mg para efeito hipnótico (Cuomo 2026)
 
+- 25 mg = meio comprimido de 50 mg, que tem vinco (br-donaren); 50 mg = 1; 150 mg = 3 de 50 mg (conta).
 - A evidência é modesta (Cuomo 2026).
 - Usada sobretudo quando a insônia vem com depressão ou ansiedade (Cuomo 2026).
 - Cuidado com sonolência pela manhã e hipotensão ortostática ao levantar, mais no idoso (Cuomo 2026).
@@ -40,17 +42,18 @@ atualizado: 2026-12-30
 
 - Reduzir aos poucos, sem parar de vez (bula).
 
-### Apresentações
-
-- Comprimidos sulcados de 50, 100, 150 e 300 mg (bula americana).
-- As apresentações brasileiras não foram conferidas; não está na RENAME (RENAME).
-- **Logo depois de uma refeição ou lanche** (bula).
-- O comprimido sulcado pode ser partido ao meio (bula).
-
 ### Associações
 
 - Somada ao antidepressivo: insônia com depressão, 25–150 mg ao deitar; vigiar síndrome serotoninérgica (diretriz brasileira).
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- Comprimidos de 50 e 100 mg (CMED, br-donaren).
+- Liberação prolongada de 150 e 300 mg (CMED).
+- Não está na RENAME (RENAME).
+- **Logo depois de uma refeição ou lanche** (bula).
+- O comprimido sulcado pode ser partido ao meio (bula).
 
 ## Ajustes
 
@@ -154,4 +157,4 @@ atualizado: 2026-12-30
 | **Corpos cavernosos** (α1) | Bloqueio α1: vasodilatação e retenção de sangue no pênis (Cuomo 2026) | Priapismo (bula) |
 | **Rafe e sinapses serotoninérgicas** (SERT) | Inibição só em dose maior (Cuomo 2026) | Efeito antidepressivo com 150–300 mg (Cuomo 2026) |
 
-**Fontes:** fda-trazodona, rename-2024, anvisa-rdc-985-2025, cuomo-2026, abs-insonia-2023
+**Fontes:** fda-trazodona, rename-2024, anvisa-rdc-985-2025, cuomo-2026, abs-insonia-2023, br-donaren, cmed-pmc-2026

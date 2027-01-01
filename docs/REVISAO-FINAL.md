@@ -234,3 +234,47 @@ Já resolvidos antes deste levantamento (não voltar à lista): succinilcolina 1
 peso no TEV (CHEST 2012), adrenalina na PCR (AHA 2025), emulsão lipídica (`cmaj-last`), diluente da noradrenalina
 (`walker-norepinefrina`), ampola brasileira do ácido tranexâmico (`fresenius-acido-tranexamico`). Não estão mais
 no texto: lidocaína "máx. 3 mg/kg" na PCR, furosemida na hipercalemia, prednisona na pericardite e na farmacodermia.
+
+## 7. Padronização das fichas — o que ficou pendente (2027-01-01)
+
+### Onde parou
+- Completas no padrão novo (uma seção por indicação, dose na apresentação, apresentações do Brasil): 18 de
+  sintomáticos e 80 de psiquiatria.
+- Só preparo de EV e nebulização: as da rodada dos injetáveis. Só a seção de apresentações: 48.
+- **Faltam cerca de 530 fichas** no padrão completo. Custo medido: 7 a 14 mil tokens por ficha (agentes).
+- Em todas, **as doses que já estavam escritas não foram reconferidas** contra diretriz ou bula.
+
+### Resolver pela regra (diretriz mais atual + bula)
+- Ibuprofeno: idade mínima (`febre-crianca` 3 meses × bula BR 6); teto (`arboviroses`, `faringoamigdalite`,
+  `artrite-reumatoide`, `espondiloartrites` passam de 2,4 g).
+- Naproxeno 1.500 mg/dia (`espondiloartrites`) × 1.375 da ficha. Celecoxibe, dose do 1º dia (`analgesicos-aine`).
+- Sedilax em adolescente (`lombalgia`). Codeína na tosse (`sintomas-paliativos`). Ciclobenzaprina na fibromialgia,
+  indicação que a ficha não tem.
+- Intervalo para IMAO: `antidepressivos` 21 dias (clomipramina, imipramina) × 14 nas fichas; fluoxetina → tricíclico
+  14 dias × "pelo menos 5 semanas" nas fichas.
+- Haloperidol na agitação: 15 mg/dia (`agitacao`) × 20–30 na ficha.
+- Lorazepam parenteral citado em `emergencias-neuropsiquiatricas` e `abstinencia-alcool`: não há injetável na CMED.
+
+### Corrigir (afirmação desatualizada em conduta)
+- `alcool-recaida`: acamprosato (Campral) não está na CMED e o registro está inativo; dissulfiram com registro inativo.
+- `tabaco`: Champix sem venda registrada em 2025.
+
+### Doses que não casam com o que se vende
+Atenolol-clortalidona 50/25, trimebutina 100, dulaglutida 3 e 4,5 mg, duloxetina 20, imipramina 10 (a pílula ainda
+manda começar com 10), ziprasidona 20 e 60, aripiprazol 2 e 5 (só gotas), flunitrazepam 0,5, clonazepam 0,125.
+
+### Conferir
+- Muitas "bulas brasileiras" são cópias de sites de terceiros: conferir no bulário da Anvisa.
+- Preparo sem volume ou tempo na fonte (está dito em cada ficha).
+- Decisões clínicas: nimesulida 100 ou 200 mg 12/12 h; ciclobenzaprina pela bula BR (20–40 mg/dia) ou dose baixa.
+
+### Outras padronizações a fazer junto (propostas, a decidir)
+1. **Teste que trava o molde** (títulos e ordem das seções) no CI, para não voltar a divergir.
+2. **Disponibilidade no Brasil** com frase e lugar fixos: "não vendido", "sem venda em 2025", "só no SUS".
+3. **Pediatria**: dose por kg com `{peso:}`, máximo e volume da suspensão em toda ficha de uso pediátrico.
+4. **Tabelas das condutas** com as mesmas colunas, dose na apresentação e preparo só por link para a ficha.
+5. **Divergências**: um formato só e prazo para sumir; hoje ficam espalhadas pelas fichas.
+6. **Siglas e unidades**: 12/12 h × 2×/dia, mcg, ABD, bula BR/EUA.
+7. **Ajuste renal** sempre por faixa de ClCr; gestação e lactação com a mesma estrutura de frase.
+8. **Marcas do cabeçalho** conferidas com a CMED (há marca fora de linha, ex.: Tofranil, Manerix).
+9. **Qualidade da fonte** marcada no registro: Anvisa ou fabricante × cópia de terceiro.

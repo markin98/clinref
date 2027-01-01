@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Esquizofrenia e transtorno esquizoafetivo; comprimido diário, ou injetável de depósito mensal, trimestral ou semestral quando a adesão é o problema.
 alertas: **Idoso com psicose da demência: mortalidade maior; não é indicado** (bula EUA). **Síndrome neuroléptica maligna: suspender na hora** (bula EUA).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,7 @@ atualizado: 2026-12-30
 
 > [!dose] 6 mg 1×/dia · faixa 3–12 mg/dia (bula)
 
+- Na mão (VO): 3, 6 e 9 mg = 1 comprimido da mesma dose; 12 mg = 2 comprimidos de 6 mg (conta).
 - Sem titulação inicial (bula EUA; bula BR).
 - Aumentar só após reavaliação clínica, em passos de 3 mg/dia e em intervalos de mais de 5 dias (bula EUA; bula BR).
 - Doses acima de 6 mg não têm benefício adicional comprovado, mas há tendência a mais efeito, com aumento de reações adversas dose-dependentes; usar a menor dose eficaz na manutenção (bula EUA).
@@ -29,6 +30,7 @@ atualizado: 2026-12-30
 
 > [!dose] 6 mg 1×/dia · faixa 3–12 mg/dia (bula)
 
+- Na mão (VO): 6 mg = 1 comprimido de 6 mg; 12 mg = 2 de 6 mg (conta).
 - Sem titulação (bula EUA; bula BR).
 - Aumentos em passos de 3 mg/dia, em geral com intervalo de mais de 4 dias (bula EUA; bula BR).
 - Pode ser usado em monoterapia ou junto de estabilizador de humor e/ou antidepressivo (bula EUA).
@@ -37,6 +39,7 @@ atualizado: 2026-12-30
 
 > [!dose] Início 3 mg 1×/dia; subir 3 mg a cada mais de 5 dias (bula)
 
+- Na mão (VO): 3 mg = 1 comprimido de 3 mg (conta).
 - Sem titulação inicial; aumentar só após reavaliação (bula EUA; bula BR).
 - No ensaio em adolescentes, não houve ganho claro de eficácia com 6 mg (abaixo de 51 kg) ou 12 mg (51 kg ou mais), e as reações adversas cresceram com a dose (bula EUA).
 - Abaixo de 12 anos (esquizofrenia) e abaixo de 18 anos (esquizoafetivo): segurança e eficácia não estabelecidas (bula EUA).
@@ -45,6 +48,7 @@ atualizado: 2026-12-30
 
 > [!dose] 150 mg eq no dia 1, 100 no dia 8; depois 75 mg eq/mês (bula BR)
 
+- Na mão (IM, 100 mg eq/mL): 50 mg eq = 0,5 mL; 75 = 0,75 mL; 100 = 1 mL; 150 = 1,5 mL, uma seringa pronta de cada (CMED; conta).
 - **Quem nunca tomou paliperidona oral nem risperidona (oral ou injetável):** estabelecer tolerabilidade com o oral antes da primeira injeção (bula EUA; bula BR).
 - **Dose é expressa de dois jeitos.** A bula EUA conta o palmitato (39, 78, 117, 156 e 234 mg); a bula BR e a CIMA contam mg equivalentes de paliperidona (25, 50, 75, 100 e 150 mg). Equivalência: 39 = 25; 78 = 50; 117 = 75; 156 = 100; 234 = 150 (bula EUA).
 - **Início (deltoide):** 234 mg no dia 1 e 156 mg no dia 8 (bula EUA); em mg eq, **150 mg e 100 mg** (bula BR; CIMA).
@@ -75,6 +79,7 @@ atualizado: 2026-12-30
 
 > [!dose] 3,5× a dose mensal, a cada 3 meses (bula)
 
+- Na mão (IM, 200 mg eq/mL): 175 mg eq = 0,875 mL; 263 = 1,315 mL; 350 = 1,75 mL; 525 = 2,625 mL, uma seringa pronta de cada (CMED).
 - **Pré-requisito:** esquizofrenia em adulto tratado de forma adequada com o mensal por **pelo menos 4 meses**, com as duas últimas doses iguais (bula EUA; bula BR; CIMA).
 - Iniciar no lugar da próxima dose mensal (±7 dias) (bula EUA; bula BR; CIMA).
 - **Conversão:** 78 mg → 273 mg; 117 mg → 410 mg; 156 mg → 546 mg; 234 mg → 819 mg (bula EUA). Em mg eq: 50 → 175; 75 → 263; 100 → 350; 150 → 525 (bula BR; CIMA).
@@ -96,6 +101,7 @@ atualizado: 2026-12-30
 
 > [!dose] 1.092 ou 1.560 mg IM no glúteo a cada 6 meses (bula EUA)
 
+- **A apresentação semestral não aparece na lista da CMED** (CMED).
 - **Pré-requisito:** esquizofrenia em adulto com mensal por pelo menos 4 meses, ou trimestral por pelo menos 1 ciclo de 3 meses (bula EUA; CIMA).
 - **Do mensal:** 156 mg → **1.092 mg**; 234 mg → **1.560 mg**; as duas injeções anteriores devem ter a mesma dose; janela de 1 semana antes ou depois da próxima dose mensal. Não há equivalente para 39, 78 e 117 mg (bula EUA).
 - **Do trimestral:** 546 mg → 1.092 mg; 819 mg → 1.560 mg; janela de 2 semanas antes ou depois. Não há equivalente para 273 e 410 mg (bula EUA).
@@ -303,4 +309,4 @@ atualizado: 2026-12-30
 | **Córtex pré-frontal (rato), sinapse e mitocôndria** | Tratamento longo mudou a expressão de proteínas mitocondriais de modo parecido com o lítio e oposto ao da risperidona em algumas subunidades | Achado experimental; o próprio texto diz que há poucos dados (Corena-McLeod 2015) |
 | **Zona subventricular (rato)** | A paliperidona, e não a risperidona, aumentou o número de células na zona posterior | Achado experimental sobre neurogênese, sem efeito clínico estabelecido (Corena-McLeod 2015) |
 
-**Fontes:** fda-invega, fda-invega-sustenna, fda-invega-trinza, fda-invega-hafyera, consultaremedios-invega, consultaremedios-invega-sustenna, consultaremedios-invega-trinza, cima-xeplion, cima-trevicta, cima-byannli, rename-2024, anvisa-rdc-985-2025, corena-mcleod-2015
+**Fontes:** fda-invega, fda-invega-sustenna, fda-invega-trinza, fda-invega-hafyera, consultaremedios-invega, consultaremedios-invega-sustenna, consultaremedios-invega-trinza, cima-xeplion, cima-trevicta, cima-byannli, rename-2024, anvisa-rdc-985-2025, corena-mcleod-2015, cmed-pmc-2026

@@ -9,7 +9,7 @@ sus: RENAME
 receituario: A1 (amarela)
 alta_vigilancia: sim
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -19,6 +19,7 @@ atualizado: 2026-12-31
 > [!dose] Início 15–30 mg 1×/dia; máx. 40 mg/dia (bula Mytedom)
 
 - Só com abstinência e sem sedação ou intoxicação; reavaliar em 2–4 h, no pico (ASAM).
+- VO. 15–30 mg = 3–6 comprimidos de 5 mg; 40 mg = 4 comprimidos de 10 mg; 2,5 mg = meio comprimido de 5 mg, que é sulcado (bula Mytedom; conta).
 - Persistindo abstinência no 1º dia: mais 5–10 mg, sem passar do máximo (ASAM).
 - A ASAM admite começar com 10 mg; **tolerância baixa ou nula** (pós-internação, prisão, naltrexona, recaída): 2,5–10 mg (ASAM).
 - Subir no máximo 10 mg a cada 5 dias, ou 5 mg a cada 2–3 dias; não aumentar todo dia (ASAM).
@@ -30,6 +31,7 @@ atualizado: 2026-12-31
 > [!dose] Conforme a necessidade, até 120 mg/dia (bula Mytedom)
 
 - Usual de 60–120 mg/dia; abaixo de 30 mg costuma não segurar a fissura (ASAM).
+- VO. 60–120 mg = 6–12 comprimidos de 10 mg (conta).
 - A ASAM admite mais de 120 mg em alguns casos, com ECG (ASAM).
 - Metabolizador rápido pode precisar de dose fracionada (ASAM).
 
@@ -37,6 +39,7 @@ atualizado: 2026-12-31
 
 > [!dose] Adulto: 2,5–10 mg VO a cada 6, 8 ou 12 h (bula Mytedom)
 
+- VO. 2,5 mg = meio comprimido de 5 mg; 10 mg = 1 comprimido de 10 mg (conta).
 - Conversão de outro opioide não é linear: só com quem tem experiência (bula Mytedom). Ver [dor em paliativos](#tema-opioides-dor-paliativa).
 
 ### Suspensão
@@ -51,7 +54,8 @@ atualizado: 2026-12-31
 
 ### Apresentações
 
-- Comprimidos de 5 e 10 mg (bula Mytedom) e solução injetável 10 mg/mL (CMED).
+- Comprimidos de 5 e 10 mg, sulcados (bula Mytedom).
+- Solução injetável 10 mg/mL (CMED): as doses desta ficha são orais.
 
 ## Ajustes
 
@@ -159,4 +163,4 @@ atualizado: 2026-12-31
 | **Serotonina e noradrenalina** | Recaptação inibida pela S-metadona (Sunilkumar 2018) | Síndrome serotoninérgica com outros serotoninérgicos; não usar com IMAO (Sunilkumar 2018) |
 | **Miocárdio ventricular** | Bloqueio do hERG, dependente de dose (Santin 2023) | ECG conforme o risco |
 
-**Fontes:** anvisa-mytedom, asam-oud, fda-metadona, anvisa-cmed, rename-2024, anvisa-rdc-985-2025, ismp-alta-vigilancia, chembl, sunilkumar-2018, doi-2016, santin-2023, kosten-baxter-2019
+**Fontes:** anvisa-mytedom, asam-oud, fda-metadona, anvisa-cmed, rename-2024, anvisa-rdc-985-2025, ismp-alta-vigilancia, chembl, sunilkumar-2018, doi-2016, santin-2023, kosten-baxter-2019, cmed-pmc-2026

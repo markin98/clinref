@@ -31,6 +31,7 @@ atualizado: 2027-01-01
 - Tomar imediatamente antes de deitar ou já na cama; o alimento atrasa o efeito (a refeição reduz a Cmax e prolonga o Tmax) (bula BR; bula EUA).
 - Stilnox CR: engolir inteiro, sem partir, esmagar ou mastigar (bula EUA).
 - Patz SL: colocar sob a língua até dissolver; não engolir nem tomar com água (bula BR; bula EUA, Edluar).
+- 10 mg = 1 comprimido de 10 mg ou 1 mL das gotas de 10 mg/mL; 12,5 mg = 1 comprimido CR de 12,5 mg ou 2 de 6,25 mg; 5 mg = 1 comprimido sublingual ou orodispersível de 5 mg (conta).
 
 ### Troca
 
@@ -38,7 +39,8 @@ atualizado: 2027-01-01
 
 ### Apresentações
 
-- **Brasil:** Stilnox, comprimido revestido de 10 mg, caixa com 28; Stilnox CR, comprimido de liberação prolongada de 6,25 mg (caixa com 28) e de 12,5 mg (caixa com 20); Patz SL, comprimido sublingual de 5 mg, caixas de 10 a 90 unidades (bula BR).
+- **Brasil:** comprimido revestido e efervescente de 10 mg; liberação prolongada de 6,25 e 12,5 mg; sublingual de 5 e 10 mg; orodispersível de 5 mg; gotas de 10 mg/mL; spray oral de 2,5 mg (CMED).
+- Stilnox, comprimido revestido de 10 mg, caixa com 28; Stilnox CR, comprimido de liberação prolongada de 6,25 mg (caixa com 28) e de 12,5 mg (caixa com 20); Patz SL, comprimido sublingual de 5 mg, caixas de 10 a 90 unidades (bula BR).
 - **EUA:** Ambien 5 e 10 mg; Ambien CR 6,25 e 12,5 mg; Edluar, sublingual 5 e 10 mg (bula EUA).
 - Não está na RENAME (RENAME). As bulas brasileiras foram lidas em cópia de terceiros; não foi conferida a versão vigente no bulário da Anvisa.
 
@@ -168,4 +170,4 @@ atualizado: 2027-01-01
 | **Comportamento durante o sono** | Mecanismo não conferido | Sonambulismo e atos complexos desde a primeira dose: suspender (bula EUA) |
 | **Vigília no dia seguinte** | Efeito residual, maior com menos de 7–8 h de sono (bula) | Prejuízo para dirigir; queda no idoso (bula) |
 
-**Fontes:** fda-ambien, fda-ambien-cr, fda-edluar, anvisa-stilnox, anvisa-patz-sl, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, richter-2020
+**Fontes:** fda-ambien, fda-ambien-cr, fda-edluar, anvisa-stilnox, anvisa-patz-sl, rename-2024, anvisa-rdc-985-2025, engin-2022, chembl, richter-2020, cmed-pmc-2026

@@ -6,7 +6,7 @@ marcas: Carbolitium, Literata
 uso: Bipolar (mania e manutenção), potencializar antidepressivo.
 alertas: **Intoxicação com dose próxima da terapêutica:** dosar litemia; diurético, AINE, IECA/BRA, desidratação e pouco sal elevam o nível (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 > [!dose] Até 600 mg 8/8 h → litemia 0,8–1,4 mEq/L (bula)
 
 - Ajustar pela litemia e pela resposta; dose única não no início nem acima de 1.800 mg/dia (bula).
+- VO. 600 mg = 2 comprimidos de 300 mg; 1.800 mg/dia = 6 comprimidos (conta).
 - Começo mais brando: 300 mg 3×/dia, subindo a cada 3 dias (bula EUA).
 - Litemia 2×/semana na fase aguda, até estabilizar (bula).
 - **PCDT (MS):** 300–1.800 mg/dia, máximo de 1.800, com litemia de 0,6–1,2 em qualquer fase.
@@ -24,6 +25,7 @@ atualizado: 2026-12-31
 
 > [!dose] 300 mg 3–4×/dia → litemia 0,6–1,2 mEq/L (bula)
 
+- VO. 300 mg = 1 comprimido de 300 mg, ou seja, 3–4 comprimidos por dia (conta).
 - Alvo do NICE, mais baixo: **0,6–0,8 mEq/L** na primeira vez; 0,8–1,0 por pelo menos 6 meses se já recaiu no lítio ou tem sintomas (NICE).
 - Papel no bipolar: [estabilizadores do humor](#tema-estabilizadores-humor).
 
@@ -32,6 +34,7 @@ atualizado: 2026-12-31
 > [!dose] 600–900 mg/dia em 2–3 tomadas → litemia 0,5–1,0 mEq/L (bula)
 
 - Depois de 4–6 semanas de antidepressivo em dose eficaz sem resposta completa (bula).
+- VO. 600–900 mg/dia = 2–3 comprimidos de 300 mg (conta).
 - Na depressão, o NICE pede pelo menos 0,4 e não passar de 1,0; 0,4–0,6 a partir de 65 anos (NICE).
 
 ### Litemia
@@ -47,11 +50,6 @@ atualizado: 2026-12-31
 
 - Menores de 12 anos: não recomendado (bula).
 
-### Apresentações
-
-- Comprimido de 300 mg (bula, RENAME). Não partir nem mastigar (bula).
-
-
 ### Associações
 
 - Com antidepressivo: depressão resistente, 600–900 mg/dia, litemia 0,5–1,0 (CANMAT 2ª linha).
@@ -59,6 +57,11 @@ atualizado: 2026-12-31
 - Com [lurasidona](#farmaco-lurasidona) ou [lamotrigina](#farmaco-lamotrigina): depressão bipolar.
 - Com [valproato](#farmaco-valproato-divalproato): mania sem resposta; bipolar com álcool.
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- Comprimido de 300 mg (bula, RENAME). Não partir nem mastigar (bula).
+- Liberação prolongada de 450 mg (Carbolitium, Carlit e genérico) (CMED): os esquemas desta ficha são os do comprimido de 300 mg.
 
 ## Ajustes
 
@@ -168,4 +171,4 @@ atualizado: 2026-12-31
 | **Controle de impulso** | Hipótese: reduz impulsividade e agressividade (Lewitzka 2015) | Reduz o risco de suicídio; o mecanismo não está esclarecido (Lewitzka 2015) |
 | **Relógio circadiano** | Modifica os ritmos e alonga o período em livre curso (Alda 2015) | No bipolar, privação de sono e mudança de fuso desestabilizam (Alda 2015) |
 
-**Fontes:** pcdt-tab1-2016, cristalia-literata, fda-litio, nice-cg185, nice-cg192, nice-ng222-depressao, rename-2024, canmat-depressao-2023, canmat-bipolar-2018, alda-2015, zanetti-2014, ching-2022, lewitzka-2015
+**Fontes:** pcdt-tab1-2016, cristalia-literata, fda-litio, nice-cg185, nice-cg192, nice-ng222-depressao, rename-2024, canmat-depressao-2023, canmat-bipolar-2018, alda-2015, zanetti-2014, ching-2022, lewitzka-2015, cmed-pmc-2026

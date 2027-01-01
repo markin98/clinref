@@ -8,7 +8,7 @@ alertas: **Depressão respiratória** com opioides ou outros depressores e em pn
 sus: RENAME
 receituario: controle especial (C1)
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -19,6 +19,7 @@ atualizado: 2026-12-31
 
 - Fora de bula. Opção isolada na abstinência leve (CIWA-Ar < 10); na moderada, alternativa ao benzodiazepínico, que é a 1ª linha (ASAM 2020).
 - Doses extras se necessário (ASAM 2020).
+- VO. 1.200 mg/dia = 1 cápsula de 400 mg 3×/dia; 300 mg = 1 cápsula de 300 mg; 600 mg = 1 comprimido de 600 mg (conta).
 - Conduta: [abstinência alcoólica](#tema-abstinencia-alcool).
 
 ### Manutenção no uso de álcool
@@ -26,6 +27,7 @@ atualizado: 2026-12-31
 > [!dose] 900–1.800 mg/dia, em 3 tomadas (ensaio de 12 semanas)
 
 - Fora de bula. Melhorou abstinência, beber pesado, sono e fissura; 1.800 mg teve mais efeito (Mason 2014).
+- VO. 900 mg/dia = 1 cápsula de 300 mg 3×/dia; 1.800 mg/dia = 1 comprimido de 600 mg 3×/dia (conta).
 - Conduta: [prevenção de recaída](#tema-alcool-recaida).
 
 ### Dor neuropática (adulto)
@@ -33,12 +35,14 @@ atualizado: 2026-12-31
 > [!dose] 900 mg/dia em 3 tomadas; máx. 3.600 mg/dia (bula Neurontin)
 
 - Titulação: 300 mg no D1, 2×/dia no D2, 3×/dia no D3; subir conforme a resposta (bula Neurontin).
+- VO. 300 mg = 1 cápsula de 300 mg; máximo de 3.600 mg/dia = 2 comprimidos de 600 mg 3×/dia (conta).
 
 ### Epilepsia focal (≥ 12 anos)
 
 > [!dose] 900–3.600 mg/dia em 3 tomadas (bula Neurontin)
 
 - Intervalo máximo de 12 h entre doses (bula Neurontin).
+- VO. 900 mg/dia = 1 cápsula de 300 mg 3×/dia; 3.600 mg/dia = 2 comprimidos de 600 mg 3×/dia (conta).
 
 ### Dose esquecida
 

@@ -8,7 +8,7 @@ receituario: controle especial (C1)
 uso: Depressão e prevenção da depressão sazonal (XL); cessação do tabagismo (comprimido de 150 mg de liberação prolongada).
 alertas: **Convulsão, conforme a dose:** contraindicada com epilepsia, bulimia ou anorexia e na retirada brusca de álcool, benzodiazepínico, barbitúrico ou anticonvulsivante (bula). **IMAO:** crise hipertensiva; 14 dias de intervalo nos dois sentidos (bula).
 status: revisado
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,7 @@ atualizado: 2026-12-30
 
 > [!dose] XL 150 mg de manhã; após 4 dias, até 300 mg/dia (bula)
 
+- 150 mg = 1 comprimido XL de 150 mg; 300 mg = 1 comprimido XL de 300 mg (conta).
 - Adulto: 300 mg 1×/dia é a dose-alvo (bula).
 - Subir aos poucos, pelo risco de convulsão (bula).
 - Antes de começar, rastrear bipolaridade (bula).
@@ -26,12 +27,14 @@ atualizado: 2026-12-30
 
 > [!dose] 150 mg 1×/dia; após 7 dias, 300 mg 1×/dia de manhã (bula)
 
+- 150 mg = 1 comprimido XL de 150 mg; 300 mg = 1 comprimido XL de 300 mg (conta).
 - Começar no outono, antes dos sintomas, e manter pelo inverno; no começo da primavera, baixar para 150 mg e parar (bula).
 
 ### Tabagismo
 
 > [!dose] 150 mg de manhã nos dias 1–3; do 4º ao 84º dia, 150 mg 2×/dia (PCDT)
 
+- 150 mg = 1 comprimido de 150 mg de liberação prolongada por tomada (conta). **Conferir na caixa se é o de 12 h ou o XL (24 h):** a lista CMED não distingue (CMED).
 - A ficha europeia usa 150 mg/dia por 6 dias e trata por 7–9 semanas (CIMA).
 - Evitar a 2ª dose depois das 16 h (PCDT).
 - Começar ainda fumando e marcar o dia de parar dentro das 2 primeiras semanas, de preferência na 2ª (CIMA).
@@ -48,22 +51,22 @@ atualizado: 2026-12-30
 
 - De 300 mg: baixar para 150 mg/dia antes de parar (bula).
 
-### Apresentações
-
-- Comprimidos XL de 150 e 300 mg (bula americana); comprimido de 150 mg de liberação prolongada para o tabagismo (CIMA).
-- SUS: comprimido de 150 mg de liberação prolongada, no componente estratégico (RENAME).
-- As outras apresentações brasileiras não foram conferidas.
-- Engolir o comprimido inteiro; não partir, mastigar nem triturar (bula).
-- O XL vai de manhã, com ou sem comida (bula).
-- Do comprimido comum ou SR para o XL: mesma dose diária, quando possível (bula).
-- Não associar com outros produtos de bupropiona (bula).
-
 ### Associações
 
 - Com ISRS ou IRSN: depressão resistente, XL 150 até 300 mg/dia (CANMAT 2ª linha).
 - Com estabilizador: depressão bipolar (2ª linha).
 - Com reposição de nicotina: tabagismo; medir a PA.
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- Comprimidos revestidos de liberação prolongada de 150 e 300 mg (CMED).
+- Associação com naltrexona (90 mg + 8 mg), outro produto (CMED).
+- SUS: comprimido de 150 mg de liberação prolongada, no componente estratégico (RENAME).
+- Engolir o comprimido inteiro; não partir, mastigar nem triturar (bula).
+- O XL vai de manhã, com ou sem comida (bula).
+- Do comprimido comum ou SR para o XL: mesma dose diária, quando possível (bula).
+- Não associar com outros produtos de bupropiona (bula).
 
 ## Ajustes
 
@@ -176,4 +179,4 @@ atualizado: 2026-12-30
 | **Vias serotoninérgicas** | Não mexe na serotonina, nem antes nem depois da sinapse (Stahl 2004) | Sem disfunção sexual, ganho de peso e sedação acima do placebo (Stahl 2004) |
 | **Simpático** | Ação noradrenérgica central na dose terapêutica (Stahl 2004) | A PA pode subir, mais com IMAO ou adesivo de nicotina (bula) |
 
-**Fontes:** pcdt-tabagismo-2020, fda-bupropiona, cima-bupropiona, rename-2024, anvisa-rdc-985-2025, chembl, stahl-2004, moron-2002, canmat-depressao-2023, canmat-bipolar-2018
+**Fontes:** pcdt-tabagismo-2020, fda-bupropiona, cima-bupropiona, rename-2024, anvisa-rdc-985-2025, chembl, stahl-2004, moron-2002, canmat-depressao-2023, canmat-bipolar-2018, cmed-pmc-2026

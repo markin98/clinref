@@ -8,7 +8,7 @@ guias_relacionados: [psiquiatria, plantao]
 uso: Psicose aguda e esquizofrenia (comprimido); fase aguda com agitação, efeito de 2–3 dias (Acuphase); manutenção quando a adesão ao oral é difícil (Depot).
 alertas: **Contraindicado com nível de consciência reduzido por qualquer causa (álcool, barbitúrico, opioide) ou coma** (bula). **Síndrome neuroléptica maligna** e, em idosos com demência, pequeno aumento do risco de morte (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,7 @@ atualizado: 2026-12-31
 
 > [!dose] 10–50 mg/dia VO · máx. 150 mg/dia (bula)
 
+- Na mão (VO): 10 mg = 1 comprimido de 10 mg; 20 mg = 2 de 10 mg; 150 mg = 6 comprimidos de 25 mg (conta).
 - **Brasil:** em geral uma vez ao dia, a qualquer hora, com ou sem alimento; engolir sem mastigar (bula BR).
 - Casos moderados a graves: começar com **20 mg/dia** e subir, se preciso, **10–20 mg a cada 2–3 dias**, até 75 mg/dia ou mais; máximo de **40 mg por tomada** (bula BR).
 - Usar doses pequenas no início e subir o mais rápido possível pela resposta, até a dose eficaz (bula BR; CIMA).
@@ -27,6 +28,7 @@ atualizado: 2026-12-31
 
 > [!dose] Manutenção 20–40 mg/dia VO (bula BR)
 
+- Na mão (VO): 20 mg = 2 comprimidos de 10 mg; 40 mg = 4 de 10 mg (conta).
 - **Brasil:** a dose de manutenção pode ser dada de uma vez ao deitar (bula BR).
 - **Espanha:** manutenção de **20–50 mg/dia**; também pode ser dada de uma vez ao deitar (CIMA).
 - Para quem usa há muito tempo, sobretudo em dose alta, reavaliar de tempos em tempos se a dose de manutenção pode baixar (bula BR; CIMA).
@@ -37,6 +39,7 @@ atualizado: 2026-12-31
 
 > [!dose] 50–150 mg IM; repetir a cada 2–3 dias se preciso (bula)
 
+- Na mão (IM, Acuphase 50 mg/mL, ampola de 1 mL): 50 mg = 1 ampola; 100 mg = 2; 150 mg = 3 ampolas (conta).
 - Volume de 1–3 mL; em poucos pacientes, uma injeção adicional 24–48 h após a primeira (bula BR; CIMA).
 - **Duração do efeito:** o início é geralmente em 2 a 4 h após a injeção IM e o efeito permanece por **2 a 3 dias** (bula BR).
 - **Não é para uso prolongado:** o tratamento não passa de **2 semanas**; a dose acumulada numa fase aguda não passa de **400 mg**, e o número de injeções não passa de **4** (bula BR; CIMA).
@@ -48,6 +51,7 @@ atualizado: 2026-12-31
 
 > [!dose] 200–400 mg IM a cada 2–4 semanas (bula)
 
+- Na mão (IM, Depot 200 mg/mL, ampola de 1 mL): 200 mg = 1 ampola; 400 mg = 2 ampolas (conta).
 - Volume de 1–2 mL; alguns pacientes precisam de dose maior ou intervalo menor (bula BR; CIMA).
 - Ajustar a dose e o intervalo ao paciente, buscando o máximo de controle dos sintomas com o mínimo de efeito adverso (bula BR).
 - **Indicação (bula BR):** manutenção da esquizofrenia e de outras psicoses, sobretudo com alucinações, delírios e distúrbio do pensamento associados a agitação, hostilidade e agressividade. **Indicação (CIMA):** esquizofrenia crônica e subcrônica, sobretudo quando é difícil obter a adesão por via oral.
@@ -233,4 +237,4 @@ atualizado: 2026-12-31
 | **Coração** | QT longo, torsades e morte súbita raros, relatados (bula BR) | Evitar outros fármacos que alongam o QT |
 | **Fígado** (CYP2D6) | Parte do metabolismo é por CYP2D6, com polimorfismo (bula BR) | Inibidores do CYP2D6 podem reduzir a depuração (bula BR) |
 
-**Fontes:** anvisa-clopixol-cp, anvisa-clopixol-inj, aemps-clopixol-cp, aemps-clopixol-acuphase, aemps-clopixol-depot, dailymed-zuclopentixol, rename-2024, anvisa-rdc-985-2025, nyberg-1995, kapur-2000, siafis-2023, gjerden-2009, oneill-2024, oneill-2025, chembl
+**Fontes:** anvisa-clopixol-cp, anvisa-clopixol-inj, aemps-clopixol-cp, aemps-clopixol-acuphase, aemps-clopixol-depot, dailymed-zuclopentixol, rename-2024, anvisa-rdc-985-2025, nyberg-1995, kapur-2000, siafis-2023, gjerden-2009, oneill-2024, oneill-2025, chembl, cmed-pmc-2026

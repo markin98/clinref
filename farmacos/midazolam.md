@@ -22,6 +22,7 @@ atualizado: 2027-01-01
 - **≥ 60 anos, debilitado ou doente crônico:** reforços de 0,5–1 mg, muito devagar; total acima de 3,5 mg raramente é preciso (bula BR).
 - Com opioide ou outro depressor: ~30% menos no jovem e pelo menos 50% menos no idoso (bula EUA).
 - Criança: 6 meses–5 anos, 0,05–0,1 mg/kg (total até 0,6 mg/kg, máx. 6 mg); 6–12 anos, 0,025–0,05 mg/kg (total até 0,4 mg/kg, máx. 10 mg) (bula BR).
+- 2–2,5 mg = 2–2,5 mL da ampola de 1 mg/mL; 0,5 mg = 0,5 mL (conta). Com a de 5 mg/mL, diluir antes (ver Preparo EV).
 
 ### Sedação contínua na UTI
 
@@ -57,6 +58,7 @@ atualizado: 2027-01-01
 
 - 20–60 min antes; ≥ 60 anos, 0,025–0,05 mg/kg sem opioide junto; acima de 70 anos, observar continuamente (bula BR).
 - Injetar fundo em músculo grande (bula BR).
+- Na ampola de 5 mg/mL: 2–3 mg = 0,4–0,6 mL; 5 mg = 1 mL (conta).
 
 ### Agitação grave
 
@@ -65,10 +67,12 @@ atualizado: 2027-01-01
 - Início em 15–20 min; risco de sedação excessiva e depressão respiratória: oximetria e via aérea à mão (ABP).
 - **A dose é de adulto:** a ABP não dá dose própria para idoso; para pré-medicação, a bula usa 2–3 mg IM a partir dos 60 anos.
 - Escolha por situação e monitorização: [agitação aguda](#tema-agitacao).
+- 7,5–15 mg = 1,5–3 mL da ampola de 5 mg/mL (a de 3 mL tem 15 mg) (conta).
 
 ### Apresentações
 
 - Ampolas de **1 mg/mL (5 mL)** e **5 mg/mL (3 e 10 mL)** (bula BR); conferir o rótulo antes de aspirar. No SUS: solução oral de 2 mg/mL (RENAME).
+- Via oral: comprimidos revestidos de 7,5 e 15 mg e solução oral de 2 mg/mL (CMED).
 - EV, IM ou retal (bula BR); evitar injeção intra-arterial e extravasamento (bula EUA).
 
 ## Ajustes
@@ -150,4 +154,4 @@ atualizado: 2027-01-01
 | **Tronco encefálico** | Deprime o impulso respiratório (bula EUA) | Apneia, maior com opioide, álcool ou antipsicótico e no idoso (bula EUA) |
 | **Medula e cerebelo** | Relaxamento muscular (Engin 2022) | Risco de queda depois da sedação (Engin 2022) |
 
-**Fontes:** cristalia-dormire, fda-midazolam, rename-2024, ismp-alta-vigilancia, sati-sedacao-2021, engin-2022, abp-agitacao-2019
+**Fontes:** cristalia-dormire, fda-midazolam, rename-2024, ismp-alta-vigilancia, sati-sedacao-2021, engin-2022, abp-agitacao-2019, cmed-pmc-2026

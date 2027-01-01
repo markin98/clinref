@@ -2,11 +2,11 @@
 farmaco: Buspirona
 classe_app: AN
 subclasse: Azapirona
-marcas: Buspar, Ansitec
+marcas: Ansitec; genéricos
 uso: Ansiedade generalizada (não serve para crise); potencialização de ISRS na depressão; disfunção sexual por ISRS (evidência conflitante).
 alertas: **Contraindicada com IMAO** (também 14 dias antes e depois), linezolida e azul de metileno EV: síndrome serotoninérgica e hipertensão (bula). **Não evita a abstinência de benzodiazepínico**, que pode incluir convulsão: retirar o BZD aos poucos (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -19,6 +19,7 @@ atualizado: 2026-12-31
 - O efeito ansiolítico demora 1–2 semanas (Goa 1986).
 - Tomar sempre do mesmo jeito, com ou sempre sem comida: o alimento aumenta a biodisponibilidade (bula).
 - Eficácia além de 3–4 semanas não foi demonstrada em estudo controlado; no uso longo, reavaliar periodicamente (bula).
+- 7,5 mg = 1 comprimido e meio de 5 mg; 20–30 mg/dia = 2–3 comprimidos de 10 mg; 60 mg/dia = 6 comprimidos de 10 mg (conta).
 
 ### Potencialização de ISRS na depressão
 
@@ -27,6 +28,7 @@ atualizado: 2026-12-31
 - Depressão sem remissão com citalopram: remissão de 30% com buspirona, semelhante à da bupropiona (29,7%), sem grupo placebo (STAR*D).
 - A bupropiona reduziu mais os sintomas e teve menos abandono por intolerância (12,5% contra 20,6%) (STAR*D).
 - Escolha entre estratégias: [antidepressivos](#tema-antidepressivos).
+- 60 mg/dia = 6 comprimidos de 10 mg (conta).
 
 ### Disfunção sexual por ISRS
 
@@ -35,6 +37,7 @@ atualizado: 2026-12-31
 - Somada a citalopram ou paroxetina por 4 semanas, houve melhora em 58% contra 30% com placebo, mais nas mulheres (Lipman 2024).
 - Em mulheres em uso de fluoxetina, não foi melhor que placebo (Lipman 2024).
 - Uso fora da bula (Lipman 2024).
+- 20–60 mg/dia = 2–6 comprimidos de 10 mg (conta).
 
 ### Troca com IMAO
 
@@ -52,14 +55,15 @@ atualizado: 2026-12-31
 
 - Dos 6 aos 17 anos, 15–60 mg/dia não foram melhores que placebo na ansiedade generalizada, em dois ensaios de 6 semanas (bula).
 
-### Apresentações
-
-- Comprimidos de 5, 10, 15 e 30 mg, sulcados (bula americana; as apresentações brasileiras não foram conferidas).
-
 ### Associações
 
 - Com ISRS: depressão sem remissão, até 60 mg/dia (fraca, sem placebo).
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- **Brasil:** comprimidos de 5 e 10 mg (CMED).
+- Os de 15 e 30 mg são da bula americana e não constam na CMED (bula; CMED). O sulco do comprimido brasileiro não foi conferido.
 
 ## Ajustes
 
@@ -164,4 +168,4 @@ atualizado: 2026-12-31
 | **Hipotálamo** | Eleva cortisol e hormônio do crescimento em dose única (Smith 2025) | Marcador de atividade pós-sináptica, sem uso clínico |
 | **Vias dopaminérgicas e noradrenérgicas corticais** | Em ratos, sobe a dopamina e a noradrenalina no córtex frontal (Silverstone 2012) | Raciocínio por trás da associação com antipsicóticos; o ensaio em ratos não apoiou a soma com quetiapina (Silverstone 2012) |
 
-**Fontes:** fda-buspirona, goa-1986, trivedi-2006, lipman-2024, chembl, albert-2014, smith-2025-buspirona, smith-2026-buspirona, silverstone-2012
+**Fontes:** fda-buspirona, goa-1986, trivedi-2006, lipman-2024, chembl, albert-2014, smith-2025-buspirona, smith-2026-buspirona, silverstone-2012, cmed-pmc-2026

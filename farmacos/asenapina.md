@@ -8,7 +8,7 @@ marcas: Saphris (EUA); disponibilidade brasileira não conferida
 uso: Esquizofrenia e episódios maníacos ou mistos do transtorno bipolar I.
 alertas: Pode causar hipotensão ortostática, síncope e quedas, sobretudo no início ou após aumento de dose (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,23 +17,27 @@ atualizado: 2026-12-31
 
 > [!dose] 5 mg sublingual 12/12 h; se preciso, até 10 mg 12/12 h (bula)
 
+- Na mão (SL): 5 mg = 1 comprimido sublingual de 5 mg; 10 mg = 1 de 10 mg (conta).
+- **Não aparece na lista da CMED consultada:** conferir se há na farmácia (CMED).
 - Avaliar resposta e tolerância antes de considerar 10 mg 2 vezes ao dia; em estudos a dose maior não acrescentou benefício consistente (bula).
 
 ### Mania bipolar I — adulto
 
 > [!dose] Monoterapia 10 mg SL 12/12 h; adjuvante 5 mg 12/12 h (bula)
 
+- Na mão (SL): 5 mg = 1 comprimido sublingual de 5 mg; 10 mg = 1 de 10 mg (conta).
 - Em monoterapia, se efeitos adversos limitarem o uso, pode reduzir a 5 mg 2 vezes ao dia. (bula).
-
-### Apresentações
-
-- Comprimidos sublinguais de 2,5, 5 e 10 mg. Colocar sob a língua até dissolver; não mastigar, esmagar nem engolir. Não comer nem beber por 10 minutos (bula).
-- A ingestão oral reduz acentuadamente a biodisponibilidade; a via sublingual e o intervalo sem alimento ou bebida são necessários (bula).
 
 ### Associações
 
 - Com [lítio](#farmaco-litio) ou [valproato](#farmaco-valproato-divalproato): mania, 5 mg SL 12/12 h (CANMAT 1ª linha).
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- Comprimidos sublinguais de 2,5, 5 e 10 mg. Colocar sob a língua até dissolver; não mastigar, esmagar nem engolir. Não comer nem beber por 10 minutos (bula).
+- A ingestão oral reduz acentuadamente a biodisponibilidade; a via sublingual e o intervalo sem alimento ou bebida são necessários (bula).
+- Não aparece na lista da CMED consultada (CMED).
 
 ## Ajustes
 
@@ -96,4 +100,4 @@ Ki em receptores humanos clonados, como ordem de grandeza (Shahid 2009, valores 
 | **Histaminérgica (vigília)** | Bloqueia H1 com Ki ~1 nM (Musselman 2021) | Sonolência é dos efeitos mais comuns (Musselman 2021) |
 | **Mucosa oral** | Provável ação anestésica local (Musselman 2021) | Hipoestesia e gosto ruim, em geral passam em até 1 h (Musselman 2021) |
 
-**Fontes:** fda-saphris, musselman-asenapina-2021, canmat-bipolar-2018, shahid-2009, franberg-2009, franberg-2012, jardemark-2010, bjorkholm-2014, siafis-2023
+**Fontes:** fda-saphris, musselman-asenapina-2021, canmat-bipolar-2018, shahid-2009, franberg-2009, franberg-2012, jardemark-2010, bjorkholm-2014, siafis-2023, cmed-pmc-2026
