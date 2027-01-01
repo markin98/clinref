@@ -6,18 +6,22 @@ marcas: Pyridium
 uso: Alívio de disúria, ardor e urgência (não trata a infecção).
 alertas: **Contraindicada** com doença renal ou hepática grave e em crianças (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
 
 ### Disúria
 
-> [!dose] 200 mg a cada 8 h, após as refeições (bula)
+> [!dose] 200 mg (1 comprimido de 200 mg) a cada 8 h, após as refeições (bula)
 
 - Não partir nem mastigar; sintomas além de 2 dias pedem reavaliação (br-pyridium).
 - Urina alaranjada é esperada; pele ou esclera amarelada indica acúmulo: suspender (br-pyridium).
 - Infecção: ver [ITU](#tema-itu).
+
+### Apresentações
+
+- Comprimidos revestidos de 100 e 200 mg (CMED).
 
 ## Ajustes
 
@@ -35,4 +39,4 @@ atualizado: 2026-12-31
 
 - Deficiência de G6PD: anemia hemolítica (br-pyridium).
 
-**Fontes:** br-pyridium, cmed-pmc-2026
+**Fontes:** br-pyridium, cmed-pmc-2026, anvisa-cmed

@@ -6,7 +6,7 @@ marcas: Coversyl
 uso: Hipertensão; doença coronária estável.
 alertas: **Toxicidade fetal** e **angioedema** (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -25,6 +25,11 @@ atualizado: 2026-12-31
 
 - Conforme tolerância (fda-perindopril).
 
+### Apresentações
+
+- Comprimidos de 4 e 8 mg (Coversyl) e de 5 e 10 mg (Acertil) (CMED).
+- O sal pode diferir entre eles, e a dose não se converte direto: conferir o rótulo (fda-perindopril).
+
 ## Ajustes
 
 ### Idoso
@@ -42,4 +47,4 @@ atualizado: 2026-12-31
 - Angioedema prévio (com IECA, hereditário ou idiopático); hipersensibilidade (fda-perindopril).
 - Alisquireno em diabético (fda-perindopril).
 
-**Fontes:** sbc-has-2025, fda-perindopril, cmed-pmc-2026
+**Fontes:** sbc-has-2025, fda-perindopril, cmed-pmc-2026, anvisa-cmed

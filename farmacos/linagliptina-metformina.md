@@ -6,7 +6,7 @@ marcas: Trayenta Duo
 uso: Diabetes tipo 2.
 alertas: **Acidose láctica** pela metformina; não usar com TFG < 30 (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,10 @@ atualizado: 2026-12-31
 
 - Dose inicial conforme o esquema atual; subir aos poucos (fda-lina-met).
 - Componentes: [linagliptina](#farmaco-linagliptina) e [metformina](#farmaco-metformina). Conduta: [Diabetes tipo 2](#tema-diabetes-tipo-2).
+
+### Apresentações
+
+- Comprimidos revestidos de 2,5/500, 2,5/850 e 2,5/1.000 mg (linagliptina/metformina) (CMED).
 
 ## Ajustes
 
@@ -34,4 +38,4 @@ atualizado: 2026-12-31
 
 - Pode exigir suspensão no contraste iodado (fda-lina-met).
 
-**Fontes:** fda-lina-met, cmed-pmc-2026
+**Fontes:** fda-lina-met, cmed-pmc-2026, anvisa-cmed

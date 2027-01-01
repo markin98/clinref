@@ -6,14 +6,14 @@ marcas:
 uso: Gota; hiperuricemia do tratamento do câncer; cálculo recorrente de oxalato de cálcio com hiperuricosúria.
 alertas: **Parar no primeiro sinal de rash:** SSJ, NET e DRESS podem matar; risco maior com HLA-B*58:01 e doença renal (bula FDA).
 status: rascunho
-atualizado: 2026-12-30
+atualizado: 2027-01-01
 ---
 
 ## Dose
 
 ### Gota — adulto
 
-> [!dose] 100 mg/dia; +100 mg por semana até urato ≤ 6 · máx. 800 (bula FDA)
+> [!dose] 100 mg/dia (1 comprimido de 100 mg); +100 mg por semana até urato ≤ 6 · máx. 800 (bula FDA)
 
 - Alvo: ácido úrico ≤ 6 mg/dL; usual de 200–300 mg/dia na gota leve e 400–600 mg/dia na tofácea (bula FDA).
 - Acima de 300 mg/dia, dividir a dose (bula FDA).
@@ -36,6 +36,11 @@ atualizado: 2026-12-30
 ### Pediatria
 
 - Só na hiperuricemia do câncer: 100 mg/m² a cada 8–12 h (10 mg/kg/dia; máx. 800 mg/dia) (bula FDA).
+
+### Apresentações
+
+- Comprimidos de 100 e 300 mg (CMED).
+- No SUS: os mesmos, 100 e 300 mg (RENAME).
 
 ## Ajustes
 
@@ -98,4 +103,4 @@ atualizado: 2026-12-30
 
 - ~90% absorvido; meia-vida de 1–2 h e do oxipurinol (ativo) de 15 h; eliminação renal (bula FDA).
 
-**Fontes:** fda-alopurinol
+**Fontes:** fda-alopurinol, rename-2024, anvisa-cmed

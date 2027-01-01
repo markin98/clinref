@@ -6,7 +6,7 @@ marcas: Benzac, Solugel, Acnase
 uso: Acne leve a moderada; associado a antibiótico tópico para evitar resistência.
 alertas: Irrita mais quanto maior a concentração (sbp-acne-2025).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -21,10 +21,16 @@ atualizado: 2026-12-31
 - Com [hidroquinona](#farmaco-hidroquinona) pode escurecer a pele temporariamente (br-hidropeek).
 - Conduta: [Acne](#tema-acne).
 
+### Apresentações
+
+- Gel 25 mg/g (2,5%) e 50 mg/g (5%) (RENAME).
+- Associações em gel: com adapaleno (1 ou 3 mg/g + 25 mg/g) e com clindamicina (CMED).
+- Creme com enxofre (CMED).
+
 ## Segurança
 
 ### Efeitos adversos
 
 - Irritação local, mais nas concentrações altas (sbp-acne-2025).
 
-**Fontes:** sbp-acne-2025, br-vitanol-a, br-hidropeek
+**Fontes:** sbp-acne-2025, br-vitanol-a, br-hidropeek, rename-2024, anvisa-cmed

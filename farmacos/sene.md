@@ -6,7 +6,7 @@ marcas: Naturetti, Tamarine
 uso: Constipação ocasional, curto prazo.
 alertas: **Não passar de 1 semana** sem supervisão (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -15,8 +15,16 @@ atualizado: 2026-12-31
 
 > [!dose] 1 cápsula/dia · até 2 (bula)
 
-- Cápsula de sene 28,9 mg + Cassia fistula 19,5 mg; em geral basta 2–3×/semana (br-naturetti).
+- Em geral basta 2–3×/semana (br-naturetti).
 - Conduta: [Constipação](#tema-constipacao).
+
+### Apresentações
+
+- Comprimidos de 29, 66,66 e 100 mg de sene (CMED).
+- Cápsulas de 50, 100 e 350 mg de sene (CMED).
+- Geleia (gel oral) de 9 mg/g (CMED).
+- Com Cassia fistula: cápsula (sene 28,9 mg + Cassia 19,5 mg) (br-naturetti) e geleia (CMED).
+- Com Plantago ovata: granulado (CMED).
 
 ## Ajustes
 
@@ -30,4 +38,4 @@ atualizado: 2026-12-31
 
 - Constipação crônica, obstrução, estenose, atonia, doença inflamatória intestinal, hipersensibilidade (br-naturetti).
 
-**Fontes:** br-naturetti, cmed-pmc-2026
+**Fontes:** br-naturetti, cmed-pmc-2026, anvisa-cmed

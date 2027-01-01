@@ -6,7 +6,7 @@ marcas: Lotar, Branta
 uso: Hipertensão.
 alertas: **Toxicidade fetal:** contraindicado na gravidez (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,11 @@ atualizado: 2026-12-31
 
 - Com ou sem comida; engolir inteiro (br-branta).
 - Componentes: [losartana](#farmaco-losartana) e [anlodipino](#farmaco-anlodipino). Conduta: [Hipertensão no ambulatório](#tema-hipertensao-ambulatorio).
+
+### Apresentações
+
+- Comprimido revestido de 50/5 mg (losartana/anlodipino) (CMED).
+- Cápsulas de 50/2,5, 50/5 e 100/5 mg (CMED).
 
 ## Ajustes
 
@@ -30,4 +35,4 @@ atualizado: 2026-12-31
 
 - Alergia aos componentes; angioedema prévio com BRA ou antagonista de cálcio; choque cardiogênico, estenose aórtica, angina instável (br-branta).
 
-**Fontes:** br-branta, cmed-pmc-2026
+**Fontes:** br-branta, cmed-pmc-2026, anvisa-cmed

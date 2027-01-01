@@ -6,7 +6,7 @@ marcas: Somazina
 uso: Distúrbios neurológicos e cognitivos pós-AVC ou trauma.
 alertas: Contraindicada na hipertonia parassimpática (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,12 @@ atualizado: 2026-12-31
 > [!dose] 500–2.000 mg/dia (bula Espanha)
 
 - Conforme a gravidade (br-somazina-es).
+
+### Apresentações
+
+- Comprimido revestido de 500 mg (br-somazina-cp).
+- Solução injetável 500 mg/4 mL, ampola (br-somazina-inj).
+- Não aparece na lista de preços da CMED: conferir se ainda é vendida (CMED).
 
 ## Ajustes
 
@@ -29,4 +35,4 @@ atualizado: 2026-12-31
 
 - Hipersensibilidade; hipertonia do sistema parassimpático (br-somazina-es).
 
-**Fontes:** br-somazina-es
+**Fontes:** br-somazina-es, br-somazina-cp, br-somazina-inj, anvisa-cmed

@@ -6,7 +6,7 @@ marcas: Aprovel, Avapro
 uso: Hipertensão; nefropatia do diabetes tipo 2.
 alertas: **Toxicidade fetal:** suspender assim que a gravidez for detectada (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -23,6 +23,11 @@ atualizado: 2026-12-31
 > [!dose] 300 mg 1×/dia (bula EUA)
 
 - Diabetes tipo 2 (fda-irbesartana).
+
+### Apresentações
+
+- Comprimidos revestidos de 150 e 300 mg (CMED).
+- Não há 75 mg na lista: 75 mg = ½ comprimido de 150 mg (CMED).
 
 ## Ajustes
 

@@ -6,7 +6,7 @@ marcas: Nujol
 uso: Constipação funcional; esvaziamento do cólon.
 alertas: **Pneumonia lipoídica por aspiração**: não usar em acamado nem com disfagia (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -21,6 +21,10 @@ atualizado: 2026-12-31
 ### Pediatria
 
 - Acima de 6 anos: ½ colher de sopa à noite ou de manhã (br-nujol).
+
+### Apresentações
+
+- Líquido oral: petrolato líquido (óleo mineral) puro (br-nujol).
 
 ## Ajustes
 

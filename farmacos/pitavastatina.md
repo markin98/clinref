@@ -6,7 +6,7 @@ marcas: Livalo
 uso: Hipercolesterolemia.
 alertas: **Ciclosporina** contraindica (bula).
 status: rascunho
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -18,6 +18,10 @@ atualizado: 2026-12-31
 - Mesmo horário, com ou sem comida; LDL a partir de 4 semanas (fda-pitavastatina).
 - Se precisar de alta intensidade, usar outra (fda-pitavastatina).
 - Conduta: [Dislipidemia](#tema-dislipidemia-risco-cardiovascular).
+
+### Apresentações
+
+- Comprimidos revestidos de 2 e 4 mg (CMED).
 
 ## Ajustes
 
@@ -31,4 +35,4 @@ atualizado: 2026-12-31
 
 - Ciclosporina; insuficiência hepática aguda ou cirrose descompensada (fda-pitavastatina).
 
-**Fontes:** fda-pitavastatina, cmed-pmc-2026
+**Fontes:** fda-pitavastatina, cmed-pmc-2026, anvisa-cmed
