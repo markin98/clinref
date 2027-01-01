@@ -76,6 +76,13 @@ main{max-width:640px;margin:0 auto;padding:0 0 calc(110px + env(safe-area-inset-
 .quick-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .quick-head .ib{width:44px;height:44px;color:var(--mut)}
 .quick-head .ib:hover{color:var(--acc)}
+.tile .lb{hyphens:auto;min-width:0}
+.quick-head .qt{flex:1;min-width:0;overflow-wrap:anywhere}
+.quick-editor .qnome{padding:0 16px 10px}
+.quick-editor .qnome label{display:block;font-size:13px;color:var(--mut);margin:0 0 4px}
+.quick-editor .qset{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:48px;padding:6px 14px;margin:0 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--card2);color:var(--ink);font:inherit;font-size:15px;text-align:left;cursor:pointer}
+.quick-editor .qset[aria-current]{border:2px solid var(--acc);font-weight:600}
+.quick-editor .qset small{font-size:13px;color:var(--mut);font-weight:400;flex:none}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .tile{display:flex;align-items:center;gap:10px;min-height:64px;padding:10px;border-radius:18px;border:1px solid var(--line);background:var(--card2);text-decoration:none;color:var(--ink)}
 .tile[data-tone]{background:var(--cat-s);border-color:var(--cat)}
@@ -167,7 +174,7 @@ details.conduta-section[open]>summary{border-bottom:1px solid var(--line)}
 <section class="view sheet" id="v-inicio" aria-label="Início">
   <p class="hello" id="hello"></p>
   <button class="sbox" data-go="busca"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar conduta, fármaco, escala…</button>
-  <h2 class="sh quick-head">Acesso rápido<button class="ib" id="edit-quick" type="button" aria-label="Editar acesso rápido" title="Editar acesso rápido"><svg class="i" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L8 18l-4 1 1-4z"/></svg></button></h2>
+  <h2 class="sh quick-head"><span class="qt" id="quick-name">Acesso rápido</span><button class="ib" id="swap-quick" type="button" aria-label="Trocar de acesso rápido" title="Trocar de acesso rápido"><svg class="i" viewBox="0 0 24 24"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg></button><button class="ib" id="edit-quick" type="button" aria-label="Editar acesso rápido" title="Editar acesso rápido"><svg class="i" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L8 18l-4 1 1-4z"/></svg></button></h2>
   <div class="grid" id="quick"></div>
   <h2 class="sh">Favoritos</h2>
   <div class="rows" id="favs"></div>
@@ -318,11 +325,21 @@ details.ar .row:hover{border-left-color:var(--cat)}
 @media(max-width:360px){.nav a span{font-size:12px}.fab{width:60px;height:60px}}
 </style>
 </main>
+<dialog class="quick-editor" id="quick-sets" aria-labelledby="sets-title">
+  <form method="dialog">
+    <div class="qh"><h2 id="sets-title">Seus acessos rápidos</h2><button class="ib" type="submit" aria-label="Fechar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="qoptions" id="sets-list"></div>
+    <div class="qfoot"><button class="qaction primary" id="set-new" type="button">Novo acesso</button></div>
+  </form>
+</dialog>
+
 <dialog class="quick-editor" id="quick-editor" aria-labelledby="quick-title">
   <form method="dialog">
     <div class="qh"><h2 id="quick-title">Personalizar acesso rápido</h2><button class="ib" id="quick-close" type="button" aria-label="Fechar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <p class="qhelp">Até 6 atalhos. Sem escolha sua, aparecem os que você mais abre.</p>
     <div class="qauto" id="quick-auto-wrap" hidden><button class="qlink" id="quick-auto" type="button">Voltar aos mais acessados</button></div>
+    <div class="qauto" id="quick-del-wrap" hidden><button class="qlink" id="quick-del" type="button">Excluir este acesso</button></div>
+    <div class="qnome" id="quick-name-wrap" hidden><label for="quick-name-input">Nome deste acesso</label><input class="fi" id="quick-name-input" type="text" maxlength="24" autocomplete="off"></div>
     <div class="qsel" id="quick-selected" aria-live="polite"></div>
     <div class="qsearch"><label class="sr" for="quick-search">Filtrar itens</label><input class="fi" id="quick-search" type="search" placeholder="Filtrar itens…" autocomplete="off"></div>
     <div class="qoptions" id="quick-options"></div>
@@ -469,6 +486,16 @@ const TOOLS=[
 const LS={get(k,d){try{return JSON.parse(localStorage.getItem('cr-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('cr-'+k,JSON.stringify(v))}catch(e){}}};
 let favs=LS.get('favs',[]),quickManual=LS.get('quick',null),usos=LS.get('usos',{}),recs=LS.get('recs',[]),fcls='';
 if(!Array.isArray(quickManual))quickManual=null;
+// Acessos nomeados. O acesso de sempre (id '') continua em 'quick'; os demais ficam em 'acessos'.
+const ACESSOS_INICIAIS=[
+ {id:'cersam',nome:'CERSAM AD',itens:['tema-agitacao','tema-abstinencia-alcool','ferramenta-ciwa','tema-intoxicacoes-substancias','tema-risco-e-crises','tema-emergencias-neuropsiquiatricas']},
+ {id:'ambulatorio',nome:'Ambulatório',itens:['tema-antidepressivos','tema-antipsicoticos','tema-estabilizadores-humor','tema-alcool-recaida','tema-desmame-bzd','tema-tabaco']},
+ {id:'sao-francisco',nome:'São Francisco',itens:['tema-parada-cardiorrespiratoria','tema-intubacao-sequencia-rapida','tema-avaliacao-inicial-xabcde','tema-sindrome-coronariana-aguda','tema-tromboembolismo-venoso','tema-idoso-internado']}];
+let acessos=LS.get('acessos',ACESSOS_INICIAIS),acessoId=LS.get('acesso','');
+if(!Array.isArray(acessos))acessos=ACESSOS_INICIAIS;
+acessos=acessos.filter(a=>a&&a.id&&Array.isArray(a.itens));
+const acessoAtual=()=>acessos.find(a=>a.id===acessoId);
+const nomeBase=()=>quickManual?'Meu acesso':'Mais acessados';
 if(!usos||typeof usos!=='object'||Array.isArray(usos))usos={};
 let quickSelection=quickManual||QUICK_DEFAULTS;
 
@@ -532,7 +559,10 @@ function quickAuto(valid){
 }
 function renderQuick(){
  const valid=new Set(quickOptions().map(o=>o.h));
- if(quickManual){
+ const ac=acessoAtual();
+ $('quick-name').textContent=ac?'Acesso rápido · '+ac.nome:'Acesso rápido';
+ if(ac)quickSelection=ac.itens.filter(h=>valid.has(h)).slice(0,6);
+ else if(quickManual){
   const clean=[...new Set(quickManual.filter(h=>valid.has(h)))].slice(0,6);
   if(clean.length!==quickManual.length||clean.some((h,i)=>h!==quickManual[i])){quickManual=clean;LS.set('quick',quickManual)}
   quickSelection=quickManual
@@ -916,7 +946,7 @@ panico:marcar({t:'Ataque de pânico',semPontos:true,intro:'DSM-5: surto abrupto 
  depois:`<div class="cl info">Os critérios do transtorno de pânico não estão na fonte aberta conferida: consulte o DSM-5-TR.</div>`,fonte:lnk('SAMHSA — critérios do DSM-5 (tabelas 3.4, 3.6, 3.10 e 3.15), 2016','https://www.ncbi.nlm.nih.gov/books/NBK519704/')+'.'}),
 };
 
-let quickDraft=new Set(),quickPendente=null;
+let quickDraft=new Set(),quickPendente=null,acessoNovo=null,excluirArmado=false;
 $('quick-editor').querySelector('form').addEventListener('submit',e=>e.preventDefault());
 function syncQuickEditor(){
  const n=quickDraft.size;
@@ -934,9 +964,27 @@ function renderQuickOptions(){
  syncQuickEditor()
 }
 function editarQuick(){
- quickDraft=new Set(quickSelection);quickPendente=null;$('quick-auto-wrap').hidden=!quickManual;$('quick-search').value='';renderQuickOptions();$('quick-editor').showModal();$('quick-search').focus()
+ renderQuick();const ac=acessoAtual();excluirArmado=false;$('quick-del').textContent='Excluir este acesso';
+ $('quick-title').textContent=ac?'Editar acesso rápido':'Personalizar acesso rápido';
+ $('quick-name-wrap').hidden=$('quick-del-wrap').hidden=!ac;$('quick-editor').querySelector('.qhelp').hidden=!!ac;$('quick-name-input').value=ac?ac.nome:'';
+ quickDraft=new Set(quickSelection);quickPendente=null;$('quick-auto-wrap').hidden=!!ac||!quickManual;$('quick-search').value='';renderQuickOptions();$('quick-editor').showModal();$(acessoNovo?'quick-name-input':'quick-search').focus()
 }
 $('edit-quick').addEventListener('click',editarQuick);
+function usarAcesso(id){acessoId=id;LS.set('acesso',id);if(location.hash===''||location.hash==='#inicio')inicio()}
+function listarAcessos(){
+ $('sets-list').innerHTML=[{id:'',nome:nomeBase()},...acessos].map(a=>`<button type="button" class="qset" data-id="${esc(a.id)}"${a.id===(acessoAtual()?.id||'')?' aria-current="true"':''}><span>${esc(a.nome)}</span><small>${a.id===(acessoAtual()?.id||'')?'em uso':a.itens?a.itens.length+' atalhos':''}</small></button>`).join('')
+}
+$('swap-quick').addEventListener('click',()=>{listarAcessos();$('quick-sets').showModal()});
+$('sets-list').addEventListener('click',e=>{const b=e.target.closest('.qset');if(!b)return;usarAcesso(b.dataset.id);$('quick-sets').close()});
+$('set-new').addEventListener('click',()=>{
+ acessoNovo={antes:acessoId};const id='a'+Date.now().toString(36);acessos.push({id,nome:'Novo acesso',itens:[]});$('quick-sets').close();usarAcesso(id);editarQuick();$('quick-name-input').select()
+});
+$('quick-del').addEventListener('click',()=>{
+ if(!excluirArmado){excluirArmado=true;$('quick-del').textContent='Tocar de novo para excluir';return}
+ acessos=acessos.filter(a=>a.id!==acessoId);LS.set('acessos',acessos);acessoNovo=null;$('quick-editor').close();usarAcesso('')
+});
+// Fechar sem salvar um acesso recém-criado desfaz a criação.
+$('quick-editor').addEventListener('close',()=>{if(!acessoNovo)return;acessos=acessos.filter(a=>a.id!==acessoId);const v=acessoNovo.antes;acessoNovo=null;usarAcesso(v)});
 $('quick-search').addEventListener('input',renderQuickOptions);
 $('quick-options').addEventListener('change',e=>{
  const c=e.target.closest('input[type=checkbox]');if(!c)return;
@@ -949,7 +997,10 @@ $('quick-selected').addEventListener('click',e=>{const b=e.target.closest('.qchi
 $('quick-close').addEventListener('click',()=>$('quick-editor').close());
 $('quick-cancel').addEventListener('click',()=>$('quick-editor').close());
 $('quick-save').addEventListener('click',()=>{
- quickManual=[...quickDraft];LS.set('quick',quickManual);$('quick-editor').close();
+ const ac=acessoAtual();
+ if(ac){ac.itens=[...quickDraft];ac.nome=$('quick-name-input').value.trim()||ac.nome;LS.set('acessos',acessos)}
+ else{quickManual=[...quickDraft];LS.set('quick',quickManual)}
+ acessoNovo=null;$('quick-editor').close();
  if(location.hash==='#inicio')inicio()
 });
 $('quick-auto').addEventListener('click',()=>{
