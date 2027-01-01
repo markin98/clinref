@@ -18,7 +18,7 @@ O nome do arquivo é o endereço no app (`agitacao.md` → `#tema-agitacao`).
 ---
 titulo: Agitação aguda
 area: psiq            # id de uma área de areas.json
-grupo: Urgência       # só nas áreas com "grupos" em areas.json (o build exige um deles)
+grupo: Urgência       # só nas áreas com "grupos" em areas.json (sem ele, a conduta vai para "Outras")
 ordem: 6              # posição dentro da área
 tags: contenção química HF midazolam   # palavras extras para a busca
 fontes: abp-emergencias, maudsley   # chaves de referencias/fontes.md (ver referencias/README.md)
