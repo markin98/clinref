@@ -7,7 +7,7 @@ uso: Transtorno por uso de álcool e prevenção de recaída em opioides (já de
 alertas: **Precipita abstinência grave** em quem tem opioide no organismo. **Overdose** ao parar ou falhar dose (tolerância perdida) e ao tentar vencer o bloqueio.
 receituario: controle especial (C1)
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -17,6 +17,7 @@ atualizado: 2026-12-31
 > [!dose] 50 mg VO 1×/dia (bula Revia)
 
 - Parte de um plano com acompanhamento psicossocial; os estudos da bula vão até 12 semanas (bula Revia).
+- 50 mg = 1 comprimido de 50 mg (conta).
 - Conduta: [prevenção de recaída](#tema-alcool-recaida).
 
 ### Opioides
@@ -25,6 +26,7 @@ atualizado: 2026-12-31
 
 - Antes: detoxificado e **7–10 dias sem opioide**, no mínimo (bula Revia); vindo de metadona ou buprenorfina, a abstinência pode ser precipitada por até 2 semanas (bula EUA).
 - Na dúvida, teste com naloxona; positivo, não iniciar (bula Revia).
+- VO. 25 mg = meio comprimido de 50 mg (o comprimido pode ser partido); 100 mg = 2; 150 mg = 3 (bula Revia; conta).
 - Funciona melhor com alguém que supervisione a tomada (ASAM).
 - Alternativas para tomada supervisionada: 50 mg nos dias de semana e 100 mg no sábado, 100 mg em dias alternados ou 150 mg a cada 3 dias; dose única acima de 50 mg pode ter mais risco hepático (bula Revia).
 - Conduta: [opioides](#tema-opioides).
@@ -36,6 +38,7 @@ atualizado: 2026-12-31
 ### Apresentações
 
 - Comprimido revestido de 50 mg (bula Revia).
+- Há também associação com bupropiona (90 + 8 mg, liberação prolongada), que não serve para estas doses (CMED).
 
 ## Ajustes
 
@@ -141,4 +144,4 @@ atualizado: 2026-12-31
 | **Recaída por pista** × **por estresse** | Em ratos, só a por pista é bloqueada (Gilpin 2008) | Gatilho de estresse pede outra abordagem, como a psicossocial |
 | **Receptores µ no resto do sistema** (dor, recompensa) | Ocupados por dias após 50 mg (Trøstheim 2023) | Opioide analgésico não funciona como esperado (bula Revia) |
 
-**Fontes:** anvisa-revia, fda-naltrexona, asam-oud, anvisa-cmed, anvisa-rdc-985-2025, chembl, trostheim-2023, gilpin-koob-2008, sirohi-2012
+**Fontes:** anvisa-revia, fda-naltrexona, asam-oud, anvisa-cmed, anvisa-rdc-985-2025, chembl, trostheim-2023, gilpin-koob-2008, sirohi-2012, cmed-pmc-2026

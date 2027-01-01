@@ -6,7 +6,7 @@ marcas: Atensina
 uso: Sintomas autonômicos da abstinência de opioides (fora de bula); a bula brasileira é só para hipertensão.
 alertas: **Parar de repente dá rebote hipertensivo.** **Bradicardia e bloqueio AV**, sobretudo com betabloqueador ou digoxina.
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 > [!dose] 0,1–0,3 mg a cada 6–8 h; máx. 1,2 mg/dia (ASAM 2020)
 
 - Fora de bula. A hipotensão costuma limitar a dose: medir PA e FC (ASAM).
+- VO. 0,1 mg = 1 comprimido de 0,100 mg; 0,3 mg = 2 de 0,150 mg; máximo de 1,2 mg/dia = 8 de 0,150 mg (conta).
 - Buprenorfina e metadona aliviam mais; a clonidina pode ser somada a elas ou preparar para a naltrexona (ASAM).
 - Conduta: [opioides](#tema-opioides).
 
@@ -25,6 +26,7 @@ atualizado: 2026-12-31
 
 - Reavaliar em 2–4 semanas; acima de 0,6 mg/dia há pouco ganho (bula Atensina).
 - Grave: até 0,3 mg 3×/dia (0,9 mg/dia) (bula Atensina).
+- VO. 0,15 mg = 1 comprimido de 0,150 mg; 0,3 mg = 2 comprimidos; 0,075 mg = meio (conta; se o comprimido pode ser partido, não conferido).
 
 ### Suspensão
 
@@ -38,7 +40,8 @@ atualizado: 2026-12-31
 
 ### Apresentações
 
-- Comprimidos de 0,100 e 0,150 mg (bula Atensina). O de 0,200 mg e a ampola de 150 mcg/mL (outro uso) constam na lista de preços (CMED).
+- Comprimidos de 0,100 e 0,150 mg (bula Atensina); o de 0,200 mg consta na lista, sem venda registrada em 2025 (CMED).
+- Ampola de 150 mcg/mL: não é usada nas doses desta ficha (CMED).
 
 ## Ajustes
 
@@ -129,4 +132,4 @@ atualizado: 2026-12-31
 | **Córtex pré-frontal** | α2A pós-sináptico reforça redes locais e enfraquece a amígdala; nos testes de PTSD, clonidina e guanfacina reduziram sintomas (Arnsten 2015) | Fundamenta usos fora de bula; a evidência na prática é menor que a da guanfacina |
 | **Extended amygdala (BNST)** | α2-agonista reduz a aversão da abstinência em roedores (Kaplan 2023) | Sustenta o uso na abstinência; dado animal |
 
-**Fontes:** anvisa-atensina, asam-oud, fda-clonidina, fda-clonidina-lp, anvisa-cmed, chembl, gold-2024, arnsten-2020, arnsten-2015, kaplan-2023, kosten-baxter-2019
+**Fontes:** anvisa-atensina, asam-oud, fda-clonidina, fda-clonidina-lp, anvisa-cmed, chembl, gold-2024, arnsten-2020, arnsten-2015, kaplan-2023, kosten-baxter-2019, cmed-pmc-2026

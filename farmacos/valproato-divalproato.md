@@ -6,7 +6,7 @@ marcas: Depakote, Depakene, Divalcon ER
 uso: Mania aguda (inclusive mista), epilepsia e profilaxia da enxaqueca.
 alertas: **Teratogênico:** não usar em mulher que pode engravidar fora da prevenção de gravidez. **Hepatotoxicidade e pancreatite fatais** (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 > [!dose] 750 mg/dia dividida, subir rápido · máx. 60 mg/kg/dia (bula)
 
 - Subir até o efeito ou nível de 50–125 µg/mL (bula).
+- VO. 750 mg/dia = 1 comprimido de divalproato de 250 mg 3×/dia (conta).
 - Estudada por 3 semanas; no uso longo, reavaliar (bula).
 - No bipolar, o NICE não inicia na atenção primária e, abaixo de 55 anos, exige dois especialistas concordando.
 - Papel no bipolar: [estabilizadores do humor](#tema-estabilizadores-humor).
@@ -25,6 +26,7 @@ atualizado: 2026-12-31
 > [!dose] {peso:25:mg:0} 1×/dia → nível 85–125 µg/mL (bula) — sem máx. definido na fonte
 
 - 25 mg/kg 1×/dia, subir o mais rápido possível; máximo 60 mg/kg/dia (bula).
+- VO. Arredondar para comprimidos de liberação prolongada de 250 e 500 mg (conta).
 
 ### Epilepsia
 
@@ -34,6 +36,7 @@ atualizado: 2026-12-31
 - Ausência: começar com 15 mg/kg/dia (bula).
 - Acima de 250 mg/dia, fracionar (formas não prolongadas) (bula).
 - De liberação entérica para prolongada: 1×/dia com dose 8–20% maior (bula).
+- VO. 250 mg = 1 comprimido de 250 mg ou 5 mL do xarope 50 mg/mL; 500 mg = 1 comprimido de 500 mg ou 10 mL (conta).
 
 ### Profilaxia da enxaqueca
 
@@ -41,6 +44,7 @@ atualizado: 2026-12-31
 
 - Prolongada: 500 mg 1×/dia por 1 semana, depois 1.000 mg 1×/dia (bula).
 - Só se outros falharem (bula). Ver [cefaleia](#tema-cefaleia).
+- VO. 250 mg = 1 comprimido de 250 mg; 1.000 mg/dia = 2 comprimidos de 500 mg (conta).
 
 ### Nível sérico
 
@@ -60,20 +64,22 @@ atualizado: 2026-12-31
 - Depakote, Divalcon ER e xarope: a partir de 10 anos; na epilepsia, mesma dose por kg (bula).
 - Menores de 2 anos: risco muito maior de hepatotoxicidade fatal (bula).
 
-### Apresentações
-
-- Divalproato (liberação entérica): comprimido de 250 e 500 mg (bula). Não partir.
-- Divalproato de liberação prolongada: 250 e 500 mg (bula). Não bioequivalente à entérica.
-- Ácido valproico: cápsula ou comprimido de 250 mg e comprimido de 500 mg (RENAME).
-- Valproato de sódio: xarope de 50 mg/mL (bula, RENAME).
-
-
 ### Associações
 
 - Com [quetiapina](#farmaco-quetiapina), [aripiprazol](#farmaco-aripiprazol), [risperidona](#farmaco-risperidona) ou [asenapina](#farmaco-asenapina): mania (CANMAT 1ª linha).
 - Com [lurasidona](#farmaco-lurasidona) ou [lamotrigina](#farmaco-lamotrigina): depressão bipolar (**lamotrigina em metade da dose**).
 - Com [lítio](#farmaco-litio): mania sem resposta; bipolar com álcool.
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- Divalproato (liberação entérica): comprimido de 250 e 500 mg (bula). Não partir.
+- Divalproato de liberação prolongada: 250 e 500 mg (bula). Não bioequivalente à entérica.
+- Ácido valproico: cápsula ou comprimido de 250 mg e comprimido de 500 mg (RENAME).
+- Valproato de sódio: xarope de 50 mg/mL (bula, RENAME); comprimidos de 300 e 500 mg (CMED).
+- Divalproato: cápsula de 125 mg (Depakote, Divalcon) (CMED).
+- Valproato de sódio + ácido valproico de liberação prolongada (Torval CR): 300 e 500 mg (CMED).
+- Injetável: nenhum na CMED de 24/12/2026 (CMED).
 
 ## Ajustes
 
@@ -182,4 +188,4 @@ atualizado: 2026-12-31
 | **Dopamina no estriado** | Em 23 bipolares II eutímicos, quanto maior o nível de valproato, menor a disponibilidade do transportador de dopamina, que estava alta em relação aos controles (Hsueh 2021) | Sugere que o sistema dopaminérgico participa do efeito estabilizador; estudo pequeno (Hsueh 2021) |
 | **Serotonina e dopamina no hipocampo e no estriado** | Aumenta os níveis extracelulares, o que não parece explicar o efeito anticrise (Romoli 2019) | Relevância clínica incerta |
 
-**Fontes:** abbott-depakote-br, abbott-divalcon-er-br, abbott-depakene-br, fda-valproato, nice-cg185, nice-cg192, rename-2024, canmat-bipolar-2018, romoli-2019, chembl, hsueh-2021
+**Fontes:** abbott-depakote-br, abbott-divalcon-er-br, abbott-depakene-br, fda-valproato, nice-cg185, nice-cg192, rename-2024, canmat-bipolar-2018, romoli-2019, chembl, hsueh-2021, cmed-pmc-2026

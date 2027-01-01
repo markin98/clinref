@@ -1543,6 +1543,7 @@ compartilhada, nos três guias HTML (seção "Referências" de cada um) — não
 | Chave | Fonte | Versão/Ano | Situação | Link |
 |---|---|---|---|---|
 | bula-antietanol | Sanofi — Antietanol (dissulfiram) 250 mg: bula (cópia hospedada em saudedireta.com.br) | IB201101B | vigência não conferida na Anvisa | https://www.saudedireta.com.br/catinc/drugs/bulas/antietanol.pdf |
+| anvisa-registro-2026 | Anvisa — Medicamentos registrados no Brasil (dados abertos): situação do registro | consultada em 2027-01 | vigente | https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv |
 | cbmpi-2016 | Oliveira MG et al. — Consenso brasileiro de medicamentos potencialmente inapropriados para idosos, Geriatr Gerontol Aging 2016;10(4):168-81 | 2016 | vigente | https://ggaging.com/export-pdf/397/v10n4a02.pdf |
 | cerveira-delirium-2017 | Cerveira CCT et al. — Delirium in the elderly: a systematic review of pharmacological and non-pharmacological treatments, Dement Neuropsychol 2017;11(3) | 2017 | vigente | https://doi.org/10.1590/1980-57642016dn11-030009 |
 | cima-vareniclina | AEMPS/EMA — Champix (vareniclina) 0,5 e 1 mg: ficha técnica (CIMA) | 2023 | vigente | https://cima.aemps.es/cima/dochtml/ft/06360003/FT_06360003.html |

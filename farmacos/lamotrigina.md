@@ -6,7 +6,7 @@ marcas: Lamictal, Neural
 uso: Manutenção do bipolar, sobretudo contra depressão (não trata mania), e epilepsia.
 alertas: **Rash grave (Stevens-Johnson, NET):** não passar da dose inicial e da titulação, menos ainda com valproato; suspender ao primeiro exantema (bula).
 status: revisado
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 ---
 
 ## Dose
@@ -16,6 +16,7 @@ atualizado: 2026-12-31
 > [!dose] 25 mg/dia → alvo 200 mg/dia na 6ª semana (bula)
 
 - Sem valproato nem indutor: 25 mg nas semanas 1–2, 50 mg nas 3–4, 100 mg na 5, 200 mg na 6 (faixa 100–400) (bula).
+- VO. 25 mg = 1 comprimido de 25 mg; 200 mg = 2 comprimidos de 100 mg (conta).
 - **PCDT (MS):** alvo de 100–200 mg/dia no bipolar, máximo de 300 mg/dia.
 - Associar antimaníaco: a eficácia na mania não foi estabelecida (bula).
 - Papel no bipolar: [estabilizadores do humor](#tema-estabilizadores-humor).
@@ -25,6 +26,7 @@ atualizado: 2026-12-31
 > [!dose] 25 mg em dias alternados → alvo 100 mg/dia (bula)
 
 - 25 mg em dias alternados nas semanas 1–2, 25 mg/dia nas 3–4, 50 mg na 5, 100 mg na 6; máximo 200 mg/dia (bula).
+- VO. 25 mg = 1 comprimido de 25 mg; 100 mg = 1 de 100 mg; 200 mg = 2 de 100 mg (conta).
 
 ### Bipolar com indutor, sem valproato
 
@@ -32,18 +34,23 @@ atualizado: 2026-12-31
 
 - Carbamazepina, fenitoína, fenobarbital, primidona, rifampicina ou lopinavir/ritonavir (bula).
 - 50 mg nas semanas 1–2, 100 mg nas 3–4, 200 mg na 5, 300 mg na 6; 400 mg pode ser na 7 (bula).
+- VO. 50 mg = 1 comprimido de 50 mg; 400 mg/dia = 2 comprimidos de 100 mg 2×/dia (conta).
 
 ### Epilepsia: monoterapia (> 12 anos)
 
 > [!dose] 25 mg/dia 2 sem, 50 mg/dia 2 sem → 100–200 mg/dia (bula)
 
 - Depois, subir até 50–100 mg a cada 1–2 semanas; alguns precisam de 500 mg/dia (bula).
+- VO. 100–200 mg/dia = 1–2 comprimidos de 100 mg; 500 mg/dia = 5 (conta).
 
 ### Epilepsia: associada (> 12 anos)
+
+> [!dose] Com valproato: usual 100–200 mg/dia · com indutor: 200–400 mg/dia, até 700 (bula)
 
 - Com valproato: 25 mg em dias alternados 2 sem, 25 mg/dia 2 sem, +25–50 mg a cada 1–2 sem; usual 100–200 mg/dia (bula).
 - Com indutor, sem valproato: 50 mg/dia 2 sem, 100 mg/dia 2 sem, +até 100 mg a cada 1–2 sem; usual 200–400 mg/dia, até 700 (bula).
 - Interação desconhecida: usar o esquema do valproato (bula).
+- VO. 25 mg = 1 comprimido de 25 mg; 50 mg = 1 de 50 mg; 100 mg = 1 de 100 mg (conta).
 
 ### Mexer nas associadas (bipolar)
 
@@ -64,17 +71,14 @@ atualizado: 2026-12-31
 
 ### Pediatria
 
+> [!dose] Epilepsia, 2–12 anos: máx. 200 mg/dia; com indutor, 400 mg/dia VO (bula)
+
+- Comprimido dispersível de 5 mg: a menor unidade para a conta por kg (bula).
 - Bipolar abaixo de 18 anos: não indicada (bula).
 - Epilepsia, 2–12 anos, associada, semanas 1–2 → 3–4 (dose diária, comprimido dispersível) (bula):
 - Com valproato: 0,15 → 0,3 mg/kg; manutenção 1–5 mg/kg, máx. 200 mg.
 - Sem valproato nem indutor: 0,3 → 0,6 mg/kg; manutenção 1–10 mg/kg, máx. 200 mg.
 - Com indutor: 0,6 → 1,2 mg/kg; manutenção 5–15 mg/kg, máx. 400 mg.
-
-### Apresentações
-
-- Comprimido de 25, 50 e 100 mg (bula, RENAME). Não partir nem mastigar.
-- Dispersível de 5, 25, 50, 100 e 200 mg (Lamictal): a partir de 2 anos (bula).
-
 
 ### Associações
 
@@ -82,6 +86,12 @@ atualizado: 2026-12-31
 - Somada ao antidepressivo: depressão resistente (fraca, 3ª linha).
 - Com [aripiprazol](#farmaco-aripiprazol): manutenção do bipolar (fraca, 3ª linha).
 - Detalhes: [associações de psicofármacos](#tema-associacoes-psiquiatria).
+
+### Apresentações
+
+- Comprimido de 25, 50 e 100 mg (bula, RENAME). Não partir nem mastigar.
+- Dispersível de 5, 25, 50, 100 e 200 mg (Lamictal): a partir de 2 anos (bula).
+- Comprimido para suspensão de 25, 50 e 100 mg (Lamitor CD e genérico) (CMED).
 
 ## Ajustes
 
@@ -171,4 +181,4 @@ atualizado: 2026-12-31
 | **Amígdala, ínsula e cíngulo anterior** | Uma dose reduziu a ativação diante de faces de medo, raiva e alegria em voluntários (Martens 2024) | Hipótese para a estabilização do humor: menos reatividade a estímulos dos dois sinais (Martens 2024) |
 | **Rafe → prosencéfalo** | Em ratos, o uso prolongado reduz o disparo da rafe e aumenta a transmissão serotoninérgica no prosencéfalo (Prabhavalkar 2015) | Possível base do efeito na depressão bipolar; só em animal |
 
-**Fontes:** pcdt-tab1-2016, gsk-lamictal-disp-br, cristalia-neural, fda-lamictal-ir, nice-cg192, rename-2024, canmat-depressao-2023, canmat-bipolar-2018, chembl, prabhavalkar-2015, kuzniecky-2002, delvendahl-2013, premoli-2017, martens-2024
+**Fontes:** pcdt-tab1-2016, gsk-lamictal-disp-br, cristalia-neural, fda-lamictal-ir, nice-cg192, rename-2024, canmat-depressao-2023, canmat-bipolar-2018, chembl, prabhavalkar-2015, kuzniecky-2002, delvendahl-2013, premoli-2017, martens-2024, cmed-pmc-2026
